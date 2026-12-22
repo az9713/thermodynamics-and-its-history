@@ -90571,3 +90571,2130 @@ For each candidate give: identity and on what it rests, maker and the maker's de
 - Nothing that is public domain in the US only (`PD-US` by publication date). A US federal work (`PD-USGov`) is allowed.
 - No file from Gallica/BnF. No archive.org `jstor-*` (or other JSTOR) page scans. Google Books scans are allowed; prefer a non-Google scan.
 - Do not download large files into ROOT.
+
+# PART 36. Step 6 reports for chapter 32
+
+Four original-source reports and the six briefs. The reports were compared with one another and corrected on 2026-12-22, before this copy; CH32-PLAN.md section 10 lists the corrections. The briefs were written before the research and are not changed. One line of TASK-argon.md is out of date: 1·66 is the theoretical ratio 5/3 and the printed conclusion ("practically 1·66 : 1", p. 231). Measured were 1·644 and 1·61 (pp. 230 to 231), later 1·641, 1·629 and 1·659 (p. 239).
+
+Older rows of this file are not changed. Read them with these corrections. B:Ramsay:R1: "one atom" also needs the premise on rotation (p. 235), and the atomic weight 40 also needs the density. B:Rayleigh:R3: the density 20·6 is the first estimate only. B:Ramsay:R2: 19·63 and 20·38 are single weighings that were not used for the result 19·9. Row P3 of Ramsay: Part I of the helium paper is pp. 81 to 89. B:Rayleigh:R9 is read (Phil. Trans. A 204, 351 to 372). Row 16 of the ties, Mendeleev and Ramsay: a private letter and a judgement in print, withdrawn later; a public disagreement of the two from 1895 to 1903 is not shown (REPORT 36.4).
+
+## REPORT 36.1 Rayleigh and the two densities of nitrogen, 1892 to 1905 (file ch32-nitrogen.md)
+
+STATUS: COMPLETE
+
+
+
+# Chapter 32, nitrogen: the two densities of nitrogen (B:Rayleigh:R1, R2, R4, R9)
+
+## 1. Summary for the main agent
+
+**The arguments.** N92 (Nature, pp. 512-513): air freed of oxygen by hot copper gives nitrogen 1/1000 heavier than the ammonia method; hydrogen and oxygen are tested; no table. D93 (pp. 134-149): absolute densities of air, O2, N2 in globe No. 14; on p. 146 the all-ammonia gas is already "1/2 per cent" light, and dissociation is suggested. A94 (pp. 340-344): residual oxygen excluded; tables for NO, N2O, ammonium nitrite against hot iron and ferrous hydrate; difference 11 mg in 2.31 g. RR95 section 1-2 (pp. 187-192): adds urea and cold nitrite; chemical mean 2.2990 against 2.3102; dissociation rejected by discharge and storage; a second ingredient of air. C05 (pp. 351-372): pV ratios between 0.5 and 1 atm; low-pressure correction of molecular weights; N = 14.008.
+
+**Flags: corrections to the chapter entry and the step 5 rows.**
+1. The entry question compares air with ammonia. NO table of ammonia weights is printed in N92, D93, A94 or RR95. The numbers 2.3102 and 2.2990 compare air with NO, N2O, ammonium nitrite and urea. The ammonia result is stated only as a ratio (1/1000; about 1/2 per cent).
+2. The 1/2 per cent is in print in March 1893 (D93 p. 146), before the paper of 1894.
+3. N92 prints no table and names no heavier gas. "Tables are printed" holds for D93, A94, RR95.
+4. In Rayleigh's account of 1895 the ammonia method came FIRST and the copper method was the check (p. 524; type R). N92 of 1892 only numbers the copper method "first".
+5. Ammonia method: Ramsay told Rayleigh of it (1892); Vernon Harcourt originated it (1895; correction of 1902); "Lupton's method" is the name in 1894.
+6. The ratio 15.882 (R4) is from the paper of 1892 (Proc. R. Soc. 50), and D93 uses it to compute the hydrogen density. D93 did not weigh hydrogen for that number.
+7. R9 is 0.5 to 1 atm, read in full here (step 5 had "not read").
+8. The entry "sources: OCR ... record only" is replaced: the papers of this task were read on page images.
+
+**Argon share (agent's estimate).** With argon density 19.9 (RR95 p. 238): 1.16 per cent of atmospheric nitrogen, about 0.91 per cent of air. The authors give about 1 per cent of "atmospheric" nitrogen (p. 214).
+
+## 2. Head of each paper
+
+All pages below were read on page images (IMG) unless marked.
+
+| Key | Title, journal, volume, pages | Dates, and where each is stated | Scan | Page to image |
+|---|---|---|---|---|
+| N92 | Rayleigh, "Density of Nitrogen", Nature 46 (29 September 1892) 512-513 (letter; no. 1196) | dated "Terling Place, Witham, September 24" (p. 513); issue date in the page head | https://archive.org/details/paper-doi-10_1038_046512c0 | PDF page = p - 512 (from 0) |
+| H92 | "On the Relative Densities of Hydrogen and Oxygen. II", Proc. R. Soc. 50 (1892) 448-463 | received February 5, 1892 (p. 448, OCR); p. 462 head "Feb. 18" | https://archive.org/details/paper-doi-10_1098_rspl_1891_0058 | PDF page = p - 448 |
+| D93 | "On the Densities of the Principal Gases", Proc. R. Soc. 53 (1893) 134-149 | received March 4, 1893 (p. 134); read March 23 (p. 136 head "[Mar. 23,") | https://archive.org/details/paper-doi-10_1098_rspl_1893_0017 | PDF page = p - 134; PDF pages 16, 17 are the figures again |
+| A94 | "On an Anomaly encountered in Determinations of the Density of Nitrogen Gas", Proc. R. Soc. 55 (1894) 340-344 | received February 16, 1894; read April 19, 1894 (both p. 340) | https://archive.org/details/paper-doi-10_1098_rspl_1894_0048 | PDF page = p - 340 |
+| RR95 | Rayleigh and Ramsay, "Argon, a New Constituent of the Atmosphere", Phil. Trans. A 186 (1895) 187-241; section 1 is pp. 187-191 | "Received and Read January 31, 1895" (p. 187); sheet mark "27.6.95" (p. 187); Addendum by Ramsay dated March 20, 1895 (p. 237); notes of April 1895 (pp. 189, 193) | https://archive.org/details/philtrans03853788 | PDF page = p - 187 |
+| C05 | "On the Compressibility of Gases between One Atmosphere and Half an Atmosphere of Pressure", Phil. Trans. A 204 (1905) 351-372 | received January 17, read February 2, 1905 (p. 351); sheet mark "6.4.05"; postscript dated March 6 (p. 371) | https://archive.org/details/philtrans07401029 | PDF page = p - 351 |
+| L95 | Rayleigh, "Argon", Royal Institution proceedings 14, from p. 524 (end p. 538 per the head of the reprint) | meeting of April 5, 1895 (p. 524) | https://archive.org/details/noticesofproceed1418roya (first printing) | leaf 576 = p. 524, leaf 577 = p. 525 (tested, IMG) |
+| L95r | the same, reprint, Scientific Papers vol. 4, art. 215, pp. 188 ff. (later witness) | "April 1895" in its head | https://archive.org/details/scientificpapers04rayliala | pp. 188-190 = leaves 208-210 |
+| R98 | Ramsay, "Note on the Densities of 'Atmospheric Nitrogen,' Pure Nitrogen, and Argon", Proc. R. Soc. 64 (1898) 181-183 | received December 3, read December 15, 1898 (p. 181) | https://archive.org/details/paper-doi-10_1098_rspl_1898_0091 | PDF page = p - 181 |
+
+Scientific Papers reprints of N92, D93, A94 and C05 were not compared with the first printings.
+
+## 3. Symbols
+
+| Paper | Symbol | Meaning | Unit | Page |
+|---|---|---|---|---|
+| D93, A94, RR95 | the tabled weight | weight of the gas that the globe holds at 0 C and the gauge pressure at 15 C | g | A94 p. 342 |
+| D93 Note A | v1, v2; p1, p2; c | volumes, pressures, conductance of two joined vessels | not given | 149 |
+| RR95 | alpha | proportion of argon in atmospheric nitrogen | pure number | 221 |
+| RR95 | D, D' | globe weights of chemical and of atmospheric nitrogen | g | 221 |
+| C05 | B | pv at half an atmosphere divided by pv at one atmosphere (as printed: ratio of the products) | pure number | 351 |
+| C05 | alpha | (1/pv) d(pv)/dp | 1/atm | 365 |
+| C05 | P, V | pressure and volume; PV the value at infinite rarefaction | atm | 365 |
+| C05 | theta, pi, v | reduced temperature, pressure, volume | pure number | 366 |
+| C05 | V1, V3, V4, V5 | bulbs, ungauged space, side volumes | cc | 356 |
+
+The C05 alpha is not the RR95 alpha. The book must use two letters.
+
+## 4. Page map and notes by paper
+
+## N92, pp. 512-513 (read whole, IMG)
+
+p. 512: "I am much puzzled by some recent results as to the density of *nitrogen*, and shall be obliged if any of your chemical readers can offer suggestions as to the cause. According to two methods of preparation I obtain quite distinct values. The relative difference, amounting to about 1/1000 part, is small in itself; but it lies entirely outside the errors of experiment, and can only be attributed to a variation in the character of the gas."
+Method 1: oxygen of air removed by reduced copper; CO2 by potash; hot copper over a large Bunsen, then a foot of red-hot copper as indicator, sulphuric acid, hot copper oxide, sulphuric acid, potash, phosphoric anhydride.
+Method 2: "In the second method of preparation, suggested to me by Prof. Ramsay, everything remained unchanged, except that the *first* tube of hot copper was replaced by a wash-bottle containing liquid *ammonia*, through which the air was allowed to bubble. The ammonia method is very convenient, but the nitrogen obtained by means of it was 1/1000 part *lighter* than the nitrogen of the first method. The question is, to what is the discrepancy due?"
+p. 513, hypotheses:
+(a) method-1 gas too heavy from residual oxygen: "on this hypothesis something like 1 per cent. would be required. I could detect none whatever by means of alkaline pyrogallate." The density agrees closely with that of Leduc by the same method (use of work).
+(b) ammonia gas too light from impurity: hydrogen, ammonia and water "seems to be fully secured" absent; hydrogen "the more probable supposition".
+Test of (b): "one or two thousandths by volume of hydrogen" were put into method-1 gas before the furnace tubes, from a small electrolytic generator metered by a galvanometer; "the introduction of hydrogen had not the smallest effect upon the density".
+(c) "Is it possible that the difference is independent of impurity, the nitrogen itself being to some extent in a different (dissociated) state?"
+p. 513 also: rate of gas "about 2/3 litre per hour".
+The letter prints NO table and NO weight. It does not name a heavier gas in air.
+
+## D93, pp. 134-149 (read whole, IMG)
+
+p. 134: earlier work gave oxygen : hydrogen = 15.882; now absolute densities against water. Manometer joined to the globe; globe in ice (Regnault's way).
+p. 135: dummy globe of equal external volume (Regnault); each "full" weight is compared with the mean of the empty weights before and after; repeat accuracy of the globe pair "about 0.3 milligramme".
+pp. 135-138: manometric gauge: iron rod, two points, upper chamber vacuous (Toppler pump); constructed "by my assistant, Mr. Gordon". Rod length 762.248 mm on bar R at 15 C; bar R compared with the Board of Trade metre by Mr. Chaney: true length 762.248 x 1.0003454 = 762.511 mm.
+pp. 138-140: filling procedure; exhaustion so far that residual gas is neglected. Weights corrected for their own errors; buoyancy of the weights neglected (only variations could enter).
+p. 141: water content of the globe (February 1882 weighing, cellar 4-7 C): 1834.170 - 0.182 = 1833.988; + 2.314 (air displaced) = 1836.30 g water at 0; / 0.99988 (Broch) = 1836.52 g water of 4 C that fills the globe at 0 C.
+
+p. 142, air (columns: Date 1892 / Globe empty / Globe full / Temp. of manometer / Correction to 15 / Corrected to 15):
+empty: Sept 24 2.90941; Sept 28 2.90867; Oct 1 2.90923; Oct 4 2.90872; [Tap regreased] Oct 7 2.91036; Oct 10 2.91056; Oct 12 2.91039; Oct 14 2.91043
+full: Sept 27 0.53327, 17.8, -0.00112, 0.53219; Sept 29 0.53271, 15.7, -0.00028, 0.53243; Oct 3 0.53151, 12.7, +0.00093, 0.53244; Oct 8 0.53296, 12.4, +0.00105, 0.53401; Oct 11 0.53251, 11.8, +0.00129, 0.53380; Oct 13 0.53201, 11.0, +0.00161, 0.53362; Oct 15 0.53219, 10.6, +0.00177, 0.53396
+NOTE: row Sept 27 does not add up (checked on the image; see "Additions", image check 1).
+p. 143 results: 2.37686, 2.37651, 2.37653, 2.37646, 2.37668, 2.37679, 2.37647; mean 2.37661. Contraction of globe No. 14: +0.00056, giving 2.37717.
+pp. 143-144, oxygen: electrolysis (2) May 1892 2.6272; (1) 2.6271; chlorates (5) May 2.6269; (5) June 2.6269; permanganate (3) Jan 1893 2.6271; mean 2.62704 + 0.00056 = 2.62760.
+pp. 144-145, nitrogen: air, reduced copper, U-tube, hot copper, sulphuric acid, back over copper oxide. Aug. 8, 10, 15 (1892): 2.31035, 2.31026, 2.31024, mean 2.31028. Hydrogen put in on purpose, Sept. 17, 20: 2.31012, 2.31027, mean 2.31020. Adopted 2.31026 + 0.00056 = 2.31082.
+p. 146 (quote): "I cannot omit to notice here that nitrogen prepared from ammonia, and expected to be pure, turned out to be decidedly lighter than the above. When the oxygen of air is burned by excess of ammonia, the deficiency is about 1/1000th part. When oxygen is substituted for air, so that all (instead of about one-seventh part) of the nitrogen is derived from ammonia, the deficiency of weight may amount to 1/2 per cent. It seems certain that the abnormal lightness cannot be explained by contamination with hydrogen, or with ammonia, or with water, and everything suggests that the explanation is to be sought in a dissociated state of the nitrogen itself." So the 1/2 per cent is in print in MARCH 1893, not first in 1894.
+pp. 146-147, reduction: pressure of 762.511 mm at 14.85 C (thermometer read 0.15 high), latitude 51 47'. Factor 760/762.511 x 1.002700 x (980.939/981.193) = 0.99914. Air 2.37512, oxygen 2.62534, nitrogen 2.30883 g; divided by 1836.52: 0.00129327, 0.00142952, 0.00125718. Hydrogen 0.00142952/15.882 = 0.000090009 (COMPUTED from the ratio, not weighed here).
+p. 147 table, grams per litre (Air, O, N, H): Regnault 1847 1.29319, 1.42980, 1.25617, 0.08958; corrected by Crafts 1.29349, 1.43011, 1.25647, 0.08988; von Jolly 1880 1.29351, 1.42939, 1.25787, -; corrected 1.29383, 1.42971, 1.25819, -; Leduc 1891 1.29330, 1.42910, 1.25709, 0.08985; Rayleigh 1893 1.29327, 1.42952, 1.25718, 0.09001. Means 1.29347, 1.42961, 1.25749, 0.08991 (N without Regnault: hydrogen in his gas suspected).
+p. 148, air = 1 (O, N, H): Regnault corr. 1.10562, 0.97138, 0.06949; Jolly corr. 1.10502, 0.97245, -; Leduc 1.1050, 0.9720, 0.06947; Rayleigh 1.10535, 0.97209, 0.06960; mean 1.10525, 0.97218, 0.06952. The N mean again omits Regnault (with him 0.97198). Hydrogen density and the volume ratio "still uncertain to the 1/1000th part".
+p. 149, Note A: v1 dp1/dt + c(p1 - p2) = 0, v2 dp2/dt + c(p2 - p1) = 0; difference decays as exp(-qt), q printed "c/v1 + e/v2 = 1/tau" (e is a misprint for c); joined to manometer 1/tau = c/v2 (approximation v2 << v1; ratio v1/v2 at least 30).
+
+## A94, pp. 340-344 (read whole, IMG; scan paper-doi-10_1098_rspl_1894_0048, PDF page = p - 340)
+
+p. 340: meeting of April 19, 1894, "The LORD KELVIN ... President, in the Chair". Title: "On an Anomaly encountered in Determinations of the Density of Nitrogen Gas", "By LORD RAYLEIGH, Sec. R.S. Received February 16, 1894." The footnote points to D93, p. 146.
+- [p340-a] "nitrogen, prepared by Lupton's method, proved to be lighter by about 1/1000 part than that derived from air in the usual manner. In both cases a red hot tube containing copper is employed, but with this difference. In the latter method the atmospheric oxygen is removed by oxidation of the copper itself, while in Lupton's method it combines with the hydrogen of ammonia ... the copper remaining unaltered. In order to exaggerate the effect, the air was subsequently replaced by oxygen. Under these conditions the whole, instead of only about one-seventh part of the nitrogen is derived from ammonia, and the discrepancy was found to be exalted to about one-half per cent."
+- NOTE: N92 (p. 512) says the ammonia method was "suggested to me by Prof. Ramsay"; A94 calls it "Lupton's method". A94 does not name Ramsay.
+
+pp. 340-341, first alternative (atmospheric nitrogen too heavy by residual oxygen): "there are two arguments which appeared to exclude" it. (i) "As much as 1/30th part of oxygen would be necessary to raise the density by 1/200, or about one sixth of all the oxygen originally present." Further: this would not explain the large change when oxygen replaced air in Lupton's process; and hydrogen put in on purpose made no difference although the hot copper oxide removed it ("It is surely impossible that the supposed residual oxygen could have survived such treatment"). (ii) p. 341: "almost exactly the same density is found when the oxygen of air is removed by hot iron reduced with hydrogen, instead of by copper, or in the cold by ferrous hydrate."
+Check (agent): O/N globe weights 2.62760/2.31082 - 1 = 0.1371; 0.005/0.1371 = 1/27 of the gas (print 1/30), = 1/5.7 of the oxygen of air, 0.2095 (print "one sixth"). Follows.
+
+pp. 341-342, second alternative (ammonia nitrogen too light by a lighter gas). Apparatus: air or oxygen through potash, then a small wash-bottle of ammonia, then furnace tube with fine copper wire, sulphuric acid wash-bottle, second furnace passage over copper oxide, pumice with sulphuric acid, wash-bottle with Nessler solution, potash, phosphoric anhydride; about half a litre per hour (N92: about 2/3 litre per hour).
+- water: "may be dismissed at once"; ammonia: absence "almost equally certain" (Nessler test).
+- hydrogen and hydrocarbons "such as CH4": "should be burnt by the copper oxide"; the hydrogen-introduction experiments prove the burning.
+- nitric oxide: the gas from ammonia and oxygen "was sometimes odourless, but at other times smelt strongly of nitrous fumes"; "the presence of nitric oxide is, of course, no explanation of the abnormal lightness" (NO is heavier than N2).
+
+p. 342, new source: reduction of nitric and nitrous oxides by hot iron (iron from blacksmith's scale, oxidised at red heat, reduced by hydrogen). NO from copper and dilute nitric acid; N2O "from zinc and very dilute nitric acid" (footnote p. 343). After the furnace: sulphuric acid, copper oxide, sulphuric acid, ferrous sulphate wash-bottle (indicator of unreduced NO), Nessler, driers. The same apparatus served for nitrogen from air, ammonia, NO, N2O, ammonium nitrite.
+
+p. 342 (quote, the unit of all the tables): "The numbers which follow are the weights of the gas contained by the globe at zero, at the pressure defined by the manometer when the temperature is 15°. They are corrected for the errors in the weights, but not for the shrinkage of the globe when exhausted, and thus correspond to the number 2·31026, as formerly given for nitrogen." Unit: grams (p. 344: "about 11 mg.").
+
+pp. 342-343 tables (IMG):
+| Table head (word for word) | Date | Weight, g | Printed mean | Recomputed |
+|---|---|---|---|---|
+| Nitrogen from NO by Hot Iron. | November 29, 1893 | 2.30143 | 2.30008 | 2.300078 |
+| | December 2, 1893 | 2.29890 | | |
+| | December 5, 1893 | 2.29816 | | |
+| | December 6, 1893 | 2.30182 | | |
+| Nitrogen from N2O by Hot Iron. | December 26, 1893 | 2.29869 | 2.29904 | 2.299045 |
+| | December 28, 1893 | 2.29940 | | |
+| Nitrogen from Ammonium Nitrite passed over Hot Iron. | January 9, 1894 | 2.29849 | 2.29869 | 2.298690 |
+| | January 13, 1894 | 2.29889 | | |
+| Nitrogen from Air by Hot Iron. | December 12, 1893 | 2.31017 | 2.31003 | 2.310035 |
+| | December 14, 1893 | 2.30986 (H) | | |
+| | December 19, 1893 | 2.31010 (H) | | |
+| | December 22, 1893 | 2.31001 | | |
+| Nitrogen from Air by Ferrous Hydrate. | January 27, 1894 | 2.31024 | 2.31020 | 2.310207 (rounds to 2.31021) |
+| | January 30, 1894 | 2.31010 | | |
+| | February 1, 1894 | 2.31028 | | |
+
+p. 343: ferrous hydrate: air confined for several hours with slaked lime and ferrous sulphate, displaced by deoxygenated water, further tube of the same mixture; "The hot tubes were not used."
+"Atmospheric Nitrogen. By hot copper, 1892 ... 2.31026 / By hot iron, 1893 ... 2.31003 / By ferrous hydrate, 1894 ... 2.31020". Conclusion: "inconsistent with the supposition of residual oxygen in quantity sufficient to influence the weights."
+(H) rows: hydrogen put in between the two iron tubes; December 19 current "about 1/15 ampère", two and a half hours, "about 70 c.c." of hydrogen, "sufficient, if retained, to reduce the weight by about 4 per cent." (agent: 70 c.c.; 3.5 per cent of the gas weight in a 1836 c.c. globe).
+
+p. 344: "The nitrogen, obtained altogether in four ways from chemical compounds, is materially lighter than the above, the difference amounting to about 11 mg., or about 1/200 part of the whole. It is also to be observed that the agreement of individual results is less close in the case of chemical nitrogen than of atmospheric nitrogen."
+Four ways = ammonia (Lupton), NO, N2O, ammonium nitrite. No table of ammonia weights is printed in A94 (nor in D93).
+Electrical test (Siemens ozone tube after the phosphoric anhydride):
+| Head | Date | Weight, g | Printed mean |
+| Nitrogen from Air by Hot Iron, Electrified. | January 1, 1894 | 2.31163 | 2.31059 |
+| | January 4, 1894 | 2.30956 | |
+| Nitrogen from N2O by Hot Iron, Electrified. | January 2, 1894 | 2.30074 | 2.30064 |
+| | January 5, 1894 | 2.30054 | |
+"The somewhat anomalous result of January 1 is partly explained by the failure to obtain a subsequent weighing of the globe empty, and there is no indication that any effect was produced by the electrification."
+Storage test: ammonia-and-oxygen nitrogen, "about one-half per cent. lighter", kept in the globe eight months; "no change was observed, so that the abnormally light nitrogen did not become dense by keeping."
+Persons named in A94: Lupton (method), Kelvin and Dewar only in the meeting minutes. No weigher named. No heavier constituent of air is proposed; dissociation is not named (the electrification and storage tests bear on it).
+
+Recomputed: chemical mean of the three printed group means (2.30008, 2.29904, 2.29869) = 2.29927; atmospheric mean of the three (2.31026, 2.31003, 2.31020) = 2.31016; difference 10.9 mg = 1/212 of 2.31016.
+
+## RR95, pp. 187-192 (section 1 and the start of section 2), pp. 214 and 221 (IMG)
+(Scan philtrans03853788; PDF page = p - 187. The rest of the paper belongs to the argon task.)
+
+p. 187: "Received and Read January 31, 1895." Epigraph from De Morgan, "A Budget of Paradoxes". Section "1. Density of Nitrogen from Various Sources": "In a former paper [A94] it has been shown that nitrogen extracted from chemical compounds is about one-half per cent. lighter than 'atmospheric nitrogen.'" Table, "grams": From nitric oxide 2·3001; From nitrous oxide 2·2990; From ammonium nitrite 2·2987. Atmospheric: By hot copper, 1892 ... 2·3103; By hot iron, 1893 ... 2·3100; By ferrous hydrate, 1894 ... 2·3102. (These are the A94 means to 4 decimals.)
+pp. 187-188, urea (suggested by "Professor THORPE"): sodium hypobromite (100 g caustic soda, 250 cc water, 25 cc bromine; about 1½ times that) in a bottle of about 900 cc first evacuated; 10 per cent urea solution. First trial: the gas attacked the mercury of the Töpler pump, "was described as smelling like a dead rat", and weighed more than atmospheric nitrogen. For June 6, 9, 13: hot copper wire, red-hot iron, back over copper oxide; June 19: red-hot copper only. "The results, reduced so as to correspond with those above quoted": June 6 2·2978; 9 2·2987; 13 2·2982; 19 2·2994; Mean 2·2985 (recomputed 2·298525). Year 1894 (inference from the order; the page prints no year).
+p. 188, hypochlorite in place of hypobromite, no hot metals: filling of June 25 gave 2·3343, "an excess of 36 mgs., as compared with other chemical nitrogen, and of about 25 mgs. as compared with atmospheric nitrogen" (recomputed 35·3 mg against 2·2990, 24·1 mg against 2·3102). No free oxygen by alkaline pyrogallate, only a trace of carbon. Cause not stated on p. 188.
+p. 189, ammonium nitrite purified without hot tubes (potassium nitrite + ammonium chloride on a water bath; sulphuric acid, Nessler, potash, P2O5): July 4 2·2983; 9 2·2989; 13 2·2990; Mean 2·2987 (recomputed 2·29873).
+p. 189, "The five results obtained in more or less distinct ways for chemical nitrogen": nitric oxide 2·3001; nitrous oxide 2·2990; ammonium nitrite purified at a red heat 2·2987; urea 2·2985; ammonium nitrite purified in the cold 2·2987; Mean 2·2990 (recomputed 2·29900).
+p. 189: all these, and the atmospheric ones, "are subject to a correction (additive) of ·0006 for the shrinkage of the globe when exhausted." Bracketed footnote (April, 1895): the Abstract (Proc. R. Soc. 57, 265) treated the ·0006 as a deduction by error. Multiplied by 1·2572/2·3108 they give grams per litre: chemical 1·2511, atmospheric 1·2572. (recomputed 2·2996 x 1·2572/2·3108 = 1·2511.)
+p. 190: "N2 : O2 = 2·2996 : 2·6276 = 0·87517; so that if O2 = 16, N2 = 14·003." With atmospheric nitrogen the ratio of small integers "is widely departed from" (agent: 16 x 2·3108/2·6276 = 14·071). Stas: AgNO3 : Ag = 1·57490 : 1, Ag : O = 107·930 : 16, hence N : O = 14·049 : 16 (recomputed 14·049).
+p. 190, nitrogen from air through magnesium (after argon was isolated): Mg nitride, water to ammonia, calcium hypochlorite, red-hot copper and copper oxide. "Globe empty, October 30, November 5 ... 2·82313; Globe full, October 31 ... ·52395; Weight of gas ... 2·29918" (year 1894 by inference).
+p. 190, second magnesium sample, not treated with hot copper (ammonia to NH4Cl, sodium hypobromite): at 18·38 C and 754·4 mm, 162·843 cc weighed 0·18963 g, hence 1·2521 g per litre (recomputed 1·2521 by the gas law).
+p. 191, titration of NH4Cl from the nitride. Print: 1 cc silver solution "precipitated the chlorine from 0·001701 gram. of ammonium chloride"; (1) 0·1106 g, 43·10 cc, 66·35 per cent Cl; (2) 0·1118 g, 43·6 cc, 66·35; (3) 0·0630 g, 24·55 cc, 66·30; theory 66·27 (H = 1·0032, N = 14·04, Cl = 35·46). FLAG: the percentages follow only if 0·001701 g is the CHLORINE per cc (66·29, 66·34, 66·28); read as NH4Cl they would be about 43·9. Wording error of the print.
+Conclusion (p. 191): red-hot magnesium withdraws from atmospheric nitrogen nothing but nitrogen that forms a basic compound with hydrogen.
+pp. 191-192, section 2 (the authors' own account of the hypotheses): first known impurities, mostly hydrogen in the light gas, abandoned because hydrogen put into the heavy gas had no effect. Then (p. 192): "it seemed not improbable that the lightness of the gas extracted from chemical compounds was to be explained by partial dissociation of nitrogen molecules N2 into detached atoms." Tests: silent electric discharge (both gases kept their weights); storage for eight months (no increase). "Regarding it as established that one or other of the gases must be a mixture ...". Chemical gas as a mixture would need "two kinds of nitric acid", hardly reconcilable with Stas. "The simplest explanation in many respects was to admit the existence of a second ingredient in air from which oxygen, moisture, and carbonic anhydride had already been removed." "If the density of the supposed gas were double that of nitrogen, one-half per cent. only by volume would be needed; or, if the density were but half as much again as that of nitrogen, then one per cent. would still suffice." (agent: (2·3102/2·2990 - 1)/(2 - 1) = 0·49 per cent; /(1·5 - 1) = 0·97 per cent; these are per cent of atmospheric nitrogen.) Also: the improbability that a gas so abundant stayed unsuspected. Graham's diffusion proposed as a test (section 6).
+p. 214: large-scale absorption by magnesium: 93·4 litres taken, 921 cc argon, "0·986 per cent"; with 120 cc dissolved in water "1·11 per cent". "It may be concluded, with probability, that the argon forms approximately 1 per cent. of the 'atmospheric' nitrogen."
+p. 221: from the nitrogen weights and a measured proportion alpha: 8 September run alpha = 65/(0·79 x 7925) = 0·0104; D = 2·2990, D' = 2·3102 give d = 3·378, density 20·6 (N2 = 14 or O2 = 16); January run alpha = 75·0/7308 = 0·0103, again 20·6. "these numbers are too high, the true value of alpha being greater than is supposed."
+No person is named as weigher in pp. 187-192, 214, 221.
+
+## C05, pp. 351-372 (read whole, IMG; scan philtrans07401029, PDF page = p - 351)
+
+Head: "IX. On the Compressibility of Gases between One Atmosphere and Half an Atmosphere of Pressure. By LORD RAYLEIGH, O.M., F.R.S. Received January 17,—Read February 2, 1905." Sheet mark "6.4.05".
+
+p. 351: third memoir of a series (first: Phil. Trans. A 196, 205-223, 1901, pressures 1·5 to 0·01 mm; second: A 198, 417-430, 1902, 75 to 150 mm). B = ratio of the products pv at the two pressures, "unity according to BOYLE's law". Values at 75 to 150 mm: Air ·99997; Hydrogen ·99997; Oxygen 1·00024; Nitrous oxide 1·00066; Argon 1·00021; Carbonic oxide 1·00005.
+p. 352: the larger half of the oxygen deviation "was, in fact, error". Table of AMAGAT (Ann. de Chimie 28, 1883), air and carbonic acid, pv/p'v' (not of this work). Aim (quote): "In the actual weighings of gases the pressure in the containing vessel is usually atmospheric, but the ratios of densities so obtained are not immediately available for inferring molecular weights according to AVOGADRO's rule. This rule can only be supposed to apply with rigour when the gases are so far rarefied as to come within the range of BOYLE's law."
+p. 353: half to one atmosphere chosen; extrapolation; reference to Ramsay and B. Steele (Phil. Mag., Oct. 1893). Two manometric gauges in series give twice the pressure of one.
+pp. 353-356: iron rods, points 381 mm (15 in) apart; two bulbs H, H side by side (in 1902 superposed), so that no preliminary gauging of volumes is needed; side tube JK. Footnote p. 356: "The whole of the apparatus was made under my instructions by the late Mr. GORDON, who also took a large part in the observations. I take this opportunity of recording my indebtedness to his faithful assistance over a long series of years."
+pp. 356-357 theory: V1 bulbs (about 633 cc), V3 ungauged space, V4, V5 side volumes; P1 (V1 + V3 + V5) = B P2 (V1/2 + V3 + V4); second pair without bulbs: P1 (V3 + V5') = B P2 (V3 + V4'); subtraction: P1 (V1 + V5 - V5') = B P2 (V1/2 + V4 - V4'). V3 cancels.
+pp. 357-359: temperatures; bulbs V1 = 632·6 cc, tubes 25 cm, 41 mm bore, wall 2 1/4 mm. Glass yields: measured 4·4e-5 per half atmosphere minus water 2·3e-5 = 2·1e-5; calculated 2·0e-5; subtract ·000021 from B.
+pp. 359-360: rods compared: 50·5 mm mean of 50·3, 51·3, 49·9; 50·5 x 5·335/(85 x 13·54 x 2845) = ·000082; H1 = 1·000082 H2.
+pp. 361-363: reduction equations; m = ·00017 per degree; beta = 1/(273 + 11) for the example; B = 2H2/(H1+H2) + m(tau2 - tau1) + beta(theta2 - theta1) - R. Worked example, hydrogen, April 9-24, 1903: terms of R = -·000038, -·000009, +·000026, -·000775, +·001027, R = +·000231; B = ·999775; minus ·000021: B = ·99975. (Recomputed: agrees.)
+
+Result tables (Date / Source / Temperature C / B):
+- HYDROGEN (palladium): Jan. 17-27, 1903, 10·6, ·99974; Jan. 30-Feb. 10, 10·6, ·99974; April 9-24, 11·0, ·99975; mean 10·7, ·99974.
+- CARBONIC OXIDE (ferrocyanide): May 2-14, 1903, 11·7, 1·00033; May 19-29, 12·5, 1·00024; June 17-29, 14·5, 1·00024; July 1-15, 16·6, 1·00023; mean 13·8, 1·00026.
+- NITROGEN: July 23-Aug. 5, 1903, chemical, 16·5, 1·00012; Aug. 7-19, chemical, 16·4, 1·00022; Oct. 5-20, chemical, 15·4, 1·00011; Oct. 28-Nov. 9, from air, 13·2, 1·00015; Nov. 10-23, from air, 12·9, 1·00016; mean 14·9, 1·00015. Chemical = potassium nitrite + ammonium chloride; from air = air bubbled through ammonia, over red-hot copper; "It contained about 1 per cent. of argon; but this could hardly influence the observed numbers." (p. 364)
+- OXYGEN (permanganate): Nov. 25-Dec. 5, 1903, 12·4, 1·00034; Dec. 8-19, 10·9, 1·00042; Dec. 21-Jan. 5, 1904, 10·2, 1·00038; mean 11·2, 1·00038.
+- AIR (p. 365): April 1-11, 1904, 9·5, 1·00035; April 12-26, 11·3, 1·00016; May 14-26, 13·5, 1·00018; mean 11·4, 1·00023. (The first set was incomplete by an accident. Earlier set of 1902: 1·00022.)
+- NITROUS OXIDE (p. 368): Nov. 22, 26, 1904, 1·003295; Nov. 23, 29, 1·003252; mean 1·00327.
+- AMMONIA (postscript of March 6, p. 372): commercial Dec. 31, 1904-Jan. 4, 1905, 10·3, 1·00647; Dec. 28-Jan. 5, 9·2, 1·00631; mean 1·00639; Scott's (Stas's directions) Jan. 23, 25, 1905, 9·6, 1·00630; Jan. 24, 27, 9·8, 1·00617; mean 1·00624; mean of all 9·7, 1·00632.
+- CARBON DIOXIDE: only the mean 1·00279 at 15·0 C is in the table of p. 367; no run table is printed in this memoir.
+Recomputed: all means agree to the printed figure.
+
+p. 365 (quote): pv "If we measure p in atmospheres and assume, as has been usually done, e.g., by REGNAULT and VAN DER WAALS, that at small pressures the equation of an isothermal is pv = PV(1 + alpha p), where PV is the value of the product in a state of infinite rarefaction, then B = (1 + alpha/2)/(1 + alpha) = 1 - alpha/2, or alpha = (1/pv) d(pv)/dp = 2(1 - B)." (p. 366)
+p. 366: alpha depends on temperature; the value needed is at 0 C, the temperature of filling. Reduced van der Waals (pi + 3/v^2)(v - 1/3) = 8 theta/3 gives (1/(pi v)) d(pi v)/d pi = (1/(8 theta))(1 - 27/(8 theta)). D. BERTHELOT ("Sur les thermometres a gaz", Trav. Mem. BIPM 13; Rayleigh had an early copy from "the Director") finds the low-pressure facts not reconciled with van der Waals or Clausius.
+p. 367: Berthelot's form: d(pi v)/d pi = (1/4)(1 - 6/theta^2), from (pi + 16/(3 theta v^2))(v - 1/4) = 32 theta/9; (1/(pi v)) d(pi v)/d pi = (9/(128 theta))(1 - 6/theta^2). Factor to 0 C = (1/theta0 - 6/theta0^3)/(1/theta - 6/theta^3); oxygen theta0 = 273/155, theta = 284·2/155; factor (·568 - 1·097)/(·545 - ·973) = 1·236; alpha(0) = -·00076 x 1·236 = -·00094. (Recomputed 1·240; print 1·236 from rounded terms.)
+Table p. 367 (Gas; B; alpha; Temperature; alpha corrected to 0 C): Oxygen 1·00038, -·00076, 11·2, -·00094; Hydrogen ·99974, +·00052, 10·7, +·00053; Nitrogen 1·00015, -·00030, 14·9, -·00056; Carbonic oxide 1·00026, -·00052, 13·8, -·00081; Air 1·00023, -·00046, 11·4, none; Carbon dioxide 1·00279, -·00558, 15·0, -·00668; Nitrous oxide 1·00327, -·00654, 11·0, -·00747.
+p. 368: correcting factor (1 + alpha)/(1 + alpha0), alpha0 for oxygen (13 C / 0 C): H 1·00128/1·00147; N 1·00046/1·00038; CO 1·00024/1·00013; CO2 ·99518/·99426; N2O ·99422/·99347. Twice 1·00128 = 2·00256 is the volume of hydrogen that joins one volume of oxygen at 13 C (Avogadro); Scott 2·00245 (16 C), Morley 2·0027; at 0 C 2·0029. (Recomputed: agrees to 2e-5 at worst.)
+p. 369 table, O2 = 32 (Gas; atmospheric pressure; very small pressure): H2 2·0149 (16 C), 2·0173 = 2 x 1·0086; N2 28·005, 28·016 = 2 x 14·008; CO 28·000, 28·003; CO2 44·268, 44·014; N2O 44·285, 43·996. Factor for H2 at 16 C: 1·00118. Leduc and Morley: the hydrogen numbers are probably about 1/1000 too high.
+p. 369 (quote): "The uncorrected number for nitrogen (14·003 corresponding to O = 16) has already been given, and contrasted with the 14·05 obtained by STAS. This question deserves the attention of chemists. If AVAGADRO's law be strictly true, it seems impossible that the atomic weight of nitrogen can be 14·05." ("AVAGADRO" as printed.)
+pp. 369-370: C from CO and O: 28·003 - 16 = 12·003; from CO2 and O2: 44·014 - 32 = 12·014; from 2CO - CO2: 56·006 - 44·014 = 11·992; with CO2 = 44·004: 12·004 and 12·002 (change under 1 in 4000). N from N2O: 43·996 - 16 = 27·996, N = 13·998. These depend on the Berthelot temperature correction.
+p. 370: Chappuis at 0 C: alpha(H2) = +·00057, alpha(N2) = -·00043 per atmosphere; Berthelot CO2: pv = 1 - ·00670/v.
+p. 371: Chappuis's dead space 1·1 cc, Rayleigh's ten times as great (V3 = 11·02); Guye and collaborators (C. R. 1904) on the nitrogen discrepancy with Stas. P.S. March 6: ammonia; gas in contact with the glass for weeks; gas liberated from the walls at half pressure.
+p. 372: end.
+Persons named: Amagat, Ramsay and Steele, Gordon, Regnault, van der Waals, D. Berthelot, Clausius, Chappuis, Scott, Morley, Leduc, Stas, Guye.
+
+## L95, H92, R98: single pages checked on images (IMG)
+
+### L95 = Rayleigh, "Argon", as reprinted in Scientific Papers vol. 4, art. 215 (head: "[Royal Institution Proceedings, XIV. pp. 524-538, Ap. 1895.]"). LATER WITNESS; first printing pp. 524-525 in "Additions". Scan scientificpapers04rayliala.
+p. 188 (quote): "It was not until after that lecture that I turned my attention to nitrogen; and in the first instance I employed a method of preparing the gas which originated with Mr Vernon Harcourt, of Oxford. In this method the oxygen of ordinary atmospheric air is got rid of with the aid of ammonia." After "a few concordant results" he tried the usual copper method, "fully expecting to obtain forthwith a value in harmony"; "The result, however, proved otherwise."
+FLAG: in this account the ammonia method came FIRST and the copper method was the check. Three names are attached to the ammonia method in print: Ramsay (N92, "suggested to me by Prof. Ramsay"), Lupton (A94 p. 340), Vernon Harcourt (L95, "originated with").
+p. 189: "This was about three years ago." The discrepancy "I regarded only with disgust and impatience". "I published a letter in Nature inviting criticisms from chemists who might be interested in such questions. I obtained various useful suggestions, but none going to the root of the matter. Several persons who wrote to me privately were inclined to think that the explanation was to be sought in a partial dissociation of the nitrogen derived from ammonia." No name is given on p. 189. "about a seventh part" of the ammonia-method nitrogen comes from ammonia. With pure oxygen "The discrepancy was at once magnified some five times", to "about one-half per cent."
+p. 189 table "ATMOSPHERIC NITROGEN": hot copper (1892) 2·3103; hot iron (1893) 2·3100; ferrous hydrate (1894) 2·3102; Mean 2·3102.
+
+### H92, p. 461 (Proc. R. Soc. 50)
+Contraction of the evacuated globe: yield 0·524 c.c. (pipette); minus expansion of water 0·000047 x 1837 = 0·087 c.c.; 0·437 c.c. of air at 0·00122 = 0·000533 g, "must be added to the apparent weights of the gases"; "The former estimate was 0·00056 gram." Corrected weights H = 0·158531, O = 2·51777; ratio of densities 15·882, "This corresponds to a mean atmospheric condition of pressure and temperature". With Morley's volume ratio 2·0002 : 1, atomic weight ratio 15·880.
+NOTE: D93 (1893) and RR95 (0·0006) still use 0·00056 for globe No. 14 and its weighings; H92 gives 0·000533 for the hydrogen-oxygen work. Whether the two globes are the same was not checked. (agent: the difference 0·00003 g is 1 in 77000 of 2·31 g.)
+
+### R98, p. 182 (Ramsay, Proc. R. Soc. 64)
+Table "Weight of 1 litre of" (Leduc; Rayleigh; Schloesing; Kellas; Ramsay): Air 1·29316, 1·29327; Oxygen 1·42920, 1·42952; Nitrogen 1·25070, 1·25092; Nitrogen (atmo.) 1·25700, 1·25718; Argon: Rayleigh 1·78151, Ramsay 1·7816; Argon in "atmo." nitrogen: Schloesing 0·01183, Kellas 0·01186.
+From Rayleigh and Kellas: 0·01186 x = 1·25718 - (1·25092 x 0·98814), print x = 1·7791. From Leduc and Schloesing: x = 1·7828.
+Recomputed: the first gives 1·7787 (print 1·7791, difference 4 in 18000; rounding of 0·98814 and 0·01186 is enough to make it); the second gives 1·7832 (print 1·7828, again within the rounding of the inputs).
+So the argon share of atmospheric nitrogen measured by absorption was 1·186 per cent (Kellas) and 1·183 per cent (Schloesing).
+
+### Replies to N92
+Searched by word (OCR, "Rayleigh", "nitrogen"): Nature issues of 6 Oct. 1892 to 26 Jan. 1893 (nos. 1197-1213). No printed reply was found. OCR search only. L95 p. 189: the suggestions came partly by private letter.
+
+### L95 p. 190 (same reprint)
+Table "CHEMICAL NITROGEN": nitric oxide 2·3001; nitrous oxide 2·2990; ammonium nitrite purified at a red heat 2·2987; urea 2·2985; ammonium nitrite purified in the cold 2·2987; Mean 2·2990. "The difference is about 11 milligrams, or about one-half per cent."
+(quote) "It might be that the new gas was dissociated nitrogen, contained in that which was too light, the chemical nitrogen—and at first that was the explanation to which I leaned"; "in this matter I am greatly dependent upon the kindness of chemical friends" (none named on p. 190). The storage test: the gas must be brought again to the standard temperature and pressure and reweighed, since gas shut in a globe cannot change its weight.
+
+### Persons who helped with the weighings (IMG)
+H92 p. 463: "Mr. Gordon, who has assisted me throughout" (the sentence begins "In conclusion, I must express my obligations to", read by OCR; its end read on the image). The work "requiring as it does a certainty of 0·1 milligram in the weighings".
+RR95 p. 237: "We have to record our thanks to Messrs. GORDON, KELLAS, and MATTHEWS, and especially to Mr. PERCY WILLIAMS, for their assistance in the prosecution of this research."
+
+## Additions: who is named for the ammonia method; image checks
+
+### First printing of the Royal Institution lecture (opened; it replaces the "not opened" note of parts 10 and 70)
+Rayleigh, "Argon", weekly evening meeting of Friday, April 5, 1895, printed from p. 524 of the Royal Institution's proceedings volume 14 (1893-95). Scan https://archive.org/details/noticesofproceed1418roya , leaf 576 = p. 524, leaf 577 = p. 525 (both IMG). The end page 538 is taken from the head of the reprint (not seen on the first printing). Only pp. 524-525 were read on the image.
+- p. 524: "in the first instance I employed a method of preparing the gas which originated with Mr. Vernon Harcourt, of Oxford." Then: "and that the method that I had used—Mr. Vernon Harcourt's method—was not that which had been used by any of those who had preceded me in weighing nitrogen." The copper gas "proved to be one-thousandth part heavier"; "This was about three years ago."
+- p. 525: "Several persons who wrote to me privately were inclined to think that the explanation was to be sought in a partial dissociation of the nitrogen derived from ammonia." With pure oxygen: "The discrepancy was at once magnified some five times." Table (grams): atmospheric 2·3103, 2·3100, 2·3102, mean 2·3102; chemical 2·3001, 2·2990, 2·2987, 2·2985, 2·2987, mean 2·2990. No name of a correspondent.
+
+### Who is named, in which print
+| Print | Words | What the words state | Access |
+|---|---|---|---|
+| Nature 46, p. 512 (29 Sept. 1892) | "suggested to me by Prof. Ramsay" | Ramsay told Rayleigh of the method | IMG |
+| Proc. R. Soc. 55, p. 340 (read April 19, 1894) | "Lupton's method" | a name for the method; no citation of any print of Lupton | IMG |
+| Roy. Inst. Proc. 14, p. 524 (April 5, 1895) | "originated with Mr. Vernon Harcourt, of Oxford" | Harcourt devised it | IMG |
+| Scientific Papers vol. 4, p. 104, art. 210 (reprint of the 1894 paper; footnote dated 1902; leaf 124) | footnote to "Lupton's": "[1902. The use of ammonia to burn atmospheric oxygen is due to Mr Vernon Harcourt.]"; later "Lupton's" replaced by "[Harcourt's]" | Rayleigh's own correction of 1902 | IMG |
+The three names do not conflict in their wording: Ramsay is the informant of 1892, Harcourt the originator by the statements of 1895 and 1902, Lupton a name of 1894 that Rayleigh corrected. Not found: any print of Lupton or of Harcourt on the method; the reason for "Lupton's". A94, D93 and the Nature letter give no citation.
+
+### Image checks made for this report (four claims)
+1. D93 p. 142, row Sept. 27: the print has full 0·53327, correction -0·00112, corrected 0·53219. 0·53327 - 0·00112 = 0·53215. One figure of the row is wrong. The correction agrees with 17·8 C (computed -0·00113), and the printed result 2·37686 agrees with 0·53219 (computed 2·37685; with 0·53215 it is 2·37689). Therefore the figure in "Globe full" is the probable misprint (about 0·53331) (agent's inference). p. 143 says that this result is "obviously affected by irregularity in the weights of the globe empty"; it stays in the mean 2·37661 (OCR for the sentence).
+2. A94 p. 343: ferrous hydrate runs 2·31024, 2·31010, 2·31028, printed mean 2·31020; exact mean 2·310207, which rounds to 2·31021. A difference of 0·01 mg; rounding.
+3. RR95 p. 191: "the chlorine from 0·001701 gram. of ammonium chloride". The printed percentages follow only if 0·001701 g is the chlorine per cc (computed 66·29, 66·34, 66·28; print 66·35, 66·35, 66·30). Error of wording in the print.
+4. Roy. Inst. p. 525: the means 2·3102 and 2·2990 (above).
+
+### D93 p. 144, oxygen, complete (IMG)
+Electrolysis (2), May 1892: 2·6272; Electrolysis (1): 2·6271; Chlorates (5), May 1892: 2·6269; Chlorates (5), June 1892: 2·6269; Permanganate (3), January 1893: 2·6271. Mean 2·62704; correction for contraction 0·00056; 2·62760. In the text of pp. 143-144 the set means are 2·62691 (May), 2·62693 (June-July, range 2·6267 to 2·6273), 2·62714 (permanganate, range 2·6270 to 2·6273). The table gives one value for each set, not each filling. The mean 2·62704 is the mean of the five rows; the mean weighted by the number of fillings is 2·62701.
+
+### Argon density used in the estimate (IMG)
+RR95 p. 238 (Addendum by Ramsay): six determinations, density (O = 16) 19·904, 19·823, 19·816, 19·959, 19·969, 19·932; "The general mean is 19·900"; molecular weight 39·9. The argon task owns this table.
+
+## 5. Chains of the result ids, with the modern steps
+
+### B:Rayleigh:R1 (the discrepancy of 1892)
+N92 p. 512: method 1 (copper) and method 2 (ammonia), difference about 1/1000. p. 513: oxygen (about 1 per cent needed, none found), hydrogen (added on purpose, no effect), dissociation asked. Gap: no weights.
+Modern step, share of nitrogen that comes from ammonia. Assume: the ammonia removes all O2 by 4 NH3 + 3 O2 -> 2 N2 + 6 H2O; dry air has O2 fraction x = 0.2095 (agent's value); all other gas is counted as nitrogen. For 1 mole of O2 in air there are (1-x)/x = 3.773 moles of other gas, and 2/3 mole of new N2. Share f = (2/3)/(2/3 + 3.773) = 0.150 = 1/6.7 (A94 and RI95: about 1/7).
+If the air-to-chemical deficiency of pure chemical gas is d = (2.3102 - 2.2990)/2.3102 = 0.485 per cent, the ammonia-method gas is light by f d = 1/1374. Rayleigh prints "about 1/1000" (agent's calculation; no interpretation).
+
+### B:Rayleigh:R2 (the discrepancy of 1894)
+D93 p. 146 -> A94 pp. 340-344 -> RR95 pp. 187-192. What changed between 1/1000 and 1/2 per cent: oxygen in place of air in the ammonia method, so that all of the nitrogen is from ammonia (D93 p. 146; A94 p. 340). Arithmetic: 0.485 per cent / 0.150 share gives a factor 6.7; RI95 p. 525 says "some five times" (1/1000 to 1/2 per cent).
+Modern step, oxygen excluded (A94 p. 341): the globe weights of O2 and N2 are 2.62760 and 2.31082 g, so a mole fraction y of O2 raises the weight by 0.1371 y. For 1/200, y = 1/27 (print 1/30) = 1/5.7 of the oxygen of air (print "one sixth").
+
+### Argon share that explains 2.3102 against 2.2990 (agent's estimate)
+Assume: ideal mixture at equal volume, temperature, pressure; chemical gas is pure N2; the atmospheric gas is N2 with mole fraction a of argon. Then W_atm = (1 - a) W_N + a W_Ar, so a = (W_atm - W_N)/(W_Ar - W_N). W_Ar = 2.62760 x 19.9/16 = 3.268 g. The weights must both carry, or both omit, the contraction correction. With 2.3108 and 2.2996: a = 1.156 per cent. In air: a x 0.7905 = 0.91 per cent (the factor is the agent's; RR95 p. 221 prints 0.79). With density 20.6 (first estimate): 1.03 and 0.82 per cent. Authors: "approximately 1 per cent. of the 'atmospheric' nitrogen" (p. 214); 0.0104 and 0.0103 (p. 221, "too high" densities note).
+
+### B:Rayleigh:R4 (densities, and what enters Avogadro)
+D93 pp. 146-148: weight w (corrected for contraction) x 0.99914 (pp. 146-147: reduction to 760 mm of mercury at 0 C under the gravity of Paris) / water content 1836.52 cc = density. Air 0.00129327, O2 0.00142952, N2 0.00125718 g/cc. H2 = O2/15.882 = 0.000090009 (computed). Ratio 15.882 is H92 p. 461: 2.51777/0.158531.
+Equality of molecules in equal volumes holds only in the limit of low pressure (C05 p. 352). So a molecular weight ratio is the ratio of densities times the ratio of the (1 + alpha p) factors (below).
+
+### B:Rayleigh:R9 (the limit of low pressure)
+C05 pp. 365-369: measure B; with pv = PV(1 + alpha p), B = (1 + alpha/2)/(1 + alpha), printed as B = 1 - alpha/2, alpha = 2(1 - B). Exact solution of the linear law: alpha = 2(1 - B)/(2B - 1) (agent; the difference changes M of N2O by 0.0019 and of CO2 by 0.0014).
+Modern derivation. Assume one pure gas, molar mass M, virial equation p V_m = R T (1 + B2/V_m + C/V_m^2). With density rho = M/V_m: p = (rho R T/M)(1 + B2 rho/M + C (rho/M)^2). Put rho = (M p/(R T))(1 + c1 p + c2 p^2) and compare the powers of p: c1 = -B2/(R T), c2 = (2 B2^2 - C)/(R T)^2 (checked with SymPy, compress.py). Therefore M = lim (rho R T/p) for p -> 0, and M = (rho R T/p)(1 + B2 p/(R T) + O(p^2)). To first order p V_m = R T (1 + B2 p/(R T)), so alpha = B2/(R T) at temperature T in units of 1/pressure. For two gases at the same T and p: M1/M2 = (rho1/rho2)(1 + alpha1 p)/(1 + alpha2 p). Conditions: T must be the temperature of the filling (0 C); C05 takes alpha at room temperature and moves it to 0 C by the Berthelot form (p. 367). That move is a model of the time.
+Result p. 369 (O2 = 32): N2 28.005 -> 28.016; H2 2.0149 -> 2.0173; CO 28.000 -> 28.003; CO2 44.268 -> 44.014; N2O 44.285 -> 43.996.
+
+### Measurement equation of one weighing (modern)
+Balance with a dummy globe of external volume V_e (D93 p. 135). Full: G + m - rho_a V_e + w_f = D. Empty: G - rho_a (V_e - dV) + w_e = D, with dV the shrinkage of the evacuated globe. Hence m = w_e - w_f + rho_a dV. rho_a dV = 0.00056 g (D93; 0.000533 g in H92 p. 461). Buoyancy of the weights is neglected (D93 pp. 138-140). Residual gas in the "empty" globe is neglected. The A94 tables omit rho_a dV (p. 342); RR95 p. 189 says to add 0.0006.
+
+## 6. Measured findings
+
+| Finding | Measurement equation | Data (first print) | Inference | Uncertainty |
+|---|---|---|---|---|
+| F1: two nitrogens differ by 1/1000 (1892) | ratio of globe weights | none printed (N92) | impurity or a different state | author: "lies entirely outside the errors of experiment"; no number |
+| F2: air, O2, N2 densities | above; x 0.99914 / 1836.52 | D93 tables pp. 142-145 (parts 30, 80) | densities and air=1 ratios | author: globe pair repeats to "about 0.3 milligramme" (p. 135); extreme difference of air results 0·4 mg (p. 143, OCR) |
+| F3: chemical lighter than atmospheric (1894) | difference of means | A94 pp. 342-343 (part 40) | not residual oxygen | author: agreement "less close in the case of chemical nitrogen" (p. 344); no formal figure |
+| F4: 2.3102 against 2.2990 (1895) | difference of means | RR95 pp. 187-189 (part 50) | second ingredient in air (p. 192) | none given |
+| F5: B values (1905) | p. 357 and p. 363 equations | C05 tables pp. 363-372 (part 60) | alpha and molecular weights | spread of runs in the tables; author gives no formal figure |
+
+**Who weighed, who averaged.** The papers N92, A94 and RR95 section 1 name no weigher. Gordon, Rayleigh's assistant, is named for the hydrogen-oxygen work (H92 p. 463), for building the manometer (D93 pp. 135-138) and for C05 ("took a large part in the observations", p. 356). RR95 p. 237 thanks Gordon, Kellas, Matthews and Percy Williams for the whole research. The averages are printed in the authors' papers. Do not write that Gordon did a given weighing of 1892-1895: not stated.
+
+**Spread from the single runs (agent, not Rayleigh's).** Atmospheric runs (12): mean 2.31017, standard deviation 0.14 mg, standard error 0.04 mg. Chemical runs (16, A94 and RR95, with magnesium): mean 2.29908, standard deviation 1.09 mg, standard error 0.27 mg. This chemical spread includes the difference between methods (NO mean 2.30008 against N2O 2.29904 and others). Difference 11.09 mg, standard error 0.28 mg, ratio 40. These figures omit systematic errors (globe volume, gauge, contraction), which are common to both gases to first order.
+
+## 7. Inputs from other persons
+
+| Datum | Citation as printed | Checked at the source |
+|---|---|---|
+| ammonia method | "suggested to me by Prof. Ramsay" (N92); "Lupton's" (A94); Harcourt (RI95) | no print of Lupton or Harcourt opened |
+| water density factor 0.99988 | Broch (D93 p. 141) | no |
+| comparison densities | Regnault, Crafts, von Jolly, Leduc (D93 pp. 147-148) | no |
+| atomic weights | Stas (RR95 p. 190) | no; arithmetic 14.049 recomputed |
+| urea | "Professor Thorpe" suggested it (RR95 p. 187) | no print |
+| volume ratio 2.0002 : 1 | Morley (H92 p. 461) | no |
+| low-pressure correction form | D. Berthelot, Trav. Mem. BIPM 13 (C05 p. 366) | no |
+| storage and discharge tests | the authors' own (A94 p. 344; RR95 p. 192) | read |
+
+## 8. Ledger entries
+
+### L32-N01
+- claim: In September 1892 Rayleigh asked chemical readers why two preparations gave nitrogen differing by about 1/1000.
+- class: act
+- source: Rayleigh, "Density of Nitrogen", Nature 46 (1892) 512; first printing.
+- type: D
+- quote: "I am much puzzled by some recent results as to the density of nitrogen"
+- translation: (English original)
+- edition opened: https://archive.org/details/paper-doi-10_1038_046512c0 , PDF page 0, IMG
+- limits: no table.
+
+### L32-N02
+- claim: Rayleigh wrote that Ramsay suggested the ammonia method to him.
+- class: tie
+- source: same letter, p. 512.
+- type: D
+- quote: "suggested to me by Prof. Ramsay"
+- translation: (English original)
+- edition opened: as N01, IMG
+- limits: states who told him, not who devised it (see N03).
+
+### L32-N03
+- claim: In April 1895 Rayleigh wrote that the ammonia method originated with Vernon Harcourt of Oxford.
+- class: content of a paper
+- source: Rayleigh, "Argon", Royal Institution proceedings 14, p. 524; first printing.
+- type: D
+- quote: "a method of preparing the gas which originated with Mr. Vernon Harcourt, of Oxford"
+- translation: (English original)
+- edition opened: https://archive.org/details/noticesofproceed1418roya , leaf 576, IMG
+- limits: no print of Harcourt opened; not a tie.
+
+### L32-N04
+- claim: In a footnote dated 1902 in the reprint Rayleigh corrected "Lupton's method" to Harcourt.
+- class: content of a paper
+- source: Rayleigh, Scientific Papers vol. 4, p. 104, footnote; reprint.
+- type: D
+- quote: "[1902. The use of ammonia to burn atmospheric oxygen is due to Mr Vernon Harcourt.]"
+- translation: (English original)
+- edition opened: https://archive.org/details/scientificpapers04rayliala , leaf 124, IMG
+- limits: the 1894 print says "Lupton's" (Proc. R. Soc. 55, p. 340) with no citation.
+
+### L32-N05
+- claim: Rayleigh received private suggestions, from several persons, of dissociation; he names none.
+- class: act
+- source: Royal Institution proceedings 14, p. 525.
+- type: R (statement of 1895 on 1892)
+- quote: "Several persons who wrote to me privately were inclined to think that the explanation was to be sought in a partial dissociation of the nitrogen derived from ammonia."
+- translation: (English original)
+- edition opened: leaf 577, IMG
+- limits: no printed reply found in Nature, 6 Oct. 1892 to 26 Jan. 1893 (OCR word search only).
+
+### L32-N06
+- claim: In March 1893 Rayleigh reported that nitrogen wholly from ammonia may be lighter by 1/2 per cent.
+- class: content of a paper
+- source: Rayleigh, Proc. R. Soc. 53 (1893) 146.
+- type: D
+- quote: "the deficiency of weight may amount to 1/2 per cent."
+- translation: (English original)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1893_0017 , PDF page 12, IMG
+- limits: no table of these weighings.
+
+### L32-N07
+- claim: In 1894 Rayleigh tabulated chemical nitrogen lighter than atmospheric by about 11 mg in the globe.
+- class: content of a paper
+- source: Proc. R. Soc. 55 (1894) 344.
+- type: D
+- quote: "materially lighter than the above, the difference amounting to about 11 mg., or about 1/200 part of the whole"
+- translation: (English original)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1894_0048 , PDF page 4, IMG
+- limits: "four ways" counts the ammonia method, for which no table is printed (agent's inference).
+
+### L32-N08
+- claim: In 1895 the two means were 2.2990 g (chemical) and 2.3102 g (atmospheric).
+- class: content of a paper
+- source: Rayleigh and Ramsay, Phil. Trans. A 186 (1895) 187-189; repeated in Royal Institution proceedings 14, p. 525.
+- type: D
+- quote: "The five results obtained in more or less distinct ways for chemical nitrogen"
+- translation: (English original)
+- edition opened: https://archive.org/details/philtrans03853788 , IMG
+- limits: without the contraction correction of 0.0006 g.
+
+### L32-N09
+- claim: The authors rejected dissociation by the silent discharge and by storage for eight months.
+- class: content of a paper
+- source: Phil. Trans. A 186, p. 192.
+- type: D
+- quote: "it seemed not improbable that the lightness of the gas extracted from chemical compounds was to be explained by partial dissociation of nitrogen molecules N2 into detached atoms."
+- translation: (English original)
+- edition opened: as N08, IMG
+- limits: none.
+
+### L32-N10
+- claim: The authors put the argon at about 1 per cent of atmospheric nitrogen.
+- class: content of a paper
+- source: Phil. Trans. A 186, p. 214.
+- type: D
+- quote: "the argon forms approximately 1 per cent. of the 'atmospheric' nitrogen"
+- translation: (English original)
+- edition opened: as N08, IMG
+- limits: not per cent of air.
+
+### L32-N11
+- claim: Rayleigh stated in 1892 that Gordon had assisted him throughout the hydrogen-oxygen weighings.
+- class: tie
+- source: Proc. R. Soc. 50 (1892) 463.
+- type: D
+- quote: "Mr. Gordon, who has assisted me throughout"
+- translation: (English original)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1891_0058 , IMG
+- limits: not the nitrogen weighings.
+
+### L32-N12
+- claim: In 1905 Rayleigh wrote that the late Gordon made the apparatus and took a large part in the observations.
+- class: tie
+- source: Phil. Trans. A 204, p. 356, footnote.
+- type: D
+- quote: "The whole of the apparatus was made under my instructions by the late Mr. GORDON, who also took a large part in the observations."
+- translation: (English original)
+- edition opened: https://archive.org/details/philtrans07401029 , IMG
+- limits: none.
+
+### L32-N13
+- claim: Rayleigh wrote in 1905 that with Avogadro's law strictly true the atomic weight of nitrogen cannot be 14.05.
+- class: quote
+- source: Phil. Trans. A 204, p. 369.
+- type: D
+- quote: "If AVAGADRO's law be strictly true, it seems impossible that the atomic weight of nitrogen can be 14·05."
+- translation: (English original; spelling as printed)
+- edition opened: as N12, IMG
+- limits: depends on the low-pressure correction.
+
+## 9. Episode proposals
+
+1. Situation: the letter to Nature of 29 September 1892. Work: two methods, difference 1/1000, oxygen and hydrogen tests (R1). Consequence: the report of March 1893 with 1/2 per cent (D93 p. 146).
+2. Situation: the paper read on April 19, 1894. Work: chemical against atmospheric nitrogen, 11 mg (R2), with the oxygen calculation and the balance equation. Consequence: the joint paper of January 31, 1895.
+3. Situation: the memoir on molecular weights, read February 2, 1905. Work: B values and the virial limit (R4, R9). Consequence: N = 14.008 against Stas 14.05 (p. 369).
+
+## Ties for the lives task (also in L32-N02, N11, N12)
+Ramsay told Rayleigh of the ammonia method (1892). Correspondents on dissociation are not named. Gordon: N11, N12. Thorpe suggested urea (RR95 p. 187).
+
+## 10. Not found, not legible, open; sites and tools
+- No printed table of weighings by the ammonia method in N92, D93, A94 (read whole), RR95 (pp. 187-192, 214, 221, 237, 238 on the image; OCR word search "ammonia" elsewhere) or RI95 pp. 524-525.
+- No percentage of argon in AIR was found in RR95 (OCR word search "per cent"); p. 214 gives per cent of "atmospheric" nitrogen only. The 0.91 per cent of air is the agent's.
+- C05 p. 367 (IMG) prints a critical temperature only for oxygen (273 - 118 = 155 K); none for nitrogen was found by OCR word search.
+- No printed reply to N92 (OCR word search only). The private letters were not found.
+- No print of Lupton or of Harcourt on the method; the identity of "Lupton" is not established.
+- The globe of H92 is not identified by number in the OCR text; whether 0.000533 g and 0.00056 g belong to the same globe is open.
+- C05 prints no critical temperature for nitrogen found by OCR word search; with 127 K (the agent's value, no source) the Berthelot factor is 1.88 against the printed ratio 1.87 (alpha -0.00030 to -0.00056). The critical value that Rayleigh used for N2 is not identified.
+- Not opened: philtrans03546941 (abstract of C05), philtrans05877836 (second copy of D93). Scientific Papers reprints of N92, D93 and C05 not compared. RI95 pp. 526-538 not read on the image; the argon task read pp. 163-164 of the reprint of this lecture in Nature 52, 159-164 (13 June 1895), on the image.
+- No site refused a request.
+- Scripts: code/ch32/step6-checks/nitrogen/tables.py and compress.py (PASS).
+
+## REPORT 36.2 Rayleigh and Ramsay, Argon, 1895 (file ch32-argon.md)
+
+STATUS: COMPLETE
+
+# Chapter 32, task argon: the separation, the density and the ratio of specific heats, 1895
+
+## 1. Summary for the main agent
+
+**Argument.** Atmospheric nitrogen is heavier than chemical nitrogen (pp. 187-193). Diffusion through pipe stems changes its density, so it is a mixture (pp. 206-208). Magnesium (pp. 200-206, 211-214) and sparking with oxygen (pp. 197-200, 214-220) each leave about 1 per cent of an unreactive gas with its own spectrum (pp. 223-225). Its density is about 20 (pp. 220-223, 238). Sound gives a ratio of specific heats near 5/3 (pp. 228-231, 239-240). So the gas is taken as one-atom, an element or a mixture of elements, atomic weight about 40 (pp. 235-237).
+
+**Flags.**
+1. **No run made by 31 January gave 1·66.** Measured: 1·644 (2 mm tube), 1·61 (8 mm tube) (pp. 230-231); later 1·641, 1·629, 1·659; mean 1·643, or 1·648 without one run (p. 239). "Practically 1·66" is the theoretical 5/3, taken as the conclusion (p. 231). Only the 19 March run reached 1·659. The Abstract prints 1·65 and 1·61; its 1·65 is the 1·644 run computed with air 1·41 (1·646). Rayleigh said 1·65 (April).
+2. **The chapter entry** ("the ratio of specific heats, 1.66, from the theory of gases, shows that the new gas has one atom") is too strong. 5/3 shows that heating goes into translation only. "One atom" also needs a premise about rotation, which the paper calls the improbable alternative (p. 235). Suggested: "a measured ratio of 1·61 to 1·66, close to 5/3, from which the authors concluded that the molecule has one atom". The atomic weight 40 needs the density too.
+3. The sound data alone allow 2 to 14 per cent two-atom molecules; 4·7 per cent would put the atomic weight at 38. Ramsay: the question "must ... remain open" (p. 240). The gas-thermometer test is the answer to it.
+4. **Ramsay determined the ratio**: confirmed in print (Nature 52, p. 163), no longer from a transcription only.
+5. Densities: 19·086 (first residue, impure), 20·0 (p. 206) or 20·01 (p. 221) corrected; 20·6 (first estimate, sparking, too high); 19·45 raw and **19·7** corrected (sparking); **19·9** (magnesium). Molecular weight printed 39·9 (Phil. Trans.) and **39·8** (Abstract).
+6. Faults in the print, by class. Misprint, decided by the page's own data: "70 : 96" for 79 : 96 (pp. 215-216); a lost prime on D (p. 220). Misprint, probable (inference): 1·399 for 1·39, since 1·376 x 1·01 = 1·390 and the Abstract prints 1·39 (p. 230); the weight 0·2818 for 0·2808 in row (4) (p. 238). Not decided: 19·88 against the mean 19·85 (p. 223); the 12·61° row (p. 239); the Dec. 6 inputs of p. 239 against p. 230. Not reproduced: 1·648 for 5 per cent A2 (p. 240; my model gives 1·645; Ramsay states no model).
+7. The density of pure argon rests on magnesium argon; the sparking value carries a nitrogen correction estimated by eye.
+8. The paper does not discuss N3 and does not say that argon outweighs potassium in so many words; it prints both weights (p. 236).
+9. FitzGerald's loophole, Armstrong, Rücker, Kelvin, Gladstone, Reynolds and Bevan give the chapter a documented dispute. **Dewar: no 1895 print against the paper found.**
+10. "Thomson" in the chapter entry: the argon paper names J. J. Thomson (lent the alternator, p. 215); Lord Kelvin (William Thomson) spoke on 31 January. ch32-lives.md takes Kelvin for the entry (inference); use that.
+
+Result ids: B:Rayleigh:R3 (sparking density), B:Ramsay:R2 (magnesium density), B:Ramsay:R1 (ratio and one atom).
+
+## 2. Head of each paper
+
+| paper | data |
+|---|---|
+| A | Lord Rayleigh and William Ramsay, "Argon, a New Constituent of the Atmosphere", Phil. Trans. R. Soc. A 186 (1895) 187-241 (first and last page seen). "Received and Read January 31, 1895" (p. 187). Sheet date "27.6.95" (foot of p. 187). Addenda dated March 20 (by Ramsay, p. 237) and April 9 (p. 240). https://archive.org/details/philtrans03853788 . PDF page n = printed page 186 + n (tested on p. 187 and p. 238). |
+| B | Abstract with the same title, Proc. R. Soc. 57 (1895) 265-287; read January 31; addendum by Ramsay dated March 20 (p. 286). https://archive.org/details/philtrans09895167 (PDF page index = printed page − 265; tested on p. 266 and p. 282). |
+| C | A. Kundt and E. Warburg, "Ueber die specifische Wärme des Quecksilbergases", Ann. Phys. Chem. 157 (1876) 353-369. https://archive.org/details/sim_annalen-der-physik_1876_157_3 ; leaf = page − 353 (tested on p. 368). |
+| D | H. Cavendish, "Experiments on Air", Phil. Trans. 75 (1785) 372-384, read June 2, 1785 (from `EVIDENCE.md` PART 11). |
+
+## 3. Symbol table (paper A)
+
+| symbol | meaning in the paper | unit | first use | book |
+|---|---|---|---|---|
+| n, λ, v | frequency, wave-length, velocity of sound | | p. 229 | |
+| e | "isothermal elasticity" | | p. 229 | p (for a perfect gas) |
+| d | density (§14); density of argon (§9) | O = 16 scale or globe grams | pp. 229, 220 | ρ; M |
+| α (in 1 + αt) | temperature coefficient | per degree | p. 229 | |
+| C_p, C_v | specific heats at constant pressure, volume | | p. 229 | ch28 writes k (1876) and γ for the ratio |
+| D, D′ | densities of chemical and atmospheric nitrogen | globe grams | p. 220 | |
+| α (§9) | proportion of argon by volume in atmospheric nitrogen | | p. 220 | mole fraction |
+| K, H | translational energy; whole kinetic energy | | p. 235 | ch28: the same letters |
+| R | pv/T of the thermometer | | p. 238 | not the molar gas constant |
+| A, A1, A2 | symbol of argon; molecules of one and two atoms | | pp. 237, 240 | Ar |
+
+**Density scales.** "Density (O = 16)" = half the molecular weight with O2 = 32; p. 235 calls it hydrogen = 1. With H = 1·008, 19·9 is 19·74 times hydrogen. 2·2990 and 2·3102 are grams of gas in one globe, not densities.
+
+## 4. Page map
+
+The maps of pp. 187-227 are by the first agent (its statement: all read on the image). The second agent checked on the image pp. 221, 223, 228-231, 234-240 and the table of p. 238.
+
+### Page map, pp. 187-206 (all pages read on the image; PDF page n = printed page 186 + n)
+
+- **p. 187.** Title "VI. Argon, a New Constituent of the Atmosphere." Authors as printed: "By Lord RAYLEIGH, Sec. R.S., and Professor WILLIAM RAMSAY, F.R.S." Dateline: "Received and Read January 31, 1895." Signature line at the foot: "MDCCCXCV.—A." and "27.6.95" (date of the printed sheet, 27 June 1895). Epigraph from De Morgan, "A Budget of Paradoxes," ed. 1872, p. 55. §1 starts: nitrogen from chemical compounds "is about one-half per cent. lighter than 'atmospheric nitrogen.'"
+- **pp. 187-191 (§1).** Nitrogen weights and tables. The nitrogen task owns them; not recomputed here. Three items that the argon task needs: (i) p. 189: the globe-shrinkage correction of ·0006 g is additive, and a bracketed note of April 1895 says that the Abstract (Proc. R. Soc. 57, p. 265) "erroneously treated" it "as a deduction"; litre weights 1·2511 (chemical) and 1·2572 (atmospheric). (ii) p. 190: N2 : O2 = 2·2996 : 2·6276 = 0·87517, so N2 = 14·003 for O2 = 16. (iii) pp. 190-191: nitrogen taken from air by magnesium and returned through ammonia has the chemical weight (2·29918 g; 1·2521 g/litre), and its ammonium chloride holds 66·35, 66·35, 66·30 per cent chlorine against 66·27 calculated. Conclusion p. 191: magnesium removes from atmospheric nitrogen "no substance other than nitrogen capable of forming a basic compound with hydrogen." Forward note "(See addendum p. 240.)".
+- **pp. 191-193 (§2), reasons for a new constituent.** Hydrogen impurity excluded (p. 191). Dissociation of N2 into atoms tried: silent discharge changed neither weight; chemical nitrogen stored eight months did not gain density (p. 192). Then p. 192: "Regarding it as established that one or other of the gases must be a mixture". The chemical gas is unlikely to be one (it would need two kinds of nitric acid, against Stas). Required amount (p. 192): "If the density of the supposed gas were double that of nitrogen, one-half per cent. only by volume would be needed; or, if the density were but half as much again as that of nitrogen, then one per cent. would still suffice." Atmolysis named as the general test (Graham); done later (§6) and "sufficient of themselves to prove that the atmosphere contains a previously unknown gas" (pp. 192-193).
+  - Check of the two percentages (mine): x = (1·2572/1·2511 - 1)/(D - 1), D = density in units of chemical nitrogen. D = 2: x = 0.49 per cent. D = 1.5: x = 0.98 per cent. Both agree with the print.
+- **pp. 193-195 (§2), Cavendish.** Quotes Phil. Trans. 75 (1785), p. 372 onward, at length, including the bubble "not more than 1/120 of the bulk of the phlogisticated air let up into the tube". The authors' inference (p. 194): "Although CAVENDISH was satisfied with his result, and does not decide whether the small residue was genuine, our experiments about to be related render it not improbable that his residue was really of a different kind from the main bulk of the 'phlogisticated air,' and contained the gas now called argon." Label: inference with the printed hedge "not improbable"; no measurement on Cavendish's gas. Rate data (pp. 194-195) from Phil. Trans. 78, p. 271, 1788: 40 to 120 measures per half hour, one measure = the volume of one grain of quicksilver, "·0048 cub. centim."; "an absorption of one cub. centim. of mixed gas per hour was about the most favourable rate." Check: 120 measures x 0.0048 x 2 = 1.15 cm3 per hour.
+- **pp. 195-197 (§3), ways to combine nitrogen.** (a) boron, (b) silicon, (c) titanium, (d)(e) lithium, strontium, barium, (f) magnesium, (g) aluminium, (h) mercury, (i) manganese, (j) hydrogen, (k) oxygen. Magnesium (p. 197): a full combustion tube with about 30 g of turnings "absorbs between seven and eight litres of nitrogen." Note of April 1895 (p. 196): titanium "does not combine with argon".
+  - Check (mine): 3 Mg + N2 gives Mg3N2; 30 g Mg = 1.234 mol Mg, 0.411 mol N2, 9.2 litres at 0 C and 760 mm. The printed 7 to 8 litres is 76 to 87 per cent of this.
+- **pp. 197-200 (§4), sparking, first trials (Cavendish's method).** Ruhmkorff coil, five Grove cells; spark about 5 mm; absorption of mixed gases "about 30 cub. centims. per hour, or 30 times as fast as CAVENDISH" (pp. 197-198). Fig. 1 (p. 198). Run 1: 50 cm3 air; residue 1·0 cm3, after alkaline pyrogallate ·32. Run 2: residue plus 50 cm3 more air; 2·2, then ·76. Small-scale control (p. 199): 5 cm3 air + 7 cm3 oxygen, 1.25 h: ·47, then ·06. Conclusion in italics (p. 199): the final residue "was in proportion to the amount of air operated upon." The gas would not accumulate ("seemed to rebel against the law of addition"), put down to solubility in water. Spectrum: at first scarcely a trace of the nitrogen lines. Bracketed addition of April 1895 (pp. 199-200): alternating current at the Royal Institution, 80 cm3 of mixed gas per hour, power W = A(V - V2) = 2·4 x 2·5 = 6·0 watts.
+  - Recomputation (mine): residue per air: 0.32/50 = 0.64 per cent; 0.76/100 = 0.76 per cent; 0.06/5 = 1.2 per cent. The first two agree with about 1 per cent argon only roughly; the third is larger. The paper states no percentage here.
+  - W formula check: 2.4/(2 x 88) x (90.5^2 - 88^2) = 6.08 W.
+- **pp. 200-202 (§5), first magnesium experiment.** Fig. 2 (p. 200). 1094 cm3 of atmospheric nitrogen left "about 50 cub. centims." that resisted rapid absorption and still held nitrogen. Density by a 40 cm3 bulb: air 0·8094 - 0·7588 = 0·0506 g; gas 0·8108 - 0·7588 = 0·0520 g. With air 1·29347 g/litre and oxygen (= 16) 1·42961 g/litre: "the density of the residual gas is 14·88." Check: (0.0520/0.0506) x 1.29347 x 16/1.42961 = 14.875. The authors: the supposed nitrogen was heavier than air; "It would hardly have been possible to make a mistake of 2·7 milligrams" (p. 202). Check: the gas minus air is 1.4 mg; the gas minus the same volume of pure nitrogen (0.0506 x 14.003/14.476 = 0.04895 g) is 3.05 mg; with atmospheric nitrogen (0.0506 x 1.2572/1.2932 = 0.04919) 2.81 mg. **The base of "2·7 milligrams" is not stated.**
+  - Table on pp. 201-202 (weights of 1 litre, g): Regnault (with Crafts's correction) air 1·29349, O 1·43011, N 1·25647, H 0·08988; von Jolly 1·29383, 1·42971, 1·25819, H none; Leduc 1·29330, 1·42910, 1·25709, 0·08985; Rayleigh 1·29327, 1·42952, 1·25718, 0·09001. Means printed: 1·29347, 1·42961, 1·25749, 0·08991 (Regnault's nitrogen omitted, hydrogen suspected in it). Air composition from the ratio: O 20·91, N 79·09 per cent by volume.
+  - p. 202: "this first experiment was to a great extent carried out by Mr. PERCY WILLIAMS". **The person who did the first magnesium separation is named: Percy Williams.**
+- **pp. 202-204 (§5), larger scale.** Figs. 3 and 4. About ten days absorbed most of the nitrogen; residue 1500 cm3, then about 200 cm3. No exact volumes: some nitrogen was lost by leakage (p. 204).
+- **pp. 204-206 (§5), densities.** Bulb 162·843 cm3 (water 162·654 g at 17·15); shrinkage 0·0212 cm3 = 0·000026 g, not applied. Balance by Oertling. Three test weighings of dry air gave 1·2935 g/litre; "Regnault found 1·29340"; "one of us found 1·29327".
+
+| Sample | T, C | p, mm | weight in 162·843 cm3, g | g/litre at 0, 760 | density (O = 16) |
+|---|---:|---:|---:|---:|---:|
+| Mg residue, stage 1 (p. 205) | 18·80 | 759·3 | 0·21897 | 1·4386 | 16·100 |
+| check after pumping out (p. 205) | | | 0·21903 | | 16·105 |
+| Mg residue, stage 2 (pp. 205-206) | 19·12 | 524·55 (= 749·8 - 225·25) | 0·17913 | 1·7054 | 19·086 |
+
+  - p. 206: "This gas is accordingly at least 19 times as heavy as hydrogen." Sparked with oxygen and potash for four hours, it lost 15·4 per cent of its volume. "if the gas contain 15·4 per cent. of nitrogen, of density 14·014, and 84·6 per cent. of other gas, and if the density of the mixture were 19·086, what would be the density of the other gas? Calculation leads to the number 20·0." Its spectrum showed nitrogen bands and many unknown lines.
+  - Check (mine): (19.086 - 0.154 x 14.014)/0.846 = 20.009. **The page prints 20·0, not 20·01.**
+
+- **pp. 206-208 (§6), atmolysis.** "Churchwarden" tobacco pipes after Graham. Twelve pipes (three groups of four in series, the groups in parallel) in a tube exhausted by a water pump; about 2 per cent of the air entering was drawn off at the far end; four litres took about sixteen hours (p. 206). The collected air was then treated as for atmospheric nitrogen, and the gas weighed in the globe (pp. 207-208). Grams of gas in the globe, against ordinary atmospheric nitrogen 2·31016:
+
+| Globe empty (dates) / full (date, pipes) | empty − counterpoise | full − counterpoise | weight of gas | excess over 2·31016 |
+|---|---:|---:|---:|---:|
+| July 10, 14 / Sept. 15, twelve | 2·81789 | ·50286 | 2·31503 | +·00487 |
+| Sept. 17 / Sept. 18, twelve | 2·81345 | ·50191 | 2·31154 | +·00138 |
+| Sept. 21 / Sept. 20, twelve | 2·82320 | ·51031 | 2·31289 | +·00273 |
+| Sept. 21, Oct. 30 / Sept. 22, twelve | 2·82306 | ·51140 | 2·31166 | +·00150 |
+| Oct. 30, Nov. 5 / Nov. 3, eight in series | 2·82313 | ·50930 | 2·31383 | +·00367 |
+| Nov. 5, 8 / Nov. 6, eight in series | 2·82355 | ·51011 | 2·31344 | +·00328 |
+
+  (The column heads "empty − counterpoise" and "full − counterpoise" are mine; the page writes "Globe empty" and "Globe full". The year is not printed in the table.)
+  - Recomputed (mine): all six rows agree. Mean excess of the four twelve-pipe runs ·00262 g; without the first ·00187 g; both as printed. Mean of the two eight-pipe runs ·00348 g (the page: "3½ mg." against the "11 mg." by which atmospheric exceeds chemical nitrogen; 2·3102 − 2·2990 = ·0112).
+  - p. 207: "in every case denser than from unprepared air, and to an extent much beyond the possible errors of experiment." p. 208: "the above recorded experiments include all that have been tried, and the conclusion seems inevitable that 'atmospheric nitrogen' is a mixture and not a simple body." Label: measured finding (a mixture), independent of any chemical treatment. Uncertainty: none given.
+- **pp. 208-210 (§7), negative experiments.** (1) 3 litres of chemical nitrogen sparked with oxygen, finished 13 November: residue 3·3 cm3, "should have been about 30" from atmospheric nitrogen; an accident let in 100 to 200 cm3 of air. (2) 5660 cm3: residue 3·5 cm3, mainly argon. Source traced to water: 11 litres of CO2 collected over water left 110 cm3 unabsorbed; with partly de-aerated water 71 cm3 (26 oxygen); 18 litres passed directly left only 6½ cm3 ("corresponding to 4 cub. centims. from 11 litres"), an impurity of "1/3000th" (p. 209; 6.5/18000 = 1/2770, mine). (3) Magnesium, 3 litres: residue 3·0 cm3, mainly argon. (4) 15 litres of chemical nitrogen: residue 3·5 cm3, "undoubtedly consisted of pure argon", "one-fortieth of the quantity which would have been obtained from atmospheric nitrogen"; explained by gas-holder water and an air leak of perhaps 200 cm3 (p. 210). The authors: "Quantitative negative experiments of this nature are exceedingly difficult". Limit: the negative result is a small residue explained afterwards, not a zero.
+- **pp. 211-214 (§8), large scale, magnesium.** Water-injector circulation: about 120 litres absorbed, about 600 cm3 of argon; loss to water (p. 211). Iron gas-pipe tube: suspected permeable to argon at red heat (p. 211); porcelain cracks (p. 212). "157 litres of 'atmospheric nitrogen' were reduced in volume to about 2·5 litres" of nitrogen and argon (p. 212). Fig. 5 (p. 212), mercury circulator, "employed several years ago by Dr. COLLIE" (p. 213). Final absorption 4 or 5 cm3 per hour (p. 213). About 7 litres of nitrogen per hour; at most nearly 30 litres a day (p. 214).
+  - **Yield (p. 214).** 100 litres at 20°, less about 4 litres lost by a cracked tube, "93·4 litres" at 12°; magnesium used 409 g against 285 g "required by theory"; 3 litres of mixture; argon 921 cm3 = 0·986 per cent; adding 120 cm3 dissolved in 3 litres of water (solubility 4 per cent): 1040 cm3 = 1·11 per cent. "It may be concluded, with probability, that the argon forms approximately 1 per cent. of the 'atmospheric' nitrogen."
+  - Recomputed (mine): 96 x 285/293 = 93·38; 921/93400 = 0·986 per cent; 921 + 120 = 1041; 1040/93400 = 1·11 per cent. The page does not say how the nitrogen was brought to the volume at 12° beyond "assuming".
+- **pp. 214-218 (§8), large scale, oxygen.** Battery method: 30 cm3 of mixed gas per hour removes 12 cm3 of nitrogen, so "8 hours are required for the isolation of 1 cub. centim. of argon" (p. 214; 99/12 = 8·25, mine). Advice of Mr. Crookes (p. 214): demonstration "at his own house", 500 cm3 per hour with alternating current (p. 215). **The alternator: "a DE MERITENS alternator, kindly lent by Professor J. J. THOMSON", with a gas engine (p. 215).** Fig. 6 (p. 216): flask of about 1500 cm3 inverted over alkali; about 700 cm3 per hour.
+  - Run of p. 215-216: air 7925 cm3 and oxygen 9137 cm3 in seven days; about 500 cm3 more oxygen on days eight and nine; about 700 cm3 left. Printed: "the proportion in which the air and oxygen combined was as 70 : 96." **Misprint (image checked at 4x): 7925 : (9137 + 500) = 79·0 : 96, so read 79 : 96.** The ninth day was September 8.
+
+- **pp. 217-220 (§8), end of the oxygen method.** The 700 cm3 residue was sparked with oxygen and hydrogen in turn; the volume stopped at a minimum of **65 cm3**; no trace of the yellow nitrogen line (p. 217). On standing over water the line returned. Visibility test: about 1½ per cent nitrogen "clearly" visible, about 3 per cent "conspicuously". Fig. 7 (p. 218): 6-litre globe, 3 litres of mixed gas per hour, "about 3000 times the rate at which CAVENDISH could work". "In one successful experiment (January, 1895)" (p. 219): air 9250 cm3, oxygen consumed 10,820 cm3, oxygen in the air 1942, "atmospheric nitrogen" 7308, total oxygen 12,762; "N + 1·75O"; argon 75·0 cm3, "a little more than 1 per cent."
+  - Check (mine): 9250 - 1942 = 7308; 10820 + 1942 = 12762; 12762/7308 = 1·746; 75·0/7308 = 1·03 per cent.
+  - Bracketed addition of April 1895 (pp. 219-220), Royal Institution: 20-litre vessel, two Swinburne "hedgehog" transformers, about 22 amperes from the mains ("some 2½ h.p."), 1500 volts at the terminals, 3000 open; about 7 litres of mixed gas per hour; feed 11 parts oxygen to 9 of air; run 14 hours without stop.
+- **pp. 220-221 (§9), density of the oxygen-method argon.**
+  - Symbols: D chemical nitrogen, D' atmospheric nitrogen, d argon, α proportion of argon by volume in atmospheric nitrogen. Assumptions stated: the two nitrogen densities differ because of argon; only nitrogen is oxidised.
+  - Printed [p220-a] "αd + (1 - α)D = D", then [p220-b] "d = D + (D' - D)/α". The right side of [p220-a] must be D' (the scan shows no prime at 5x; misprint or a lost mark). [p220-b] follows from the corrected form.
+  - September 8 run: α = 65/(0·79 x 7925) = 0·0104; with D = 2·2990, D' = 2·3102 (globe grams used as "an arbitrary scale"), d = 3·378, "if N2 be 14, or O2 be 16, the density of argon is 20·6." January run: α = 75·0/7308 = 0·0103, again 20·6. The authors: "these numbers are too high, the true value of α being greater than is supposed".
+  - Direct weighing of a mixture (about 400 cm3 of argon with oxygen) in the large globe: 2·7315 g against oxygen 2·6270; number for argon = 2·6270 + 0·1045/α, α = 0·1845 (two methods of analysis), giving 3·193; density **19·45** (O = 16); with an allowance for residual nitrogen **19·7**. Footnote of April 1895: nitrogen "4 or 5 per cent. of the volume", estimated by eye from the spectrum.
+  - Recomputed (mine): 3·3778; 20·57; 20·65 (January, unrounded α); 3·1934; 19·449; (19·449 - 0·04 x 14)/0·96 = 19·68 and with 0·05: 19·74. All agree with the print. The oxygen weight here is 2·6270; §1 (p. 190) uses 2·6276 for N2 : O2.
+  - **Label: 19·7 is corrected for nitrogen by an eye estimate of the spectrum; who computed: the authors (which one is not said).**
+- **pp. 221-223 (§10), density of magnesium argon.** p. 221: first residue 19·086, "allowing for contraction on sparking with oxygen the density is calculable as **20·01**." (p. 206 prints 20·0 for the same calculation.) Seven weighings, globe 162·843 cm3, pressures "corr.":
+
+| | p, mm | T, C | g | g/litre (printed) | density (printed, O = 16) | state of the gas |
+|---|---:|---:|---:|---:|---:|---|
+| a | 757·7 | 16·81 | 0·2683 | 1·7543 | 19·63 | circulated until contraction slow; nitrogen in spectrum |
+| b | 745·4 | 17·25 | 0·2735 | 1·8206 | 20·38 | two days more; nitrogen absent |
+| c | 758·1 | 17·09 | 0·27705 | 1·8124 | 20·28 | air-contaminated portions returned, 8 h more |
+| d | 767·6 | 16·31 | 0·2703 | 1·742 | 19·49 | more gas from 37 litres added; absorption not complete |
+| e | 767·7 | 15·00 | 0·2773 | 1·7784 | 19·90 | 6 h more, absorption ceased |
+| f | 769·0 | 16·00 | 0·2757 | 1·7713 | 19·82 | second weighing, no more circulation |
+| g | 750 | 15·62 | 0·26915 | 1·7707 | 19·82 | circulated until absorption ceased; no trace of nitrogen |
+
+  - p. 222 (b) prints "162,843" with a comma (misprint).
+  - p. 223: the weight of the empty globe in (b) and (c) was later found uncertain. "Rejecting these weighings, the mean of (e), (f), and (g) is 19·88. The density may be taken as 19·9, with approximate accuracy."
+  - **Error in the print (image checked at 4x): the mean of 19·90, 19·82, 19·82 is 19·85, not 19·88.** With the table values of p. 238 (19·904, 19·823, 19·816) it is 19·848. The adopted 19·9 holds as a rounding of 19·85.
+- **pp. 223-225 (§11), spectrum.** Crookes examined the tubes; red lines 696·56 and 705·64 x 10^-6 mm; yellow 603·84; green 561·00; blue-violet 470·2; violet 420·0. Schuster (jar discharge at atmospheric pressure): 487·91, (486·07 = F), 484·71, 480·52, 476·50, 473·53, 472·56. p. 224: **two spectra**; E. C. C. Baly attributes such an effect to two gases; "The conclusion would follow that what we have termed 'argon' is in reality a mixture of two gases which have as yet not been separated." Crookes and Schuster: the magnesium gas and the sparking gas show the same principal lines (p. 225).
+- **pp. 225-227 (§12), solubility.** 3·94 volumes per 100 of water at 12° (sparking argon, 28 September, about 2 per cent nitrogen), "about 2½ times that of nitrogen"; 4·05 per 100 at 13·9° (magnesium argon). Gas boiled out of rain water (Fig. 8): globe weights 2·3221 and 2·3227, excess 24 mg over chemical nitrogen against 11 mg for atmospheric: "relatively twice as rich in argon" (p. 227). Bath King's Spring gas (collected by Dr. Arthur Richardson): 2·30513 (29 Oct.), 2·30532 (7 Nov.), mean 2·30522: **less** argon than air, "instead of greater as had been expected."
+  - Check (mine): mean 2·305225 (printed 2·30522); 2·3224 - 2·2990 = 0·0234 g with the chemical mean 2·2990, 0·0237 with 2·2987 (printed "24 milligrms").
+- **p. 228 (§13).** A sample of density 19·1 did not liquefy at 80 to 100 atm and -90°. Olszewski's tables: vapour pressures -186·9° 740·5 mm; -139·1° 23·7 atm; -138·3° 25·3; -136·2° 27·3; -135·1° 29·0; -134·4° 29·8; -129·4° 35·8; -128·6° 38·0; -121·0° 50·6. Argon: critical -121·0°, 50·6 atm; boiling -186·9°; freezing -189·6°; density of gas 19·9; liquid about 1·5.
+- **pp. 228-231 (§14), ratio of specific heats.** See the chain in section 5 and the measured findings in section 6. **The section names no person who made the sound measurements.** The wording is "we" ("We therefore repeated the experiments", p. 230).
+- **pp. 231-234 (§15), attempts to combine.** No action found with: oxygen with alkali; hydrogen (sparked, no change of volume); chlorine, dry and moist; phosphorus and sulphur at red heat; tellurium; sodium; fused and red-hot caustic soda; soda-lime; fused potassium nitrate; sodium peroxide; persulphides of sodium and calcium; aqua regia; bromine water; permanganate with hydrochloric acid; platinum black. Detection limit half a cubic centimetre (p. 234). "it is a most astonishingly indifferent body". Fluorine not tried. Limit (authors, p. 234): possible compounds might be unstable except when cold.
+- **pp. 234-237 (§16), general conclusions.** Seven arguments that argon is in the air and is not made by the process (pp. 234-235). Identity of the two argons: spectra, densities ("19·9" magnesium, "about 19·7" sparking), solubility. Element or mixture, the one-atom argument, the weight 40, the periodic table: see the map of pp. 234-237. Symbol proposed: **A**. Thanks: "Messrs. GORDON, KELLAS, and MATTHEWS, and especially to Mr. PERCY WILLIAMS" (p. 237).
+- **pp. 237-240, ADDENDUM "(by Professor W. RAMSAY)", March 20, 1895.** Six densities, argon-thermometer test of the gas law, further sound measurements, discussion of A2 molecules. Tables below.
+- **pp. 240-241, ADDENDUM, April 9** (unsigned). About 500 g of magnesium nitride treated with hydrochloric acid to see whether magnesium had taken up argon: about 200 cm3 of gas (nitrogen came over as ammonium chloride fumes), reduced by sparking to 3 cm3 "which appeared to be argon". The text ends without a full stop, as "argcn" (damaged type), p. 241. No conclusion is drawn.
+
+### Page map, p. 228-231 (section 14, "The ratio of the Specific Heats of Argon"), read on the image by the second agent (IMG)
+
+- **p. 228.** Purpose, word for word: "In order to decide regarding the elementary or compound nature of argon, experiments were made on the velocity of sound in it." Footnote: "See Addendum, p. 239."
+- **p. 229, equation [p229-a], as printed:** nλ = v = √{ (e/d) (1 + αt) C_p/C_v }, with n frequency, λ wave-length, v velocity, e "the isothermal elasticity", d density, (1 + αt) "the temperature-correction", C_p and C_v the specific heats at constant pressure and volume. **[p229-b]:** λ²d : λ′²d′ :: 1·408 : x. Premises stated: two gases at the same temperature, "each of which obeys BOYLE'S law with sufficient approximation", the same sound. The value 1·408 for air is assumed, "according to the mean of observations by RÖNTGEN (1·4053), WÜLLNER (1·4053), KAYSER (1·4106), and JAMIN and RICHARD (1·41)". Check (mine): (1·4053 + 1·4053 + 1·4106 + 1·41)/4 = 1·4078.
+- **p. 229, apparatus.** Narrow tube of 2 mm bore. The vibrator is a glass rod sealed into one end, about 15 cm outside and 15 cm inside the tube, rubbed lengthwise with a rag wet with alcohol. Lycopodium powder marks the nodes. Temperature that of the air of the room, "varied little from 17·5°"; pressure atmospheric, varied 1 mm. A thick rubber tube with a clip on the open end tunes the length.
+- **p. 229, control table** (column heads: Gas in tube; Number of observations I., II.; Half-wave-length I., II.; Ratio C_p/C_v):
+
+| gas | obs. I | obs. II | λ/2 I | λ/2 II | ratio |
+|---|---:|---:|---:|---:|---|
+| Air | 3 | 2 | 19·60 | 19·59 | 1·408 Assumed |
+| CO2 | 3 | .. | 15·11 | .. | 1·276 Found |
+| H2 | 3 | .. | 73·6 | .. | 1·376 Found |
+
+- **p. 230, comparison with other observers.** CO2: Cazin 1·291, Röntgen 1·305, De Lucchi 1·292, Müller 1·265, Wüllner 1·311, Dulong 1·339, Masson 1·274, Regnault 1·268, Amagat 1·299, Jamin and Richard 1·29; mean without Dulong printed 1·288 (check: 1·2883). H2: Cazin 1·410, Röntgen 1·385, Dulong 1·407, Masson 1·401, Regnault 1·400, Jamin and Richard 1·410; mean printed 1·402 (check: 1·4022). "the wave-length which should have been found is 74·5" (check: 74·4). "The atomic weight 1·01 raises the found value of the ratio to 1·399".
+- **Recomputation of the controls (mine).** With the air density 14·476 (O = 16) the table gives CO2 1·2717 and H2 1·3715, not 1·276 and 1·376. With an air density of 14·43 it gives 1·2758 and 1·3759, which are the printed values. **The page does not print the air density used.** Cause stated as an inference: the controls were computed with about 14·43. Further: 1·376 x 1·01 = 1·390, **not the printed 1·399** (error in the print).
+- **p. 230, argon, narrow tube.** "Five series of measurements were made with the sample of gas of density 19·82. It will be remembered that a previous determination with the same gas gave as its density 19·90. The mean of these two numbers was therefore taken as correct, viz., 19·86." Table: I 18·16, II 18·14, III 18·02, IV 18·04, V 18·03, mean 18·08 mm (check: 18·078). "Calculating the ratio of the specific heats, the number 1·644 is obtained." Check (mine): 1·408 x (18·08/19·60)² x (19·86/14·476) = 1·6437. Agrees.
+- **p. 230, argon, wide tube** (8 mm), made because viscosity in the narrow tube "might affect the results": air, mean of eleven readings at 18°, 34·62 mm; argon, six readings, 31·64 mm; density 19·82, "some reason to suspect the presence of a trace of air". The result "substantially proves that the ratio previously found was correct."
+- **p. 231 (IMG, compared word for word).** "In the wide tube, C_p : C_v :: 1·61 : 1. Hence the conclusion must be accepted that the ratio of specific heats is practically 1·66 : 1." Check (mine): 1·6102. Then: "It will be noticed that this is the theoretical ratio for a monatomic gas, that is, a gas in which all energy imparted to it at constant volume is expended in effecting translational motion. The only other gas of which the ratio of specific heats has been found to fulfil this condition is mercury at a high temperature." Footnote: "KUNDT and WARBURG, 'Pogg. Ann.,' 157, p. 353, 1876."
+- **Who measured.** Section 14 and the addendum name no observer. Section 14 writes "we"; the March 20 addendum is signed by Ramsay alone and writes "appears to me doubtful".
+- **FLAG (largest consequence for the chapter).** The measured values in the body of the paper are **1·644 (2 mm tube) and 1·61 (8 mm tube)**. **1·66 is not a measured value of this paper**; it is the theoretical 5/3 = 1·667 (printed as "1·66"), which the authors take as the conclusion. The later values are 1·641, 1·629, 1·659 (addendum, p. 239).
+
+### Page map, pp. 234-237 (section 16, "General Conclusions"), read on the image by the second agent (IMG)
+
+- **pp. 234-235.** Seven arguments that argon is in the air and is not made by the separation: (1) atmospheric nitrogen is denser than chemical; "If that gas possesses the density of 20 compared with hydrogen as unity, atmospheric nitrogen should contain of it approximately 1 per cent.", and the oxygen and magnesium residues are about 1 per cent; (2) diffusion raises the density; (3) magnesium raises the density in proportion; (4) gas pumped out of water is denser; (5) two different processes give the same product; (6) without it the density gap stays unexplained; (7) chemical nitrogen leaves a negligible residue.
+  - Label: the seventh is a measured finding with a limit (section 7 residues are not zero). Argument (1) is partly circular for the percentage: the density 20 comes from the residue itself.
+- **p. 235, identity of the two argons:** spectra (Crookes, Schuster, the authors); densities 19·9 (magnesium) and "about 19·7" (sparking); solubility.
+- **p. 235, element or compound.** "That argon is an element, or a mixture of elements, may be inferred from the observations of § 14." **[p235-a], quoted from Clausius:** K/H = 3(C_p − C_v)/(2C_v), K "the energy of translatory motion of the molecules", H "their whole kinetic energy". For C_p : C_v = 1⅔, K = H. "In the case of mercury the absence of interatomic energy is regarded as proof of the monatomic character of the vapour, and the conclusion holds equally good for argon."
+- **p. 235, the gap the authors state:** "The only alternative is to suppose that if argon molecules are di- or polyatomic, the atoms acquire no relative motion, even of rotation, a conclusion improbable in itself and one postulating the sphericity of such complex groups of atoms."
+- **p. 235:** "Now a monatomic gas can be only an element, or a mixture of elements; and hence it follows that argon is not of a compound nature."
+- **pp. 235-236, weight 40.** Hydrogen density unity, molecule of two atoms, molecular weight 2. "Argon is approximately 20 times as heavy as hydrogen, that is, its molecular weight is 20 times as great as that of hydrogen, or 40. But its molecule is monatomic, hence its atomic weight, or, if it be a mixture, the mean of the atomic weights of the elements in that mixture, taken for the proportion in which they are present, must be 40."
+- **p. 236, limit stated:** "This conclusion rests on the assumption that all the molecules of argon are mon-atomic. The result of the first experiment is, however, so nearly that required by theory, that there is room for only a small number of molecules of a different character. A study of the expansion of argon by heat is proposed".
+- **p. 236, mixture:** for: Crookes's two spectra; against: Olszewski's definite melting point, boiling point, critical temperature and pressure, and constant pressure during condensation ("the former is not known with certainty to be characteristic of a mixture"). "For the present, however, the balance of evidence seems to point to simplicity."
+- **p. 236, periodic table.** The authors "inclined for long" to elements after fluorine (atomic weight between 19 and 23); "apparently put out of court by the discovery of the monatomic nature of its molecules." Table of weights near 40: Chlorine 35·5, **Potassium 39·1**, Calcium 40·0, Scandium 44·0. "If argon be a single element, then there is reason to doubt whether the periodic classification of the elements is complete; whether, in fact, elements may not exist which cannot be fitted among those of which it is composed." If a mixture of two elements: eighth group, one after chlorine and one after bromine.
+  - **Note:** the pages do not say in words that argon (40) is heavier than potassium (39·1) and so would have to stand before a lighter element. That reading is the book's, if it states it.
+- **pp. 236-237, two-element trial.** Lighter 37, heavier 82, mean 40: 93·3 and 6·7 per cent. Check (mine): (40 − 37)/(82 − 37) = 6·67 per cent. With 38: (40 − 38)/(82 − 38) = 4·5 per cent (the print says "considerably reduced", no number).
+- **p. 237.** If in the eighth group: the series Si_n(IV), P4(III and V), S8 to 2(II to VI), Cl2(I to VII) "might be expected to end with an element of monatomic molecules, of no valency, i.e., incapable of forming a compound, or if forming one, being an octad"; "Such conceptions are, however, of a speculative nature". Symbol proposed: "We would suggest for this element, assuming provisionally that it is not a mixture, the symbol A." Thanks to Gordon, Kellas, Matthews, "and especially to Mr. PERCY WILLIAMS".
+  - **N3:** section 16 does not discuss N3 by name. The one-atom argument excludes every molecule with internal motion, N3 included, on the premise above. The N3 proposal is in print outside the paper (see the objections).
+
+### Page map, pp. 237-241 (addenda), read on the image by the second agent (IMG for pp. 237-240)
+
+**Addendum "(by Professor W. RAMSAY)", March 20, 1895.**
+
+Density of argon (p. 238; column heads: Date; Volume (cub. centims.); Temperature; Pressure (millims.); Weight (grm.); Weight of 1 litre at 0° and 760 millims.; Density (O = 16)):
+
+| No. | date | vol. | T | p | weight | litre | density |
+|---|---|---:|---:|---:|---:|---:|---:|
+| 1 | Nov. 26 | 162·843 | 15·00 | 767·7 | 0·2773 | 1·7784 | 19·904 |
+| 2 | " 27 | 162·843 | 16·00 | 769·0 | 0·2757 | 1·7717 | 19·823 |
+| 3 | Dec. 22 | 162·843 | 15·62 | 750·1 | 0·26915 | 1·7704 | 19·816 |
+| 4 | Feb. 16 | 162·843 | 13·45 | 771·1 | 0·2818 | 1·7834 | 19·959 |
+| 5 | " 19 | 162·843 | 14·47 | 768·2 | 0·2789 | 1·7842 | 19·969 |
+| 6 | " 24 | 162·843 | 17·85 | 764·4 | 0·2738 | 1·7810 | 19·932 |
+
+"The general mean is 19·900; or if Nos. (2) and (3) be rejected as suspiciously low, the mean of the remaining four determinations is 19·941. The molecular weight may therefore be taken as 39·9 without appreciable error."
+
+- Recomputed (mine): means 19·9005 and 19·941. 2 x 19·941 = 39·88.
+- **Row 4 is inconsistent (image checked).** 0·2818 g at 771·1 mm and 13·45° gives 1·7896 g/litre and density 20·03, not 1·7834 and 19·959. A weight of 0·2808 g gives 1·7833. One printed number is wrong; a misprint of the weight is the likely case (inference), because the litre weight and the density agree with each other. With 20·03 the general mean would be 19·912.
+- Rows 1-3 repeat (e), (f), (g) of p. 223 with small differences: (f) 1·7713 there, 1·7717 here; (g) 750 mm and 1·7707 there, 750·1 and 1·7704 here.
+
+Gas law test (pp. 238-239). R = pv/T, "between −89° and +248°", argon thermometer against a hydrogen thermometer.
+
+| hydrogen thermometer: T (°C) | p (mm) | volume (corr.) | R |
+|---:|---:|---:|---:|
+| 13·04 | 763·6 | 1·00036 | 2·6705 |
+| 99·84 | 992·6 | 1·00280 | 2·6697 |
+| 130·62 | 1073·8 | 1·00364 | 2·6701 |
+| 185·46 | 1218·5 | 1·00518 | 2·6716 |
+| 248·66 | 1385·1 | 1·00703 | 2·6737 |
+| −87·92 | 497·3 | 0·99756 | 2·6804 |
+
+| argon series | T (°C) | p (mm) | volume | R |
+|---|---:|---:|---:|---:|
+| I | 14·15 | 701·7 | 1·000396 | 2·4446 |
+| I | 14·27 | 699·7 | 1·000401 | 2·4366 |
+| I | 14·40 | 702·6 | 1·000404 | 2·4462 |
+| I | 99·96 | 906·5 | 1·00280 | 2·4379 |
+| I | 100·06 | 904·8 | 1·00280 | 2·4322 |
+| I | −87·92 | 455·6 | 0·99756 | 2·4556 |
+| II | 130·58 | 1060·0 | 1·0037 | 2·6363 |
+| II | 185·46 | 1200·3 | 1·0052 | 2·6317 |
+| III | 12·05 | 760·9 | 1·00034 | 2·6698 |
+| III | 12·61 | 761·3 | 1·00034 | 2·6728 |
+| III | 248·66 | 1384·0 | 1·0070 | 2·6717 |
+| III | 248·66 | 1376·9 | 1·0070 | 2·6580 |
+| III | −87·92 | 495·7 | 0·99756 | 2·6718 |
+
+- Recomputed (mine), p v/(273 + T): all rows agree to 0·0006 except series III at 12·61°, which gives 2·6664 against the printed 2·6728 (one of T, p or R is wrong; not decided).
+
+Between series I and II: "By mischance, air leaked into the bulb; it was therefore refilled." Before III: "A bubble of argon leaked into the bulb, and the value of R increased." Series II and III are different fillings, so R is compared only inside one series. Conclusion (p. 239): "argon undergoes no molecular change between − 88° and + 250°." Label: measured finding; spread of the printed R 0·96 per cent in series I and 0·55 per cent in series III (computed in `tables.py`; the Abstract says 0·3 per cent); uncertainty: none given.
+
+Sound, further determinations (p. 239; wide tube, except the first row):
+
+| date | density | λ/2 air | λ/2 argon | T air | T argon | ratio |
+|---|---:|---:|---:|---:|---:|---:|
+| Dec. 6 | 19·92 | 19·59 | 18·08 | 17·5 | 17·5 | 1·644 |
+| Feb. 15 | 19·96 | 33·73 | 31·00 | 6·7 | 6·5 | 1·641 |
+| " 20 | 19·97 | 34·10 | 31·31 | 7·22 | 8·64 | 1·629 |
+| Mar. 19 | 19·94 | 34·23 | 31·68 | 11·20 | 11·49 | 1·659 |
+
+"The general mean of these numbers is 1·643; if (3) be rejected, it is 1·648." Cause given for (3): "too much lycopodium dust was present in the tube; that is perhaps the cause of the low result."
+
+- Recomputed (mine, air density 14·47 to 14·476): 1·641, 1·629 to 1·630, 1·660; means 1·6433 and 1·648. Agree.
+- **The Dec. 6 row differs from p. 230** (density 19·92 against 19·86; air 19·59 against 19·60). With 19·92 and 19·59 the ratio is 1·650, not 1·644. The p. 230 inputs give 1·644.
+- Dates: "Mar. 19" stands below "Feb. 20" as printed, so the table is in date order.
+
+Raw readings of March 19 (pp. 239-240). Air, 11 readings (mm): 34·67, 34·06, 34·27, 34·39, 34·00, 34·00, 34·13, 34·20, 34·20, 34·33, 34·33; temperatures 11·25, 11·00, 10·80, 10·8, 10·0, 11·0, 11·3, 11·4, 11·4, 11·6, 11·6. Argon, 11 readings: 31·5, 31·5, 31·66, 31·55, 31·83, 31·77, 31·81, 31·83, 31·83, 31·50, 31·66; temperatures 11·8, 11·8, 11·20, 11·40, 11·60, 11·40, 11·40, 11·4, 11·5, 11·5, 11·4. Recomputed means 34·235, 31·676, 11·105, 11·49: agree with the table (printed air temperature 11·20, computed 11·105).
+
+A2 molecules (p. 240).
+
+- "If the atomic weight of argon is identical with its molecular weight, it must closely approximate to 39·9. But if there were some molecules of A2 present ... then the atomic weight would be correspondingly reduced." To raise the density of A1 from 19·0 (atomic weight 38·0) to 19·9 needs 474 molecules of A2 in 10,000. Check: 19·0 x 1·0474 = 19·90.
+- "But it must be acknowledged that the constancy of the found value of R is not favourable to this supposition."
+- "Assuming the gas to contain 5 per cent. of molecules of A2, and 95 per cent. of molecules of A1 the value of γ, the ratio of specific heats, would be 1·648. All that can be said on this point is, that the found ratio approximates to this number; but whether the results are to be trusted to indicate a unit in the second decimal appears to me doubtful."
+- "The question must therefore for the present remain open."
+- Check (mine): with C_v = 3R/2 for A1 and 5R/2 for rigid A2, mole fractions 0·95 and 0·05 give γ = 2·55/1·55 = 1·645, not 1·648.
+
+**Addendum "April 9"** (pp. 240-241; unsigned): magnesium nitride and unused magnesium, about 500 g, decomposed with hydrochloric acid to see if magnesium had taken up argon (details in the map of pp. 217-241).
+
+### The Abstract, Proc. R. Soc. 57, pp. 265-287 (a distinct first-print witness)
+
+Both listed items hold the same Abstract: https://archive.org/details/philtrans09895167 (with a text layer) and https://archive.org/details/paper-doi-10_1098_rspl_1894_0149 (images only; its second leaf is p. 266, the same page). Pages 282, 286 and 287 read on the image (IMG); other pages OCR. Head: "Argon, a new Constituent of the Atmosphere.", read January 31, 1895; an "Addendum by Professor RAMSAY, March 20, 1895" on pp. 286-287.
+
+| point | Abstract (IMG) | Phil. Trans. A 186 |
+|---|---|---|
+| air ratio assumed | 1·41 (p. 282) | 1·408 (p. 229) |
+| argon, 2 mm tube | 1·65 (p. 282) | 1·644 (p. 230) |
+| argon, 8 mm tube | 1·61 | 1·61 (p. 231) |
+| conclusion | "argon gives practically the ratio of specific heats, viz., 1·66" | "practically 1·66 : 1" |
+| hydrogen control | 1·39 | 1·376, "raises ... to 1·399" (p. 230) |
+| later sound mean | "four very concordant determinations with distinct samples of argon is 1·645" (p. 286) | 1·643, or 1·648 without (3) (p. 239) |
+| later density | "six very concordant weighings of different samples" 19·90 (p. 286) | general mean 19·900 (p. 238) |
+| gas law | R extremes differ "only 0·3 per cent", −87° to +248° (p. 286) | table p. 239: about 1 per cent in series I, 0·55 per cent in series III (computed) |
+| molecular weight | **39·8** (p. 287) | **39·9** (p. 238) |
+| first residue after sparking | 20·0 (OCR, p. 279) | 20·0 (p. 206), 20·01 (p. 221) |
+| magnesium argon, best value | 19·90 (OCR, p. 279); 19·88 does not occur there | 19·88, then 19·9 (p. 223) |
+
+p. 286-287, word for word (IMG): "The molecular weight of argon is therefore 39·8, and the same number expresses its atomic weight, unless it be a mixture of two elements, or of mono- and diatomic molecules of the same element. The ratio of specific heats might support the last supposition; but the thermal behaviour of the gas lends no support to this view."
+
+The Abstract's 1·65 is the p. 230 narrow-tube run with its air value: 1·41 x (18·08/19·60)² x (19·86/14·476) = 1·646 (computed).
+
+Note: 2 x 19·90 = 39·8 (Abstract); 2 x 19·941 = 39·88 (Phil. Trans., the four-value mean).
+
+### Objections and answers in print, 1895 (Nature vols. 51 and 52)
+
+Item pattern: https://archive.org/details/sim_nature-uk_1895-MM-DD_VOL_NUMBER. Quotes marked IMG were compared with the page image by the second agent.
+
+| date, place | who | claim | answer |
+|---|---|---|---|
+| Jan 31 meeting; Nature 51, 7 Feb, p. 356 (IMG) | H. E. Armstrong | the part on the nature of the element is "of a wildly speculative character"; "It was quite likely that the two atoms existed so firmly locked in each other's embrace ... that they were perfectly content to roll on together without taking up any of the energy"; the difficulty of placing an element of weight 40; the spectrum does not justify a mixture | Rayleigh at the same meeting (below) |
+| same | A. W. Rücker | new constituent certain; the ratio requires the atom to be "regarded as spherical"; Mendeléeff's law is "an empirical law based at present upon no dynamical foundation" | none needed |
+| same | Lord Rayleigh | see quotes below | |
+| same | Lord Kelvin | a spherical atom could not give the ratio exactly; "the only kind of atom that could be conceived as giving ... rigorously the ratio 1·66" is "the ideal Boscovitch mathematical point endowed with the property of inertia" | no answer found |
+| Nature 51, 21 Feb, pp. 389-390 (first page IMG) | J. H. Gladstone (signed p. 390, dated London, February 8; IMG) | accepts the new gas; "if 20 be the atomic weight, it will fall in admirably with the periodic law; if 40, it will be perfectly inconsistent with it"; five arguments for 20 | no printed reply found |
+| Nature 51, 21 March, pp. 486-487 (IMG, p. 487) | J. Emerson Reynolds, "Argon and the Periodic System" (dated Trinity College, Dublin, 19 March) | prefers a weight near 20 (three elements between F and Na); "it seems possible to attach undue weight to the very slender evidence afforded by the specific heats", mercury being the only other case; two "atomic vortices so closely interlinked as to have a common centre" could "simulate a monatomic character" | no printed reply found |
+| Nature 51, 4 April, p. 543 (ch32-lives, L32-V) | Mendeleev (report of the Russian meeting) and *Principles*, note | N3 is "simpler"; see ch32-lives.md, section 2.3. Not repeated here. | Rayleigh, discourse of 5 April |
+| Nature 52, 6 June, p. 127 (IMG) | Penry Vaughan Bevan, "Argon and Dissociation" (Melbourne, 18 April) | 5 per cent diatomic molecules would give atomic weight 37·9 and ratio 1·65, and argon would fit before potassium | Rayleigh, same page and p. 128 (IMG) |
+| Nature 52, 13 June, p. 164 (IMG) | Lord Rayleigh, Royal Institution discourse of Friday 5 April (head, p. 159, OCR) | weighs N3 | |
+
+Quotes (IMG):
+
+- **Rayleigh, 31 January (p. 356):** "what was directly proved by the experiment was that the whole, or nearly the whole, of the energy put into the gas, when it was heated, was devoted to increasing the energy of its translatory motion, and that no margin remained over to be attributed to intermolecular or interatomic motion." He read a suggestion "communicated by Prof. Fitzgerald": "The reason why the ratio of specific heats of 1·66 is supposed to prove monatomicity in a gas is because in a monatomic gas there are no internal motions of any consequence. Now, if the atoms in a molecule are so bound together that hardly any internal motions exist, it would, so far as specific heat is concerned, behave like a monatomic element. That the atoms in argon may be very closely connected seems likely from its very great chemical inertness. Hence the conclusion from the ratio of its specific heats may be, not that it is monatomic, but that its atoms are so bound together in its molecule that the molecule behaves as a whole as if it was monatomic." Rayleigh found it difficult to conceive such a shape moving without energy of rotation and "thought that the only interpretation was that the gas was monatomic." (The scan drops letters; the words above are restored from context only where a letter is missing.)
+- **Rayleigh, 5 April (p. 164):** on N3: "Would such a constitution be [con]sistent with the ratio of specific heats (1·65)? That seems extremely doubtful." (the column edge of the crop cuts "consistent"). Density: N3 needs 21, and Ramsay "cannot get even so high as 20"; 21 seen as 20 would need "some 14 per cent. of nitrogen", while 1½ to 2 per cent is easily detected. "The balance of evidence still seems to be against the supposition that argon is N3, but for my part I do not wish to dogmatise."
+- **Bevan (p. 127):** atomic weight 39·8 x 100/105 = 37·9; ratio (95 x 5/3 + 5 x 1·4)/100 = 1·65. Check (mine): 39·8 x 100/105 = 37·90; the weighted mean of the two ratios is 1·653. That mean is not the ratio of a mixture: the heat capacities add, not the ratios; the correct value is 1·645.
+- **Rayleigh to Bevan:** "PROF. BEVAN ascribes to me work done conjointly with Prof. Ramsay." The gas has the same pv/T behaviour as hydrogen from −90° to +250°; "The most trustworthy determination of the ratio of specific heats gives the number 1·65; but much dependence is not to be placed on the accurate value of the second decimal." "Argon, therefore, shows no sign of association on cooling, nor of dissociation on heating, as Prof. Bevan thinks it might." Class: **tie** (Bevan writes by name, Rayleigh answers).
+
+Dewar: the quarrel of December 1894 is in ch32-lives.md (priority). **No print of 1895 by Dewar that answers the argon paper was found** (Nature vols. 51 and 52, January to October 1895, OCR searched for "argon"). Proc. Chem. Soc., Chemical News and The Times of 1895 were not searched. The statement that Dewar proposed N3 in 1895 is therefore not confirmed here.
+
+### Who measured the velocity of sound (closed from the first print)
+
+- **The argon paper names no observer** (section 14 writes "we"; Ramsay's signed addendum of 20 March adds further determinations).
+- **Nature 52, 13 June 1895, p. 163 (IMG), Rayleigh's Royal Institution discourse of Friday 5 April:** "and by means of this method, Prof. Ramsay has determined the ratio in the case of argon, arriving at the very remarkable result that the ratio of specific heats is represented by the number 1·65, approaching very closely to the theoretical limit, 1·67." The step 5 row (B:Ramsay:R1, "according to a transcription of a lecture") is now confirmed from the print of 1895. Type D (co-author, within ten weeks). No assistant is named for the sound work. The paper thanks Gordon, Kellas, Matthews and "especially" Percy Williams for assistance "in the prosecution of this research" (p. 237) without a division of the work.
+- Same page: "Neither in our original announcement at Oxford, nor at any time since, until January 31, did we utter a word suggesting that argon was an element; and it was only after the experiments upon the specific heats that we thought that we had sufficient to go upon in order to make any such suggestion in public." (IMG)
+- Same page: "The result is, no doubt, very awkward. Indeed I have seen some indications that the anomalous properties of argon are brought as a kind of accusation against us. But we had the very best intentions in the matter." (IMG)
+- Same page, density: Ramsay "finds a density of about 19·9 as compared with hydrogen"; for the oxygen method "such numbers as 19·7 having been obtained". (IMG)
+- ch32-lives.md records, from Strutt 1924, pp. 216-218 (type R), that Rayleigh toned down what Ramsay had written about the inference from the specific heats. Not re-read here.
+
+## 5. Chain of each result id
+
+### B:Rayleigh:R3. Density of argon from the oxygen (sparking) method
+
+Steps of the paper: (1) sparking air with oxygen over alkali leaves a residue (pp. 197-200, 214-220); (2) residue volume gives the fraction α in atmospheric nitrogen: 65 cm3 from 7925 cm3 of air (September 8), 75·0 cm3 from 7308 cm3 of atmospheric nitrogen (January 1895); (3) the mixture law gives d = D + (D′ − D)/α = **20·6** (p. 221), which the authors call too high because α is too small (argon dissolves and is lost); (4) direct weighing of an argon and oxygen mixture gives **19·45**; (5) an allowance for 4 or 5 per cent nitrogen, estimated by eye from the spectrum, gives **19·7** (p. 221 and footnote).
+
+Modern derivation of (3). Assume ideal gases at one T and p, the same globe, and that atmospheric nitrogen is the chemical nitrogen plus one gas at volume fraction α. Equal volumes hold equal numbers of molecules, so the weight in the globe is linear in the fractions: D′ = αd + (1 − α)D. Solve: d = D + (D′ − D)/α. Then density on the O = 16 scale = 14 d/D if D is pure N2 = 28. Sensitivity: d − D = (D′ − D)/α, so a relative error in α gives the same relative error in (d − D). With the paper's numbers, α = 0·0104 gives d = 3·378 (20·6); the value 19·9 needs d = 19·9 D/14 = 3·268, so α = 0·0112/0·969 = 0·0116, 1·16 per cent (mine). Gaps in the paper: [p220-a] is printed without the prime on D; α is not corrected for dissolved argon.
+
+The step 5 row "20.6 if O2 = 16 (first estimate)" is correct as a first estimate; the paper's own value for this method is **19·7**.
+
+### B:Ramsay:R2. Density of argon from the magnesium method
+
+Steps: (1) hot magnesium takes nitrogen (3 Mg + N2 → Mg3N2); (2) first residue, weighed in the 162·843 cm3 globe: 19·086, or 20·0 after allowing for 15·4 per cent nitrogen found by sparking (p. 206; 20·01 on p. 221); (3) seven weighings (a) to (g), pp. 221-223: 19·63, 20·38, 20·28, 19·49, 19·90, 19·82, 19·82; (b) and (c) rejected for an uncertain empty-globe weight, (a) and (d) held nitrogen; mean of (e), (f), (g) printed 19·88 (correct mean 19·85), adopted 19·9; (4) addendum, six weighings: 19·900, or 19·941 without (2) and (3) (p. 238).
+
+Measurement equation: ρ0 = (w/V)(760/p)(1 + t/273) g/litre; density (O = 16) = 16 ρ0/1·42961. Assumptions: ideal gas; the globe volume does not change with the vacuum (the shrinkage 0·000026 g is not applied, p. 205); the weighed gas is pure.
+
+Correction to the step 5 row: it names 19·63 and 20·38 as "single determinations"; they are (a) and (b), and the authors used neither.
+
+### B:Ramsay:R1. Ratio of specific heats, and one atom in the molecule
+
+Chain of the paper: (1) v² = γ e/d with the temperature factor (p. 229); (2) comparison with air at γ = 1·408 by dust figures; (3) γ = 1·644 (2 mm), 1·61 (8 mm), later 1·641, 1·629, 1·659; (4) "practically 1·66" (p. 231); (5) Clausius: K/H = 3(C_p − C_v)/(2C_v), so K = H (p. 235); (6) no internal energy, so one atom; the only alternative (atoms in a molecule with no relative motion, even rotation) is "improbable"; (7) one atom and density about 20 give atomic weight 40; an element or a mixture of elements (pp. 235-236).
+
+Modern derivation, each step with its assumptions.
+
+**Step A, the speed of sound.** Assume a fluid at rest (p0, ρ0), small disturbances in one dimension, no viscosity, no heat conduction. Let u be the gas velocity, ρ1 and p1 the changes of density and pressure. Mass: ∂ρ1/∂t + ρ0 ∂u/∂x = 0. Momentum: ρ0 ∂u/∂t + ∂p1/∂x = 0. Compression without heat exchange: p = p(ρ, s) at constant entropy s, so p1 = v² ρ1 with v² = (∂p/∂ρ)_s. Differentiate the first equation by t and the second by x and subtract: ∂²ρ1/∂t² = v² ∂²ρ1/∂x². So v is the speed.
+
+**Step B, ideal gas.** For n moles, dU = n c_v dT = −p dV without heat, and pV = nRT. Then n c_v dT = −(nRT/V) dV. Also dp/p = dT/T − dV/V. Put dT/T = −(R/c_v) dV/V. Then dp/p = −(1 + R/c_v) dV/V = γ dρ/ρ, with c_p = c_v + R and γ = c_p/c_v. So p ∝ ρ^γ and **v² = γp/ρ = γRT/M**, M the molar mass.
+
+**Step C, the dust tube.** A standing wave has nodes half a wavelength h apart. With one frequency n (the rod), v = 2nh. Divide the law for gas x by that for air: **γ_x = γ_air (h_x/h_air)² (M_x/M_air)(T_air/T_x)**. n cancels. At equal T this is the paper's proportion λ²d : λ′²d′ :: γ_air : γ_x. Every argon value is therefore a ratio to the assumed air value: with 1·405 in place of 1·408, each γ falls by 0·2 per cent. Premises: the frequency is the same in both fillings; tube corrections (viscosity, heat exchange with the wall) cancel; the second premise is not proved and the narrow and wide tubes differ by 2 per cent (1·644 against 1·61).
+
+**Step D, γ and the number of energy terms.** Premise (classical equipartition): in equilibrium each quadratic term in the energy of a molecule holds RT/2 per mole. With f such terms, U = f nRT/2, c_v = fR/2, c_p = c_v + R, so **γ = 1 + 2/f**. A point particle: f = 3 (translation), γ = 5/3. Rigid two-atom molecule: f = 3 + 2 rotations = 5, γ = 7/5. Two atoms that also vibrate: f = 7 (one kinetic and one potential term more), γ = 9/7. **The premise fails for the vibration:** N2, O2 and H2 measure about 1·40, not 9/7; the vibration does not take its classical share at room temperature. In 1895 this was an unresolved contradiction (chapter 28, sections on specific heats); the modern reason is quantization of the vibration. So the rule γ = 1 + 2/f cannot be used without stating which motions take energy.
+
+**Step E, Clausius's ratio.** With K = 3nRT/2 (translation) and H = n c_v T (all the energy, c_v constant): K/H = 3R/(2c_v) = 3(c_p − c_v)/(2c_v). K = H exactly when γ = 5/3.
+
+**Step F, what γ near 5/3 proves.** Exact statement, for an ideal gas: γ = 5/3 if and only if c_v = 3R/2, that is, when the gas is heated, all the energy goes to the translation of the molecules (dU/dT = dK/dT).
+
+It does **not** prove:
+1. **That the molecule has one atom.** The step needs the premise that every molecule of two or more atoms has at least rotation that takes energy. A body with energy that does not change with temperature (motion inside an atom, or a frozen motion) is not seen. FitzGerald and Armstrong said this on 31 January 1895; the paper names it "improbable". The premise is supplied for atoms (no rotational heat) only by quantum mechanics.
+2. **That there is one species.** A mixture of two gases of one-atom molecules also gives 5/3. The density then gives only the mean atomic weight (p. 236 says this).
+3. **The atomic weight.** γ contains no mass. The weight 40 needs both: density on the O = 16 scale about 20, so molecular weight about 40; γ, so one atom in the molecule.
+4. **That no molecules of two atoms are present.** For a mole fraction x of rigid two-atom molecules, γ = (5 + 2x)/(3 + 2x), so x = (5 − 3γ)/(2γ − 2). The measured values allow x = 13·9 per cent (1·61), 9·0 (1·629), 6·0 (1·641), 5·3 (1·644), 1·7 per cent (1·659) (mine). p. 240 needs x = 4·74 per cent to move the atomic weight to 38. **The sound data alone do not exclude that case.** Ramsay wrote that the second decimal is doubtful and "The question must therefore for the present remain open."
+5. What speaks against it is a different measurement: pv/T constant from −88° to +250° (pp. 238-239), so no change in the number of molecules inside about 1 per cent. An association that did not change in that range would not be seen.
+
+Scatter check (mine): the 11 air and 11 argon readings of March 19 have standard deviations 0·197 and 0·144 mm; the standard error of γ from reading scatter alone is 0·007 (0·44 per cent). This is not a total uncertainty; the authors give none. 1·659 is within one such error of 1·667; 1·61 is not.
+
+Gaps: no uncertainty; the air density used is not printed; no correction for viscosity or wall heat; the Dec. 6 inputs differ between p. 230 and p. 239.
+
+## 6. Measured findings
+
+| finding | measurement equation | data, who measured, who averaged | inference | uncertainty |
+|---|---|---|---|---|
+| Atmospheric nitrogen is a mixture (§6) | weight of gas in the globe = empty − full (balance readings), against 2·31016 g | table of six runs, pp. 207-208 (map); "we"; averaged by the authors | diffusion changes the density (+2·6 mg mean of four twelve-pipe runs, +3·5 mg of two eight-pipe runs): more than one substance | none given; the runs spread from +1·4 to +4·9 mg |
+| Argon fraction (§8) | V(argon)/V(atmospheric nitrogen) | p. 214: 921 cm3 from 93·4 litres (0·986 per cent), 1·11 per cent with the dissolved part; January run 75·0/7308 | "approximately 1 per cent" | none given |
+| Density, magnesium argon (§10, addendum) | ρ0 = (w/V)(760/p)(1 + t/273) | pp. 221-223 and 238 (tables); the addendum is Ramsay's | 19·9 (O = 16) | none given; six values from 19·816 to 19·969 |
+| Density, oxygen argon (§9) | d = 2·6270 + 0·1045/α | one weighing of a mixture, α = 0·1845 "by two methods" | 19·45 raw, 19·7 with the nitrogen allowance | none given |
+| Ratio of specific heats (§14, addendum) | γ = γ_air (h/h_air)² (d/d_air)(T_air/T) | pp. 229-230, 239-240; Ramsay determined it (Nature 52, p. 163); no assistant named | "practically 1·66" | none given; "a unit in the second decimal" doubted (p. 240) |
+| Gas law (addendum) | R = pv/(273 + t) | pp. 238-239, Ramsay | no molecular change from −88° to +250° | none given; 0·96 and 0·55 per cent spread in series I and III |
+| Solubility (§12) | volumes of gas per volume of water | 3·94 per 100 at 12° (sparking argon), 4·05 at 13·9° (magnesium argon) | about 2½ times nitrogen; identity of the two argons | none given |
+
+Primary data against averages: the weighings and wave-lengths are first-print data of the authors; 1·408 is an average by the authors of four other observers; the litre weight of oxygen 1·42961 is their mean of four observers (p. 202).
+
+## 7. Inputs from other persons
+
+| input | as cited | check | class |
+|---|---|---|---|
+| Kundt and Warburg, mercury vapour | p. 231 footnote: "'Pogg. Ann.,' 157, p. 353, 1876" | p. 368 compared with the image by the second agent: ratio of the ratios times air gives "k′ = 1,655 = 1,676 = 1,666" for air values 1,3945, 1,4130, 1,405; the authors take 1,405 (Röntgen) as most reliable and find the value "bis etwa auf 1/1000" that of material points. The full paper is treated in `ch28/chapter28.md` section 28.7; it was not read again. So "1.666" is one of three results, not a single measured figure. | use of work |
+| Cavendish's bubble | pp. 193-195: Phil. Trans. 75 (1785), from p. 372 | Range 372-384, read June 2, 1785, the 1/120 on p. 382 (of the phlogisticated air let up): `EVIDENCE.md` PART 11 (IMG there). Not opened again. That the bubble was argon is the authors' hedged inference ("not improbable"). | use of work |
+| Clausius's relation | p. 235, no reference printed | not opened | use of work |
+| Air ratio 1·408 | Röntgen, Wüllner, Kayser, Jamin and Richard | mean recomputed 1·4078; sources not opened | use of work |
+| Litre weights | Regnault (with Crafts's correction), von Jolly, Leduc, Rayleigh | table pp. 201-202; sources not opened | use of work |
+| Vapour pressures, critical data | Olszewski's tables, p. 228 | "published elsewhere"; not opened | tie (samples sent to Olszewski) |
+| Spectra | Crookes, Schuster | Crookes's abstract begins on Proc. R. Soc. 57, p. 287 (IMG): two spectra, 119 and 80 lines, 26 common | tie |
+| Alternator | J. J. Thomson lent it (p. 215) | document: the paper | tie |
+
+The Proc. R. Soc. 1895 paper on argon and helium (item paper-doi-10_1098_rspl_1895_0077, task source 4) was not used: the argon paper of 31 January precedes the helium work. No task of Chapter 32 opened it: it is a gap ("not opened"), not a missing source.
+
+## 8. Ledger entries
+
+### L32-A01
+- claim: The body of the argon paper measures 1·644 and 1·61 and concludes "practically 1·66".
+- class: content of a paper
+- source: Rayleigh and Ramsay, "Argon, a New Constituent of the Atmosphere", Phil. Trans. A 186, 1895, p. 231; first printing.
+- type: D
+- quote: "In the wide tube, C_p : C_v :: 1·61 : 1. Hence the conclusion must be accepted that the ratio of specific heats is practically 1·66 : 1."
+- translation: "original is English"
+- edition opened: https://archive.org/details/philtrans03853788, PDF page 45, IMG
+- limits: The narrow tube gave 1·644; 1·66 is the theoretical value.
+
+### L32-A02
+- claim: Four determinations by 20 March 1895 give a mean ratio of 1·643.
+- class: content of a paper
+- source: Rayleigh and Ramsay, "Argon, a New Constituent of the Atmosphere", Phil. Trans. A 186, 1895, p. 239; addendum by Ramsay.
+- type: D
+- quote: "The general mean of these numbers is 1·643; if (3) be rejected, it is 1·648."
+- translation: "original is English"
+- edition opened: https://archive.org/details/philtrans03853788, PDF page 53, IMG
+- limits: No uncertainty given.
+
+### L32-A03
+- claim: The authors state the premise that the one-atom argument needs.
+- class: content of a paper
+- source: Rayleigh and Ramsay, "Argon, a New Constituent of the Atmosphere", Phil. Trans. A 186, 1895, p. 235.
+- type: D
+- quote: "The only alternative is to suppose that if argon molecules are di- or polyatomic, the atoms acquire no relative motion, even of rotation, a conclusion improbable in itself and one postulating the sphericity of such complex groups of atoms."
+- translation: "original is English"
+- edition opened: https://archive.org/details/philtrans03853788, PDF page 49, IMG
+- limits: The exclusion is a judgement of improbability, not a proof.
+
+### L32-A04
+- claim: The authors give atomic weight 40 for an element, or a mean of 40 for a mixture.
+- class: content of a paper
+- source: Rayleigh and Ramsay, "Argon, a New Constituent of the Atmosphere", Phil. Trans. A 186, 1895, p. 236.
+- type: D
+- quote: "But its molecule is monatomic, hence its atomic weight, or, if it be a mixture, the mean of the atomic weights of the elements in that mixture, taken for the proportion in which they are present, must be 40."
+- translation: "original is English"
+- edition opened: https://archive.org/details/philtrans03853788, PDF page 50, IMG
+- limits: Rests on the assumption that all molecules are one-atom (same page).
+
+### L32-A05
+- claim: Ramsay left open on 20 March whether some two-atom molecules are present.
+- class: content of a paper
+- source: Rayleigh and Ramsay, "Argon, a New Constituent of the Atmosphere", Phil. Trans. A 186, 1895, p. 240; addendum by Ramsay.
+- type: D
+- quote: "The question must therefore for the present remain open."
+- translation: "original is English"
+- edition opened: https://archive.org/details/philtrans03853788, PDF page 54, IMG
+- limits: Concerns the presence of A2 molecules.
+
+### L32-A06
+- claim: The magnesium density is adopted as 19·9.
+- class: content of a paper
+- source: Rayleigh and Ramsay, "Argon, a New Constituent of the Atmosphere", Phil. Trans. A 186, 1895, p. 223.
+- type: D
+- quote: "Rejecting these weighings, the mean of (e), (f), and (g) is 19·88. The density may be taken as 19·9, with approximate accuracy."
+- translation: "original is English"
+- edition opened: https://archive.org/details/philtrans03853788, PDF page 37, IMG
+- limits: Arithmetic gives 19·85.
+
+### L32-A07
+- claim: The density of sparking argon is 19·45 raw and 19·7 corrected.
+- class: content of a paper
+- source: Rayleigh and Ramsay, "Argon, a New Constituent of the Atmosphere", Phil. Trans. A 186, 1895, p. 221.
+- type: D
+- quote: "An allowance for residual nitrogen, still visible in the gas before admixture of oxygen, raises this number to 19·7, which may be taken as the density of pure argon resulting from this determination."
+- translation: "original is English"
+- edition opened: https://archive.org/details/philtrans03853788, PDF page 35, IMG
+- limits: The nitrogen fraction (4 or 5 per cent) is estimated by eye (footnote).
+
+### L32-A08
+- claim: The Abstract gives molecular weight 39·8.
+- class: content of a paper
+- source: Rayleigh and Ramsay, Abstract, Proc. R. Soc. 57, 1895, p. 287.
+- type: D
+- quote: "The molecular weight of argon is therefore 39·8, and the same number expresses its atomic weight, unless it be a mixture of two elements, or of mono- and diatomic molecules of the same element."
+- translation: "original is English"
+- edition opened: https://archive.org/details/philtrans09895167, PDF page 23, IMG
+- limits: The Phil. Trans. prints 39·9 (p. 238).
+
+### L32-A09
+- claim: Ramsay determined the ratio of specific heats of argon.
+- class: act
+- source: Rayleigh, "Argon", Royal Institution discourse of 5 April 1895, Nature 52, 13 June 1895, p. 163.
+- type: D
+- quote: "by means of this method, Prof. Ramsay has determined the ratio in the case of argon"
+- translation: "original is English"
+- edition opened: https://archive.org/details/sim_nature-uk_1895-06-13_52_1337, leaf 18, IMG
+- limits: Names no assistant.
+
+### L32-A10
+- claim: FitzGerald's objection to the one-atom inference was read at the meeting of 31 January.
+- class: quote
+- source: Rayleigh, remarks of 31 January 1895 quoting FitzGerald, Nature 51, 7 February 1895, p. 356.
+- type: D
+- quote: "the conclusion from the ratio of its specific heats may be, not that it is monatomic, but that its atoms are so bound together in its molecule that the molecule behaves as a whole as if it was monatomic."
+- translation: "original is English"
+- edition opened: https://archive.org/details/sim_nature-uk_1895-02-07_51_1319, page 356 (leaf 19), IMG
+- limits: Report of a discussion by the journal; Rayleigh answers that he thought the only interpretation was that the gas was monatomic.
+
+### L32-A11
+- claim: Kelvin held that only a Boscovich point gives the ratio rigorously.
+- class: quote
+- source: Remarks of Lord Kelvin, 31 January 1895, Nature 51, p. 356.
+- type: D
+- quote: "the only kind of atom that could be conceived as giving, in the dynamical theory of heat, rigorously the ratio 1·66 for the specific heat, was the ideal Boscovitch mathematical point"
+- translation: "original is English"
+- edition opened: https://archive.org/details/sim_nature-uk_1895-02-07_51_1319, page 356 (leaf 19), IMG
+- limits: The scan drops letters; report of speech.
+
+### L32-A12
+- claim: Gladstone argued for atomic weight 20.
+- class: content of a paper
+- source: J. H. Gladstone, "Argon", Nature 51, 21 February 1895, p. 389.
+- type: D
+- quote: "Now, if 20 be the atomic weight, it will fall in admirably with the periodic law ; if 40, it will be perfectly inconsistent with it."
+- translation: "original is English"
+- edition opened: https://archive.org/details/sim_nature-uk_1895-02-21_51_1321, leaf 4, IMG
+- limits: Signed "J. H. GLADSTONE", London, February 8 (p. 390, leaf 5, IMG). Judgement in print; no answer found.
+
+### L32-A13
+- claim: Reynolds doubted the weight of the specific-heat evidence.
+- class: content of a paper
+- source: J. Emerson Reynolds, "Argon and the Periodic System", Nature 51, 21 March 1895, p. 487.
+- type: D
+- quote: "it seems possible to attach undue weight to the very slender evidence afforded by the specific heats"
+- translation: "original is English"
+- edition opened: https://archive.org/details/sim_nature-uk_1895-03-21_51_1325 or https://archive.org/details/paper-doi-10_1038_051486a0, IMG
+- limits: Judgement in print; no answer found.
+
+### L32-A14
+- claim: Bevan wrote against Rayleigh's result by name, and Rayleigh answered.
+- class: tie
+- source: Penry Vaughan Bevan, "Argon and Dissociation", and Rayleigh's answer, Nature 52, 6 June 1895, pp. 127-128.
+- type: D
+- quote: "Argon, therefore, shows no sign of association on cooling, nor of dissociation on heating, as Prof. Bevan thinks it might."
+- translation: "original is English"
+- edition opened: https://archive.org/details/sim_nature-uk_1895-06-06_52_1336, leaves 6-7, IMG
+- limits: One letter and one answer.
+
+### L32-A15
+- claim: Rayleigh judged the balance of evidence to be against N3.
+- class: quote
+- source: Rayleigh, discourse of 5 April 1895, Nature 52, p. 164.
+- type: D
+- quote: "The balance of evidence still seems to be against the supposition that argon is N3, but for my part I do not wish to dogmatise."
+- translation: "original is English"
+- edition opened: https://archive.org/details/sim_nature-uk_1895-06-13_52_1337, leaf 19, IMG
+- limits: N3 is printed with a subscript.
+
+### L32-A16
+- claim: Kundt and Warburg's mercury value 1,666 depends on the air value chosen.
+- class: content of a paper
+- source: Kundt and Warburg, Ann. Phys. Chem. 157, 1876, p. 368.
+- type: D
+- quote: "Der Werth 1,405 dürfte als der zuverlässigste zu betrachten seyn und damit wird der Werth von k′ bis etwa auf 1/1000 genau derjenige, den die kinetische Gastheorie fordert"
+- translation: "The value 1.405 should be regarded as the most reliable, and with it the value of k′ becomes, to about 1/1000, exactly that which the kinetic theory of gases demands (translation by the agent)"
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1876_157_3, leaf 15, IMG
+- limits: The three air values give 1,655, 1,676, 1,666.
+
+## 9. Episode proposals
+
+1. **The meeting of 31 January 1895.** Situation: the joint paper is read at a special meeting of the Royal Society. Work: the ratio of specific heats and the atomic weight 40 (pp. 228-231, 235-236). Consequence: Armstrong, Rücker and Kelvin speak, and Rayleigh reads FitzGerald's objection and answers it (Nature, 7 February, p. 356); Gladstone answers in print on 21 February for the weight 20.
+2. **The second round of sound measurements.** Situation: the body of the paper holds 1·644 and 1·61. Work: further runs of 15 and 20 February and 19 March, with all 22 raw readings of the last printed (pp. 239-240). Consequence: Ramsay's addendum of 20 March: 1·643, the A2 calculation, "The question must therefore for the present remain open."
+3. **A letter from Melbourne.** Situation: Bevan writes on 18 April that 5 per cent of two-atom molecules would put argon before potassium. Work: the gas thermometer from −90° to +250° (pp. 238-239). Consequence: Rayleigh's answer under the letter in Nature of 6 June (pp. 127-128): "no sign of association on cooling, nor of dissociation on heating".
+
+## 10. Open items of the task and their state
+
+| item | state |
+|---|---|
+| Each separation method, quantities, yields | closed (page map §§5, 6, 8) |
+| Densities 19.086, 20.01, 19.9, 20.6 | closed: all found; samples and corrections in section 5 |
+| Recompute every table | closed for the argon tables. **Not recomputed:** the nitrogen tables of pp. 187-191 (nitrogen task). Olszewski's tables and the other observers' values are data with nothing to recompute but the printed means |
+| Sound measurement: apparatus, tables, temperature, formula | closed |
+| Who did it | closed: Ramsay (Nature 52, p. 163, IMG). Assistant for the sound work: **not in the record** |
+| Derivations v², tube ratio, γ = 1 + 2/f | closed (section 5; `derivations.py`) |
+| Element, compound, N3 | closed: the paper does not name N3; Rayleigh's discourse does |
+| Weight 40 against 39.1; periodic table; mixtures | closed (pp. 235-237) |
+| Objections of 1895: Mendeleev, Dewar, others | closed for Nature 51 and 52; **Dewar: no print of 1895 answering the paper found** |
+| Abstract: which text each item holds | closed: both the same Abstract |
+| Kundt and Warburg read whole | **not read again**: taken from §28.7; p. 368 confirmed on the image |
+| Cavendish | closed by reference to chapter 6 |
+| Proc. R. Soc. 1895 argon and helium paper | not opened by any task of this chapter (not used) |
+
+**Not found, not legible, open.** The air density used for the CO2 and H2 controls (14·43 fits; not printed). The cause of the printed 1·399, 19·88 and 1·648 (A2): arithmetic does not give them (1·390, 19·85, 1·645). For 1·399 the Abstract (1·39) points to a misprint; 19·88 is not decided; 1·648 is not reproduced, since no model is stated. Which number is wrong in row (4) of p. 238 and in the 12·61° row of p. 239. No uncertainty statement for any density or ratio. Proc. Chem. Soc., Chemical News and The Times of 1895 not searched. Olszewski's own publication not opened.
+
+**Four numbers compared with the page image by the second agent.** 19·88 (p. 223); 20·01 (p. 221); 1·61 and "1·66 : 1" (p. 231); 0·2818 g with 1·7834 and 19·959 (p. 238).
+
+**N3.** The OCR of the whole paper and of the Abstract was searched for allotrop, ozone, condensed form, triatomic and N3: no hit proposes or discusses N3 for argon.
+
+**Sites and tools.** archive.org only; no request refused. The JSTOR item paper-doi-10_1098_rspl_1894_0149 has no text layer. Nature OCR mixes the two columns; quotes were taken from page images.
+
+## REPORT 36.3 Helium, neon, krypton, xenon, radium and the emanation (file ch32-companions.md)
+
+STATUS: COMPLETE
+
+# Chapter 32 companions: helium, neon, krypton, xenon, radium and the emanation (B:Ramsay:R3-R6)
+
+## 1. Summary for the main agent
+
+- R3 (helium, 1895-1896). Ramsay boiled cleveite with sulphuric acid, saw a yellow line, sent the tube to Crookes, who gave 587.49 and D3 (Parts 10, 70). Densities: at most 3.9 (1895), then 2.114-2.181 (1896). "Probably monatomic" is an inference from a sound experiment that the author himself calls irregular; it needs the premise on rotation (ch32-argon.md, section 5).
+- R4 (group, 1897-1901). Prediction BEFORE the find: Toronto, August 1897, atomic weight 20, density 10 (Part 60, IMG). Krypton (June 1898), neon and "metargon" (June 1898), xenon (BA, September 1898). Memoir of 1901: densities He 1.98, Ne 9.96, Ar 19.96, Kr 40.78, Xe 64.0; argument for a new group on p. 83 (Part 32).
+- R5 (1903). Observed: helium lines in gas from radium bromide; emanation shows no helium at first and helium after four days.
+- R6 (1911). Five weighings, atomic weights 227, 226, 225, 220, 218, mean 223; 226.4 - 4 = 222.4 is printed (p. 536).
+
+### Flags (differences from the usual statement, step 5 row or entry)
+1. Part I of helium is pp. 81-89, not 80-89 (step 5 P3).
+2. Pure neon (1901, p. 62): printed densities 9.99 and 9.94; the printed data give 10.19 and 10.14. Both rows are high by the same factor (printed/computed 0.980), and a bulb of 32.69 c.c. instead of the printed 32.038 reproduces both. So the cause is a shared input or constant (agent); p. 53 prints 32.138 for the middle globe, which does not reproduce them. The chapter must not present 9.99 as recomputed.
+3. Helium tables. 1895 Table C: t = 7.62 C instead of the printed 17.62 C gives 0.3472 g/l and D 3.89: a misprint of t or an error of one ten degrees in the reduction. 1895 Table B: the data give 0.4327 g/l and D 4.84; the printed 0.4337 is a misprint. 1896 broggerite and samarskite HKSO4: printed g/l and D agree with each other but not with the printed p, t, w (data give D 2.141 and 2.069); no one-digit change of one input repairs them. Cause open.
+4. Helium 1895 sound: printed 1.863 (and 1.74 for 67 mm); the printed data give about 1.906 (1.780). Both printed values are low by the same factor 0.977: a shared constant (for example an air half-wave of 34.85 mm instead of 34.45; agent's conjecture).
+5. "Metargon" was a false element from carbon in the phosphorus; retracted in 1901 (pp. 47-48).
+6. Ramsay wrote in 1895 that air certainly holds no helium (p. 88); he and Travers found it in their neon by October 10, 1898 (BA Report note; memoir p. 56-57 of 1901).
+7. 1903 does not print "element" change, "transmutation" or a quantity of helium (Part 40).
+8. 1896: helium "not quite homogeneous" (a wrong inference).
+9. Hillebrand claimed nitrogen, not helium. Palmieri claimed D3 from a Vesuvius sublimate (1881), before 1895 (Part 70).
+10. Liquid air came from Hampson and Brin's, not Dewar.
+11. The memoir of 1901 says no gas heavier than xenon is likely in air (p. 48) and "the group ends here" (p. 83): the emanation (1910-11) is a later, heavier member from radium.
+12. Krypton and xenon: 1901 atomic weights 82 and 128 against modern 83.80 and 131.29 (modern, NOT SOURCED: from the agent's memory; fetch a source before print). Modern He 4.0026, Ne 20.18, Ar 39.95, also not sourced.
+13. 1911, p. 550, prints that the atomic weight of RADIUM "differs little from 222·4": a misprint for 226.4.
+14. One atom in the molecule of krypton is an inference: the ratio 1.666 shows the heat capacity, and "one atom" needs the premise that a molecule of two atoms would rotate (argon paper, p. 235). No ratio was measured for pure neon, pure krypton or xenon.
+
+## 2. Heads of the papers
+The head of each paper (title, journal, pages, dates, scan, page-to-leaf rule) is the first paragraph of its part: Part 10 (Preliminary Note, Part I), 11 (Part II), 20 (krypton, neon), 30 (memoir), 40 (1903), 50 (1911), 60 (1897 address, BA 1898), 70.
+
+## 3. Symbol table
+
+| Symbol | Meaning | Unit | First use | Book symbol |
+|---|---|---|---|---|
+| D (density) | mass of a gas volume relative to oxygen = 16 (equal p, T) | none | 1895 p. 84 | half the molar mass in g/mol, nearly |
+| W | wave-length of the helium line | millionth of a mm | 1895 p. 66 | lambda |
+| lambda | half wave-length of sound in the Kundt tube (printed "wave length" in 1898) | mm | 1898 p. 407 | lambda/2 |
+| gamma | ratio of specific heats at constant pressure and volume | none | 1898 p. 407 | gamma |
+| T_a, T_b | absolute boiling temperature of the substance and of the reference liquid at equal pressure | K | 1901 p. 68 | T |
+| c | constant of the Ramsay-Young rule | 1/K | 1901 p. 67 | - |
+| P, V | pressure, volume | m of mercury, c.c. | 1901 p. 77 | p, V |
+| µmgrm | millionth of a milligramme (printed "µmgrm") | 10^-9 g | 1911 p. 538 | - |
+
+## 4. Page map (the parts that follow)
+
+## Part 10. Helium, Preliminary Note and Part I (IMG, all pages)
+
+### Preliminary Note (P1)
+W. Ramsay (sole author), "On a Gas showing the Spectrum of Helium, the reputed cause of D3, one of the Lines in the Coronal Spectrum. Preliminary Note.", Proc. R. Soc. 58, 65-67. Read April 25, 1895 (p. 65, Lord Kelvin in the chair); "Received March 26, 1895" (p. 65). "Note added June 14" (p. 67). Scan paper-doi-10_1098_rspl_1895_0006; printed p. n = PDF page index n-65.
+- p. 65: aim was a compound of argon. Clue: Hillebrand, "On the Occurrence of Nitrogen in Uraninite, &c.", Bull. U.S.G.S. No. 78, p. 43, pointed out by Mr. Miers. Hillebrand's "positive proof" that the gas was nitrogen is at p. 55 (cited). "I was sceptical enough to doubt that any compound of nitrogen, when boiled with acid, would yield free nitrogen." Cleveite "essentially a uranate of lead, containing rare earths"; boiled with weak H2SO4; sparked with O2 over soda; total "some 20 c.c.".
+- p. 66: comparison tube of argon with Mg poles; a yellow line "nearly but not quite coincident with the sodium line D". Quote: "Mr. Crookes was so kind as to measure the wave-length of this remarkably brilliant yellow line. It is 587·49 millionths of a millimetre, and is exactly coincident with the line D3 in the solar chromosphere, attributed to the solar element which has been named helium." Crookes consented to publish accurate measurements; Ramsay gave him tubes. Pfluecker tube: helium light "brilliant golden yellow"; argon "bright crimson".
+- Qualitative table argon/helium pp. 66-67 (colour groups). Yellow: absent in argon, brilliant in helium, "W = 587·49 (the helium line, D3)".
+- p. 67: "there are sixteen easily visible lines present in the helium-tube only" (italics in the original for the red and violet argon lines barely visible). Speculation: atmospheric argon may contain a gas absent from the helium-tube argon, "the cause of the high density of argon". June 14 note: the argon lines "must have been due to the accidental introduction of air. But there still are coincidences, chiefly in the red lines".
+- p. 67: the next item is J. Norman Lockyer, "On the new Gas obtained from Uraninite. Preliminary Note", Received April 25, 1895: "On the 28th of March, Professor Ramsay was so good as to send me a tube containing a new gas obtained by him from uraninite (cleveite)..." (document of a tie Ramsay -> Lockyer: material sent).
+
+### Part I (P2)
+W. Ramsay, "Helium, a Gaseous Constituent of certain Minerals. Part I", Proc. R. Soc. 58, 81-89 (the item's first page is p. 80, the meeting of May 2, 1895, and list of presents; the paper starts p. 81 and ends at top of p. 89). "Received April 27." Scan paper-doi-10_1098_rspl_1895_0010; printed p. n = PDF index n-80. CORRECTION to step 5 and to the task: pages are 81-89, not 80-89.
+- p. 81 (§1): "Mr. Miers, of the British Museum" told him a gas "supposed to be nitrogen" came from uranium minerals, "notably from clèveite, a Norwegian mineral discovered by Nordenskjöld". Hillebrand (U.S.G.S.) with Dr. Hallock: fluted nitrogen spectrum; sparking contraction; weighable ammonium platinichloride. Hillebrand's private letter, quoted with permission (pp. 81-82), word for word extract: "I was a novice at spectroscopic work of this kind, and was thereby led to attach too little importance to certain observations which in the light of your discoveries deserved the utmost consideration." and p. 82: "They did not. Both Dr. Hallock and I observed numerous bright lines on one or two occasions ... but there were others which I could not identify with any mapped lines. ... and to reject the suggestion made by one of us in a doubtfully serious spirit, that a new element might be in question." So: Hillebrand claimed NITROGEN, not helium; his letter says the unexplained lines were seen and dismissed. He is not a priority claimant.
+- p. 82: cleveite bought from Mr. Gregory; rock powdered, boiled with dilute H2SO4 (1 to 8). Footnote: "my thanks are due to Mr. Donald Matthews. Mr. Morris Travers, my assistant, has kindly carried out all subsequent experiments on the extraction of gases." (Tie Ramsay-Travers, 1895: assistant.) p. 82 §2 says the Preliminary Note was "communicated to the Society on March 26, 1895".
+- p. 83: woodcut: Topler pump, flask A, funnel B, gas-holder C. §3: Hillebrand's uraninite (sent by him): 2.808 g, 5.5 h boiling gave 24 c.c., further 10 h gave 13.5, total 37.5 c.c. First portion with oxygen: 34.3 c.c. -> 33.9 c.c. after sparking. Gregory cleveite: Travers: 3.662 g pure mineral yields 26 c.c.
+- p. 84: taken 24.0; after oxygen 34.0; after sparking 32.5. Cornish pitchblende from Mr. Kitto: 50 g gave a few c.c. §4: D3 per Crookes 587.49; "to which Mr. Lockyer many years ago gave the name 'helium'". Density method: globe 162.843 c.c. (same as for argon). Table A (crude gas): vol 162.843 c.c.; p 756.5 mm; 17.0 C; weight 0.0212 g; 1 litre at 0 C 760 mm 0.1389 g; density (O=16) 1.555.
+- p. 85: 920 c.c. passed over red-hot CuO, residue 183 c.c. (about 80 % hydrogen). Table B: p 757.6, 21.1 C, 0.0652 g, 0.4337 g/l, density 4.84. Table C (after Mg, Cu, CuO, soda-lime, P2O5): p 704.7 mm (reduced pressure, footnote), 17.62 C, 0.0510 g, 0.3472 g/l, density 3.89. Text: nitrogen still seen; "The number 3·9 may, therefore, be taken as a maximum number for the density of helium."
+- §5 sound: tube and method as for argon "by Lord Rayleigh and myself" (Phil. Trans. A 1895). Half-wave air 34.45 mm at 15 C; new gas (density 4.84) 69.33 mm mean of twelve at 13.6 C; "a ratio of 1·863, which is obviously too high". p. 86: heaps not symmetrical; half-waves "always between 67 and 71 mm"; 67 would give ratio 1:1.74. "the gas has a high ratio of specific heats, and that it is probably monatomic, if this inference is legitimate for argon." Footnote: "25th June, 1895. This conclusion has been amply confirmed."
+- §6 (p. 86): hydride or element: 12.20 c.c. crude; residue after palladium 2.40; H absorbed 9.80; 19.7 % unattacked, 80.3 % H; after sparking 2.20 c.c. = 18.0 %.
+- §7 (p. 87): own table "Comparison of the Spectra of Helium and Argon" (columns Description, "Helion." [sic], Argon, Remarks).
+- p. 88: "That there is no helium, or at least no gas giving the line D3 in atmospheric air is certain" (WRONG on modern knowledge: air holds helium; Ramsay and Travers find it in 1898 or later). Question "Can it be that both these gases are mixtures?"
+- §8 (p. 88-89), the first placing: "If the atomic weight of argon be 20 (...), then, on subtracting 16, which is the average difference between the atomic weights of members of the first line, beginning with lithium and continued to fluorine, and the second line, beginning with sodium and ending with chlorine, the number 4 is obtained; and this closely approximates to the found density of helium, if that number is not too high. On the other hand, if the atomic weight of argon be 40, on subtracting 32, or twice the average difference, the number 8 is obtained, which closely approximates to 3·9 × 2. Which of these views is correct time must decide."
+
+## Part 11. Helium, Part II, Density (IMG, all pages)
+
+W. Ramsay (sole author), "Helium, a Gaseous Constituent of certain Minerals. Part II--Density.", Proc. R. Soc. 59, 325-330. "Received March 12, 1896"; read at the meeting of March 19, 1896 (running head pp. 326, 328, 330). Scan paper-doi-10_1098_rspl_1895_0097; printed p. n = PDF index n-325. The running head of p. 328 misprints "Ramssy".
+- p. 325: new samples from broeggerite, samarskite, fergusonite; "in all cases the gas evolved on heating the mineral in a vacuum is rich in hydrogen; the amount of nitrogen is in all cases infinitesimal". This contradicts the Part I statement cited here ("some, but not much, nitrogen, and no hydrogen" for cleveite gas).
+- p. 326: nitrogen 0.01 % still visible (with Dr. Collie). §2 yields: cleveite 7.2 c.c. He per g; broeggerite < 1; samarskite about 0.6; fergusonite 1.1. §3: Collie analysed fergusonite gas: H2 54.7, CO2 13.9, He 31.2, total 99.8 %. §4: bulb 162.843 c.c., tare bulb; weighings "trustworthy to one or two hundredths of a milligram". p. 327: contraction of the exhausted globe 0.0212 c.c., empty weight increased by 0.000026 g. Check: argon by this bulb 19.941 against Rayleigh's 19.94 (2 l).
+- Data as printed (T, p, weight of 162.843 c.c., g/l at 0 C 760 mm, density O=16):
+  | sample | T C | p mm | g | g/l | D |
+  |---|---|---|---|---|---|
+  | broeggerite | 17.00 | 601.2 | 0.02320 | 0.1949 | 2.181 |
+  | samarskite, HKSO4 fusion | 18.60 | 771.4 | 0.02860 | 0.1896 | 2.122 |
+  | samarskite, heat | 16.90 | 781.8 | 0.02989 | 0.1895 | 2.121 |
+  | samarskite, again circulated (N trace) | 14.28 | 777.4 | 0.02994 | 0.1892 | 2.117 |
+  | samarskite, after further circulation | 14.95 | 770.7 | 0.02957 | 0.1889 | 2.114 |
+  | fergusonite | 14.05 | 755.8 | 0.02955 | 0.1919 | 2.147 |
+  | fergusonite 2 | 14.28 | 760.0 | 0.02957 | 0.1911 | 2.139 |
+  | fergusonite 3 | 11.51 | 771.5 | 0.03024 | 0.1906 | 2.134 |
+- p. 329 summary table. Small bulb 33.023 c.c. (from Chem. Soc. Trans. 1895, p. 695): broeggerite heat 2.152; broeggerite HKSO4 2.187; cleveite HKSO4 2.205; possible weighing error one part in 60 or 70 (0.031 or 0.032). Large bulb: broeggerite+cleveite mixture 2.218, re-circulated 2.133; broeggerite 2.181 (mean 2.181); samarskite 2.121, 2.122, 2.117, 2.114 (mean 2.118); fergusonite 2.147, 2.139, 2.134 (mean 2.140). Error estimate: 0.2 mg in weighing -> 0.014 in D (Ramsay: "certainly too high").
+- pp. 329-330 inference (WRONG by modern knowledge): differences suggest helium "is not quite homogeneous", as suggested by Lockyer and by Runge and Paschen; density 2.18 (broeggerite), 2.12 (samarskite), 2.14 (fergusonite); "the evidence is slender". Cleveite gas had extra lines (between the strong green and strong blue). p. 330: Langlet's independent density of cleveite helium 2.00 (Zeit. anorg. Chem. 10, 287). Modern comparison (label): He atomic weight 4.0026, H2-scale density He/O2 = 2.002.
+
+## Part 20. Krypton and neon, 1898 (IMG, all pages)
+
+### "On a new Constituent of Atmospheric Air." (krypton)
+William Ramsay and Morris W. Travers, Proc. R. Soc. 63, 405-408. "Received June 3 -- Read June 9, 1898" (p. 405). Scan paper-doi-10_1098_rspl_1898_0051; printed p. n = PDF index n-405.
+- p. 405-406: Miss Emily Aston worked with them on the magnesium nitride (negative result). "Recently, however, owing to the kindness of Dr. W. Hampson, we have been furnished with about 750 cubic centimetres of liquid air" (p. 406). All but 10 c.c. evaporated; O removed with Cu, N with lime and Mg dust, then sparking with O2 over caustic soda: 26.2 c.c. of gas. (Liquid air came from Hampson, NOT from Dewar.)
+- p. 406: D lines measured by E. C. C. Baly, grating 14,438 lines/inch: D1 5895.0, D2 5889.0, D3 5875.9, D4 5867.7; green 5568.8 and 5560.6. Line list (first three digits reliable): violet 4317, 4387, 4461, 4671; blue 4736, 4807, 4830, 4834, 4909; green 5560.6, 5568.8; yellow 5829, 5867.7; orange 6011.
+- p. 407: density by bulb 32.321 c.c.: (a) 521.85 mm, 15.95 C, 0.04213 g, D = 22.47 (O=16); (b) after 4 h more sparking: 523.7 mm, 16.45 C, 0.04228 g, D = 22.51.
+  Sound: half-wave (as headed "Wave length") air 34.17, 34.30, 34.57; gas 29.87, 30.13. Printed: "lambda^2_air x density_air : lambda^2_gas x density_gas :: gamma_air : gamma_gas"; "(34.33)^2 x 14.479 : (30)^2 x 22.47 :: 1.408 : 1.666". Conclusion: "like argon and helium, the new gas is monatomic and therefore an element."
+- p. 407: name "krypton" or "hidden", symbol Kr, conditional. Conjecture: "krypton will turn out to have the density 40, with a corresponding atomic weight 80, and will be found to belong to the helium series". 22.51 "must be taken as a minimum density". (Modern comparison: Kr 83.80, density O=16 scale 41.9.)
+- p. 407-408: Kayser and Friedlaender probably misled by krypton's yellow line, supposing D3 in atmospheric argon. p. 408: Stoney's hypothesis; a light gas may also be in air; "We have already spent several months in preparation for a search for it".
+- p. 408: the next paper is Sir W. Crookes, "On the Position of Helium, Argon, and Krypton in the Scheme of Elements." Received and read June 9, 1898 (document: Crookes printed on the new gases the same day; class Judgement in print/use of work).
+
+### "On the Companions of Argon." (neon, "metargon")
+Ramsay and Travers, Proc. R. Soc. 63, 437-440. "Received June 13,--Read June 16, 1898". Scan paper-doi-10_1098_rspl_1898_0057; printed p. n = PDF index n-437.
+- p. 437: about 18 litres of argon from air (O by red-hot Cu, N by Mg). Earlier: "one of us, in conjunction with Dr. Norman Collie" tried diffusion; lighter portion 19.93, heavier 20.01 (Proc. 60, 206); judged too slight. "our experience with helium taught us that it is a matter of the greatest difficulty to separate a very small portion of a heavy gas from a large admixture of a light gas". "Dr. Hampson had placed at our disposal his resources for preparing large quantities of liquid air". Argon liquefied in a bulb cooled by liquid air boiling under reduced pressure; a solid separated.
+- p. 438: 13 or 14 litres condensed; two light fractions of 50-60 c.c.; a previous light fraction had density 17.2; argon distilled off; the white solid collected in two fractions of 70-80 c.c. Light fraction: sparked with O2 over soda, O removed with P; yellow line 5849.6 (Baly, second-order grating). Lines: Na D1 5895.0, D2 5889.0, He D3 5875.9, Kr D4 5866.5, Ne D5 5849.6. NOTE: Kr D4 printed 5866.5 here against 5867.7 on p. 406 of the krypton note (discrepancy 1.2 A). Name "neon" (p. 438): "the density of this gas, which we propose to name 'neon' (new)".
+- p. 439: bulb 32.35 c.c., 612.4 mm, 19.92 C, 0.03184 g -> density of neon 14.67. "This number approaches to what we had hoped to obtain. In order to bring neon into its position in the periodic table, a density of 10 or 11 is required. Assuming the density of argon to be 20, and that of pure neon 10, the sample contains 53.3 per cent. of the new gas. If the density of neon be taken as 11, there is 59.2 per cent. present" and footnote "June 16th. After fractionation of the neon, the density of the lightest sample had decreased to 13.7." Neon is absorbed by hot Al electrodes (unlike He, Ar, Kr).
+  Note: this is a prediction stated AFTER the find (14.67 measured, 10-11 "required"), printed in the same paper. A prediction BEFORE the find: see Part 60 (1897 address).
+  Solid: spectrum table pp. 439 (green/blue bands, Baly; argon lines as measured by Crookes in brackets). Density: 32.35 c.c. globe, 765.0 mm, 17.43 C, 0.05442 g, D = 19.87.
+- p. 440: sound: air 34.18, gas 31.68; ratio air 1.408; gas 1.660; "therefore monatomic". Named "metargon": "It would appear to hold the position towards argon that nickel does to cobalt, having approximately the same atomic weight, yet different properties." Metargon is a FALSE element (see Part 30: the 1901 memoir traces it to carbon in the phosphorus; see Part 30). Krypton did not appear here: air 60,000 times the sample was needed for it; krypton probably liquid and more volatile than solid metargon. Spectra to be published by Baly.
+
+## Part 30. "Argon and its Companions" (1901), pp. 47-58 (IMG)
+
+William Ramsay, F.R.S., and Morris W. Travers, "Argon and its Companions", Phil. Trans. R. Soc. A 197, 47-89. p. 47: "Received November 13,--Read November 15, 1900." Sheet signature "29.7.1901." on p. 47 (date of issue of the sheet). [PLATES 1-3.] Motto from Sir Thomas Browne, Religio Medici. Scan philtrans02830191; printed p. n = PDF index n-47 (tested p. 47 = idx 0, p. 58 = idx 11).
+Contents (p. 47): Introduction 47; Apparatus 49; Neon 55; Krypton and Xenon 62; Vapour-pressures 67; Molecular volumes 73; P, T, V 76; Refractivity 81; Spectra 82; General Conclusions 82.
+- p. 47 (history, the authors' own): "On June 9, 1898, we had the honour of giving the Society a preliminary account of 'Krypton...'; and on June 16 ... 'Neon' and 'Metargon.' And at the meeting of the British Association at Bristol, we gave a further short account of these gases, and also announced the discovery of yet another gas, still heavier than the former, which we named 'Xenon.'" Baly, Nature, Oct. 1898: helium lines in neon; D3 seen before in air by Kayser (Chemical News, Aug. 23, 1895) and Friedlaender (ibid., Dec. 9, 1895).
+- pp. 47-48 RETRACTION of metargon: Schuster, Nature 58, 199, June 30, 1898, pointed out analogy with the carbon Swan spectrum; source traced to carbon in the phosphorus used to remove oxygen (Remsen, Am. Chem. J. V, No. 6); mixture of pure P with charcoal reproduced the spectrum; crude P given by Mr. George Albright gave it too. "we must therefore withdraw our statements regarding this supposed gas." and "We can only express our regret that such a simple cause has led us into an erroneous statement, which we here retract."
+- p. 48 family table as printed:
+  | ? | Fluorine. | Chlorine. | Bromine. | Iodine. |
+  | Helium. | Neon. | Argon. | Krypton. | Xenon. |
+  | Lithium. | Sodium. | Potassium. | Rubidium. | Caesium. |
+  "It is unlikely that any gas possessing an atomic weight higher than that of xenon is to be found in atmospheric air." (Radium emanation later is heavier; it is from radium, not from a search of air.)
+  Atomic weights = twice the densities "on the apparently well-founded assumption that the ratio 1.66 between the specific heat at constant volume and that at constant pressure implies that the molecule and the atom are identical." [The sentence prints the order as constant volume then constant pressure; the ratio meant is Cp/Cv = 1.66.] p. 48-49: "If this assumption, which is fully justified on physical grounds, is denied, then these elements can find no place in the periodic table. This conclusion, as will be shown when the question of their atomic weights is discussed, is wholly untenable."
+- p. 49: purity: "The final criterion of purity was always the balance." If two portions had nearly the same density, fractionated again; unchanged density = homogeneous. Liquefier: Hampson design, built by Brin's Oxygen Company; 150-175 atm; Thomson-Joule effect. Footnote p. 49: "Up till April, 1899, we obtained our supplies of liquid air from Brin's Oxygen Company, and we take this opportunity of expressing our sincere thanks to Mr. Murray and Dr. Hampson for their kindness in furnishing it." (NOT Dewar.)
+- pp. 50-51: Fig. 1; Whitehead (Fiume) torpedo compressor; 5 hp; 1.25 litre liquid air per hour. p. 51-52: fractionating apparatus Fig. 2; liquid air at reduced pressure gives -205.
+- pp. 52: density method. Collie paper of "some four years ago" (helium to 1 % with 30 c.c. globe). Table of independent determinations (neon containing helium; bulb 7.152 c.c.): W.R. 0.00531 g, 788.6 mm, 16.20 C, 8.48; M.W.T. 0.00339, 507.1, 16.95, 8.44; W.R. 0.00331, 422.5, 18.40, 9.94; M.W.T. 0.00320, 417.2, 20.15, 9.80. "the density has been referred to O = 16." (The four rows are two pairs, so the two samples differ: 8.4-8.5 vs 9.8-9.9.)
+- p. 53: globes 163.170, 32.138, 7.152 c.c.; litre of oxygen 1.4296 g (Phil. Trans. A 1895, p. 201); Oertling balance to 0.01 mg. pp. 53-55: phosphorus method and filling apparatus (Figs 3, 4). p. 55: no shrinkage correction needed for small globes.
+- pp. 55-58 neon: ~15 litres of argon liquefied; first fraction neon-rich, then density 14 after repeated fractionation; third liquefaction first distillate 19.05. Table I (p. 56) is the fractionation tree: 1 (14.0); 2 (13.4), 3 (16.2), 4 (16.6), 5 (17.2), 6; 7 (9.7), 8, 9 (16.5), 10, 11 (17.7), 12; 23 (8.3); 24 (10.6); 31 (8.3); 34 (8.3); 35 (9.8); ends "Neon and helium", "Neon and argon". Gas of density 9.7 would not liquefy at -200 under 2 atm; fraction 7 mixed with 8 volumes O2 and distilled. Helium found in the neon (lines 5876, 5016 photographed): "The gas contained helium, which is accordingly present in the atmosphere; Kayser's and Friedlaender's observations were confirmed."
+  CONFLICT with 1895 Part I p. 88 ("That there is no helium ... in atmospheric air is certain").
+- p. 57: the portions i-v (22: neon with much He; 23: trace He, D=8.3; 24: trace argon, D=10.6; 25: much argon; 26, 27: residues). Sample of density 9.8 "purest", "no doubt that it still contained both helium and argon". "It appeared, therefore, an almost impossible task to separate these gases by fractionation."
+- p. 57-58: new plan: uncondensed air from the liquefier recirculated; Fig. 4 bulb; gasholder of ~120 litres filled with the lightest portion of liquid air; blow air through the liquid while it evaporates.
+
+## Part 31. Memoir pp. 59-68 (IMG): neon purified, krypton and xenon
+
+- pp. 59-60: ~120 l of light air gave ~800 c.c. argon rich in neon; fractional solution in liquid N2 then O2 at -205. Trees of fractions 36-66 (p. 59 figure; p. 60 figure with densities: 61: 7.24; 62: 7.52; 63: 8.27; 56: 8.57). Solubility in O2 at -205 about 80 vol per 100; diffusion (Proc. 62, 318): densities 8.90 heaviest, 6.24 lightest; then 9.18, "a minimum density for neon" (p. 61).
+- p. 61: separation finally by liquid hydrogen (apparatus built by M.W.T. with J. Holding, Phil. Mag. 1901, vol. 1, p. 411). Helium taken off as gas; neon solidifies (vapour pressure of few mm).
+- p. 62: pure neon, determined independently: bulb 32.038 c.c. both. W.R.: 0.01100 g, 306.5 mm, 292.05 K, D = 9.99. M.W.T.: 0.01120 g, 313.8 mm, 292.2 K, D = 9.94. CHECK: the printed data give 10.19 and 10.14 (+2.0 % each); image p. 62 compared, data as printed.
+  Krypton and xenon: residues of liquid air used for refrigeration; O2 burnt with H2 on platinised asbestos; N2 with lime + Mg (Maquenne).
+- p. 63: first krypton sample density 22.5; on refractionation the density FELL, because the pumping left xenon (density 64) in the bulb under the liquid-air jacket. Once the jacket was removed the residue had a new spectrum: named "xenon". Krypton true density 40.8 (not 22.5); more than twelve fractionations and 24 density determinations. Residue from >= 30 litres of air.
+- pp. 63-65: fraction trees (p. 64: 24 D=32.07; 25 lost; 27+28 D=47.55; 29 D=56.04; p. 65: 24 -> D=36.6, 27+28 -> 41.44, 29 -> 61.7; 34 D=40.82; 35 D=40.73). Fraction 25 lost by accident.
+- p. 66: krypton data. Frac. 34: bulb 7.152 c.c., 0.01515 g, 470.6 mm, 18.1 C, D=40.82. Frac. 35: 7.152, 0.01521 g, 474 mm, 18.4 C, D=40.73. Refractivity (air = 1): 1.450 and 1.449. "justified in assuming that we had isolated a definite chemical substance."
+- pp. 66-67: xenon: fractions 36 and 32; density 62.9; then (p. 67) 7.152 c.c., 0.01224 g, 245.4 mm, 21.6 C: D=64.0; air admitted by accident, 62.96; after refractionation 7.152 c.c., 0.01114 g, 225.3 mm, 22.45 C: D=63.64.
+- pp. 67-68: vapour pressures by Ramsay-Young rule (Phil. Mag. 21, 33 and 22, 37, 1886): T_a/T_b = T_a'/T_b' - c(T_a - T_a') as printed. Krypton table (p. 68), pressure mm / T_a / T_b (CH3OH) / ratio: 385.6/112.7/321.8/0.3502; 898.7/123.1/342.3/0.3596; 11970/170.9/429.3/0.3981; 28800/197.9/471.4/0.4193. Boiling point at 760 mm: 0.3578 x 338 = 120.9 K. Callendar compensated constant-pressure H2 thermometer.
+
+## Part 32. Memoir pp. 68-89 (pp. 82, 83, 87 IMG; pp. 68-81, 84-86, 88-89 OCR)
+
+- pp. 68-81 (OCR; physical data, not needed for R3-R6, tables not copied): vapour pressures of Ar, Kr, Xe by the Ramsay-Young ratio method (pp. 68-73, comparison with Olszewski's argon values p. 73); volumes on liquefaction (pp. 74-76); P, V, T isotherms (pp. 77-81); refractivity apparatus as Rayleigh's (p. 81). p. 81 refractivity (air = 1): He 0.1238 (printed 0.124 on p. 84), Ne 0.2345, Ar 0.968, Kr 1.450 and 1.449, Xe 2.361, 2.365, 2.379, 2.352 (mean 2.364; 2.368 on p. 84).
+- p. 82 (IMG): spectra: Baly's measurements "will shortly be published"; Plate 3 = drawings supervised by Professor Erdmann. Heading "Conclusions, and Resume of Results". Densities (O = 16): He 1.98, Ne 9.96, Ar 19.96, Kr 40.78, Xe 64.0. "There are two lines of argument which show that these numbers, multiplied by 2, give approximately the atomic weights of the elements." (1) "The ratio between their specific heats at constant pressure and at constant volume is 1·66. It is true that no measurements have been made with pure neon, krypton, and xenon, ..." (p. 83) "...yet many determinations by the Kundt method were carried out with the approximately pure gases." The authors then say a ratio 1.66 found for a mixture of monatomic gases applies to its constituents.
+  LIMIT (agent): no gamma for pure Ne, Kr or Xe is in this memoir.
+- p. 83 (IMG), argument (2), word for word: "Supposing that the atomic weights, as in the case of oxygen, nitrogen, &c., be taken as identical with the numbers expressing density, there is no place for these elements in the periodic table. This argument, of course, does not necessarily apply to helium, for it occupies the gap between hydrogen (1) and lithium (7). But neon would occupy a place between beryllium (9) and boron (11); argon between fluorine (19) and sodium (23), taking the place we have assigned to neon; krypton between calcium (40) and scandium (44); and xenon, between copper (63·6) and zinc (65·4). But if it be granted that they are monatomic, they form a group by themselves. Their atomic weights would then be: Helium 4, Neon 20, Argon 40, Krypton 82, Xenon 128."
+  Table "the atomic weights of which come next in order": H 1, He 4, Li 7, Be 9 / F 19, Ne 20, Na 23, Mg 24 / Cl 35.5, Ar 40, K 39, Ca 40 / Br 80, Kr 82, Rb 85, Sr 87 / I 127, Xe 128, Cs 133, Ba 137. Hydrogen is printed in the halogen column (authors cite Orme Masson, Chem. News 73, 1896, p. 283). "the group ends here".
+- p. 84 (OCR): "Our opinion is that this portion of the table is complete." Refraction-equivalents table; He, Ne, Ar, Kr, Xe are the lowest points of each period of the curve (Fig. 8, p. 85).
+- p. 87 (IMG): melting points Ar -187.9 C (85.1 abs), Kr -169 C (104 abs), Xe -140 C approx. (133 abs); boiling points at 760 mm Ar -186.1 C (86.9 abs), Kr -151.67 C (121.33 abs), Xe -109.1 C (163.9 abs); critical Ar -117.4 C (155.6 abs), 40,200 mm; Kr -62.5 C (210.5 abs), 41,240 mm; Xe +14.75 C (287.75 abs), 43,500 mm.
+- p. 88 (OCR): atomic volumes; argon reversal of order with potassium (40 > 39) compared with iodine and tellurium.
+- p. 89 (OCR): "When we began the search for the elements ... we were not without a strong hope that their discovery would solve the problem." ... "But our hope has been fruitless."
+- Plates: 1 and 2 curves (vapour pressure; P.V.), 3 spectra (not read).
+
+## Part 40. Ramsay and Soddy 1903 (IMG, all four pages)
+
+Sir William Ramsay, K.C.B., F.R.S., and Frederick Soddy, M.A., "Experiments in Radioactivity, and the Production of Helium from Radium", Proc. R. Soc. 72, 204-207. "Received July 28, 1903" (p. 204). Scan paper-doi-10_1098_rspl_1903_0040 (printed p. n = PDF index n-204). The item metadata "477-486" is wrong; step 5/task "from p. 204" is right. The dates "17th to the 21st inst." and "the 22nd" (p. 207) are July 1903 by the receipt date (inference).
+
+- p. 204 §1: electroscope in a 20 c.c. tube; exhausted it held charge 36 h; with He, Ne, Ar, Kr, Xe the discharge rate "proportional to the density and pressure of the gas": the gases "have no special radioactivity of their own". §2: "emanation", word of Boyle, resumed by Rutherford.
+- p. 205: Rutherford and Soddy had concluded the emanations are inert gases (Phil. Mag. 1902, p. 580; 1903, p. 457). New: radium emanation withstands sparking with O2 over alkali and hot Mg-lime (3 h; 1/2000 part tested by electroscope, discharging power "quite unaltered"); it can be pumped, condensed in liquid air.
+- p. 206 §3 OBSERVED: gas from 20 mg of pure RaBr2 ("which we are informed had been prepared three months") dissolved in water, mainly H2 + O2; after removal, cooling with liquid air: "the D3 line of helium appeared", coincident within 0.5 Å by comparison prism. Repeated in unused glass with 30 mg "probably four or five months old, kindly lent us by Professor Rutherford": lines 6677, 5876, 5016, 4932, 4713, 4472 (p. 207) plus 6180, 5695, 5455 unidentified.
+- p. 207: on two later occasions, after four days' accumulation (about 2.5 c.c.), no D3. Rate of gas about 0.5 c.c./day per 50 mg RaBr2.
+  §4 OBSERVED: emanation from 50 mg condensed, washed: "showed no trace of helium. The spectrum was apparently a new one, probably that of the emanation"; "After standing from the 17th to the 21st inst. the helium spectrum appeared". 22nd: yellow, green, two blues, violet, plus the three new lines. "A confirmatory experiment gave identical results." Radium in part paid for by the Research Fund of the Chemical Society.
+- INFERENCE as printed: only the section title "Production of Helium by the Radium Emanation" and the paper title. The four pages do NOT contain the words "element", "transmutation" or "disintegration" for the inference, and give no quantity of helium. A writer must not quote this paper for an explicit statement that an element changes into another.
+- Ties: Ramsay-Soddy joint work (p. 204 head); Rutherford lent radium (p. 206).
+
+## Part 50. Whytlaw-Gray and Ramsay 1911 (OCR all pages 536-550; pp. 536, 548, 550 IMG)
+
+E. Whytlaw Gray and Sir William Ramsay, "The Density of Niton ("Radium Emanation") and the Disintegration Theory", Proc. R. Soc. A 84, 536-550. "Received December 13, 1910--Read January 12, 1911" (p. 536). Scan philtrans04560595; printed p. n = PDF index n-536. (The item is not a Phil. Trans. despite its name.)
+
+- pp. 536-537 (p. 536 IMG) predicted value: "If, then, the view is held that the radium atom on disintegration to niton splits up into two parts only, one of which is the α-particle, then the atomic weight of the resulting niton is 226·4−4 = 222·4." So 222.4 IS printed. Alternative: a split into three parts; only experiment can settle it. Earlier diffusion values: P. Curie and Danne 176; Bumstead and Wheeler 180; Rutherford and Miss Brooks 176 (OCR); Makower 100; Chaumont 70-100; Perkins 235; Debierne (effusion) 220. The authors' 1909 critical/boiling-point extrapolation gave about 176 (p. 537) and pointed against 222.4.
+- p. 538: volume of emanation per g Ra: Rutherford 0.61 (OCR prints "061"), Debierne 0.58, authors 0.601, Rutherford from alpha count 0.585 cu. mm; "error ... does not exceed 5 per cent". Quantity: about 0.1 cu. mm, "less than 1/1400 mgrm"; balance designed by B. D. Steele and Grant (Melbourne).
+- pp. 539-541: silica micro-balance in a case whose air pressure is varied (buoyancy of a sealed quartz bulb, 22.2 cu. mm, 0.027 mgrm air, is the weight). Sensitivity about 2 µmgrm (printed "µmgrm" = 10^-6 mg = 10^-9 g). Balance standard checked against weighed aluminium wire within 1 per cent. Knife edge ground by Hilger and Co.
+- Measurement equation (agent's compact form of pp. 540-549): apparent weight = (Δp/760)·27000 µmgrm; true weight = apparent + air admitted to tube + glass displacement + gas-volume buoyancy - helium escaping; M = 2·16·(w/V)/1.429 g/l (p. 549: "A litre weighs 9·727 grm.; a litre of oxygen weighs 1·429 grm.; and the molecular weight of niton is therefore 218" for experiment 5). V = equilibrium 0.127 cu. mm x surviving fraction, less pumped off, decay, retained in glass; fractions by gamma-ray electroscope.
+- pp. 542-543: control with xenon 0.0977 cu. mm: 654 - 91 + 15 = 578 µmgrm against 577 calculated; "The exact agreement is doubtless a coincidence."
+- p. 548 Table of Results (IMG), columns: No. / Time of accumulation (days) / Total volume of niton / Volume pumped off / Decay of niton / Volume left in tube / Volume weighed (cu. mm) / Apparent weight / Weight of air replacing niton / Correction for displacement due to glass and air / Correction for weight of helium produced from niton / True weight (µmgrm) / Atomic weight of niton:
+  1 | 8 | 0.0969 | 0.0052 | 0.0182 | 0.0007 | 0.0728 | 721 | +31 | -29+24 | -8 | 739 | 227
+  2 | 9 | 0.1017 | 0.0188 | 0.0163 | 0.0100 | 0.0566 | 477 | +103 | -16+15 | -7 | 572 | 226
+  3 | 9 | 0.1017 | 0.0135 | 0.0253 | 0.0039 | 0.0590 | 577 | +37 | -22+9 | -10 | 591 | 225
+  4 | 8 | 0.0969 | 0.0119 | 0.0157 | 0.0016 | 0.0677 | 673 | +10 | -26+12 | -6 | 663 | 220
+  5 | 8 | 0.0969 | 0.0082 | 0.0152 | 0.0005 | 0.0730 | 704 | +29 | -33+16 | -6 | 710 | 218
+  Mean 223.
+  Agent check: every row of volumes and weights adds exactly. M from w/V with 1.429 g/l gives 227.3, 226.3, 224.3, 219.3, 217.8; printed 227, 226, 225, 220, 218 (rows 3 and 4 differ by about 0.7). Mean of printed = 223.2.
+- pp. 548-549 experiment 5 in full: 0.127x0.763 = 0.0969 cu. mm; gamma 3996 div/h, pumped off 353 -> 0.0082; 0.0887; decay factor 25 h 0.828 -> 0.07347; pressure 54.4 -> 34.7 mm; zero 155 -> 154; 19.83 mm; (19.83/760)x27000 = printed 703.8 (exact 704.5; agent: small arithmetic slip); air in tube 29.2; sum 733; glass -32.8, gas +16 -> 716; helium -6 -> 710; volume weighed 0.0730.
+- Uncertainty: none stated for the mean; spread of the five values 218-227.
+- pp. 546-547 (OCR): helium from the decayed emanation: 27 µmgrm weighed + 8 measured after fusing the glass = 35 against 38 calculated (three alpha particles); about one quarter enters the glass. (Deposit experiment: 831 µmgrm lost vs 674 expected; sodium nitrate; "no importance".)
+- p. 550 (IMG): name "niton", symbol Nt; "That four atoms of helium separate from one atom of radium is rendered almost certain from the work of Dewar, and from experiments by Rutherford, and by Ramsay and Soddy. ... hence the true atomic weight of the emanation must be 222·4. This number hardly differs from the mean of the atomic weight determinations given in this paper". Also, on the image: determinations by Madame Curie and Thorpe of the atomic weight of radium "show beyond all doubt that it differs little from 222·4". This is printed so; it is a misprint for 226·4 (agent: p. 536 uses 226·4 for radium).
+
+## Part 60. The prediction before neon (1897, IMG p. 380) and the xenon note (1898, OCR)
+
+### W. Ramsay, "An Undiscovered Gas" (Presidential address, Section B, BA Toronto), Nature 56, 378-, August 19, 1897 (No. 1451)
+Scan sim_nature-uk_1897-08-19_56_1451; leaf = printed page - 361 (p. 380 = leaf 19, from page_numbers.json and confirmed on the image).
+- p. 380 (IMG), word for word: "There should, therefore, be an undiscovered element between helium and argon, with an atomic weight 16 units higher than than of helium, and 20 units lower than that of argon, namely 20. And if this unknown element, like helium and argon, should prove to consist of monatomic molecules, then its density should be half its atomic weight, 10. And pushing the analogy still further, it is to be expected that this element should be as indifferent to union with other elements as the two allied elements." (sic "higher than than of helium".) Next: "My assistant, Mr. Morris Travers, has indefatigably aided me in a search for this unknown gas." and "But here is a supposed unknown gas, endowed no doubt with negative properties, and the whole world to find it in."
+  Same page: search in minerals (failed); gases of Icelandic springs (1895, Ramsay) and of Cauterets (spring 1896, Ramsay and Travers, pointed to by Dr. Bouchard): no unknown lines; Runge and Paschen two-gas idea of helium; diffusion of helium by Ramsay and Collie, density 1.98.
+- Before 1897 (Part 10, 1895 §8): only a two-branch alternative (argon 20 or 40 against helium 4).
+- RESULT: predicted atomic weight 20, density 10; found 1901 densities 9.99 and 9.94 as printed (9.96 in Conclusions), atomic weight 20. Modern Ne 20.18 (label: modern; IUPAC).
+
+### Ramsay and Travers, "On the Extraction from Air of the Companions of Argon and on Neon", Report BA 68th meeting, Bristol, September 1898 (London 1899), Transactions of Section B, pp. 828-830 (OCR; item reportofbritisha99brit). This is the xenon announcement.
+- p. 828-829: argument of the Toronto address restated; "another element should exist, having an atomic weight higher than that of helium by about 16 units, and lower than that of argon by about 20." Stoney's speculation; Hampson machine and Brin's Oxygen Company (no Dewar). Neon: 18 l argon; density 17, 13.4, 10.8, 9.76; argon impurity estimate gives 9.6; gamma = 1.655, "We therefore conclude that, like helium and argon, the gas is monatomic"; refractivity 0.3071 (argon 0.958).
+- p. 830: "and a still heavier gas, which we have not hitherto described, which we propose to name 'xenon.'" Three lines in red, about five brilliant blue lines; with jar and spark-gap four green lines. "Xenon appears to exist only in very minute quantity." Metargon still listed (retracted 1901). Proportion of neon in air about 1 in 40,000. "With a density of 9·6, and a consequent atomic weight of 19·2, neon would follow fluorine and precede sodium in the Periodic Table". Note dated "October 10, 1898": neon sample contained helium, so the density "somewhat too low".
+- Press witness (OCR): "Chemistry at the British Association", Nature 58, 1898 (paper-doi-10_1038_058556a0): announces "Monium and Xenon"; repeats 19.2.
+
+## Part 70. D3, Hillebrand, the pre-1895 terrestrial claim, Dewar
+
+- Crookes: Crookes's own print: "The spectrum of the gas from clèveite", Chemical News 71, 151, March 29, 1895 (NOT opened; citation given by Crookes in "The Spectrum of Helium", Nature 52, 428, Aug. 29, 1895, and Am. J. Sci. reprint from advance proof; SEC, Exa extract of ajsonline.org/article/64523-spectrum-of-helium.pdf). Words there: "I published the results of measurements of the wave-lengths of the more prominent lines seen in the spectrum of the gas from clèveite, now identified with helium. The gas had been given to me by the discoverer, Prof. Ramsay". Ramsay's side: Part 10 (p. 66) and lives ledger (Nature 51, 543). So: Ramsay saw the yellow line and sent the tube; Crookes measured 587.49 and identified D3. "Discoverer" of the gas in Crookes's words = Ramsay.
+- Crookes's own words are also in Nature 51, p. 543 (IMG, see ch32-lives.md line 85 and its ledger): "By the kindness of Prof. Ramsay I have been enabled to examine...".
+- Cleve (Uppsala) reported helium in cleveite independently; Langlet measured its density (2.00, cited in 1896 p. 330). Both claims: not opened. Palmieri's 1895 note quotes Cleve's letter to Berthelot.
+- Lockyer: sent gas by Ramsay, 28 March 1895 (Part 10).
+- Hillebrand, Bull. U.S.G.S. 78 (1891), paper pp. 43-79 (scan https://pubs.usgs.gov/bul/78/report.pdf; printed p. 55 = PDF index 54). p. 55 (OCR): "In a Geissler tube under a pressure of 10 millimetres and less the gas afforded the fluted spectrum of pure nitrogen as brilliantly and as completely as was done by a purchased nitrogen tube." p. 78: "Nitrogen exists in uraninite in quantities up to over 2.5 per cent". A text search of the whole Bulletin found no "helium" and no claim of a new element other than nitrogen in this mineral (OCR limit). Ramsay's 1895 citation "p. 55" for Hillebrand's "positive proof" agrees: p. 55 says "Proof of a more positive character was needed". Hillebrand's letter to Ramsay: Part 10.
+- Pre-1895 terrestrial claim: Luigi Palmieri, Vesuvius sublimate, November 1881, Rendiconto Acc. Sci. fis. mat. Napoli 20, pp. 150-72 (Kragh, Annals of Science 66, 2009, abstract) and p. 233 (Ramsay, Collie, Travers 1895); the two page references differ; not opened in the 1881 print. Palmieri's 1895 note (adunanza May 4, 1895; SEC, Exa extract of https://www.e-rara.ch/zut/content/pagetext/29984712) reprints it: "Saggiata questa sublimazione allo spettroscopio ho ravvisato le righe del sodio, del potassio ed una riga lineare ben distinta che corrisponde esattamente alla riga D 3 che è quella dell' helium." (translation by the agent: "Testing this sublimate at the spectroscope I recognised the lines of sodium, of potassium and a distinct line that corresponds exactly to the line D3, that of helium.") Ramsay, Collie and Travers, J. Chem. Soc. Trans. 67 (1895) 684 (SEC extract, doi 10.1039/ct8956700684) judge: Palmieri gave no details and, as far as they know, did not follow up. Class: judgement in print. Not confirmed by later tests (Nature 83, 172, 1910, abstract, SEC: Nasini and Anderlini 1906 found no helium).
+- Dewar and liquid air for neon/krypton/xenon: NO document of supply or refusal by Dewar found. The documents name Hampson and Brin's Oxygen Company (1898 p. 406; 1898 p. 437; 1901 p. 49 footnote; BA 1898 p. 829). The Ramsay-Dewar hydrogen dispute is in ch32-lives.md (second hand).
+
+
+## 5. Chains of the result ids
+
+Common proof step (for R3, R4), with assumptions. (a) Ideal gas: pV = nRT. (b) Sound speed in an ideal gas with reversible (adiabatic) compressions: c^2 = gamma R T / M. (c) In one Kundt tube driven by one rod, the frequency f is the same for both gases and c = f lambda (lambda = twice the node spacing). So gamma_gas/gamma_air = (lambda_gas/lambda_air)^2 (M_gas/M_air)(T_air/T_gas), and M_gas/M_air = D_gas/D_air (D_air = 14.479). This is the printed formula of 1898 p. 407, with T equal. (d) Kinetic theory (chapter 20): a gas whose molecules have only translational energy has Cv = 3R/2, Cp = 5R/2, gamma = 5/3. (e) Converse, NOT a theorem: gamma = 5/3 shows that no internal degree of freedom takes energy at this temperature; "one atom per molecule" is an inference (model of the time). (f) Atomic weight = molecular weight = 2D (O = 16 scale) if the molecule has one atom. A writer must state (e) as an assumption.
+
+- B:Ramsay:R3 (helium). Gas from cleveite (p. 65, 82) -> line 587.49, D3 (p. 66; measured by Crookes) -> density 3.9 maximum (p. 85), 2.114-2.181 (1896) -> sound: gamma "high", probably monatomic (1895 pp. 85-86; footnote 25 June 1895) -> atomic weight 4 (1901 p. 83). Gap: purity; the sound data do not reproduce gamma = 1.66; step (e).
+- B:Ramsay:R4 (group). Prediction (1897) -> liquid air from Hampson/Brin's -> fractional distillation; liquid hydrogen for neon (1901 p. 61) -> spectra (Baly) -> densities (balance as purity test, p. 49) -> gamma (1898; for pure Ne, Kr, Xe the memoir of 1901 gives no own measurement, argument of pp. 82-83) -> atomic weight 2D -> new group. Second argument (p. 83): with atomic weight = D there is no place in the table. This is a consistency argument, not a proof: it assumes that the periodic system admits every element. BA 1898 (p. 829) gives neon gamma = 1.655 for an impure sample.
+  Check of 2D: He 3.96 -> "4"; Ne 19.92 -> "20"; Ar 39.92 -> "40"; Kr 81.56 -> "82"; Xe 128.
+- B:Ramsay:R5 (1903). Radium bromide (3 months old) -> D3 (p. 206); emanation freshly condensed: no helium; after 4 days helium (p. 207); confirmed once more. Inference (helium is produced by the emanation) is stated only as a title. Gaps: no quantity, no rate, no statement of element change; occluded helium excluded only by the fresh-sample test.
+- B:Ramsay:R6 (1911). Volume from radioactivity -> weight by micro-balance -> M = 2 x 16 x (w/V)/1.429 -> 227, 226, 225, 220, 218 -> mean 223 -> compared with 226.4 - 4 = 222.4 (p. 536) -> "the disintegration theory receives a further confirmation" (p. 550). Gaps: no uncertainty; the volume rests on the decay law and on gamma-ray comparison; molecule = atom assumed (inert gas); three alpha particles assumed in the helium correction.
+  Derivation: PV = nRT at NTP gives M = rho x V_m; with oxygen M = 32 rho/1.429.
+
+## 6. Measured findings (four items each)
+
+| Finding | Measurement equation | Data (first print; who) | Inference | Uncertainty |
+|---|---|---|---|---|
+| He wave-length | grating or prism comparison | 587.49 (Crookes), Part 10 | D3 | none given |
+| He density | D = (w/V)(760/p)(T/273) 16/1.4296 | Part 11 table (Ramsay; Collie helped extraction) | 2.11-2.18 | Ramsay: 0.2 mg -> 0.014 in D, "certainly too high" |
+| Kr density and gamma | same; gamma formula above | Part 20 (Ramsay and Travers) | gamma 1.666; "monatomic" is the inference (flag 14) | none given |
+| Ne density 1901 | same | Part 31 (W.R. and M.W.T. independently) | 9.96 (p. 82) | none given |
+| Kr, Xe density 1901 | same | Part 31 (p. 66-67) | 40.8, 64 | none given |
+| He from radium | spectrum | Part 40 (Ramsay, Soddy) | production of helium | "within 0.5 Angstrom" for D3 |
+| Niton weight | M = 32 (w/V)/1.429 | Part 50 (Gray and Ramsay) | 223, taken as 222.4 | none given; spread 218-227 |
+
+## 7. Inputs from other persons
+- Hillebrand, Bull. U.S.G.S. 78 (1891), p. 43 and p. 55: confirmed in the scan (Part 70).
+- Crookes: wave-length (Part 70). Collie: fergusonite gas analysis, diffusion (Parts 11, 20). Baly: spectra of 1898 and 1901. Hampson, Brin's: liquid air. Ramsay-Young rule, Phil. Mag. 21, 33 and 22, 37 (1886): cited, not opened. Lord Rayleigh: refractivity apparatus, argon density 19.94 (cited, not opened here). Dewar: helium volume from radium (1911, p. 536): cited, not opened. Steele and Grant: micro-balance, Proc. R. Soc. A 82, 580 (1909): cited, not opened. Rutherford, Debierne: emanation volume: cited, not opened. Kayser; Friedlaender: helium in air (cited, not opened). Runge and Paschen; Langlet (Zeit. anorg. Chem. 10, 287): cited, not opened.
+
+## 8. Ledger entries
+
+
+### L32-C01
+- claim: Ramsay obtained a gas from cleveite showing a yellow line that Crookes measured at 587.49 and identified with D3.
+- class: content of a paper
+- source: W. Ramsay, "On a Gas showing the Spectrum of Helium, ...", Proc. R. Soc. 58, 65-67, read April 25, 1895; first printing
+- type: D
+- quote: "Mr. Crookes was so kind as to measure the wave-length of this remarkably brilliant yellow line. It is 587·49 millionths of a millimetre, and is exactly coincident with the line D3 in the solar chromosphere"
+- translation: (original English)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1895_0006, p. 66, IMG
+- limits: none
+
+### L32-C02
+- claim: Travers carried out the gas extractions of Part I as Ramsay's assistant.
+- class: tie
+- source: W. Ramsay, Proc. R. Soc. 58, 81-89 (1895), footnote p. 82
+- type: D
+- quote: "Mr. Morris Travers, my assistant, has kindly carried out all subsequent experiments on the extraction of gases."
+- translation: (original English)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1895_0010, p. 82, IMG
+- limits: none
+
+### L32-C03
+- claim: Hillebrand took the gas from uraninite for nitrogen, not for a new element.
+- class: content of a paper
+- source: W. F. Hillebrand, "On the Occurrence of Nitrogen in Uraninite", Bull. U.S. Geol. Survey 78 (1891), p. 55; first book printing
+- type: D
+- quote: "the gas afforded the fluted spectrum of pure nitrogen as brilliantly and as completely as was done by a purchased nitrogen tube"
+- translation: (original English)
+- edition opened: https://pubs.usgs.gov/bul/78/report.pdf, PDF index 54, OCR
+- limits: his later private letter (Part 10) says unexplained lines were seen
+
+### L32-C04
+- claim: Palmieri reported in 1881 a D3 line from a Vesuvius sublimate.
+- class: content of a paper
+- source: L. Palmieri, note of May 4, 1895, reprinting his note of November 1881, Rend. Acc. Napoli
+- type: D
+- quote: "ho ravvisato le righe del sodio, del potassio ed una riga lineare ben distinta che corrisponde esattamente alla riga D 3 che è quella dell' helium"
+- translation: I recognised the lines of sodium, potassium and a distinct line corresponding exactly to D3, that of helium (translation by the agent)
+- edition opened: https://www.e-rara.ch/zut/content/pagetext/29984712, SEC
+- limits: 1881 print not opened; later tests did not confirm
+
+### L32-C05
+- claim: Ramsay announced in August 1897 an undiscovered element of atomic weight 20 between helium and argon.
+- class: content of a paper
+- source: W. Ramsay, "An Undiscovered Gas", Nature 56, p. 380, August 19, 1897
+- type: D
+- quote: "There should, therefore, be an undiscovered element between helium and argon, with an atomic weight 16 units higher than than of helium, and 20 units lower than that of argon, namely 20."
+- translation: (original English)
+- edition opened: https://archive.org/details/sim_nature-uk_1897-08-19_56_1451, leaf 19, IMG
+- limits: none
+
+### L32-C06
+- claim: Ramsay and Travers reported krypton to the Royal Society on June 9, 1898.
+- class: act
+- source: Ramsay and Travers, Proc. R. Soc. 63, 405-408
+- type: D
+- quote: "we propose to call it "krypton," or "hidden.""
+- translation: (original English)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1898_0051, p. 407, IMG
+- limits: name printed as conditional
+
+### L32-C07
+- claim: Ramsay and Travers announced xenon at the British Association at Bristol in September 1898.
+- class: act
+- source: Report BA 68th meeting (1898), Trans. Section B, pp. 828-830, printed 1899
+- type: D
+- quote: "and a still heavier gas, which we have not hitherto described, which we propose to name 'xenon.'"
+- translation: (original English)
+- edition opened: https://archive.org/details/reportofbritisha99brit, OCR
+- limits: none
+
+### L32-C08
+- claim: Ramsay and Travers retracted metargon in the memoir of 1901.
+- class: content of a paper
+- source: Ramsay and Travers, Phil. Trans. A 197, 47-89 (1901), pp. 47-48
+- type: D
+- quote: "we must therefore withdraw our statements regarding this supposed gas."
+- translation: (original English)
+- edition opened: https://archive.org/details/philtrans02830191, pp. 47-48, IMG
+- limits: Schuster pointed to the carbon spectrum (Nature 58, 199; not opened)
+
+### L32-C09
+- claim: The 1901 memoir places the five inactive gases in a group of their own on the condition that they are monatomic.
+- class: content of a paper
+- source: Ramsay and Travers, Phil. Trans. A 197, p. 83
+- type: D
+- quote: "But if it be granted that they are monatomic, they form a group by themselves."
+- translation: (original English)
+- edition opened: https://archive.org/details/philtrans02830191, leaf index 36, IMG
+- limits: assumption, not proof
+
+### L32-C10
+- claim: Ramsay and Soddy saw the helium spectrum appear in condensed emanation after four days.
+- class: content of a paper
+- source: Ramsay and Soddy, Proc. R. Soc. 72, 204-207 (1903), p. 207
+- type: D
+- quote: "After standing from the 17th to the 21st inst. the helium spectrum appeared"
+- translation: (original English)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1903_0040, p. 207, IMG
+- limits: no quantity; element change not worded
+
+### L32-C11
+- claim: Rutherford lent Ramsay and Soddy 30 mg of radium bromide.
+- class: tie
+- source: Ramsay and Soddy, Proc. R. Soc. 72, p. 206
+- type: D
+- quote: "30 milligrams of radium bromide, probably four or five months old, kindly lent us by Professor Rutherford."
+- translation: (original English)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1903_0040, p. 206, IMG
+- limits: none
+
+### L32-C12
+- claim: Whytlaw-Gray and Ramsay gave 222.4 as the value expected from 226.4 minus 4.
+- class: content of a paper
+- source: Whytlaw Gray and Ramsay, Proc. R. Soc. A 84, 536-550 (1911), p. 536
+- type: D
+- quote: "then the atomic weight of the resulting niton is 226·4—4 = 222·4."
+- translation: (original English)
+- edition opened: https://archive.org/details/philtrans04560595, p. 536, IMG
+- limits: none
+
+### L32-C13
+- claim: Five weighings of niton gave atomic weights 227, 226, 225, 220, 218, mean 223.
+- class: content of a paper
+- source: Whytlaw Gray and Ramsay, Proc. R. Soc. A 84, p. 548, Table of Results
+- type: D
+- quote: "Atomic weight of niton. 227 226 225 220 218 Mean... 223"
+- translation: (table)
+- edition opened: https://archive.org/details/philtrans04560595, p. 548, IMG
+- limits: no uncertainty given
+
+### L32-C14
+- claim: Ramsay and Travers got their liquid air from Dr. Hampson.
+- class: tie
+- source: Ramsay and Travers, Proc. R. Soc. 63, 405-408 (1898), p. 406
+- type: D
+- quote: "owing to the kindness of Dr. W. Hampson, we have been furnished with about 750 cubic centimetres of liquid air"
+- translation: (original English)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1898_0051, p. 406, OCR/IMG of the first agent
+- limits: no Dewar document found
+
+### L32-C15
+- claim: Ramsay sent Lockyer a tube of the gas on March 28, 1895.
+- class: tie
+- source: J. N. Lockyer, "On the new Gas obtained from Uraninite", Proc. R. Soc. 58, p. 67 ff.
+- type: D
+- quote: "On the 28th of March, Professor Ramsay was so good as to send me a tube containing a new gas obtained by him from uraninite (cleveite)"
+- translation: (original English)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1895_0006, p. 67, IMG (first agent)
+- limits: none
+
+### L32-C16
+- claim: Hillebrand wrote to Ramsay that he had paid too little attention to lines that he could not identify.
+- class: tie
+- source: Hillebrand's private letter, printed in Ramsay, Proc. R. Soc. 58, pp. 81-82
+- type: D
+- quote: "I was a novice at spectroscopic work of this kind, and was thereby led to attach too little importance to certain observations which in the light of your discoveries deserved the utmost consideration."
+- translation: (original English)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1895_0010, pp. 81-82, IMG (first agent)
+- limits: private letter, date not printed in the report
+
+### L32-C17
+- claim: Ramsay stated in 1895 that the air certainly holds no helium.
+- class: content of a paper
+- source: Ramsay, Proc. R. Soc. 58, p. 88
+- type: D
+- quote: "That there is no helium, or at least no gas giving the line D3 in atmospheric air is certain"
+- translation: (original English)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1895_0010, p. 88, IMG (first agent)
+- limits: reversed in 1898
+
+### L32-C18
+- claim: The 1901 memoir gives the densities of the five inactive gases.
+- class: content of a paper
+- source: Ramsay and Travers, Phil. Trans. A 197, p. 82
+- type: D
+- quote: "Helium. Neon. Argon. Krypton. Xenon. 1·98 9·96 19·96 40·78 64·0"
+- translation: (table)
+- edition opened: https://archive.org/details/philtrans02830191, p. 82, IMG
+- limits: none
+
+### L32-C19
+- claim: The 1901 memoir gives atomic weights 4, 20, 40, 82, 128 on the condition of monatomic molecules.
+- class: content of a paper
+- source: Ramsay and Travers, Phil. Trans. A 197, p. 83
+- type: D
+- quote: "Helium. 4 Neon. 20 Argon. 40 Krypton. 82 Xenon. 128"
+- translation: (table)
+- edition opened: https://archive.org/details/philtrans02830191, p. 83, IMG
+- limits: rounded from twice the density
+
+### L32-C20
+- claim: Whytlaw-Gray and Ramsay concluded that the emanation has atomic weight 222.4 and that this confirms the disintegration theory.
+- class: content of a paper
+- source: Proc. R. Soc. A 84, p. 550
+- type: D
+- quote: "hence the true atomic weight of the emanation must be 222·4. This number hardly differs from the mean of the atomic weight determinations given in this paper; and the disintegration theory receives a further confirmation."
+- translation: (original English)
+- edition opened: https://archive.org/details/philtrans04560595, p. 550, IMG
+- limits: the 222·4 rests on the theory and on radium 226·4
+
+
+## 9. Episode proposals
+1. Situation: March 1895, Miers points Ramsay to Hillebrand's paper. Work: cleveite gas, D3, density and sound (pp. 65-89). Consequence: Part II, March 1896.
+2. Situation: Toronto address, August 1897, prediction of an element of atomic weight 20. Work: Hampson's liquid air, 1898 notes and BA Bristol, memoir of 1901 (p. 83). Consequence: the retraction of metargon (pp. 47-48).
+3. Situation: note received July 28, 1903. Work: helium from the emanation (pp. 204-207). Consequence: the weighing of niton, read January 12, 1911.
+
+## Ties (for the lives task)
+Travers: assistant 1895 (L32-C02), co-author 1898-1901. Crookes: tube sent, wave-length measured. Lockyer: tube sent March 28, 1895. Collie: co-worker 1895-1896. Hillebrand: letter and uraninite sent to Ramsay. Soddy: co-author 1903. Rutherford: radium lent. Whytlaw-Gray: co-author 1911 (printed "Gray"). Dewar: no document on liquid air. Palmieri: judgement in print (Ramsay, Collie, Travers 1895).
+
+## 10. Not found, not legible, open
+- Crookes's note in Chemical News 71, 151: not opened (his words in Nature 51, p. 543 are in ch32-lives.md). Ramsay's "Discovery of helium" at the same page: not opened.
+- Palmieri's 1881 print: not opened. Ramsay, Collie, Travers, J. Chem. Soc. Trans. 67, 684 (1895): extract only (SEC), not in the task list; it can matter for R3.
+- No Dewar document of supply or refusal of liquid air.
+- Cause of the two 1896 mismatches: open. Cleve and Langlet: not opened. Modern atomic weights: not sourced.
+- Memoir pp. 68-81, 84-86, 88-89: OCR only; vapour-pressure and isotherm tables not copied; plates not read.
+- 1911: pp. 537-547 and 549 are OCR only.
+- Images compared by this agent (second run): 1895 p. 85, 1896 pp. 326-327, 1898 p. 407, 1901 pp. 53, 62, 82, 83, 87, 1903 pp. 204-207, 1911 pp. 536, 548, 550, Nature p. 380.
+- Sites: pubs.usgs.gov/bul/0078 gave 404 (bul/78 opened). No refusal was bypassed.
+- Check script: code/ch32/step6-checks/companions/check_companions.py (PASS).
+
+## REPORT 36.4 People, ties and images (file ch32-lives.md)
+
+STATUS: COMPLETE
+# Chapter 32, "Argon": lives search (stage S6b)
+
+Scope: lives, ties, images. Reading key: IMG = page image opened; OCR = scan text only; SEC = secondary page or database; NO = not opened. Type D = document of the time (also a letter printed later); R = later account; H = historian or reference work.
+
+Main sources (short names used below):
+- **Strutt** = R. J. Strutt, *John William Strutt, Third Baron Rayleigh* (London: Arnold, 1924), https://archive.org/details/lifeofjohnwillia0000thir (leaf = page + 20). Son's biography: letters are D printed later, narrative is R.
+- **Tilden** = W. A. Tilden, *Sir William Ramsay ... Memorials of his Life and Work* (London: Macmillan, 1918), https://archive.org/details/sirwilliamramsay00tilduoft (leaf = page + 28 near pp. 129-178).
+
+## 1. Principal results
+
+1. **Rayleigh and Ramsay: a tie, documented in both directions**, from 20 Nov 1892 (Ramsay's letter after Rayleigh's note in *Nature*) through joint publication.
+2. **Maxwell and Strutt, 1871: a tie.** Strutt wrote on 14 Feb; Maxwell answered on 15 March. The recipient was **John W. Strutt, not yet Lord Rayleigh** (he succeeded on 14 June 1873). Correct the chapter entry.
+3. **Mendeleev and Ramsay: the entry's "public disagreement ... 1895 to 1903" is too strong.** Found: a Ramsay letter dated 25 Feb 1895 (reported by Mendeleev), Mendeleev's printed doubts and N3 hypothesis, and his printed withdrawal (book dated Oct 1902). Found no printed Ramsay answer that names Mendeleev on N3 (Ramsay with Collie and Travers printed in June 1895 that "if argon possesses the atomic weight 40, there is no place for it in the periodic table", Tilden p. 140, OCR: this states the problem and answers nobody). Class: private letter plus judgement in print, later withdrawn. Not a two-sided public dispute.
+4. **"Thomson" in the entry: take William Thomson (Lord Kelvin)** (inference). He was Ramsay's teacher, President of the Royal Society in the chair on 31 Jan 1895, spoke in that discussion, and received Rayleigh's letters. J. J. Thomson has two acts found: Rayleigh, his predecessor, negotiated the loan of an alternator from him in 1894 (Strutt p. 206, IMG), and consulted him on the prize money (letter of 14 May 1905, Strutt p. 314, OCR).
+5. **The documented argon quarrel with Dewar is Rayleigh's** (Dec 1894), restored Feb 1895. A Ramsay-Dewar dispute exists about hydrogen (1895-1898), seen here only at second hand.
+
+## 2. Tie events
+
+### 2.1 Rayleigh - Ramsay (tie)
+
+| date | act | quote or content | source | type/label |
+|---|---|---|---|---|
+| before 24 Sept 1892 (the letter in *Nature* with that date names Ramsay; Ramsay's letter of 20 Nov 1892 says "the way I told you of") | Ramsay suggests the ammonia method (conversation; son's "I think") | method was Vernon Harcourt's | Strutt pp. 187-188 | R, IMG p. 188 |
+| 20 Nov 1892 | Ramsay writes to Rayleigh | "I read your letter in Nature some weeks ago about the discordance between the densities of nitrogen prepared in the old way, and by the way I told you of." | Strutt pp. 189-190 | D, OCR |
+| after 19 Apr 1894 | Ramsay says he will try magnesium; took silence for consent | Rayleigh later: "Well, no, I did not exactly do that," | Strutt pp. 201-202 | R, IMG p. 202 |
+| 23 Apr 1894 | Ramsay to his wife: assistant Williams is at work | "We may discover a new element." | Tilden p. 129 | D, IMG |
+| 24 May 1894 (Thu) | Ramsay to Rayleigh; no answer found | "not to say anything about the gas which I think I have got. It may turn out a mare's nest" | Strutt p. 202; Tilden p. 130 adds a paragraph on a free end column of the periodic table | D, IMG |
+| 4 Aug 1894 (Sat) | Ramsay to Rayleigh, "Private" | "I have isolated the gas. Its density is 19·075 and it is not absorbed by magnesium." and "I didn't want to trespass on your preserves and yet I feel that I have done so." | Strutt pp. 203-204 | D, IMG |
+| 6 Aug 1894 (Mon) | Rayleigh answers from Terling | "I believe that I too have isolated the gas, though in miserably small quantities." "My own feeling is that the only solution is a joint publication." | Strutt pp. 204-205 | D, IMG |
+| 7 Aug 1894 (Tue) | Ramsay accepts | "I think that joint publication would be the best course, and I am much obliged to you for suggesting it" | Strutt p. 205 | D, IMG |
+| 13 Aug 1894 (Mon) | Oral announcement, British Association, Oxford, joint session of Sections A and B; Roscoe congratulates | "On Monday a large audience assembled to hear the announcement by Lord Rayleigh and Prof. Ramsay of the existence of a new gas in the atmosphere." | *Nature* 50, 23 Aug 1894, p. 410 (leaf 13); report also 16 Aug 1894 | D, IMG |
+| 23 Sept 1894 | Ramsay's weekend at Terling; "It was the first time I saw him" (the son); division of work; 23 Sept was a Sunday | Rayleigh: "But I don't believe it has any," (chemical properties) | Strutt p. 209 | R, IMG |
+| 15 Nov 1894 | Rayleigh visits Ramsay's laboratory, 11 to 3 | "saw that my plan beats his hollow" (Ramsay to his wife, 16 Nov) | Tilden p. 133 | D, IMG |
+| mid-Dec 1894; 26 Jan 1895 | Weekends at Terling; Rayleigh tones down Ramsay's inference from the specific heats | "toning down what Ramsay had written" | Strutt pp. 216-218 | R, IMG p. 218 |
+| 31 Jan 1895 (Thu) | Joint paper, Royal Society special meeting, London University theatre | "The LORD KELVIN ... President, in the Chair" | *Proc. R. Soc.* 57, meeting of 31 Jan 1895 (archive.org per_proceedings-..._57); Tilden p. 134; *Nature* 51, 7 Feb 1895, pp. 337 ff. | D, OCR; R, IMG; D, OCR |
+| about 24 March 1895 | Ramsay invites Rayleigh to join the helium work; Rayleigh declines | | Strutt p. 224 | R, OCR |
+| Dec 1904 | Both at Stockholm; they travel home together | "Last night Ramsay and I dined at the palace" | Strutt pp. 313-314 | D, OCR |
+
+Further ties from the paper task (read on page images by the ch32-nitrogen agent, not reopened here):
+- Ammonia method: *Nature* 46, 29 Sept 1892, p. 512, "suggested to me by Prof. Ramsay" (D). *Proc. R. Soc.* 55 (1894) p. 340 calls it "Lupton's method" and does not name Ramsay. The 1895 Royal Institution lecture (first printing *Notices of the Proceedings of the Royal Institution* 14, p. 524, see ch32-nitrogen.md; reprint *Sci. Papers* 4, p. 188) says it "originated with Mr Vernon Harcourt, of Oxford". This confirms the Ramsay suggestion from a document of 1892.
+- Replies to the 1892 letter: the lecture (p. 189) speaks of "Several persons who wrote to me privately" and names none. No printed reply found by OCR word search of *Nature*, 6 Oct 1892 to 26 Jan 1893.
+- Gordon (Rayleigh's assistant): *Proc. R. Soc.* 50 (1892) p. 463, "Mr. Gordon, who has assisted me throughout"; *Phil. Trans.* A 204 (1905) p. 356, "the late Mr. Gordon, who also took a large part in the observations". The argon paper (p. 237) thanks Gordon, Kellas, Matthews and Percy Williams.
+- Thorpe suggested the urea experiments (argon paper, p. 187).
+
+Usual stories tested:
+- "Ramsay took over Rayleigh's problem without leave": leave is disputed (row "after 19 Apr"); Ramsay's own letter of 4 Aug says he feels he trespassed. State both.
+- "Who pointed to Cavendish": Rayleigh's lecture of 1895 credits Dewar; Ramsay's letter of 28 Nov 1898 claims that he did (Tilden p. 127 footnote, OCR). C. V. Boys's letter of 3 June 1915 supports Dewar (Strutt pp. 193-195, OCR). Competing accounts.
+
+### 2.2 Maxwell - Strutt, 1871 (tie)
+
+Strutt pp. 48-49 (IMG, D printed later).
+- 14 Feb 1871 (Trinity College): "When I came here last Friday I found every one talking about the new professorship and hoping that you would come." "I hope you may be induced to come ; if not I cannot imagine who it is to be."
+- 15 March 1871, Maxwell: "Many thanks for your good wishes with respect to the new professorship. ... I hope you will be in Cambridge occasionally yourself for it will need a good deal of effort to make Exp. Physics bite into our university system which is so continuous and complete without it."
+- Later: Rayleigh took the Cavendish chair after Maxwell's death (1879-1884). "It would fit pretty well with the agricultural depression." (to his mother, Terling, 17 Nov 1879, Strutt p. 100, IMG.) Earlier entry: LIVES.md L28-V1, L28-V2.
+
+### 2.3 Mendeleev - Ramsay
+
+| date | act | quote | source | type/label |
+|---|---|---|---|---|
+| 1884 (letter of 4 May) | They meet at a London chemists' dinner | "'Ich bin Mendeleeff.' I did not say, 'Ich bin Ramsay,' but 'Ich heisse Ramsay'" | Tilden pp. 88-89 | D, OCR |
+| Feb 1895 | Mendeleev writes doubts in *Principles* | "I permit myself to express some doubt as to whether the molecule of argon contains but one atom." and "It appears to me simpler to assume that argon contains N3" | *Principles of Chemistry*, Collier reprint (New York, 1901) of the English translation, pp. 496 n. 11 and 497 n. 12, https://archive.org/details/principlesofchem00menduoft, leaves 232-233 | D (later printing), IMG |
+| 25 Feb 1895 | Ramsay writes to Mendeleev | "the periodic classification entirely corresponds to its (argon's) atomic weight, and that it even gives a fresh proof of the periodic law" | same, p. 497; Mendeleev says he received it "on the 29th of that month" (printed so; February 1895 had 28 days; possible cause, not checked: an Old Style "February" at the receiving end, or a misprint) | D as quoted by the recipient, IMG |
+| 14 March 1895 (calendar style not stated) | Russian Chemical Society: Mendeleev on argon; mentions a Ramsay letter | "the body finds its place in the periodic system" | *Nature* 51, 4 April 1895, p. 543, "Professor Mendeléeff on Argon", https://archive.org/details/sim_nature-uk_1895-04-04_51_1327, leaf 14 | D, IMG |
+| Oct 1902 (date at end of text, OCR); English 1904 | Mendeleev withdraws N3 | "I have now long discarded this and consider argon to be an independent element, as Ramsay held it to be from the very beginning." | *An Attempt towards a Chemical Conception of the Ether* (London: Longmans, 1904), p. 19, https://archive.org/details/cu31924012371096, leaf 26 | D, IMG |
+
+Not found: a Ramsay printed answer naming Mendeleev on N3 (searched: Tilden OCR; Ramsay, *The Gases of the Atmosphere*, 1902 edition; all 54 issues of *Nature* vols 50-51, 1894-95, for "Mendel" near "Ramsay"; vol. 52 and later not searched). *Gases of the Atmosphere* discusses N3 as a possibility without that name found beside it (OCR). No visit of Ramsay to Russia found.
+
+### 2.4 Kelvin ("Thomson")
+
+- 17 Nov 1879: "Sir William Thomson wrote" to Rayleigh that he stays in Glasgow, and supports Rayleigh for the Cavendish chair: "If you could see your way to take the Chair it would I am sure be much for the benefit of the university" (Strutt pp. 99-100, IMG).
+- About 1869-70: Ramsay attends William Thomson's lectures and works in his laboratory (Tilden pp. 29-31, IMG p. 31; R).
+- 11 Nov 1894 and other dates: Rayleigh writes to Kelvin on argon (Strutt pp. 215-216, OCR); 26 Oct 1894: "Kelvin tells me that some German chemists have been jeering (privately)" (p. 211, OCR).
+- 31 Jan 1895: chairs the meeting and speaks: he "did not admit that a spherical atom could fulfil that condition" (the ratio "exactly 1·66"); only a Boscovich point could give "rigorously the ratio 1·66" (*Nature* 51, 7 Feb 1895, p. 356, discussion, D, IMG, compared 2026-12-22).
+- End 1903-1904: proposes Rayleigh for the Nobel prize (Strutt pp. 313-314, OCR, R). July 1900: photographed with Rayleigh in the Terling laboratory (plate list of Strutt, OCR).
+- 1886: Rayleigh to Kelvin, 14 Nov, on economies on the estate (Strutt pp. 183-184, OCR).
+
+### 2.5 Ramsay and the others
+
+| pair | class | documents |
+|---|---|---|
+| Travers | tie (assistant, co-author) | 1894: Travers "became assistant in place of Dr. Walker" (Tilden, OCR). 1895: Ramsay, Collie, Travers, *Trans. Chem. Soc.* (argon has no place in the table if A = 40; Tilden OCR). 9 June 1898: Ramsay and Travers, "On a New Constituent of Atmospheric Air", listed in *Nature* 58 of that date (OCR). 20 May 1907: Ramsay to Travers, "I have got lithium from copper for the third time" (Tilden pp. 166 ff., D, OCR). |
+| Soddy | tie (co-workers, London 1903) | Ramsay and Soddy, "Experiments in Radio-activity, and the Production of Helium from Radium", received 28 July 1903, *Nature* 68, 13 Aug 1903, pp. 354-355 (D, IMG p. 354). Tilden says Soddy came "in the autumn of 1903": the received date contradicts that. The work at Montreal was Soddy with Rutherford (cited in the 1903 paper: *Phil. Mag.* 1902, 1903), not Ramsay. |
+| Whytlaw-Gray | tie (assistant, co-worker) | density of the radium emanation, begun soon after 1908, "with the assistance of Dr. Whytlaw Gray" (Tilden p. 160, IMG). The 1911 paper was opened by the companions task (ch32-companions.md, Part 50). |
+| Crookes | tie (spectra) | March 1895: "I sent a tube of the gas to Mr. Crookes, who has identified the yellow line" (Ramsay, *Nature* 51, p. 543, IMG); Crookes: "By the kindness of Prof. Ramsay I have been enabled to examine..." Crookes also wrote to Rayleigh on 20 April 1894 (Strutt p. 197, OCR). |
+| Dewar (with Rayleigh) | tie, quarrel | Dewar's letters in *The Times*, 15 and 16 Aug 1894; 4 Dec 1894: "Am I right in assuming that your substance is substantially identical with the Ramsay product ? ?"; Rayleigh, 5 Dec: they work "in concert"; Dewar, 6 Dec, conciliatory; restored Feb 1895 (Strutt pp. 212-215; p. 212 IMG, rest OCR). |
+| Dewar (with Ramsay) | public dispute, second hand | Ramsay backed Olszewski's priority on hydrogen (Chemical Society 19 Dec 1895; Royal Society 12 May 1898). Source opened: Wojtaszek, Adwentowski and Pasternak, *Kwart. Hist. Nauki Tech.* 1 (1956) 539-561, which prints Ramsay's letter of 12 May 1898 in Polish (SEC). Original English and the meeting reports: not opened. |
+
+## 3. Life sheets
+
+### 3.1 Rayleigh (core)
+
+| date | event | source | label |
+|---|---|---|---|
+| 12 Nov 1842 | born at Langford, "a seven months' child" | Strutt p. 8 | OCR |
+| 1865 | Senior Wrangler (the fellowship of Trinity appears in the 1871 row) | Strutt | OCR |
+| 1871 | marries Evelyn Balfour (19 July), gives up the fellowship | Strutt p. 57 | OCR |
+| 1872 | rheumatic fever (105°F); Nile voyage from about 12 Dec | Strutt pp. 57-63 | OCR |
+| 14 June 1873 | father dies; third Baron | LIVES.md L28-V2 | - |
+| 1879-1884 | Cavendish professor; resigns after the Montreal meeting | Strutt pp. 147-148 | OCR |
+| 1876-1919 | brother Edward manages the estate from 1876; dairy herd about 12 to about 800 cows | Strutt pp. 183-184 | OCR |
+| Apr 1887 | accepts the chair of natural philosophy, Royal Institution | Strutt about p. 231 | OCR |
+| 1894-95 | argon | section 2.1 | |
+| 1904 | Nobel physics, awarded 8 Nov; gives about £7,700 to Cambridge | api.nobelprize.org; Strutt p. 314 | SEC; OCR |
+| June 1908 | Chancellor of Cambridge (plate) | Strutt plate list | OCR |
+| 30 June 1919 | dies at Terling; dictated the end of a paper on 25 June | Strutt pp. 371-373 | OCR |
+
+Marks. Whole life: found (family, training, route, late years, death). Money: landed estate; decision on the chair tied to the agricultural depression. Setback and outcome: fever of 1872, recovery with the Nile voyage; farm losses, met by dairying. Change: experimental chair 1879, then private laboratory from 1884. Stakes: his notebooks of the argon period were destroyed by him; the son finds the 1892 and 1895 accounts "difficult to reconcile" (p. 188 footnote, IMG).
+
+Nobel 1904, printed citation (SEC, API of nobelprize.org): "for his investigations of the densities of the most important gases and for his discovery of argon in connection with these studies". *Les Prix Nobel en 1904* (the Commons credit of the Ramsay photograph dates the volume 1907): not found on archive.org.
+
+### 3.2 Ramsay (core)
+
+| date | event | source | label |
+|---|---|---|---|
+| 2 Oct 1852 | born, Queen's Crescent, Glasgow; only child | Tilden p. 9 n. | OCR |
+| about 1869-70 | Tatlock's laboratory; Thomson's lectures and laboratory | Tilden pp. 29-31 | IMG p. 31 |
+| 1871 | Tübingen (Fittig), April; PhD dissertation printed 1872 | Tilden p. 31 ff. | IMG/OCR |
+| 1874 | tutorial assistant, Anderson's College | Tilden | OCR |
+| 1880; 1881 | professor, then Principal, University College Bristol; marries Margaret Buchanan, Aug 1881 | Tilden chronology | OCR |
+| 1884-86 | Bristol deficit (about £500 in 1884); offers to cut his own salary | Tilden pp. 89-90 | OCR |
+| 1887 | chair of chemistry, University College London | Tilden | OCR |
+| 30 Nov 1895 | Davy Medal | Tilden | OCR |
+| 1904 | Nobel chemistry, awarded 8 Nov | api.nobelprize.org | SEC |
+| 1907 | reports lithium from copper | Tilden pp. 164-168 | OCR |
+| 23 July 1916 (Sun) | dies | Tilden pp. 192-193 | OCR |
+
+Marks. Whole life: found. Money: salary as Principal (not less than £250 above the professor's pay), Bristol deficit. Setback and outcome: the transmutation claim of 1907; Tilden's text shows doubt about impurities; that later work did not confirm it is from general knowledge and **not checked here**. Change: organic chemistry to physical chemistry and gases. Stakes: priority (letter of 24 May 1894).
+
+Nobel 1904 citation (SEC): "in recognition of his services in the discovery of the inert gaseous elements in air, and his determination of their place in the periodic system".
+
+### 3.3 Supporting and brief persons
+
+Dates are from reference pages (SEC: English Wikipedia introductions, read 2026-12-21; they give birth and death days too); **none confirmed from a document**. The script `dates.py` uses these SEC days.
+
+| person | years | role here | marks found |
+|---|---|---|---|
+| Travers | 1872-1961 | assistant 1894, co-author 1898; later first director of the Indian Institute of Science (SEC) | route; other marks not searched in a primary source |
+| Soddy | 1877-1956 | London 1903; Nobel chemistry 1921 (SEC) | route |
+| Mendeleev | 1834-1907 | see section 2.3; life in LIVES.md, chapter 25 | change: N3 (1895) to independent element (1902) |
+| Kelvin | 1824-1907 | see 2.4; life in the Thomson chapters | - |
+| Dewar | 1842-1923 | Royal Institution chemist; quarrel of 1894 | stakes: priority |
+| Crookes | 1832-1919 | spectra of argon and helium | route |
+| Whytlaw-Gray | 1877-1958 | emanation density with Ramsay | route |
+
+## 4. Chapter timeline
+
+1785 Cavendish's bubble. 1871 Feb-Mar, Strutt-Maxwell letters. 1876 Kundt and Warburg. 1884 Ramsay meets Mendeleev. 1892 Rayleigh's letter in *Nature*; Ramsay writes 20 Nov. 1894: 19 Apr paper on the anomaly; 24 May, 4, 6, 7 Aug letters; 13 Aug Oxford; 23 Sept Terling; 15 Nov London; 4-6 Dec Dewar letters. 1895: 26 Jan Terling; 31 Jan Royal Society; 25 Feb Ramsay to Mendeleev; 14 Mar Mendeleev in Russia; March helium; 4 Apr *Nature* p. 543. 1898: June, Ramsay and Travers. 1902 Oct, Mendeleev's text on the ether. 1903: 28 July, Ramsay and Soddy received. 1904 Nobel prizes. 1911 emanation density (read in ch32-companions.md, Part 50). 1916, 1919 deaths.
+
+## 5. Images
+
+Licence is the short name, templates and categories of the Commons file page, read by API on 2026-12-21. None was downloaded into ROOT. Before use, open each file page once.
+
+| image | link (commons.wikimedia.org/wiki/...) | maker, death year | date | licence as stated | W1b verdict and caveat |
+|---|---|---|---|---|---|
+| Rayleigh, oil portrait, Trinity College | File:Philip_Edward_Burne-Jones_(1861-1926)_-_John_William_Strutt_(1842–1919),_3rd_Baron_Rayleigh,_Fellow,_Experimental_and_Mathematical_Physicist_-_TC_Oils_P_187_-_Trinity_College.jpg | Philip Burne-Jones, d. 1926 | 1921 | Public domain | PASS. 672 px; source Art UK |
+| Rayleigh, photograph from the Royal Society obituary | File:John_William_Strutt.jpg | unknown | published 1921 | Public domain | FAIL: tagged PD-US only. PD by anonymous publication; confirm no photographer is named |
+| Evelyn Rayleigh | File:Evelyn_Strutt_(1846–1934).png | Fred Spalding (firm) | The Sketch, 14 Oct 1896 | Public domain | HOLD: maker's death year not fixed |
+| Family group with Balfour | File:Robert_John_Strutt_(1875–1947),_Arthur_Balfour_(1848–1930),_John_William_Strutt_(1842–1919),_and_Evelyn_Strutt_(1846–1934).png | same | same | Public domain | HOLD: same |
+| Ramsay | File:William_Ramsay.jpg | Elliott & Fry (firm) | published in Les Prix Nobel, 1907 | Public domain | HOLD: tagged PD-Sweden-photo and PD-US; British maker. 280 px only |
+| Ramsay | File:Portrait_of_William_Ramsay_(1852-1916),_Chemist_(2551068777).jpg | not given (Smithsonian) | not given | "No restrictions" | FAIL: **not a PD mark: do not use** until maker and date are known |
+| Ramsay, Vanity Fair caricature | File:Ramsay_william_h1.jpg | Leslie Ward, d. 1922 | 2 Dec 1908 | Public domain | PASS. |
+| Mendeleev | File:Portrait_of_Dmitri_Mendeleev_(1834-1907)_-_DPLA_-_ae210f544ed4861e0ade236c6f2ca91e.jpg | not given | about 1900 | Public domain | FAIL: tagged PD-US only. maker unknown: fails the portrait rule unless anonymous publication is shown |
+| Dewar, painting | File:Thomas_W._Dewar_-_Sir_James_Dewar,_1842_–_1923._Chemist_-_PG_603_-_National_Galleries_of_Scotland.jpg | T. W. Dewar, death year to confirm | 1900 | Public domain | HOLD until the painter's death year is read. 600 px |
+| Crookes | File:Portrait_of_Sir_William_Crookes,_O.M.,_age_79.tiff | from Fournier d'Albe's book (d. 1933) | published 1923 | Public domain | HOLD: photographer not named; Wellcome files are CC BY: excluded |
+| Soddy | File:Portrait_of_Frederick_Soddy.jpg | not stated | no later than 1912 | Public domain | FAIL: tagged PD-US only. from Current Literature |
+| Travers | File:Morris_Travers.jpg | Cyclopedia Publishing Co., Calcutta | 1909 | Public domain | HOLD: tagged PD-India only. publication-anonymous |
+| Kelvin, about 1895 | File:ETH-BIB-Lord_Kelvin_,_William_Thomson_(1824-1907)-Portrait-Portr_09529.tif | unknown | about 1895 | Public domain | HOLD: maker unknown |
+
+Book plates (archive.org scans, not downloaded):
+- Strutt 1924, **PASS** (maker and death year known, published 1924): facing p. 10, Rayleigh with Charles Richardson in the Terling conservatory, about 1865, "by the subject of this biography" (d. 1919); facing p. 44, self-portrait 1870 (same); Kelvin and Rayleigh in the Terling laboratory, July 1900, by Prof. A. G. Webster (d. 1923, SEC). Plate list read as OCR; plate leaves not opened.
+- Strutt 1924, HOLD (maker not named): frontispiece Rayleigh 1901; Chancellor's installation, June 1908.
+- Tilden 1918: frontispiece portrait of Ramsay (leaf near 1); maker not read.
+- *Principles*, ether book: title pages, leaves before the text.
+- Argon paper in Rayleigh, *Scientific Papers* vol. 4 (1903), https://archive.org/details/scientificpapers04rayliala, leaves about 149-156: title page of the paper and apparatus figures.
+- *Nature* 51, p. 543 (leaf 14 of the item above): the Mendeleev report; the item is a microfilm scan.
+- Travers, *The Discovery of the Rare Gases* (1928): author died 1961, in UK copyright: **do not use**.
+- Terling Place: no photograph with an allowed licence found (Commons hits are CC BY-SA and show the village). Royal Society meeting of 31 Jan 1895: no picture found. Royal Institution and University College laboratories: none found in the queries run.
+
+## 6. Not in the record, and doubts
+
+- Both Royal Society meetings (19 April 1894, *Proc.* 55; 31 Jan 1895, *Proc.* 57) name Kelvin in the chair (OCR).
+- No answer to Ramsay's letter of 24 May 1894 found.
+- Ramsay's letter of 25 Feb 1895: original not found; only Mendeleev's quotation. The date of receipt as printed is impossible.
+- The 1901 Collier reprint's Russian edition number (6th, inferred from the Longmans advertisement in the ether book) was not read on its title page.
+- *Les Prix Nobel en 1904*: not found.
+- Travers, *A Life of Sir William Ramsay* (1956): in copyright, not opened.
+- Ramsay-Dewar: primary reports not opened.
+- Supporting and brief persons: dates and whole lives rest on reference pages; no life sheet from documents.
+- "Six months in Kelvin's laboratory" (EVIDENCE.md line 171): the length was not found in Tilden pp. 29-31.
+
+## 7. Ledger
+
+### L32-V01
+- claim: Ramsay wrote to Rayleigh on 4 August 1894 that he had isolated the gas.
+- class: act
+- source: Ramsay to Rayleigh, 4 Aug 1894, in Strutt 1924, pp. 203-204; reprint of a letter.
+- type: D
+- quote: "I have isolated the gas. Its density is 19·075 and it is not absorbed by magnesium."
+- translation: original English.
+- edition opened: https://archive.org/details/lifeofjohnwillia0000thir, leaf 223-224, IMG
+- limits: printed by Rayleigh's son. The argon paper prints 19·086 for a density of this stage of the work; the sources read do not explain the difference from 19·075.
+
+### L32-V02
+- claim: Rayleigh proposed joint publication on 6 August 1894.
+- class: tie
+- source: Rayleigh to Ramsay, 6 Aug 1894, in Strutt 1924, pp. 204-205.
+- type: D
+- quote: "My own feeling is that the only solution is a joint publication."
+- translation: original English.
+- edition opened: same item, leaf 224-225, IMG
+- limits: none.
+
+### L32-V03
+- claim: Ramsay accepted joint publication on 7 August 1894.
+- class: tie
+- source: Ramsay to Rayleigh, 7 Aug 1894, in Strutt 1924, p. 205.
+- type: D
+- quote: "I think that joint publication would be the best course, and I am much obliged to you for suggesting it"
+- translation: original English.
+- edition opened: same item, leaf 225, IMG
+- limits: none.
+
+### L32-V04
+- claim: Rayleigh and Ramsay announced the new gas at Oxford on Monday 13 August 1894.
+- class: date
+- source: Nature 50, 23 Aug 1894, British Association report.
+- type: D
+- quote: "On Monday a large audience assembled to hear the announcement by Lord Rayleigh and Prof. Ramsay of the existence of a new gas in the atmosphere."
+- translation: original English.
+- edition opened: https://archive.org/details/sim_nature-uk_1894-08-23_50_1295, p. 410, leaf 13, IMG
+- limits: the date is computed from "Monday" and Strutt p. 205.
+
+### L32-V05
+- claim: Maxwell answered Strutt's good wishes on the new chair on 15 March 1871.
+- class: tie
+- source: Maxwell to J. W. Strutt, 15 March 1871, in Strutt 1924, p. 49.
+- type: D
+- quote: "I hope you will be in Cambridge occasionally yourself for it will need a good deal of effort to make Exp. Physics bite into our university system"
+- translation: original English.
+- edition opened: https://archive.org/details/lifeofjohnwillia0000thir, leaf 69, IMG
+- limits: printed by Strutt's son.
+
+### L32-V06
+- claim: Mendeleev wrote in February 1895 that it appeared simpler to him that argon contains N3.
+- class: quote
+- source: Mendeleev, Principles of Chemistry, Appendix III, p. 497 note; Collier reprint 1901.
+- type: D
+- quote: "It appears to me simpler to assume that argon contains N3"
+- translation: English of the edition; Russian not opened.
+- edition opened: https://archive.org/details/principlesofchem00menduoft, leaf 233, IMG
+- limits: later printing of the translation.
+
+### L32-V07
+- claim: Ramsay sent Mendeleev a letter dated 25 February 1895 saying that argon fits the periodic classification.
+- class: tie
+- source: same page as L32-V06, Mendeleev's added paragraph.
+- type: D
+- quote: "the periodic classification entirely corresponds to its (argon's) atomic weight, and that it even gives a fresh proof of the periodic law"
+- translation: English as printed.
+- edition opened: same, leaf 233, IMG
+- limits: known only through the recipient; the printed receipt date "29th of that month" is impossible.
+
+### L32-V08
+- claim: Mendeleev later stated that he had discarded the N3 view.
+- class: quote
+- source: Mendeleev, An Attempt towards a Chemical Conception of the Ether, London 1904, p. 19; text dated October 1902.
+- type: D
+- quote: "I have now long discarded this and consider argon to be an independent element, as Ramsay held it to be from the very beginning."
+- translation: G. Kamensky's English.
+- edition opened: https://archive.org/details/cu31924012371096, leaf 26, IMG
+- limits: the date of the change is not stated.
+
+### L32-V09
+- claim: Lord Kelvin was in the chair at the Royal Society meeting of 31 January 1895.
+- class: act
+- source: Tilden 1918, p. 134.
+- type: R
+- quote: "The President, Lord Kelvin, was in the chair"
+- translation: original English.
+- edition opened: https://archive.org/details/sirwilliamramsay00tilduoft, p. 134, leaf 162, IMG
+- limits: Proc. R. Soc. 57 (OCR) says the same.
+
+### L32-V10
+- claim: Ramsay sent Crookes a tube of the gas from cleveite, and Crookes identified the helium line.
+- class: tie
+- source: Ramsay's paper as printed in Nature 51, 4 April 1895, p. 543.
+- type: D
+- quote: "I sent a tube of the gas to Mr. Crookes, who has identified the yellow line"
+- translation: original English.
+- edition opened: https://archive.org/details/sim_nature-uk_1895-04-04_51_1327, leaf 14, IMG
+- limits: none.
+
+### L32-V11
+- claim: Ramsay and Soddy's paper on helium from radium was received by the Royal Society on 28 July 1903.
+- class: date
+- source: Nature 68, 13 Aug 1903, pp. 354-355.
+- type: D
+- quote: "Received at the Royal Scciety July 28."
+- translation: original English ("Scciety" is the printer's error).
+- edition opened: https://archive.org/details/sim_nature-uk_1903-08-13_68_1763, p. 354, leaf 17, IMG
+- limits: Tilden puts Soddy's arrival in autumn 1903.
+
+### L32-V12
+- claim: Nature reported on 4 April 1895 that Mendeleev had a letter from Ramsay saying that argon finds its place in the periodic system.
+- class: tie
+- source: Nature 51, 4 April 1895, p. 543, "Professor Mendeléeff on Argon".
+- type: D
+- quote: "the body finds its place in the periodic system"
+- translation: original English of the report.
+- edition opened: https://archive.org/details/sim_nature-uk_1895-04-04_51_1327, leaf 14, IMG
+- limits: the calendar style of the meeting date (14 March) is not stated.
+
+### L32-V13
+- claim: Sir William Thomson supported Rayleigh for the Cavendish chair in a letter of 17 November 1879.
+- class: tie
+- source: William Thomson to Rayleigh, 17 Nov 1879, in Strutt 1924, pp. 99-100.
+- type: D
+- quote: "If you could see your way to take the Chair it would I am sure be much for the benefit of the university"
+- translation: original English.
+- edition opened: https://archive.org/details/lifeofjohnwillia0000thir, leaves 119-120, IMG
+- limits: printed by Rayleigh's son.
+
+### L32-V14
+- claim: Dewar asked Rayleigh on 4 December 1894 whether his substance was the same as the Ramsay product.
+- class: tie
+- source: Dewar to Rayleigh, 4 Dec 1894, in Strutt 1924, p. 212.
+- type: D
+- quote: "Am I right in assuming that your substance is substantially identical with the Ramsay product ? ?"
+- translation: original English.
+- edition opened: https://archive.org/details/lifeofjohnwillia0000thir, leaf 232, IMG
+- limits: the replies (pp. 213-215) were read as OCR.
+
+### L32-V15
+- claim: Rayleigh negotiated with J. J. Thomson the loan of an alternator for the argon work.
+- class: act
+- source: Strutt 1924, p. 206.
+- type: R
+- quote: "He negotiated with his successor, J. J. Thomson, the loan of a de Meritens' permanent magnet alternator"
+- translation: original English.
+- edition opened: https://archive.org/details/lifeofjohnwillia0000thir, leaf 226, IMG
+- limits: the sentence continues on p. 207. The loan itself is also stated in the argon paper, Phil. Trans. A 186, p. 215: "a DE MERITENS alternator, kindly lent by Professor J. J. THOMSON" (type D, IMG).
+
+## Chapter 32 source briefs
+
+### BRIEF-common.md
+
+# Common brief for the step 6 agents: chapter 32, "Argon"
+
+You do source research (stage S6b of `PIPELINE.md`). You write no chapter text. ROOT = `~/Downloads/my_history_book`.
+Read this file first, then `BRIEF-paper.md` (paper tasks only), then your `TASK-<name>.md`, all in `ROOT/.ignore/step6/ch32/`. Read `ROOT/HANDOFF.md` lines 1 to 75 (the rules of the book) and the Chapter 32 entry in `ROOT/CHAPTER-LIST.md`.
+
+## The book
+
+One book on the history and the science of heat, steam and atoms, 1662 to 1911, with two threads in the same sections: a documented history of the persons (lives, joint work, letters, quarrels), and a post-graduate textbook that proves each result in full from the original publications. An experimental result is not a proof: it gets the measurement equation, the data, the inference and the uncertainty, with the label "measured finding". A relation between two persons is shown only when a document shows that the two persons acted on each other. A citation is never a relation.
+
+## The chapter
+
+Chapter 32, "Argon" (1892; 1785, 1876, 1893, 1894, 1895, 1898, 1903, 1911). Question: why is nitrogen from the air heavier than nitrogen from ammonia?
+- Core persons: Rayleigh, Ramsay. Supporting: Travers, Soddy, Mendeleev, Thomson (identify which Thomson the entry means; do not guess). Brief: Dewar, Crookes, Whytlaw-Gray.
+- Main results: (1) The two densities of nitrogen, 1892 to 1894. (2) Argon: the separation, the density and the ratio of specific heats, 1895. (3) Helium, neon, krypton, xenon and a new group of the periodic system, 1895 to 1901; Travers co-author from 1898.
+- Inputs: Cavendish's bubble of 1785 (chapter 6); Kundt and Warburg 1876; helium from radium (1903); the density of the emanation (1911).
+- Depends on chapters 6, 20 (kinetic theory, specific heats), 25 (periodic table), 28. Take from them by reference; do not redo.
+- Gives: a gas of single atoms, to chapters 35 and 38.
+
+| Task | Result ids (each id is in one task only) | Report | Ledger |
+|---|---|---|---|
+| nitrogen | B:Rayleigh:R1, B:Rayleigh:R2, B:Rayleigh:R4, B:Rayleigh:R9 | ch32-nitrogen.md | L32-N |
+| argon | B:Rayleigh:R3, B:Ramsay:R1, B:Ramsay:R2 | ch32-argon.md | L32-A |
+| companions | B:Ramsay:R3, B:Ramsay:R4, B:Ramsay:R5, B:Ramsay:R6 | ch32-companions.md | L32-C |
+| lives | none | ch32-lives.md | L32-V |
+
+The step 5 rows are in `EVIDENCE.md` `## REPORT 4.4` (from line 2873; grep "## Lord Rayleigh" and "## William Ramsay"). Several of them are labelled R (recollection): treat each as a claim to test.
+
+A later step writes the chapter from your report with no second look at the pages. Your report must hold each table, number, equation and quote that the chapter can need.
+
+## Lessons from chapters 28 and 29 (each one is a rule)
+
+1. Read the WHOLE of each main memoir of your task, not only the pages that the inventory names. A proof was missed in chapter 29 because only the known pages were read.
+2. Quote in the original language, word for word, with the printed page and the image (item and leaf). Give an English translation marked "translation by the agent".
+3. Mark the access of each item: `IMG` (compared with the page image, word for word or symbol for symbol), `OCR` (machine-read text only), `REC` (catalogue record), `SEC` (secondary page or search extract), `NO` (not opened). Never present OCR as read on the image. The OCR damages formulas and numbers (example: it gave "27/64" where the page has "√(27/64)").
+4. Recompute each printed table, row by row. Separate three cases: a misprint, a rounding, an error of the author. Say what decides the case.
+5. Give the primary data (who measured, when, in which print) apart from the averages and normalizations (who computed them).
+6. A citation is not a meeting. A printed use of a number is "use of work", not a tie.
+7. Save the report in parts, in `parts-<name>/`, as you go, so that a stop loses nothing. Then merge the parts into the report file.
+8. Ledger entries are headings `### L32-X01`, `### L32-X02`, ... (X = the letter of your task), two digits, no gaps, no repeats.
+9. The FIRST line of the report file is `STATUS: PARTIAL` (no heading above it). Change it to `STATUS: COMPLETE` only at the end.
+10. Each check script runs in less than one minute, needs no network, and ends by printing `PASS`.
+11. Web requests use a generic User-Agent (`research-client`). Put no name, e-mail address or project name of the user in a request. On HTTP 429 wait (20 s or more) and try again.
+
+## Labels for each claim in the report
+
+definition; model of the time; exact theorem (with its conditions); approximation (with its range); measured finding; historical claim; open / not found. For a historical claim add the type: D (document of the time), R (later recollection), H (historian's argument).
+
+## Rules
+
+1. Try to refute. Test each usual statement, each row of the step 5 inventory and each line of the chapter entry at the page. A wrong entry has a higher cost than an empty entry.
+2. Invent nothing. No page number, date, equation, number or quote from memory. Write "not found".
+3. Copy each table and equation from the page image. Define each symbol at its first use. A later edition or a translation is a distinct witness: name it.
+4. Do not edit any file other than your report, your parts folder and your script folder. Downloads and page images go to your scratch folder, never into ROOT.
+5. No git command that changes state. Do not start agents. Do not kill a process by name.
+6. Write UTF-8 with the Write or Edit tool, or with `python -X utf8`. Never with PowerShell Set-Content.
+7. Final message: 400 words or less: counts, flags, items not found, sites that failed, path and size of the report.
+
+## Traps of this period
+
+- **Density scales.** H = 1, O = 16, air = 1, or grams in Rayleigh's globe: record the scale of every number; 2.3103 g is a weight of the globe contents, not a density. "Atomic weight = twice the density" holds for a diatomic reference and a monatomic gas needs the argument about γ.
+- **Impure samples.** Early argon densities are corrected for residual nitrogen: give the raw number, the correction and who computed it.
+- **Corrections of weighing.** The contraction of the evacuated globe (Agamennone; Rayleigh 1888 to 1892) and buoyancy: check whether the printed tables include it.
+- **γ.** Kundt's dust figures give a ratio of wavelengths; γ = 1.66 needs the sound formula, temperature and the density of the gas. 5/3 = 1.667.
+- **Names of gases.** Niton, emanation, radon; "companions"; helium as D3 before 1895. Use the name of the time and say the modern one once.
+- **Reprints.** Rayleigh, Scientific Papers vols. 4 and 5 are later witnesses of the author; Ramsay's "The Gases of the Atmosphere" has editions of 1896, 1902, 1905, 1915: name the edition.
+- **Dates.** Date of reading, of receipt and of issue differ. Phil. Trans. vol. 186 (1895) prints "Received and Read January 31, 1895" on p. 187 (OCR).
+
+## Access route
+
+- archive.org: metadata `https://archive.org/metadata/ID` (`access-restricted-item` must not be true); text `https://archive.org/download/ID/ID_djvu.txt`; page image `https://archive.org/download/ID/page/leafN_w1000.jpg` (save it, then open it with the Read tool).
+- Page to leaf: `https://archive.org/download/ID/ID_page_numbers.json` gives `leafNum` for each printed page where the scan was indexed. The leaf numbers in your task come from this file, NOT from a page image. Test the rule on one known page of each item before you rely on it. `leafN` and `nN` in a URL can differ (skipped leaves).
+- **Leaf numbers.** The leaf numbers of `page_numbers.json` were checked on images for items `sim_zeitschrift_physikalische_chemie_1888_2` (p. 613 = leaf 628), `..._1889_4` (p. 148 = leaf 161), `..._1895_18` (p. 305 = leaf 314) and `..._1887_1` (p. 642 = leaf 647). The position of a page in `hocr_pageindex.json.gz` is NOT the image leaf in these items (it differs by 11 to 29): do not use it in an image URL.
+- Where no json exists (items `paper-doi-...` and `philtrans...`), the article is a file of its own: render the PDF of the item with PyMuPDF (`import fitz`) and read the images. These items are JSTOR scans: read them; never take a book image from them.
+- Find an item: `https://archive.org/advancedsearch.php?q=title:(...)&fl[]=identifier&fl[]=title&fl[]=volume&fl[]=date&rows=50&output=json`. Titles are often generic ("Annalen der Physik und Chemie 1896: Vol 57 Iss 1"): search by `identifier:sim_...*`.
+- Refused plain requests in step 5: Gallica pages, BHL, HathiTrust, royalsocietypublishing.org, Google Books. Gallica images open on `openapi.bnf.fr` IIIF. Exa search helps to find other copies (ToolSearch `select:mcp__claude_ai_Exa__web_fetch_exa,mcp__claude_ai_Exa__web_search_exa`); what it returns is SEC or OCR, not IMG.
+- When a site refuses a request, do not go around the refusal with another fetch tool: look for the item in another library, or record it as not opened.
+- Run Python as `python -X utf8 -I`. Keep your scripts in a folder that holds no downloaded file.
+
+## Ledger entry
+
+```
+### L32-X01
+- claim: one sentence.
+- class: act | date | tie | motive | quote | content of a paper | cross-over
+- source: author, title in the original language, journal or book, volume, year, page or date of the letter; first printing or reprint.
+- type: D | R | H
+- quote: "…" (original language, word for word)
+- translation: "…" (translation by the agent | name of the translator)
+- edition opened: URL, leaf, IMG | OCR | REC | SEC | NO
+- limits: competing account, inference, or "none".
+```
+
+A tie claim or a motive claim without a quote is not valid: write "quote not obtained".
+
+## The three classes that join two persons
+
+| Class | Definition |
+|---|---|
+| Tie | The two persons act on each other: teaching, employment, money, joint work, a visit, letters, a quarrel. A dispute in print is a tie only if A writes against B by name and B answers in a document. |
+| Judgement in print | A writes about the work of B by name; no answer was found. |
+| Use of work | A uses a paper, a table or a machine of B. |
+
+### BRIEF-paper.md
+
+# Brief for the paper agents, chapter 32 (read BRIEF-common.md first)
+
+Model of the report form: `EVIDENCE.md`, `## REPORT 8.1` (grep it). Open the papers of your task in full and read each page of each main memoir on the image.
+
+## Report, in this order (line 1 is the STATUS line)
+
+1. **Summary for the main agent** (600 words or less): the argument of each paper with page ranges; then the flags: each place where a paper differs from the usual statement, from the step 5 row, or from the chapter entry.
+2. **Head of each paper**: title in the original language; journal, volume, pages (first and last, seen on the images); date read, dateline, date of issue, each with the place that states it; scan URL; page-to-leaf rule with the page on which you tested it.
+3. **Symbol table** of each paper: symbol, meaning in the words of the paper, unit, page of first use, and the symbol of the book's earlier chapters if it differs.
+4. **Page map**: for each page or pair of pages: what the author does; each equation as printed (with the paper's number, or a label `[p123-a]`); whether the step follows (your own check) or what is missing; assumptions; printed numbers and your recomputed values; persons named and the class.
+5. **Chain of each result id**: the steps from the first assumption to the result, with page and equation; each gap; what a modern proof must add, with every assumption. Give the modern derivation in full enough that a writer can copy each step, and check the algebra with SymPy or exact arithmetic.
+6. **Measured findings**, four items each: measurement equation; data from the first print (each table in full, column heads word for word) with who measured and who averaged; inference; uncertainty (the author's, or "none given"; never from printed precision alone).
+7. **Inputs from other persons**: each datum or theorem taken from another author, the citation as printed; open the cited page where your task asks and confirm the datum.
+8. **Ledger entries** (form in BRIEF-common.md).
+9. **Episode proposals** (one to three): situation (a dated document act), work (result and page range), consequence (the next dated act). No motive or cause without a document.
+10. **Not found, not legible, open**; **sites and tools** that failed.
+
+### TASK-nitrogen.md
+
+# Task nitrogen (chapter 32): the two densities of nitrogen
+
+Read `BRIEF-common.md` and `BRIEF-paper.md` in this folder first.
+
+Result ids: **B:Rayleigh:R1, B:Rayleigh:R2, B:Rayleigh:R4, B:Rayleigh:R9** (and no other id).
+
+## Outputs
+- Report: `~/Downloads/my_history_book/.ignore/step6/ch32/ch32-nitrogen.md`
+- Parts: `~/Downloads/my_history_book/.ignore/step6/ch32/parts-nitrogen/`
+- Scripts: `~/Downloads/my_history_book/code/ch32/step6-checks/nitrogen/`
+- Scratch: `~/AppData/Local/Temp/claude/s/ch32/nitrogen/`
+- Ledger prefix: `L32-N`
+
+## Sources (read each whole; the `paper-doi-...` items are one PDF each, render the pages)
+1. Lord Rayleigh, "Density of Nitrogen", Nature 46 (1892) 512–513: https://archive.org/details/paper-doi-10_1038_046512c0
+2. Lord Rayleigh, "On the Densities of the Principal Gases", Proc. R. Soc. 53 (1893) 134–149: https://archive.org/details/paper-doi-10_1098_rspl_1893_0017 (p. 134 carries the start, read March 23, OCR; a second copy is https://archive.org/details/philtrans05877836). The reprint in Scientific Papers vol. 4, https://archive.org/details/scientificpapers04rayliala , is a later witness.
+3. Lord Rayleigh, "On an Anomaly encountered in Determinations of the Density of Nitrogen Gas", Proc. R. Soc. 55 (1894) 340–344: https://archive.org/details/paper-doi-10_1098_rspl_1894_0048 (read April 19, 1894, printed on p. 340, OCR).
+4. Rayleigh and Ramsay, Phil. Trans. A 186 (1895) 187–241, section 1 only (the history and the nitrogen tables): https://archive.org/details/philtrans03853788 . The argon task owns the rest.
+5. R9: Lord Rayleigh, "On the Compressibility of Gases between One Atmosphere and Half an Atmosphere of Pressure", Phil. Trans. A 204 (1905) 351–372: https://archive.org/details/philtrans07401029 (p. 351: received January 17, read February 2, 1905, OCR). The item philtrans03546941 is a short abstract (p. 446).
+
+## Questions
+- Every weighing table in full: preparation method, dates, globe, temperature, pressure, each correction. Recompute each mean and each difference. Who weighed (Rayleigh's assistant Gordon: test).
+- R1 to R2: the size of the discrepancy, 1/1000 in 1892 against about 1/2 per cent in 1894: what changed (the oxygen in the ammonia method). Derive the two numbers. Estimate, as your calculation, what fraction of argon (with its density) explains 2.3102 against 2.2990, and compare with the percentage of argon in air that the authors give (take the figure and its page from the paper of 1895).
+- Which hypotheses did Rayleigh list for the difference, and which experiments excluded each (Nature 1892 letter; the paper of 1894)?
+- R4: the gas densities and the ratio 15.882; what enters Avogadro. R9: the deviation from Boyle's law and how it corrects molecular weights: derive the limit of low pressure with the virial expansion.
+- The measurement equation with buoyancy and globe contraction, and an uncertainty from the spread of the single runs (label yours).
+
+## Ties
+- The sentence of 1892 that the ammonia method was suggested by Ramsay; the replies of readers to the Nature letter (names). Report to the lives task.
+
+### TASK-argon.md
+
+# Task argon (chapter 32): the separation, the density and the ratio of specific heats, 1895
+
+Read `BRIEF-common.md` and `BRIEF-paper.md` in this folder first.
+
+Result ids: **B:Rayleigh:R3, B:Ramsay:R1, B:Ramsay:R2** (and no other id).
+
+## Outputs
+- Report: `~/Downloads/my_history_book/.ignore/step6/ch32/ch32-argon.md`
+- Parts: `~/Downloads/my_history_book/.ignore/step6/ch32/parts-argon/`
+- Scripts: `~/Downloads/my_history_book/code/ch32/step6-checks/argon/`
+- Scratch: `~/AppData/Local/Temp/claude/s/ch32/argon/`
+- Ledger prefix: `L32-A`
+
+## Sources
+1. Rayleigh and Ramsay, "Argon, a New Constituent of the Atmosphere", Phil. Trans. A 186 (1895) 187–241: https://archive.org/details/philtrans03853788 (PDF; p. 187 carries "Received and Read January 31, 1895", OCR). Read ALL sections and addenda, not only 1, 9, 10, 14. The abstract in Proc. R. Soc. 57: https://archive.org/details/paper-doi-10_1098_rspl_1894_0149 and https://archive.org/details/philtrans09895167 (check which text each holds).
+2. A. Kundt and E. Warburg, "Ueber die specifische Wärme des Quecksilbergases", Ann. Phys. Chem. 157 (1876) 353–369: https://archive.org/details/sim_annalen-der-physik_1876_157_3 ; p. 353 = leaf 0 of the issue (OCR: title on leaf 0, p. 356 on leaf 3). Read whole; it prints k = 1.666 about p. 356 (OCR).
+3. H. Cavendish, "Experiments on Air", Phil. Trans. 75 (1785), from p. 372 (read June 2, 1785; confirm the page range): https://archive.org/details/paper-doi-10_1098_rstl_1785_0023 ; only the residue experiment. Chapter 6 has it: grep `EVIDENCE.md` PART 11 and `ch06/` first, and do not redo.
+4. The papers on argon and helium in Proc. R. Soc. 1895 that the argon paper cites (e.g. https://archive.org/details/paper-doi-10_1098_rspl_1895_0077 "On Some Physical Properties of Argon and Helium"): open what you use.
+
+## Questions
+- Each separation method (atmolysis, magnesium, sparking with oxygen), quantities, yields, the raw and corrected densities (19.086, 20.01, 19.9, 20.6: find each, say which sample and correction); recompute every table.
+- The sound-velocity measurement: apparatus, tables of wavelengths, temperature, the formula, γ = 1.66; who did it (the step 5 statement rests on a transcription of a lecture). Derive v² = γp/ρ, the dust-tube ratio, and γ = 1 + 2/f from equipartition, with the premise that fails for diatomic vibration; why 5/3 means translation only, and what it does not exclude.
+- The argument for an element and not a compound or N3; the atomic weight near 40 against potassium 39.1; what the paper says about the periodic table and about mixtures.
+- Objections in print of 1895 that answer the paper (Mendeleev, Dewar, others): record what each claims, with the source (Nature 51, e.g. https://archive.org/details/paper-doi-10_1038_051486a0 "Argon and the Periodic System"). Report ties to the lives task.
+
+### TASK-companions.md
+
+# Task companions (chapter 32): helium, neon, krypton, xenon, radium and the emanation
+
+Read `BRIEF-common.md` and `BRIEF-paper.md` in this folder first.
+
+Result ids: **B:Ramsay:R3, B:Ramsay:R4, B:Ramsay:R5, B:Ramsay:R6** (and no other id).
+
+## Outputs
+- Report: `~/Downloads/my_history_book/.ignore/step6/ch32/ch32-companions.md`
+- Parts: `~/Downloads/my_history_book/.ignore/step6/ch32/parts-companions/`
+- Scripts: `~/Downloads/my_history_book/code/ch32/step6-checks/companions/`
+- Scratch: `~/AppData/Local/Temp/claude/s/ch32/companions/`
+- Ledger prefix: `L32-C`
+
+## Sources (read each whole; one PDF per item)
+1. W. Ramsay, "On a Gas showing the Spectrum of Helium, ...", Proc. R. Soc. 58 (1895) 65–67: https://archive.org/details/paper-doi-10_1098_rspl_1895_0006
+2. W. Ramsay, "Helium, a Gaseous Constituent of certain Minerals. Part I", Proc. R. Soc. 58, 80–89: https://archive.org/details/paper-doi-10_1098_rspl_1895_0010 ; Part II (density), vol. 59, 325–330: https://archive.org/details/paper-doi-10_1098_rspl_1895_0097
+3. Ramsay and Travers, "On a New Constituent of Atmospheric Air", Proc. R. Soc. 63 (1898) 405–408: https://archive.org/details/paper-doi-10_1098_rspl_1898_0051 ; "On the Companions of Argon", 63, 437–440: https://archive.org/details/paper-doi-10_1098_rspl_1898_0057 ; the xenon note of 1898 (not in the step 5 list: find it).
+4. Ramsay and Travers, "Argon and its Companions", Phil. Trans. A 197 (1901) 47–89: https://archive.org/details/philtrans02830191 (p. 47: received November 13, read November 15, 1900, OCR). Read all, with the plates.
+5. Ramsay and Soddy, "Experiments in Radioactivity, and the Production of Helium from Radium", Proc. R. Soc. 72 (1903), from p. 204: https://archive.org/details/paper-doi-10_1098_rspl_1903_0040 (the item metadata shows another number, "477-486": settle the pages on the image).
+6. Whytlaw-Gray and Ramsay, "The Density of Niton ('Radium Emanation') and the Disintegration Theory", Proc. R. Soc. A 84 (1911) 536–550: https://archive.org/details/philtrans04560595 (received December 13, 1910, read January 12, 1911, OCR).
+
+## Questions
+- Each gas: source material, separation, spectrum identification, density, γ, atomic weight, place in the table. Recompute every table; show the fractional-distillation data.
+- Who first showed helium from cleveite and who identified D3 (Crookes: test, with the letter or note); the terrestrial helium claims before 1895 (Hillebrand).
+- The argument that puts a whole new group into the periodic system: what was predicted before the find of neon (atomic weight), and how close.
+- 1903: what was observed, what inferred (element change); 1911: the microbalance equation, the volume, the mass, the atomic weight near 222, uncertainty; 226.4 − 4 = 222.4 as printed or not.
+- Modern checks only as labelled comparisons (atomic weights today with their source).
+
+## Ties
+- Ramsay with Travers, Soddy, Whytlaw-Gray, Crookes, Dewar (liquid air: supply or refusal, with a document): report to the lives task.
+
+### TASK-lives.md
+
+# Task lives (chapter 32)
+
+Read `BRIEF-common.md` in this folder first (BRIEF-paper.md is not for you). Result ids: none.
+
+## Persons
+- **Rayleigh, John William Strutt (1842–1919).** Core; whole life. Earlier chapters have parts (grep `LIVES.md`, `LEDGER.md` for Rayleigh and Strutt: Maxwell chapters, Waterston 1892): do not redo. Terling, the Cavendish chair 1879 to 1884, the Royal Institution, Nobel 1904.
+- **Ramsay (1852–1916).** Core; whole life. (William Ramsay the Glasgow professor in the Thomson life is a different person.)
+- Supporting: **Travers** (1872–1961), **Soddy** (1877–1956), **Mendeleev** (1834–1907; life made in chapter 25: add only 1894 to 1903), **Thomson** (the entry does not say which: J. J. Thomson or William Thomson, Lord Kelvin, who was President of the Royal Society at the reading of April 1894; decide from documents and say why).
+- Brief: **Dewar** (1842–1923), **Crookes** (1832–1919), **Whytlaw-Gray** (1877–1958).
+(Dates are claims; confirm each.)
+
+## Ties: prove or refute, each with a document
+- Rayleigh and Ramsay: the letters of 1894 (who works on what; the agreement to publish together); the Oxford British Association announcement, August 1894.
+- **Maxwell and Rayleigh, 1871** on the Cavendish chair (Maxwell to Strutt, 15 March 1871; R. J. Strutt, "John William Strutt, Third Baron Rayleigh", 1924, p. 49, https://archive.org/details/lifeofjohnwillia0000thir ; seen on the image in step 5, EVIDENCE.md about line 2540).
+- **Mendeleev and Ramsay, 1895 to 1903.** Step 5 rests on an H statement. A letter is reported in Nature 51 (doi 10.1038/051543a0: no archive.org item under that id; search the Nature 51 items for "Mendeleeff"). Ramsay's visits, Mendeleev's "Principles of Chemistry" (English editions), his printed view of argon as N3: quote each.
+- Ramsay and Travers, Soddy (Montreal, London 1903), Whytlaw-Gray; Ramsay and Dewar (the quarrel, if documented); Ramsay and Crookes (helium spectrum).
+- Family sources: a biography of Ramsay (Tilden, "Sir William Ramsay", 1918) and Travers, "A Life of Sir William Ramsay" (1956, in copyright); Travers, "The Discovery of the Rare Gases" (1928; copyright status to check). Archive.org title queries for the last found nothing.
+- Nobel 1904 for both (two prizes): the printed citations.
+
+## Outputs
+
+- Report: `~/Downloads/my_history_book/.ignore/step6/ch32/ch32-lives.md`
+- Parts: `~/Downloads/my_history_book/.ignore/step6/ch32/parts-lives/`
+- Scripts (date and age checks): `~/Downloads/my_history_book/code/ch32/step6-checks/lives/`
+- Scratch: `~/AppData/Local/Temp/claude/s/ch32/lives/`
+- Ledger prefix: `L32-V` (`### L32-V01`, ...)
+
+## Method
+
+Follow `BOOK-DESIGN.md` §3.5. A life sheet is a table of dated events, each with place, source, type (D, R, H) and access label. It shows four marks: whole life (entrance: family, money, training, route; exit: late years, death), setback with its outcome, change, stakes. An empty mark is a search task; if no document is found, say so. Read the earlier lives first and do not redo them: grep `LIVES.md` and `LEDGER.md` for each name.
+
+Then: chapter timeline; tie events (dated act, both directions, quote, type) and "no tie found" items with what was searched; usual stories that you tested and could not support; images.
+
+## Images (the user wants many: portraits, families, homes, institutions, title pages, apparatus)
+
+For each candidate give: identity and on what it rests, maker and the maker's death year, date, holder, URL, licence as the holder states it, caveat. Rules (PIPELINE.md W1b):
+- Public domain only (by age, or PD mark). No CC BY, CC BY-SA, CC BY-NC, CC0.
+- A death of the sitter does not make a portrait public domain: require the maker and death year, or a documented anonymous publication with its year.
+- Nothing that is public domain in the US only (`PD-US` by publication date). A US federal work (`PD-USGov`) is allowed.
+- No file from Gallica/BnF. No archive.org `jstor-*` (or other JSTOR) page scans. Google Books scans are allowed; prefer a non-Google scan.
+- Do not download large files into ROOT.

@@ -4,7 +4,7 @@ STATUS: COMPLETE
 
 ## 1. Summary for the main agent
 
-- R3 (helium, 1895-1896). Ramsay boiled cleveite with sulphuric acid, saw a yellow line, sent the tube to Crookes, who gave 587.49 and D3 (Parts 10, 70). Densities: at most 3.9 (1895), then 2.114-2.181 (1896). Monatomic from a sound experiment that the author himself calls irregular.
+- R3 (helium, 1895-1896). Ramsay boiled cleveite with sulphuric acid, saw a yellow line, sent the tube to Crookes, who gave 587.49 and D3 (Parts 10, 70). Densities: at most 3.9 (1895), then 2.114-2.181 (1896). "Probably monatomic" is an inference from a sound experiment that the author himself calls irregular; it needs the premise on rotation (ch32-argon.md, section 5).
 - R4 (group, 1897-1901). Prediction BEFORE the find: Toronto, August 1897, atomic weight 20, density 10 (Part 60, IMG). Krypton (June 1898), neon and "metargon" (June 1898), xenon (BA, September 1898). Memoir of 1901: densities He 1.98, Ne 9.96, Ar 19.96, Kr 40.78, Xe 64.0; argument for a new group on p. 83 (Part 32).
 - R5 (1903). Observed: helium lines in gas from radium bromide; emanation shows no helium at first and helium after four days.
 - R6 (1911). Five weighings, atomic weights 227, 226, 225, 220, 218, mean 223; 226.4 - 4 = 222.4 is printed (p. 536).
@@ -22,6 +22,8 @@ STATUS: COMPLETE
 10. Liquid air came from Hampson and Brin's, not Dewar.
 11. The memoir of 1901 says no gas heavier than xenon is likely in air (p. 48) and "the group ends here" (p. 83): the emanation (1910-11) is a later, heavier member from radium.
 12. Krypton and xenon: 1901 atomic weights 82 and 128 against modern 83.80 and 131.29 (modern, NOT SOURCED: from the agent's memory; fetch a source before print). Modern He 4.0026, Ne 20.18, Ar 39.95, also not sourced.
+13. 1911, p. 550, prints that the atomic weight of RADIUM "differs little from 222·4": a misprint for 226.4.
+14. One atom in the molecule of krypton is an inference: the ratio 1.666 shows the heat capacity, and "one atom" needs the premise that a molecule of two atoms would rotate (argon paper, p. 235). No ratio was measured for pure neon, pure krypton or xenon.
 
 ## 2. Heads of the papers
 The head of each paper (title, journal, pages, dates, scan, page-to-leaf rule) is the first paragraph of its part: Part 10 (Preliminary Note, Part I), 11 (Part II), 20 (krypton, neon), 30 (memoir), 40 (1903), 50 (1911), 60 (1897 address, BA 1898), 70.
@@ -40,7 +42,6 @@ The head of each paper (title, journal, pages, dates, scan, page-to-leaf rule) i
 | µmgrm | millionth of a milligramme (printed "µmgrm") | 10^-9 g | 1911 p. 538 | - |
 
 ## 4. Page map (the parts that follow)
-13. 1911, p. 550, prints that the atomic weight of RADIUM "differs little from 222·4": a misprint for 226.4.
 
 ## Part 10. Helium, Preliminary Note and Part I (IMG, all pages)
 
@@ -227,7 +228,7 @@ Common proof step (for R3, R4), with assumptions. (a) Ideal gas: pV = nRT. (b) S
 |---|---|---|---|---|
 | He wave-length | grating or prism comparison | 587.49 (Crookes), Part 10 | D3 | none given |
 | He density | D = (w/V)(760/p)(T/273) 16/1.4296 | Part 11 table (Ramsay; Collie helped extraction) | 2.11-2.18 | Ramsay: 0.2 mg -> 0.014 in D, "certainly too high" |
-| Kr density and gamma | same; gamma formula above | Part 20 (Ramsay and Travers) | gamma 1.666, monatomic | none given |
+| Kr density and gamma | same; gamma formula above | Part 20 (Ramsay and Travers) | gamma 1.666; "monatomic" is the inference (flag 14) | none given |
 | Ne density 1901 | same | Part 31 (W.R. and M.W.T. independently) | 9.96 (p. 82) | none given |
 | Kr, Xe density 1901 | same | Part 31 (p. 66-67) | 40.8, 64 | none given |
 | He from radium | spectrum | Part 40 (Ramsay, Soddy) | production of helium | "within 0.5 Angstrom" for D3 |

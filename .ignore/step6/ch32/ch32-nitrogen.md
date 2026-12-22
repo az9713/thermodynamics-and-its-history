@@ -460,6 +460,6 @@ Ramsay told Rayleigh of the ammonia method (1892). Correspondents on dissociatio
 - No print of Lupton or of Harcourt on the method; the identity of "Lupton" is not established.
 - The globe of H92 is not identified by number in the OCR text; whether 0.000533 g and 0.00056 g belong to the same globe is open.
 - C05 prints no critical temperature for nitrogen found by OCR word search; with 127 K (the agent's value, no source) the Berthelot factor is 1.88 against the printed ratio 1.87 (alpha -0.00030 to -0.00056). The critical value that Rayleigh used for N2 is not identified.
-- Not opened: philtrans03546941 (abstract of C05), philtrans05877836 (second copy of D93). Scientific Papers reprints of N92, D93 and C05 not compared. RI95 pp. 526-538 not read on the image.
+- Not opened: philtrans03546941 (abstract of C05), philtrans05877836 (second copy of D93). Scientific Papers reprints of N92, D93 and C05 not compared. RI95 pp. 526-538 not read on the image; the argon task read pp. 163-164 of the reprint of this lecture in Nature 52, 159-164 (13 June 1895), on the image.
 - No site refused a request.
 - Scripts: code/ch32/step6-checks/nitrogen/tables.py and compress.py (PASS).

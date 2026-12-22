@@ -40511,3 +40511,655 @@ The reports with each claim's access level are in EVIDENCE.md Part 35.
 - translation: "But this time the bull beat the torero in spite of all the torero's fencing skill." (translation by the agent)
 - edition opened: https://static.uni-graz.at/fileadmin/Wissenschaftsgeschichte/katalog.pdf, SEC
 - limits: Original print not opened.
+
+# Chapter 32, "Argon"
+
+The reports with each claim's access level are in EVIDENCE.md Part 36.
+
+## Rayleigh and the two densities of nitrogen, 1892 to 1905
+
+### L32-N01
+- claim: In September 1892 Rayleigh asked chemical readers why two preparations gave nitrogen differing by about 1/1000.
+- class: act
+- source: Rayleigh, "Density of Nitrogen", Nature 46 (1892) 512; first printing.
+- type: D
+- quote: "I am much puzzled by some recent results as to the density of nitrogen"
+- translation: (English original)
+- edition opened: https://archive.org/details/paper-doi-10_1038_046512c0 , PDF page 0, IMG
+- limits: no table.
+
+### L32-N02
+- claim: Rayleigh wrote that Ramsay suggested the ammonia method to him.
+- class: tie
+- source: same letter, p. 512.
+- type: D
+- quote: "suggested to me by Prof. Ramsay"
+- translation: (English original)
+- edition opened: as N01, IMG
+- limits: states who told him, not who devised it (see N03).
+
+### L32-N03
+- claim: In April 1895 Rayleigh wrote that the ammonia method originated with Vernon Harcourt of Oxford.
+- class: content of a paper
+- source: Rayleigh, "Argon", Royal Institution proceedings 14, p. 524; first printing.
+- type: D
+- quote: "a method of preparing the gas which originated with Mr. Vernon Harcourt, of Oxford"
+- translation: (English original)
+- edition opened: https://archive.org/details/noticesofproceed1418roya , leaf 576, IMG
+- limits: no print of Harcourt opened; not a tie.
+
+### L32-N04
+- claim: In a footnote dated 1902 in the reprint Rayleigh corrected "Lupton's method" to Harcourt.
+- class: content of a paper
+- source: Rayleigh, Scientific Papers vol. 4, p. 104, footnote; reprint.
+- type: D
+- quote: "[1902. The use of ammonia to burn atmospheric oxygen is due to Mr Vernon Harcourt.]"
+- translation: (English original)
+- edition opened: https://archive.org/details/scientificpapers04rayliala , leaf 124, IMG
+- limits: the 1894 print says "Lupton's" (Proc. R. Soc. 55, p. 340) with no citation.
+
+### L32-N05
+- claim: Rayleigh received private suggestions, from several persons, of dissociation; he names none.
+- class: act
+- source: Royal Institution proceedings 14, p. 525.
+- type: R (statement of 1895 on 1892)
+- quote: "Several persons who wrote to me privately were inclined to think that the explanation was to be sought in a partial dissociation of the nitrogen derived from ammonia."
+- translation: (English original)
+- edition opened: leaf 577, IMG
+- limits: no printed reply found in Nature, 6 Oct. 1892 to 26 Jan. 1893 (OCR word search only).
+
+### L32-N06
+- claim: In March 1893 Rayleigh reported that nitrogen wholly from ammonia may be lighter by 1/2 per cent.
+- class: content of a paper
+- source: Rayleigh, Proc. R. Soc. 53 (1893) 146.
+- type: D
+- quote: "the deficiency of weight may amount to 1/2 per cent."
+- translation: (English original)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1893_0017 , PDF page 12, IMG
+- limits: no table of these weighings.
+
+### L32-N07
+- claim: In 1894 Rayleigh tabulated chemical nitrogen lighter than atmospheric by about 11 mg in the globe.
+- class: content of a paper
+- source: Proc. R. Soc. 55 (1894) 344.
+- type: D
+- quote: "materially lighter than the above, the difference amounting to about 11 mg., or about 1/200 part of the whole"
+- translation: (English original)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1894_0048 , PDF page 4, IMG
+- limits: "four ways" counts the ammonia method, for which no table is printed (agent's inference).
+
+### L32-N08
+- claim: In 1895 the two means were 2.2990 g (chemical) and 2.3102 g (atmospheric).
+- class: content of a paper
+- source: Rayleigh and Ramsay, Phil. Trans. A 186 (1895) 187-189; repeated in Royal Institution proceedings 14, p. 525.
+- type: D
+- quote: "The five results obtained in more or less distinct ways for chemical nitrogen"
+- translation: (English original)
+- edition opened: https://archive.org/details/philtrans03853788 , IMG
+- limits: without the contraction correction of 0.0006 g.
+
+### L32-N09
+- claim: The authors rejected dissociation by the silent discharge and by storage for eight months.
+- class: content of a paper
+- source: Phil. Trans. A 186, p. 192.
+- type: D
+- quote: "it seemed not improbable that the lightness of the gas extracted from chemical compounds was to be explained by partial dissociation of nitrogen molecules N2 into detached atoms."
+- translation: (English original)
+- edition opened: as N08, IMG
+- limits: none.
+
+### L32-N10
+- claim: The authors put the argon at about 1 per cent of atmospheric nitrogen.
+- class: content of a paper
+- source: Phil. Trans. A 186, p. 214.
+- type: D
+- quote: "the argon forms approximately 1 per cent. of the 'atmospheric' nitrogen"
+- translation: (English original)
+- edition opened: as N08, IMG
+- limits: not per cent of air.
+
+### L32-N11
+- claim: Rayleigh stated in 1892 that Gordon had assisted him throughout the hydrogen-oxygen weighings.
+- class: tie
+- source: Proc. R. Soc. 50 (1892) 463.
+- type: D
+- quote: "Mr. Gordon, who has assisted me throughout"
+- translation: (English original)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1891_0058 , IMG
+- limits: not the nitrogen weighings.
+
+### L32-N12
+- claim: In 1905 Rayleigh wrote that the late Gordon made the apparatus and took a large part in the observations.
+- class: tie
+- source: Phil. Trans. A 204, p. 356, footnote.
+- type: D
+- quote: "The whole of the apparatus was made under my instructions by the late Mr. GORDON, who also took a large part in the observations."
+- translation: (English original)
+- edition opened: https://archive.org/details/philtrans07401029 , IMG
+- limits: none.
+
+### L32-N13
+- claim: Rayleigh wrote in 1905 that with Avogadro's law strictly true the atomic weight of nitrogen cannot be 14.05.
+- class: quote
+- source: Phil. Trans. A 204, p. 369.
+- type: D
+- quote: "If AVAGADRO's law be strictly true, it seems impossible that the atomic weight of nitrogen can be 14·05."
+- translation: (English original; spelling as printed)
+- edition opened: as N12, IMG
+- limits: depends on the low-pressure correction.
+
+## Rayleigh and Ramsay, Argon, 1895
+
+### L32-A01
+- claim: The body of the argon paper measures 1·644 and 1·61 and concludes "practically 1·66".
+- class: content of a paper
+- source: Rayleigh and Ramsay, "Argon, a New Constituent of the Atmosphere", Phil. Trans. A 186, 1895, p. 231; first printing.
+- type: D
+- quote: "In the wide tube, C_p : C_v :: 1·61 : 1. Hence the conclusion must be accepted that the ratio of specific heats is practically 1·66 : 1."
+- translation: "original is English"
+- edition opened: https://archive.org/details/philtrans03853788, PDF page 45, IMG
+- limits: The narrow tube gave 1·644; 1·66 is the theoretical value.
+
+### L32-A02
+- claim: Four determinations by 20 March 1895 give a mean ratio of 1·643.
+- class: content of a paper
+- source: Rayleigh and Ramsay, "Argon, a New Constituent of the Atmosphere", Phil. Trans. A 186, 1895, p. 239; addendum by Ramsay.
+- type: D
+- quote: "The general mean of these numbers is 1·643; if (3) be rejected, it is 1·648."
+- translation: "original is English"
+- edition opened: https://archive.org/details/philtrans03853788, PDF page 53, IMG
+- limits: No uncertainty given.
+
+### L32-A03
+- claim: The authors state the premise that the one-atom argument needs.
+- class: content of a paper
+- source: Rayleigh and Ramsay, "Argon, a New Constituent of the Atmosphere", Phil. Trans. A 186, 1895, p. 235.
+- type: D
+- quote: "The only alternative is to suppose that if argon molecules are di- or polyatomic, the atoms acquire no relative motion, even of rotation, a conclusion improbable in itself and one postulating the sphericity of such complex groups of atoms."
+- translation: "original is English"
+- edition opened: https://archive.org/details/philtrans03853788, PDF page 49, IMG
+- limits: The exclusion is a judgement of improbability, not a proof.
+
+### L32-A04
+- claim: The authors give atomic weight 40 for an element, or a mean of 40 for a mixture.
+- class: content of a paper
+- source: Rayleigh and Ramsay, "Argon, a New Constituent of the Atmosphere", Phil. Trans. A 186, 1895, p. 236.
+- type: D
+- quote: "But its molecule is monatomic, hence its atomic weight, or, if it be a mixture, the mean of the atomic weights of the elements in that mixture, taken for the proportion in which they are present, must be 40."
+- translation: "original is English"
+- edition opened: https://archive.org/details/philtrans03853788, PDF page 50, IMG
+- limits: Rests on the assumption that all molecules are one-atom (same page).
+
+### L32-A05
+- claim: Ramsay left open on 20 March whether some two-atom molecules are present.
+- class: content of a paper
+- source: Rayleigh and Ramsay, "Argon, a New Constituent of the Atmosphere", Phil. Trans. A 186, 1895, p. 240; addendum by Ramsay.
+- type: D
+- quote: "The question must therefore for the present remain open."
+- translation: "original is English"
+- edition opened: https://archive.org/details/philtrans03853788, PDF page 54, IMG
+- limits: Concerns the presence of A2 molecules.
+
+### L32-A06
+- claim: The magnesium density is adopted as 19·9.
+- class: content of a paper
+- source: Rayleigh and Ramsay, "Argon, a New Constituent of the Atmosphere", Phil. Trans. A 186, 1895, p. 223.
+- type: D
+- quote: "Rejecting these weighings, the mean of (e), (f), and (g) is 19·88. The density may be taken as 19·9, with approximate accuracy."
+- translation: "original is English"
+- edition opened: https://archive.org/details/philtrans03853788, PDF page 37, IMG
+- limits: Arithmetic gives 19·85.
+
+### L32-A07
+- claim: The density of sparking argon is 19·45 raw and 19·7 corrected.
+- class: content of a paper
+- source: Rayleigh and Ramsay, "Argon, a New Constituent of the Atmosphere", Phil. Trans. A 186, 1895, p. 221.
+- type: D
+- quote: "An allowance for residual nitrogen, still visible in the gas before admixture of oxygen, raises this number to 19·7, which may be taken as the density of pure argon resulting from this determination."
+- translation: "original is English"
+- edition opened: https://archive.org/details/philtrans03853788, PDF page 35, IMG
+- limits: The nitrogen fraction (4 or 5 per cent) is estimated by eye (footnote).
+
+### L32-A08
+- claim: The Abstract gives molecular weight 39·8.
+- class: content of a paper
+- source: Rayleigh and Ramsay, Abstract, Proc. R. Soc. 57, 1895, p. 287.
+- type: D
+- quote: "The molecular weight of argon is therefore 39·8, and the same number expresses its atomic weight, unless it be a mixture of two elements, or of mono- and diatomic molecules of the same element."
+- translation: "original is English"
+- edition opened: https://archive.org/details/philtrans09895167, PDF page 23, IMG
+- limits: The Phil. Trans. prints 39·9 (p. 238).
+
+### L32-A09
+- claim: Ramsay determined the ratio of specific heats of argon.
+- class: act
+- source: Rayleigh, "Argon", Royal Institution discourse of 5 April 1895, Nature 52, 13 June 1895, p. 163.
+- type: D
+- quote: "by means of this method, Prof. Ramsay has determined the ratio in the case of argon"
+- translation: "original is English"
+- edition opened: https://archive.org/details/sim_nature-uk_1895-06-13_52_1337, leaf 18, IMG
+- limits: Names no assistant.
+
+### L32-A10
+- claim: FitzGerald's objection to the one-atom inference was read at the meeting of 31 January.
+- class: quote
+- source: Rayleigh, remarks of 31 January 1895 quoting FitzGerald, Nature 51, 7 February 1895, p. 356.
+- type: D
+- quote: "the conclusion from the ratio of its specific heats may be, not that it is monatomic, but that its atoms are so bound together in its molecule that the molecule behaves as a whole as if it was monatomic."
+- translation: "original is English"
+- edition opened: https://archive.org/details/sim_nature-uk_1895-02-07_51_1319, page 356 (leaf 19), IMG
+- limits: Report of a discussion by the journal; Rayleigh answers that he thought the only interpretation was that the gas was monatomic.
+
+### L32-A11
+- claim: Kelvin held that only a Boscovich point gives the ratio rigorously.
+- class: quote
+- source: Remarks of Lord Kelvin, 31 January 1895, Nature 51, p. 356.
+- type: D
+- quote: "the only kind of atom that could be conceived as giving, in the dynamical theory of heat, rigorously the ratio 1·66 for the specific heat, was the ideal Boscovitch mathematical point"
+- translation: "original is English"
+- edition opened: https://archive.org/details/sim_nature-uk_1895-02-07_51_1319, page 356 (leaf 19), IMG
+- limits: The scan drops letters; report of speech.
+
+### L32-A12
+- claim: Gladstone argued for atomic weight 20.
+- class: content of a paper
+- source: J. H. Gladstone, "Argon", Nature 51, 21 February 1895, p. 389.
+- type: D
+- quote: "Now, if 20 be the atomic weight, it will fall in admirably with the periodic law ; if 40, it will be perfectly inconsistent with it."
+- translation: "original is English"
+- edition opened: https://archive.org/details/sim_nature-uk_1895-02-21_51_1321, leaf 4, IMG
+- limits: Signed "J. H. GLADSTONE", London, February 8 (p. 390, leaf 5, IMG). Judgement in print; no answer found.
+
+### L32-A13
+- claim: Reynolds doubted the weight of the specific-heat evidence.
+- class: content of a paper
+- source: J. Emerson Reynolds, "Argon and the Periodic System", Nature 51, 21 March 1895, p. 487.
+- type: D
+- quote: "it seems possible to attach undue weight to the very slender evidence afforded by the specific heats"
+- translation: "original is English"
+- edition opened: https://archive.org/details/sim_nature-uk_1895-03-21_51_1325 or https://archive.org/details/paper-doi-10_1038_051486a0, IMG
+- limits: Judgement in print; no answer found.
+
+### L32-A14
+- claim: Bevan wrote against Rayleigh's result by name, and Rayleigh answered.
+- class: tie
+- source: Penry Vaughan Bevan, "Argon and Dissociation", and Rayleigh's answer, Nature 52, 6 June 1895, pp. 127-128.
+- type: D
+- quote: "Argon, therefore, shows no sign of association on cooling, nor of dissociation on heating, as Prof. Bevan thinks it might."
+- translation: "original is English"
+- edition opened: https://archive.org/details/sim_nature-uk_1895-06-06_52_1336, leaves 6-7, IMG
+- limits: One letter and one answer.
+
+### L32-A15
+- claim: Rayleigh judged the balance of evidence to be against N3.
+- class: quote
+- source: Rayleigh, discourse of 5 April 1895, Nature 52, p. 164.
+- type: D
+- quote: "The balance of evidence still seems to be against the supposition that argon is N3, but for my part I do not wish to dogmatise."
+- translation: "original is English"
+- edition opened: https://archive.org/details/sim_nature-uk_1895-06-13_52_1337, leaf 19, IMG
+- limits: N3 is printed with a subscript.
+
+### L32-A16
+- claim: Kundt and Warburg's mercury value 1,666 depends on the air value chosen.
+- class: content of a paper
+- source: Kundt and Warburg, Ann. Phys. Chem. 157, 1876, p. 368.
+- type: D
+- quote: "Der Werth 1,405 dürfte als der zuverlässigste zu betrachten seyn und damit wird der Werth von k′ bis etwa auf 1/1000 genau derjenige, den die kinetische Gastheorie fordert"
+- translation: "The value 1.405 should be regarded as the most reliable, and with it the value of k′ becomes, to about 1/1000, exactly that which the kinetic theory of gases demands (translation by the agent)"
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1876_157_3, leaf 15, IMG
+- limits: The three air values give 1,655, 1,676, 1,666.
+
+## Helium, neon, krypton, xenon, radium and the emanation
+
+### L32-C01
+- claim: Ramsay obtained a gas from cleveite showing a yellow line that Crookes measured at 587.49 and identified with D3.
+- class: content of a paper
+- source: W. Ramsay, "On a Gas showing the Spectrum of Helium, ...", Proc. R. Soc. 58, 65-67, read April 25, 1895; first printing
+- type: D
+- quote: "Mr. Crookes was so kind as to measure the wave-length of this remarkably brilliant yellow line. It is 587·49 millionths of a millimetre, and is exactly coincident with the line D3 in the solar chromosphere"
+- translation: (original English)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1895_0006, p. 66, IMG
+- limits: none
+
+### L32-C02
+- claim: Travers carried out the gas extractions of Part I as Ramsay's assistant.
+- class: tie
+- source: W. Ramsay, Proc. R. Soc. 58, 81-89 (1895), footnote p. 82
+- type: D
+- quote: "Mr. Morris Travers, my assistant, has kindly carried out all subsequent experiments on the extraction of gases."
+- translation: (original English)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1895_0010, p. 82, IMG
+- limits: none
+
+### L32-C03
+- claim: Hillebrand took the gas from uraninite for nitrogen, not for a new element.
+- class: content of a paper
+- source: W. F. Hillebrand, "On the Occurrence of Nitrogen in Uraninite", Bull. U.S. Geol. Survey 78 (1891), p. 55; first book printing
+- type: D
+- quote: "the gas afforded the fluted spectrum of pure nitrogen as brilliantly and as completely as was done by a purchased nitrogen tube"
+- translation: (original English)
+- edition opened: https://pubs.usgs.gov/bul/78/report.pdf, PDF index 54, OCR
+- limits: his later private letter (Part 10) says unexplained lines were seen
+
+### L32-C04
+- claim: Palmieri reported in 1881 a D3 line from a Vesuvius sublimate.
+- class: content of a paper
+- source: L. Palmieri, note of May 4, 1895, reprinting his note of November 1881, Rend. Acc. Napoli
+- type: D
+- quote: "ho ravvisato le righe del sodio, del potassio ed una riga lineare ben distinta che corrisponde esattamente alla riga D 3 che è quella dell' helium"
+- translation: I recognised the lines of sodium, potassium and a distinct line corresponding exactly to D3, that of helium (translation by the agent)
+- edition opened: https://www.e-rara.ch/zut/content/pagetext/29984712, SEC
+- limits: 1881 print not opened; later tests did not confirm
+
+### L32-C05
+- claim: Ramsay announced in August 1897 an undiscovered element of atomic weight 20 between helium and argon.
+- class: content of a paper
+- source: W. Ramsay, "An Undiscovered Gas", Nature 56, p. 380, August 19, 1897
+- type: D
+- quote: "There should, therefore, be an undiscovered element between helium and argon, with an atomic weight 16 units higher than than of helium, and 20 units lower than that of argon, namely 20."
+- translation: (original English)
+- edition opened: https://archive.org/details/sim_nature-uk_1897-08-19_56_1451, leaf 19, IMG
+- limits: none
+
+### L32-C06
+- claim: Ramsay and Travers reported krypton to the Royal Society on June 9, 1898.
+- class: act
+- source: Ramsay and Travers, Proc. R. Soc. 63, 405-408
+- type: D
+- quote: "we propose to call it "krypton," or "hidden.""
+- translation: (original English)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1898_0051, p. 407, IMG
+- limits: name printed as conditional
+
+### L32-C07
+- claim: Ramsay and Travers announced xenon at the British Association at Bristol in September 1898.
+- class: act
+- source: Report BA 68th meeting (1898), Trans. Section B, pp. 828-830, printed 1899
+- type: D
+- quote: "and a still heavier gas, which we have not hitherto described, which we propose to name 'xenon.'"
+- translation: (original English)
+- edition opened: https://archive.org/details/reportofbritisha99brit, OCR
+- limits: none
+
+### L32-C08
+- claim: Ramsay and Travers retracted metargon in the memoir of 1901.
+- class: content of a paper
+- source: Ramsay and Travers, Phil. Trans. A 197, 47-89 (1901), pp. 47-48
+- type: D
+- quote: "we must therefore withdraw our statements regarding this supposed gas."
+- translation: (original English)
+- edition opened: https://archive.org/details/philtrans02830191, pp. 47-48, IMG
+- limits: Schuster pointed to the carbon spectrum (Nature 58, 199; not opened)
+
+### L32-C09
+- claim: The 1901 memoir places the five inactive gases in a group of their own on the condition that they are monatomic.
+- class: content of a paper
+- source: Ramsay and Travers, Phil. Trans. A 197, p. 83
+- type: D
+- quote: "But if it be granted that they are monatomic, they form a group by themselves."
+- translation: (original English)
+- edition opened: https://archive.org/details/philtrans02830191, leaf index 36, IMG
+- limits: assumption, not proof
+
+### L32-C10
+- claim: Ramsay and Soddy saw the helium spectrum appear in condensed emanation after four days.
+- class: content of a paper
+- source: Ramsay and Soddy, Proc. R. Soc. 72, 204-207 (1903), p. 207
+- type: D
+- quote: "After standing from the 17th to the 21st inst. the helium spectrum appeared"
+- translation: (original English)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1903_0040, p. 207, IMG
+- limits: no quantity; element change not worded
+
+### L32-C11
+- claim: Rutherford lent Ramsay and Soddy 30 mg of radium bromide.
+- class: tie
+- source: Ramsay and Soddy, Proc. R. Soc. 72, p. 206
+- type: D
+- quote: "30 milligrams of radium bromide, probably four or five months old, kindly lent us by Professor Rutherford."
+- translation: (original English)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1903_0040, p. 206, IMG
+- limits: none
+
+### L32-C12
+- claim: Whytlaw-Gray and Ramsay gave 222.4 as the value expected from 226.4 minus 4.
+- class: content of a paper
+- source: Whytlaw Gray and Ramsay, Proc. R. Soc. A 84, 536-550 (1911), p. 536
+- type: D
+- quote: "then the atomic weight of the resulting niton is 226·4—4 = 222·4."
+- translation: (original English)
+- edition opened: https://archive.org/details/philtrans04560595, p. 536, IMG
+- limits: none
+
+### L32-C13
+- claim: Five weighings of niton gave atomic weights 227, 226, 225, 220, 218, mean 223.
+- class: content of a paper
+- source: Whytlaw Gray and Ramsay, Proc. R. Soc. A 84, p. 548, Table of Results
+- type: D
+- quote: "Atomic weight of niton. 227 226 225 220 218 Mean... 223"
+- translation: (table)
+- edition opened: https://archive.org/details/philtrans04560595, p. 548, IMG
+- limits: no uncertainty given
+
+### L32-C14
+- claim: Ramsay and Travers got their liquid air from Dr. Hampson.
+- class: tie
+- source: Ramsay and Travers, Proc. R. Soc. 63, 405-408 (1898), p. 406
+- type: D
+- quote: "owing to the kindness of Dr. W. Hampson, we have been furnished with about 750 cubic centimetres of liquid air"
+- translation: (original English)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1898_0051, p. 406, OCR/IMG of the first agent
+- limits: no Dewar document found
+
+### L32-C15
+- claim: Ramsay sent Lockyer a tube of the gas on March 28, 1895.
+- class: tie
+- source: J. N. Lockyer, "On the new Gas obtained from Uraninite", Proc. R. Soc. 58, p. 67 ff.
+- type: D
+- quote: "On the 28th of March, Professor Ramsay was so good as to send me a tube containing a new gas obtained by him from uraninite (cleveite)"
+- translation: (original English)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1895_0006, p. 67, IMG (first agent)
+- limits: none
+
+### L32-C16
+- claim: Hillebrand wrote to Ramsay that he had paid too little attention to lines that he could not identify.
+- class: tie
+- source: Hillebrand's private letter, printed in Ramsay, Proc. R. Soc. 58, pp. 81-82
+- type: D
+- quote: "I was a novice at spectroscopic work of this kind, and was thereby led to attach too little importance to certain observations which in the light of your discoveries deserved the utmost consideration."
+- translation: (original English)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1895_0010, pp. 81-82, IMG (first agent)
+- limits: private letter, date not printed in the report
+
+### L32-C17
+- claim: Ramsay stated in 1895 that the air certainly holds no helium.
+- class: content of a paper
+- source: Ramsay, Proc. R. Soc. 58, p. 88
+- type: D
+- quote: "That there is no helium, or at least no gas giving the line D3 in atmospheric air is certain"
+- translation: (original English)
+- edition opened: https://archive.org/details/paper-doi-10_1098_rspl_1895_0010, p. 88, IMG (first agent)
+- limits: reversed in 1898
+
+### L32-C18
+- claim: The 1901 memoir gives the densities of the five inactive gases.
+- class: content of a paper
+- source: Ramsay and Travers, Phil. Trans. A 197, p. 82
+- type: D
+- quote: "Helium. Neon. Argon. Krypton. Xenon. 1·98 9·96 19·96 40·78 64·0"
+- translation: (table)
+- edition opened: https://archive.org/details/philtrans02830191, p. 82, IMG
+- limits: none
+
+### L32-C19
+- claim: The 1901 memoir gives atomic weights 4, 20, 40, 82, 128 on the condition of monatomic molecules.
+- class: content of a paper
+- source: Ramsay and Travers, Phil. Trans. A 197, p. 83
+- type: D
+- quote: "Helium. 4 Neon. 20 Argon. 40 Krypton. 82 Xenon. 128"
+- translation: (table)
+- edition opened: https://archive.org/details/philtrans02830191, p. 83, IMG
+- limits: rounded from twice the density
+
+### L32-C20
+- claim: Whytlaw-Gray and Ramsay concluded that the emanation has atomic weight 222.4 and that this confirms the disintegration theory.
+- class: content of a paper
+- source: Proc. R. Soc. A 84, p. 550
+- type: D
+- quote: "hence the true atomic weight of the emanation must be 222·4. This number hardly differs from the mean of the atomic weight determinations given in this paper; and the disintegration theory receives a further confirmation."
+- translation: (original English)
+- edition opened: https://archive.org/details/philtrans04560595, p. 550, IMG
+- limits: the 222·4 rests on the theory and on radium 226·4
+
+## People, ties and images
+
+### L32-V01
+- claim: Ramsay wrote to Rayleigh on 4 August 1894 that he had isolated the gas.
+- class: act
+- source: Ramsay to Rayleigh, 4 Aug 1894, in Strutt 1924, pp. 203-204; reprint of a letter.
+- type: D
+- quote: "I have isolated the gas. Its density is 19·075 and it is not absorbed by magnesium."
+- translation: original English.
+- edition opened: https://archive.org/details/lifeofjohnwillia0000thir, leaf 223-224, IMG
+- limits: printed by Rayleigh's son. The argon paper prints 19·086 for a density of this stage of the work; the sources read do not explain the difference from 19·075.
+
+### L32-V02
+- claim: Rayleigh proposed joint publication on 6 August 1894.
+- class: tie
+- source: Rayleigh to Ramsay, 6 Aug 1894, in Strutt 1924, pp. 204-205.
+- type: D
+- quote: "My own feeling is that the only solution is a joint publication."
+- translation: original English.
+- edition opened: same item, leaf 224-225, IMG
+- limits: none.
+
+### L32-V03
+- claim: Ramsay accepted joint publication on 7 August 1894.
+- class: tie
+- source: Ramsay to Rayleigh, 7 Aug 1894, in Strutt 1924, p. 205.
+- type: D
+- quote: "I think that joint publication would be the best course, and I am much obliged to you for suggesting it"
+- translation: original English.
+- edition opened: same item, leaf 225, IMG
+- limits: none.
+
+### L32-V04
+- claim: Rayleigh and Ramsay announced the new gas at Oxford on Monday 13 August 1894.
+- class: date
+- source: Nature 50, 23 Aug 1894, British Association report.
+- type: D
+- quote: "On Monday a large audience assembled to hear the announcement by Lord Rayleigh and Prof. Ramsay of the existence of a new gas in the atmosphere."
+- translation: original English.
+- edition opened: https://archive.org/details/sim_nature-uk_1894-08-23_50_1295, p. 410, leaf 13, IMG
+- limits: the date is computed from "Monday" and Strutt p. 205.
+
+### L32-V05
+- claim: Maxwell answered Strutt's good wishes on the new chair on 15 March 1871.
+- class: tie
+- source: Maxwell to J. W. Strutt, 15 March 1871, in Strutt 1924, p. 49.
+- type: D
+- quote: "I hope you will be in Cambridge occasionally yourself for it will need a good deal of effort to make Exp. Physics bite into our university system"
+- translation: original English.
+- edition opened: https://archive.org/details/lifeofjohnwillia0000thir, leaf 69, IMG
+- limits: printed by Strutt's son.
+
+### L32-V06
+- claim: Mendeleev wrote in February 1895 that it appeared simpler to him that argon contains N3.
+- class: quote
+- source: Mendeleev, Principles of Chemistry, Appendix III, p. 497 note; Collier reprint 1901.
+- type: D
+- quote: "It appears to me simpler to assume that argon contains N3"
+- translation: English of the edition; Russian not opened.
+- edition opened: https://archive.org/details/principlesofchem00menduoft, leaf 233, IMG
+- limits: later printing of the translation.
+
+### L32-V07
+- claim: Ramsay sent Mendeleev a letter dated 25 February 1895 saying that argon fits the periodic classification.
+- class: tie
+- source: same page as L32-V06, Mendeleev's added paragraph.
+- type: D
+- quote: "the periodic classification entirely corresponds to its (argon's) atomic weight, and that it even gives a fresh proof of the periodic law"
+- translation: English as printed.
+- edition opened: same, leaf 233, IMG
+- limits: known only through the recipient; the printed receipt date "29th of that month" is impossible.
+
+### L32-V08
+- claim: Mendeleev later stated that he had discarded the N3 view.
+- class: quote
+- source: Mendeleev, An Attempt towards a Chemical Conception of the Ether, London 1904, p. 19; text dated October 1902.
+- type: D
+- quote: "I have now long discarded this and consider argon to be an independent element, as Ramsay held it to be from the very beginning."
+- translation: G. Kamensky's English.
+- edition opened: https://archive.org/details/cu31924012371096, leaf 26, IMG
+- limits: the date of the change is not stated.
+
+### L32-V09
+- claim: Lord Kelvin was in the chair at the Royal Society meeting of 31 January 1895.
+- class: act
+- source: Tilden 1918, p. 134.
+- type: R
+- quote: "The President, Lord Kelvin, was in the chair"
+- translation: original English.
+- edition opened: https://archive.org/details/sirwilliamramsay00tilduoft, p. 134, leaf 162, IMG
+- limits: Proc. R. Soc. 57 (OCR) says the same.
+
+### L32-V10
+- claim: Ramsay sent Crookes a tube of the gas from cleveite, and Crookes identified the helium line.
+- class: tie
+- source: Ramsay's paper as printed in Nature 51, 4 April 1895, p. 543.
+- type: D
+- quote: "I sent a tube of the gas to Mr. Crookes, who has identified the yellow line"
+- translation: original English.
+- edition opened: https://archive.org/details/sim_nature-uk_1895-04-04_51_1327, leaf 14, IMG
+- limits: none.
+
+### L32-V11
+- claim: Ramsay and Soddy's paper on helium from radium was received by the Royal Society on 28 July 1903.
+- class: date
+- source: Nature 68, 13 Aug 1903, pp. 354-355.
+- type: D
+- quote: "Received at the Royal Scciety July 28."
+- translation: original English ("Scciety" is the printer's error).
+- edition opened: https://archive.org/details/sim_nature-uk_1903-08-13_68_1763, p. 354, leaf 17, IMG
+- limits: Tilden puts Soddy's arrival in autumn 1903.
+
+### L32-V12
+- claim: Nature reported on 4 April 1895 that Mendeleev had a letter from Ramsay saying that argon finds its place in the periodic system.
+- class: tie
+- source: Nature 51, 4 April 1895, p. 543, "Professor Mendeléeff on Argon".
+- type: D
+- quote: "the body finds its place in the periodic system"
+- translation: original English of the report.
+- edition opened: https://archive.org/details/sim_nature-uk_1895-04-04_51_1327, leaf 14, IMG
+- limits: the calendar style of the meeting date (14 March) is not stated.
+
+### L32-V13
+- claim: Sir William Thomson supported Rayleigh for the Cavendish chair in a letter of 17 November 1879.
+- class: tie
+- source: William Thomson to Rayleigh, 17 Nov 1879, in Strutt 1924, pp. 99-100.
+- type: D
+- quote: "If you could see your way to take the Chair it would I am sure be much for the benefit of the university"
+- translation: original English.
+- edition opened: https://archive.org/details/lifeofjohnwillia0000thir, leaves 119-120, IMG
+- limits: printed by Rayleigh's son.
+
+### L32-V14
+- claim: Dewar asked Rayleigh on 4 December 1894 whether his substance was the same as the Ramsay product.
+- class: tie
+- source: Dewar to Rayleigh, 4 Dec 1894, in Strutt 1924, p. 212.
+- type: D
+- quote: "Am I right in assuming that your substance is substantially identical with the Ramsay product ? ?"
+- translation: original English.
+- edition opened: https://archive.org/details/lifeofjohnwillia0000thir, leaf 232, IMG
+- limits: the replies (pp. 213-215) were read as OCR.
+
+### L32-V15
+- claim: Rayleigh negotiated with J. J. Thomson the loan of an alternator for the argon work.
+- class: act
+- source: Strutt 1924, p. 206.
+- type: R
+- quote: "He negotiated with his successor, J. J. Thomson, the loan of a de Meritens' permanent magnet alternator"
+- translation: original English.
+- edition opened: https://archive.org/details/lifeofjohnwillia0000thir, leaf 226, IMG
+- limits: the sentence continues on p. 207. The loan itself is also stated in the argon paper, Phil. Trans. A 186, p. 215: "a DE MERITENS alternator, kindly lent by Professor J. J. THOMSON" (type D, IMG).

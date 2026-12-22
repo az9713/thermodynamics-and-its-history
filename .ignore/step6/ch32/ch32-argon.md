@@ -382,7 +382,7 @@ Primary data against averages: the weighings and wave-lengths are first-print da
 | Spectra | Crookes, Schuster | Crookes's abstract begins on Proc. R. Soc. 57, p. 287 (IMG): two spectra, 119 and 80 lines, 26 common | tie |
 | Alternator | J. J. Thomson lent it (p. 215) | document: the paper | tie |
 
-The Proc. R. Soc. 1895 paper on argon and helium (item paper-doi-10_1098_rspl_1895_0077, task source 4) was not used: the argon paper of 31 January precedes the helium work. The companions task owns it.
+The Proc. R. Soc. 1895 paper on argon and helium (item paper-doi-10_1098_rspl_1895_0077, task source 4) was not used: the argon paper of 31 January precedes the helium work. No task of Chapter 32 opened it: it is a gap ("not opened"), not a missing source.
 
 ## 8. Ledger entries
 
@@ -568,7 +568,7 @@ The Proc. R. Soc. 1895 paper on argon and helium (item paper-doi-10_1098_rspl_18
 | Abstract: which text each item holds | closed: both the same Abstract |
 | Kundt and Warburg read whole | **not read again**: taken from §28.7; p. 368 confirmed on the image |
 | Cavendish | closed by reference to chapter 6 |
-| Proc. R. Soc. 1895 argon and helium paper | not opened (not used) |
+| Proc. R. Soc. 1895 argon and helium paper | not opened by any task of this chapter (not used) |
 
 **Not found, not legible, open.** The air density used for the CO2 and H2 controls (14·43 fits; not printed). The cause of the printed 1·399, 19·88 and 1·648 (A2): arithmetic does not give them (1·390, 19·85, 1·645). For 1·399 the Abstract (1·39) points to a misprint; 19·88 is not decided; 1·648 is not reproduced, since no model is stated. Which number is wrong in row (4) of p. 238 and in the 12·61° row of p. 239. No uncertainty statement for any density or ratio. Proc. Chem. Soc., Chemical News and The Times of 1895 not searched. Olszewski's own publication not opened.
 

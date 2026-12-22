@@ -21,8 +21,8 @@ Main sources (short names used below):
 
 | date | act | quote or content | source | type/label |
 |---|---|---|---|---|
+| before 24 Sept 1892 (the letter in *Nature* with that date names Ramsay; Ramsay's letter of 20 Nov 1892 says "the way I told you of") | Ramsay suggests the ammonia method (conversation; son's "I think") | method was Vernon Harcourt's | Strutt pp. 187-188 | R, IMG p. 188 |
 | 20 Nov 1892 | Ramsay writes to Rayleigh | "I read your letter in Nature some weeks ago about the discordance between the densities of nitrogen prepared in the old way, and by the way I told you of." | Strutt pp. 189-190 | D, OCR |
-| before 20 Nov 1892 (the letter says "the way I told you of") | Ramsay suggests the ammonia method (conversation; son's "I think") | method was Vernon Harcourt's | Strutt pp. 187-188 | R, IMG p. 188 |
 | after 19 Apr 1894 | Ramsay says he will try magnesium; took silence for consent | Rayleigh later: "Well, no, I did not exactly do that," | Strutt pp. 201-202 | R, IMG p. 202 |
 | 23 Apr 1894 | Ramsay to his wife: assistant Williams is at work | "We may discover a new element." | Tilden p. 129 | D, IMG |
 | 24 May 1894 (Thu) | Ramsay to Rayleigh; no answer found | "not to say anything about the gas which I think I have got. It may turn out a mare's nest" | Strutt p. 202; Tilden p. 130 adds a paragraph on a free end column of the periodic table | D, IMG |
@@ -71,7 +71,7 @@ Not found: a Ramsay printed answer naming Mendeleev on N3 (searched: Tilden OCR;
 - 17 Nov 1879: "Sir William Thomson wrote" to Rayleigh that he stays in Glasgow, and supports Rayleigh for the Cavendish chair: "If you could see your way to take the Chair it would I am sure be much for the benefit of the university" (Strutt pp. 99-100, IMG).
 - About 1869-70: Ramsay attends William Thomson's lectures and works in his laboratory (Tilden pp. 29-31, IMG p. 31; R).
 - 11 Nov 1894 and other dates: Rayleigh writes to Kelvin on argon (Strutt pp. 215-216, OCR); 26 Oct 1894: "Kelvin tells me that some German chemists have been jeering (privately)" (p. 211, OCR).
-- 31 Jan 1895: chairs the meeting and speaks: he "did not admit that a spherical atom could fulfil that condition" (the ratio 1·65) (*Nature* 51, 7 Feb 1895, discussion, D, OCR).
+- 31 Jan 1895: chairs the meeting and speaks: he "did not admit that a spherical atom could fulfil that condition" (the ratio "exactly 1·66"); only a Boscovich point could give "rigorously the ratio 1·66" (*Nature* 51, 7 Feb 1895, p. 356, discussion, D, IMG, compared 2026-12-22).
 - End 1903-1904: proposes Rayleigh for the Nobel prize (Strutt pp. 313-314, OCR, R). July 1900: photographed with Rayleigh in the Terling laboratory (plate list of Strutt, OCR).
 - 1886: Rayleigh to Kelvin, 14 Nov, on economies on the estate (Strutt pp. 183-184, OCR).
 
@@ -81,7 +81,7 @@ Not found: a Ramsay printed answer naming Mendeleev on N3 (searched: Tilden OCR;
 |---|---|---|
 | Travers | tie (assistant, co-author) | 1894: Travers "became assistant in place of Dr. Walker" (Tilden, OCR). 1895: Ramsay, Collie, Travers, *Trans. Chem. Soc.* (argon has no place in the table if A = 40; Tilden OCR). 9 June 1898: Ramsay and Travers, "On a New Constituent of Atmospheric Air", listed in *Nature* 58 of that date (OCR). 20 May 1907: Ramsay to Travers, "I have got lithium from copper for the third time" (Tilden pp. 166 ff., D, OCR). |
 | Soddy | tie (co-workers, London 1903) | Ramsay and Soddy, "Experiments in Radio-activity, and the Production of Helium from Radium", received 28 July 1903, *Nature* 68, 13 Aug 1903, pp. 354-355 (D, IMG p. 354). Tilden says Soddy came "in the autumn of 1903": the received date contradicts that. The work at Montreal was Soddy with Rutherford (cited in the 1903 paper: *Phil. Mag.* 1902, 1903), not Ramsay. |
-| Whytlaw-Gray | tie (assistant, co-worker) | density of the radium emanation, begun soon after 1908, "with the assistance of Dr. Whytlaw Gray" (Tilden p. 160, IMG). The 1911 paper itself: not opened. |
+| Whytlaw-Gray | tie (assistant, co-worker) | density of the radium emanation, begun soon after 1908, "with the assistance of Dr. Whytlaw Gray" (Tilden p. 160, IMG). The 1911 paper was opened by the companions task (ch32-companions.md, Part 50). |
 | Crookes | tie (spectra) | March 1895: "I sent a tube of the gas to Mr. Crookes, who has identified the yellow line" (Ramsay, *Nature* 51, p. 543, IMG); Crookes: "By the kindness of Prof. Ramsay I have been enabled to examine..." Crookes also wrote to Rayleigh on 20 April 1894 (Strutt p. 197, OCR). |
 | Dewar (with Rayleigh) | tie, quarrel | Dewar's letters in *The Times*, 15 and 16 Aug 1894; 4 Dec 1894: "Am I right in assuming that your substance is substantially identical with the Ramsay product ? ?"; Rayleigh, 5 Dec: they work "in concert"; Dewar, 6 Dec, conciliatory; restored Feb 1895 (Strutt pp. 212-215; p. 212 IMG, rest OCR). |
 | Dewar (with Ramsay) | public dispute, second hand | Ramsay backed Olszewski's priority on hydrogen (Chemical Society 19 Dec 1895; Royal Society 12 May 1898). Source opened: Wojtaszek, Adwentowski and Pasternak, *Kwart. Hist. Nauki Tech.* 1 (1956) 539-561, which prints Ramsay's letter of 12 May 1898 in Polish (SEC). Original English and the meeting reports: not opened. |
@@ -145,7 +145,7 @@ Dates are from reference pages (SEC: English Wikipedia introductions, read 2026-
 
 ## 4. Chapter timeline
 
-1785 Cavendish's bubble. 1871 Feb-Mar, Strutt-Maxwell letters. 1876 Kundt and Warburg. 1884 Ramsay meets Mendeleev. 1892 Rayleigh's letter in *Nature*; Ramsay writes 20 Nov. 1894: 19 Apr paper on the anomaly; 24 May, 4, 6, 7 Aug letters; 13 Aug Oxford; 23 Sept Terling; 15 Nov London; 4-6 Dec Dewar letters. 1895: 26 Jan Terling; 31 Jan Royal Society; 25 Feb Ramsay to Mendeleev; 14 Mar Mendeleev in Russia; March helium; 4 Apr *Nature* p. 543. 1898: June, Ramsay and Travers. 1902 Oct, Mendeleev's text on the ether. 1903: 28 July, Ramsay and Soddy received. 1904 Nobel prizes. 1911 emanation density (not opened). 1916, 1919 deaths.
+1785 Cavendish's bubble. 1871 Feb-Mar, Strutt-Maxwell letters. 1876 Kundt and Warburg. 1884 Ramsay meets Mendeleev. 1892 Rayleigh's letter in *Nature*; Ramsay writes 20 Nov. 1894: 19 Apr paper on the anomaly; 24 May, 4, 6, 7 Aug letters; 13 Aug Oxford; 23 Sept Terling; 15 Nov London; 4-6 Dec Dewar letters. 1895: 26 Jan Terling; 31 Jan Royal Society; 25 Feb Ramsay to Mendeleev; 14 Mar Mendeleev in Russia; March helium; 4 Apr *Nature* p. 543. 1898: June, Ramsay and Travers. 1902 Oct, Mendeleev's text on the ether. 1903: 28 July, Ramsay and Soddy received. 1904 Nobel prizes. 1911 emanation density (read in ch32-companions.md, Part 50). 1916, 1919 deaths.
 
 ## 5. Images
 
@@ -199,7 +199,7 @@ Book plates (archive.org scans, not downloaded):
 - quote: "I have isolated the gas. Its density is 19·075 and it is not absorbed by magnesium."
 - translation: original English.
 - edition opened: https://archive.org/details/lifeofjohnwillia0000thir, leaf 223-224, IMG
-- limits: printed by Rayleigh's son.
+- limits: printed by Rayleigh's son. The argon paper prints 19·086 for a density of this stage of the work; the sources read do not explain the difference from 19·075.
 
 ### L32-V02
 - claim: Rayleigh proposed joint publication on 6 August 1894.
@@ -339,4 +339,4 @@ Book plates (archive.org scans, not downloaded):
 - quote: "He negotiated with his successor, J. J. Thomson, the loan of a de Meritens' permanent magnet alternator"
 - translation: original English.
 - edition opened: https://archive.org/details/lifeofjohnwillia0000thir, leaf 226, IMG
-- limits: the sentence continues on p. 207.
+- limits: the sentence continues on p. 207. The loan itself is also stated in the argon paper, Phil. Trans. A 186, p. 215: "a DE MERITENS alternator, kindly lent by Professor J. J. THOMSON" (type D, IMG).

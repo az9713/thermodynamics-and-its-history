@@ -536,6 +536,18 @@ This file is at chapter level. The episodes of a chapter are made in step 6, whe
 - inputs, parallels, tests: Cavendish's bubble of 1785 (chapter 6); Kundt and Warburg 1876; helium from radium (1903); the density of the emanation (1911).
 - results: B:Rayleigh:R1-R4, B:Rayleigh:R9, B:Ramsay:R1-R6
 - depends on: 6, 20, 25, 28
+- Corrected by step 6 (2026-12-22; `CH32-PLAN.md`): sources: the line "sources" below is out of date. Read on the image (IMG): Rayleigh 1892, 1893, 1894 and 1905; the argon paper of 1895 (the pages used); the helium papers of 1895 and 1896; the krypton and neon papers of 1898; Ramsay and Soddy 1903. Read in part on the image, the rest as scan text: the memoir of 1901 and the paper of 1911. Not opened is not the same as missing: `CH32-PLAN.md` section 9 has the lists.
+- Corrected by step 6 (2026-12-22; `CH32-PLAN.md`): years: add 1871 (letters on the Cavendish chair), 1896 (helium, Part II), 1897 (Ramsay predicts an element of weight 20), 1901 (the memoir on argon and its companions) and 1905 (Rayleigh on compressibility).
+- Corrected by step 6 (2026-12-22; `CH32-PLAN.md`): cross-over: 1·66 is the theoretical ratio 5/3 and the printed conclusion ("practically 1·66 : 1", p. 231). Measured were 1·644 and 1·61 (pp. 230 to 231), later 1·641, 1·629 and 1·659 (p. 239). The printed mean 1·643 is of 1·644 and the three later values; it leaves out 1·61.
+- Corrected by step 6 (2026-12-22; `CH32-PLAN.md`): "shows that the new gas has one atom": the ratio shows that the energy put in goes to translation. One atom needs a further premise: a molecule of two atoms would rotate. The paper calls the alternative, no rotation, "improbable in itself" (p. 235).
+- Corrected by step 6 (2026-12-22; `CH32-PLAN.md`): the atomic weight 40 needs two inputs: the density, about 20, and one atom in the molecule (p. 236).
+- Corrected by step 6 (2026-12-22; `CH32-PLAN.md`): main result (1): the tables of 1894 and 1895 compare atmospheric nitrogen with nitrogen from nitric oxide, nitrous oxide, ammonium nitrite and urea (2·3102 g against 2·2990 g in the globe). No table of the weights from ammonia is printed in the papers read. The difference of about 1/2 per cent for ammonia is in print in 1893 (Proc. R. Soc. 53, p. 146).
+- Corrected by step 6 (2026-12-22; `CH32-PLAN.md`): the ammonia method: Ramsay suggested it to Rayleigh (Nature 46, p. 512); it originated with Vernon Harcourt (Rayleigh, 1895). The name "Lupton's method" of 1894 (Proc. R. Soc. 55, p. 340) is corrected in a footnote dated 1902 (Scientific Papers 4, p. 104).
+- Corrected by step 6 (2026-12-22; `CH32-PLAN.md`): main result (3): "metargon", announced in June 1898, was retracted in the memoir of 1901 (pp. 47 to 48). Xenon was announced at the British Association, Bristol, September 1898. The group in the table is conditional on one atom in the molecule (p. 83). No ratio was measured for pure neon, pure krypton or xenon. Part I of the helium paper is pp. 81 to 89.
+- Corrected by step 6 (2026-12-22; `CH32-PLAN.md`): visitor tie: Mendeleev and Ramsay: a letter of Ramsay of 25 February 1895, known from Mendeleev's quotation, and Mendeleev's judgement in print (argon as N3), which Mendeleev withdrew in a text dated October 1902. No printed answer by Ramsay that names Mendeleev on N3 was found. A public disagreement of the two from 1895 to 1903 is not shown.
+- Corrected by step 6 (2026-12-22; `CH32-PLAN.md`): visitor tie: Maxwell's letter of 15 March 1871 went to John William Strutt, who became Lord Rayleigh in 1873.
+- Corrected by step 6 (2026-12-22; `CH32-PLAN.md`): persons: "Thomson" is read as William Thomson, Lord Kelvin (inference: Kelvin was in the chair on 31 January 1895 and spoke). J. J. Thomson lent the alternator (p. 215). The sources add FitzGerald, Armstrong, Rücker, Gladstone, Reynolds and Bevan (the discussion of 1895), Percy Williams and Gordon (assistants), Hampson, Baly and Hillebrand. Proposed level: brief. The line "persons" is not changed; the lead decides.
+- Corrected by step 6 (2026-12-22; `CH32-PLAN.md`): B:Rayleigh:R9 (1905) compares pressures of half an atmosphere and one atmosphere. The paper of 1911 prints the name "Whytlaw Gray", without a hyphen.
 - visitor tie: Mendeleev and Ramsay, letters and public disagreement on argon, 1895 to 1903 (map, type D); Maxwell's letters to Rayleigh on the Cavendish chair, 1871 [quote].
 - gives: a gas of single atoms, to chapters 35 and 38.
 - sources: OCR (the argon paper, sections 1, 9, 10, 14; the letter of 1892). The other papers: record only.
@@ -579,7 +591,7 @@ This file is at chapter level. The episodes of a chapter are made in step 6, whe
 - main authors: Gibbs, Einstein
 - inputs, parallels, tests: Gibbs's statement on the specific heats ("an insecure foundation"); the critique of the Ehrenfests (1911).
 - results: D:Gibbs:R9-R14, E:Einstein:R1-R2
-- depends on: 24, 27, 28, 31
+- depends on: 24, 27, 28, 31, 32
 - visitor tie: none found. No tie between Gibbs and Einstein was found.
 - gives: fluctuations, to chapters 36 and 37.
 - sources: IMG (Einstein 1904, pp. 354, 359, 362). OCR (Gibbs 1902). NO: Einstein 1902 and 1903.
@@ -621,7 +633,7 @@ This file is at chapter level. The episodes of a chapter are made in step 6, whe
 - main authors: Nernst, Einstein
 - inputs, parallels, tests: Einstein 1911 on the frequency from the elastic constants; the dispute of Nernst and Haber on the ammonia figures, 1907.
 - results: E:Nernst:R4-R8, E:Einstein:R10, E:Einstein:R12
-- depends on: 12, 27, 30, 34, 35
+- depends on: 12, 27, 30, 32, 34, 35
 - visitor tie: Nernst visits Einstein in Zürich, 1910 (map, type D); Nernst against Haber at a public meeting, May 1907 (map, type D).
 - gives: the two failures as one problem, to chapter 39.
 - sources: OCR (Nernst 1910 and 1911, section headings). REC: Nernst 1906. NO: the text of Einstein 1907 and of Einstein 1911.
