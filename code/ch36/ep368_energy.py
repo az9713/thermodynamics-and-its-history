@@ -85,6 +85,8 @@ N = Z * nbar
 print("modes", Z, "nbar", nbar, "quanta", N, "rms first", 1 / sqrt(N), "rms second", 1 / sqrt(Z))
 close(Z, 2.0e9, 1e-2); close(N, 70, 1e-2); close(1 / sqrt(N), 0.12, 1e-2); close(1 / sqrt(Z), 2.2e-5, 2e-2)
 close(sqrt(1 / N + 1 / Z), 1 / sqrt(N), 1e-6)
+close(sqrt(Z / N), 5400, 1e-2)
+close(1700 * log(2) / h_k, 2.42e13, 2e-3)
 print("energy", N * h * nu0, "erg", "V/lambda^3", V / (c / nu0)**3, "V^(1/3) dnu/c", V**(1/3) * dnu / c)
 
 # 9. the sign of the print: sigma'' < 0, so exp(-sigma''e^2/(2k)) grows
