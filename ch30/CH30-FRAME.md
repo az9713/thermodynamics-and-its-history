@@ -8,7 +8,7 @@ Chapter 29 ended with a number and no reason for it. The pressure of a dissolved
 
 The reason proposed was that a part of the salt is not whole. In water it is split into ions, parts that carry opposite electric charges and that move independently of one another. A thermometer then counts each part as a particle, and the electric current is carried by the parts alone. If this is right, two instruments that have nothing in common, the thermometer and the resistance bridge, must give one number. Arrhenius put the two columns side by side for 86 substances in a paper issued in December 1887.[^300-2] In the same double number of the same journal Max Planck, in Kiel, had inferred a splitting of dissolved molecules from the laws of heat, an assumption on dilute solutions, and measured freezing points. The paper uses no electrical measurement and does not say what the parts are.[^300-3]
 
-The chapter follows the proposal from a thesis of 1884 to the measurements that could contradict it: the change of the split with dilution, the speed at which a salt spreads through water, and the voltage between two solutions of one salt. It then takes up the second question that Chapter 29 left open. An equilibrium fixes the quotient of two rates and neither of them. What fixes a rate?
+The chapter follows the proposal from a thesis of 1884 to the measurements that could contradict it: the change of the split with dilution, the speed at which a salt spreads through water, and the voltage between two solutions of one salt. It then takes up the second question that Chapter 29 left open. An equilibrium fixes the quotient of two rates and neither of them. What fixes a rate? The chapter ends with an exchange of 1892 on what Planck's proof had shown.
 
 ### Starting quantities
 
@@ -18,7 +18,7 @@ Chapter 27 gives the chemical potential, the condition of equilibrium for a reac
 |---|---|---|
 | $T$, $T_0$, $t$ | Absolute temperature; melting point of the pure solvent; time | K; K; s. A Celsius temperature is $\theta_C$. Planck prints $\vartheta$ for $T$. |
 | $c$, $c_j$, $c^\circ$ | Concentration of formula units; of species $j$; standard concentration | mol/m³ or mol/L as stated; $c^\circ=1$ mol/L. |
-| $m$ | Molality of formula units | mol per kg of water. Ostwald's $m$ for the split fraction is written $\alpha$. |
+| $m$ | Molality of formula units | mol per kg of water. Ostwald's and van 't Hoff's $m$ for the split fraction, which §30.5 also shows, is $\alpha$. |
 | $\nu_+$, $\nu_-$, $g$ | Cations and anions in one formula unit; $g=\nu_++\nu_-$ | Dimensionless. Arrhenius prints $k$ for $g$. |
 | $z_+$, $z_-$ | Magnitudes of the charge numbers | Both positive; $\nu_+z_+=\nu_-z_-$. |
 | $\alpha$ | Fraction of formula units that is split | Between 0 and 1. In 1887 it is called an activity coefficient. That is not the modern activity coefficient. |
@@ -28,15 +28,15 @@ Chapter 27 gives the chemical potential, the condition of equilibrium for a reac
 | $t_+$, $t_-$ | Transport numbers: shares of the current | $t_++t_-=1$. |
 | $D_+$, $D_-$, $D$ | Diffusion coefficients of the ions and of the salt | m²/s. Nernst's $k$ is in cm² per day. |
 | $J_j$ | Flux of species $j$ | mol/(m² s). |
-| $\varphi$ | Electric potential | V. Nernst prints $P$ in 1888; his sign is stated at use. |
+| $\varphi$ | Electric potential | V. Nernst prints $P$ in 1888; his sign is stated at use. In §30.4, $\varphi_j$ is one of Planck's functions of $T$ and $p$. |
 | $\mathcal E$, $\mathsf F$ | Voltage of a cell (electromotive force); Faraday constant | V; C/mol. |
-| $P_{\rm L}$ | Nernst's solution tension of an electrode | A pressure in his model. He prints $P$ in 1889. |
+| $P$, $P'$ | Nernst's constants of 1889 for an electrode reversible to the cation or to the anion; $P$ is his solution tension | A pressure in his model (§30.7). In §30.6, $P$ is his electric potential of 1888. |
 | $\mu_j$, $a_j$ | Chemical potential; activity | J/mol; dimensionless. |
 | $\Phi$ | Planck's function $S-(U+pV)/T$ | J/K; equal to $-G/T$. |
-| $K$ | Equilibrium constant of the split | Dimensionless, with $c^\circ$. |
+| $K$ | Equilibrium constant of the split | Dimensionless, with $c^\circ$. In §30.6, the force that moves one mole at 1 cm/s. |
 | $K_f$, $L$, $M_w$ | Freezing constant; heat of fusion; molar mass of the solvent | K kg/mol; J/mol; kg/mol. |
 | $\Pi$ | Osmotic pressure | Pa. |
-| $k$ | Rate constant | Units set by the order. It is used only in §30.8. |
+| $k$ | Rate constant | §30.8; units set by the order. In §30.5, Planck's constant of a solution; in §30.6, Nernst's diffusion coefficient. |
 | $A$ | Constant of the rate formula of 1889 | K. It is not the factor before the exponential, which many later texts write $A$. |
 | $q$ | Heat taken up when active sugar forms | Calories for each gram molecule, as printed. |
 | $E_a$ | $RT^2\,d\ln k/dT$ | J/mol. A later name, activation energy, belongs to it. |

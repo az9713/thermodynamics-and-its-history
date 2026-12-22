@@ -40,7 +40,7 @@ engine.LINK = _Links()
 engine.CAPTIONS = {
     "arrhenius-dahllof-1895.jpg": 'Seated man with a paper on the knee, photograph by the Dahllöf studio, Stockholm, about 1895. He is taken to be Arrhenius on the authority of the Wikimedia Commons category; the library description reads “Svante Arctenius”.',
     "arrhenius-1884-memoir-title.jpg": 'Title of the first part of Arrhenius’s memoir, presented on 6 June 1883 and printed in Stockholm in 1884.',
-    "arrhenius-1884-plate.jpg": 'Plate of the first part of the memoir, Figs. 1 to 5: the apparatus for measuring conductivity.',
+    "arrhenius-1884-plate.jpg": 'Plate of the first part of the memoir: the circuit of the measurement (Fig. 2), a contact piece (Fig. 3), the resistance cell in its tube (Fig. 4) and small diagrams of circular currents (Fig. 5). Fig. 1 is missing from this scan; its space is blank.',
     "cleve-wilhelmson-1905.jpg": 'P. T. Cleve, painting by Carl Wilhelmson, 1905.',
     "kohlrausch-patzig-1875.jpg": 'Friedrich Kohlrausch, photograph by Otto Patzig, Würzburg, about 1875.',
     "zpc-1887-p633-i-formula.jpg": 'Page 633 of the paper of 1887, with the coefficient of activity and the formula that gives $i$ from it.',
@@ -60,7 +60,7 @@ engine.CAPTIONS = {
     "sitzungsberichte-1889-p83-nernst.jpg": 'Page 83 of the Berlin Academy’s *Sitzungsberichte*, 1889: the opening of Nernst’s paper, presented by Helmholtz on 17 January.',
     "zpc-1889-p157-nernst-cell.jpg": 'Page 157 of Nernst’s paper of 1889, woodcut Fig. 2: two pairs of tubes joined by capillary siphons, with the vessels A and B of the concentration cell.',
     "zpc-1889-p161-tab5.jpg": 'Page 161 of Nernst’s paper of 1889, Tab. V: observed and calculated electromotive forces.',
-    "philmag-1885-p326-hood-curves.jpg": 'Page 326 of the *Philosophical Magazine*, 1885: John J. Hood’s curves for the oxidation of ferrous sulfate at different temperatures, and Table I.',
+    "philmag-1885-p326-hood-curves.jpg": 'Page 326 of the *Philosophical Magazine*, 1885: John J. Hood’s curves for the oxidation of ferrous sulfate at different temperatures, and Table I. The year of Hood’s death was not found; the print is taken to be free of rights on its date of publication.',
     "zpc-1889-p227-arrhenius-hood.jpg": 'Page 227 of Arrhenius’s paper of 1889: formula (1), with Hood’s measurements compared with it.',
     "zpc-1892-p330-arrhenius.jpg": 'Page 330 of the *Zeitschrift* of 1892: Arrhenius’s objection to Planck’s proof.',
     "zpc-1892-p636-planck.jpg": 'Page 636 of the same volume: Planck’s reply.',
