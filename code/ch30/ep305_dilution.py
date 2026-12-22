@@ -149,6 +149,11 @@ chk("relaxation time at alpha=1e-6, ms", tau*1e3, 0.46, 0.005)
 for c, want in ((0.047, 1.4), (0.539, 0.41)):
     chk(f"screening length at {c} M, nm", 1e9/sqrt(8*pi*lB*c*1000*NA), want, 0.01)
 
+chk("water H+ share at c(alpha=.9) %", 100*1e-7/(0.9*K*0.1/0.81), 7, 0.1)
+chk("1 per cent of acetic lowering 0.268", 0.01*0.268, 0.0027, 0.00005)
+m_ox = [C_of(100*260.2/350, 2048) if r[0]==2048 else r[3] for r in T["oxysalicylic"][1]]
+chk("oxysalicylic largest departure, C from mu", max(abs(c-sum(m_ox)/6)/(sum(m_ox)/6) for c in m_ox)*100, 9.35, 0.004)
+
 # freezing-point means, pp. 502-503 (printed)
 chk("new/old mean error", 6.5/22.5, 0.29, 0.005)
 chk("A2/old", 7.2/22.5, 0.32, 0.005)
@@ -176,5 +181,13 @@ chk("Bjerrum length nm", lB*1e9, 0.715, 0.001)
 for c, want in ((0.001, 9.6), (0.01, 3.0), (0.1, 0.96)):
     lD = 1/sqrt(8*pi*lB*c*1000*NA)
     chk(f"screening length at {c} M, nm", lD*1e9, want, 0.05)
+
+# worked exercise
+a = alpha_of(1.78e-3)
+chk("exercise alpha", a, 0.0413, 5e-5)
+chk("exercise sqrt rule", sqrt(1.78e-3), 0.0422, 5e-5)
+chk("exercise sqrt ratio", sqrt(1.78e-3)/a, 1.021, 5e-4)
+chk("exercise c at alpha .5", 2*1.78e-5, 3.56e-5, 1e-9)
+chk("exercise factor", (2-a)/(1-a), 2.04, 0.005)
 
 print("FAIL " + str(bad) if bad else "PASS")
