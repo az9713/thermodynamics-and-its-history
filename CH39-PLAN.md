@@ -424,3 +424,5 @@ With Chapters 34 to 38 no other contradiction in a number was found. Letters wit
 ## 14. Decisions of the lead (2026-12-22)
 
 1. Nine sections: yes. 2. As recommended. 3. One paragraph in 39.3, both routes in the note, no claim about the origin of the factor. 4. Both results on Planck's theory are read again by the lead and hold: February law at $\eta\tau=1$: mean 1, variance 0.5000 (at fixed phase, averaged) + 0.0820 (between phases) = 0.5820, against 2 for the count; July model: variance $\varepsilon^2(\beta^2+\beta)+\varepsilon^2/12$ against $\varepsilon^2(\beta^2+\beta)$. The lead also tested the proof of theorem 2 and the condition with $\int\rho(e)e^{-3}de$. 39.2 and 39.8 may use them as this book's step. 5. As recommended; at most one sentence in 39.9. 6. Yes: `ch39-images`. 7. 39.9 is written last, by one writer. 8. No image of p. 456. 9. One sentence, marked as later.
+
+**Correction to section 5, 39.4 (writer, checked by the lead):** the printed 4,69 and 4,32 follow from Kurlbaum's 0,0731 watt, that is $\sigma=5.296\cdot10^{-5}$ (4.693 and 4.318), and not from $5{,}32\cdot10^{-5}$ (4.714 and 4.337). The first is Planck's value (34.429) of 1900.
