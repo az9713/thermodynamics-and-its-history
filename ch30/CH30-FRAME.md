@@ -81,16 +81,16 @@ The section named first proves the result and prints it in this form. The other 
 | (30.65) | $T_0-T=K_f\,i\,m$, $K_f=RT_0^2M_w/L$ | (30.64); pure ice (A4); constant $L$, small lowering (A5) |
 | (30.66) | $\Pi=i\,cRT$ | (30.64); solvent volume independent of pressure |
 | (30.181) | $\sum_j\nu_j\,\partial\Phi/\partial n_j=0$, $\Phi=S-(U+pV)/T$ | fixed $T$, $p$; a reversible reaction |
-| (30.182) | $U=n_wu_w+\sum_jn_ju_j$ and the same form for $V$, with $u_j$ functions of $T$, $p$ only | Planck's premise of dilution |
+| (30.189) | $U=n_wu_w+\sum_jn_ju_j$ and the same form for $V$, with $u_j$ functions of $T$, $p$ only | Planck's premise of dilution |
 | (30.241) | $K=\nu_+^{\nu_+}\nu_-^{\nu_-}\,\dfrac{\alpha^{g}(c/c^\circ)^{g-1}}{1-\alpha}$ | A1; no intermediate ion (A2); ions of water neglected (A3) |
 | (30.242) | $\dfrac{\alpha^2c}{(1-\alpha)c^\circ}=K$ | (30.241) with $\nu_+=\nu_-=1$ |
 | (30.243) | $\alpha\simeq\sqrt{Kc^\circ/c}$ | (30.242) with $\alpha\ll1$ |
-| (30.301) | $J_\pm=-D_\pm\bigl(\nabla c_\pm\pm z_\pm c_\pm\,\mathsf F\nabla\varphi/RT\bigr)$ | A1; one friction for both forces; no flow of water |
-| (30.302) | $D_\pm=RTu_\pm/(z_\pm\mathsf F)$ | the same friction |
-| (30.303) | $\nabla\varphi=-\dfrac{RT}{\mathsf F}\,\dfrac{D_+-D_-}{z_+D_++z_-D_-}\,\nabla\ln c$ | (30.301), neutrality, no current, full split |
-| (30.304) | $J=-D\nabla c$, $D=\dfrac{D_+D_-(z_++z_-)}{z_+D_++z_-D_-}$ | as (30.303) |
-| (30.305) | $\varphi_{\rm II}-\varphi_{\rm I}=\dfrac{RT}{\mathsf F}\Bigl(\dfrac{t_+}{z_+}-\dfrac{t_-}{z_-}\Bigr)\ln\dfrac{c_{\rm I}}{c_{\rm II}}$ | as (30.303); constant $D_\pm$; one salt |
-| (30.361) | $\mathcal E=t_+\,\dfrac{g}{\nu_+z_+}\,\dfrac{RT}{\mathsf F}\ln\dfrac{c_{\rm I}}{c_{\rm II}}$ | electrodes reversible to the anion; (30.305); full split. With electrodes reversible to the cation, $t_-$ and $\nu_-z_-$ |
+| (30.306) | $J_\pm=-D_\pm\bigl(\nabla c_\pm\pm z_\pm c_\pm\,\mathsf F\nabla\varphi/RT\bigr)$ | A1; one friction for both forces; no flow of water |
+| (30.307) | $D_\pm=RTu_\pm/(z_\pm\mathsf F)$ | the same friction |
+| (30.312) | $\nabla\varphi=-\dfrac{RT}{\mathsf F}\,\dfrac{D_+-D_-}{z_+D_++z_-D_-}\,\nabla\ln c$ | (30.306), neutrality, no current, full split |
+| (30.313) | $J=-D\nabla c$, $D=\dfrac{D_+D_-(z_++z_-)}{z_+D_++z_-D_-}$ | as (30.312) |
+| (30.318) | $\varphi_{\rm II}-\varphi_{\rm I}=\dfrac{RT}{\mathsf F}\Bigl(\dfrac{t_+}{z_+}-\dfrac{t_-}{z_-}\Bigr)\ln\dfrac{c_{\rm I}}{c_{\rm II}}$ | as (30.312); constant $D_\pm$; one salt |
+| (30.368) | $\mathcal E=t_+\,\dfrac{g}{\nu_+z_+}\,\dfrac{RT}{\mathsf F}\ln\dfrac{c_{\rm I}}{c_{\rm II}}$ | electrodes reversible to the anion; (30.318); full split. With electrodes reversible to the cation, $t_-$ and $\nu_-z_-$ |
 | (30.421) | $k(T_2)=k(T_1)\exp\bigl[A(T_2-T_1)/(T_1T_2)\bigr]$ | regularity of 1889; no proof |
 | (30.422) | $E_a=RT^2\,d\ln k/dT$ | definition; $A=E_a/R$ if $E_a$ is constant |
 

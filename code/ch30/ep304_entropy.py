@@ -10,7 +10,7 @@ def chk(name, value, expected, tol):
 # --- Planck's age in July 1887 (born 23 April 1858)
 chk("age", 1887 - 1858, 29, 0)
 
-# --- Second memoir: N2O4, eq. (30.188)-(30.189), x = 1/sqrt(1 + a b^(1/T) p / T)
+# --- Second memoir: N2O4, eq. (30.187)-(30.188), x = 1/sqrt(1 + a b^(1/T) p / T)
 LA, LB, P = 0.4210 - 9, 2869.0, 755.5
 def x_of(T, p=P, la=LA, lb=LB):
     X = 10 ** (la + lb / T) * p / T
