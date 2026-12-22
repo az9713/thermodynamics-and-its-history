@@ -47,3 +47,4 @@ Decimal rule applied in 36.4 to 36.6: comma only in quotations and their transla
 ## Checks
 
 ep364_volume.py, ep365_electron.py, ep366_multiples.py, tag_check.py: PASS. No new note numbers, no new displays, no tag changed.
+- From ch36-fix-1 (premise (d) of §36.1 changed): done. (36.10) "was proved in a model of a resonator" (part 7).
