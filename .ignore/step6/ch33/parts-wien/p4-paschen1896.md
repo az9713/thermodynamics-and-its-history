@@ -1,4 +1,4 @@
-## D. Paschen 1896 (first part)
+## E. Paschen 1896
 
 ### Head
 - "2. Ueber Gesetzmässigkeiten in den Spectren fester Körper; von F. Paschen. Erste Mittheilung." Wied. Ann. 58, pp. 455-492. Signed "Hannover, Mai 1896." (p. 492); supplement "Nachtrag im Juni 1896" (p. 487); "(Fortsetzung folgt.)".
@@ -17,7 +17,7 @@ Tabelle VI, "J_m als Function von der Temperatur" (pp. 477-478): J_m beob. from 
 - p. 474: λ_m × T "nahezu constant"; not strictly: (5) λ_m T^β = c with c = 1866.5, β = 0.9500; better interpolation (6) λ_m T = 2506 + 928/λ_m^2. "An beiden Formeln sieht man, wie wenig an der Constanz von λ_m × T fehlt. β ist um 5 Proc. von Eins verschieden".
 - p. 474: (7) J_m = c' T^α, c' = 3.519e-16, α = 5.6577. Recomputed slope of ln J_m on ln T from Tabelle VI: 5.655. J_m T^-5 grows by a factor 2.17 from 390 K to 1397 K: not constant for iron oxide.
 - p. 478: total radiation ∝ T^(α-β) = T^4.708 (not T^4).
-- pp. 457-458: Paschen states Wien's 1893 laws as (4a) J_λT/J_λmT = f(λ/λ_m), (4b) J_λmT = c T^5, (4c) λ_m T = const; "Keine der erwähnten Formeln hat bisher eine einwandfreie experimentelle Bestätigung erfahren." (Formulas of Weber, Michelson, Kövesligethy, Wien.)
+- pp. 457-458: Paschen states Wien's 1893 laws as (4a) J_λT/J_λmT = f(λ/λ_m), (4b) J_λmT = c T^5, (4c) λ_m T = const; "Keine der erwähnten Formeln hat bisher eine einwandfreie experimentelle Bestätigung erfahren." (OCR, pp. 457-458) (Formulas of Weber, Michelson, Kövesligethy, Wien.)
 - p. 487 (June): (D) J/J_m = (λ_m/λ · e^{(λ-λ_m)/λ})^α; Tabelle of α for each curve; p. 489: mean α = 5.560 (column III) and 5.213 (column II); α shows no regular run with T; a 10 % spread of α is about 5 % in J/J_m.
 - p. 489: (E) J = c1 (T/(λT^β))^α e^{-c2/(λT^β)}, c1 = c' c^α e^α, c2 = α c. The print has "c T^β" in the denominator: misprint for λT^β (the print's own c1 requires λ).
 - p. 491: α best 5.609; c1 = 213 100, c2 = 10 470 for iron oxide. Footnote: for β = 1 "c2 müsste dann den Zahlenwerth 2600 × 5,61 = 1460 erhalten": 2600 × 5.61 = 14586, so "1460" is a misprint (lost digit).

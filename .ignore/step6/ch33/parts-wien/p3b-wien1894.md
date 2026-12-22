@@ -1,4 +1,4 @@
-## C. Wien 1894, continued (pp. 144-165). All 34 pages (132-165) read: IMG. No date, receipt or signature is printed at the end.
+## B. Wien 1894, continued (pp. 144-165). All 34 pages (132-165) read: IMG. No date, receipt or signature is printed at the end.
 
 ### Page map (continued)
 - p. 144: with prisms and Faraday rotation, heat passes from a colder to a warmer body unless entropy grows elsewhere; transfer value U(1/ϑ1 - 1/ϑ2) "im Clausius'schen Sinne".

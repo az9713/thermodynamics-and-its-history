@@ -331,12 +331,12 @@ Source for both quotes: Ludwig Boltzmann, Populäre Schriften (Leipzig: Barth, 1
 - Do not describe Boltzmann as Kirchhoff's pupil.
 
 ### Bartoli and Boltzmann
-- No letter found. Exchange in print with names: Boltzmann 1884 (Wied. Ann. 22, pp.31-39) invites "Hrn. Bartoli selbst oder andere Physiker" (p.32); Bartoli adds a P.S. on Boltzmann (Nuovo Cimento, p.202), which says the author had not yet had time to examine the paper with attention (part p3). Not a quarrel.
+- No letter found. Exchange in print with names: Boltzmann 1884 (Wied. Ann. 22, pp.31-39) invites "Hrn. Bartoli selbst oder andere Physiker" (p.32); Bartoli adds a P.S. on Boltzmann (Nuovo Cimento, p.202), which says the author had not yet had time to examine the paper with attention (section "Paper: Bartoli"). Not a quarrel.
 
 ## 6. Inputs from other persons
 
 - Boltzmann 1884: Bartoli (cycle); Eddy (occasion, through Boltzmann's abstract); E. Wiedemann (reference to Bartoli); Kirchhoff (function of t only); Maxwell, Treatise II Art. 792 (pressure); Krönig, Pogg. Ann. 99 p.315 (one third); Stefan, Wien. Ber. 79 pp.391, 419, 423 (law and data); Christiansen (value 0.0167 and hole principle).
-- Stefan 1879: see the table in part p4.
+- Stefan 1879: see the table "Inputs from others" above.
 - Kirchhoff 1860: De la Provostaye and Desains (earlier one-kind-of-ray form); Helmholtz (reciprocity).
 - Bartoli 1884: Pouillet (solar heat 0,293 833), Joule (E = 428), Kirchhoff (black body).
 

@@ -1,8 +1,19 @@
-## C. Wien 1894 (pp. 132-143)
+## B. Wien 1894 (pp. 132-143)
 
 ### Head
 - "10. Temperatur und Entropie der Strahlung; von Willy Wien." Wied. Ann. 52, pp. 132-165.
 - Scan https://archive.org/details/sim_annalen-der-physik_1894_52_5 ; printed p = image n(p-1). IMG.
+
+### Symbols
+| Symbol | Meaning in the paper | First page | Modern |
+|---|---|---|---|
+| φ | energy DENSITY of black radiation per unit wavelength (not emission) | 137 | u_λ |
+| ε, e = πε | emission intensity; emissive power of a black body | 140 | radiance L; πL |
+| ψ | total energy density, ψ = 4πε/c = 4e/c | 140 | u |
+| ϑ | absolute temperature | 136 | T |
+| λ | wavelength | 137 | λ |
+| c | speed of light | 140 | c |
+| S, s | entropy (total; band) | 155, 159 | S |
 
 ### Page map
 - p. 132: radiation that can be produced by heat and is in equilibrium has temperature and entropy fixed by volume, energy density and properties, without the emitting bodies. E. Wiedemann (Wied. Ann. 34, 447, 1888; 38, 487, 1889) had already asked for a temperature of radiation.

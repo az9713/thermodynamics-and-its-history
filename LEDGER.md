@@ -41163,3 +41163,545 @@ The reports with each claim's access level are in EVIDENCE.md Part 36.
 - translation: original English.
 - edition opened: https://archive.org/details/lifeofjohnwillia0000thir, leaf 226, IMG
 - limits: the sentence continues on p. 207. The loan itself is also stated in the argon paper, Phil. Trans. A 186, p. 215: "a DE MERITENS alternator, kindly lent by Professor J. J. THOMSON" (type D, IMG).
+
+# Chapter 33, "Radiation and the second law"
+
+The reports with each claim's access level are in EVIDENCE.md Part 37.
+
+## People, ties and images
+
+### L33-V01
+- claim: Wien was born on 13 January 1864 at Gaffken near Fischhausen.
+- class: date
+- source: W. Wien, Ein Rückblick, in: Aus dem Leben und Wirken eines Physikers (Leipzig 1930); written 1927.
+- type: R
+- quote: "Am 13. Januar 1864 bin ich in Gaffken bei Fischhausen in Ostpreußen geboren."
+- translation: I was born on 13 January 1864 at Gaffken near Fischhausen in East Prussia.
+- edition opened: http://www.zeno.org/Naturwissenschaften/M/Wien,+Wilhelm/Ein+R%C3%BCckblick, SEC (transcription)
+- limits: the Nobel biography says "Fischhausen".
+
+### L33-V02
+- claim: Wien's father sold the estate Drachenstein in spring 1890 after the crop failure of 1889, and Wien entered the Reichsanstalt as Helmholtz's assistant.
+- class: act
+- source: as V01, p. 12.
+- type: R
+- quote: "Als sich nun im Frühjahr 1890 ein Käufer für das Gut einstellte, entschloß sich mein Vater zum Verkauf. Für mich selbst bot sich die Gelegenheit, als Assistent von Helmholtz in der Physikalisch-technischen Reichsanstalt einzutreten."
+- translation: When in spring 1890 a buyer for the estate appeared, my father decided to sell. For me the chance came to enter the Physikalisch-technische Reichsanstalt as Helmholtz's assistant.
+- edition opened: as V01, SEC
+- limits: none.
+
+### L33-V03
+- claim: Helmholtz laid Wien's first publication of the displacement law before the Berlin Academy after some reluctance.
+- class: tie
+- source: as V01, pp. 16-17.
+- type: R
+- quote: "daß die erste Veröffentlichung des Verschiebungsgesetzes von Helmholtz der Berliner Akademie vorgelegt wurde, allerdings nach einigem Widerstreben."
+- translation: that the first publication of the displacement law was laid before the Berlin Academy by Helmholtz, though after some reluctance.
+- edition opened: as V01, SEC
+- limits: Wien's recollection of 1927.
+
+### L33-V04
+- claim: Lummer began the cavity investigations in spring 1896 together with Wien, and Pringsheim took part from autumn 1896.
+- class: tie
+- source: O. Lummer, note to Lummer and Pringsheim, Annalen der Physik und Chemie 63 (1897) 395; first printing.
+- type: D
+- quote: "Diese Untersuchungen waren im Frühjahre 1896 von mir in Gemeinschaft mit Hrn. W. Wien begonnen worden. ... An der Fortführung der Arbeit seit dem Herbst 1896 betheiligte sich Hr. E. Pringsheim."
+- translation: I had begun these investigations in spring 1896 together with Mr W. Wien. ... From autumn 1896 Mr E. Pringsheim took part in continuing the work.
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1897_63, leaf 412, IMG
+- limits: none.
+
+### L33-V05
+- claim: Paschen says in his paper dated Hannover, May 1896, that Wien wrote to him that he had derived the same law earlier.
+- class: tie
+- source: F. Paschen, Annalen der Physik und Chemie 58 (1896) 492; first printing.
+- type: D
+- quote: "Hr. W. Wien, dem ich dies mittheilte, schrieb mir, dass er genau das gleiche Gesetz mit dem Werthe a = 5 aus einigen Annahmen über die Erregung der Schwingungen für den absolut schwarzen Körper schon früher abgeleitet habe, und dass er seine Ableitung nunmehr publiciren wolle."
+- translation: Mr W. Wien, to whom I communicated this, wrote to me that he had already derived exactly the same law with a = 5 earlier, from some assumptions on the excitation of the vibrations for the absolutely black body, and that he now intended to publish his derivation.
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_58_3, leaf 81, IMG
+- limits: the letter itself is not opened.
+
+### L33-V06
+- claim: Wien says in his paper dated Charlottenburg, June 1896, that Paschen had found the formula independently and allowed Wien to report it.
+- class: tie
+- source: W. Wien, Annalen der Physik und Chemie 58 (1896) 669; first printing.
+- type: D
+- quote: "war unabhängig davon von Hrn. Prof. Paschen die Formel ... gefunden, und er hatte die Freundlichkeit, mir davon Nachricht zu geben und die Mittheilung seiner Formel an dieser Stelle zu gestatten."
+- translation: the formula had been found independently by Prof. Paschen, and he was so kind as to inform me of it and to permit the communication of his formula here.
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_58_4, leaf 82, IMG
+- limits: V05 and V06 each put the other side first or independent; no priority is decided here.
+
+### L33-V07
+- claim: Planck recalled that Boltzmann kept an irritated tone towards Planck in publications and in their private correspondence after the Zermelo exchange.
+- class: tie
+- source: M. Planck, Wissenschaftliche Selbstbiographie (written 1945), in: Vorträge Reden Erinnerungen (Springer 2001), p. 63; reprint; in copyright.
+- type: R
+- quote: "sowohl in seinen Publikationen als auch in unserer Privatkorrespondenz einen gereizten Ton gegen mich beibehielt"
+- translation: kept an irritated tone towards me, both in his publications and in our private correspondence.
+- edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, OCR
+- limits: fifty years later; the letters are not opened.
+
+### L33-V08
+- claim: Planck recalled that Boltzmann at once pointed out that Planck's assumption of irreversibility in resonance was wrong.
+- class: judgement in print
+- source: M. Planck, Zur Geschichte der Auffindung des physikalischen Wirkungsquantums, Naturwissenschaften 31 (1943) 153; reprint in Vorträge Reden Erinnerungen, p. 14.
+- type: R
+- quote: "ist aber irrig, worauf L. Boltzmann alsbald ausdrücklich hingewiesen hat"
+- translation: but is mistaken, as L. Boltzmann expressly pointed out at once.
+- edition opened: as V07, OCR
+- limits: the prints of 1897 and 1898 are in REPORT 37.4.
+
+### L33-V09
+- claim: Eilhard Wiedemann drew Boltzmann's attention to Bartoli's memoir of 1876 in 1883.
+- class: tie
+- source: W. Höflechner (ed.), Katalog Ludwig Boltzmann 2006, PDF p. 33.
+- type: H
+- quote: "auf die er allerdings erst im Jahre 1883 von Eilhard Wiedemann aufmerksam gemacht worden ist"
+- translation: to which, however, he was made attentive only in 1883 by Eilhard Wiedemann.
+- edition opened: https://static.uni-graz.at/fileadmin/Wissenschaftsgeschichte/katalog.pdf, REC (PDF text layer)
+- limits: historian's statement; the document behind the year is not named in the passage read. The reference itself is in Boltzmann 1884, Ann. 22, 31, footnote 2 (D).
+
+### L33-V10
+- claim: Planck spoke at the Düsseldorf Naturforscher meeting of 1898 and Boltzmann took part in the discussion.
+- class: tie
+- source: C. Schaefer's recollection quoted by Höflechner, Katalog, PDF pp. 53-54.
+- type: R
+- quote: "Planck hielt damals in der Mathematischen Sektion einen Vortrag"
+- translation: Planck gave a lecture then in the mathematical section.
+- edition opened: as V09, REC
+- limits: the lecture was on Maxwell's theory, not on radiation; 46 years later.
+
+## Kirchhoff, Stefan, Bartoli, Boltzmann
+
+### L33-K01
+- claim: Kirchhoff states that the ratio of emissive to absorptive power is the same for all bodies at the same temperature, for rays of one kind.
+- class: content of a paper
+- source: Kirchhoff, Ueber das Verhältniss zwischen dem Emissionsvermögen und dem Absorptionsvermögen, Annalen der Physik und Chemie 109, 1860, first printing, p.276
+- type: D
+- quote: "Das Verhältniſs zwischen dem Emissionsvermögen und dem Absorptionsvermögen [...] ist für alle Körper bei derselben Temperatur dasselbe."
+- translation: "The ratio of emissive power to absorptive power is the same for all bodies at the same temperature." (by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1860_109_2, n83, IMG
+- limits: excluded bodies: electrified, phosphorescent, fluorescent
+
+### L33-K02
+- claim: Kirchhoff submitted the theorem, proved less generally, to the Berlin Academy on 15 December 1859.
+- class: date
+- source: Kirchhoff, Ueber das Verhältniss zwischen dem Emissionsvermögen und dem Absorptionsvermögen, Annalen der Physik und Chemie 109, 1860, first printing, p.298 footnote
+- type: D
+- quote: "In der zweiten dieser Mittheilungen ist auſserdem der Satz, der den Hauptinhalt dieser Abhandlung bildet, auf einem andern Wege, aber in geringerer Allgemeinheit als hier, bewiesen."
+- translation: "In the second of these communications the theorem that is the main content of this paper is also proved, by another route but less generally than here." (by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1860_109_2, n105, IMG
+- limits: the two dates, 27 Oct and 15 Dec 1859, are in the sentence before; the Monatsberichte were not opened
+
+### L33-K03
+- claim: Kirchhoff states that radiation in an enclosure at one temperature is that of a black body at that temperature.
+- class: content of a paper
+- source: Kirchhoff, Ueber das Verhältniss zwischen dem Emissionsvermögen und dem Absorptionsvermögen, Annalen der Physik und Chemie 109, 1860, first printing, pp.300-301
+- type: D
+- quote: "so ist ein jedes Strahlenbündel im Innern des Raumes seiner Qualität und Intensität nach gerade so beschaffen, als ob es von einem vollkommen schwarzen Körper derselben Temperatur herkäme"
+- translation: "each pencil of rays inside the space is in quality and intensity just as if it came from a perfectly black body of the same temperature." (by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1860_109_2, n107-n108, IMG
+- limits: the walls must let no ray through; absorption at each wavelength is used silently
+
+### L33-K04
+- claim: Stefan presented the paper to the Vienna Academy at the session of 20 March 1879.
+- class: date
+- source: Stefan, Über die Beziehung zwischen der Wärmestrahlung und der Temperatur, Sitzungsber. Akad. Wien, math.-naturw. Cl. 79 (II), 1879, first printing, p.388
+- type: D
+- quote: "Der Secretär Herr Hofrath J. Stefan überreicht eine Abhandlung"
+- translation: "The secretary, Hofrath J. Stefan, submits a paper." (by the agent)
+- edition opened: https://archive.org/details/sitzungsbericht543klasgoog, n407, IMG
+- limits: session date from the heading on p.387; issue date not found
+
+### L33-K05
+- claim: Stefan puts the fourth-power law forward as an assumption that reproduces Dulong and Petit's cooling speeds.
+- class: content of a paper
+- source: Stefan, Über die Beziehung zwischen der Wärmestrahlung und der Temperatur, Sitzungsber. Akad. Wien, math.-naturw. Cl. 79 (II), 1879, first printing, p.392
+- type: D
+- quote: "wenn man annimmt, dass die von einem Körper ausgestrahlte Wärmemenge der vierten Potenz seiner absoluten Temperatur proportional ist"
+- translation: "if one assumes that the heat radiated by a body is proportional to the fourth power of its absolute temperature." (by the agent)
+- edition opened: https://archive.org/details/sitzungsbericht543klasgoog, n411, IMG
+- limits: Dulong-Petit's own formula fits that table slightly better
+
+### L33-K06
+- claim: Stefan says that Wüllner's remark on Tyndall's experiments first led Stefan to the assumption.
+- class: act
+- source: Stefan, Über die Beziehung zwischen der Wärmestrahlung und der Temperatur, Sitzungsber. Akad. Wien, math.-naturw. Cl. 79 (II), 1879, first printing, p.421
+- type: R
+- quote: "weil diese Bemerkung mich zuerst veranlasste, die Wärmestrahlung der vierten Potenz der absoluten Temperatur proportional anzunehmen"
+- translation: "because this remark first caused me to assume the radiation proportional to the fourth power of the absolute temperature." (by the agent)
+- edition opened: https://archive.org/details/sitzungsbericht543klasgoog, n440, IMG
+- limits: Wüllner's textbook not opened
+
+### L33-K07
+- claim: Boltzmann derives Stefan's law from the electromagnetic theory of light and the second law and calls the calculations provisional.
+- class: content of a paper
+- source: Boltzmann, Ableitung des Stefan'schen Gesetzes, Annalen 22, 1884, first printing, p.293
+- type: D
+- quote: "ein gewiss bemerkenswerthes Resultat, wenn auch sicher niemand den vielfach provisorischen Charakter der hier durchgeführten Rechnungen verkennen wird"
+- translation: "a surely remarkable result, although no one will fail to see the in many ways provisional character of the calculations carried out here." (by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1884_22_6, n148, IMG
+- limits: uses Kirchhoff (function of t only) without proof
+
+### L33-K08
+- claim: By March 1884 Boltzmann had used radiation from a small hole of an isothermal enclosure in place of black-body radiation.
+- class: act
+- source: Boltzmann, Ueber eine von Hrn. Bartoli entdeckte Beziehung, Annalen 22, 1884, first printing, p.35
+- type: R
+- quote: "indem ich die Strahlung eines rings mit gleichtemperirten Wänden umgebenen Raumes aus einem kleinen Loche oder Spalte dieser Wände für die eines schwarzen Körpers substituirte"
+- translation: "by taking the radiation that leaves a small hole or slit of an enclosure with walls at one temperature in place of that of a black body." (by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1884_22_5, n34, IMG
+- limits: no result given; he says the investigation was begun; not a claim of first use
+
+### L33-K09
+- claim: Boltzmann's first paper prints pi phi(t)/c for the radiant heat in unit volume; the correct value is 4 phi/c.
+- class: content of a paper
+- source: Boltzmann, Ueber eine von Hrn. Bartoli entdeckte Beziehung, Annalen 22, 1884, first printing, p.35
+- type: D
+- quote: "liefert für die in der Volumeneinheit in Form von Strahlung vorhandenen Wärme den Werth πφ(t)/c"
+- translation: "gives for the heat present as radiation in unit volume the value pi phi(t)/c." (by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1884_22_5, n34, IMG
+- limits: the correction is the agent's calculation; the second paper (p.292 fn.) uses 4 phi(t)/cJ
+
+### L33-K10
+- claim: Boltzmann reports Bartoli's formula as covering only nearly radial rays.
+- class: judgement in print
+- source: Boltzmann, Ueber eine von Hrn. Bartoli entdeckte Beziehung, Annalen 22, 1884, first printing, p.35
+- type: D
+- quote: "Die Gleichung Bartoli's Θ = 2KRs/v auf p. 24 scheint mir blos diejenigen Wärmestrahlen zu umfassen, welche nahe radial die Kugel durchlaufen"
+- translation: "Bartoli's equation on p. 24 seems to me to cover only those heat rays that cross the sphere nearly radially." (by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1884_22_5, n34, IMG
+- limits: 'p. 24' is the 1876 memoir
+
+### L33-K11
+- claim: Bartoli reports experiments that showed no sensible pushing action of light.
+- class: content of a paper
+- source: Bartoli, Il calorico raggiante e il secondo principio di termodinamica, Nuovo Cimento (3) 15, 1884, p.200, reprint and continuation of 1876
+- type: D
+- quote: "Mi sembra quindi vittoriosamente dimostrato che non si può attribuire alla luce ordinaria come alla luce polarizzata nessun sensibile potere impulsivo sopra i corpi su cui cade"
+- translation: "It seems to me victoriously shown that no sensible impulsive power on the bodies it falls on can be attributed to ordinary or polarised light." (by the agent)
+- edition opened: https://fisica.unipv.it/percorsi/pdf/bartoli-NC-1884.pdf, PDF page 8, IMG
+- limits: he does not exclude a very weak action
+
+### L33-K12
+- claim: Boltzmann was first Stefan's student and then for years Stefan's assistant.
+- class: tie
+- source: Boltzmann, Populäre Schriften, Leipzig: Barth, 1905, reprint of speeches, speech of 8 Dec 1895, p.102
+- type: R
+- quote: "Obwohl zuerst Student und dann jahrelang Assistent, hörte ich von ihnen nie ein anderes Wort, als es der Freund zum Freunde spricht"
+- translation: "Although first a student and then for years an assistant, I never heard from them any word other than a friend speaks to a friend." (by the agent)
+- edition opened: https://archive.org/details/populreschrifte00boltgoog, n111, IMG
+- limits: 'ihnen' is Stefan and Loschmidt; spoken after Stefan's death
+
+### L33-K13
+- claim: Boltzmann had one passing contact with Kirchhoff about 17 years before November 1887.
+- class: tie
+- source: Boltzmann, Populäre Schriften, Leipzig: Barth, 1905, reprint of speeches, speech of 15 Nov 1887, pp.51-52
+- type: R
+- quote: "da ich nur einmal vor etwa 17 Jahren ganz flüchtig und vorübergehend mit Kirchhoff verkehrte"
+- translation: "since I had dealings with Kirchhoff only once, about 17 years ago, quite fleetingly and in passing." (by the agent)
+- edition opened: https://archive.org/details/populreschrifte00boltgoog, n60-n61, IMG
+- limits: the year about 1870 is an inference; no place named
+
+## Wien, Paschen, Lummer and Pringsheim
+
+### L33-W01
+- claim: Helmholtz presented Wien's 1893 paper to the Berlin Academy on 9 February 1893.
+- class: act
+- source: Wien, Eine neue Beziehung der Strahlung schwarzer Körper zum zweiten Hauptsatz der Wärmetheorie, Sitzungsber. Preuss. Akad. 1893, pp. 55, 62; first printing.
+- type: D
+- quote: "(Vorgelegt von Hrn. von Helmholtz.)"
+- translation: (Presented by Herr von Helmholtz.) (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1893deut , n74, n81, IMG
+- limits: a presentation is not a statement about who influenced the work.
+
+### L33-W02
+- claim: Wien's 1893 paper states the displacement law in words.
+- class: content of a paper
+- source: as W01, p. 62.
+- type: D
+- quote: "Im normalen Emissionsspectrum eines schwarzen Körpers verschiebt sich mit veränderter Temperatur jede Wellenlänge so, dass das Product aus Temperatur und Wellenlänge constant bleibt."
+- translation: In the normal emission spectrum of a black body every wavelength shifts, when the temperature changes, so that the product of temperature and wavelength stays constant. (translation by the agent)
+- edition opened: as W01, n81, IMG
+- limits: none.
+
+### L33-W03
+- claim: Wien and Lummer proposed a method to test the radiation law with a cavity in 1895.
+- class: tie
+- source: W. Wien and O. Lummer, Methode zur Prüfung des Strahlungsgesetzes absolut schwarzer Körper, Wied. Ann. 56, 451-456, 1895.
+- type: D
+- quote: "Auf diesen Wegen erreicht man Unabhängigkeit von den individuellen Eigenschaften der absorbirenden und emittirenden Oberflächen"
+- translation: In these ways one gains independence from the individual properties of the absorbing and emitting surfaces (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1895_56_11 , n23 (p. 456), IMG
+- limits: proposal only.
+
+### L33-W04
+- claim: Lummer wrote that the 1897 tests were begun with Wien in spring 1896, that Wien left for Aachen, and that Pringsheim joined from autumn 1896.
+- class: tie
+- source: Lummer and Pringsheim, Wied. Ann. 63, 395, footnote 1, 1897.
+- type: D
+- quote: "Diese Untersuchungen waren im Frühjahre 1896 von mir in Gemeinschaft mit Hrn. W. Wien begonnen worden."
+- translation: These investigations were begun by me in spring 1896 together with Mr. W. Wien. (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1897_63 , n412, IMG
+- limits: none.
+
+### L33-W05
+- claim: Wien's 1896 law rests on the hypothesis that each molecule emits one wavelength set by its speed.
+- class: content of a paper
+- source: W. Wien, Ueber die Energievertheilung im Emissionsspectrum eines schwarzen Körpers, Wied. Ann. 58, 665, 1896.
+- type: D
+- quote: "Wir machen die Hypothese, dass jedes Molecül Schwingungen einer Wellenlänge aussendet, die nur von der Geschwindigkeit des bewegten Molecüls abhängt und deren Intensität eine Function dieser Geschwindigkeit ist."
+- translation: We make the hypothesis that each molecule emits oscillations of one wavelength which depends only on the speed of the moving molecule, with an intensity that is a function of this speed. (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_58_4 , n78, IMG
+- limits: none.
+
+### L33-W06
+- claim: Wien printed that Paschen had found the same form independently and allowed him to report it.
+- class: tie
+- source: as W05, p. 669.
+- type: D
+- quote: "war unabhängig davon von Hrn. Prof. Paschen die Formel"
+- translation: independently of this, Professor Paschen had [found] the formula (translation by the agent)
+- edition opened: as W05, n82, IMG
+- limits: see W07 for Paschen's wording of the order.
+
+### L33-W07
+- claim: Paschen printed that Wien answered their letter by writing that Wien had derived the law earlier.
+- class: tie
+- source: F. Paschen, Ueber Gesetzmässigkeiten in den Spectren fester Körper, Wied. Ann. 58, 492, 1896.
+- type: D
+- quote: "Hr. W. Wien, dem ich dies mittheilte, schrieb mir, dass er genau das gleiche Gesetz mit dem Werthe a = 5 aus einigen Annahmen über die Erregung der Schwingungen für den absolut schwarzen Körper schon früher abgeleitet habe"
+- translation: Mr. W. Wien, to whom I reported this, wrote to me that he had already earlier derived exactly the same law, with a = 5, from some assumptions on the excitation of the oscillations, for the absolutely black body (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_58_3 , n81, IMG
+- limits: the letter itself is not seen.
+
+### L33-W08
+- claim: In 1897 Paschen concluded from their data only that the exponent for a black body can be at most 5.24.
+- class: content of a paper
+- source: F. Paschen, Wied. Ann. 60, 711, 1897.
+- type: D
+- quote: "Die Versuche rechtfertigen nur den Schluss, dass α für den absolut schwarzen Körper höchstens 5,24 sein kann."
+- translation: The experiments justify only the conclusion that α for the absolutely black body can be at most 5.24. (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1897_60_4 , n136, IMG
+- limits: none.
+
+### L33-W09
+- claim: Lummer and Pringsheim reported on 3 February 1899 a marked drift of the constants of the exponential formula with wavelength.
+- class: content of a paper
+- source: O. Lummer and E. Pringsheim, Die Vertheilung der Energie im Spectrum des schwarzen Körpers, Verh. DPG 1, 36, 1899.
+- type: D
+- quote: "die aus ihnen abgeleiteten Werthepaare C und c zeigen aber einen beträchtlichen Gang."
+- translation: but the pairs of values C and c derived from them show a considerable drift. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende63unkngoog , n47, IMG
+- limits: the authors leave open whether the cause is error.
+
+### L33-W10
+- claim: On 27 April 1899 Planck presented Paschen's cavity paper, which gives c2 = 14455.
+- class: act
+- source: F. Paschen, Sitzungsber. Preuss. Akad. 1899, 405, 419.
+- type: D
+- quote: "Darnach ergiebt sich c2 = 5 × 2891 = 14455, mit einem von mir auf 40 geschätzten höchstens möglichen Fehler."
+- translation: From this follows c2 = 5 × 2891 = 14455, with a maximum possible error that I estimate at 40. (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1899deutsch , n472 (p. 419), IMG; the line "Vorgelegt von Hrn. Planck" OCR
+- limits: none.
+
+### L33-W11
+- claim: On 3 November 1899 Lummer and Pringsheim called the deviations from the formula systematic.
+- class: judgement in print
+- source: Verh. DPG 1, 222, 1899.
+- type: D
+- quote: "Dass die Abweichungen zwischen Theorie und Beobachtung systematischer Natur sind, tritt deutlich hervor"
+- translation: That the deviations between theory and observation are systematic shows clearly (translation by the agent)
+- edition opened: as W09, n233, IMG
+- limits: Paschen's cavity data of 1899 disagreed.
+
+### L33-W12
+- claim: In a text printed after 18 September 1900, headed as a lecture of 2 February 1900, Lummer and Pringsheim wrote that the Wien-Planck formula fails completely at long waves for high temperatures.
+- class: judgement in print
+- source: O. Lummer and E. Pringsheim, Verh. DPG 2, 179, 1900.
+- type: D
+- quote: "während sie, wie schon erwähnt, bei den hohen Temperaturen vollständig versagt."
+- translation: whereas, as already mentioned, it fails completely at the high temperatures. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog , n189, IMG
+- limits: long waves 12-18 μ; footnote p. 163 refers to 18 September 1900; issue date not seen.
+
+### L33-W13
+- claim: Paschen judged in April 1899 that Lummer and Pringsheim's values agree well with Paschen's own.
+- class: judgement in print
+- source: F. Paschen, Sitzungsber. Preuss. Akad. 1899, 419.
+- type: D
+- quote: "erscheint die Übereinstimmung mit meinem Werthe gut."
+- translation: the agreement with my value appears good. (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1899deutsch , n472, IMG
+- limits: compares constants only.
+
+### L33-W14
+- claim: Thiesen printed the displacement law as E = T^5 ψ(λT) and wrote that this formulation is absent in Wien.
+- class: judgement in print
+- source: M. Thiesen, Über das Gesetz der schwarzen Strahlung, Verh. DPG 2, 66, 1900.
+- type: D
+- quote: "Die hier gegebene Formulierung des Gesetzes fehlt bei Wien."
+- translation: The formulation of the law given here is absent in Wien. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog , n76, IMG
+- limits: "first" holds only for the prints opened.
+
+## Planck on radiation, and Boltzmann's replies
+
+### L33-P01
+- claim: In February 1897 Planck stated as his belief that a resonator without resistance acts one-sidedly on the wave that excites it.
+- class: content of a paper
+- source: M. Planck, Über irreversible Strahlungsvorgänge (Erste Mittheilung), Sitzungsber. Preuss. Akad. 1897, p. 58; first printing.
+- type: D
+- quote: "Einen lediglich aus conservativen Wirkungen bestehenden und dennoch einseitig verlaufenden Vorgang glaube ich erblicken zu müssen in den Wirkungen, welche ein ohne inneren Reibungs- oder Leitungswiderstand schwingender Resonator auf die ihn erregende Welle ausübt."
+- translation: "I believe I must see a process that consists only of conservative actions and still runs one way in the actions that a resonator vibrating without internal friction or conduction resistance exerts on the wave that excites it." (by the agent)
+- edition opened: archive.org/details/sitzungsberichte1897deutsch, n75, IMG
+- limits: none
+
+### L33-P02
+- claim: On 17 June 1897 Boltzmann rejected the consequences Planck drew for irreversible processes.
+- class: judgement in print
+- source: L. Boltzmann, Über irreversible Strahlungsvorgänge, Sitzungsber. 1897, p. 660; first printing.
+- type: D
+- quote: "Den Consequenzen aber, welche er daraus für die Erklärung oder schematische Darstellung irreversibler Vorgänge zieht, kann ich nicht beipflichten."
+- translation: "But I cannot agree with the consequences that he draws from this for the explanation or schematic description of irreversible processes." (by the agent)
+- edition opened: same scan, n689, IMG
+- limits: none
+
+### L33-P03
+- claim: On 8 July 1897 Planck answered Boltzmann by name and called the objection a misunderstanding.
+- class: tie
+- source: M. Planck, same title (Zweite Mittheilung), Sitzungsber. 1897, p. 715; first printing.
+- type: D
+- quote: "Im Folgenden beabsichtige ich klarzustellen, dass es sich hiebei nur um eine missverständliche Deutung der von mir entwickelten Theorie handelt."
+- translation: "In what follows I intend to make clear that this is only a mistaken reading of the theory that I developed." (by the agent)
+- edition opened: sitzungsberichte1897deut, n38, IMG
+- limits: Planck later conceded a point (L33-P07).
+
+### L33-P04
+- claim: On 18 November 1897 Boltzmann held that the impossibility of a return cannot be proved for radiation, as it cannot in gas theory.
+- class: judgement in print
+- source: L. Boltzmann, Über irreversible Strahlungsvorgänge II, Sitzungsber. 1897, p. 1018.
+- type: D
+- quote: "Doch kann die Unmöglichkeit hievon bei der Strahlung so wenig wie in der Gastheorie bewiesen werden."
+- translation: "But the impossibility of this can be proved for radiation as little as in gas theory." (by the agent)
+- edition opened: sitzungsberichte1897deut, n349, IMG
+- limits: none
+
+### L33-P05
+- claim: On 16 December 1897 Planck stated that reversal of the radiation process in his spherical cavity is absolutely excluded.
+- class: content of a paper
+- source: M. Planck, Dritte Mittheilung, Sitzungsber. 1897, p. 1139.
+- type: D
+- quote: "dass eine Umkehrung des hier behandelten Strahlungsvorgangs absolut ausgeschlossen ist."
+- translation: "that a reversal of the radiation process treated here is absolutely excluded." (by the agent)
+- edition opened: sitzungsberichte1897deut, n470, IMG
+- limits: withdrawn (L33-P07).
+
+### L33-P06
+- claim: On 3 March 1898 Boltzmann wrote that Planck's derivation of irreversibility rested on an oversight.
+- class: judgement in print
+- source: L. Boltzmann, Über vermeintlich irreversible Strahlungsvorgänge, Berl. Ber. 1898, pp. 182-187; reprint (F. Hasenöhrl, ed.), Wissenschaftliche Abhandlungen 3, 1909, p. 622.
+- type: D
+- quote: "Daß er aber aus seinen Formeln die Irreversibilität des betreffenden Vorganges ableiten zu können glaubt, scheint mir auf einem Versehen zu beruhen"
+- translation: "But that he believes he can derive from his formulas the irreversibility of the process seems to me to rest on an oversight" (by the agent)
+- edition opened: wissenschaftliche-abhandlungen, n641, IMG
+- limits: reprint; the editor (Dr. Fritz Hasenöhrl) is named at the front of the scan (machine text).
+
+### L33-P07
+- claim: On 7 July 1898 Planck accepted Boltzmann's point and declared his own theorem of December 1897 false in its general form.
+- class: tie
+- source: M. Planck, Vierte Mittheilung, Sitzungsber. 1898, p. 475.
+- type: D
+- quote: "Aus diesem Grunde ist der an die Nichterfüllbarkeit einer unwesentlichen Bedingung geknüpfte Beweis der Unmöglichkeit lückenhaft und dem entsprechend auch der am Eingang dieses Paragraphen citirte Satz in seiner allgemeinen Form falsch."
+- translation: "For this reason the proof of impossibility, tied to the failure of an inessential condition, has a gap, and accordingly the theorem quoted at the start of this section is false in its general form." (by the agent)
+- edition opened: sitzungsberichte1898deut, n40, IMG
+- limits: Planck replaces it with a restricted theorem for natural radiation (p. 476).
+
+### L33-P08
+- claim: The first printed definition of "natural radiation" read in this series is in July 1898.
+- class: content of a paper
+- source: same, p. 469.
+- type: D
+- quote: "eine jede Strahlung, welche diesen Gleichungen Genüge leistet, als »natürliche Strahlung«, dagegen jede andere als »auf den Resonator abgestimmt« bezeichnen"
+- translation: "to call every radiation that satisfies these equations 'natural radiation', and every other one 'tuned to the resonator'" (by the agent)
+- edition opened: sitzungsberichte1898deut, n34, IMG
+- limits: "first" is limited to Planck's series; no wider search for the term.
+
+### L33-P09
+- claim: On 18 May 1899 Planck computed a = 0.4818e-10 s °C and b = 6.885e-27 erg s from Kurlbaum's and Paschen's data.
+- class: content of a paper
+- source: M. Planck, Fünfte Mittheilung, Sitzungsber. 1899, pp. 478-479.
+- type: D
+- quote: "Die Werthe der universellen Constanten a und b lassen sich mit Hülfe der vorliegenden Messungen mit ziemlicher Annäherung berechnen."
+- translation: "The values of the universal constants a and b can be computed with fair approximation from the measurements at hand." (by the agent)
+- edition opened: sitzungsberichte1899deutsch, n535-n536, IMG
+- limits: recomputed b = 6.8867e-27 (rounding).
+
+### L33-P10
+- claim: In the same paper Planck proposed units of length, mass, time and temperature that keep their meaning for all cultures.
+- class: quote
+- source: same, pp. 479-480.
+- type: D
+- quote: "ihre Bedeutung für alle Zeiten und für alle, auch ausserirdische und aussermenschliche Culturen nothwendig behalten und welche daher als »natürliche Maasseinheiten« bezeichnet werden können."
+- translation: "necessarily keep their meaning for all times and for all cultures, including extraterrestrial and non-human ones, and can therefore be called 'natural units of measure'." (by the agent)
+- edition opened: n536-n537, IMG
+- limits: none
+
+### L33-P11
+- claim: In May 1899 Planck concluded that Wien's distribution law follows necessarily from entropy increase in electromagnetic radiation theory.
+- class: content of a paper
+- source: same, p. 477.
+- type: D
+- quote: "dass daher die Grenzen der Gültigkeit dieses Gesetzes, falls solche überhaupt existiren, mit denen des zweiten Hauptsatzes der Wärmetheorie zusammenfallen."
+- translation: "that therefore the limits of validity of this law, if any exist at all, coincide with those of the second law of the theory of heat." (by the agent)
+- edition opened: n534, IMG
+- limits: corrected in March 1900 (L33-P14).
+
+### L33-P12
+- claim: Before 7 November 1899 an oral remark of Boltzmann led Planck to change one deduction.
+- class: tie
+- source: M. Planck, Ueber irreversible Strahlungsvorgänge, Ann. Phys. (4) 1, 1900, p. 88, footnote 1.
+- type: D
+- quote: "Diese Deduction ist gegen die frühere Darstellung (Sitzungsber. d. k. Akad. d. Wissensch. zu Berlin vom 18. Mai 1899, p. 450), Dank einer mündlichen Bemerkung des Hrn. Boltzmann, etwas verändert worden."
+- translation: "Thanks to an oral remark of Mr. Boltzmann, this deduction has been changed somewhat from the earlier account (Berlin Academy, 18 May 1899, p. 450)." (by the agent)
+- edition opened: sim_annalen-der-physik_1900_1_1, n100, IMG
+- limits: place and date of the remark are not printed.
+
+### L33-P13
+- claim: Planck compared his hypothesis with Boltzmann's hypothesis of molecular disorder.
+- class: use of work
+- source: same, p. 75.
+- type: D
+- quote: "Es ist dies in der Ausdrucksweise von L. Boltzmann die Hypothese der „molecularen Unordnung“."
+- translation: "In L. Boltzmann's way of speaking this is the hypothesis of 'molecular disorder'." (by the agent)
+- edition opened: n87, IMG
+- limits: the sentence speaks of gas theory; the next paragraph draws the analogy to natural radiation.
+
+### L33-P14
+- claim: In March 1900 Planck corrected his statement of 1899: entropy increase alone does not determine the entropy function.
+- class: act
+- source: M. Planck, Entropie und Temperatur strahlender Wärme, Ann. Phys. (4) 1, 1900, p. 731.
+- type: D
+- quote: "Insofern bedarf also die im vorletzten Absatz des § 23 meiner vorigen Arbeit gemachte Bemerkung einer Berichtigung."
+- translation: "To this extent the remark made in the last paragraph but one of § 23 of my previous work needs a correction." (by the agent)
+- edition opened: sim_annalen-der-physik_1900_1_4, n110, IMG
+- limits: none
+
+### L33-P15
+- claim: The new necessity argument of March 1900 assumes that the expression for the entropy change of one resonator holds with U_n put for U for n resonators.
+- class: content of a paper
+- source: same, pp. 731-732.
+- type: D
+- quote: "dass infolge dessen die Grösse der Entropievermehrung auch dann erhalten wird, wenn man in den Ausdruck (13) überall U_n statt U setzt."
+- translation: "and that in consequence the size of the entropy increase is also obtained if U_n is put for U everywhere in expression (13)." (by the agent)
+- edition opened: n111, IMG
+- limits: the judgement that this is the gap is the agent's (entropy.py).
+
+### L33-P16
+- claim: On 19 October 1900 Planck doubted that premise.
+- class: act
+- source: M. Planck, Ueber eine Verbesserung der Wien'schen Spectralgleichung, Verh. D. Phys. Ges. 2, p. 203.
+- type: D
+- quote: "dass die Werte von U_n, dU_n und ΔU_n gar nicht hinreichen, um die fragliche Entropieänderung zu bestimmen, sondern dass dazu auch U selber bekannt sein muss."
+- translation: "that the values of U_n, dU_n and ΔU_n are not at all sufficient to determine the entropy change in question, but that U itself must also be known." (by the agent)
+- edition opened: verhandlungende01goog, n213, IMG
+- limits: Planck calls this possible, though not easy to understand and hard to prove.

@@ -8,7 +8,7 @@
 - Lord Rayleigh 1889, Köveslighety: listed by Paschen 1896 pp. 455-457 (OCR). NO.
 - Langley (method, mirrors), Rubens (mirror data, prism), Holborn (thermocouple scale), Lummer-Kurlbaum (bolometer), F. Braun (second prism, Nov 1899), Runge (slit correction, Paschen 1897).
 - Planck: presented Paschen's April 1899 paper; L&P Nov 1899 pp. 224-225 discuss Planck's derivation.
-- Ties shown by a document: Wien and Lummer (joint paper 1895; footnote of 1897); Paschen and Wien (letters in both directions, Paschen 1896 p. 492, Wien 1896 p. 669); Lummer and Pringsheim (p. 395 footnote); Helmholtz presented Wien 1893. No document on Helmholtz's influence on the work: quote not obtained.
+- Ties shown by a document: Wien and Lummer (joint paper 1895; footnote of 1897); Paschen and Wien (letters in both directions, Paschen 1896 p. 492, Wien 1896 p. 669); Lummer and Pringsheim (p. 395 footnote); Helmholtz presented Wien 1893. No document on Helmholtz's influence on the work: quote not obtained. The prints opened report no letter between Paschen and Planck or between Paschen and Lummer.
 
 ## 7. Step 5 rows
 
@@ -17,7 +17,7 @@
 | Wien P1: λT constant | confirmed | 1893 p. 62 (IMG) |
 | Wien P1: spectrum = T^5 ψ(λT) | content confirmed, symbol form not printed | p. 62; 1894 pp. 157-158 |
 | Wien P2: φ = C λ^-5 e^{-c/λT}, molecular hypothesis | confirmed | 1896 p. 667, p. 665 |
-| Wien: P2 fails at long waves (1899-1900) | corrected: drift Feb and Nov 1899, failure stated Feb 1900 | Verh. 1, 36, 222; Verh. 2, 179 |
+| Wien: P2 fails at long waves (1899-1900) | corrected: drift Feb and Nov 1899, complete failure printed after 18 Sep 1900 | Verh. 1, 36, 222; Verh. 2, 179 |
 | Paschen: measured energy curves | confirmed | 1896, 1897 |
 | Paschen: exponential law confirmed for 1-8 μm | not in 1896/1897 in that form; L&P Nov 1899 p. 226 (OCR) report Paschen 1899: agreement at 2-9 μ | Verh. 1, 226 |
 | Paschen: constant 14455 | confirmed, from Sitzungsber. 1899 p. 419, not the Wied. Ann. papers | p. 419 (IMG) |
@@ -140,31 +140,51 @@
 - limits: Paschen's cavity data of 1899 disagreed.
 
 ### L33-W12
-- claim: On 2 February 1900 Lummer and Pringsheim wrote that the Wien-Planck formula fails completely at long waves for high temperatures.
+- claim: On 2 February 1900 Lummer and Pringsheim printed, in the paper of the session of 2 February 1900 (text written after 18 September 1900), that the Wien-Planck formula fails completely at long waves for high temperatures.
 - class: judgement in print
 - source: O. Lummer and E. Pringsheim, Verh. DPG 2, 179, 1900.
 - type: D
 - quote: "während sie, wie schon erwähnt, bei den hohen Temperaturen vollständig versagt."
 - translation: whereas, as already mentioned, it fails completely at the high temperatures. (translation by the agent)
 - edition opened: https://archive.org/details/verhandlungende01goog , n189, IMG
-- limits: long waves 12-18 μ.
+- limits: long waves 12-18 μ; footnote p. 163 refers to 18 September 1900; issue date not seen.
+
+### L33-W13
+- claim: Paschen judged in April 1899 that Lummer and Pringsheim's values agree well with Paschen's own.
+- class: judgement in print
+- source: F. Paschen, Sitzungsber. Preuss. Akad. 1899, 419.
+- type: D
+- quote: "erscheint die Übereinstimmung mit meinem Werthe gut."
+- translation: the agreement with my value appears good. (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1899deutsch , n472, IMG
+- limits: compares constants only.
+
+### L33-W14
+- claim: Thiesen printed the displacement law as E = T^5 ψ(λT) and wrote that this formulation is absent in Wien.
+- class: judgement in print
+- source: M. Thiesen, Über das Gesetz der schwarzen Strahlung, Verh. DPG 2, 66, 1900.
+- type: D
+- quote: "Die hier gegebene Formulierung des Gesetzes fehlt bei Wien."
+- translation: The formulation of the law given here is absent in Wien. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog , n76, IMG
+- limits: "first" holds only for the prints opened.
 
 ## 9. Episode proposals
 
 1. Situation: 1895, Wien and Lummer print a proposal for a cavity with a hole (Ann. 56, 451). Work: Lummer begins tests with Wien in spring 1896; Pringsheim joins in autumn 1896. Consequence: total radiation of the cavity agrees with T^4 (signed 21 October 1897), then spectra (3 February 1899). No motive stated beyond the printed text.
 2. Situation: May 1896, Paschen signs a paper that ends with the report of Wien's letter. Work: Wien signs his derivation in June 1896. Consequence: January 1897, Paschen writes that the experiments justify only α at most 5.24.
-3. Situation: 3 February 1899, a drift in c appears. Work: air dried, new cavity, second prism; 3 November 1899 the drift is called systematic. Consequence: 2 February 1900, long-wave data, complete failure at high temperature. Chapter 34 follows.
+3. Situation: 3 February 1899, a drift in c appears. Work: air dried, new cavity, second prism; 3 November 1899 the drift is called systematic. Consequence: 2 February 1900, long-wave paper presented (printed text written after 18 September 1900). Chapter 34 follows.
 
 ## 10. Not found, not legible, gaps
 
-- A print of λ^-5 φ(λT) as a symbol: not found in Wien 1893, 1894, 1896 or the experimental prints read in part. Not a proof of absence: several were read as machine text or in part. Unsearched: Thiesen 1900 (Verh. 2, 65), Planck's papers (other agent).
+- A print of λ^-5 φ(λT) as a symbol: not found in the prints read (Thiesen 1900 prints T^5 ψ(λT)). Planck's papers: other agent. Several prints read as machine text or in part.
 - Kirchhoff 1860, Stefan 1879 originals: other task. Michelson 1887, Weber 1888, Lommel 1877: NO.
 - Wien's and Paschen's letters: only the printed reports.
 - Holborn: no document of a tie with Wien on radiation beyond the thermocouple calibration cited by L&P 1897 (OCR).
 - Who operated the apparatus: the prints name the authors and W. Braun (assistant, Nov 1899; OCR).
 - Print dates of Ann. 58 issues 3 and 4: not seen.
 - L&P note of 1900, Ann. (4) 3, 159: OCR only; it recomputes the 1897 temperatures on the Holborn-Day scale, mean C 123.8 (OCR, check before use) instead of 116.
-- Verh. 2 table of contents title of the Feb 1900 paper: OCR; page 163 title image not opened.
+- Issue date of Verh. 2, Nr. 12a and Nr. 5: not seen.
 - Paschen April 1899: single-series tables pp. 408-418 not transcribed; only p. 419 image read.
 - Pages seen only as contact sheets or OCR are marked in each section.
 

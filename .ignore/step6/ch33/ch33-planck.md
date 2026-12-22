@@ -13,7 +13,7 @@ Access marks: IMG = read on the page image; OCR = machine text only; reprint is 
 **Flags against the usual statement, step 5 and the chapter entry.**
 1. Planck did not "prove irreversibility" in 1897. The 1897 proof was withdrawn in 1898. The later proof rests on a hypothesis assumed for all times.
 2. The dispute is a tie in print in both directions. Step 5 had not seen Planck's answers: they are comm. 2 and comm. 4 § 26.
-3. New direct contact: an oral remark of Boltzmann to Planck between May and November 1899 (Ann. 1, p. 88). No place or date is printed.
+3. New direct contact: an oral remark of Boltzmann to Planck, printed in a paper received on 7 November 1899 (Ann. 1, p. 88). That it came after 18 May 1899 is an inference. No place or date is printed.
 4. Planck himself likens natural radiation to Boltzmann's "molecular disorder" (Ann. 1, p. 75).
 5. The claim of necessity of Wien's law has three stages (May 1899, March 1900, October 1900), not one claim and one withdrawal (row R4 corrected).
 6. Gap located: the n-resonator step requires the same function f for n resonators as for one. That premise, not the second law, gives f ∝ 1/U.
@@ -82,7 +82,7 @@ All: Max Planck, "Über irreversible Strahlungsvorgänge", Sitzungsber. Preuss. 
 
 Comm. 1. p. 57: the task is to derive one-sided changes from conservative actions; § 2: not yet solved in a single case. p. 58: kinetic gas theory gives no one-sidedness because states recur (footnote: Zermelo 1896, Boltzmann 1896-97). p. 58, § 3: "Einen lediglich aus conservativen Wirkungen bestehenden und dennoch einseitig verlaufenden Vorgang glaube ich erblicken zu müssen in den Wirkungen, welche ein ohne inneren Reibungs- oder Leitungswiderstand schwingender Resonator auf die ihn erregende Welle ausübt." Same page: the empty mirror cavity is exactly reversible, so no stationary state is reached. pp. 60-68 (OCR): expectation that the resonator evens out intensity and colour (flywheel comparison, p. 60); resonator equation (1), (6); Fourier solution (11)-(23); the wave after the resonator, (24)-(33). p. 68: further conclusions are announced for a second communication. No entropy function and no proof of one-sidedness is in this paper.
 
-Comm. 2. Answer to Boltzmann (p-dispute.md).
+Comm. 2. Answer to Boltzmann (section "The dispute" below).
 
 Comm. 3. p. 1123 (OCR): Planck calls the claim of comm. 1 a "Vermuthung" and lists three properties an irreversible process must have: no direct reversal; no return to an earlier state; a stationary state after long times. Special case: spherical waves, resonator at the centre of a mirror sphere. §§ 1-7 fields and the empty sphere; §§ 8-16 with resonator: (18)-(24), solution (26)-(27), § 12 reversal (p. 1139, later withdrawn), §§ 13-16 roots and smoothing of intensity "for waves not tuned to the system". p. 1125 (IMG): the processes have all essential properties of irreversible processes if certain special cases are excluded; the same is made "probable" for any cavity and many resonators.
 
@@ -94,7 +94,7 @@ Gap in comm. 4 as an argument: (69) is assumed for all times; § 25 shows that t
 Scans: B-I sitzungsberichte1897deutsch n689-n691 (pp. 660-662; n689 and n690 IMG, n691 OCR); P-2 sitzungsberichte1897deut n38-n40 (pp. 715-717, IMG all three); B-II same volume n347-n349 (pp. 1016-1018; 1016 and 1018 IMG, 1017 OCR); P-3 same volume pp. 1122-1145 (n453 ff.; p. 1135 = n466 and p. 1139 = n470 IMG); B-III wissenschaftliche-abhandlungen n641-n647 = WA 3 pp. 622-628, no. 127 (n641, n647 IMG, rest OCR) REPRINT (1909): the first half-year 1898 of the Sitzungsberichte was not found on archive.org (advancedsearch identifier:sitzungsberichte1898* gives 3 items, none for Jan.-June of the Prussian Academy); P-4 sitzungsberichte1898deut (§ 26 pp. 475-476 = n40-n41, IMG).
 
 Sequence (dates as printed):
-1. 4 Feb. 1897, Planck, comm. 1 (pp. 57-68). p. 58-59 (OCR): a resonator without resistance in a mirror cavity is "ein lediglich aus conservativen Wirkungen bestehenden und dennoch einseitig verlaufenden Vorgang" (the wording "glaube ich erblicken zu müssen"); p. 59 footnote cites Zermelo and Boltzmann 1896-97.
+1. 4 Feb. 1897, Planck, comm. 1 (pp. 57-68). p. 58 (IMG): a resonator without resistance in a mirror cavity is "ein lediglich aus conservativen Wirkungen bestehenden und dennoch einseitig verlaufenden Vorgang" (the wording "glaube ich erblicken zu müssen"); The footnote of p. 58 (IMG) cites Zermelo and Boltzmann 1896-97.
 2. 17 June 1897 (issued 24 June), Boltzmann I. p. 660: "Den Consequenzen aber, welche er daraus für die Erklärung oder schematische Darstellung irreversibler Vorgänge zieht, kann ich nicht beipflichten." OBJECTION 1: Maxwell's equations with resonators without Joule heat stay satisfied if time and all magnetic quantities are reversed; a conducting resonator is only part of the mirror boundary. p. 661: "Alle Einseitigkeiten, welche Hr. Planck in der Wirkung der Resonatoren findet, rühren also daher, dass er einseitige Anfangsbedingungen wählt." Analogy: a fixed sphere hit by parallel small balls. p. 662 (OCR): no entropy expression and no proof of one-sidedness is given; only a specially chosen excitation.
 3. 8 July 1897, Planck, comm. 2 (pp. 715-717). p. 715: "Hr. L. Boltzmann einen Aufsatz vorgelegt, in welchem er die Schlussfolgerungen ... für unzulässig erklärt. Im Folgenden beabsichtige ich klarzustellen, dass es sich hiebei nur um eine missverständliche Deutung der von mir entwickelten Theorie handelt." ANSWER: the exciting primary wave at the resonator is assumed finite and continuous at all times; reversal turns the emitted spherical wave into a primary wave that is unbounded there. p. 716: "Der Boltzmann'sche Einwand bezieht sich also auf einen singulären Fall, der in meiner Theorie von vorneherein ausdrücklich ausgeschlossen ist". p. 717: F = f(t - r/c)/r + g(t + r/c)/r, the regularity condition makes g = 0: "Dieser Satz bildet in gewissem Sinne den Kernpunkt meiner Theorie". Ends: his way offers more prospect than the view "welche die Bedingungen der Irreversibilität ausschliesslich in den Anfangszustand der Welt verlegt."
 4. 18 Nov. 1897, Boltzmann II (pp. 1016-1018). p. 1016: the scattering calculations are correct ("deren Richtigkeit ich niemals in Zweifel gezogen habe"); but with Planck's kind of side condition one gets irreversibility in mechanics too. p. 1017 (OCR): in a closed mirror cavity the reverse is always possible; "Nur darf man diese Sätze nicht so auffassen, als ob Hr. Planck einen Grund für seine Ansicht angeführt hätte." p. 1018: OBJECTION 2 in three points: (1) conducting resonators are part of the wall, so they cannot create irreversibility; (2) mechanical models of the ether exist mathematically, so Planck's claim would refute Poincaré; (3) "Ebenso wie in der Gastheorie könnte man auch bei der Strahlung einen wahrscheinlichsten Zustand bestimmen ... Doch kann die Unmöglichkeit hievon bei der Strahlung so wenig wie in der Gastheorie bewiesen werden."
@@ -106,7 +106,7 @@ Check (reversal.py, PASS): Boltzmann's pair satisfies (24) and gives F_u(t,r) = 
 
 What Planck changed: (a) he dropped the absolute exclusion of reversal; (b) he moved irreversibility from the equations plus a regularity condition to the added hypothesis of natural radiation (comm. 4, § 22); (c) he kept: no change of the rest of comm. 3 ("Im Übrigen wird dadurch aber keine Änderung der Darstellung bedingt").
 Boltzmann's point 3 of Nov. 1897 (most probable state, disorder) is close to what natural radiation became; no print read says that Planck took it from that point (inference only; do not state it).
-Verdict on the class: tie, in print in two directions by name (B -> P three times; P -> B in comm. 2 and comm. 4). No letter or meeting seen on this subject.
+Verdict on the class: tie, in print in two directions by name (B -> P three times; P -> B in comm. 2 and comm. 4). No letter seen on this subject by this task. Contact outside the prints: the oral remark of Ann. 1, p. 88 (section "Natural radiation"); Planck recalls a private correspondence (REPORT 37.1, type R).
 ## Natural radiation (question 2) and Ann. Phys. (4) 1, 69-122
 
 ### Head of the journal version
@@ -126,7 +126,7 @@ Ann. p. 75 (IMG): the second law is rescued in gas theory by "eine besondere Hyp
 
 ### Boltzmann's oral remark (new; direct tie evidence)
 Ann. p. 88, footnote 1 to the deduction of the spectral intensity (IMG): "Diese Deduction ist gegen die frühere Darstellung (Sitzungsber. d. k. Akad. d. Wissensch. zu Berlin vom 18. Mai 1899, p. 450), Dank einer mündlichen Bemerkung des Hrn. Boltzmann, etwas verändert worden."
-Meaning: between 18 May and 7 Nov. 1899 Boltzmann said something to Planck by word of mouth that changed one deduction. The print gives no place and no date. A meeting at the Munich assembly of 1899 is NOT shown by this text; do not state it.
+Meaning: before 7 Nov. 1899 Boltzmann said something to Planck by word of mouth that changed one deduction of the paper of 18 May 1899 (after that day: inference). The print gives no place and no date. A meeting at the Munich assembly of 1899 is NOT shown by this text; do not state it.
 
 ### Differences from communication 5 that matter here
 - Deduction of the spectral intensity changed (footnote above).
@@ -176,7 +176,7 @@ p. 442-443 (OCR): Z = ∫0^∞ dν C_ν cos(2πνt - ϑ_ν) on 0<t<T, (5); force
 p. 443-445 (OCR): intensity J = mean of Z² over τ with 1/ν0 << τ << T; assumption that J depends on t only; no very slow periods in Z.
 p. 446-448 (OCR): slow and fast quantities; U0 = ∫dμ (a_μ sin 2πμt + b_μ cos 2πμt); emitted energy (14) 2σν0 U0 dt.
 p. 449-451 (OCR): 𝔍_{ν0} defined by the energy taken by an analysing resonator of decrement ρ with σ<<ρ? (print: ρ small against 1 but ρν large against all μ); ∫𝔍_ν dν = J (17).
-pp. 451-453 (OCR, text quoted in q2): hypothesis of natural radiation (§ 9).
+pp. 451-453 (OCR, text quoted in the section "Natural radiation" above): hypothesis of natural radiation (§ 9).
 pp. 453-455: (21) absorbed energy in dt = (3c³σ/(16π²ν0)) 𝔍0 dt ; (22) dU0/dt + 2σν0 U0 = (3c³σ/(16π²ν0)) 𝔍0 [IMG p. 455]; solution U0 = (3c³σ/(16π²ν0)) ∫_{-∞}^t 𝔍0(x) e^{2σν0(x-t)} dx; constant 𝔍0: U0 = 3c³ 𝔍0/(32π²ν0²).
 Field (pp. 455-461): (23) energy through dσ' ; (24)-(25) K = ∫dν(𝔎+𝔎'), unpolarised K = 2∫𝔎 dν; (27) u = (1/c)∫K dΩ, (28) u = 4πK/c; (29) u = (X²+Y²+Z²)/(4π) (means); (33) 𝔍_ν = (4π/c)∫ sin²ϑ dΩ (𝔎 sin²ω + 𝔎' cos²ω); isotropic unpolarised [IMG p. 460]: ∫sin²ϑ dΩ = 8π/3, 𝔍 = (32π²/(3c)) 𝔎, dU/dt + 2σνU = (2c²σ/ν) 𝔎. Stationary: (34) 𝔎 = ν²U/c² (p. 461, OCR; repeated as (49) p. 470 IMG).
 Entropy (pp. 465-466 IMG):
@@ -193,7 +193,7 @@ p. 477 IMG: "Ich glaube hieraus schliessen zu müssen, dass die im § 17 gegeben
 Gap: the conclusion rests on a failed search ("Ich habe mich ... bemüht"), and "Versucht man ... immer auf Widersprüche" is asserted without proof. The family x log x with free f, φ is shown to satisfy the increase law; no theorem excludes every other function S(U,ν).
 ## P6: Planck, "Entropie und Temperatur strahlender Wärme", Ann. d. Phys. (4) 1 (1900), pp. 719-737
 
-Scan https://archive.org/details/sim_annalen-der-physik_1900_1_4 ; K = page - 621 (p. 719 = n98). Head: "9. Entropie und Temperatur strahlender Wärme; von Max Planck." Signed p. 737 "Berlin, März 1900."; "(Eingegangen 22. März 1900.)" (OCR p. 737). Issue date: not found on the pages. Images read: pp. 719, 729, 730, 731, 732, 733. Others OCR.
+Scan https://archive.org/details/sim_annalen-der-physik_1900_1_4 ; K = page - 621 (p. 719 = n98). Head: "9. Entropie und Temperatur strahlender Wärme; von Max Planck." The minutes of 2 February 1900 (Verh. DPG 2, 37, OCR) already announce this deduction (REPORT 37.3, section K). The divergences named on p. 719 are cited from Verh. DPG 1, 215 (1899), not from the long-wave text of 1900. Signed p. 737 "Berlin, März 1900."; "(Eingegangen 22. März 1900.)" (OCR p. 737). Issue date: not found on the pages. Images read: pp. 719, 729, 730, 731, 732, 733. Others OCR.
 
 p. 719 (IMG): the earlier attempts to generalise the entropy "führten mich durch ihren negativen Erfolg zu der Ansicht, dass der aufgestellte Ausdruck, und daher auch das Wien'sche Energieverteilungsgesetz, eine notwendige Folge der Anwendung des Principes der Vermehrung der Entropie auf die elektromagnetische Strahlungstheorie ist." Then: Paschen confirms Wien; Lummer and Pringsheim found "Divergenzen" at longer wavelengths; Thiesen proposed another formula (p. 720 OCR: hence the new scrutiny of the premises).
 § 2 (pp. 722-725, OCR): Kirchhoff's theorem; resonators at large distances; natural radiation "wohl als ein unumgängliches Postulat des zweiten Hauptsatzes der Wärmetheorie zu betrachten" (p. 723); disorder lies in the ray bundles, not in many molecules (p. 724); a resonator holds many nearly equal partial vibrations, or one with irregularly varying phase (p. 725); Hertz waves are ordered and have no entropy (p. 725); footnote p. 724 contrasts W. Wien (Wied. Ann. 58, 662) and J. D. van der Waals jr. (Amsterdam 10 Jan. 1900).
@@ -426,7 +426,7 @@ Step 5 row R3: confirmed (values, pages); the [S-ocr] use of Kurlbaum on p. 478 
 - Issue dates of communications 1-4 and of the Annalen issues: not seen.
 - Place and date of Boltzmann's oral remark: not printed. No meeting is shown by the text.
 - Letters between Planck and Boltzmann on radiation: not searched.
-- Paschen's own papers and his letter to Planck: not read here (task wien / chapter 34).
+- Paschen's own papers: see REPORT 37.3. The letter to Planck: known from the footnote of P7, p. 202 only.
 - P6 p. 730: the proof that every positive f gives entropy increase is not printed.
 - OCR only (no image): comm. 1 pp. 59-68; Boltzmann I p. 662; Boltzmann II p. 1017; comm. 3 pp. 1122-1124, 1137; comm. 4 pp. 449, 471-474; comm. 5 and Annalen pages not listed in their sheets; Boltzmann III pp. 623-627.
 - "Comm. 3 does not name Boltzmann" rests on a machine-text search of its 24 pages.

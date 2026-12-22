@@ -1,7 +1,7 @@
-## H. Lummer and Pringsheim, 3 November 1899
+## J. Lummer and Pringsheim, 3 November 1899
 
 ### Head
-- "1. Die Vertheilung der Energie im Spectrum des schwarzen Körpers und des blanken Platins; 2. Temperaturbestimmung fester glühender Körper; von O. Lummer und E. Pringsheim. (Vorgetragen in der Sitzung vom 3. November 1899.)" Verh. DPG 1, Nr. 12, pp. 215 ff. (part 1a pp. 215-226). Footnote p. 215: results reported in substance at the Munich Naturforscher meeting, 19 September 1899; assistance of W. Braun.
+- "1. Die Vertheilung der Energie im Spectrum des schwarzen Körpers und des blanken Platins; 2. Temperaturbestimmung fester glühender Körper; von O. Lummer und E. Pringsheim. (Vorgetragen in der Sitzung vom 3. November 1899.)" Verh. DPG 1, Nr. 12, pp. 215-235 (end page from the next paper's start on p. 236, OCR; part 1a pp. 215-226). Footnote p. 215: results reported in substance at the Munich Naturforscher meeting, 19 September 1899; assistance of W. Braun.
 - Scan https://archive.org/details/verhandlungende63unkngoog ; printed p = image n(p+11). IMG: pp. 218, 222; others contact sheet and OCR.
 
 ### Argument

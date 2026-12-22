@@ -1,4 +1,4 @@
-## G. Lummer and Pringsheim, 3 February 1899
+## H. Lummer and Pringsheim, 3 February 1899
 
 ### Head
 - "„Die Vertheilung der Energie im Spectrum des schwarzen Körpers“; von O. Lummer und E. Pringsheim. (Vorgetragen in der Sitzung vom 3. Februar 1899.)" Verhandlungen der Deutschen physikalischen Gesellschaft 1 (1899), Nr. 1, pp. 23-41. Footnote p. 23: the results were presented by F. Kohlrausch to the Berlin Academy on 24 November 1898; technical assistant of the Reichsanstalt thanked (name not legible in OCR).

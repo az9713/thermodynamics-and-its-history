@@ -15,21 +15,22 @@ Every task item has an answer or a gap in section 10. Access marks: IMG page ima
 - Lummer and Pringsheim 1897 (Ann. 63, 395-410): cavity, total radiation only.
 - Lummer and Pringsheim, 3 Feb 1899 (Verh. 1, 23-41): cavity spectra; λm T and Em T^-5 constant; c drifts with λ.
 - Paschen, 27 Apr 1899 (Sitzungsber. 405-420): cavities, Wien's law holds; c2 = 14455.
-- L&P, 3 Nov 1899 (Verh. 1, 215-): drift systematic; 2 Feb 1900 (Verh. 2, 163-180): complete failure at long waves and high temperature.
+- L&P, 3 Nov 1899 (Verh. 1, 215-): drift systematic; session 2 Feb 1900, printed after 18 Sep 1900 (Verh. 2, 163-180): complete failure at long waves and high temperature.
+- Thiesen, session 2 Feb 1900 (Verh. 2, 66): prints E = T^5 ψ(λT).
 
 **Flags (print differs from the usual statement, the step 5 row or the chapter entry).**
-1. 1893 prints the displacement law in words and as ϑ^5 scaling, not as "T^5 ψ(λT)".
+1. 1893 prints the displacement law in words and as ϑ^5 scaling, not as "T^5 ψ(λT)". The first print of that form found is Thiesen 1900, p. 66, who writes that it is absent in Wien. So λ^-5 φ(λT) is not found; T^5 ψ(λT) is.
 2. The name "Verschiebungsgesetz" is not in Wien 1893, 1894, 1896; first found in the prints opened: L&P, 3 Feb 1899. Those authors call it "Wien's laws" for both λm T and Em T^-5.
-3. 1896 is not only "a model that fails": its long-wave failure is stated first in Feb 1900. Chapter 33 can say "drift seen 1899, failure stated 1900".
+3. 1896 is not only "a model that fails": its complete long-wave failure is printed in a text written after 18 Sep 1900 (session 2 Feb 1900). Safe statement before chapter 34: drift (Feb 1899), called systematic (Nov 1899).
 4. Paschen 1896-97 did not measure a black body and did not confirm α = 5.
 5. 14455 is not in Paschen 1896 or 1897. It is in Paschen, Sitzungsber. 1899, p. 419 (cavity, 100-450 °C).
-6. 2940 is L&P Nov 1899, series IV, p. 218. The "18 μ" deviations are Feb 1900 (12.3-17.9 μ).
+6. 2940 is L&P Nov 1899, series IV, p. 218. The "18 μ" deviations are in the Verh. 2 paper (12.3-17.9 μ), printed after 18 Sep 1900.
 7. Priority: Paschen wrote that Wien told them of having derived the law "schon früher" (p. 492); Wien wrote that Paschen found it "unabhängig davon" (p. 669).
 8. The 1893 footnote cites Boltzmann as Wied. Ann. 32; the volume is 22.
 
 ## 2. Heads and 3. symbol tables
 
-Heads are at the start of each paper section (A-K) below; the symbol table of Wien 1893 is in section A. Combined symbol table for the experimental papers:
+Heads are at the start of each paper section (A-K) below; symbol tables of the Wien papers are in A, B, D. WARNING: Wien 1894 φ and ψ are energy densities; Wien 1896 φ_λ and the experimental J, E are emission per wavelength. Combined symbol table for the experimental papers:
 
 | Symbol | Meaning in the prints | Unit | First seen | Modern |
 |---|---|---|---|---|

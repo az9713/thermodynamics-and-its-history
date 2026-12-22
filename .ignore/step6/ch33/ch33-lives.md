@@ -6,10 +6,10 @@ Run date 2026-12-22. No result id. Ledger prefix `L33-V`. Labels: IMG = compared
 
 ## Main findings
 
-1. Paschen and Wien: letters in May and June 1896, printed by both (Ann. 58, 492 and 669, both IMG). Each print puts the other side first or independent. No priority is decided.
+1. Paschen and Wien: letters reported by both in papers signed May and June 1896 (Ann. 58, 492 and 669, both IMG). Each print puts the other side first or independent. No priority is decided.
 2. Lummer began the cavity work in spring 1896 with Wien; Pringsheim joined from autumn 1896 (Ann. 63, 395 note, IMG).
 3. Wien's memoir of 1927 gives the whole life, including Helmholtz's "reluctance" over the 1893 paper.
-4. Planck and Boltzmann: Planck recalls private correspondence with an irritated tone; no letter of 1897 to 1899 opened. They met at Düsseldorf, September 1898 (recollection in Höflechner), on another subject.
+4. Planck and Boltzmann: Planck recalls private correspondence with an irritated tone; no letter of 1897 to 1899 opened. They met at Düsseldorf, September 1898 (recollection in Höflechner), on another subject. A printed footnote thanks Boltzmann for an oral remark (Ann. Phys. (4) 1, 88, received 7 November 1899; REPORT 37.4).
 5. Usable images: 13 entries; no picture of Wien's family estates, of Pringsheim, Bartoli, or of the Heidelberg and Vienna institutes.
 
 ## Flags
@@ -90,13 +90,13 @@ Children: one son Karl and three daughters Gerda (born 1904), Hildegard, Waltrau
 | Holborn - Wien | tie (joint work) | 1892, 1895, 1896 | "Ueber die Messung hoher Temperaturen; von Ludwig Holborn und Willy Wien. (Mittheilung aus der 1. Abth. der Physikal.-Techn. Reichsanstalt.)", Ann. 47 (1892) 107-134; second paper Ann. 56 (1895) 360-396, dated Charlottenburg, Juli 1895; Munich 1896 (RB 19); Sunday walks (RB 18-19) | OCR (djvu text of archive.org sim_annalen-der-physik_1892_47_9, _1895_56_10); RB SEC |
 | Wien - Lummer | tie (joint paper, joint experiment) | 1895; spring 1896 | "2. Methode zur Prüfung des Strahlungsgesetzes absolut schwarzer Körper; von W. Wien und O. Lummer." Ann. 56 (1895) from p. 451 (leaf 18, IMG). Ann. 63 (1897) p. 395 note 1, signed "Lummer." (IMG): "Diese Untersuchungen waren im Frühjahre 1896 von mir in Gemeinschaft mit Hrn. W. Wien begonnen worden. Nach Beendigung der Vorversuche schied Hr. Wien aus der Reichsanstalt, um einem Rufe nach Aachen zu folgen. An der Fortführung der Arbeit seit dem Herbst 1896 betheiligte sich Hr. E. Pringsheim." (Translation by the agent: I had begun these investigations in spring 1896 together with Mr W. Wien. After the preliminary tests Mr Wien left the Reichsanstalt to follow a call to Aachen. From autumn 1896 Mr E. Pringsheim took part in continuing the work.) | IMG |
 | Lummer - Pringsheim | tie (co-authors, then colleagues) | autumn 1896 on; 1905 | the note above; "Die Strahlung eines „schwarzen“ Körpers zwischen 100 und 1300° C.; von O. Lummer und E. Pringsheim." Ann. 63 (1897) 395-410, end dated "Charlottenburg, 21. October 1897." (p. 395 IMG; date OCR). 1905: Lummer obtained Pringsheim's simultaneous chair at Breslau (NDB Lummer, H) | IMG; OCR; SEC |
-| Wien - Paschen | tie (letters, both directions) | May and June 1896 | Paschen, Ann. 58 (1896) p. 492, end dated "Hannover, Mai 1896" (leaf 81, IMG): "Hr. W. Wien, dem ich dies mittheilte, schrieb mir, dass er genau das gleiche Gesetz mit dem Werthe a = 5 aus einigen Annahmen über die Erregung der Schwingungen für den absolut schwarzen Körper schon früher abgeleitet habe, und dass er seine Ableitung nunmehr publiciren wolle." (Translation by the agent: Mr W. Wien, to whom I communicated this, wrote to me that he had already derived exactly the same law with a = 5 earlier, from some assumptions on the excitation of the vibrations for the absolutely black body, and that he now intended to publish the derivation.) Wien, Ann. 58 p. 669, end dated "Charlottenburg, Juni 1896" (leaf 82, IMG): "Als ich die Formel für φλ aus den erwähnten theoretischen Ueberlegungen abgeleitet hatte, war unabhängig davon von Hrn. Prof. Paschen die Formel [formula] (wo α eine Constante ist), als die, seine Beobachtungen am besten wiedergebende, gefunden, und er hatte die Freundlichkeit, mir davon Nachricht zu geben und die Mittheilung seiner Formel an dieser Stelle zu gestatten." | IMG |
+| Wien - Paschen | tie (letters, both directions) | reported in papers signed May and June 1896; the days of the letters are not printed | Paschen, Ann. 58 (1896) p. 492, end dated "Hannover, Mai 1896" (leaf 81, IMG): "Hr. W. Wien, dem ich dies mittheilte, schrieb mir, dass er genau das gleiche Gesetz mit dem Werthe a = 5 aus einigen Annahmen über die Erregung der Schwingungen für den absolut schwarzen Körper schon früher abgeleitet habe, und dass er seine Ableitung nunmehr publiciren wolle." (Translation by the agent: Mr W. Wien, to whom I communicated this, wrote to me that he had already derived exactly the same law with a = 5 earlier, from some assumptions on the excitation of the vibrations for the absolutely black body, and that he now intended to publish the derivation.) Wien, Ann. 58 p. 669, end dated "Charlottenburg, Juni 1896" (leaf 82, IMG): "Als ich die Formel für φλ aus den erwähnten theoretischen Ueberlegungen abgeleitet hatte, war unabhängig davon von Hrn. Prof. Paschen die Formel [formula] (wo α eine Constante ist), als die, seine Beobachtungen am besten wiedergebende, gefunden, und er hatte die Freundlichkeit, mir davon Nachricht zu geben und die Mittheilung seiner Formel an dieser Stelle zu gestatten." | IMG |
 
-**For the writer on priority.** Paschen's printed date (May 1896) is earlier than Wien's (June 1896). Each print says the other side acted first or independently: Paschen reports Wien's letter "schon früher abgeleitet"; Wien writes that Paschen found the formula independently. Do not state who was first; state both prints.
+**For the writer on priority.** Paschen's printed date (May 1896) is earlier than Wien's (June 1896). Each print says the other side acted first or independently: Paschen reports Wien's letter "schon früher abgeleitet"; Wien writes that Paschen found the formula independently. Do not state who was first; state both prints. In January 1897 Paschen adds that the formula came from the study of the curves "bevor ich von Wien's Ableitung Kenntniss hatte" (Ann. 60, 711; REPORT 37.3).
 
 **Historian's account (SEC, H).** The Dictionary of Scientific Biography article on Paschen (read at https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/paschen-louis-carl-heinrich-friedrich; in copyright) says that Wien had got into contact with Paschen after Paschen's preliminary announcement of summer 1895, and cites Paschen to Kayser, 4 June [1896], after Kangro. The same article lists 37 letters of Paschen to Kayser (Staatsbibliothek Berlin); none opened. Kangro, Vorgeschichte (1970) and its English edition (1976): closed (archive.org lending copy, not borrowed).
 
-**Not found.** No letter of Paschen to Planck of 1896 to 1899 opened. No document that Wien and Paschen met in person.
+**Not found.** No letter of Paschen to Planck of 1896 to 1899 opened. Planck presented papers of Paschen to the Berlin Academy on 12 January 1899 (with Wanner) and 27 April 1899 (REPORT 37.3, section I). No document that Wien and Paschen met in person.
 
 ## Short sheets: Paschen, Lummer, Pringsheim, Bartoli
 
@@ -146,7 +146,7 @@ NDB = H. Rechenberg, NDB 20 (2001) 723-724, https://www.deutsche-biographie.de/g
 | 1886; 1896 | habilitation; title of professor (Berlin) | NDB |
 | autumn 1896 | joins Lummer's work at the Reichsanstalt | Ann. 63, 395 note (IMG) |
 | 1897 | with Lummer, iron hollow sphere with a small opening; total radiation 290 to 1560 absolute | NDB; Ann. 63, 395-410 |
-| 1899 | deviations from the Wien-Paschen law at long waves | NDB (belongs to chapter 34) |
+| 1899 | with Lummer, deviations from Wien's distribution law | NDB; Verh. DPG 1, 36 and 222 (REPORT 37.3; this chapter) |
 | 1905 | full professor of theoretical physics, Breslau | NDB |
 | 28 Jun 1917 (Thu) | dies Breslau | NDB |
 
@@ -162,7 +162,7 @@ DBI = M. Gliozzi, "Bartoli, Adolfo", Dizionario Biografico degli Italiani 6 (196
 | 1874 to 1876 | assistant of E. Villari, Bologna | DBI |
 | 1876 | memoir "Sopra i movimenti prodotti dalla luce e dal calore e sopra il radiometro di Crookes" (Florence): thought experiment that radiation in a mirror cavity must be compressed with work | DBI |
 | 1876; 1878; 1879 | teaches at Arezzo (technical institute); Sassari for a few months; Florence technical institute | DBI |
-| 1884 | "Il calore raggiante e il secondo principio della termodinamica", Nuovo Cimento (3) 15, 193-202; Boltzmann takes up the argument | DBI |
+| 1884 | "Il calorico raggiante e il secondo principio di termodinamica" (title as printed; DBI has "calore" and "della"), Nuovo Cimento (3) 15, 193-202; Boltzmann takes up the argument | DBI; print (REPORT 37.2) |
 | 1886; 1893 | professor at Catania; then Pavia, successor of G. Cantoni | DBI |
 | 18 Jul 1896 (Sat) | dies suddenly at Pavia | DBI; Pavia register |
 
@@ -196,7 +196,7 @@ NDB = W. Höflechner, "Stefan, Josef", NDB 25 (2013) 106, https://www.deutsche-b
 | 1853 to 1858 | studies physics at Vienna with Franz Moth, August Kunzek, Andreas von Ettingshausen; doctorate 1858 without a dissertation; habilitation the same year | NDB |
 | 1866 | call to the Vienna Polytechnic; instead succeeds Ettingshausen as professor of "higher physics" and director of the Physical Institute | NDB |
 | 1869/70; 1876/77 | dean; rector | NDB |
-| 1879 | publishes the fourth-power statement (Sitzungsber. 79 II 391-428, cited in Ann. 63, 395 note 3, IMG; paper not opened by this task) | Lummer and Pringsheim |
+| 1879 | publishes the fourth-power statement (Sitzungsber. 79 II 391-428, cited in Ann. 63, 395 note 3, IMG; paper read in REPORT 37.2) | Lummer and Pringsheim |
 | 1885 | president of the international pitch conference (a' = 435 Hz) | NDB |
 | 1891 | marries Maria Neumann; no children | NDB |
 
@@ -216,7 +216,7 @@ Already in `ch31-lives.md`: 10 May 1894 Academy member; Dec 1894 to Sep 1897 Zer
 | 4 Feb 1897 (Thu) | communication, Sitzungsber. p. 59 | PV p. 14 note 5 | OCR | R |
 | 7 Jul 1898 (Thu) | communication with the hypothesis of "natural radiation" | PV p. 14 note 7 | OCR | R |
 | Sep 1898 | speaks at the Naturforscher meeting in Düsseldorf ("Die Maxwellsche Theorie der Elektrizität, von der mathematischen Seite betrachtet"); Boltzmann takes part in the discussion | C. Schaefer's later recollection quoted in Höflechner, Katalog, PDF pp. 53-54 | REC | R in H |
-| 18 May 1899 (Thu) | communication with the constants a and b | chapter entry; task `planck` | NO | D |
+| 18 May 1899 (Thu) | communication with the constants a and b | Sitzungsber. 1899, 440-480 (REPORT 37.4) | IMG there | D |
 
 ## Boltzmann, events of 1883 to 1885 and 1897 to 1898 for this chapter (home chapter 24; later events in chapters 28, 31)
 
@@ -224,19 +224,20 @@ H = W. Höflechner (ed.), Katalog "Ludwig Boltzmann 2006", https://static.uni-gr
 
 | Date | Event | Source | Label |
 |---|---|---|---|
-| 1883 | Eilhard Wiedemann draws Boltzmann's attention to Bartoli's memoir of 1876; this leads to the four-page derivation of 1884 | H p. 33 | REC (PDF text) |
+| 1883 | Eilhard Wiedemann draws Boltzmann's attention to Bartoli's memoir of 1876; this leads to the four-page derivation of 1884. Boltzmann names Wiedemann's reference in print (Ann. 22, 31, footnote 2; REPORT 37.2, IMG) without a year | H p. 33 | REC (PDF text) |
 | 1884 | daughter Ida Katharina born at Graz; Boltzmann holds the chair of experimental physics there (lectures "im Schuljahre 1884/85") | H pp. 25 and 37 | REC |
 | Jan 1885 | Boltzmann's mother dies at Graz | H p. 37 | REC |
 | Jan 1897 | first statement on natural philosophy, Vienna Academy | H p. 53 | REC |
 | 17 Jun 1897 (Thu) | first radiation note against Planck, Berlin Academy | PV p. 14 note 6 | OCR |
 | 13 Oct 1897 (Wed) | to H. A. Lorentz: invitation to Düsseldorf 1898 | H p. 60 (note 82) | REC |
 | 12 Feb 1898 (Sat) | to Felix Klein on the H-curve (ch31) | H | REC |
-| 3 Mar 1898 (Thu) | further note, Berlin Academy | PV p. 37, note 5 | OCR |
+| 18 Nov 1897 (Thu) | second note, Berlin Academy, Sitzungsber. 1016-1018 | REPORT 37.4 | IMG there |
+| 3 Mar 1898 (Thu) | third note, Berlin Academy | PV p. 37, note 5; REPORT 37.4 | OCR |
 | Sep 1898 | Düsseldorf meeting, discussion with Planck present | H pp. 53-54 (Schaefer) | REC |
 
 ## Ties: Planck and Boltzmann on irreversible radiation, 1897 to 1900 (search of letters and recollections; the prints are task `planck`)
 
-Class of the dispute: the chapter entry's "dispute in the Berlin Academy" is a dispute in print; that it goes in both directions by name is for task `planck` to show from the prints. Meeting in person in the window: Düsseldorf, Sep 1898 (Schaefer, R in H; the lecture was on Maxwell's theory, not on radiation). Letters:
+Class of the dispute: the chapter entry's "dispute in the Berlin Academy" is a dispute in print in both directions by name (REPORT 37.4). Meeting in person in the window: Düsseldorf, Sep 1898 (Schaefer, R in H; the lecture was on Maxwell's theory, not on radiation). Letters:
 
 - Planck's recollections (R, in copyright, quote briefly):
   - PV p. 14 ("Zur Geschichte der Auffindung des physikalischen Wirkungsquantums", Naturwissenschaften 31 (1943) 153): the view that the interaction of oscillator and wave is irreversible "ist aber irrig, worauf L. Boltzmann alsbald ausdrücklich hingewiesen hat".
@@ -284,10 +285,10 @@ Commons category lists and word searches only: no portrait of Pringsheim, Pasche
 
 | Date | Event | Basis |
 |---|---|---|
-| 1860 | Kirchhoff's law of emission and absorption (Pogg. Ann. 109, 292) | cited in Ann. 63, 395 (IMG) |
+| 15 Dec 1859; Jan 1860 | Kirchhoff's law: short note to the Berlin Academy; general proof signed January 1860 (Pogg. Ann. 109, 275-301) | REPORT 37.2 |
 | 13 Jan 1864 | Wien born | RB, NDB |
 | 1876 | Bartoli's memoir on radiation and the radiometer, Florence | DBI |
-| 1879 | Stefan's fourth-power statement | Ann. 63, 395 (IMG) |
+| 20 Mar 1879 | Stefan's fourth-power statement, Vienna Academy | REPORT 37.2 |
 | 1883 | E. Wiedemann points Boltzmann to Bartoli | Höflechner p. 33 |
 | 1884 | Boltzmann derives Stefan's law (Wied. Ann. 22, 291) | Ann. 63, 395 (IMG) |
 | 1887 | Kirchhoff dies; Lummer follows Helmholtz to the Reichsanstalt | NDB |
@@ -298,19 +299,21 @@ Commons category lists and word searches only: no portrait of Pringsheim, Pasche
 | 1893 | Wien's displacement law, laid before the Academy by Helmholtz (session 9 Febr 1893 per the reference in Ann. 58, 668 and Ann. 56) | OCR; RB |
 | 1894 (autumn) | Helmholtz dies; Kohlrausch takes over the Reichsanstalt | RB |
 | 1894 | Planck Academy member; Boltzmann appointed to Vienna | ch31 |
-| Sep 1895 | Wien and Lummer, cavity method (Ann. 56; printed 1895) | IMG |
+| 1895 | Wien and Lummer, cavity method (Ann. 56, 451-456; no day or month printed) | IMG |
 | spring 1896 | Lummer and Wien start measurements | Ann. 63, 395 note |
-| May, June 1896 | Paschen dates Hannover, Wien dates Charlottenburg; letters between them | IMG |
+| May, June 1896 | Paschen signs at Hannover (May), Wien at Charlottenburg (June); both report letters, whose days are not printed | IMG |
 | 18 Jul 1896 | Bartoli dies | DBI |
 | autumn 1896 | Wien leaves for Aachen; Pringsheim joins Lummer | RB; Ann. 63 |
-| 4 Feb 1897; 17 Jun 1897 | Planck's communication; Boltzmann's note against it | PV p. 14 (R) |
+| 4 Feb 1897; 17 Jun 1897 (Boltzmann's further notes: 18 Nov 1897, 3 Mar 1898) | Planck's communication; Boltzmann's note against it | PV p. 14 (R) |
 | 21 Oct 1897 | Lummer and Pringsheim date their paper on total radiation | OCR |
 | 7 Jul 1898 | Planck's "natural radiation" | PV p. 14 |
 | Sep 1898 | Düsseldorf meeting: Planck speaks, Boltzmann discusses | Höflechner pp. 53-54 |
 | 1898 | Wien marries Luise Mehler | NOB |
-| 18 May 1899 | Planck's constants a and b | entry |
+| 18 May 1899 | Planck's constants a and b | REPORT 37.4 |
 | spring 1899 | Wien called to Giessen | RB |
-| 1899, 1900 | Lummer and Pringsheim find deviations (chapter 34) | NDB |
+| 3 Feb and 3 Nov 1899 | Lummer and Pringsheim report a drift, then systematic deviations | REPORT 37.3 |
+| 2 Feb 1900 | Thiesen, Pringsheim and Planck speak in one meeting of the German Physical Society | Verh. DPG 2, 37 (OCR) |
+| March 1900 | Planck signs the paper that corrects the claim of May 1899 | REPORT 37.4 |
 
 ## Ties of the chapter, short register
 
@@ -322,13 +325,13 @@ Commons category lists and word searches only: no portrait of Pringsheim, Pasche
 | Lummer - Pringsheim | tie | part A (IMG) |
 | Wien - Paschen | tie, letters both ways | part A (IMG) |
 | Stefan - Boltzmann | tie (teacher) | LIVES V24-B4; Stefan part |
-| Planck - Boltzmann | dispute in print (task planck); private letters (Planck, R); meeting Sep 1898 | part B |
+| Planck - Boltzmann | dispute in print, both by name (REPORT 37.4); an oral remark before 7 November 1899 (D); private letters (Planck, R); meeting Sep 1898 (R) | part B |
 | Planck - Kirchhoff | tie (student, successor, editor) | ch31 lives; Kirchhoff sheet |
-| Wiedemann - Boltzmann | tie at H level (pointed to Bartoli) | part B |
+| Wiedemann - Boltzmann | tie, type D for the reference to Bartoli (Ann. 22, 31, footnote 2); the year 1883 is H | part B; REPORT 37.2 |
 | Bartoli - Boltzmann | use of work only | no letter found |
 | Kirchhoff - Bunsen | tie (joint work) | Kirchhoff sheet |
 | Wien - Planck | no tie found before 1900 in RB, PV | RB mentions Planck only for his work |
-| Paschen - Planck | no tie found before 1900 | PV mentions Paschen for measurements only; a footnote of the 1900 paper reports a letter (chapter 34, seen only in an English translation, SEC) |
+| Paschen - Planck | tie: Planck presented papers of Paschen on 12 January and 27 April 1899; Paschen wrote to Planck before 19 October 1900 | REPORT 37.3, section I (OCR); Verh. DPG 2, 202, footnote 1 (IMG): "Auch Hr. Paschen hat, wie er mir brieflich mitteilte" |
 | Wien - Boltzmann | no tie found before 1900 | RB names Boltzmann for the Leipzig call 1902 and in the method |
 
 ## Not in the record
@@ -339,7 +342,7 @@ No letter of 1896 to 1899 between Planck and Boltzmann, or between Paschen and P
 
 1. "Stefan's regularity (1879)": keep "regularity"; the NDB article on Stefan wrongly says he proved it by experiment.
 2. The Lummer and Wien joint work of 1895 and spring 1896, and the start of Pringsheim in autumn 1896, give the story of Lummer and Pringsheim in 1899 its beginning.
-3. Paschen and Wien are tied by letters in May and June 1896 (printed by both).
+3. Paschen and Wien are tied by letters that both report in papers signed May and June 1896.
 4. The visitor tie Planck-Boltzmann: Planck's recollections speak of private correspondence with an irritated tone (arising from the Zermelo exchange), and name the Berlin Academy note of 17 Jun 1897.
 
 ## Ledger entries (lives, chapter 33)
@@ -422,7 +425,7 @@ No letter of 1896 to 1899 between Planck and Boltzmann, or between Paschen and P
 - quote: "ist aber irrig, worauf L. Boltzmann alsbald ausdrücklich hingewiesen hat"
 - translation: but is mistaken, as L. Boltzmann expressly pointed out at once.
 - edition opened: as V07, OCR
-- limits: task `planck` reads the prints of 1897 and 1898.
+- limits: the prints of 1897 and 1898 are in REPORT 37.4.
 
 ### L33-V09
 - claim: Eilhard Wiedemann drew Boltzmann's attention to Bartoli's memoir of 1876 in 1883.
@@ -432,7 +435,7 @@ No letter of 1896 to 1899 between Planck and Boltzmann, or between Paschen and P
 - quote: "auf die er allerdings erst im Jahre 1883 von Eilhard Wiedemann aufmerksam gemacht worden ist"
 - translation: to which, however, he was made attentive only in 1883 by Eilhard Wiedemann.
 - edition opened: https://static.uni-graz.at/fileadmin/Wissenschaftsgeschichte/katalog.pdf, REC (PDF text layer)
-- limits: historian's statement; the document behind it is not named in the passage read.
+- limits: historian's statement; the document behind the year is not named in the passage read. The reference itself is in Boltzmann 1884, Ann. 22, 31, footnote 2 (D).
 
 ### L33-V10
 - claim: Planck spoke at the Düsseldorf Naturforscher meeting of 1898 and Boltzmann took part in the discussion.

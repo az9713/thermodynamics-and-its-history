@@ -1,4 +1,4 @@
-## K. Paschen, April 1899 (source of 14455; not in the task's source list)
+## I. Paschen, April 1899 (source of 14455; not in the task's source list)
 
 - "Über die Vertheilung der Energie im Spectrum des schwarzen Körpers bei niederen Temperaturen. Von Prof. F. Paschen in Hannover. (Vorgelegt von Hrn. Planck.)" Sitzungsber. Preuss. Akad. 1899, pp. 405-420, Gesammtsitzung 27 April.
 - Scan https://archive.org/details/sitzungsberichte1899deutsch ; image n = p+53 (tested n470 = p. 417, n472 = p. 419). IMG: p. 419; pp. 403-406 machine text (OCR).

@@ -15,21 +15,22 @@ Every task item has an answer or a gap in section 10. Access marks: IMG page ima
 - Lummer and Pringsheim 1897 (Ann. 63, 395-410): cavity, total radiation only.
 - Lummer and Pringsheim, 3 Feb 1899 (Verh. 1, 23-41): cavity spectra; λm T and Em T^-5 constant; c drifts with λ.
 - Paschen, 27 Apr 1899 (Sitzungsber. 405-420): cavities, Wien's law holds; c2 = 14455.
-- L&P, 3 Nov 1899 (Verh. 1, 215-): drift systematic; 2 Feb 1900 (Verh. 2, 163-180): complete failure at long waves and high temperature.
+- L&P, 3 Nov 1899 (Verh. 1, 215-): drift systematic; session 2 Feb 1900, printed after 18 Sep 1900 (Verh. 2, 163-180): complete failure at long waves and high temperature.
+- Thiesen, session 2 Feb 1900 (Verh. 2, 66): prints E = T^5 ψ(λT).
 
 **Flags (print differs from the usual statement, the step 5 row or the chapter entry).**
-1. 1893 prints the displacement law in words and as ϑ^5 scaling, not as "T^5 ψ(λT)".
+1. 1893 prints the displacement law in words and as ϑ^5 scaling, not as "T^5 ψ(λT)". The first print of that form found is Thiesen 1900, p. 66, who writes that it is absent in Wien. So λ^-5 φ(λT) is not found; T^5 ψ(λT) is.
 2. The name "Verschiebungsgesetz" is not in Wien 1893, 1894, 1896; first found in the prints opened: L&P, 3 Feb 1899. Those authors call it "Wien's laws" for both λm T and Em T^-5.
-3. 1896 is not only "a model that fails": its long-wave failure is stated first in Feb 1900. Chapter 33 can say "drift seen 1899, failure stated 1900".
+3. 1896 is not only "a model that fails": its complete long-wave failure is printed in a text written after 18 Sep 1900 (session 2 Feb 1900). Safe statement before chapter 34: drift (Feb 1899), called systematic (Nov 1899).
 4. Paschen 1896-97 did not measure a black body and did not confirm α = 5.
 5. 14455 is not in Paschen 1896 or 1897. It is in Paschen, Sitzungsber. 1899, p. 419 (cavity, 100-450 °C).
-6. 2940 is L&P Nov 1899, series IV, p. 218. The "18 μ" deviations are Feb 1900 (12.3-17.9 μ).
+6. 2940 is L&P Nov 1899, series IV, p. 218. The "18 μ" deviations are in the Verh. 2 paper (12.3-17.9 μ), printed after 18 Sep 1900.
 7. Priority: Paschen wrote that Wien told them of having derived the law "schon früher" (p. 492); Wien wrote that Paschen found it "unabhängig davon" (p. 669).
 8. The 1893 footnote cites Boltzmann as Wied. Ann. 32; the volume is 22.
 
 ## 2. Heads and 3. symbol tables
 
-Heads are at the start of each paper section (A-K) below; the symbol table of Wien 1893 is in section A. Combined symbol table for the experimental papers:
+Heads are at the start of each paper section (A-K) below; symbol tables of the Wien papers are in A, B, D. WARNING: Wien 1894 φ and ψ are energy densities; Wien 1896 φ_λ and the experimental J, E are emission per wavelength. Combined symbol table for the experimental papers:
 
 | Symbol | Meaning in the prints | Unit | First seen | Modern |
 |---|---|---|---|---|
@@ -49,6 +50,7 @@ Modern values are the agent's addition, not from the sources. A against 2898: Pa
 ## 4. Page maps (and paper sections)
 
 Follow in the parts below, A to K. Section 5 (chains and gaps) is inside each section.
+
 ## A. Wien 1893
 
 ### Head
@@ -99,11 +101,23 @@ Follow in the parts below, A to K. Section 5 (chains and gaps) is inside each se
 Assumptions: cavity with perfectly reflecting walls that scatter enough to keep isotropy, plus a small speck of black matter; Maxwell theory; slow isotropic change of volume V.
 1. Route by modes: in a cube of side L each mode has frequency ν proportional to 1/L = V^{-1/3}. Ehrenfest-type adiabatic invariance (linear oscillator with slowly changing frequency): E_mode/ν is constant. Thermal radiation stays thermal (step 2 of Wien's filter argument), thus at adiabatic change T V^{1/3} = const (from p = u/3, u = aT^4, entropy (4/3)aT^3 V). Mode energy ε(ν,T) then obeys ε/ν = F(ν/T). Multiply by the mode density 8πν^2/c^3: u_ν = ν^3 g(ν/T), thus u_λ = u_ν c/λ^2 = λ^-5 φ(λT) = T^5 ψ(λT).
 2. Route by the moving mirror: relativistic reflection on a mirror with speed v normal to itself; for incidence cosθ the frequency factor is 1 + 2(v/c)cosθ + O(v^2) on compression; the hit rate of a ray in length L is c cosθ/(2L); the mean rate d ln ν = -cos^2θ dL/L; isotropy average <cos^2θ> = 1/3 gives d ln ν = -(1/3) dL/L = -d ln V /3 for every ray after the diffuse walls have mixed the directions. The spread of the individual ray values must be shown to vanish (many independent small changes).
-## C. Wien 1894 (pp. 132-143)
+
+## B. Wien 1894 (pp. 132-143)
 
 ### Head
 - "10. Temperatur und Entropie der Strahlung; von Willy Wien." Wied. Ann. 52, pp. 132-165.
 - Scan https://archive.org/details/sim_annalen-der-physik_1894_52_5 ; printed p = image n(p-1). IMG.
+
+### Symbols
+| Symbol | Meaning in the paper | First page | Modern |
+|---|---|---|---|
+| φ | energy DENSITY of black radiation per unit wavelength (not emission) | 137 | u_λ |
+| ε, e = πε | emission intensity; emissive power of a black body | 140 | radiance L; πL |
+| ψ | total energy density, ψ = 4πε/c = 4e/c | 140 | u |
+| ϑ | absolute temperature | 136 | T |
+| λ | wavelength | 137 | λ |
+| c | speed of light | 140 | c |
+| S, s | entropy (total; band) | 155, 159 | S |
 
 ### Page map
 - p. 132: radiation that can be produced by heat and is in equilibrium has temperature and entropy fixed by volume, energy density and properties, without the emitting bodies. E. Wiedemann (Wied. Ann. 34, 447, 1888; 38, 487, 1889) had already asked for a temperature of radiation.
@@ -118,7 +132,8 @@ Assumptions: cavity with perfectly reflecting walls that scatter enough to keep 
 - p. 141: cone of half-angle α: ψ_α = ψ(1 - cos α); [(3)] ψ = ψ_α/(1-cos α) fixes the temperature of a cone. Check c3: integral over α gives (1 - cos α)·4πε/c.
 - p. 142: diffraction is irreversible; a polarised narrow beam has the temperature of an unpolarised beam of double density.
 - p. 143: Faraday rotation breaks reciprocity (v. Helmholtz, Wiss. Abh. 2, 136): through prism 2 passes (q/2)cos²(ε-α), the reverse (q/2)cos²(ε+α).
-## C. Wien 1894, continued (pp. 144-165). All 34 pages (132-165) read: IMG. No date, receipt or signature is printed at the end.
+
+## B. Wien 1894, continued (pp. 144-165). All 34 pages (132-165) read: IMG. No date, receipt or signature is printed at the end.
 
 ### Page map (continued)
 - p. 144: with prisms and Faraday rotation, heat passes from a colder to a warmer body unless entropy grows elsewhere; transfer value U(1/ϑ1 - 1/ϑ2) "im Clausius'schen Sinne".
@@ -150,16 +165,27 @@ Assumptions: cavity with perfectly reflecting walls that scatter enough to keep 
 
 ### Which form of the displacement law is printed in 1894
 λϑ = const and φ = (ϑ^5/ϑ0^5)φ0 at corresponding wavelengths (p. 157), plus φ = const·ϑ^5 (p. 158). No ψ(λT) and no λ^-5 φ(λT) symbol. The bound "slower than const/λ^5" is printed on p. 159 (cited in 1896, p. 668).
-## I. Wien and Lummer 1895
+
+## C. Wien and Lummer 1895
 
 - "2. Methode zur Prüfung des Strahlungsgesetzes absolut schwarzer Körper; von W. Wien und O. Lummer." Wied. Ann. 56 (whole series 292), pp. 451-456, 1895 (Crossref 10.1002/andp.18952921103). No date or place seen at the end (p. 456).
-- Scan https://archive.org/details/sim_annalen-der-physik_1895_56_11 ; p. 451 = image n18. IMG: pp. 451, 452, 456; pp. 453-455 machine text (OCR).
+- Scan https://archive.org/details/sim_annalen-der-physik_1895_56_11 ; p. 451 = image n18. IMG: pp. 451, 452, 453, 456; pp. 454-455 machine text (OCR).
 - p. 451: Stefan 1879, Boltzmann 1884, H. F. Weber 1888; the tests made so far "sind insofern nicht einwandsfrei, als sie nicht mit absolut schwarzen Körpern angestellt sind" (L. Grätz pointed this out).
 - p. 452: coated or blank platinum does not serve.
-- p. 453 (OCR, check before quoting): from the known consequence of Kirchhoff's law, the radiation inside an enclosure of equal temperature is that of a black body; "der eine von uns" (Wien, Wied. Ann. 52, 133, 1894) proposed to define black radiation as the state of heat equilibrium; the practical method: a cavity of uniform temperature with a small opening; the deviation caused by the opening can be calculated.
+- p. 453 (IMG): "Nach einer bekannten Folgerung aus dem Kirchhoff'schen Gesetze stellt sich im Innern eines von gleichtemperirten, übrigens beliebigen Körpern umgebenen Raumes eine solche Dichtigkeit der Energie der Strahlung her, als ob diese Körper vollkommen schwarz wären." ... "muss man einen Hohlraum auf möglichst gleichmässige Temperatur bringen und durch eine Öffnung seine Strahlung nach aussen gelangen lassen." "der eine von uns" (Wien, Ann. 52, 133) proposed the definition as heat equilibrium. The hole causes a deviation that can be calculated.
 - p. 456 (IMG): "Auf diesen Wegen erreicht man Unabhängigkeit von den individuellen Eigenschaften der absorbirenden und emittirenden Oberflächen und kann absolute Strahlungsmessungen in einwandsfreierer Weise ausführen als es bisher möglich war."
 - A proposal only: no measurement. It does not test either Wien law.
-## B. Wien 1896
+
+## D. Wien 1896
+
+| Symbol | Meaning in the paper (pp. 662-669) | Modern |
+|---|---|---|
+| φ_λ | EMISSION intensity per unit wavelength of a black body | B_λ |
+| λ, λ_m | wavelength; wavelength of the maximum | λ |
+| ϑ | absolute temperature | T |
+| v, α | molecular speed; parameter of Maxwell's law | v; sqrt(2kT/m) |
+| F(λ), f(λ) | unknown functions | - |
+| C, c | the two constants | 2hc^2; hc/k |
 
 ### Head
 - "2. Ueber die Energievertheilung im Emissionsspectrum eines schwarzen Körpers; von Willy Wien." Wied. Ann. (Annalen der Physik und Chemie) 58, 662-669. Signed "Charlottenburg, Juni 1896." No receipt date printed. Issue month not seen (NO).
@@ -198,7 +224,8 @@ Assumptions: cavity with perfectly reflecting walls that scatter enough to keep 
 
 ### Modern route
 Given the displacement law φ = λ^-5 g(λT) and any assumption that φ = F(λ)e^{-f(λ)/T}: f(λ) = c/λ and F = C λ^-5 follow at once; no series is needed. The distribution itself needs quantum statistics (chapter 34); Wien's form is the limit hν ≫ kT of Planck's law (modern, not from the source).
-## D. Paschen 1896 (first part)
+
+## E. Paschen 1896
 
 ### Head
 - "2. Ueber Gesetzmässigkeiten in den Spectren fester Körper; von F. Paschen. Erste Mittheilung." Wied. Ann. 58, pp. 455-492. Signed "Hannover, Mai 1896." (p. 492); supplement "Nachtrag im Juni 1896" (p. 487); "(Fortsetzung folgt.)".
@@ -217,7 +244,7 @@ Tabelle VI, "J_m als Function von der Temperatur" (pp. 477-478): J_m beob. from 
 - p. 474: λ_m × T "nahezu constant"; not strictly: (5) λ_m T^β = c with c = 1866.5, β = 0.9500; better interpolation (6) λ_m T = 2506 + 928/λ_m^2. "An beiden Formeln sieht man, wie wenig an der Constanz von λ_m × T fehlt. β ist um 5 Proc. von Eins verschieden".
 - p. 474: (7) J_m = c' T^α, c' = 3.519e-16, α = 5.6577. Recomputed slope of ln J_m on ln T from Tabelle VI: 5.655. J_m T^-5 grows by a factor 2.17 from 390 K to 1397 K: not constant for iron oxide.
 - p. 478: total radiation ∝ T^(α-β) = T^4.708 (not T^4).
-- pp. 457-458: Paschen states Wien's 1893 laws as (4a) J_λT/J_λmT = f(λ/λ_m), (4b) J_λmT = c T^5, (4c) λ_m T = const; "Keine der erwähnten Formeln hat bisher eine einwandfreie experimentelle Bestätigung erfahren." (Formulas of Weber, Michelson, Kövesligethy, Wien.)
+- pp. 457-458: Paschen states Wien's 1893 laws as (4a) J_λT/J_λmT = f(λ/λ_m), (4b) J_λmT = c T^5, (4c) λ_m T = const; "Keine der erwähnten Formeln hat bisher eine einwandfreie experimentelle Bestätigung erfahren." (OCR, pp. 457-458) (Formulas of Weber, Michelson, Kövesligethy, Wien.)
 - p. 487 (June): (D) J/J_m = (λ_m/λ · e^{(λ-λ_m)/λ})^α; Tabelle of α for each curve; p. 489: mean α = 5.560 (column III) and 5.213 (column II); α shows no regular run with T; a 10 % spread of α is about 5 % in J/J_m.
 - p. 489: (E) J = c1 (T/(λT^β))^α e^{-c2/(λT^β)}, c1 = c' c^α e^α, c2 = α c. The print has "c T^β" in the denominator: misprint for λT^β (the print's own c1 requires λ).
 - p. 491: α best 5.609; c1 = 213 100, c2 = 10 470 for iron oxide. Footnote: for β = 1 "c2 müsste dann den Zahlenwerth 2600 × 5,61 = 1460 erhalten": 2600 × 5.61 = 14586, so "1460" is a misprint (lost digit).
@@ -229,7 +256,8 @@ Row "1084 °C / 1357" of Tabelle V (and VI): λ_m calc 2.002, product 2723 and J
 ### The letter to Wien (pp. 491-492, IMG)
 Form (G): J = c1 λ^-α e^{-c2/(λT)}. "Diese Formel würde bereits für Eisenoxyd keine ungebührlich grossen Abweichungen ergeben ... Der gute Anschluss, den die Beobachtungen für einige der schwärzeren Körper, soweit sie bisher berechnet sind, an diese Formel ergeben, liess vermuthen, dass dieselbe nicht weit von dem wahren Gesetze der Emissionsfunction entfernt sei. Hr. W. Wien, dem ich dies mittheilte, schrieb mir, dass er genau das gleiche Gesetz mit dem Werthe a = 5 aus einigen Annahmen über die Erregung der Schwingungen für den absolut schwarzen Körper schon früher abgeleitet habe, und dass er seine Ableitung nunmehr publiciren wolle."
 Order of dates: Paschen signs May 1896, Wien signs June 1896; Wien's text (p. 669) says Paschen found the form "unabhängig davon". The print dates of the two issues were not seen; 58 heft 3 precedes heft 4.
-## E. Paschen 1897 (second part)
+
+## F. Paschen 1897
 
 ### Head
 - "7. Ueber Gesetzmässigkeiten in den Spectren fester Körper; von F. Paschen. (Zweite Mittheilung.)" Wied. Ann. 60, pp. 662-723. Signed "Hannover, Januar 1897." (p. 723).
@@ -242,7 +270,7 @@ Copper oxide, lamp soot, carbon filaments of glow lamps (free and in the glass b
 Columns: "°C. | abs. Temp. | T1 | λm beob. | λm·T abs. | Aus d. Energiecurve: α, berechnet von λ/λm, bis λ/λm | Aus der Energiecurve: α, berechnet von, bis | Jm beob. | Jm ber." (T1 = shutter temperature.) Main series 43 rows, 360 K (7.110 μm, 2560) to 1187 K (2.205 μm, 2617); "Mittel: 2562 | 5,618 | 5,552". Recomputed (check c5): mean product 2561.4, mean α 5.622, slope of ln J_m on ln T 5.563 (printed 5.560), J_m T^-5 grows 2.00 times. Two rows where λ_m·T differs from the printed product by 6 (561 K, 806 K). Extra rows: unoxidised copper 2473-2507; molten oxide 2672.
 
 ### Tabelle XX, "Endconstanten der verschiedenen strahlenden Körper." (p. 707)
-Columns: "c | α: Energ.-Curve, J_m, in Fl. I | c' | c2 | c1". Pt 2336 | 5.536 | 6.423 | 6.423 | c2 15 000; Eisenoxyd 2609 | 5.560 | 5.658 | 5.609 | 14 630; Russ 2623 | 5.627 | 5.528 | 5.528 | 14 500; Kupferoxyd 2562 | 5.618 | 5.560 | 5.560 | 14 245; carbons K II-IV b: c 2505-2678, α (curve) 4.995-5.576, c2 13 380-14 110; "Mittel K II, III, IVa u. b": c 2606, α 5.087 / 5.399 / 5.243, c2 13 670. Note: iron oxide c2 here is 14 630, not 10 470 as in part 1 (part 2 refits with β = 1 and corrections). K III is 2378 in the table and 2678 in the text: one is a misprint.
+Columns: "c | α: Energ.-Curve, J_m, in Fl. I | c' | c2 | c1". Pt 2336 | 5.536 | 6.423 | 6.423 | c2 15 000; Eisenoxyd 2609 | 5.560 | 5.658 | 5.609 | 14 630; Russ 2623 | 5.627 | 5.528 | 5.528 | 14 500; Kupferoxyd 2562 | 5.618 | 5.560 | 5.560 | 14 245; carbons K II-IV b: c 2505-2678, α (curve) 4.995-5.576, c2 13 380-14 110; "Mittel K II, III, IVa u. b": c 2606, α 5.087 / 5.399 / 5.243, c2 13 670. Note: iron oxide c2 here is 14 630, not 10 470 as in part 1 (part 2 refits with β = 1 and corrections). K III: c = 2678 in table and text (14 110 / 5.267 = 2679).
 
 ### What Paschen concludes (pp. 709-711, IMG)
 - p. 709: the formula is "entweder das Gesetz der Kirchhoff'schen Function „e“ selber ..., oder diesem Gesetze doch sehr nahe"; "bestärkt durch die kürzlich erschienene Arbeit des Hrn. W. Wien."
@@ -254,8 +282,9 @@ Columns: "c | α: Energ.-Curve, J_m, in Fl. I | c' | c2 | c1". Pt 2336 | 5.536 |
 "Die Herren W. Wien und O. Lummer[1) Wied. Ann. 56. p. 451. 1895] haben neuerdings vorgeschlagen, dies zu verwirklichen und Strahlung durch eine kleine Oeffnung aus dem Hohlraum herauszuleiten." Paschen expects this to work at low temperatures ("wofür auch schon einige von F. Kurlbaum angestellte Messungen zu sprechen scheinen") and to be costly at high temperatures; he proposes a second method, a strip inside a mirroring sphere. The title is "Zur Verwirklichung des „absolut schwarzen Körpers“."
 
 ### 14455
-Not printed in either part (1896: c2 = 10 470; 1897: 13 380-15 000). Planck 1899 p. 479 cites it to a later Paschen paper in the Berlin Sitzungsberichte, session of 27 April 1899 (see planck parts). The step 5 row's "R" sentence "exponential law confirmed for 1-8 μm" is not a statement found in these two parts in that form.
-## F. Lummer and Pringsheim 1897
+Not printed in either part (1896: c2 = 10 470; 1897: 13 380-15 000). Planck 1899 p. 479 cites it to a later Paschen paper in the Berlin Sitzungsberichte, session of 27 April 1899 (section I). The step 5 row's "R" sentence "exponential law confirmed for 1-8 μm" is not a statement found in these two parts in that form.
+
+## G. Lummer and Pringsheim 1897
 
 ### Head
 - "54. Die Strahlung eines „schwarzen“ Körpers zwischen 100 und 1300° C.; von O. Lummer und E. Pringsheim." "(Mittheilung aus der Physikalisch-Technischen Reichsanstalt.)" Wied. Ann. 63, pp. 395-410. Signed "Charlottenburg, 21. October 1897." (p. 410). Scan https://archive.org/details/sim_annalen-der-physik_1897_63 ; printed p = image n(p+17) (p. 395 = n412). IMG: pp. 395, 396, 408; others contact sheet/OCR.
@@ -275,9 +304,10 @@ Vessels (pp. 399-403): boiling-water vessel 100 °C; copper sphere in saltpetre 
 - Measurement equation: reduced deflection A = C (T^4 - 290^4), shutter at 17 °C = 290 abs; 0 °C = 273.
 - Data, Tabelle II (p. 408), columns "Nr. | I. Datum | II. | III. | IV. Temperatur | V. C·10^10 | VI. Reducirter Ausschlag | VII. C·(T^4-290^4) | VIII. VII-VI": 13 runs, 26 March to 20 May 1897, T 373.1 to 1561 (values in c6_lp1897.py); "Mittel 116".
 - Inference: C is constant within the range 110-127; the authors: the 4th power could be replaced by 3.96 to remove the trend, and "die Richtigkeit des Stefan-Boltzmann'schen Strahlungsgesetzes für einen schwarzen Körper innerhalb der absoluten Temperaturen 290 und 1560° als erwiesen" (p. 410).
-- Uncertainty (author's): column VIII, -8 % to +5.9 %; a temperature error of 10° would explain the low-temperature furnace runs (p. 409). Results called provisional; corrections for the hole not applied (p. 396).
+- Uncertainty (author's): column VIII, -8 % to +5.6 %; a temperature error of 10° would explain the low-temperature furnace runs (p. 409). Results called provisional; corrections for the hole not applied (p. 396).
 Recomputed (check c6): mean C 116; exponent with least scatter printed by the script.
-## G. Lummer and Pringsheim, 3 February 1899
+
+## H. Lummer and Pringsheim, 3 February 1899
 
 ### Head
 - "„Die Vertheilung der Energie im Spectrum des schwarzen Körpers“; von O. Lummer und E. Pringsheim. (Vorgetragen in der Sitzung vom 3. Februar 1899.)" Verhandlungen der Deutschen physikalischen Gesellschaft 1 (1899), Nr. 1, pp. 23-41. Footnote p. 23: the results were presented by F. Kohlrausch to the Berlin Academy on 24 November 1898; technical assistant of the Reichsanstalt thanked (name not legible in OCR).
@@ -301,11 +331,12 @@ Recomputed (check c7): all A, B and means agree to 3 units in A.
 - p. 35: the remaining differences between formula and observation exceed 10 % only at the extreme end of the rising (short-wave) branch.
 - p. 36, Tabelle II, from isochromatic lines of series I: λ = 1.21 | 1.96 | 2.20 | 3.63 | 4.96 μ; c = 13510 | 13810 | 14240 | 14800 | 16510; C·10^-11 = 1067 | 1219 | 1449 | 1771 | 2261. "die aus ihnen abgeleiteten Werthepaare C und c zeigen aber einen beträchtlichen Gang."
 - "Ob aber dieser Gang von C und c im Wesen der Strahlung des schwarzen Körpers begründet ist oder von systematischen, schwer controlirbaren Beobachtungsfehlern ... " (p. 36, continued on p. 37). c rises by 22 % from 1.21 to 4.96 μ.
-This is the first printed systematic drift found in the prints opened (Paschen 1896, 1897, L&P 1897 report none for a black body). The authors did not claim that the law fails.
+This is the earliest printed systematic drift found in the prints opened (Paschen 1896, 1897, L&P 1897 report none for a black body). Limit: H. Beckmann's dissertation (Tübingen 1898; not opened) gave c = 24000 near 24 μ, as reported in Verh. 1, 222 and Verh. 2, 164-165. The authors did not claim that the law fails.
 
 ### Names used
 "Wien'sche „Verschiebungsgesetz“" (p. 26-28) is the first use of that name found in the prints opened; Wien 1893, 1894, 1896 do not use it. "Hohlraum" for the radiator. No λ^-5 φ(λT) form.
-## K. Paschen, April 1899 (source of 14455; not in the task's source list)
+
+## I. Paschen, April 1899 (source of 14455; not in the task's source list)
 
 - "Über die Vertheilung der Energie im Spectrum des schwarzen Körpers bei niederen Temperaturen. Von Prof. F. Paschen in Hannover. (Vorgelegt von Hrn. Planck.)" Sitzungsber. Preuss. Akad. 1899, pp. 405-420, Gesammtsitzung 27 April.
 - Scan https://archive.org/details/sitzungsberichte1899deutsch ; image n = p+53 (tested n470 = p. 417, n472 = p. 419). IMG: p. 419; pp. 403-406 machine text (OCR).
@@ -314,10 +345,11 @@ This is the first printed systematic drift found in the prints opened (Paschen 1
 - p. 419 (IMG): λm T means for bolometers II-V 2894, 2892, 2888, 2890; total 2891, highest possible error about 3 per mille. "Darnach ergiebt sich c2 = 5 × 2891 = 14455, mit einem von mir auf 40 geschätzten höchstens möglichen Fehler." "c2 = 14455 μ × Grad der absoluten (oder Celsius-)Skale." He compares Lummer and Pringsheim (2879, 2876; 14395, 14955) and calls the agreement good; Wanner and Paschen found 14440.
 - Four items: measurement equation J = c1 λ^-5 e^{-c2/(λT)}, c2 = 5 λm T; data: the means above (single series tables pp. 408-418 not transcribed here); inference c2 = 14455; uncertainty: author's maximum 40.
 - Check: 5 × 2891 = 14455.
-## H. Lummer and Pringsheim, 3 November 1899
+
+## J. Lummer and Pringsheim, 3 November 1899
 
 ### Head
-- "1. Die Vertheilung der Energie im Spectrum des schwarzen Körpers und des blanken Platins; 2. Temperaturbestimmung fester glühender Körper; von O. Lummer und E. Pringsheim. (Vorgetragen in der Sitzung vom 3. November 1899.)" Verh. DPG 1, Nr. 12, pp. 215 ff. (part 1a pp. 215-226). Footnote p. 215: results reported in substance at the Munich Naturforscher meeting, 19 September 1899; assistance of W. Braun.
+- "1. Die Vertheilung der Energie im Spectrum des schwarzen Körpers und des blanken Platins; 2. Temperaturbestimmung fester glühender Körper; von O. Lummer und E. Pringsheim. (Vorgetragen in der Sitzung vom 3. November 1899.)" Verh. DPG 1, Nr. 12, pp. 215-235 (end page from the next paper's start on p. 236, OCR; part 1a pp. 215-226). Footnote p. 215: results reported in substance at the Munich Naturforscher meeting, 19 September 1899; assistance of W. Braun.
 - Scan https://archive.org/details/verhandlungende63unkngoog ; printed p = image n(p+11). IMG: pp. 218, 222; others contact sheet and OCR.
 
 ### Argument
@@ -335,16 +367,25 @@ The origin of the number 2940 (step 5 row, chapter entry) is this Table I of Nov
 - p. 223 (OCR): deviations "nicht auf zufälligen Beobachtungsfehlern beruhen"; p. 224: isochromates slightly convex toward the 1/T axis; their cavity cannot obey Stefan-Boltzmann, the displacement law and have straight isochromates at once.
 - p. 225 (OCR): on Planck: "Soviel uns scheint, wäre die Planck'sche Theorie erst zwingend, wenn wirklich nachgewiesen werden kann, dass jede von obiger Gleichung abweichende Form zu einem Ausdruck der Entropie führt, der dem Entropiegesetz widerspricht."
 - p. 226 (OCR): F. Paschen (Berl. Sitzungsber. 1899, pp. 405-420), cavities 373-728 K, "innerhalb 2-9 μ in vollkommener Uebereinstimmung mit der Wien-Planck'schen Gleichung". No final judgement: the authors ask for a wider range of temperature and wavelength.
-## J. Lummer and Pringsheim, 2 February 1900
 
-- "Über die Strahlung des schwarzen Körpers für lange Wellen" (title as in the volume's table of contents, with "und des Platins"; OCR), Verh. DPG 2 (1900), Nr. 12, pp. 163-180. Session of 2 February 1900.
-- Scan https://archive.org/details/verhandlungende01goog ; printed p = image n(p+10). IMG: pp. 170, 179; other pages machine text (OCR). This volume was not in the task's source list; it was opened to test the step 5 row.
+## K. Lummer and Pringsheim, session of 2 February 1900
+
+- "Ueber die Strahlung des schwarzen Körpers für lange Wellen; von O. Lummer und E. Pringsheim." Verh. DPG 2 (1900), Nr. 12a, pp. 163-180. "(Vorgetragen in der Sitzung vom 2. Februar 1900.)" (p. 163, IMG).
+- DATE WARNING (p. 163, footnote, IMG): "Der Inhalt dieser Arbeit ist im Wesentlichen in der Sitzung vom 18. September 1900 der Abteilung für Physik der Naturforscherversammlung in Aachen mitgeteilt worden." The printed text is therefore later than 18 September 1900. Do not date its statements to February 1900. Issue date not seen. The text also names Rayleigh's equation and the Lummer-Jahnke equation (p. 179, IMG). Nr. 12a stands after Nr. 12 (session of 29 June) and before Nr. 13 (session of 19 October).
+- MINUTES of 2 February 1900 (Verh. 2, Nr. 3, p. 37; machine text only: compare with the image before you quote): Thiesen spoke on the law of black radiation; Pringsheim reported the joint experiments with Lummer at long waves; then Planck discussed "im Anschluss an die beiden vorangegangenen Vorträge" the premises of the radiation theory and reported "eine neuerdings von ihm gefundene direkte Deduktion der Strahlungs-Entropie aus dem zweiten Hauptsatz der Thermodynamik". The minutes give no numbers and no wording of Pringsheim.
+- Scan https://archive.org/details/verhandlungende01goog ; printed p = image n(p+10). IMG: pp. 163, 170, 179; other pages machine text (OCR). This volume was not in the task's source list; it was opened to test the step 5 row.
 - pp. 163-166 (OCR): the authors restate their systematic deviations ("Dass diese Abweichungen systematischer Natur sind"), c rising to 18500 at 8.3 μ; against them Paschen, Wanner and Paschen-Wanner find the "Wien-Planck" equation confirmed between 1 and 9 μ; all agree on λm T = A and Em T^-5 = B.
 - Method: a sylvine prism for long waves, isochromates at 12.3 to 17.9 μ (12.3, 13.3, 15.0, 16.5, 17.9), 287 K to about 1770 K (Fig. 1, p. 170, IMG).
 - p. 176 (OCR): "λ T = 2940" used to place the maximum (10.25 μ at 287 K).
 - p. 179 (IMG): "diese Gleichung auch bei den langen Wellen die schwarze Strahlung für niedere Temperaturen darstellt, während sie, wie schon erwähnt, bei den hohen Temperaturen vollständig versagt." The equation is the Wien-Planck formula.
 - "18 μ" of the step 5 row: the measurements reach 17.9 μ (spectrometer, sylvine) and the text says "bis 18 μ" (pp. 176, 179).
-- So: February 1899 is the first drift found (1.21-4.96 μ, cause left open); November 1899 calls it systematic (to 8.3 μ); February 1900 states complete failure at long waves and high temperature (12-18 μ). Rubens and Kurlbaum belong to chapter 34 and are not used.
+- So: February 1899 is the earliest drift in the prints opened (1.21-4.96 μ, cause left open); November 1899 calls it systematic (to 8.3 μ); the printed text of the February 1900 paper (written after 18 September 1900) states complete failure at long waves and high temperature (12-18 μ). Rubens and Kurlbaum belong to chapter 34 and are not used.
+
+
+### M. Thiesen, session of 2 February 1900 (first print found of the symbol form)
+- "Über das Gesetz der schwarzen Strahlung; von M. Thiesen." Verh. DPG 2, Nr. 5, pp. 65 ff. (p. 65, p. 66 IMG; image n = p+10).
+- p. 66: Wien's law with Boltzmann's gives "1. E = T^5 ψ[λT]", ψ an unknown function. Footnote: "Die hier gegebene Formulierung des Gesetzes fehlt bei Wien." A second footnote calls Wien's derivation not free of objection (three directions; an unproved assumption that compensates the error).
+
 ## 6. Inputs from other persons
 
 - Boltzmann 1884 and Stefan 1879: T^4 law (Wien 1893, 1894, 1896; L&P 1897, 1899). Used to fix ϑ^4 scaling and n = 5.
@@ -354,8 +395,8 @@ The origin of the number 2940 (step 5 row, chapter entry) is this Table I of Nov
 - H. F. Weber 1888: earlier formula (Wien 1893 p. 62 footnote; Paschen 1896). NO.
 - Lord Rayleigh 1889, Köveslighety: listed by Paschen 1896 pp. 455-457 (OCR). NO.
 - Langley (method, mirrors), Rubens (mirror data, prism), Holborn (thermocouple scale), Lummer-Kurlbaum (bolometer), F. Braun (second prism, Nov 1899), Runge (slit correction, Paschen 1897).
-- Planck: presented Paschen's April 1899 paper; L&P Nov 1899 pp. 224-225 discuss Planck's derivation.
-- Ties shown by a document: Wien and Lummer (joint paper 1895; footnote of 1897); Paschen and Wien (letters in both directions, Paschen 1896 p. 492, Wien 1896 p. 669); Lummer and Pringsheim (p. 395 footnote); Helmholtz presented Wien 1893. No document on Helmholtz's influence on the work: quote not obtained.
+- Planck: presented the paper of Paschen and Wanner of 12 January 1899 and Paschen's April 1899 paper (heads, OCR; the date of January also in the footnote of p. 419, IMG); L&P Nov 1899 pp. 224-225 discuss Planck's derivation.
+- Ties shown by a document: Wien and Lummer (joint paper 1895; footnote of 1897); Paschen and Wien (letters in both directions, Paschen 1896 p. 492, Wien 1896 p. 669); Lummer and Pringsheim (p. 395 footnote); Helmholtz presented Wien 1893. No document on Helmholtz's influence on the work: quote not obtained. The prints of this report give no letter between Paschen and Planck or between Paschen and Lummer; a letter of Paschen to Planck is in Verh. 2, p. 202, footnote 1 (REPORT 37.4).
 
 ## 7. Step 5 rows
 
@@ -364,7 +405,7 @@ The origin of the number 2940 (step 5 row, chapter entry) is this Table I of Nov
 | Wien P1: λT constant | confirmed | 1893 p. 62 (IMG) |
 | Wien P1: spectrum = T^5 ψ(λT) | content confirmed, symbol form not printed | p. 62; 1894 pp. 157-158 |
 | Wien P2: φ = C λ^-5 e^{-c/λT}, molecular hypothesis | confirmed | 1896 p. 667, p. 665 |
-| Wien: P2 fails at long waves (1899-1900) | corrected: drift Feb and Nov 1899, failure stated Feb 1900 | Verh. 1, 36, 222; Verh. 2, 179 |
+| Wien: P2 fails at long waves (1899-1900) | corrected: drift Feb and Nov 1899, complete failure printed after 18 Sep 1900 | Verh. 1, 36, 222; Verh. 2, 179 |
 | Paschen: measured energy curves | confirmed | 1896, 1897 |
 | Paschen: exponential law confirmed for 1-8 μm | not in 1896/1897 in that form; L&P Nov 1899 p. 226 (OCR) report Paschen 1899: agreement at 2-9 μ | Verh. 1, 226 |
 | Paschen: constant 14455 | confirmed, from Sitzungsber. 1899 p. 419, not the Wied. Ann. papers | p. 419 (IMG) |
@@ -487,31 +528,51 @@ The origin of the number 2940 (step 5 row, chapter entry) is this Table I of Nov
 - limits: Paschen's cavity data of 1899 disagreed.
 
 ### L33-W12
-- claim: On 2 February 1900 Lummer and Pringsheim wrote that the Wien-Planck formula fails completely at long waves for high temperatures.
+- claim: In a text printed after 18 September 1900, headed as a lecture of 2 February 1900, Lummer and Pringsheim wrote that the Wien-Planck formula fails completely at long waves for high temperatures.
 - class: judgement in print
 - source: O. Lummer and E. Pringsheim, Verh. DPG 2, 179, 1900.
 - type: D
 - quote: "während sie, wie schon erwähnt, bei den hohen Temperaturen vollständig versagt."
 - translation: whereas, as already mentioned, it fails completely at the high temperatures. (translation by the agent)
 - edition opened: https://archive.org/details/verhandlungende01goog , n189, IMG
-- limits: long waves 12-18 μ.
+- limits: long waves 12-18 μ; footnote p. 163 refers to 18 September 1900; issue date not seen.
+
+### L33-W13
+- claim: Paschen judged in April 1899 that Lummer and Pringsheim's values agree well with Paschen's own.
+- class: judgement in print
+- source: F. Paschen, Sitzungsber. Preuss. Akad. 1899, 419.
+- type: D
+- quote: "erscheint die Übereinstimmung mit meinem Werthe gut."
+- translation: the agreement with my value appears good. (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1899deutsch , n472, IMG
+- limits: compares constants only.
+
+### L33-W14
+- claim: Thiesen printed the displacement law as E = T^5 ψ(λT) and wrote that this formulation is absent in Wien.
+- class: judgement in print
+- source: M. Thiesen, Über das Gesetz der schwarzen Strahlung, Verh. DPG 2, 66, 1900.
+- type: D
+- quote: "Die hier gegebene Formulierung des Gesetzes fehlt bei Wien."
+- translation: The formulation of the law given here is absent in Wien. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog , n76, IMG
+- limits: "first" holds only for the prints opened.
 
 ## 9. Episode proposals
 
 1. Situation: 1895, Wien and Lummer print a proposal for a cavity with a hole (Ann. 56, 451). Work: Lummer begins tests with Wien in spring 1896; Pringsheim joins in autumn 1896. Consequence: total radiation of the cavity agrees with T^4 (signed 21 October 1897), then spectra (3 February 1899). No motive stated beyond the printed text.
 2. Situation: May 1896, Paschen signs a paper that ends with the report of Wien's letter. Work: Wien signs his derivation in June 1896. Consequence: January 1897, Paschen writes that the experiments justify only α at most 5.24.
-3. Situation: 3 February 1899, a drift in c appears. Work: air dried, new cavity, second prism; 3 November 1899 the drift is called systematic. Consequence: 2 February 1900, long-wave data, complete failure at high temperature. Chapter 34 follows.
+3. Situation: 3 February 1899, a drift in c appears. Work: air dried, new cavity, second prism; 3 November 1899 the drift is called systematic. Consequence: 2 February 1900, Pringsheim reports on long waves and Planck answers in the same meeting (minutes, p. 37, OCR); the printed text on long waves is later than 18 September 1900. Chapter 34 follows.
 
 ## 10. Not found, not legible, gaps
 
-- A print of λ^-5 φ(λT) as a symbol: not found in Wien 1893, 1894, 1896 or the experimental prints read in part. Not a proof of absence: several were read as machine text or in part. Unsearched: Thiesen 1900 (Verh. 2, 65), Planck's papers (other agent).
+- A print of λ^-5 φ(λT) as a symbol: not found in the prints read (Thiesen 1900 prints T^5 ψ(λT)). Planck's papers: other agent. Several prints read as machine text or in part.
 - Kirchhoff 1860, Stefan 1879 originals: other task. Michelson 1887, Weber 1888, Lommel 1877: NO.
 - Wien's and Paschen's letters: only the printed reports.
 - Holborn: no document of a tie with Wien on radiation beyond the thermocouple calibration cited by L&P 1897 (OCR).
 - Who operated the apparatus: the prints name the authors and W. Braun (assistant, Nov 1899; OCR).
 - Print dates of Ann. 58 issues 3 and 4: not seen.
 - L&P note of 1900, Ann. (4) 3, 159: OCR only; it recomputes the 1897 temperatures on the Holborn-Day scale, mean C 123.8 (OCR, check before use) instead of 116.
-- Verh. 2 table of contents title of the Feb 1900 paper: OCR; page 163 title image not opened.
+- Issue date of Verh. 2, Nr. 12a and Nr. 5: not seen.
 - Paschen April 1899: single-series tables pp. 408-418 not transcribed; only p. 419 image read.
 - Pages seen only as contact sheets or OCR are marked in each section.
 

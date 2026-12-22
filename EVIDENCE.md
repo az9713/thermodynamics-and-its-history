@@ -92698,3 +92698,3522 @@ For each candidate give: identity and on what it rests, maker and the maker's de
 - Nothing that is public domain in the US only (`PD-US` by publication date). A US federal work (`PD-USGov`) is allowed.
 - No file from Gallica/BnF. No archive.org `jstor-*` (or other JSTOR) page scans. Google Books scans are allowed; prefer a non-Google scan.
 - Do not download large files into ROOT.
+
+# PART 37. Step 6 reports for chapter 33
+
+Four original-source reports and the six briefs. The reports were compared with one another and with the two reports of Chapter 31 on Planck and on the lives, and corrected on 2026-12-22, before this copy; CH33-PLAN.md section 10 lists the corrections. The briefs were written before the research and are not changed. "Not opened" says that no agent read the item; it does not say that the item is missing.
+
+Older rows of this file are not changed. Read them with these corrections. D:Boltzmann:R13: the cylinder has black walls and two pistons (Ann. 22, p. 294); pp. 293 to 294 also support a false conjecture on the spectrum. E:Planck:R4: the claim of May 1899 was corrected in March 1900 (Ann. 1, pp. 730 to 731), a new argument was put in its place (pp. 731 to 733), and its premise was doubted on 19 October 1900. Lummer and Pringsheim, Verh. DPG 2, 163 to 180: the lecture is of 2 February 1900, the print is Nr. 12a, later than 18 September 1900 (REPORT 37.3, section K).
+
+## REPORT 37.1 People, ties and images (file ch33-lives.md)
+
+STATUS: COMPLETE
+
+# ch33-lives: S6b source search "lives", chapter 33 (Radiation and the second law)
+
+Run date 2026-12-22. No result id. Ledger prefix `L33-V`. Labels: IMG = compared with the page image; OCR = machine text; REC = catalogue record or PDF text layer; SEC = secondary page or transcription; NO = not opened. Types: D = document of the time; R = recollection; H = historian or reference work. Translations are by the agent. Weekdays and ages: `code/ch33/step6-checks/lives/check.py`.
+
+## Main findings
+
+1. Paschen and Wien: letters reported by both in papers signed May and June 1896 (Ann. 58, 492 and 669, both IMG). Each print puts the other side first or independent. No priority is decided.
+2. Lummer began the cavity work in spring 1896 with Wien; Pringsheim joined from autumn 1896 (Ann. 63, 395 note, IMG).
+3. Wien's memoir of 1927 gives the whole life, including Helmholtz's "reluctance" over the 1893 paper.
+4. Planck and Boltzmann: Planck recalls private correspondence with an irritated tone; no letter of 1897 to 1899 opened. They met at Düsseldorf, September 1898 (recollection in Höflechner), on another subject. A printed footnote thanks Boltzmann for an oral remark (Ann. Phys. (4) 1, 88, received 7 November 1899; REPORT 37.4).
+5. Usable images: 13 entries; no picture of Wien's family estates, of Pringsheim, Bartoli, or of the Heidelberg and Vienna institutes.
+
+## Flags
+
+- Nobel biography of Wien: school at Heidelberg 1880-82 is wrong (Königsberg: Wien's memoir; NDB).
+- NDB on Stefan says experimental proof of the fourth-power law: it was a regularity from other persons' data.
+- NDB on Pringsheim says iron hollow sphere; the 1897 print has a copper sphere and an iron vessel (pp. 400-401).
+- NDB on Wien prints marriage "1894 oder 1898"; 1898 fits the silver wedding of August 1923.
+- Wien's memoir was read in a transcription, not in the 1930 print.
+- Fetching: search extracts and page fetches through Exa; archive.org, Commons API, zeno.org and static.uni-graz.at by script with a generic User-Agent. No site that had refused was tried by another route.
+
+## Life sheet: Wilhelm Wien (Wilhelm Carl Werner Otto Fritz Franz, called Willy), 1864 to 1928
+
+Sources: **RB** = W. Wien, "Ein Rueckblick" ("Ein Rückblick"), written 1927, first printed in *Aus dem Leben und Wirken eines Physikers* (Leipzig: J. A. Barth, 1930), pp. 1-50; read in the transcription http://www.zeno.org/Naturwissenschaften/M/Wien,+Wilhelm/Ein+R%C3%BCckblick (SEC: a transcription, not compared with the print; no page facsimile served). Page numbers "RB n" are the [n] markers of that transcription (the agent reads each marker as the end of page n: inference). Wien died 1928, so Wien's own text is out of copyright by the author's death year; the editor matter and the memoirs of others in the 1930 book were not opened. **NDB** = S. L. Wolff, "Wien, Wilhelm", Neue Deutsche Biographie 28 (2024) 80-83, https://www.deutsche-biographie.de/gnd118767844.html (SEC, H, in copyright: quote short). **NOB** = Nobel biography, https://www.nobelprize.org/prizes/physics/1911/wien/biographical/ (SEC, R).
+
+| Date | Event | Source | Page | Label | Type |
+|---|---|---|---|---|---|
+| 13 Jan 1864 (Wed) | born at Gaffken near Fischhausen, East Prussia, only child | RB; NDB | RB 1, 4 | SEC | R |
+| (family) | father Carl Wien (1822-92), farmer from Mecklenburg; mother Caroline Gertz (1832-1915) | NDB genealogy | | SEC | H |
+| (family) | estate Gaffken bought with money lent by the father's brothers, Königsberg grain exporters | RB | 1-2 | SEC | R |
+| 1866 (age two) | an uncle buys Gaffken; the father takes the smaller estate Drachenstein near Rastenburg | RB | 2 | SEC | R |
+| childhood | father can only be moved in a wheelchair after a spine injury; mother runs much of the farm | RB | 2 | SEC | R |
+| childhood | French-speaking Swiss governess, village school, tutor, then Rastenburg Gymnasium by closed carriage | RB | 4 | SEC | R |
+| 1879 (year he was 15) | director advises that he leave school and become a farmer; parents take him out and pay private lessons (mathematics teacher Switalski) | RB | 5 | SEC | R |
+| about 1880 | Altstädtisches Gymnasium, Königsberg; finishes school early | RB; NDB | RB 6 | SEC | R |
+| summer 1882 | Göttingen; lecturer H. A. Schwarz; joins Corps Hannovera; leaves before the end of the semester | RB | 6-7 | SEC | R |
+| 1882 | tries to enter a hussar regiment (refused), then learns farming on a neighbouring estate | RB | 7 | SEC | R |
+| 1882/83 | Berlin: mathematics and physics; Kronecker, Weierstrass | RB; NDB | RB 7 | SEC | R |
+| winter 1883-84 | enters Helmholtz's laboratory; assistant Heinrich Kayser is not satisfied with him | RB | 8 | SEC | R |
+| summer 1884 | Heidelberg with Quincke | RB; NDB | RB 8 | SEC | R |
+| winter 1884-85 | back with Helmholtz; doctoral subject on diffraction | RB | 9 | SEC | R |
+| 1886 | Dr. phil. Berlin, dissertation on diffraction of light at sharp edges; a poor examination with the mathematician Fuchs | NDB; RB | RB 9-10 | SEC | H; R |
+| Easter 1886 | fire at Drachenstein; he stays to rebuild | RB | 10-11 | SEC | R |
+| 1889 | drought and complete crop failure | RB | 12 | SEC | R |
+| spring 1890 | the estate is sold; he becomes Helmholtz's assistant at the Physikalisch-Technische Reichsanstalt; the parents move to Westend near Charlottenburg | RB | 12, 14 | SEC | R |
+| 1890 to 1896 | Reichsanstalt: first task a new unit of light (platinum sheet, Le Chatelier thermocouple), without success; high-temperature measurements with Holborn | RB | 14-15, 18 | SEC | R |
+| 1891 or 1892 | habilitation in physics, University of Berlin, with the work on the localisation of energy | NDB (1891); RB | RB 15 | SEC | H |
+| 1892 | father dies while Wien is travelling in Norway; Wien arrives ten days later, delayed by the Hamburg cholera | RB; NDB (year) | RB 14 | SEC | R |
+| 1893 | Helmholtz lays the first publication of the displacement law before the Berlin Academy, "after some reluctance" | RB | 16-17 | SEC | R |
+| autumn 1894 | Helmholtz dies; F. Kohlrausch succeeds; Wien finds the new office rules do not suit him | RB | 18 | SEC | R |
+| 1895 | produces X-rays; photographs for military hospitals | RB | 18-19 | SEC | R |
+| summer 1896 | sent with Holborn to the Linde works in Munich for low-temperature measurements | RB | 19 | SEC | R |
+| autumn 1896 | extraordinary professor at the Technische Hochschule Aachen, successor of Philipp Lenard; leaves Berlin after six years | RB; NDB | RB 19-20 | SEC | R |
+| 1898 | marries Luise (Lulu) Mehler (1877-1961) of Aachen | NOB; NDB prints "1894 oder 1898"; RB has him newly married in spring 1899 and a silver wedding in Aug 1923 | RB 22 | SEC | R |
+| spring 1899 | call to Giessen, successor of O. Wiener | RB | 22 | SEC | R |
+| winter 1899/1900; spring 1900 | call to Würzburg as Röntgen's successor; arrives | RB | (Würzburg section) | SEC | R |
+| 1902 | declines to succeed Boltzmann at Leipzig | RB; NOB | | SEC | R |
+| 1906 | declines the Berlin chair (successor of Drude) | RB; NOB | | SEC | R |
+| 1911 | Nobel Prize in physics "for his discoveries regarding the laws governing the radiation of heat"; Solvay conference 1911 (and 1913) | NOB facts page; NDB | | SEC | H |
+| autumn 1919; Oct 1920 | call to Munich (again Röntgen's successor); moves; chairman of the German Physical Society 1920 | RB; NDB | | SEC | R |
+| 30 Aug 1928 (Thu) | dies in Munich; buried Waldfriedhof | NDB; NOB | | SEC | H |
+
+Children: one son Karl and three daughters Gerda (born 1904), Hildegard, Waltraut (NDB genealogy, SEC).
+
+**Four marks.**
+- *Whole life:* entrance = only child of an estate owner, sent to be a farmer (RB 4-5); exit = dies Munich 30 Aug 1928 (NDB).
+- *Setback with outcome:* the lost first semester at Göttingen and the return to farming, then the crop failure of 1889 and the sale of 1890; outcome: physics as the only occupation, post at the Reichsanstalt (RB 7, 12; NDB).
+- *Change:* from heir of an East Prussian estate to physicist (RB 11-12, in Wien's own words); from Reichsanstalt official to university professor 1896.
+- *Stakes:* Wien's own statement of the risk: with no success in science and the farm given up for good, "würde mein Leben leicht ein verfehltes sein" (RB 11: "my life could easily be a failed one", translation by the agent).
+
+**Quotes for the chapter (RB, SEC transcription).**
+- RB 16-17, on Helmholtz and the first paper: "Es ist mir noch jetzt eine große Genugtuung, daß die erste Veröffentlichung des Verschiebungsgesetzes von Helmholtz der Berliner Akademie vorgelegt wurde, allerdings nach einigem Widerstreben. Er sagte mir nämlich, daß er der Meinung gewesen sei, daß die Strahlung sich nicht mehr thermodynamisch behandeln lasse, aber er habe sich jetzt überzeugt, daß ich recht habe." (Translation by the agent: It still gives me great satisfaction that the first publication of the displacement law was laid before the Berlin Academy by Helmholtz, though after some reluctance. He told me that he had held that radiation could no longer be treated thermodynamically, but that he was now convinced that I was right.)
+- RB 17, Kelvin (heard later, second hand): "»Thermodynamics are going mad.«"
+- RB 17, the law of 1896: "Trotzdem schien zunächst das von mir aufgestellte Gesetz der Wirklichkeit zu entsprechen und Planck ... leitete aus ihr zunächst ebenfalls das von mir aufgestellte Gesetz ab."
+- RB (Aachen): "Die experimentelle Prüfung der Strahlungsgesetze, die ich in Berlin an der Reichsanstalt vorbereitet hatte, mußte der Reichsanstalt verbleiben. Sie ist dort von den Herren Lummer, Pringsheim und Kurlbaum durchgeführt worden, unabhängig von F. Paschen."
+
+**Flags.**
+- NOB says Wien attended "the City School at Heidelberg" 1880 to 1882. Wien says Königsberg (RB 5-6); NDB says Königsberg. NOB is wrong. Heidelberg was the summer semester 1884 at the university.
+- NOB gives the birthplace as Fischhausen; RB and NDB give Gaffken near Fischhausen.
+- The entry year of the doctorate (1886) is from NDB and NOB; RB gives Easter 1886 for the time just after.
+- Wien's text of 1927 states political views and resentments; NDB (H) records signature of the "Aufruf an die Kulturwelt" (1914) and a 1914 request that physicists cite English authors less. Use only if the chapter needs it.
+
+## Ties: Wien with Helmholtz, Holborn, Lummer, Paschen; Lummer with Pringsheim (ties part A)
+
+| Pair | Class | Date | Document and quote | Access |
+|---|---|---|---|---|
+| Helmholtz - Wien | tie (teaching, post, presentation) | winter 1883-84 to 1894 | laboratory; doctoral subject (RB 8-10); assistant at the Reichsanstalt 1890 (RB 12; NDB); Helmholtz laid the 1893 paper before the Academy (RB 16-17, quote in the life sheet) | SEC, R |
+| Holborn - Wien | tie (joint work) | 1892, 1895, 1896 | "Ueber die Messung hoher Temperaturen; von Ludwig Holborn und Willy Wien. (Mittheilung aus der 1. Abth. der Physikal.-Techn. Reichsanstalt.)", Ann. 47 (1892) 107-134; second paper Ann. 56 (1895) 360-396, dated Charlottenburg, Juli 1895; Munich 1896 (RB 19); Sunday walks (RB 18-19) | OCR (djvu text of archive.org sim_annalen-der-physik_1892_47_9, _1895_56_10); RB SEC |
+| Wien - Lummer | tie (joint paper, joint experiment) | 1895; spring 1896 | "2. Methode zur Prüfung des Strahlungsgesetzes absolut schwarzer Körper; von W. Wien und O. Lummer." Ann. 56 (1895) from p. 451 (leaf 18, IMG). Ann. 63 (1897) p. 395 note 1, signed "Lummer." (IMG): "Diese Untersuchungen waren im Frühjahre 1896 von mir in Gemeinschaft mit Hrn. W. Wien begonnen worden. Nach Beendigung der Vorversuche schied Hr. Wien aus der Reichsanstalt, um einem Rufe nach Aachen zu folgen. An der Fortführung der Arbeit seit dem Herbst 1896 betheiligte sich Hr. E. Pringsheim." (Translation by the agent: I had begun these investigations in spring 1896 together with Mr W. Wien. After the preliminary tests Mr Wien left the Reichsanstalt to follow a call to Aachen. From autumn 1896 Mr E. Pringsheim took part in continuing the work.) | IMG |
+| Lummer - Pringsheim | tie (co-authors, then colleagues) | autumn 1896 on; 1905 | the note above; "Die Strahlung eines „schwarzen“ Körpers zwischen 100 und 1300° C.; von O. Lummer und E. Pringsheim." Ann. 63 (1897) 395-410, end dated "Charlottenburg, 21. October 1897." (p. 395 IMG; date OCR). 1905: Lummer obtained Pringsheim's simultaneous chair at Breslau (NDB Lummer, H) | IMG; OCR; SEC |
+| Wien - Paschen | tie (letters, both directions) | reported in papers signed May and June 1896; the days of the letters are not printed | Paschen, Ann. 58 (1896) p. 492, end dated "Hannover, Mai 1896" (leaf 81, IMG): "Hr. W. Wien, dem ich dies mittheilte, schrieb mir, dass er genau das gleiche Gesetz mit dem Werthe a = 5 aus einigen Annahmen über die Erregung der Schwingungen für den absolut schwarzen Körper schon früher abgeleitet habe, und dass er seine Ableitung nunmehr publiciren wolle." (Translation by the agent: Mr W. Wien, to whom I communicated this, wrote to me that he had already derived exactly the same law with a = 5 earlier, from some assumptions on the excitation of the vibrations for the absolutely black body, and that he now intended to publish the derivation.) Wien, Ann. 58 p. 669, end dated "Charlottenburg, Juni 1896" (leaf 82, IMG): "Als ich die Formel für φλ aus den erwähnten theoretischen Ueberlegungen abgeleitet hatte, war unabhängig davon von Hrn. Prof. Paschen die Formel [formula] (wo α eine Constante ist), als die, seine Beobachtungen am besten wiedergebende, gefunden, und er hatte die Freundlichkeit, mir davon Nachricht zu geben und die Mittheilung seiner Formel an dieser Stelle zu gestatten." | IMG |
+
+**For the writer on priority.** Paschen's printed date (May 1896) is earlier than Wien's (June 1896). Each print says the other side acted first or independently: Paschen reports Wien's letter "schon früher abgeleitet"; Wien writes that Paschen found the formula independently. Do not state who was first; state both prints. In January 1897 Paschen adds that the formula came from the study of the curves "bevor ich von Wien's Ableitung Kenntniss hatte" (Ann. 60, 711; REPORT 37.3).
+
+**Historian's account (SEC, H).** The Dictionary of Scientific Biography article on Paschen (read at https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/paschen-louis-carl-heinrich-friedrich; in copyright) says that Wien had got into contact with Paschen after Paschen's preliminary announcement of summer 1895, and cites Paschen to Kayser, 4 June [1896], after Kangro. The same article lists 37 letters of Paschen to Kayser (Staatsbibliothek Berlin); none opened. Kangro, Vorgeschichte (1970) and its English edition (1976): closed (archive.org lending copy, not borrowed).
+
+**Not found.** No letter of Paschen to Planck of 1896 to 1899 opened. Planck presented papers of Paschen to the Berlin Academy on 12 January 1899 (with Wanner) and 27 April 1899 (REPORT 37.3, section I). No document that Wien and Paschen met in person.
+
+## Short sheets: Paschen, Lummer, Pringsheim, Bartoli
+
+### Friedrich Paschen (Louis Carl Heinrich Friedrich), 1865 to 1947
+NDB = H. Kant, NDB 20 (2001) 82-83, https://www.deutsche-biographie.de/gnd11889210X.html (SEC, H).
+
+| Date | Event | Source | Type |
+|---|---|---|---|
+| 22 Jan 1865 (Sun) | born Schwerin | NDB; BBAW member page | H |
+| 1884 to 1888 | studies Strasbourg (August Kundt) and Berlin; doctorate Strasbourg on spark discharge | NDB | H |
+| 1888-91 | assistant of W. Hittorf, Münster | NDB | H |
+| 1891-94 | assistant of H. Kayser, TH Hannover; habilitation 1893; sensitive galvanometer 1893 | NDB | H |
+| 1895 | ao. professor; with C. Runge, spectrum of terrestrial helium | NDB; BBAW | H |
+| May 1896 | "Hannover, Mai 1896": radiation curves and formula, after letters with Wien | Ann. 58, 492 (IMG) | D |
+| 1901 | professor, Tübingen | NDB | H |
+| 1924 to 1933 | president of the Reichsanstalt; pushed out 1933 by the National Socialists | NDB | H |
+| 25 Feb 1947 (Tue) | dies Potsdam | NDB; BBAW | H |
+
+Marks: whole life: assistant to professor to president, died in his daughter's house (NDB). Setback: forced out of the presidency 1933, lab place lost 1937, flat bombed 1943 (NDB). Change: from gas discharge to infrared and spectroscopy. Stakes: no document read for the years of this chapter.
+
+### Otto Lummer, 1860 to 1925
+NDB = NDB 15, https://www.deutsche-biographie.de/gnd117667498.html (SEC, H; author not captured).
+
+| Date | Event | Source |
+|---|---|---|
+| 17 Jul 1860 (Tue) | born Gera; father a master baker (Karl, 1822-91), mother Minna Orlopp | NDB |
+| studies | mathematics and physics, Tübingen and Berlin | NDB |
+| 1884 | doctorate with Helmholtz; then assistant for three years | NDB |
+| 1887 | follows Helmholtz to the Reichsanstalt | NDB |
+| 1889 | member of the Reichsanstalt (until 1904); photometer cube with E. Brodhun | NDB |
+| 1890 | marries (name not printed); one daughter | NDB |
+| 1895; 1896 | with Wien: method for testing the law of the black body | Ann. 56, 451 (IMG); Ann. 63, 395 note (IMG) |
+| 1897 to 1903 | black radiators with Pringsheim and Kurlbaum | NDB; Ann. 63, 395 |
+| 1901; 1905 (NDB) | habilitation Berlin; professor Breslau | NDB |
+| 5 Jul 1925 (Sun) | dies Breslau | NDB |
+
+Marks: whole life: baker's son to professor (NDB). Change: photometry for a light unit led to heat radiation (NDB, H). Setback and stakes: no document read.
+
+### Ernst Pringsheim (the elder physicist; not his son of the same name), 1859 to 1917
+NDB = H. Rechenberg, NDB 20 (2001) 723-724, https://www.deutsche-biographie.de/gnd117696021.html (SEC, H).
+
+| Date | Event | Source |
+|---|---|---|
+| 11 Jul 1859 (Mon) | born Breslau; father Siegmund, banker; mother Anna Guradze | NDB |
+| 1877 on | studies Heidelberg, Breslau, Berlin | NDB |
+| 1882 | doctorate Berlin with Helmholtz, "Über das Radiometer" | NDB |
+| 1886; 1896 | habilitation; title of professor (Berlin) | NDB |
+| autumn 1896 | joins Lummer's work at the Reichsanstalt | Ann. 63, 395 note (IMG) |
+| 1897 | with Lummer, iron hollow sphere with a small opening; total radiation 290 to 1560 absolute | NDB; Ann. 63, 395-410 |
+| 1899 | with Lummer, deviations from Wien's distribution law | NDB; Verh. DPG 1, 36 and 222 (REPORT 37.3; this chapter) |
+| 1905 | full professor of theoretical physics, Breslau | NDB |
+| 28 Jun 1917 (Thu) | dies Breslau | NDB |
+
+NDB calls the 1897 body an iron hollow sphere; the print has a copper hollow sphere B in a saltpetre bath for 200 to 600 degrees (p. 400, IMG) and an iron vessel C for the higher range (p. 401 Fig. 2 and 3, IMG): check with task `wien`. Marks: whole life as above; setback, change, stakes: not in the record read. More than one Pringsheim: the botanist Nathanael Pringsheim was the uncle (NDB).
+
+### Adolfo Bartoli, 1851 to 1896
+DBI = M. Gliozzi, "Bartoli, Adolfo", Dizionario Biografico degli Italiani 6 (1964), https://www.treccani.it/enciclopedia/adolfo-bartoli_res-4ff40786-87e7-11dc-8e9d-0016357eee51_%28Dizionario-Biografico%29/ (SEC, H, in copyright).
+
+| Date | Event | Source |
+|---|---|---|
+| 19 Mar 1851 (Wed) | born Florence | DBI; Pavia professor register |
+| to 1874 | Scuola Normale Superiore, Pisa; pupil of E. Betti and R. Felici; laurea 1874 | DBI |
+| 1874 to 1876 | assistant of E. Villari, Bologna | DBI |
+| 1876 | memoir "Sopra i movimenti prodotti dalla luce e dal calore e sopra il radiometro di Crookes" (Florence): thought experiment that radiation in a mirror cavity must be compressed with work | DBI |
+| 1876; 1878; 1879 | teaches at Arezzo (technical institute); Sassari for a few months; Florence technical institute | DBI |
+| 1884 | "Il calorico raggiante e il secondo principio di termodinamica" (title as printed; DBI has "calore" and "della"), Nuovo Cimento (3) 15, 193-202; Boltzmann takes up the argument | DBI; print (REPORT 37.2) |
+| 1886; 1893 | professor at Catania; then Pavia, successor of G. Cantoni | DBI |
+| 18 Jul 1896 (Sat) | dies suddenly at Pavia | DBI; Pavia register |
+
+Marks: whole life as above; setback: his own experiments did not find the radiation pressure (memoir of 1876, p. 54, quoted in DBI); change and stakes: not in the record read.
+
+## Short sheet: Gustav Robert Kirchhoff, 1824 to 1887 (no sheet in LIVES.md; grep of the headings and of "Kirchhoff" lines)
+NDB = https://www.deutsche-biographie.de/gnd118723146.html (SEC, H; NDB 11, author not captured); KIP = https://www.kip.uni-heidelberg.de/oeffwiss/kirchhoff (SEC, H).
+
+| Date | Event | Source |
+|---|---|---|
+| 12 Mar 1824 (Fri) | born Königsberg; father Carl Friedrich, judicial councillor; mother Johanna Henriette Wittke | NDB; KIP |
+| 1842 to 1847 | studies at Königsberg: Richelot (mathematics), Franz Neumann (physics); doctorate 1847 | NDB; KIP |
+| 1848; 1850 | habilitation Berlin; ao. professor Breslau, where he meets R. Bunsen | NDB; KIP |
+| 1854 | professor at Heidelberg, on Bunsen's effort | NDB; KIP |
+| 16 Aug 1857 (Sun) | marries Clara Richelot (1834-69), daughter of his teacher; five children by KIP, "2 S, 2 T" by NDB (CONFLICT) | KIP; NDB |
+| 1857 to 1863 | joint period with Bunsen: spectral analysis; the radiation law of 1860 | NDB |
+| 1868 | a fall ends experimental work; he lectures from a wheelchair | NDB |
+| Dec 1872 | marries Luise Brömmel of Goslar | KIP; NDB (1872) |
+| 22 Apr 1875 (Thu) | moves to Berlin, chair of theoretical physics | KIP; NDB |
+| 17 Oct 1887 (Mon) | dies Berlin | NDB |
+
+Ties to the chapter: Planck was taught by Kirchhoff in Berlin (ch31 lives) and says Kirchhoff rejected the content of Planck's dissertation (R); Planck succeeds to Kirchhoff's Berlin teaching 1889 and edits the heat lectures (preface Dec 1893). Boltzmann in Heidelberg 1870 (LIVES V24-B8, WEB). Four marks: whole life as above; setback 1868 with outcome theory lectures; change experimental to theoretical chair 1875; stakes: not in the record read.
+
+## Short sheet: Josef Stefan, new rows only (first sheet: LIVES.md, "A3. Josef Stefan")
+NDB = W. Höflechner, "Stefan, Josef", NDB 25 (2013) 106, https://www.deutsche-biographie.de/gnd119059096.html (SEC, H).
+
+| Date | Event | Source |
+|---|---|---|
+| (family) | father Alexius Stephan (born 1805), flour dealer; mother Maria Startinik, servant | NDB |
+| to 1853 | Volksschule and Gymnasium in Klagenfurt, "vermutlich" on a stipend; Reifeprüfung 1853 | NDB |
+| 1853 to 1858 | studies physics at Vienna with Franz Moth, August Kunzek, Andreas von Ettingshausen; doctorate 1858 without a dissertation; habilitation the same year | NDB |
+| 1866 | call to the Vienna Polytechnic; instead succeeds Ettingshausen as professor of "higher physics" and director of the Physical Institute | NDB |
+| 1869/70; 1876/77 | dean; rector | NDB |
+| 1879 | publishes the fourth-power statement (Sitzungsber. 79 II 391-428, cited in Ann. 63, 395 note 3, IMG; paper read in REPORT 37.2) | Lummer and Pringsheim |
+| 1885 | president of the international pitch conference (a' = 435 Hz) | NDB |
+| 1891 | marries Maria Neumann; no children | NDB |
+
+FLAG: NDB says Stefan "experimentell bewies" the fourth-power law. The brief's trap holds: the 1879 statement is a regularity drawn from other persons' data ("Auf Grund des bis 1879 vorliegenden Beobachtungsmaterials", Lummer and Pringsheim, Ann. 63, 395, IMG; "auf Grund des bis dahin vorhandenen experimentellen Materials", Wien and Lummer, Ann. 56, 451, IMG). Do not call it Stefan's measurement.
+
+Four marks: whole life: son of a flour dealer and a servant to professor, rector (NDB), dies 7 Jan 1893. Setback, change, stakes: not in the record read.
+
+**Tie Stefan - Boltzmann** (teacher and assistant; already documented in LIVES V24-B4 and in LEDGER entries near the Boltzmann speech of 8 Dec 1895). Nothing new searched.
+
+## Planck, dated events 1894 to 1899 (additions to ch31-lives; home chapter 31)
+
+Already in `ch31-lives.md`: 10 May 1894 Academy member; Dec 1894 to Sep 1897 Zermelo assistant; Dec 1895 "Gegen die neuere Energetik"; the list of radiation communications (bibliography). PV = M. Planck, *Vorträge Reden Erinnerungen* (Springer reprint, 2001), https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, OCR, in copyright.
+
+| Date | Event | Source | Label | Type |
+|---|---|---|---|---|
+| 21 Mar 1895 (Thu) | radiation communication to the Berlin Academy (resonance) | PV p. 14 note 4 (reference in Planck's own text) | OCR | R |
+| 4 Feb 1897 (Thu) | communication, Sitzungsber. p. 59 | PV p. 14 note 5 | OCR | R |
+| 7 Jul 1898 (Thu) | communication with the hypothesis of "natural radiation" | PV p. 14 note 7 | OCR | R |
+| Sep 1898 | speaks at the Naturforscher meeting in Düsseldorf ("Die Maxwellsche Theorie der Elektrizität, von der mathematischen Seite betrachtet"); Boltzmann takes part in the discussion | C. Schaefer's later recollection quoted in Höflechner, Katalog, PDF pp. 53-54 | REC | R in H |
+| 18 May 1899 (Thu) | communication with the constants a and b | Sitzungsber. 1899, 440-480 (REPORT 37.4) | IMG there | D |
+
+## Boltzmann, events of 1883 to 1885 and 1897 to 1898 for this chapter (home chapter 24; later events in chapters 28, 31)
+
+H = W. Höflechner (ed.), Katalog "Ludwig Boltzmann 2006", https://static.uni-graz.at/fileadmin/Wissenschaftsgeschichte/katalog.pdf ("p." = PDF page; type H, in copyright).
+
+| Date | Event | Source | Label |
+|---|---|---|---|
+| 1883 | Eilhard Wiedemann draws Boltzmann's attention to Bartoli's memoir of 1876; this leads to the four-page derivation of 1884. Boltzmann names Wiedemann's reference in print (Ann. 22, 31, footnote 2; REPORT 37.2, IMG) without a year | H p. 33 | REC (PDF text) |
+| 1884 | daughter Ida Katharina born at Graz; Boltzmann holds the chair of experimental physics there (lectures "im Schuljahre 1884/85") | H pp. 25 and 37 | REC |
+| Jan 1885 | Boltzmann's mother dies at Graz | H p. 37 | REC |
+| Jan 1897 | first statement on natural philosophy, Vienna Academy | H p. 53 | REC |
+| 17 Jun 1897 (Thu) | first radiation note against Planck, Berlin Academy | PV p. 14 note 6 | OCR |
+| 13 Oct 1897 (Wed) | to H. A. Lorentz: invitation to Düsseldorf 1898 | H p. 60 (note 82) | REC |
+| 12 Feb 1898 (Sat) | to Felix Klein on the H-curve (ch31) | H | REC |
+| 18 Nov 1897 (Thu) | second note, Berlin Academy, Sitzungsber. 1016-1018 | REPORT 37.4 | IMG there |
+| 3 Mar 1898 (Thu) | third note, Berlin Academy | PV p. 37, note 5; REPORT 37.4 | OCR |
+| Sep 1898 | Düsseldorf meeting, discussion with Planck present | H pp. 53-54 (Schaefer) | REC |
+
+## Ties: Planck and Boltzmann on irreversible radiation, 1897 to 1900 (search of letters and recollections; the prints are task `planck`)
+
+Class of the dispute: the chapter entry's "dispute in the Berlin Academy" is a dispute in print in both directions by name (REPORT 37.4). Meeting in person in the window: Düsseldorf, Sep 1898 (Schaefer, R in H; the lecture was on Maxwell's theory, not on radiation). Letters:
+
+- Planck's recollections (R, in copyright, quote briefly):
+  - PV p. 14 ("Zur Geschichte der Auffindung des physikalischen Wirkungsquantums", Naturwissenschaften 31 (1943) 153): the view that the interaction of oscillator and wave is irreversible "ist aber irrig, worauf L. Boltzmann alsbald ausdrücklich hingewiesen hat".
+  - PV p. 26 (Nobel lecture, 2 Jun 1920): the assumption "rief ... den energischen Widerspruch Ludwig Boltzmanns hervor".
+  - PV p. 29 (same lecture; time of the 1900 paper, chapter 34): Boltzmann answered Planck's paper by letter with "sein Interesse und sein grundsätzliches Einverständnis".
+  - PV p. 63 ("Wissenschaftliche Selbstbiographie", written 1945; the same sentence also at PV p. 52 in "Persönliche Erinnerungen aus alten Zeiten"): because of the Zermelo exchange Boltzmann kept, "sowohl in seinen Publikationen als auch in unserer Privatkorrespondenz einen gereizten Ton gegen mich", which gave way only late in life. This shows a private correspondence; its letters and dates are not given.
+- Not found: no letter between Planck and Boltzmann of 1897 to 1899 opened. Searched: PV (word search for Boltzmann); Höflechner Katalog (word search for Planck; the one letter found is Boltzmann's thanks for the 1900 paper, PDF p. 70). Höflechner 1994 letter edition: closed.
+
+## Images (public domain by age or PD mark; nothing downloaded into ROOT)
+
+Commons file pages: https://commons.wikimedia.org/wiki/File:NAME (spaces as underscores). Licence words are those of the Commons file page read through its API (metadata only; images not viewed unless said). Portraits of Kirchhoff and Boltzmann registered in `ch31-lives.md` (I1, I12) are not registered again.
+
+### Usable (basis stated)
+
+| id | subject | file or scan | maker, date | licence as stated | basis of identification; caveat |
+|---|---|---|---|---|---|
+| L33-I1 | Wien, painted portrait | "Ludwig von Zumbusch. Bildnis des Herrn Prof. Wien in Würzburg.jpg" (968x856) | Ludwig von Zumbusch, 1913, reproduced in Velhagen periodical | Public domain | title of the picture; caveat: maker's death year not checked: confirm it and that the sitter is this Wien |
+| L33-I2 | Wien 1911 | "Wilhelm Wien 1911.jpg" (280x396) | unknown, published 1911 (Nobel) | Public domain | Nobel portrait; anonymous with publication year 1911; small |
+| L33-I3 | Solvay conference 1911, Wien in the group | "1911 Solvay conference.jpg" (1920x1362) | Benjamin Couprie, 1911 | Public domain | standard captions name Wien; caveat: position not checked by the agent; Couprie's death year not checked |
+| L33-I4 | Wien's book title page | "Wien, Wilhelm – Über Elektronen, 1909 – BEIC 6578921.jpg" | 1909 print, BEIC | Public domain | title page |
+| L33-I5 | Kirchhoff with Bunsen and Roscoe | "Kirchhoff Bunsen Roscoe.jpg" (392x530) | Commons: Henry Roscoe, 1862; printed in Roscoe's Life and Experiences (1906) | Public domain | caption; small; caveat: the photographer is not shown to be Roscoe, who is in the picture |
+| L33-I6 | Kirchhoff, engraving | "PSM V33 D010 Gustav Robert Kirchhoff.jpg" (1683x2425) | unknown, Popular Science Monthly 33 (1888) | Public domain | printed caption; anonymous, published 1888 |
+| L33-I7 | Kirchhoff, photograph | "Gustav Robert Kirchhoff - originalaufnahme der photographischen gesellschaft. LCCN2004666463.jpg" (3265x4096) | Photographische Gesellschaft, LoC record date 1899 | Public domain | LoC caption; a firm as maker |
+| L33-I8 | Reichsanstalt, Charlottenburg | "Berlin, Charlottenburg, Berlin - Technische Reichsanstalt (back) (Zeno Ansichtskarten).jpg" and "Berlin-Charlottenburg Postkarte 080.jpg" (2176x1392) | J. Goldiner, Berlin, postcard 1913 | Public domain | printed caption "Charlottenburg Technische Reichsanstalt" (viewed); inference that this is the Physikalisch-Technische Reichsanstalt; later than 1896 |
+| L33-I9 | cavity radiator of 1897, Fig. 2 and 3 | Ann. 63 (1897) p. 401, archive.org sim_annalen-der-physik_1897_63, leaf 418 | print of 1897 | public domain by age (no licence field read) | viewed (IMG); Fig. 1 and the further figures are on neighbouring pages |
+| L33-I10 | first page of Lummer and Pringsheim 1897 | same item, p. 395, leaf 412 | 1897 | by age | viewed |
+| L33-I11 | first page of Wien and Lummer 1895 | sim_annalen-der-physik_1895_56_11, p. 451, leaf 18 | 1895 | by age | viewed |
+| L33-I12 | Paschen's page with Wien's letter | sim_annalen-der-physik_1896_58_3, p. 492, leaf 81 | 1896 | by age | viewed |
+| L33-I13 | Wien's page naming Paschen | sim_annalen-der-physik_1896_58_4, p. 669, leaf 82 | 1896 | by age | viewed |
+
+### Doubtful (W1b not shown to be met)
+
+- "W. Wien LCCN2014686891.jpg" (4154x5747), Bain News Service: the LoC basis is a US one ("no known restrictions"); the date 1900 is not reliable; rejected unless a maker and publication date are found.
+- Stefan: "Jozef Stefan.jpg" (K. Schönbauer, "by 1893"; death year not found) and "Jožef Štefan.jpg" (unknown maker, 1893): check a printed publication of the portrait before use.
+- Lummer: "Foto, Porträt, Otto Richard Lummer - Humboldt-Universität zu Berlin.png", unknown maker, 1902, no publication shown.
+- Paschen: "Friedrich Paschen Physiker.jpg" (300x450), unknown maker and date, credit a newspaper site: rejected.
+- Kirchhoff: "Gustav Robert Kirchhoff (HeidICON ...)" are CC BY-SA: rejected.
+- Stefan bust and relief photographs: CC BY-SA: rejected.
+
+### Not found
+
+Commons category lists and word searches only: no portrait of Pringsheim, Paschen (usable), Bartoli; no picture of Gaffken or Drachenstein (the family estates); no picture of the Heidelberg or Vienna institutes (Türkenstraße 3) or of the Würzburg or Aachen institutes. Printed portraits in obituaries (for example in the 1930 Wien book, and the Pavia annuario 1896-97 necrology of Bartoli) were not opened. The bolometer figure (Lummer and Kurlbaum, Ann. 46, 1892) was not opened.
+
+## Chapter timeline, 1859 to 1900 (sources in the sheets and ties above; "entry" = chapter entry, not opened by this task)
+
+| Date | Event | Basis |
+|---|---|---|
+| 15 Dec 1859; Jan 1860 | Kirchhoff's law: short note to the Berlin Academy; general proof signed January 1860 (Pogg. Ann. 109, 275-301) | REPORT 37.2 |
+| 13 Jan 1864 | Wien born | RB, NDB |
+| 1876 | Bartoli's memoir on radiation and the radiometer, Florence | DBI |
+| 20 Mar 1879 | Stefan's fourth-power statement, Vienna Academy | REPORT 37.2 |
+| 1883 | E. Wiedemann points Boltzmann to Bartoli | Höflechner p. 33 |
+| 1884 | Boltzmann derives Stefan's law (Wied. Ann. 22, 291) | Ann. 63, 395 (IMG) |
+| 1887 | Kirchhoff dies; Lummer follows Helmholtz to the Reichsanstalt | NDB |
+| 1889 | Planck to Berlin | ch31 |
+| spring 1890 | Wien's family sells Drachenstein; Wien joins the Reichsanstalt | RB |
+| 1892 | Holborn and Wien, high temperatures (Ann. 47) | OCR |
+| 1893 (7 Jan) | Stefan dies | LIVES |
+| 1893 | Wien's displacement law, laid before the Academy by Helmholtz (session 9 Febr 1893 per the reference in Ann. 58, 668 and Ann. 56) | OCR; RB |
+| 1894 (autumn) | Helmholtz dies; Kohlrausch takes over the Reichsanstalt | RB |
+| 1894 | Planck Academy member; Boltzmann appointed to Vienna | ch31 |
+| 1895 | Wien and Lummer, cavity method (Ann. 56, 451-456; no day or month printed) | IMG |
+| spring 1896 | Lummer and Wien start measurements | Ann. 63, 395 note |
+| May, June 1896 | Paschen signs at Hannover (May), Wien at Charlottenburg (June); both report letters, whose days are not printed | IMG |
+| 18 Jul 1896 | Bartoli dies | DBI |
+| autumn 1896 | Wien leaves for Aachen; Pringsheim joins Lummer | RB; Ann. 63 |
+| 4 Feb 1897; 17 Jun 1897 (Boltzmann's further notes: 18 Nov 1897, 3 Mar 1898) | Planck's communication; Boltzmann's note against it | PV p. 14 (R) |
+| 21 Oct 1897 | Lummer and Pringsheim date their paper on total radiation | OCR |
+| 7 Jul 1898 | Planck's "natural radiation" | PV p. 14 |
+| Sep 1898 | Düsseldorf meeting: Planck speaks, Boltzmann discusses | Höflechner pp. 53-54 |
+| 1898 | Wien marries Luise Mehler | NOB |
+| 18 May 1899 | Planck's constants a and b | REPORT 37.4 |
+| spring 1899 | Wien called to Giessen | RB |
+| 3 Feb and 3 Nov 1899 | Lummer and Pringsheim report a drift, then systematic deviations | REPORT 37.3 |
+| 2 Feb 1900 | Thiesen, Pringsheim and Planck speak in one meeting of the German Physical Society | Verh. DPG 2, 37 (OCR) |
+| March 1900 | Planck signs the paper that corrects the claim of May 1899 | REPORT 37.4 |
+
+## Ties of the chapter, short register
+
+| Pair | Class | Where shown |
+|---|---|---|
+| Helmholtz - Wien | tie | ties part A |
+| Holborn - Wien | tie | part A |
+| Wien - Lummer | tie | part A (IMG) |
+| Lummer - Pringsheim | tie | part A (IMG) |
+| Wien - Paschen | tie, letters both ways | part A (IMG) |
+| Stefan - Boltzmann | tie (teacher) | LIVES V24-B4; Stefan part |
+| Planck - Boltzmann | dispute in print, both by name (REPORT 37.4); an oral remark before 7 November 1899 (D); private letters (Planck, R); meeting Sep 1898 (R) | part B |
+| Planck - Kirchhoff | tie (student, successor, editor) | ch31 lives; Kirchhoff sheet |
+| Wiedemann - Boltzmann | tie, type D for the reference to Bartoli (Ann. 22, 31, footnote 2); the year 1883 is H | part B; REPORT 37.2 |
+| Bartoli - Boltzmann | use of work only | no letter found |
+| Kirchhoff - Bunsen | tie (joint work) | Kirchhoff sheet |
+| Wien - Planck | no tie found before 1900 in RB, PV | RB mentions Planck only for his work |
+| Paschen - Planck | tie: Planck presented papers of Paschen on 12 January and 27 April 1899; Paschen wrote to Planck before 19 October 1900 | REPORT 37.3, section I (OCR); Verh. DPG 2, 202, footnote 1 (IMG): "Auch Hr. Paschen hat, wie er mir brieflich mitteilte" |
+| Wien - Boltzmann | no tie found before 1900 | RB names Boltzmann for the Leipzig call 1902 and in the method |
+
+## Not in the record
+
+No letter of 1896 to 1899 between Planck and Boltzmann, or between Paschen and Planck, was opened. Obituaries of Wien of 1928 and 1929 and M. von Laue's articles were not opened (the 1930 book's memoirs; HathiTrust full view refused to scripts in earlier steps, not tried). Wien's papers (Deutsches Museum, Munich) and Paschen's letters to Kayser (Staatsbibliothek Berlin) are unpublished here. Vita of the 1886 dissertation: not searched.
+
+## Corrections and additions for the chapter entry
+
+1. "Stefan's regularity (1879)": keep "regularity"; the NDB article on Stefan wrongly says he proved it by experiment.
+2. The Lummer and Wien joint work of 1895 and spring 1896, and the start of Pringsheim in autumn 1896, give the story of Lummer and Pringsheim in 1899 its beginning.
+3. Paschen and Wien are tied by letters that both report in papers signed May and June 1896.
+4. The visitor tie Planck-Boltzmann: Planck's recollections speak of private correspondence with an irritated tone (arising from the Zermelo exchange), and name the Berlin Academy note of 17 Jun 1897.
+
+## Ledger entries (lives, chapter 33)
+
+### L33-V01
+- claim: Wien was born on 13 January 1864 at Gaffken near Fischhausen.
+- class: date
+- source: W. Wien, Ein Rückblick, in: Aus dem Leben und Wirken eines Physikers (Leipzig 1930); written 1927.
+- type: R
+- quote: "Am 13. Januar 1864 bin ich in Gaffken bei Fischhausen in Ostpreußen geboren."
+- translation: I was born on 13 January 1864 at Gaffken near Fischhausen in East Prussia.
+- edition opened: http://www.zeno.org/Naturwissenschaften/M/Wien,+Wilhelm/Ein+R%C3%BCckblick, SEC (transcription)
+- limits: the Nobel biography says "Fischhausen".
+
+### L33-V02
+- claim: Wien's father sold the estate Drachenstein in spring 1890 after the crop failure of 1889, and Wien entered the Reichsanstalt as Helmholtz's assistant.
+- class: act
+- source: as V01, p. 12.
+- type: R
+- quote: "Als sich nun im Frühjahr 1890 ein Käufer für das Gut einstellte, entschloß sich mein Vater zum Verkauf. Für mich selbst bot sich die Gelegenheit, als Assistent von Helmholtz in der Physikalisch-technischen Reichsanstalt einzutreten."
+- translation: When in spring 1890 a buyer for the estate appeared, my father decided to sell. For me the chance came to enter the Physikalisch-technische Reichsanstalt as Helmholtz's assistant.
+- edition opened: as V01, SEC
+- limits: none.
+
+### L33-V03
+- claim: Helmholtz laid Wien's first publication of the displacement law before the Berlin Academy after some reluctance.
+- class: tie
+- source: as V01, pp. 16-17.
+- type: R
+- quote: "daß die erste Veröffentlichung des Verschiebungsgesetzes von Helmholtz der Berliner Akademie vorgelegt wurde, allerdings nach einigem Widerstreben."
+- translation: that the first publication of the displacement law was laid before the Berlin Academy by Helmholtz, though after some reluctance.
+- edition opened: as V01, SEC
+- limits: Wien's recollection of 1927.
+
+### L33-V04
+- claim: Lummer began the cavity investigations in spring 1896 together with Wien, and Pringsheim took part from autumn 1896.
+- class: tie
+- source: O. Lummer, note to Lummer and Pringsheim, Annalen der Physik und Chemie 63 (1897) 395; first printing.
+- type: D
+- quote: "Diese Untersuchungen waren im Frühjahre 1896 von mir in Gemeinschaft mit Hrn. W. Wien begonnen worden. ... An der Fortführung der Arbeit seit dem Herbst 1896 betheiligte sich Hr. E. Pringsheim."
+- translation: I had begun these investigations in spring 1896 together with Mr W. Wien. ... From autumn 1896 Mr E. Pringsheim took part in continuing the work.
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1897_63, leaf 412, IMG
+- limits: none.
+
+### L33-V05
+- claim: Paschen says in his paper dated Hannover, May 1896, that Wien wrote to him that he had derived the same law earlier.
+- class: tie
+- source: F. Paschen, Annalen der Physik und Chemie 58 (1896) 492; first printing.
+- type: D
+- quote: "Hr. W. Wien, dem ich dies mittheilte, schrieb mir, dass er genau das gleiche Gesetz mit dem Werthe a = 5 aus einigen Annahmen über die Erregung der Schwingungen für den absolut schwarzen Körper schon früher abgeleitet habe, und dass er seine Ableitung nunmehr publiciren wolle."
+- translation: Mr W. Wien, to whom I communicated this, wrote to me that he had already derived exactly the same law with a = 5 earlier, from some assumptions on the excitation of the vibrations for the absolutely black body, and that he now intended to publish his derivation.
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_58_3, leaf 81, IMG
+- limits: the letter itself is not opened.
+
+### L33-V06
+- claim: Wien says in his paper dated Charlottenburg, June 1896, that Paschen had found the formula independently and allowed Wien to report it.
+- class: tie
+- source: W. Wien, Annalen der Physik und Chemie 58 (1896) 669; first printing.
+- type: D
+- quote: "war unabhängig davon von Hrn. Prof. Paschen die Formel ... gefunden, und er hatte die Freundlichkeit, mir davon Nachricht zu geben und die Mittheilung seiner Formel an dieser Stelle zu gestatten."
+- translation: the formula had been found independently by Prof. Paschen, and he was so kind as to inform me of it and to permit the communication of his formula here.
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_58_4, leaf 82, IMG
+- limits: V05 and V06 each put the other side first or independent; no priority is decided here.
+
+### L33-V07
+- claim: Planck recalled that Boltzmann kept an irritated tone towards Planck in publications and in their private correspondence after the Zermelo exchange.
+- class: tie
+- source: M. Planck, Wissenschaftliche Selbstbiographie (written 1945), in: Vorträge Reden Erinnerungen (Springer 2001), p. 63; reprint; in copyright.
+- type: R
+- quote: "sowohl in seinen Publikationen als auch in unserer Privatkorrespondenz einen gereizten Ton gegen mich beibehielt"
+- translation: kept an irritated tone towards me, both in his publications and in our private correspondence.
+- edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, OCR
+- limits: fifty years later; the letters are not opened.
+
+### L33-V08
+- claim: Planck recalled that Boltzmann at once pointed out that Planck's assumption of irreversibility in resonance was wrong.
+- class: judgement in print
+- source: M. Planck, Zur Geschichte der Auffindung des physikalischen Wirkungsquantums, Naturwissenschaften 31 (1943) 153; reprint in Vorträge Reden Erinnerungen, p. 14.
+- type: R
+- quote: "ist aber irrig, worauf L. Boltzmann alsbald ausdrücklich hingewiesen hat"
+- translation: but is mistaken, as L. Boltzmann expressly pointed out at once.
+- edition opened: as V07, OCR
+- limits: the prints of 1897 and 1898 are in REPORT 37.4.
+
+### L33-V09
+- claim: Eilhard Wiedemann drew Boltzmann's attention to Bartoli's memoir of 1876 in 1883.
+- class: tie
+- source: W. Höflechner (ed.), Katalog Ludwig Boltzmann 2006, PDF p. 33.
+- type: H
+- quote: "auf die er allerdings erst im Jahre 1883 von Eilhard Wiedemann aufmerksam gemacht worden ist"
+- translation: to which, however, he was made attentive only in 1883 by Eilhard Wiedemann.
+- edition opened: https://static.uni-graz.at/fileadmin/Wissenschaftsgeschichte/katalog.pdf, REC (PDF text layer)
+- limits: historian's statement; the document behind the year is not named in the passage read. The reference itself is in Boltzmann 1884, Ann. 22, 31, footnote 2 (D).
+
+### L33-V10
+- claim: Planck spoke at the Düsseldorf Naturforscher meeting of 1898 and Boltzmann took part in the discussion.
+- class: tie
+- source: C. Schaefer's recollection quoted by Höflechner, Katalog, PDF pp. 53-54.
+- type: R
+- quote: "Planck hielt damals in der Mathematischen Sektion einen Vortrag"
+- translation: Planck gave a lecture then in the mathematical section.
+- edition opened: as V09, REC
+- limits: the lecture was on Maxwell's theory, not on radiation; 46 years later.
+
+## REPORT 37.2 Kirchhoff, Stefan, Bartoli, Boltzmann (file ch33-laws.md)
+
+STATUS: COMPLETE
+
+# Chapter 33, task laws: Kirchhoff, Stefan, Bartoli, Boltzmann
+
+## 1. Summary for the main agent
+
+**Sequence.** Kirchhoff (Pogg. Ann. 109, pp.275-301, "Heidelberg, im Januar 1860"): the ratio of emissive to absorptive power is one function of wavelength and temperature (pp.276, 291); black body defined (p.277); proof by perfect mirrors, a thin non-absorbing plate and Fourier's theorem (pp.277-291); cavity statement (§16, pp.300-301). A less general proof went to the Berlin Academy on 15 December 1859 (footnote p.298).
+Stefan (Wien. Ber. 79 II, pp.391-428, session 20 March 1879): assumes that the heat radiated is proportional to T^4 (p.392) and tests this on other persons' data (Dulong and Petit, pp.391-407; de la Provostaye and Desains, pp.407-410; Draper and Ericsson, pp.420-425); absolute value pp.411-420; Sun pp.425-428.
+Bartoli (1876, reprinted in Nuovo Cimento 15, 1884, pp.193-202): a mirror cycle carries heat from cold to hot unless moving the mirrors costs work; pressure is the simplest of the hypotheses.
+Boltzmann (Wied. Ann. 22, 1884): first paper (pp.31-39, "Graz, im März 1884") discusses Bartoli and goes from Stefan's law to a pressure; second paper (pp.291-294) goes from Maxwell's pressure, psi/3, and the second law to psi = c t^4.
+
+**Flags.**
+1. Boltzmann p.35 prints pi phi/c for the energy density; the correct value is 4 phi/c (ratio 1.27). The second paper uses 4 phi without saying that it corrects.
+2. Boltzmann pp.293-294 supports the conjecture that each wavelength is a fixed fraction of the total at all temperatures. This is false.
+3. Boltzmann p.35 reports a hole in an isothermal enclosure used as a black body (March 1884), with no results.
+4. Stefan does not restrict the law to black bodies. His first prompt was Wüllner's remark on Tyndall's wire (p.421).
+5. All fourth-power quotients of Stefan pp.407-410 recompute. His Dulong-Petit quotients use a^100 = 2.146 (18 of 19 rows). Print errors: p.416 "0·3416" for 0.3146; p.419 "0·915" against 0·905; Draper list has 12 values for 13 rows.
+6. Bartoli's print reports no detected pressure in Bartoli's own experiments.
+7. Ties: Boltzmann was Stefan's student and then assistant (Boltzmann, p.102 of Populäre Schriften). Boltzmann had one passing contact with Kirchhoff about 17 years before 1887 (same book, pp.51-52). No Bartoli-Boltzmann letter found.
+
+**Corrections to the chapter entry.** Kirchhoff 1860 and Stefan 1879 are now IMG (not "NO"). Date Kirchhoff's law from 15 December 1859, full proof January 1860. Bartoli belongs in the inputs.
+
+## 2 to 5. Heads, symbols, page maps, chains (one block for each paper)
+
+### Paper: Kirchhoff 1860 (question 1)
+
+#### Head
+
+G. Kirchhoff, "IV. Ueber das Verhältniſs zwischen dem Emissionsvermögen und dem Absorptionsvermögen der Körper für Wärme und Licht", Annalen der Physik und Chemie (Poggendorff) 109, pp. 275-301. Signed "Heidelberg, im Januar 1860" (p. 301, IMG). Figures: Taf. III. Scan `https://archive.org/details/sim_annalen-der-physik_1860_109_2`; image index = page - 193 (p. 275 = n82; tested). IMG: pp. 275-277, 280, 281, 283, 291, 292, 296-298, 300, 301; the other pages were read in machine text (OCR). First printing. The year of this issue is 1860; month of issue not found.
+
+#### Symbols
+
+| symbol | meaning in the print | page | modern |
+|---|---|---|---|
+| E d lambda | intensity, between lambda and lambda + d lambda, of the component polarised in plane a, sent through the openings 1 and 2; E = "Emissionsvermögen" | 276-277 | spectral power of one polarisation in a given pencil |
+| A | ratio of absorbed to incident intensity, "Absorptionsvermögen" | 277 | spectral directional absorptivity |
+| e | E of a black body | 277 | |
+| J | function of wavelength and temperature only: e = J w1 w2 / s^2 | 283 | B_lambda(T)/2 (one polarisation) |
+| w1, w2; s | projections of the openings normal to the pencil; their distance | 283 | |
+| r; rho; p | reflectivity factor of a thin plate P, r = rho sin^2(p/lambda) | 280-281 | |
+
+**Which quantity.** J is the intensity of ONE polarised ray per unit projected areas and unit distance squared, per unit wavelength. It is not the cavity energy density and not the emissive power of a surface.
+
+#### Page map and chain
+
+- **p. 275-276.** The one-kind-of-ray form of the law is old; De la Provostaye and Desains confirmed it for dark rays. Claim (p. 276, italic in print): "Das Verhältniſs zwischen dem Emissionsvermögen und dem Absorptionsvermögen ... ist für alle Körper bei derselben Temperatur dasselbe." Excluded: electrified, phosphorescent, fluorescent bodies; all absorbed rays become heat.
+- **p. 277. Black body (definition; first use in this paper), IMG:** "Der Beweis ... beruht auf der Annahme, daſs Körper denkbar sind, welche bei unendlich kleiner Dicke alle Strahlen, die auf sie fallen, vollkommen absorbiren ... Ich will solche Körper vollkommen schwarze, oder kürzer schwarze, nennen." (translation by the agent: "... that bodies are conceivable which, at an infinitely small thickness, absorb all rays that fall on them ... I will call such bodies perfectly black, or more briefly black.") **A1:** existence of such bodies.
+- **§2, pp. 277-279.** Body C in a black enclosure at one temperature, inside a perfectly reflecting shell (**A2: perfect mirrors**). Opening 2 closed by a black surface, then by a concave mirror. Equality of absorbed and emitted heat in both cases (**A3: thermal equilibrium persists; second-law type premise, not named**) gives: total intensity from C through 1 and 2 equals that of a black surface at 2. Diffraction is neglected (footnote p. 278).
+- **§3, pp. 279-282. Each wavelength separately.** A thin plate P that neither emits nor absorbs (**A4**), at the polarising angle, with index infinitely close to 1; r = rho sin^2(p/lambda). Balance gives Int d lambda (e - e') r^2 = 0 (p. 280), then Int d lambda (e - e') rho^2 sin^4(p/lambda) = 0 for every p (p. 281). Kirchhoff writes sin^4 x = (cos 4x - 4 cos 2x + 3)/8, differentiates twice in p, sets alpha = 2/lambda, f(alpha) = (e - e') rho^2, gets Int d alpha f(alpha)(cos 2p alpha - cos p alpha) = 0, then by Fourier's theorem f(alpha/2) = 2 f(alpha); so f vanishes or grows without bound as alpha -> 0 (lambda -> infinity); e, e' stay finite and rho < 1, so e = e'. Agent check: the algebra is correct. **Gaps:** differentiation under the integral, uniqueness of the Fourier transform, boundedness at long wavelengths are assumed, not shown.
+- **§4, pp. 282-283.** e has no linearly polarised part (rotate C about the pencil). The absence of circular polarisation is NOT proved: "Der Beweis dafür soll aber hier nicht geführt werden" (p. 283); the black bodies used are assumed to have this property. **Gap, stated by the author.**
+- **§5, p. 283.** e = J w1 w2 / s^2, "wo J nur eine Function der Wellenlänge und der Temperatur bedeutet." §§6-7: C may be replaced by the surface filling opening 1; e is unchanged if 1 and 2 are exchanged.
+- **§§8-10, pp. 283-290.** Reciprocity for any refracting, reflecting, absorbing bodies between 1 and 2, using the principle of least time and Helmholtz's reciprocity remark (Physiologische Optik, p. 169, quoted p. 286-287; footnote: not valid with magnetic rotation of polarisation or fluorescence). **A5.** [OCR]
+- **§11, pp. 289-292.** Same plate method with an arbitrary body C: Int d lambda (E - A e) A r^2 = 0, hence **E/A = e = J w1 w2 / s^2** (p. 291, IMG). Restriction (no finite part of the pencil thrown back to surface 2) removed by an infinitely small turn of C (p. 291-292).
+  - p. 292 (IMG): "Es ist eine Aufgabe von hoher Wichtigkeit, diese Function zu finden. ... trotzdem scheint die Hoffnung gegründet, sie durch Versuche ermitteln zu können, da sie unzweifelhaft von einfacher Form ist, wie alle Functionen es sind, die nicht von den Eigenschaften einzelner Körper abhängen, und die man bisher kennen gelernt hat." (translation by the agent: "It is a task of great importance to find this function ... the hope seems justified that it can be found by experiments, since it is without doubt of simple form, like all functions known so far that do not depend on the properties of particular bodies.")
+- **§§12-15, pp. 292-300.** All bodies begin to glow red at the same temperature; reversal of the Li and Na lines; sodium in the solar atmosphere; tourmaline emits polarised light (tested by Kirchhoff).
+  - p. 292 (IMG): as temperature rises "bei jeder Temperatur Strahlen von einer entsprechenden Wellenlänge auftreten, während die Intensität der Strahlen gröſserer Wellenlängen wächst."
+- **§16, pp. 300-301 (IMG). The cavity statement:** "Wenn ein Raum von Körpern gleicher Temperatur umschlossen ist, und durch diese Körper keine Strahlen hindurchdringen können, so ist ein jedes Strahlenbündel im Innern des Raumes seiner Qualität und Intensität nach gerade so beschaffen, als ob es von einem vollkommen schwarzen Körper derselben Temperatur herkäme, ist also unabhängig von der Beschaffenheit und Gestalt der Körper und nur durch die Temperatur bedingt." (translation by the agent: "If a space is enclosed by bodies of equal temperature, and no rays can pass through these bodies, then each pencil of rays inside the space is in quality and intensity just as if it came from a perfectly black body of the same temperature; it is thus independent of the nature and shape of the bodies and fixed by the temperature alone.") Reason given: a reversed pencil is absorbed completely in its infinitely many successive reflections. Also holds with fluorescent bodies.
+
+**Chain for "cavity radiation depends on temperature and wavelength only":** A1-A3 -> §2 (total) -> A4 + Fourier (§3, each wavelength, black bodies) -> §4 (polarisation) -> §5 (J) -> §16 (cavity = black pencil), where §16 uses the result E/A = e and the reversed-pencil argument. **Gaps:** the reversed pencil is absorbed completely only if the walls absorb at all at each wavelength (a perfectly mirroring enclosure is excluded silently; the walls let no ray through, but the argument needs absorption); perfect mirrors and a perfectly non-absorbing plate with adjustable thickness; circular polarisation assumed.
+
+**Modern proof, assumptions (agent, not from the source):** (i) a closed system in equilibrium at T; (ii) the second law: no net energy flow between two cavities at equal T joined through a small opening with any lossless filter in frequency, polarisation or direction; (iii) ideal filters exist as a limit; (iv) at least a small absorbing body in the cavity, so that equilibrium is reached; (v) reversibility of ray paths (no magneto-optic media) for the detailed form E/A. Then the spectral intensity per polarisation in the cavity is a universal function of frequency and T, and emissivity = absorptivity follows from detailed balance.
+
+#### Date and priority (IMG, footnote p. 298)
+
+"In zwei Mittheilungen von mir, die der Berl. Acad. d. Wiss. am 27. Oct. und am 15. Dec. 1859 vorgelegt sind, befinden sich noch einige, hier nicht angeführte, Angaben ... In der zweiten dieser Mittheilungen ist auſserdem der Satz, der den Hauptinhalt dieser Abhandlung bildet, auf einem andern Wege, aber in geringerer Allgemeinheit als hier, bewiesen." (translation by the agent: "... In the second of these communications the theorem that is the main content of this paper is also proved, by another route but less generally than here.") So the law was presented to the Berlin Academy on **15 December 1859**; the general proof is dated January 1860. The Monatsberichte pages themselves: see the gaps list. Boltzmann 1884 cites Pogg. Ann. 109, p. 275, 1860 and "Sitzungsber. d. Berl. Acad. 1861".
+
+**Balfour Stewart:** not named in the machine text of the whole issue scan (search "Stewart", "Balfour": no hit). The step 5 "[R] priority dispute with Balfour Stewart" is not tested by this paper.
+
+#### The note of 1859 (found as a reprint; IMG of the reprint)
+
+G. Kirchhoff, "Ueber den Zusammenhang zwischen Emission und Absorption von Licht und Wärme", first printed in the Monatsberichte of the Berlin Academy, December 1859 (pp. 783-787 by the catalogue of the Academy library and histmath-heidelberg.de; REC). **First printing not opened (NO):** the BBAW viewer link gave 404; HathiTrust and BHL refuse scripts. **Opened:** reprint in Ostwald's Klassiker Nr. 100, "Abhandlungen über Emission und Absorption", ed. Max Planck, Leipzig 1898, from the Gesammelte Abhandlungen of 1882; `https://archive.org/details/abhandlungenber00kircgoog`, leaves 16-20 (IMG: n16, n19; OCR: the rest), pp. 6-10. Bracket numbers [566]-[571] in the reprint are pages of the Gesammelte Abhandlungen.
+
+- Assumptions (p. 6, IMG): a body that emits and absorbs only one wavelength is conceivable, and a perfect mirror: "Giebt man dieses zu und betrachtet überdies einen Spiegel, der alle Strahlen vollständig reflectirt, als möglich, so kann man aus den allgemeinen Grundsätzen der mechanischen Wärmetheorie sehr leicht beweisen, dass für Strahlen derselben Wellenlänge bei derselben Temperatur das Verhältniss des Emissionsvermögens zum Absorptionsvermögen bei allen Körpern dasselbe ist." (translation by the agent: "If this is granted, and a mirror that reflects all rays completely is also taken as possible, one can very easily prove from the general principles of the mechanical theory of heat that for rays of the same wavelength at the same temperature the ratio of emissive power to absorptive power is the same for all bodies.") ("einen" is read from the image where the print shows a spot.)
+- Proof (pp. 7-8, OCR): two parallel unlimited plates C (one wavelength Lambda) and c (all wavelengths), outer faces mirrored; k = (1-A)(1-a). Balance of c: e = aE/(1-k) + a(1-A)e/(1-k), hence e/a = E/A. Agent check: e(1-k-a(1-A)) = aE and 1-k-a(1-A) = A, so eA = aE. Correct.
+- p. 9 (IMG): "Das allen Körpern gemeinsame Verhältniss ... e/a ist eine Function der Wellenlänge und der Temperatur."
+- Difference from 1860: 1859 needs a body that absorbs one wavelength only; 1860 replaces it by the thin plate and Fourier's theorem. This is what "geringerer Allgemeinheit" (1860, p. 298) refers to (agent's inference).
+- The reprint gives no date of the session. The footnote of 1860 gives 15 December 1859; histmath-heidelberg.de (Beichel bibliography) gives session 15.12.1859 and signature date 11 December 1859 (SEC).
+
+### Paper: Stefan 1879 (question 2)
+
+### Head
+- Title: "Über die Beziehung zwischen der Wärmestrahlung und der Temperatur." "Von dem w. M. J. Stefan." (p.391)
+- Journal: Sitzungsberichte der mathematisch-naturwissenschaftlichen Classe der k. Akademie der Wissenschaften (Wien), vol. LXXIX, II. Abtheilung (volume line: signature foot of p.409), pp.391-428 as seen. First printing.
+- Date: presented at the session of 20 March 1879 (heading "VIII. SITZUNG VOM 20. MÄRZ 1879", p.387; "Der Secretär Herr Hofrath J. Stefan überreicht eine Abhandlung", p.388; both IMG). Issue date of the Heft: not found.
+- Scan: https://archive.org/details/sitzungsbericht543klasgoog ; image index = page + 19 (tested: p.391 = n410).
+- Images viewed: pp.387, 388, 391, 392, 406-410, 414-416, 419-423, 428. Other pages: OCR only.
+
+### Sections
+I. Dulong and Petit's experiments (pp.391-411). II. Absolute value of radiation (pp.411-420). III. Draper and Ericsson (pp.420-425). IV. Temperature of the Sun (pp.425-428).
+
+### Symbols
+| print | meaning | modern |
+|---|---|---|
+| m a^u | heat radiated per unit time at temperature u (Dulong-Petit), a = 1,0077 | none |
+| A | surface constant in A T^4 | emissivity times sigma |
+| T1, T2 | absolute temperature (273 + t) of thermometer and shell | same |
+| w1, w1' | cooling speed, bare and silvered bulb (deg per unit time) | dT/dt |
+| r1, c, s | bulb radius, specific heat, density | same |
+| H_t | heat emitted by 1 cm2 black surface at t, gram-cal per minute | sigma T^4 |
+The quantity is the emission of a surface. It is not a cavity energy density.
+
+### Inputs from others (none of the radiation data is Stefan's measurement)
+| datum | from | as cited | page |
+|---|---|---|---|
+| law m a^u; cooling speeds of bare and silvered thermometer | Dulong and Petit | Annales VII (1817), pp.225-264, 337-367; J. Ecole polytech. XI, 234-294 (OCR) | 391-407 |
+| cooling of cylinder and sphere thermometers: bare, silvered, gilded, blackened | de la Provostaye and Desains | names; OCR/IMG | 407-410 |
+| cooling of metal spheres | Despretz | name (OCR) | 418-419 |
+| glowing platinum wire, 525 to 1200 deg, intensity 10,4 to 122 | Tyndall, through Wüllner's textbook | names | 421 |
+| platinum wire 1847, table | Draper | Scientific Memoirs p.44 | 421 |
+| glowing iron block | Ericsson | Contributions to the centennial exhibition, p.49 | 422 |
+| solar heat 84888 per cm2 per minute; atmosphere | Pouillet, Violle | names (OCR) | 425-427 |
+| zirconia disc | Soret | name (OCR) | 427 |
+| his own earlier result: conduction of air does not depend on pressure | Stefan | (OCR) | 394-396 |
+
+### Page map and data
+- p.391: "Die in der Zeiteinheit von einem Körper bei der Temperatur u ausgestrahlte Wärmemenge kann durch die Formel ma^u dargestellt werden [...] a die für alle Körper gleiche Zahl 1·0077." Dulong and Petit found it between "0° und 280°".
+- p.392: the claim. "wenn man annimmt, dass die von einem Körper ausgestrahlte Wärmemenge der vierten Potenz seiner absoluten Temperatur proportional ist." (translation by the agent: if one assumes that the heat radiated by a body is proportional to the fourth power of its absolute temperature.)
+  Table, shell at 0 deg. No column head over the first two columns; the text calls them temperature of the thermometer and Dulong-Petit cooling speed.
+
+| t | observed | Berechnet | Differenz |
+|---|---|---|---|
+| 80° | 1·74 | 1·66 | +0·08 |
+| 100 | 2·30 | 2·30 | 0 |
+| 120 | 3·02 | 3·05 | −3 |
+| 140 | 3·88 | 3·92 | −4 |
+| 160 | 4·89 | 4·93 | −4 |
+| 180 | 6·10 | 6·09 | +1 |
+| 200 | 7·40 | 7·42 | −2 |
+| 220 | 8·81 | 8·92 | −11 |
+| 240 | 10·69 | 10·62 | +7 |
+
+  The rule: ((273+t)^4 − 273^4)/6 with the decimal point moved. Recomputed: all 9 values agree. The single constant (divisor 6) is fitted. On this table Dulong-Petit is slightly better: sum of absolute differences 0.33 against 0.40 (computed by the agent from the differences printed on p.392).
+- pp.393-405 (OCR): correction for heat conduction through the residual air (2 mm or 3 mm of mercury) and through the stem. Uncertainty statement p.397: 7 or 9 percent at 80 deg, 5 or 6 percent at 240 deg. Table p.401 recomputed (L column and the factor 25/27).
+- pp.406-407 (IMG), the difference test. "Differenzen der Abkühlungsgeschwindigkeiten [...] mit nackter und mit versilberter Kugel": the subtraction removes stem, conduction and, nearly, convection. 720 mm, shell 20 deg; temperature = excess over shell.
+
+| excess | Glas | Silber | Unterschied |
+|---|---|---|---|
+| 100° | 4·99 | 2·80 | 2·19 |
+| 120 | 6·46 | 3·50 | 2·96 |
+| 140 | 8·05 | 4·32 | 3·73 |
+| 160 | 9·85 | 5·19 | 4·66 |
+| 180 | 11·76 | 6·02 | 5·74 |
+| 200 | 14·04 | 6·93 | 7·11 |
+
+  Quotients by a^δ−1: 1·911, 1·977, 1·950, 1·947, 1·944, 1·972 (mean 1·95). Quotients by T1^4−T2^4: 1329, 1363, 1343, 1341, 1345, 1375 (mean 1350; "135.10^-12"). Stefan: both formulas fit these differences equally well ("Ebenso gut").
+- pp.407-408 (IMG), de la Provostaye and Desains, cylinder, 6 mm, shell 14.7 deg, per second.
+
+| t | Glas | Silber | Differenzen | /ΔT^4 | /(a^δ−1) |
+|---|---|---|---|---|---|
+| 75·1 | 0·05675 | 0·02035 | 0·03640 | 4648 | 6212 |
+| 96·86 | 0·08318 | 0·02876 | 0·05442 | 4588 | 6236 |
+| 108·6 | 0·09966 | 0·03333 | 0·06633 | 4621 | 6327 |
+| 121·884 | 0·11934 | 0·03859 | 0·08075 | 4624 | 6373 |
+| 136·584 | 0·14360 | 0·04479 | 0·09881 | 4641 | 6432 |
+
+- pp.408-409 (IMG), same thermometer blackened and gilded, 24 cm balloon, 88 mm.
+
+| t | Schwarz | Vergoldet | Differenzen | /ΔT^4 | /(a^δ−1) |
+|---|---|---|---|---|---|
+| 63°57 | 0·05057 | 0·01973 | 0·03084 | 5156 | 6818 |
+| 108·58 | 0·11697 | 0·04346 | 0·07351 | 5123 | 7014 |
+| 121·77 | 0·14070 | 0·05078 | 0·08992 | 5157 | 7109 |
+
+  Bare minus gilded at 108·58 and 121·77 (bare 0·10864, 0·12960): 4542, 4521 against 6220, 6231.
+- p.410 (IMG), sphere 3 cm, blackened and silvered, shell 14.7 deg.
+
+| t | pressure | Schwarz | Versilbert | Differenz |
+|---|---|---|---|---|
+| 48°18 | 5 mm | 0·02901 | 0·00852 | 0·02049 |
+| 55°55 | 156 | 0·04725 | 0·02132 | 0·02593 |
+| | 76 | 0·04354 | 0·01749 | 0·02605 |
+| | 5 | 0·03667 | 0·01062 | 0·02605 |
+| 80°98 | 156 | 0·08598 | 0·03778 | 0·04820 |
+| | 76 | 0·07849 | 0·03080 | 0·04769 |
+
+  Quotients by ΔT^4: 5407, 5418, 5417 (mean "5414.10^-15"). By a^δ−1: 7044, 7105, 7277.
+  Conclusion, p.410: "dass den Versuchen von Dulong und Petit, welche sich auf höhere Temperaturen beziehen, beide Formeln gleich gut entsprechen, dass aber den Versuchen von de la Provostaye und Desains [...] die von Dulong und Petit aufgestellte Formel sich weniger gut anschliesst, als die neue Formel der vierten Potenzen." (translation by the agent: both formulas fit Dulong and Petit's higher-temperature experiments equally well; Dulong and Petit's formula fits those of de la Provostaye and Desains less well than the new fourth-power formula.)
+- pp.411-420 (pp.414-416, 419, 420 IMG; rest OCR): absolute value of H100−H0 for a black surface, gram-cal per cm2 per minute. p.414: A is "eine von der Beschaffenheit der Oberfläche des Körpers abhängige Grösse".
+  - p.414, D-P glass thermometer, fourth power: 0·981 (Dulong-Petit treatment 1·010 or 0·981 as printed there). p.419 summary: Dulong-Petit data give "1·002 und 0·981".
+  - p.415, sphere of de la Provostaye and Desains: m−m' = 0·862, 1·012 (Dulong-Petit formula); A−A' = 7313·10^-14, (A−A')T0^4 = 0·4062, with A' = A/40, AT0^4 = 0·4163, H100−H0 = 1·0367 (fourth power). Recomputed: 7309 and 1.0345 (rounding).
+  - p.416, cylinder: 0·7818 (fourth power), 0·7961 (Dulong-Petit); divided by 0·88: 0·888, 0·905. MISPRINTS: p.416 prints AT0^4 = "0·3416"; the chain needs 0·3146 (= 1·03 × 0·3054, and 0.3146 gives 0·7818). p.419 prints "0·888 und 0·915" against 0·905 on p.416.
+  - p.419, Despretz metals: iron 1·112; brass, zinc, tin 1·014, 1·071, 1·015. Stefan: the cylinder is 10 percent lower and no decision is possible; take 1 "als angenähert richtig".
+  - p.420: "Nimmt man H100−H0 = 1, so folgt aus dem Gesetze von Dulong und Petit H0 = 0·87, aus dem Gesetze der vierten Potenzen hingegen H0 = 0·40." These have "nur eine hypothetische Bedeutung" until radiation to a very cold body is measured.
+  - Difference from modern values (modern, not from the source): sigma(373^4−273^4) = 1.12 cal/(cm2 min), so "1" is about 11 percent below; sigma 273^4 = 0.452, so 0.40 is about 11 percent below.
+- p.421 (IMG), how he got the idea: "welche Wüllner in seinem Lehrbuche an die Mittheilung der Tyndall'schen Versuche [...] anknüpft, weil diese Bemerkung mich zuerst veranlasste, die Wärmestrahlung der vierten Potenz der absoluten Temperatur proportional anzunehmen." (translation by the agent: the remark which Wüllner in his textbook attaches to Tyndall's experiments, because this remark first caused me to assume the radiation proportional to the fourth power.) Tyndall: ×11·7; (1473/798)^4 = 11·6 (recomputed 11.73 and 11.61). Stefan calls the older high-temperature data "sehr unsicher" (p.420-421).
+- pp.421-422 (IMG), Draper, columns "Absolute Temp. des Drahtes", "Intensität der Wärmestrahlung I., II., Mittel": 800: 0·75, 1·00, 0·87; 864: 1·00, 1·20, 1·10; 927: 1·40, 1·60, 1·50; 991: 1·60, 2·00, 1·80; 1055: 2·20, 2·20, 2·20; 1119: 2·75, 2·85, 2·80; 1183: 3·65, 3·75, 3·70; 1247: 5·00, 5·00, 5·00; 1311: 6·70, 6·90, 6·80; 1375: 8·60; 1439: 10·00; 1502: 12·50; 1566: 15·50 (I = II = mean for the last four).
+  Printed quotients I/T^4: 21, 20, 20, 19, 18, 19, 21, 23, 24, 23, 25, 25 (12 values for 13 rows). Recomputed: 21, 20, 20, 19, 18, 18, 19, 21, 23, 24, 23, 25, 26. The value of the 1119 row is missing; the last one is 25.8, printed 25. Stefan says they "gehen wohl sehr weit aus einander" but the measurements are not precise.
+- p.422 (IMG): ratios at 800, 1200, 1600: fourth power 1:5:16, Dulong-Petit 1:21·5:462·2 (recomputed, agree).
+- pp.422-425 (pp.422, 423 IMG; 424-425 OCR): Ericsson, iron block and calorimeter; heat in kg-cal per square foot of base per minute against temperature difference (Contributions to the centennial exhibition, p.49).
+
+| Δt | heat | Δt | heat |
+|---|---|---|---|
+| 100° | 3·1 | 900° | 62·3 |
+| 200 | 6·5 | 1000 | 78·7 |
+| 300 | 10·2 | 1100 | 98·2 |
+| 400 | 14·8 | 1200 | 120·5 |
+| 500 | 20·5 | 1300 | 146·0 |
+| 600 | 27·9 | 1400 | 174·8 |
+| 700 | 37·2 | 1500 | 206·9 |
+| 800 | 48·5 | 1600 | 242·9 |
+
+  p.423: measured ratio 1600/100 about 80; Dulong-Petit 177000; fourth power 805, "doch ist diese noch 10mal grösser als die den Daten der Tabelle entsprechende". The assumption that only radiation heats the calorimeter is wrong (conduction); after a conduction correction (pp.424-425, OCR) Stefan obtains agreement with about 805. The agreement depends on this correction.
+- pp.425-428 (OCR; p.428 IMG): Sun. Dulong-Petit 1461 deg (emissivity 1), 1761 (0.1); fourth power 5586 deg and 10147 deg (recomputed); Soret 5307 to 5565 deg. p.428: Rosetti has a different formula; Stefan had not seen the paper.
+
+### Recomputation: code/ch33/step6-checks/laws/stefan.py (PASS)
+- All 19 fourth-power quotients of pp.407-410 agree.
+- All 19 Dulong-Petit quotients of pp.407-410 differ from a = 1,0077; 18 agree with a^100 = 2,146 (a = 1.007666; p.413 prints it; 1·0077^100 = 2.153). Table rounding of the author. The exception is the 48.18 row: 7034, printed 7044. The same value gives 177000 (with 1.0077: about 185000). No conclusion changes.
+- Errors in print: p.416 "0·3416" (digits transposed); p.419 "0·915" (p.416: 0·905).
+- Draper quotients: 12 printed for 13 rows; one of the two equal values 18 (rows 1055 and 1119) is absent; the last is 25.8, printed 25.
+- p.421 mean at 800 is 0.875, printed 0·87.
+- The script takes the Dulong-Petit residuals of p.392 as +2, −3, −3, −1, +2, +7, +6, −8, +1; the sign of the seventh is unclear on the image.
+
+### Inference and limits
+- Stefan's statement is an assumption fitted to other persons' data. He gives no derivation.
+- He does not restrict it to black bodies: A depends on the surface; he applies it to glass, silver, gilding, soot, platinum. The black surface enters only in the absolute value (division by 0.88).
+- Uncertainty: no error bars. He states conduction-correction uncertainty (p.397) and calls the high-temperature data unsure (p.421).
+
+### Step 5 rows
+- Line 2287 (Stefan): confirmed (pp.391-392, 421). The wording "from measurements of others" holds; his own prior work enters only through the air-conduction correction.
+- Case 12: confirmed with two additions. (1) The first prompt was Wüllner's remark on Tyndall's wire (p.421), not Dulong and Petit. (2) The numerically most constant tests are the de la Provostaye-Desains differences (pp.408-410), so "Stefan's best case was Tyndall" is not supported as stated: Tyndall is the first case, one ratio only. Verdict for case 12: corrected.
+
+### Paper: Bartoli (question 3)
+
+#### Sources
+
+- **1876 memoir**, "Sopra i movimenti prodotti dalla luce e dal calore e sopra il radiometro di Crookes", Florence, Le Monnier (56 pages by the HathiTrust record). **Not opened: NO.** The only copy found is at HathiTrust, which refuses scripts (not tried). No archive.org scan.
+- **1884 note (opened, IMG, all 10 pages):** "Il calorico raggiante e il secondo principio di termodinamica; nota di Adolfo Bartoli", Nuovo Cimento, serie 3, vol. 15, pp. 193-202. Scan `https://fisica.unipv.it/percorsi/pdf/bartoli-NC-1884.pdf` (University of Pavia; PDF page i = printed page 192 + i). Pages 193-200 dated "Firenze 1. Maggio 1884" (p. 200). It reprints word for word pp. 22-27 of the 1876 memoir ("senza levarci od aggiungerci sillaba", p. 194), itself part of an 1875 manuscript (p. 193 fn. 1). Thus the 1876 text is a **reprint by the author (1884)** here.
+
+#### What the reprinted 1876 text does (pp. 194-198, IMG; Italian, summary and translation by the agent)
+
+- **Sphere cycle (pp. 194-195).** Two thin concentric mirrors A (radius R_A) and B (R_B > R_A), reflecting on both sides. A black sphere C (radius < R_A; "completamente nero (nel senso dato alla parola dal Kirchhoff, Pogg. Ann. Bd CIX, 1275)", where "1275" is read as 275) at the centre; a black sphere surface b (radius > R_B) outside. (1) destroy B: b fills the space down to A with heat; (2) restore B, remove A; (3) shrink B to radius R_A. Repeated, heat passes from b to C; with C hotter than b: "si verrebbe così a far passare una quantità di calore grande quanto si vuole da un corpo più freddo ad uno più caldo" (p. 195).
+- **Heat gained (p. 195):** Theta = (2K/varpi) Int_s ds Int_varpi t cos(theta) d varpi, with K heat emitted per second per unit area, varpi the unit hemisphere, t the flight time back to C. For C a sphere of radius nu in a mirror sphere of radius R >> nu: **Theta = 2KRs/v**, s = 4 pi nu^2 (as printed; "s = 4 pi v^2" in the image is nu), v the speed of a heat ray. Agent check: correct for the radiation that C itself emits into the sphere.
+- **Cylinder cycle (p. 196):** mirror cylinder F, two black pistons A, B, two movable mirror diaphragms a, b: no destruction of walls, so physically possible; a long cylinder is needed for a measurable amount.
+- **The step to pressure (pp. 196-197).** Shrinking the envelope from R to R' gives C q = (2K/v)(R - R')s. "Le considerazioni precedenti e il secondo principio di termodinamica esigono che in questo caso per deformare l'involucro sia necessario spendere una quantità di lavoro = Eq" (E mechanical equivalent). "in tal caso per ispiegare la spesa di un tal lavoro l'ipotesi più semplice è che ... ciascun elemento di superficie provi una pressione, una repulsione per effetto dei raggi calorifici" (p. 197). With Q the heat reaching 1 m^2 per second: p dR = (2Q/v) E dR, **(1) p = E 2Q/v**.
+- **Number (pp. 197-198):** sunlight on a perfect mirror at normal incidence: Q = 0,293 833 "calorie" (Pouillet), E = 428 kgm (Joule), v = 298 000 000 m: p = 0,84 milligram per m^2 ("0,0084 milligrammi" per dm^2). Agent: 2 x 0.293833 x 428 / 2.98e8 kgf = 8.44e-7 kgf/m^2 = 0.844 mg/m^2. Correct (large calorie; incidence normal; the factor 2 is for reflection).
+
+#### What it gives and what it does not give (pp. 198-202)
+
+- **Gives:** a second-law demand for work when a mirror moves against radiation. "Pressure" is the simplest hypothesis, not a proof. p. 201, hypothesis 2: "basterebbe supporre in tutti questi casi che occorresse un lavoro per muovere una superficie speculare perpendicolarmente alle radiazioni alle quali è esposta, lavoro il cui minimum sarà facile determinare in armonia col secondo principio."
+- **Four hypotheses (pp. 201-202):** (1) pressure on struck surfaces; (2) work to move the mirror, without that; (3) the emissive power of a body depends also on its surroundings (zero inside a perfect mirror), against the mobile equilibrium theory ("ipotesi poco probabile"); (4) the ether as a material medium with a temperature and a kind of friction on radiation.
+- **Does not give:** the law of temperature, the factor for isotropic radiation, a measured pressure. Bartoli's own experiments (Bologna, 1874; 1876 memoir pp. 49-53, quoted p. 199-200) with aluminium vanes in vacuum found no rotation: "Mi sembra quindi vittoriosamente dimostrato che non si può attribuire alla luce ordinaria come alla luce polarizzata nessun sensibile potere impulsivo sopra i corpi su cui cade" (p. 200), with the reservation of p. 54 that a very weak action, too small for his means, is not excluded. 1884 conclusion (p. 200): "anche concesso che le radiazioni producano una pressione sulle superficie, questa essere così piccola e di tal senso da non potere spiegare i fenomeni osservati prima dal Fresnel e poi dal Crookes e da me." A lever-and-mirror test (p. 201) gave logarithmic decrement 0,35 984 (dark) and 0,34 439 (sunlight), which he calls uncertain; further results were put in a sealed packet with "una illustre Accademia" in March 1882.
+- **Purpose of 1884:** "il mio scopo essendo principalmente quello di stabilire la mia priorità (di otto anni) sull'Eddy" (p. 200). H. T. Eddy, "Radiant heat an exception to the second law of termodinamics", Proc. Ohio Mechanics' Inst., July 1882, pp. 105-114 (as cited p. 193).
+- **P.S. (p. 202), after the date:** "Mentre spediva per la stampa questo manoscritto mi è giunto il n.o 5 degli Annalen der Physik del Wiedemann. Quivi a pag. 31 è una memoria del Boltzmann avente per titolo ... che non ho ancora avuto il tempo di esaminare attentamente, ma dove la mia priorità sull'Eddy è indubbiamente riconosciuta." (translation by the agent: "... which I have not yet had time to examine carefully, but where my priority over Eddy is undoubtedly acknowledged.")
+
+#### Flags
+
+1. The usual statement "Bartoli showed that radiation must press" is too strong for the print: he shows that the second law asks for work, names pressure as the simplest of several hypotheses, and reports that his own experiments did not find it. Carazza and Kragh, Annals of Science 46 (1989), abstract (SEC): Bartoli "was himself reluctant to admit the existence of light pressure and soon rejected the hypothesis".
+2. **Boltzmann's objection to Theta = 2KRs/v** (B84a p. 35: it covers only nearly radial rays; chords also exist once the sphere emits or absorbs): the radiation that b puts into the space before B closes is in all directions, and rays that miss C are not counted by 2KRs/v (agent: with u = 4K/v the whole content of the sphere is (16 pi/3) K R^3 / v).
+3. Treccani (M. Gliozzi, Dizionario Biografico degli Italiani 6, 1964; SEC): born Florence 19 March 1851, died Pavia 18 July 1896; pupil of Betti and Felici at Pisa. (For task `lives`.)
+
+### Paper: Boltzmann 1884, two papers (questions 3 (part), 4; row D:Boltzmann:R13)
+
+#### Heads
+
+**B84a.** Ludwig Boltzmann in Graz, "Ueber eine von Hrn. Bartoli entdeckte Beziehung der Wärmestrahlung zum zweiten Hauptsatze", Annalen der Physik und Chemie, N.F. 22 (issue 5), pp. 31-39; dated at end "Graz, im März 1884" (p. 39). Scan `https://archive.org/details/sim_annalen-der-physik_1884_22_5`, image index = page - 1 (p. 31 = n30, tested). IMG: pp. 31, 32, 34, 35, 36, 37, 38, 39. OCR: p. 33. First printing. Date of issue: not found.
+
+**B84b.** Same author, "XV. Ableitung des Stefan'schen Gesetzes, betreffend die Abhängigkeit der Wärmestrahlung von der Temperatur aus der electromagnetischen Lichttheorie", same volume 22 (issue 6), pp. 291-294. Scan `.../sim_annalen-der-physik_1884_22_6`, p. 291 = n146. IMG: all four pages. No signature date on p. 294. First printing.
+
+#### Symbols
+
+| symbol | meaning in the print | first use | modern |
+|---|---|---|---|
+| t | absolute temperature | B84a p.34 | T |
+| f(t) | pressure of radiation on unit area, always normal | a p.34, b p.291 | P |
+| phi(t) | heat emitted in unit time by unit area of a perfectly black surface | a p.35 | sigma T^4 (emissive power), in heat units |
+| c | speed of radiant heat, "für alle Strahlen als gleich vorausgesetzte" (a p.35) | a p.35 | c |
+| c (b p.294) | a constant of the entropy equation, later also the constant in psi = c t^4 (b p.292) | | two other meanings of "c" |
+| J | "das thermische Arbeitsäquivalent" | a p.36 | 1/J = 43000 g-weight cm per cal (a p.38) |
+| psi(t) | energy in unit volume of ether due to heat radiation; (b p.292) "die gesammte lebendige Kraft der Strahlen in der Volumeneinheit" | b p.291 | u(T), all directions, all wavelengths |
+| v, w, dv | volumes; l = natural logarithm | a p.36-37 | |
+
+#### B84a page map (Bartoli's cycle and f in terms of phi)
+
+- **pp. 31-32.** Occasion: Boltzmann's abstract of Eddy (Beibl. 7, p. 251, 1883); E. Wiedemann drew his attention to Bartoli, "Sopra i movimenti prodotti dalla luce e dal calore", Florence, Le Monnier, 1876 (p. 31 fn. 2). He writes (p. 32): "Obwohl meine Ansichten über diesen Gegenstand ... noch nicht zum Abschlusse gelangt sind, so glaube ich doch ... einige darauf bezügliche Ueberlegungen mittheilen zu dürfen, um entweder Hrn. Bartoli selbst oder andere Physiker zur weiteren Discussion dieses Gegenstandes anzuregen." (IMG; translation by the agent: "Although my views on this subject are not yet settled, I believe I may give some considerations here, to move either Mr. Bartoli himself or other physicists to discuss it further.")
+- **pp. 32-33. Bartoli's cycle in Boltzmann's general form.** Four closed surfaces, B inside A, C inside B, D inside C. A and D perfectly black; B and C perfectly reflecting inside and outside and non-conducting; D hotter than A; vacuum between A and D. (1) B has a hole, so A fills the space between B and C. (2) B closes, C gets a hole. (3) B shrinks until the space between B and C is very small: almost all the energy there goes to D. (4) The hole of C closes, that of B opens. (5) B takes its old form. Result (p. 33): heat passes "ohne Compensation von einem kälteren zu einem heisseren Körper". "Hält man daher die Richtigkeit des zweiten Haupsatzes fest, so muss irgend eine der benutzten Vorstellungen einer Correctur bedürfen." [OCR for p. 33; "Haupsatzes" as machine text.] Footnote p. 33: Bartoli gives only two special cases: concentric spheres that vanish and re-form, and a cylinder with two black end faces and two mirror pistons; Bartoli (his p. 25) promises other mechanisms "doch ist mir die betreffende Arbeit nicht bekannt".
+- **pp. 33-34. Objections answered.** No perfect mirror exists: make B and C of three layers; heat stored in walls goes as the area, radiation energy as the volume, so large volumes make the walls negligible; holes can be closed by rock salt; the speed of contraction must not fall below a limit, or conduction through B and C wins. So "Der Widerspruch mit dem zweiten Hauptsatze scheint mir also hierdurch noch nicht aufgehoben zu sein" (p. 34, IMG). "Ein Ausweg scheint mir blos in der Annahme zu liegen, dass die Wärmestrahlung selbst, oder das dieselbe vermittelnde Medium Kräfte auf die Körper ausübt. Bartoli nimmt an, dass die Wärmestrahlen einen Druck auf die Körper ausübten, wie dies ähnlich bei den Schallwellen vielfach beobachtet wurde." (p. 34, IMG.)
+- **p. 34 bottom to p. 35.** Assumptions: (A1) pressure always normal; (A2) in an enclosure of bodies at one temperature the pressure is f(t) only; (A3) by "dem Kirchhoff'schen Satze" the radiant heat there is v times a function of t. Energy density: of phi emitted, "die Wärmemenge phi(t) cos theta d theta" goes between theta and theta + d theta [p35-a]; an element of height eps holds phi cos theta d theta eps / (c cos theta) [p35-b]; integrate 0 to pi/2, times 2, divide by eps: **pi phi(t)/c** [p35-c] (IMG).
+  - **ERROR of the author (not in the usual accounts).** The angular law [p35-a] omits the factor sin theta of the solid angle. For a black (Lambert) surface the share is 2 phi sin theta cos theta d theta, and the result is **4 phi/c**, not pi phi/c (ratio 4/pi = 1.273). Boltzmann's own second paper gives "4 phi(t)/cJ" and cites "p. 35" (b p. 292 fn. 2, IMG, zoomed). No erratum found by a machine-text search for "Berichtig" in the two issue scans (OCR search, not proof of absence).
+- **p. 35, objection to Bartoli (IMG):** "Die Gleichung Bartoli's Θ = 2KRs/v auf p. 24 scheint mir blos diejenigen Wärmestrahlen zu umfassen, welche nahe radial die Kugel durchlaufen; zu diesen kommen aber noch unendlich viele andere in den Richtungen aller möglichen Kugelsehnen hinzu, sobald die Kugel nur das mindeste Emissionsvermögen und Absorptionsvermögen besitzt."
+- **p. 35 (aside).** Boltzmann says he has for some time studied heat rays experimentally, "indem ich die Strahlung eines rings mit gleichtemperirten Wänden umgebenen Raumes aus einem kleinen Loche oder Spalte dieser Wände für die eines schwarzen Körpers substituirte, ein Princip benutzend, welches unlängst Christiansen [Wied. Ann. 21, p. 364, 1884] zur Erklärung der stärkeren Strahlung geritzter Metalle anwandte." (IMG for the start; translation by the agent: "by taking the radiation that leaves a small hole or slit of an enclosure with walls at one temperature in place of that of a black body".) This is a cavity-with-hole black body in print in March 1884. No result of these experiments is given.
+- **p. 36. Reversible form of the cycle.** B grows by v from the volume of C (C open), irradiated inside by D (t2) and outside by A (t1). D gives J v f(t2) + pi v phi(t2)/c; A receives J v f(t1) + pi v phi(t1)/c. C closes; B grows until the space between B and C has temperature t1 (the walls have "eine Spur von Emissionsvermögen" and negligible mass), then by w more; A receives J w f(t1) + pi w phi(t1)/c.
+- **p. 37.** Adiabatic step [p37-a]: (pi/c) d[v phi(t)] = - J f(t) dv; hence [p37-b] phi'(t) dt / (a f(t) + phi(t)) = - dv/v with a = Jc/pi (the print has "af(t) + (t)": **misprint**, phi missing). [p37-c] l(v+w) - lv = Int_{t1}^{t2} phi' dt / (a f + phi). Third step: B gets a hole and shrinks back at one temperature; no work, no heat. Second law [p37-d]: [a f(t1) + phi(t1)](v+w)/t1 = [a f(t2) + phi(t2)] v/t2. Since t1, t2 are free [p37-e]: d[(a f + phi)/t] = phi' dt / t. Checked by the agent: follows.
+- **p. 38.** [p38-a] printed: f(t) = (pi/c)[t Int phi(t) dt / t - phi t] = (pi/c) t Int phi(t) dt / t^2. **Two misprints** in the middle member (phi' needed in the integral; "phi t" must be "phi"), and J is missing (work units). The last member is right in form: f = (pi/(cJ)) t Int phi dt/t^2; with the correct p. 35 factor it is (4/(cJ)) t Int phi dt/t^2.
+  - **For phi = A t^4** ("Für das Stefan'sche Strahlungsgesetz", fn. 1: Stefan, Wien. Ber. 79, p. 423): constant of integration times t "welche aus diesen Betrachtungen nicht bestimmt werden kann und wohl am zweckmässigsten gleich 0 gesetzt wird: f(t) = pi phi(t)/3c, was abgesehen vom numerischen Factor mit dem Resultate Bartoli's übereinstimmt." So in the FIRST paper the direction is: Stefan's law -> pressure.
+  - **Pressure number.** p = [phi(t2) - phi(t1)] pi/3c. With phi(100 C) - phi(0 C) = 0.0167 g cal/(sec cm^2) (fn. 2: Stefan p. 419; Christiansen, Wied. Ann. 19, p. 280, 1883), 1/J = 43000 g-weight cm per g cal, c = 3*10^10 cm/sec: p = 0.00002 mg weight per cm^2. Agent: 2.5*10^-5 mg with the printed factor; **3.2*10^-5 mg with the correct factor 4**. He says the value is 10000 times larger at t2 = 3000 (agent: (3273^4 - 273^4)/(373^4 - 273^4) = 8.3*10^3).
+  - Other escape (p. 38-39): a friction-like resistance of the medium. p. 39: "so schien es mir doch von hohem Interesse zu sein, wenn sich deren Existenz aus dem zweiten Hauptsatze a priori beweisen liesse." (IMG)
+
+#### B84b page map (the derivation of the law)
+
+- **p. 291.** Maxwell's result (fn. 2: Treatise, "vol. II Artikel 792. p. 391. 1873"; the machine text and image read "Artikel 792", printed page 391): a ray at normal incidence presses on unit area with a force equal to the energy in unit volume. **A1.** Walls opaque to heat radiation at absolute temperature t round an "absolut leerer Raum"; psi(t) energy per unit volume. Method after Krönig (Pogg. Ann. 99, p. 315, 1856): cube, one third of the radiation along each axis. **[b291] f(t) = psi(t)/3.**
+- **p. 292. Angular check [b292-a].** Oblique ray, reflected: only the normal part counts, factor cos^2 theta. Energy of rays between theta and theta + d theta moving to the wall = (1/2) psi sin theta d theta, the same moving away; together psi sin theta d theta; pressure psi cos^2 theta sin theta d theta; integral 0 to pi/2 = psi/3. Verified (agent). Here sin theta is present. The force law for oblique incidence is argued by analogy with a gas molecule, not derived from Maxwell's equations.
+  - **[b292-b]** From B84a (p. 38) "die Beziehung f = t Int psi dt/t^2, deren Differential lautet: t df - f dt = psi dt" (psi = "4 phi(t)/cJ", fn. 2). The image shows the fraction with an unclear exponent; the differential fixes it as t^2.
+  - **[b292-c]** f = psi/3 gives t d psi/3 = 4 psi dt/3, so **psi = c t^4**, "ein Gesetz, welches bekanntlich schon vor längerer Zeit von Stefan empirisch aufgestellt und in guter Uebereinstimmung mit den Beobachtungen gefunden wurde." (pp. 292-293, IMG.)
+- **p. 293. The provisional character (quote, IMG):** "Es folgt also aus der electromagnetischen Lichttheorie und dem zweiten Hauptsatze unmittelbar das Stefan'sche Gesetz der Abhängigkeit der Wärmestrahlung von der Temperatur, ein gewiss bemerkenswerthes Resultat, wenn auch sicher niemand den vielfach provisorischen Charakter der hier durchgeführten Rechnungen verkennen wird." (translation by the agent: "... a surely remarkable result, although no one will fail to see the in many ways provisional character of the calculations carried out here.")
+  - **Converse:** second law + Stefan's law give pressure psi/3, hence psi for one ray at normal incidence on an absorber, 2 psi (incident plus reflected) on a mirror. Under the emission theory the pressure would be twice as large, against the view of Hirn that Bartoli cites.
+- **pp. 293-294. A conjecture that is FALSE (flag):** with hypotheses like Kirchhoff's one "könnte" also prove that the law holds "nicht blos für die gesammte ausgestrahlte Wärmemenge, sondern auch für jede einzelne Strahlengattung für sich ..., sodass bei allen Temperaturen die von einem schwarzen Körper ausgesandte Wärme einer gewissen Strahlengattung der gleiche Bruchtheil der gesammten ausgesandten Wärme sein müsste, wie unter anderen Lecher [Wien. Ber. 85, p. 441; Wied. Ann. 17, p. 477, 1882] vermuthete." (IMG.) That is: each wavelength would be a fixed fraction at all temperatures. Wien's displacement law (1893) excludes this: the spectrum shifts with temperature. The step 5 words "no spectrum" are right for the proof, but the paper does make this wrong remark on the spectrum.
+- **p. 294. Second route [b294], Bartoli process in a cylinder** (IMG; wording "Sei in einem Hohlcylinder von absolut schwarzer, Wärme undurchlässiger Umhüllung ein eben solcher Stempel S verschiebbar"). Base B of area one at t0; piston S moves from B to distance a: B gives a psi(t0) + a f(t0) (heat measured in work units). A second piston T shuts off B; S moves by x, adiabatic: **d[(a+x) psi(t)] = - f(t) dx**. The face G on the right of S always has the final temperature t and takes up (a+x)[psi(t) + f(t)]. Reversible: **(a+x)[psi(t)+f(t)]/t = a[psi(t0)+f(t0)]/t0 = c**. Adding d[(a+x) f(t)] to both sides of the adiabatic equation and using the differential of the last equation gives **psi(t) dt + f(t) dt = t df(t)**, "was mit der obigen Gleichung übereinstimmt."
+  - Agent check: d[(a+x)(psi+f)] = (a+x) df; left side is c dt = (a+x)(psi+f) dt/t; so t df = (psi+f) dt. Correct.
+
+#### Chain to psi = c t^4 and its gaps
+
+1. Radiation in the enclosure is isotropic, unpolarised, and psi depends on t only, not on the walls or the shape. **Gap:** taken over from Kirchhoff (a p. 34-35 names "Kirchhoff'sche Satz"; b p. 291 assumes it silently).
+2. f = psi/3, from Maxwell's normal-incidence pressure (Art. 792) and an averaging over directions. **Gap:** the oblique-incidence law by gas analogy; Maxwell's pressure had no measurement cited.
+3. Reversible cycle with movable black pistons; the radiation in an adiabatic space stays at a temperature (stays of the equilibrium kind). **Gap, not stated:** that radiation compressed by a mirror or black piston keeps the spectrum of a temperature. A black wall of negligible heat capacity ("Spur von Emissionsvermögen", a p. 36) is what allows it.
+4. Second law in the Clausius form for heat taken from and given to bodies at t.
+5. t df = (psi + f) dt, then psi = c t^4.
+
+A reader with PhD mathematics can check each step. **Modern proof (agent, not from the source):** assume (i) equilibrium radiation in an enclosure, energy U = u(T) V, with u independent of V and wall material (Kirchhoff); (ii) isotropy and electromagnetic stress give p = u/3; (iii) reversible changes, dS = (dU + p dV)/T exact. Then dS = (V u'/T) dT + (4u/(3T)) dV; equal mixed derivatives give T u' = 4u, so u = a T^4, S = (4/3) a T^3 V; the emissive power is c u/4 = sigma T^4 by Lambert's law. Integration needs a small black body present for equilibrium to be reached. The constant a is not fixed by these assumptions.
+
+#### Step 5 row D:Boltzmann:R13: **corrected** (result confirmed; apparatus and remarks corrected)
+
+- f = psi/3: confirmed, p. 291. Maxwell Art. 792: confirmed as Boltzmann's citation (the Treatise itself not opened by this agent). Equation on p. 294 "psi(t) dt + f(t) dt = t df(t)": confirmed (IMG). psi = c t^4: p. 292. "vielfach provisorischen Charakter": p. 293 (IMG).
+- "Radiation in a cylinder with a piston": two pistons S and T; the walls are absolutely black, not mirrors (p. 294).
+- "It gives no value of c": confirmed. "no spectrum": the proof gives none; pp. 293-294 carry the false conjecture above.
+- "Maxwell's radiation pressure (not measured before 1900 [R])": **not testable** here (no measurement paper is in this task); record as recollection only.
+- Step 5 P8 "pp. 291-294, vol. 22, 1884": confirmed.
+
+### Ties (question 5)
+
+Source for both quotes: Ludwig Boltzmann, Populäre Schriften (Leipzig: Barth, 1905), reprint of speeches; scan https://archive.org/details/populreschrifte00boltgoog (NOT_IN_COPYRIGHT); image index = page + 9 (tested: p.51 = n60, p.102 = n111).
+
+### Stefan and Boltzmann: teacher and assistant (tie)
+- Speech at the unveiling of the Stefan monument, 8 December 1895, p.102 (IMG): "Obwohl zuerst Student und dann jahrelang Assistent, hörte ich von ihnen nie ein anderes Wort, als es der Freund zum Freunde spricht". ("ihnen" = Stefan and Loschmidt.) Translation by the agent: although first a student and then for years an assistant, I never heard from them any word other than a friend speaks to a friend.
+- Post: "Von Dr. Ludwig Boltzmann, Assistenten am k. k. physikalischen Institute." (Wien. Ber. 58 II, 1868; held in chapter 24, ch24-early.md, IMG there; not re-opened by me).
+- Cited in 1884: Boltzmann cites Stefan, Wien. Ber. 79 p.391 (p.291). A citation; it does not show a tie. No act of Stefan on the 1884 derivation was found. Neither 1884 paper thanks him.
+- A search of the OCR of the 1905 volume for "vierten Potenz", "Strahlungsgesetz", "Bartoli" gave no hit (OCR, not a proof of absence).
+
+### Kirchhoff and Boltzmann: brief personal contact (tie)
+- Speech "Gustav Robert Kirchhoff", Graz, 15 November 1887, pp.51-52 (IMG): "ich wäre sonst, da ich nur einmal vor etwa 17 Jahren ganz flüchtig und vorübergehend mit Kirchhoff verkehrte, in der mißlichen Lage eines Malers, der ein Porträt ganz aus dem Gedächtnisse entwerfen soll". Translation by the agent: since I had dealings with Kirchhoff only once, about 17 years ago, quite fleetingly and in passing, I would otherwise be in the awkward position of a painter who must draw a portrait entirely from memory.
+- About 17 years before 1887 is about 1870. The quote names no place. LIVES.md V24-B8 (web lead, not opened) puts Boltzmann in Heidelberg in June 1870.
+- Do not describe Boltzmann as Kirchhoff's pupil.
+
+### Bartoli and Boltzmann
+- No letter found. Exchange in print with names: Boltzmann 1884 (Wied. Ann. 22, pp.31-39) invites "Hrn. Bartoli selbst oder andere Physiker" (p.32); Bartoli adds a P.S. on Boltzmann (Nuovo Cimento, p.202), which says the author had not yet had time to examine the paper with attention (section "Paper: Bartoli"). Not a quarrel.
+
+## 6. Inputs from other persons
+
+- Boltzmann 1884: Bartoli (cycle); Eddy (occasion, through Boltzmann's abstract); E. Wiedemann (reference to Bartoli); Kirchhoff (function of t only); Maxwell, Treatise II Art. 792 (pressure); Krönig, Pogg. Ann. 99 p.315 (one third); Stefan, Wien. Ber. 79 pp.391, 419, 423 (law and data); Christiansen (value 0.0167 and hole principle).
+- Stefan 1879: see the table "Inputs from others" above.
+- Kirchhoff 1860: De la Provostaye and Desains (earlier one-kind-of-ray form); Helmholtz (reciprocity).
+- Bartoli 1884: Pouillet (solar heat 0,293 833), Joule (E = 428), Kirchhoff (black body).
+
+## 7. Step 5 rows
+
+| row | verdict | pages and note |
+|---|---|---|
+| D:Boltzmann:R13 | corrected | f = psi/3 (p.291), psi = c t^4 (p.292), equation and "provisorischen Charakter" (pp.293-294) confirmed. Two black pistons and black walls, not one piston. The paper makes a false remark on the spectrum. |
+| D:Boltzmann:R13, "pressure not measured before 1900 [R]" | not testable | no measurement paper in this task |
+| P8 (Wied. Ann. 22, 291-294, 1884) | confirmed | |
+| Kirchhoff, publication and result rows (EVIDENCE line 2284) | confirmed | pp.276, 277, 300-301 |
+| Kirchhoff, first note Monatsberichte Dec 1859 | confirmed | 1860 footnote p.298 and 1898 reprint; page numbers 783-787 REC only |
+| Kirchhoff, proof criticised later; dispute with Balfour Stewart | not testable | Stewart not named in the 1860 issue (OCR) |
+| Stefan rows (line 2287) | confirmed | pp.391-392; his text starts at image n410, not n409 |
+| Stefan, "first exact radiation law"; constant used by Planck through Kurlbaum | not testable | other task |
+| Case 12 (line 2268) | corrected | analysis of others' data: confirmed; first prompt is Tyndall through Wüllner (p.421); "best case Tyndall" not supported |
+| Item 10 (line 4233) | confirmed | p.291 cites p.391; Bartoli named in the title; the year 1876 is in footnote p.31, not in the title |
+
+## 8. Ledger entries
+
+### L33-K01
+- claim: Kirchhoff states that the ratio of emissive to absorptive power is the same for all bodies at the same temperature, for rays of one kind.
+- class: content of a paper
+- source: Kirchhoff, Ueber das Verhältniss zwischen dem Emissionsvermögen und dem Absorptionsvermögen, Annalen der Physik und Chemie 109, 1860, first printing, p.276
+- type: D
+- quote: "Das Verhältniſs zwischen dem Emissionsvermögen und dem Absorptionsvermögen [...] ist für alle Körper bei derselben Temperatur dasselbe."
+- translation: "The ratio of emissive power to absorptive power is the same for all bodies at the same temperature." (by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1860_109_2, n83, IMG
+- limits: excluded bodies: electrified, phosphorescent, fluorescent
+
+### L33-K02
+- claim: Kirchhoff submitted the theorem, proved less generally, to the Berlin Academy on 15 December 1859.
+- class: date
+- source: Kirchhoff, Ueber das Verhältniss zwischen dem Emissionsvermögen und dem Absorptionsvermögen, Annalen der Physik und Chemie 109, 1860, first printing, p.298 footnote
+- type: D
+- quote: "In der zweiten dieser Mittheilungen ist auſserdem der Satz, der den Hauptinhalt dieser Abhandlung bildet, auf einem andern Wege, aber in geringerer Allgemeinheit als hier, bewiesen."
+- translation: "In the second of these communications the theorem that is the main content of this paper is also proved, by another route but less generally than here." (by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1860_109_2, n105, IMG
+- limits: the two dates, 27 Oct and 15 Dec 1859, are in the sentence before; the Monatsberichte were not opened
+
+### L33-K03
+- claim: Kirchhoff states that radiation in an enclosure at one temperature is that of a black body at that temperature.
+- class: content of a paper
+- source: Kirchhoff, Ueber das Verhältniss zwischen dem Emissionsvermögen und dem Absorptionsvermögen, Annalen der Physik und Chemie 109, 1860, first printing, pp.300-301
+- type: D
+- quote: "so ist ein jedes Strahlenbündel im Innern des Raumes seiner Qualität und Intensität nach gerade so beschaffen, als ob es von einem vollkommen schwarzen Körper derselben Temperatur herkäme"
+- translation: "each pencil of rays inside the space is in quality and intensity just as if it came from a perfectly black body of the same temperature." (by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1860_109_2, n107-n108, IMG
+- limits: the walls must let no ray through; absorption at each wavelength is used silently
+
+### L33-K04
+- claim: Stefan presented the paper to the Vienna Academy at the session of 20 March 1879.
+- class: date
+- source: Stefan, Über die Beziehung zwischen der Wärmestrahlung und der Temperatur, Sitzungsber. Akad. Wien, math.-naturw. Cl. 79 (II), 1879, first printing, p.388
+- type: D
+- quote: "Der Secretär Herr Hofrath J. Stefan überreicht eine Abhandlung"
+- translation: "The secretary, Hofrath J. Stefan, submits a paper." (by the agent)
+- edition opened: https://archive.org/details/sitzungsbericht543klasgoog, n407, IMG
+- limits: session date from the heading on p.387; issue date not found
+
+### L33-K05
+- claim: Stefan puts the fourth-power law forward as an assumption that reproduces Dulong and Petit's cooling speeds.
+- class: content of a paper
+- source: Stefan, Über die Beziehung zwischen der Wärmestrahlung und der Temperatur, Sitzungsber. Akad. Wien, math.-naturw. Cl. 79 (II), 1879, first printing, p.392
+- type: D
+- quote: "wenn man annimmt, dass die von einem Körper ausgestrahlte Wärmemenge der vierten Potenz seiner absoluten Temperatur proportional ist"
+- translation: "if one assumes that the heat radiated by a body is proportional to the fourth power of its absolute temperature." (by the agent)
+- edition opened: https://archive.org/details/sitzungsbericht543klasgoog, n411, IMG
+- limits: Dulong-Petit's own formula fits that table slightly better
+
+### L33-K06
+- claim: Stefan says that Wüllner's remark on Tyndall's experiments first led Stefan to the assumption.
+- class: act
+- source: Stefan, Über die Beziehung zwischen der Wärmestrahlung und der Temperatur, Sitzungsber. Akad. Wien, math.-naturw. Cl. 79 (II), 1879, first printing, p.421
+- type: R
+- quote: "weil diese Bemerkung mich zuerst veranlasste, die Wärmestrahlung der vierten Potenz der absoluten Temperatur proportional anzunehmen"
+- translation: "because this remark first caused me to assume the radiation proportional to the fourth power of the absolute temperature." (by the agent)
+- edition opened: https://archive.org/details/sitzungsbericht543klasgoog, n440, IMG
+- limits: Wüllner's textbook not opened
+
+### L33-K07
+- claim: Boltzmann derives Stefan's law from the electromagnetic theory of light and the second law and calls the calculations provisional.
+- class: content of a paper
+- source: Boltzmann, Ableitung des Stefan'schen Gesetzes, Annalen 22, 1884, first printing, p.293
+- type: D
+- quote: "ein gewiss bemerkenswerthes Resultat, wenn auch sicher niemand den vielfach provisorischen Charakter der hier durchgeführten Rechnungen verkennen wird"
+- translation: "a surely remarkable result, although no one will fail to see the in many ways provisional character of the calculations carried out here." (by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1884_22_6, n148, IMG
+- limits: uses Kirchhoff (function of t only) without proof
+
+### L33-K08
+- claim: By March 1884 Boltzmann had used radiation from a small hole of an isothermal enclosure in place of black-body radiation.
+- class: act
+- source: Boltzmann, Ueber eine von Hrn. Bartoli entdeckte Beziehung, Annalen 22, 1884, first printing, p.35
+- type: R
+- quote: "indem ich die Strahlung eines rings mit gleichtemperirten Wänden umgebenen Raumes aus einem kleinen Loche oder Spalte dieser Wände für die eines schwarzen Körpers substituirte"
+- translation: "by taking the radiation that leaves a small hole or slit of an enclosure with walls at one temperature in place of that of a black body." (by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1884_22_5, n34, IMG
+- limits: no result given; he says the investigation was begun; not a claim of first use
+
+### L33-K09
+- claim: Boltzmann's first paper prints pi phi(t)/c for the radiant heat in unit volume; the correct value is 4 phi/c.
+- class: content of a paper
+- source: Boltzmann, Ueber eine von Hrn. Bartoli entdeckte Beziehung, Annalen 22, 1884, first printing, p.35
+- type: D
+- quote: "liefert für die in der Volumeneinheit in Form von Strahlung vorhandenen Wärme den Werth πφ(t)/c"
+- translation: "gives for the heat present as radiation in unit volume the value pi phi(t)/c." (by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1884_22_5, n34, IMG
+- limits: the correction is the agent's calculation; the second paper (p.292 fn.) uses 4 phi(t)/cJ
+
+### L33-K10
+- claim: Boltzmann reports Bartoli's formula as covering only nearly radial rays.
+- class: judgement in print
+- source: Boltzmann, Ueber eine von Hrn. Bartoli entdeckte Beziehung, Annalen 22, 1884, first printing, p.35
+- type: D
+- quote: "Die Gleichung Bartoli's Θ = 2KRs/v auf p. 24 scheint mir blos diejenigen Wärmestrahlen zu umfassen, welche nahe radial die Kugel durchlaufen"
+- translation: "Bartoli's equation on p. 24 seems to me to cover only those heat rays that cross the sphere nearly radially." (by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1884_22_5, n34, IMG
+- limits: 'p. 24' is the 1876 memoir
+
+### L33-K11
+- claim: Bartoli reports experiments that showed no sensible pushing action of light.
+- class: content of a paper
+- source: Bartoli, Il calorico raggiante e il secondo principio di termodinamica, Nuovo Cimento (3) 15, 1884, p.200, reprint and continuation of 1876
+- type: D
+- quote: "Mi sembra quindi vittoriosamente dimostrato che non si può attribuire alla luce ordinaria come alla luce polarizzata nessun sensibile potere impulsivo sopra i corpi su cui cade"
+- translation: "It seems to me victoriously shown that no sensible impulsive power on the bodies it falls on can be attributed to ordinary or polarised light." (by the agent)
+- edition opened: https://fisica.unipv.it/percorsi/pdf/bartoli-NC-1884.pdf, PDF page 8, IMG
+- limits: he does not exclude a very weak action
+
+### L33-K12
+- claim: Boltzmann was first Stefan's student and then for years Stefan's assistant.
+- class: tie
+- source: Boltzmann, Populäre Schriften, Leipzig: Barth, 1905, reprint of speeches, speech of 8 Dec 1895, p.102
+- type: R
+- quote: "Obwohl zuerst Student und dann jahrelang Assistent, hörte ich von ihnen nie ein anderes Wort, als es der Freund zum Freunde spricht"
+- translation: "Although first a student and then for years an assistant, I never heard from them any word other than a friend speaks to a friend." (by the agent)
+- edition opened: https://archive.org/details/populreschrifte00boltgoog, n111, IMG
+- limits: 'ihnen' is Stefan and Loschmidt; spoken after Stefan's death
+
+### L33-K13
+- claim: Boltzmann had one passing contact with Kirchhoff about 17 years before November 1887.
+- class: tie
+- source: Boltzmann, Populäre Schriften, Leipzig: Barth, 1905, reprint of speeches, speech of 15 Nov 1887, pp.51-52
+- type: R
+- quote: "da ich nur einmal vor etwa 17 Jahren ganz flüchtig und vorübergehend mit Kirchhoff verkehrte"
+- translation: "since I had dealings with Kirchhoff only once, about 17 years ago, quite fleetingly and in passing." (by the agent)
+- edition opened: https://archive.org/details/populreschrifte00boltgoog, n60-n61, IMG
+- limits: the year about 1870 is an inference; no place named
+
+## 9. Episode proposals
+
+1. **The clerk of the Academy hands in a paper (20 March 1879).** Situation: Stefan, secretary of the class, submits the Stefan paper (p.388). Work: the fourth power tested on cooling data from 1817 onward and on the data of others. Consequence: a rule with no derivation that Boltzmann cites in 1884.
+2. **Boltzmann corrects and derives (March 1884 and after).** Situation: first paper dated "Graz, im März 1884" (p.39), occasioned by Bartoli and Eddy. Work: second paper, pp.291-294. Consequence: psi = c t^4, with Boltzmann's own words on its provisional character (p.293).
+3. **Bartoli claims priority (Florence, 1 May 1884).** Situation: Bartoli reprints 1876 pages to establish priority over Eddy (p.200) and adds a postscript when Annalen no.5 arrives (p.202). Consequence: an exchange in print; no reply of substance found.
+
+## 10. Not found, not legible, not checked
+
+- Bartoli, 1876 memoir: not opened (only copy found is at HathiTrust, which refuses scripts).
+- Kirchhoff 1859 note, first printing in the Monatsberichte: not opened (BBAW link 404; other sites refuse scripts). Read in the 1898 reprint.
+- Issue dates of the Annalen parts and of the Stefan Heft.
+- Maxwell, Treatise Art. 792: not opened; cited as Boltzmann cites it.
+- Any measurement of radiation pressure; the Balfour Stewart dispute.
+- A letter between Bartoli and Boltzmann; an act of Stefan on the 1884 derivation; place of the Kirchhoff contact.
+- Stefan pp.393-405, 411-413, 417-418 and 424-427: machine text only (tables and the Sun numbers recomputed where stated).
+- Stefan p.392: the sign of the seventh Dulong-Petit residual is unclear.
+
+## 11. Sites and tools
+
+archive.org (page images, machine text); fisica.unipv.it (Bartoli PDF, rendered with PyMuPDF); web search (SEC only: Carazza and Kragh 1989 abstract; Treccani, Bartoli); histmath-heidelberg.de (SEC); bibliothek.bbaw.de (404). Client name research-script/1.0. Refusals were not bypassed. Scripts, all PASS: code/ch33/step6-checks/laws/boltzmann.py, stefan.py, bartoli.py, kirchhoff.py.
+
+## REPORT 37.3 Wien, Paschen, Lummer and Pringsheim (file ch33-wien.md)
+
+STATUS: COMPLETE
+
+# Chapter 33, task wien (Wien, Paschen, Lummer, Pringsheim)
+
+Every task item has an answer or a gap in section 10. Access marks: IMG page image read; OCR machine text; REC record; NO not opened.
+
+## 1. Summary for the main agent
+
+**Sequence.**
+- Wien 1893 (Sitzungsber. pp. 55-62, session 9 Feb, issued 16 Feb): cavity radiation compressed by a moving mirror; second law plus Doppler shift plus Stefan-Boltzmann. Result in words: λT constant for each wavelength of a black body; ordinates scale as ϑ^5. No λ^-5 φ(λT) symbol.
+- Wien 1894 (Wied. Ann. 52, 132-165): temperature and entropy of radiation; defines black radiation as heat equilibrium; repeats the displacement result by a mirror-hemisphere proof without averaging.
+- Wien and Lummer 1895 (Ann. 56, 451-456): proposes the cavity with a small opening; no measurement.
+- Wien 1896 (Ann. 58, 662-669, June): gas-molecule hypothesis gives φ = C λ^-5 e^{-c/(λϑ)}. No range of validity stated.
+- Paschen 1896 (Ann. 58, 455-492, May) and 1897 (60, 662-723, January): solid bodies, no cavity; finds the same form with α = 5.1-6.4.
+- Lummer and Pringsheim 1897 (Ann. 63, 395-410): cavity, total radiation only.
+- Lummer and Pringsheim, 3 Feb 1899 (Verh. 1, 23-41): cavity spectra; λm T and Em T^-5 constant; c drifts with λ.
+- Paschen, 27 Apr 1899 (Sitzungsber. 405-420): cavities, Wien's law holds; c2 = 14455.
+- L&P, 3 Nov 1899 (Verh. 1, 215-): drift systematic; session 2 Feb 1900, printed after 18 Sep 1900 (Verh. 2, 163-180): complete failure at long waves and high temperature.
+- Thiesen, session 2 Feb 1900 (Verh. 2, 66): prints E = T^5 ψ(λT).
+
+**Flags (print differs from the usual statement, the step 5 row or the chapter entry).**
+1. 1893 prints the displacement law in words and as ϑ^5 scaling, not as "T^5 ψ(λT)". The first print of that form found is Thiesen 1900, p. 66, who writes that it is absent in Wien. So λ^-5 φ(λT) is not found; T^5 ψ(λT) is.
+2. The name "Verschiebungsgesetz" is not in Wien 1893, 1894, 1896; first found in the prints opened: L&P, 3 Feb 1899. Those authors call it "Wien's laws" for both λm T and Em T^-5.
+3. 1896 is not only "a model that fails": its complete long-wave failure is printed in a text written after 18 Sep 1900 (session 2 Feb 1900). Safe statement before chapter 34: drift (Feb 1899), called systematic (Nov 1899).
+4. Paschen 1896-97 did not measure a black body and did not confirm α = 5.
+5. 14455 is not in Paschen 1896 or 1897. It is in Paschen, Sitzungsber. 1899, p. 419 (cavity, 100-450 °C).
+6. 2940 is L&P Nov 1899, series IV, p. 218. The "18 μ" deviations are in the Verh. 2 paper (12.3-17.9 μ), printed after 18 Sep 1900.
+7. Priority: Paschen wrote that Wien told them of having derived the law "schon früher" (p. 492); Wien wrote that Paschen found it "unabhängig davon" (p. 669).
+8. The 1893 footnote cites Boltzmann as Wied. Ann. 32; the volume is 22.
+
+## 2. Heads and 3. symbol tables
+
+Heads are at the start of each paper section (A-K) below; symbol tables of the Wien papers are in A, B, D. WARNING: Wien 1894 φ and ψ are energy densities; Wien 1896 φ_λ and the experimental J, E are emission per wavelength. Combined symbol table for the experimental papers:
+
+| Symbol | Meaning in the prints | Unit | First seen | Modern |
+|---|---|---|---|---|
+| λ | wavelength | μ | Paschen 1896 p. 457 | λ (μm) |
+| T (Wien 1893-96: ϑ) | absolute temperature, °C + 273 | degree C | Wien 1893 p. 58 | T (K) |
+| J, E, φ_λ | emission per unit wavelength interval | relative (galvanometer) | Paschen 1896 p. 457 | B_λ, relative |
+| λm | wavelength of the energy maximum | μ | Paschen 1896 p. 457 | λ_max |
+| Jm, Em | energy at λm | relative | Paschen 1896 p. 457 | B_λ(λ_max) |
+| c2, c | constant in the exponent | μ × degree | Paschen 1896 p. 489; L&P 1899 p. 29 | hc/k (14388 μm K) |
+| c1, C | front factor | depends on apparatus | same | 2hc^2 times an apparatus factor |
+| α | exponent of λ (body dependent) | none | Paschen 1896 p. 487 | 5 for a black body |
+| A | λm T | μ × degree | L&P Feb 1899 p. 33 | 2898 μm K |
+| B | Em T^-5 | relative | L&P Feb 1899 p. 33 | apparatus dependent |
+
+Modern values are the agent's addition, not from the sources. A against 2898: Paschen 1899 2891 (-0.2 %); L&P Feb 1899 2879 (-0.7 %); Nov 1899 2940 (+1.4 %). c2 against 14388: 14455 (+0.5 %).
+
+## 4. Page maps (and paper sections)
+
+Follow in the parts below, A to K. Section 5 (chains and gaps) is inside each section.
+
+## A. Wien 1893
+
+### Head
+- Title: "Eine neue Beziehung der Strahlung schwarzer Körper zum zweiten Hauptsatz der Wärmetheorie." "Von Dr. Willy Wien in Charlottenburg." "(Vorgelegt von Hrn. von Helmholtz.)" p. 55.
+- Sitzungsberichte of the Berlin Academy 1893, pp. 55-62. Session of the physical-mathematical class of 9 February 1893 (running head); "Ausgegeben am 16. Februar." (foot of p. 62). No signature date or receipt date printed.
+- Scan: https://archive.org/details/sitzungsberichte1893deut ; printed p = image n(p+19); tested on pp. 55-62. All 8 pages read: IMG.
+- The print says "schwarzer Körper". It does not say "Hohlraum" or "Verschiebungsgesetz".
+
+### Symbols (words of the paper)
+| print | meaning | first p. | modern |
+|---|---|---|---|
+| A, D | "schwarze Körper von verschiedener absoluter Temperatur" ϑ1 (A), ϑ2 > ϑ1 (D) | 56 | reservoirs |
+| B, C | pistons with flaps in a cylinder of unit cross-section; spaces 1, 2, 3 | 56 | |
+| v, c | piston speed, speed of light | 57 | |
+| T, T' | "Schwingungsdauer" before and after one reflection (NOT temperature) | 58 | period |
+| λ, λ' | wavelengths | 58 | |
+| φ(λ) | "Dichtigkeit der Energie als Function der Wellenlänge", φdλ the energy between λ and λ+dλ | 58 | u_λ |
+| f_1, f_n, f | distribution after 1, n reflections | 58-59 | |
+| h | shortening of λ at one reflection | 58 | |
+| a, x | a-x = distance B to C | 59 | length |
+| E | "Energiequantum im Raum 2" | 61 | U |
+| ψ | "Dichtigkeit der Energie" = E/(a-x) (total) | 61 | u |
+| ϑ | absolute temperature | 61 | T |
+
+### Page map
+- p. 55: Boltzmann derived "das Stefan'sche Strahlungsgesetz" from radiation pressure (Bartoli's process); Wien splits the radiation by wavelength. Premises: electromagnetic theory of light ("der von einem Lichtstrahle in seiner Richtung ausgeübte Druck gleich der Energie des Strahles"), perfectly black and perfectly mirroring (diffusely reflecting) bodies, and the second law also for radiation. Footnote 1: "Wied. Ann. Bd. 32 S. 31 und 291. 1884." The volume number is a misprint: Boltzmann's 1884 papers are in Wied. Ann. 22 (Crossref 10.1002/andp.18842580616, vol. 258 of the whole series, p. 291 ff.; REC).
+- p. 56: premise "die Anwendbarkeit des Doppler'schen Princips auf Lichtstrahlen". Radiation from a black body in a mirror-walled room has all directions; "nach Boltzmann" mean value: in a cube one third runs parallel to each side wall. Compression is reversible if the speed is infinitely small against c. §1 begins.
+- p. 57: the process. A fills 1 and 2, D fills 3. Close B. Move B towards C with v ≪ c until the densities in 2 and 3 are equal. Claim: then the spectra are equal. Proof: if not, a thin transparent lamella that passes mainly one wavelength is put before the flap of C; open it; more energy goes 3 to 2; close C; C moves under the excess pressure and gives work Q; reset. Q is gained from heat with no compensation: contradiction with the second law.
+- p. 58: "Kennen wir demnach die Energievertheilung in der von A herrührenden Strahlung und die Veränderung, die sie in Folge der Bewegung des Stempels B erlitten hat, so kennen wir auch die Vertheilung in der Strahlung des wärmern Körpers D." §2: [p58-a] T' = (c-2v)T/c; [p58-b] λ' = (c-2v)λ/c. For oblique rays only the normal component counts; the normal components are one third of the energy; the stationary walls scatter and restore isotropy. [p58-c] new curve: 2/3 of the old ordinate, 1/3 from λ+h.
+- p. 59: [p59-a] f1(λ) = 2/3 φ(λ) + 1/3 φ(λ+h) = φ(λ+h/3) (first order in h); [p59-b] f_n(λ) = φ(λ+nh/3) = f(λ), "wenn auch nh klein gegen λ ist"; [p59-c] f = φ + (nh/3)φ' = 2/3 φ(λ) + 1/3 φ(λ+nh). [p59-d] n = dx/(2(a-x)) · c/v, with n ≫ 1, thus c/v ≫ 2(a-x)/dx, and dx ≪ 2(a-x).
+- p. 60: [p60-a] λ_n = ((c-2v)/c)^n λ, "für lim c = ∞" λ_n = e^{-dx/(a-x)} λ; back stroke λ = ((c+2v)/c)^n λ_n = e^{dx/(a-x)} λ_n (reversible). [p60-b] λ_n = λ+nh, nh = -dx λ/(a-x); [p60-c] f(λ) = φ(λ+nh/3) = φ(λ+dλ), [p60-d] dλ = -dx λ/(3(a-x)). "Jeder Werth von λ wird um diesen Betrag kleiner, wenn x um dx wächst." [p60-e] λ = ∛((a-x)/a) · λ0.
+- p. 61: [p61-a] ψ = E/(a-x); dψ = (dE/dx + ψ) dx/(a-x); pressure on the piston = ψ/3; dE = (ψ/3)dx; [p61-b] dψ = (4/3) ψ dx/(a-x); [p61-c] ψ = ∛((a/(a-x))^4) ψ0; [p61-d] ψ/ψ0 = λ0^4/λ^4 (same x); [p61-e] "nach Stefan und Boltzmann" ψ/ψ0 = ϑ^4/ϑ0^4; [p61-f] ϑλ = ϑ0λ0.
+- p. 62, spaced print: "Im normalen Emissionsspectrum eines schwarzen Körpers verschiebt sich mit veränderter Temperatur jede Wellenlänge so, dass das Product aus Temperatur und Wellenlänge constant bleibt." Then: with the curve at ϑ0 known, any ϑ follows: dλ = (ϑ0/ϑ)dλ0, φ dλ = φ0 dλ0, φ = φ0 ϑ/ϑ0; in addition each φ changes by Stefan's law as ϑ^4/ϑ0^4, so [p62-a] φ = φ0 ϑ^5/ϑ0^5. "Auf diese Weise erhält man alle Punkte der neuen Energiecurve." Agreement stated with H. F. Weber's displacement of the maximum (footnote: "Sitzungsber. d. Berl. Akad. 1888 S. 565."; not opened, NO).
+
+### Answer on the form of the law
+1893 prints BOTH: (i) λϑ = const for each wavelength of the shifted spectrum (spaced sentence, p. 62); (ii) the rule that gives the whole curve, φ(λ,ϑ) = φ0(λ0) ϑ^5/ϑ0^5 with λϑ = λ0ϑ0 (p. 62, [p62-a]). Rule (ii) has the content of φ = ϑ^5 ψ(λϑ). The paper prints no function symbol ψ(λT) and no λ^-5 form. Step 5 row "spectrum = T⁵·ψ(λT)": the content is confirmed; the symbolic form is not in this print.
+
+### Chain and gaps
+1. Second law + filter lamella: equal total density implies equal spectral density (p. 57). Assumption: a filter that passes one band preferentially exists; the argument is qualitative.
+2. Doppler, first order in v/c (p. 58): correct to first order; the exact mirror factor (c-v)/(c+v) differs from (c-2v)/c by about 2(v/c)^2 (check c1).
+3. Cube model: 1/3 of the energy runs normal to the piston (p. 56, 58); oblique rays are not treated. The result 1/3 equals the solid-angle average of cos^2θ (check c1), but the paper does not show it. Gap.
+4. Linearisation f1 = φ(λ+h/3), then n times (p. 59): holds only for nh ≪ λ.
+5. SIGN SLIP (author's error, compensating): h is defined as the shortening (positive) and f(λ) = φ(λ+nh/3); on p. 60 the paper sets λ_n = λ+nh, which makes nh negative. With that sign φ(λ+dλ) moves the features to longer waves (check c1). The sentence on p. 60 and [p60-e] give the correct direction (shorter).
+6. Each band scales as ϑ^4 (p. 62): the paper applies Stefan's law, a law for the total, to "jedes φ". The reason available from the paper is that each element of the compressed curve obeys the same x-dependence; the paper does not show it. Gap.
+7. Limit "lim c = ∞" (p. 60) is used for v/c → 0 (check c1).
+
+### Modern proof route (modern, not from the source)
+Assumptions: cavity with perfectly reflecting walls that scatter enough to keep isotropy, plus a small speck of black matter; Maxwell theory; slow isotropic change of volume V.
+1. Route by modes: in a cube of side L each mode has frequency ν proportional to 1/L = V^{-1/3}. Ehrenfest-type adiabatic invariance (linear oscillator with slowly changing frequency): E_mode/ν is constant. Thermal radiation stays thermal (step 2 of Wien's filter argument), thus at adiabatic change T V^{1/3} = const (from p = u/3, u = aT^4, entropy (4/3)aT^3 V). Mode energy ε(ν,T) then obeys ε/ν = F(ν/T). Multiply by the mode density 8πν^2/c^3: u_ν = ν^3 g(ν/T), thus u_λ = u_ν c/λ^2 = λ^-5 φ(λT) = T^5 ψ(λT).
+2. Route by the moving mirror: relativistic reflection on a mirror with speed v normal to itself; for incidence cosθ the frequency factor is 1 + 2(v/c)cosθ + O(v^2) on compression; the hit rate of a ray in length L is c cosθ/(2L); the mean rate d ln ν = -cos^2θ dL/L; isotropy average <cos^2θ> = 1/3 gives d ln ν = -(1/3) dL/L = -d ln V /3 for every ray after the diffuse walls have mixed the directions. The spread of the individual ray values must be shown to vanish (many independent small changes).
+
+## B. Wien 1894 (pp. 132-143)
+
+### Head
+- "10. Temperatur und Entropie der Strahlung; von Willy Wien." Wied. Ann. 52, pp. 132-165.
+- Scan https://archive.org/details/sim_annalen-der-physik_1894_52_5 ; printed p = image n(p-1). IMG.
+
+### Symbols
+| Symbol | Meaning in the paper | First page | Modern |
+|---|---|---|---|
+| φ | energy DENSITY of black radiation per unit wavelength (not emission) | 137 | u_λ |
+| ε, e = πε | emission intensity; emissive power of a black body | 140 | radiance L; πL |
+| ψ | total energy density, ψ = 4πε/c = 4e/c | 140 | u |
+| ϑ | absolute temperature | 136 | T |
+| λ | wavelength | 137 | λ |
+| c | speed of light | 140 | c |
+| S, s | entropy (total; band) | 155, 159 | S |
+
+### Page map
+- p. 132: radiation that can be produced by heat and is in equilibrium has temperature and entropy fixed by volume, energy density and properties, without the emitting bodies. E. Wiedemann (Wied. Ann. 34, 447, 1888; 38, 487, 1889) had already asked for a temperature of radiation.
+- p. 133: italic "Folgerung aus dem Kirchhoff'schen Satze": in an empty space fully enclosed by bodies of finite absorption at all wavelengths, at one temperature, the radiation is as if the walls were perfectly black. Wien's new definition: black radiation = "Zustand des stabilen Wärmegleichgewichtes" (a perfectly black body is impossible by dispersion theory). Word "Hohlraum(e)" used here.
+- p. 134: isotropy; cosine law (W. Wien, Wied. Ann. 45, 712, 1892). Diffuse and regular mirrors.
+- p. 135: hemispherical mirror gives a "labiles" equilibrium; every other equilibrium radiation is labile and passes to black radiation without work.
+- p. 136 (§2 heading): each colour of black radiation has the temperature of the whole; a given colour with scattered direction has the temperature of the black radiation that holds that colour at the same density.
+- p. 137: φ = energy density per wavelength, φdλ. The curve has at least one maximum (experience: one). "Wir werden später beweisen, dass die Curven für verschiedene Temperaturen sich nicht schneiden dürfen." Bands of equal relative width: a/b = λ_a/λ_b.
+- p. 138: maximum work from a colour change: bφ_b (ϑ1-ϑ0)/ϑ1. [(1)] φ1 dλ (ϑ1-ϑ0)/ϑ1; A = ∫ φ1 dλ (ϑ1-ϑ0)/ϑ2 (the denominator is printed ϑ2; (1) and (2) show ϑ1: misprint).
+- p. 139: [(2)] A = ψ - ϑ0 ∫ φ1 dλ/ϑ1, for a second state that is black. Directions: cites Helmholtz. Two infinite planes.
+- p. 140: emission of ds = πε ds, "das Emissionsvermögen eines schwarzen Körpers nach der Definition Kirchhoff's"; energy density ψ = 4πε/c = 4e/c (e = πε, emissive power; c = speed of light). This is the factor 4/c between emission and density. Limited cone: a highest temperature.
+- p. 141: cone of half-angle α: ψ_α = ψ(1 - cos α); [(3)] ψ = ψ_α/(1-cos α) fixes the temperature of a cone. Check c3: integral over α gives (1 - cos α)·4πε/c.
+- p. 142: diffraction is irreversible; a polarised narrow beam has the temperature of an unpolarised beam of double density.
+- p. 143: Faraday rotation breaks reciprocity (v. Helmholtz, Wiss. Abh. 2, 136): through prism 2 passes (q/2)cos²(ε-α), the reverse (q/2)cos²(ε+α).
+
+## B. Wien 1894, continued (pp. 144-165). All 34 pages (132-165) read: IMG. No date, receipt or signature is printed at the end.
+
+### Page map (continued)
+- p. 144: with prisms and Faraday rotation, heat passes from a colder to a warmer body unless entropy grows elsewhere; transfer value U(1/ϑ1 - 1/ϑ2) "im Clausius'schen Sinne".
+- p. 145: with f(ϑ) = cϑ^4 ("das von Boltzmann ... begründete Stefan'sche Strahlungsgesetz") the maximum is at ϑ1 = (3/4)ϑ2, value -(27/256) c ϑ2^3 (check c3: confirmed).
+- p. 146: an entropy increase must accompany the magnetic rotation; assumption that light destroys the magnetisation. Footnote: F. Richarz, Münch. Ber. 24, 1893. §3 begins: results so far hold for every theory of light.
+- p. 147: radiation pressure from the second law; the value is taken from Maxwell theory because radiation laws are known empirically "mit sehr geringer Sicherheit". Pressure of a plane wave = energy density × cos of incidence (as printed).
+- pp. 147-149: (4), (5): Hertz potential solution in a perfectly mirroring box, sum of images; reciprocity (v. Helmholtz; W. Wien, Wied. Ann. 45, 722).
+- pp. 150-151: oscillations that machines can convert into work cannot occur in heat radiation (stated before by Rubens and by Wien, Wied. Ann. 49, 633, 1893); thus heat radiation has a limit on long wavelengths; the second law ends when single oscillations can be acted on. Reversibility of regular reflection on a moving mirror from Kirchhoff's form of Huygens' principle (Berl. Sitzungsber. 22 June 1882).
+- p. 152 (§4): two kinds of volume change (isothermal; adiabatic with mirror walls). Adiabatic changes shift colour by Doppler "wie ich bereits früher gezeigt habe" (1893). With regular mirrors, rays "diesen Winkel auch bei der Volumenverkleinerung bewahren". [p152-a] λ1 = (c + 2v cos α)λ0/c; [p152-b] n = (dx/2x)(c/v) cos α.
+- p. 153: [p153-a] λ = e^{(dx/x) cos²α} λ0; with diffuse walls no direction is preferred and the colour change equals that of a temperature change; if the radiating disc of Fig. 2 is very small, all rays are normal and colour and energy change uniformly. dQ = M dx + N dy.
+- p. 154: integrating denominator: Budde (Wied. Ann. 45, 751, 1892): absolute temperature is the one that depends only on the temperature variable. (6) (∂N/∂x - ∂M/∂y)/N = f(x); (7) D = const e^{∫f dx}. Cylinder, piston at a-x; pressure "nach Boltzmann 1/3 ψ".
+- p. 155: dQ = dψ(a-x) - (4/3)ψ dx; f(ψ) = 1/(4ψ); (8) D = cψ^{1/4} = ϑ: "das bereits von Boltzmann abgeleitete Stefan'sche Strahlungsgesetz". S = S0 + (4/(3c))(a-x)ψ^{3/4}. Then radiation of one direction inside a mirror hemisphere of radius r, small source: ψ_α r² constant, U = 2πψ_α r³, dW = 2πr² dr ψ_α.
+- p. 156: ϑ = cψ_α^{1/4}; S = S0 + (8π/3c)ψ_α^{3/4} r³. "habe ich durch Bildung von Mittelwerthen diese Veränderung ... in der bereits erwähnten Arbeit berechnet. Wir können jetzt dieselbe Berechnung ... anstellen, ohne dass wir Mittelwerthe zu bilden brauchen": n = (dr/2r)(c/v), λ = (r/a)λ0, adiabatic ψ_α = (a/r)^4 ψ'_α.
+- p. 157: ψ/ψ' = λ0^4/λ^4, ϑλ = ϑ0λ0, "dieselbe Gleichung, die ich aus der Betrachtung der Mittelwerthe abgeleitet hatte". Spectrum: φ = φ0 ϑ^4/ϑ0^4 for the energy of a colour, δλ0 = (ϑ/ϑ0)δλ, thus φ = (ϑ^5/ϑ0^5) φ0.
+- p. 158: italic "Sobald die Energievertheilung im Spectrum eines schwarzen Körpers bei einer Temperatur bekannt ist, lässt sie sich für jede andere ableiten." Curves of different temperature never cross (selective plate). From λϑ = const, φ = const ϑ^5: -dφ/dλ < 5φ/λ (the print's "-dφ/dλ dλ < +5φ/λ" has a stray dλ).
+- p. 159: thus the long-wave branch falls less steeply than const/λ^5 at every temperature. Entropy of one colour s = s0 + (4/3)(a-x) φdλ/ϑ; total 𝔖 = 𝔖0 + (4/3)(a-x)∫φ dλ/ϑ, ϑ a function of λ.
+- p. 160: δ𝔖 = 0 for ϑ = const; analogy with mixing of gases; maximum work (a-x)ψ - (3/4)ϑ0(𝔖 - 𝔖0). §5.
+- pp. 161-162: two mirror boxes with a movable wall: ψ1' = (a/(a+x))^{4/3}ψ1, ψ2' = (b/(b-x))^{4/3}ψ2, work (1/3)∫(ψ1'-ψ2')dx. Side 2 isothermal: W = ψ1 a (ϑ1-ϑ2)/ϑ1, "die grösste, die gewonnen werden kann". Free emission is irreversible; mixing of colours without work increases entropy.
+- pp. 162-163: a free mirror in black radiation moves without work, so the Doppler changes of its two faces cancel. "So darf keine Platte existiren, die nur Strahlen, deren Farbe zwischen zwei bestimmten Wellenlängen liegt, vollkommen hindurchlässt, alle übrigen vollkommen reflectirt ..."
+- p. 164: a plate may only transmit one colour preferentially, "wie es von Kirchhoff geschieht"; adiabatic change keeps homogeneous scattered radiation homogeneous.
+- p. 165: chemical and electric effects of light (Hallwachs, Righi), fluorescence and Stokes' law as entropy growth.
+
+### Errors and gaps (agent's test, check c3)
+1. p. 152, author's error (wrong physics): with one mirror moving, the angle of a ray to the normal does NOT stay constant. Only the normal component of the wave vector changes, so tanθ is proportional to the mirror distance (exact reflections: θ 0.8 rad -> 0.689 rad for L 1 -> 0.8). The first-order rate d ln λ = cos²θ dx/x is right; the constancy of θ over a finite stroke is wrong. This does not affect the diffuse-wall case.
+2. p. 159, author's error: entropy of one colour (4/3)φdλ/ϑ. For a band the entropy is ∫du/T, not (4/3)u/T. For Wien's own 1896 spectrum s_ν = u/T + u/ν (units b=1) ≠ (4/3)u/T. Only the total over a black spectrum equals (4/3)U/T. The same simplification is in (1), (2) pp. 138-139 (a colour has a fixed temperature while energy is taken out).
+3. pp. 161-162, author's error: with side 2 isothermal the printed W = ψ1 a(1-ϑ2/ϑ1) is the work of side 1 alone. The counter-pressure work ψ2x/3 of side 2 is left out. Net work = ψ1 a(1 - (4/3)r + r^4/3), r = ϑ2/ϑ1 (at r = 0.6: 0.608 of the printed value).
+4. p. 138: A = ∫φ1 dλ (ϑ1-ϑ0)/ϑ2: ϑ2 is a misprint for ϑ1.
+5. p. 155-157: the sphere proof avoids the angle average but holds only for a source small against r, and neglects the centre region.
+
+### Which form of the displacement law is printed in 1894
+λϑ = const and φ = (ϑ^5/ϑ0^5)φ0 at corresponding wavelengths (p. 157), plus φ = const·ϑ^5 (p. 158). No ψ(λT) and no λ^-5 φ(λT) symbol. The bound "slower than const/λ^5" is printed on p. 159 (cited in 1896, p. 668).
+
+## C. Wien and Lummer 1895
+
+- "2. Methode zur Prüfung des Strahlungsgesetzes absolut schwarzer Körper; von W. Wien und O. Lummer." Wied. Ann. 56 (whole series 292), pp. 451-456, 1895 (Crossref 10.1002/andp.18952921103). No date or place seen at the end (p. 456).
+- Scan https://archive.org/details/sim_annalen-der-physik_1895_56_11 ; p. 451 = image n18. IMG: pp. 451, 452, 453, 456; pp. 454-455 machine text (OCR).
+- p. 451: Stefan 1879, Boltzmann 1884, H. F. Weber 1888; the tests made so far "sind insofern nicht einwandsfrei, als sie nicht mit absolut schwarzen Körpern angestellt sind" (L. Grätz pointed this out).
+- p. 452: coated or blank platinum does not serve.
+- p. 453 (IMG): "Nach einer bekannten Folgerung aus dem Kirchhoff'schen Gesetze stellt sich im Innern eines von gleichtemperirten, übrigens beliebigen Körpern umgebenen Raumes eine solche Dichtigkeit der Energie der Strahlung her, als ob diese Körper vollkommen schwarz wären." ... "muss man einen Hohlraum auf möglichst gleichmässige Temperatur bringen und durch eine Öffnung seine Strahlung nach aussen gelangen lassen." "der eine von uns" (Wien, Ann. 52, 133) proposed the definition as heat equilibrium. The hole causes a deviation that can be calculated.
+- p. 456 (IMG): "Auf diesen Wegen erreicht man Unabhängigkeit von den individuellen Eigenschaften der absorbirenden und emittirenden Oberflächen und kann absolute Strahlungsmessungen in einwandsfreierer Weise ausführen als es bisher möglich war."
+- A proposal only: no measurement. It does not test either Wien law.
+
+## D. Wien 1896
+
+| Symbol | Meaning in the paper (pp. 662-669) | Modern |
+|---|---|---|
+| φ_λ | EMISSION intensity per unit wavelength of a black body | B_λ |
+| λ, λ_m | wavelength; wavelength of the maximum | λ |
+| ϑ | absolute temperature | T |
+| v, α | molecular speed; parameter of Maxwell's law | v; sqrt(2kT/m) |
+| F(λ), f(λ) | unknown functions | - |
+| C, c | the two constants | 2hc^2; hc/k |
+
+### Head
+- "2. Ueber die Energievertheilung im Emissionsspectrum eines schwarzen Körpers; von Willy Wien." Wied. Ann. (Annalen der Physik und Chemie) 58, 662-669. Signed "Charlottenburg, Juni 1896." No receipt date printed. Issue month not seen (NO).
+- Scan: https://archive.org/details/sim_annalen-der-physik_1896_58_4 ; printed p = image n(p-587); n75-n82 read: IMG.
+
+### Symbols
+| print | meaning | p. | modern |
+|---|---|---|---|
+| v, ᾱ / α | molecular speed; α constant with v̄² = (3/2)α² | 665 | |
+| ϑ | absolute temperature | 663 | T |
+| φ_λ | "Die Intensität ... der Strahlung, deren Wellenlänge zwischen λ und λ+dλ liegt" (black-body emission spectrum; no factor c/4 is fixed) | 665 | ∝ u_λ |
+| F(λ), f(λ) | unknown functions | 665-666 | |
+| C, c | constants (c is NOT the speed of light) | 666-667 | c = h c_light/k in Planck's law |
+| λ_m, φ_m | wavelength and value at the maximum | 667 | |
+
+### Page map
+- p. 662: the change of the radiation with temperature follows "auf rein thermodynamischem Wege ohne Zuhülfenahme besonderer Hypothesen"; the distribution itself does not. A process that changes wavelengths without work or absorption, with rising entropy, would fix it through maximum entropy; no such process is known, "Es ist daher eine Bestimmung der Energievertheilung ohne Hypothesen nicht möglich." Lommel (Wied. Ann. 3, 251, 1877) and W. Michelson (Journ. de phys. (2) 6, 1887) tried.
+- p. 663: Michelson's three assumptions, as Wien reports them: (1) Maxwell's velocity law holds also for solids; (2) the period excited by a molecule is τ = 4ρ/v; (3) the intensity from a molecule is proportional to the number of molecules of that period, to an unknown function of temperature and to an unknown function of v² (then restricted to a power). Michelson's law gives λ_m = const/√ϑ and leaves the total emission open. Wien takes "den glücklichen Gedanken Michelson's" (Maxwell's law) and uses Boltzmann's and his own thermodynamic results to cut the number of hypotheses.
+- p. 664: hypotheses remain uncertain; experiment will decide. The radiation in a cavity with walls of one temperature is black-body radiation also if it comes from gases with finite absorption at all wavelengths (cites Paschen, Wied. Ann. 50, p. 409, 1893, for CO2 and water vapour). So the radiator may be a gas; then Maxwell's law holds "auf dem Boden der kinetischen Gastheorie"; temperature ∝ mean kinetic energy (Clausius 1871, Boltzmann 1866, Helmholtz).
+- p. 665: one component of the gas mixture emits the band considered. [p665-a] number with speed in (v, v+dv) ∝ v² e^{-v²/α²} dv; v̄² = (3/2)α²; ϑ ∝ α². Hypothesis: "Wir machen die Hypothese, dass jedes Molecül Schwingungen einer Wellenlänge aussendet, die nur von der Geschwindigkeit des bewegten Molecüls abhängt und deren Intensität eine Function dieser Geschwindigkeit ist." Reason given for this form: all special assumptions on emission are "vorläufig vollkommen willkürlich", so the simplest general one is safest. λ a function of v, thus v a function of λ. [p665-b] φ_λ = F(λ) e^{-f(λ)/ϑ}.
+- p. 666: by Boltzmann (Wied. Ann. 22, p. 291, 1884) and Wien (9 Feb. 1893) total energy ∝ ϑ^4 and each quantum's wavelength ∝ 1/ϑ; the curve stays unchanged if ordinates are reduced by 1/ϑ^4 and abscissae multiplied by ϑ; thus λ and ϑ enter the exponent only as λϑ: [p666-a] f(λ)/ϑ = c/(λϑ). [p666-b] ∫0^∞ F(λ) e^{-c/(ϑλ)} dλ = const·ϑ^4. F expanded in powers of 1/λ (positive and negative), λ = c/(yϑ).
+- p. 667: [p667-a] ∫ = Σ a_n ϑ^{n-1}/c^{n-1} Γ(n-1); all coefficients vanish but one, n = 5; F = const/λ^5; [p667-b] φ_λ = (C/λ^5) e^{-c/(λϑ)}; first and second derivative; maximum at λ_m = c/(5ϑ); φ_m = (C/λ_m^5) e^{-5}; asymptote to the axis.
+- p. 668: inflexions at λ_m(1±√(1/6)); log(φ/φ_m) = -5(ε²/2 - 2ε³/3 + 3ε⁴/4 ...); at equal distance from the maximum the ordinates are smaller on the short side (ε<1). Consistency with 1894 (Wied. Ann. 52, p. 159): curves of different temperature do not cross, so the long-wave side must fall more slowly than const/λ^5; the formula does; for ϑ→∞ φ → C/λ^5.
+- p. 669: "Als ich die Formel für φ_λ aus den erwähnten theoretischen Ueberlegungen abgeleitet hatte, war unabhängig davon von Hrn. Prof. Paschen die Formel φ_λ = (C/λ^α) e^{-c/λϑ} (wo α eine Constante ist), als die, seine Beobachtungen am besten wiedergebende, gefunden, und er hatte die Freundlichkeit, mir davon Nachricht zu geben und die Mittheilung seiner Formel an dieser Stelle zu gestatten." Paschen intends to find α from the full reduction; "Ist α nicht 5, so würde die Gesammtemission dem Stefan'schen Gesetze nicht folgen."
+
+### Answers
+- Assumptions with no reason from physics: (i) each molecule emits one wavelength; (ii) that wavelength and the intensity depend only on the molecule's speed; (iii) the intensity of a band is (number of molecules) × (a function of v), with no separate temperature dependence; (iv) Maxwell's law for a gas that stands for any black radiator (this one has a reason: the cavity theorem, p. 664); (v) F has an expansion in powers of λ that may be integrated term by term.
+- Use of Stefan-Boltzmann: p. 666 [p666-b], fixes n = 5. Use of displacement: p. 666, fixes f(λ) = c/λ.
+- Range of validity: Wien states none. The paper states only that the hypotheses leave uncertainty and that experiment decides (pp. 663-664). No statement on long waves.
+
+### Gaps and errors (agent's algebra, check c2)
+1. Normalization dropped: the normalized Maxwell density carries α^-3 ∝ ϑ^-3/2. [p665-a] is written "proportional to" without it, and [p665-b] then has no temperature factor outside the exponent. With the factor, F(λ) would be multiplied by ϑ^-3/2 and the step to φ = C λ^-5 e^{-c/λϑ} would fail. The paper does not discuss it. Gap (author's).
+2. p. 666 scaling statement: for φ_λ (per unit wavelength) the invariant plot needs ordinates × ϑ^-5, not ϑ^-4 (ϑ^-4 is right for the energy of a band φ dλ). Error of wording against the paper's own 1893 result φ ∝ ϑ^5. The use made of it (product λϑ in the exponent) stays correct.
+3. Terms of the series with n ≤ 1 give divergent integrals; the argument "all but one vanish" assumes termwise integration.
+4. All other printed formulas of pp. 667-668 confirmed (check c2 PASS).
+
+### Modern route
+Given the displacement law φ = λ^-5 g(λT) and any assumption that φ = F(λ)e^{-f(λ)/T}: f(λ) = c/λ and F = C λ^-5 follow at once; no series is needed. The distribution itself needs quantum statistics (chapter 34); Wien's form is the limit hν ≫ kT of Planck's law (modern, not from the source).
+
+## E. Paschen 1896
+
+### Head
+- "2. Ueber Gesetzmässigkeiten in den Spectren fester Körper; von F. Paschen. Erste Mittheilung." Wied. Ann. 58, pp. 455-492. Signed "Hannover, Mai 1896." (p. 492); supplement "Nachtrag im Juni 1896" (p. 487); "(Fortsetzung folgt.)".
+- Scan https://archive.org/details/sim_annalen-der-physik_1896_58_3 ; printed p = image n(p-411). IMG pages: 459, 460, 474-478, 489, 491, 492; all others seen as reduced contact sheets or read as machine text (OCR).
+
+### Apparatus and method (pp. 459-462)
+The body is on a platinum strip heated by a constant current (accumulator battery); a Pt/Pt-Rh thermocouple between the two folded leaves (0.1 mm each) gives the temperature; calibrated against the boiling points of water, aniline, sulphur and melting silver, gold, palladium, platinum, and NaCl at 815.4 °C (V. Meyer, Riddle, Lamb). Spectrobolometer with fluorite prism, the same as in the author's gas and dispersion work; two silver concave mirrors; reflection correction from Rubens' numbers. Bodies: platinum, soot, iron oxide, copper oxide, graphite (p. 460). This part reports iron oxide (Fe2O3) only. No cavity. Who measured: Paschen.
+- Author's temperature error: less than 5° up to 800°, less than 10° at 1100°; unknown above (p. 460).
+- Measurement equation: J_λT = prismatic deflection × slit-width correction dλ/dδ, reflection corrections r, R, plus the emission of the shutter at T' (about 15 °C = 288 abs.) added (pp. 462, 484). Absolute zero used: -273 (117 °C = 390).
+
+### Data: Tabelle V, "λ_m als Function der Temperatur" (pp. 475-476), λ in μ
+Columns: "Temp. °C. | absolute Temp. | λ_m beob. | λ_m ber. Fl. (5) | λ_m × T abs. beob. | Bemerkungen". The full 47 rows are transcribed in code/ch33/step6-checks/wien/c4_paschen1896.py (IMG). Ends: 390 K: 6.501, 2536; 710 K: 3.604, 2560; 1397 K: 2.005, 2800. Range of the product 2512-2801; mean of first five 2533, of last five 2755.
+Tabelle VI, "J_m als Function von der Temperatur" (pp. 477-478): J_m beob. from 0.167 (390 K) to 214.1 (1397 K); all rows in the same script.
+
+### Inference and fits (the author's)
+- p. 474: λ_m × T "nahezu constant"; not strictly: (5) λ_m T^β = c with c = 1866.5, β = 0.9500; better interpolation (6) λ_m T = 2506 + 928/λ_m^2. "An beiden Formeln sieht man, wie wenig an der Constanz von λ_m × T fehlt. β ist um 5 Proc. von Eins verschieden".
+- p. 474: (7) J_m = c' T^α, c' = 3.519e-16, α = 5.6577. Recomputed slope of ln J_m on ln T from Tabelle VI: 5.655. J_m T^-5 grows by a factor 2.17 from 390 K to 1397 K: not constant for iron oxide.
+- p. 478: total radiation ∝ T^(α-β) = T^4.708 (not T^4).
+- pp. 457-458: Paschen states Wien's 1893 laws as (4a) J_λT/J_λmT = f(λ/λ_m), (4b) J_λmT = c T^5, (4c) λ_m T = const; "Keine der erwähnten Formeln hat bisher eine einwandfreie experimentelle Bestätigung erfahren." (OCR, pp. 457-458) (Formulas of Weber, Michelson, Kövesligethy, Wien.)
+- p. 487 (June): (D) J/J_m = (λ_m/λ · e^{(λ-λ_m)/λ})^α; Tabelle of α for each curve; p. 489: mean α = 5.560 (column III) and 5.213 (column II); α shows no regular run with T; a 10 % spread of α is about 5 % in J/J_m.
+- p. 489: (E) J = c1 (T/(λT^β))^α e^{-c2/(λT^β)}, c1 = c' c^α e^α, c2 = α c. The print has "c T^β" in the denominator: misprint for λT^β (the print's own c1 requires λ).
+- p. 491: α best 5.609; c1 = 213 100, c2 = 10 470 for iron oxide. Footnote: for β = 1 "c2 müsste dann den Zahlenwerth 2600 × 5,61 = 1460 erhalten": 2600 × 5.61 = 14586, so "1460" is a misprint (lost digit).
+- Uncertainty of λ_m: none stated; scatter at near-equal T in the table: 3.188 and 3.223 at 801 K (1.1 %).
+
+### Misprint found (check c4)
+Row "1084 °C / 1357" of Tabelle V (and VI): λ_m calc 2.002, product 2723 and J_m calc 170.4 all agree with T = 1337, not 1357. The temperature (°C and absolute) is misprinted or wrong.
+
+### The letter to Wien (pp. 491-492, IMG)
+Form (G): J = c1 λ^-α e^{-c2/(λT)}. "Diese Formel würde bereits für Eisenoxyd keine ungebührlich grossen Abweichungen ergeben ... Der gute Anschluss, den die Beobachtungen für einige der schwärzeren Körper, soweit sie bisher berechnet sind, an diese Formel ergeben, liess vermuthen, dass dieselbe nicht weit von dem wahren Gesetze der Emissionsfunction entfernt sei. Hr. W. Wien, dem ich dies mittheilte, schrieb mir, dass er genau das gleiche Gesetz mit dem Werthe a = 5 aus einigen Annahmen über die Erregung der Schwingungen für den absolut schwarzen Körper schon früher abgeleitet habe, und dass er seine Ableitung nunmehr publiciren wolle."
+Order of dates: Paschen signs May 1896, Wien signs June 1896; Wien's text (p. 669) says Paschen found the form "unabhängig davon". The print dates of the two issues were not seen; 58 heft 3 precedes heft 4.
+
+## F. Paschen 1897
+
+### Head
+- "7. Ueber Gesetzmässigkeiten in den Spectren fester Körper; von F. Paschen. (Zweite Mittheilung.)" Wied. Ann. 60, pp. 662-723. Signed "Hannover, Januar 1897." (p. 723).
+- Scan https://archive.org/details/sim_annalen-der-physik_1897_60_4 ; printed p = image n(p-575). IMG: pp. 674-675, 707, 709-711, 719. Other pages: contact sheets and machine text (OCR).
+
+### Content
+Copper oxide, lamp soot, carbon filaments of glow lamps (free and in the glass bulb), bright platinum. Corrections for slit and bolometer width (Anhang I, method of C. Runge), for prism and water-vapour absorption (Anhang II). Formula I, J = c1 λ^-α e^{-c2/(λT)}, with (II) λ_m T = c, c = c2/α, (III) J_m = c' T^α (pp. 663-664). Same apparatus type as part 1; still no cavity.
+
+### Data: Tabelle III, "Resultate für Kupferoxyd." (pp. 674-675)
+Columns: "°C. | abs. Temp. | T1 | λm beob. | λm·T abs. | Aus d. Energiecurve: α, berechnet von λ/λm, bis λ/λm | Aus der Energiecurve: α, berechnet von, bis | Jm beob. | Jm ber." (T1 = shutter temperature.) Main series 43 rows, 360 K (7.110 μm, 2560) to 1187 K (2.205 μm, 2617); "Mittel: 2562 | 5,618 | 5,552". Recomputed (check c5): mean product 2561.4, mean α 5.622, slope of ln J_m on ln T 5.563 (printed 5.560), J_m T^-5 grows 2.00 times. Two rows where λ_m·T differs from the printed product by 6 (561 K, 806 K). Extra rows: unoxidised copper 2473-2507; molten oxide 2672.
+
+### Tabelle XX, "Endconstanten der verschiedenen strahlenden Körper." (p. 707)
+Columns: "c | α: Energ.-Curve, J_m, in Fl. I | c' | c2 | c1". Pt 2336 | 5.536 | 6.423 | 6.423 | c2 15 000; Eisenoxyd 2609 | 5.560 | 5.658 | 5.609 | 14 630; Russ 2623 | 5.627 | 5.528 | 5.528 | 14 500; Kupferoxyd 2562 | 5.618 | 5.560 | 5.560 | 14 245; carbons K II-IV b: c 2505-2678, α (curve) 4.995-5.576, c2 13 380-14 110; "Mittel K II, III, IVa u. b": c 2606, α 5.087 / 5.399 / 5.243, c2 13 670. Note: iron oxide c2 here is 14 630, not 10 470 as in part 1 (part 2 refits with β = 1 and corrections). K III: c = 2678 in table and text (14 110 / 5.267 = 2679).
+
+### What Paschen concludes (pp. 709-711, IMG)
+- p. 709: the formula is "entweder das Gesetz der Kirchhoff'schen Function „e“ selber ..., oder diesem Gesetze doch sehr nahe"; "bestärkt durch die kürzlich erschienene Arbeit des Hrn. W. Wien."
+- p. 710: of the second hypothesis: "so weiss man nichts über die Berechtigung der zweiten, welche Wien daher als Hypothese hinstellt." "Meine Versuche lassen es als durchaus möglich erscheinen, dass α für den absolut schwarzen Körper den Werth 5 hat."
+- p. 711: "Die Versuche rechtfertigen nur den Schluss, dass α für den absolut schwarzen Körper höchstens 5,24 sein kann." And: "Diese Formel konnte ich allein aus einer Discussion der Eigenschaften der in logarithmischen Maassen dargestellten Energiecurven ableiten, bevor ich von Wien's Ableitung Kenntniss hatte." For Wien's hypothesis to be confirmed "müsste bewiesen werden, dass diese Hypothese die einzige ist, welche die Endformel ergiebt."
+- Correction to the usual statement: Paschen did not measure a black body in 1896-97; his bodies give α = 5.1 to 6.4. He did not report a confirmation of α = 5.
+
+### Cavity proposal (Anhang III, p. 719, IMG)
+"Die Herren W. Wien und O. Lummer[1) Wied. Ann. 56. p. 451. 1895] haben neuerdings vorgeschlagen, dies zu verwirklichen und Strahlung durch eine kleine Oeffnung aus dem Hohlraum herauszuleiten." Paschen expects this to work at low temperatures ("wofür auch schon einige von F. Kurlbaum angestellte Messungen zu sprechen scheinen") and to be costly at high temperatures; he proposes a second method, a strip inside a mirroring sphere. The title is "Zur Verwirklichung des „absolut schwarzen Körpers“."
+
+### 14455
+Not printed in either part (1896: c2 = 10 470; 1897: 13 380-15 000). Planck 1899 p. 479 cites it to a later Paschen paper in the Berlin Sitzungsberichte, session of 27 April 1899 (section I). The step 5 row's "R" sentence "exponential law confirmed for 1-8 μm" is not a statement found in these two parts in that form.
+
+## G. Lummer and Pringsheim 1897
+
+### Head
+- "54. Die Strahlung eines „schwarzen“ Körpers zwischen 100 und 1300° C.; von O. Lummer und E. Pringsheim." "(Mittheilung aus der Physikalisch-Technischen Reichsanstalt.)" Wied. Ann. 63, pp. 395-410. Signed "Charlottenburg, 21. October 1897." (p. 410). Scan https://archive.org/details/sim_annalen-der-physik_1897_63 ; printed p = image n(p+17) (p. 395 = n412). IMG: pp. 395, 396, 408; others contact sheet/OCR.
+
+### Scope
+Total radiation only. No spectrum, no λ_m, no test of Wien's two laws. It tests the Stefan-Boltzmann law with a cavity (p. 395-396).
+
+### The people (p. 395, footnote 1, signed "Lummer", IMG)
+"Diese Untersuchungen waren im Frühjahre 1896 von mir in Gemeinschaft mit Hrn. W. Wien begonnen worden. Nach Beendigung der Vorversuche schied Hr. Wien aus der Reichsanstalt, um einem Rufe nach Aachen zu folgen. An der Fortführung der Arbeit seit dem Herbst 1896 betheiligte sich Hr. E. Pringsheim."
+Holborn: the thermocouples were those "welche von Holborn und Wien an das Gasthermometer angeschlossen waren" (p. 401, contact sheet/OCR).
+
+### The cavity (p. 396, IMG)
+"Diese Methode beruht auf einer von Kirchhoff aus seinem Gesetze selbst gezogenen Folgerung und besteht darin, „dass man einen Hohlraum auf möglichst gleichmässige Temperatur bringt und seine Strahlung durch eine Oeffnung nach aussen gelangen lässt. ...“" (quoting Wien and Lummer 1895). Footnote: Ch. E. St. John, Wied. Ann. 56, 433-450, 1895, found the same empirically.
+Vessels (pp. 399-403): boiling-water vessel 100 °C; copper sphere in saltpetre bath 200-600 °C; iron vessel in a chamotte furnace above 600 °C. Detector: Lummer-Kurlbaum surface bolometer, platinum 0.001 mm, platinum black. Temperatures: Le Chatelier thermocouples above 500 °C.
+
+### Measured finding (four items)
+- Measurement equation: reduced deflection A = C (T^4 - 290^4), shutter at 17 °C = 290 abs; 0 °C = 273.
+- Data, Tabelle II (p. 408), columns "Nr. | I. Datum | II. | III. | IV. Temperatur | V. C·10^10 | VI. Reducirter Ausschlag | VII. C·(T^4-290^4) | VIII. VII-VI": 13 runs, 26 March to 20 May 1897, T 373.1 to 1561 (values in c6_lp1897.py); "Mittel 116".
+- Inference: C is constant within the range 110-127; the authors: the 4th power could be replaced by 3.96 to remove the trend, and "die Richtigkeit des Stefan-Boltzmann'schen Strahlungsgesetzes für einen schwarzen Körper innerhalb der absoluten Temperaturen 290 und 1560° als erwiesen" (p. 410).
+- Uncertainty (author's): column VIII, -8 % to +5.6 %; a temperature error of 10° would explain the low-temperature furnace runs (p. 409). Results called provisional; corrections for the hole not applied (p. 396).
+Recomputed (check c6): mean C 116; exponent with least scatter printed by the script.
+
+## H. Lummer and Pringsheim, 3 February 1899
+
+### Head
+- "„Die Vertheilung der Energie im Spectrum des schwarzen Körpers“; von O. Lummer und E. Pringsheim. (Vorgetragen in der Sitzung vom 3. Februar 1899.)" Verhandlungen der Deutschen physikalischen Gesellschaft 1 (1899), Nr. 1, pp. 23-41. Footnote p. 23: the results were presented by F. Kohlrausch to the Berlin Academy on 24 November 1898; technical assistant of the Reichsanstalt thanked (name not legible in OCR).
+- Scan https://archive.org/details/verhandlungende63unkngoog ; printed p = image n(p+11). IMG: pp. 33 (Table I), 34, 35, 36, 39; others contact sheet and OCR.
+
+### Argument (pp. 23-41)
+pp. 23-26 Kirchhoff, Stefan, Boltzmann, the cavity (their 1897 test). pp. 26-28 "das W. Wien'sche „Verschiebungsgesetz“" with (II) λ_m T = A, (III) E_m T^-5 = B, citing Wien 1893. pp. 28-30 Paschen's formula E = C λ^-α e^{-c/(λT)} (IV), Wien's 1896 hypotheses (IX), Michelson 1887. pp. 31-33 apparatus: "ein elektrisch geheizter, cylindrischer Hohlraum, dessen Temperatur thermoelektrisch gemessen wurde"; mirror spectrometer, fluorspar prism from Rubens, Lummer-Kurlbaum linear bolometer; Du Bois-Rubens galvanometer; prism calibration by Paschen's constants; temperatures referred to the Reichsanstalt nitrogen thermometer. Series I July 1898 in room air (absorption bands of water vapour and CO2); series II in dry, CO2-free air.
+Who measured: Lummer and Pringsheim.
+
+### Measured finding (four items), series I
+- Measurement equation: energy curve E(λ) per wavelength from bolometer deflection, reduced to the normal spectrum; maximum read from the smoothed curve; A = λ_m T, B = E_m T^-5.
+- Data, Tabelle I (p. 33), columns "Absol. Temp. | λ_m beob., ber. | E_m·10^-7 beob., ber. | A = λ_m·T | B = E_m·T^-5 | T = (E_m/B_mittel)^(1/5)": 836.5 | 3.5 | 220.5 | 2928 | 5383e-9 | 837.7; 1087 | 2.61 | 795 | 2837 | 5227e-9 | 1083; 1377 | 2.10 | 2662 | 2892 | 5377e-9 | 1379; 1416 | 2.02 | 3070 | 2860 | 5393e-9 | 1419. "Mittel: 2879 | 5345e-9".
+- Inference: A and B "nahezu constant ..., wie es das Wien'sche Verschiebungsgesetz fordert" (p. 34). With α = 5: c = 5A = 14395, C = 1569e11 (p. 35).
+- Uncertainty: the authors give none as a number; they attribute the spread of B to temperature error (last column: up to 4°). Scatter of A: 2837 to 2928, ±1.6 % around the mean.
+Recomputed (check c7): all A, B and means agree to 3 units in A.
+
+### Series II (p. 39, Tabelle III)
+813.5 to 1426 K; B = E_m T^-5 "mit steigender Temperatur zunahm"; constant with T^-5.2 (B = 1315e-9, A = 2876, c = 14955). The authors suspect this radiator deviated from the black body (larger aperture, cold air inflow) and leave open whether the difference is experimental error (pp. 40-41). The fifth power is therefore confirmed by series I only.
+
+### First systematic deviation from Wien's distribution law (pp. 35-36, IMG)
+- p. 35: the remaining differences between formula and observation exceed 10 % only at the extreme end of the rising (short-wave) branch.
+- p. 36, Tabelle II, from isochromatic lines of series I: λ = 1.21 | 1.96 | 2.20 | 3.63 | 4.96 μ; c = 13510 | 13810 | 14240 | 14800 | 16510; C·10^-11 = 1067 | 1219 | 1449 | 1771 | 2261. "die aus ihnen abgeleiteten Werthepaare C und c zeigen aber einen beträchtlichen Gang."
+- "Ob aber dieser Gang von C und c im Wesen der Strahlung des schwarzen Körpers begründet ist oder von systematischen, schwer controlirbaren Beobachtungsfehlern ... " (p. 36, continued on p. 37). c rises by 22 % from 1.21 to 4.96 μ.
+This is the earliest printed systematic drift found in the prints opened (Paschen 1896, 1897, L&P 1897 report none for a black body). Limit: H. Beckmann's dissertation (Tübingen 1898; not opened) gave c = 24000 near 24 μ, as reported in Verh. 1, 222 and Verh. 2, 164-165. The authors did not claim that the law fails.
+
+### Names used
+"Wien'sche „Verschiebungsgesetz“" (p. 26-28) is the first use of that name found in the prints opened; Wien 1893, 1894, 1896 do not use it. "Hohlraum" for the radiator. No λ^-5 φ(λT) form.
+
+## I. Paschen, April 1899 (source of 14455; not in the task's source list)
+
+- "Über die Vertheilung der Energie im Spectrum des schwarzen Körpers bei niederen Temperaturen. Von Prof. F. Paschen in Hannover. (Vorgelegt von Hrn. Planck.)" Sitzungsber. Preuss. Akad. 1899, pp. 405-420, Gesammtsitzung 27 April.
+- Scan https://archive.org/details/sitzungsberichte1899deutsch ; image n = p+53 (tested n470 = p. 417, n472 = p. 419). IMG: p. 419; pp. 403-406 machine text (OCR).
+- pp. 405-407 (OCR): cavities heated by baths (100-450 °C), strip bolometers made to absorb completely, fluorite prism. Paschen states that his earlier data partly failed to confirm what theory states firmly and made the uncertain part probable; laws (2) λm T = const and (3) J/Jm = f(λ/λm), and the form (4) with α = 5 as the result of Wien's 1896 work.
+- p. 403 (OCR, academy minutes): the measurements between 100 and 450 °C "ergaben die Gültigkeit des Wien'schen Emissionsgesetzes".
+- p. 419 (IMG): λm T means for bolometers II-V 2894, 2892, 2888, 2890; total 2891, highest possible error about 3 per mille. "Darnach ergiebt sich c2 = 5 × 2891 = 14455, mit einem von mir auf 40 geschätzten höchstens möglichen Fehler." "c2 = 14455 μ × Grad der absoluten (oder Celsius-)Skale." He compares Lummer and Pringsheim (2879, 2876; 14395, 14955) and calls the agreement good; Wanner and Paschen found 14440.
+- Four items: measurement equation J = c1 λ^-5 e^{-c2/(λT)}, c2 = 5 λm T; data: the means above (single series tables pp. 408-418 not transcribed here); inference c2 = 14455; uncertainty: author's maximum 40.
+- Check: 5 × 2891 = 14455.
+
+## J. Lummer and Pringsheim, 3 November 1899
+
+### Head
+- "1. Die Vertheilung der Energie im Spectrum des schwarzen Körpers und des blanken Platins; 2. Temperaturbestimmung fester glühender Körper; von O. Lummer und E. Pringsheim. (Vorgetragen in der Sitzung vom 3. November 1899.)" Verh. DPG 1, Nr. 12, pp. 215-235 (end page from the next paper's start on p. 236, OCR; part 1a pp. 215-226). Footnote p. 215: results reported in substance at the Munich Naturforscher meeting, 19 September 1899; assistance of W. Braun.
+- Scan https://archive.org/details/verhandlungende63unkngoog ; printed p = image n(p+11). IMG: pp. 218, 222; others contact sheet and OCR.
+
+### Argument
+Three new series III, IV, V, air dried and freed of CO2. III: cavity with a back wall of small porcelain tubes, to longer waves; IV: better cavity, 621-1646 K; V: a second fluorspar prism (lent by F. Braun, Strassburg) as a control of the dispersion.
+
+### Measured finding (four items), series IV
+- Measurement equation: as in February; A = λ_m T, B = E_m T^-5.
+- Data, Tabelle I (p. 218), columns "Absol. Temp. | λm | Em | A = λm·T | B = Em·T^-5 | T = (Em/Bmittel)^(1/5) | Diff.": 1646 | 1.78 | 270.6 | 2928 | 2246e-17; 1460.4 | 2.04 | 145.0 | 2979 | 2184; 1259.0 | 2.35 | 68.8 | 2959 | 2176; 1094.5 | 2.71 | 34.0 | 2966 | 2164; 998.5 | 2.96 | 21.50 | 2956 | 2166; 908.5 | 3.28 | 13.66 | 2980 | 2208; 723 | 4.08 | 4.28 | 2950 | 2166; 621.2 | 4.53 | 2.026 | 2814 | 2190. "Mittel = 2940 | 2188·10^-17".
+- Inference: "die Wien'schen Gesetze (1) λm T = const = A und (2) Em T^-5 = const = B erfüllt sind" (p. 219).
+- Uncertainty: column Diff. (temperature recomputed from B minus observed): +7.5° at 1646, else within 2.2°; spread of A -4.3 % to +1.4 % (check c8), attributed to the reading of λm. Temperatures above 1000° are extrapolated with the Holborn-Day equation of the thermocouple (p. 219).
+The origin of the number 2940 (step 5 row, chapter entry) is this Table I of November 1899, series IV; series III gives the same A (p. 221), with Em growing as T^5.05.
+
+### Deviation from the distribution law (pp. 221-225)
+- p. 222 (IMG): "Dass die Abweichungen zwischen Theorie und Beobachtung systematischer Natur sind, tritt deutlich hervor, wenn man aus den beobachteten Curven die „isochromatischen Geraden“ ... bildet". c rises with wavelength: series I 13500 to 16500 between 1.2 and 5 μ; series III to about 18500 at 8.3 μ; agrees with H. Beckmann (Diss. Tübingen 1898; cf. H. Rubens, Wied. Ann. 69, 576, 1899), c = 24000 near 24 μ.
+- p. 223 (OCR): deviations "nicht auf zufälligen Beobachtungsfehlern beruhen"; p. 224: isochromates slightly convex toward the 1/T axis; their cavity cannot obey Stefan-Boltzmann, the displacement law and have straight isochromates at once.
+- p. 225 (OCR): on Planck: "Soviel uns scheint, wäre die Planck'sche Theorie erst zwingend, wenn wirklich nachgewiesen werden kann, dass jede von obiger Gleichung abweichende Form zu einem Ausdruck der Entropie führt, der dem Entropiegesetz widerspricht."
+- p. 226 (OCR): F. Paschen (Berl. Sitzungsber. 1899, pp. 405-420), cavities 373-728 K, "innerhalb 2-9 μ in vollkommener Uebereinstimmung mit der Wien-Planck'schen Gleichung". No final judgement: the authors ask for a wider range of temperature and wavelength.
+
+## K. Lummer and Pringsheim, session of 2 February 1900
+
+- "Ueber die Strahlung des schwarzen Körpers für lange Wellen; von O. Lummer und E. Pringsheim." Verh. DPG 2 (1900), Nr. 12a, pp. 163-180. "(Vorgetragen in der Sitzung vom 2. Februar 1900.)" (p. 163, IMG).
+- DATE WARNING (p. 163, footnote, IMG): "Der Inhalt dieser Arbeit ist im Wesentlichen in der Sitzung vom 18. September 1900 der Abteilung für Physik der Naturforscherversammlung in Aachen mitgeteilt worden." The printed text is therefore later than 18 September 1900. Do not date its statements to February 1900. Issue date not seen. The text also names Rayleigh's equation and the Lummer-Jahnke equation (p. 179, IMG). Nr. 12a stands after Nr. 12 (session of 29 June) and before Nr. 13 (session of 19 October).
+- MINUTES of 2 February 1900 (Verh. 2, Nr. 3, p. 37; machine text only: compare with the image before you quote): Thiesen spoke on the law of black radiation; Pringsheim reported the joint experiments with Lummer at long waves; then Planck discussed "im Anschluss an die beiden vorangegangenen Vorträge" the premises of the radiation theory and reported "eine neuerdings von ihm gefundene direkte Deduktion der Strahlungs-Entropie aus dem zweiten Hauptsatz der Thermodynamik". The minutes give no numbers and no wording of Pringsheim.
+- Scan https://archive.org/details/verhandlungende01goog ; printed p = image n(p+10). IMG: pp. 163, 170, 179; other pages machine text (OCR). This volume was not in the task's source list; it was opened to test the step 5 row.
+- pp. 163-166 (OCR): the authors restate their systematic deviations ("Dass diese Abweichungen systematischer Natur sind"), c rising to 18500 at 8.3 μ; against them Paschen, Wanner and Paschen-Wanner find the "Wien-Planck" equation confirmed between 1 and 9 μ; all agree on λm T = A and Em T^-5 = B.
+- Method: a sylvine prism for long waves, isochromates at 12.3 to 17.9 μ (12.3, 13.3, 15.0, 16.5, 17.9), 287 K to about 1770 K (Fig. 1, p. 170, IMG).
+- p. 176 (OCR): "λ T = 2940" used to place the maximum (10.25 μ at 287 K).
+- p. 179 (IMG): "diese Gleichung auch bei den langen Wellen die schwarze Strahlung für niedere Temperaturen darstellt, während sie, wie schon erwähnt, bei den hohen Temperaturen vollständig versagt." The equation is the Wien-Planck formula.
+- "18 μ" of the step 5 row: the measurements reach 17.9 μ (spectrometer, sylvine) and the text says "bis 18 μ" (pp. 176, 179).
+- So: February 1899 is the earliest drift in the prints opened (1.21-4.96 μ, cause left open); November 1899 calls it systematic (to 8.3 μ); the printed text of the February 1900 paper (written after 18 September 1900) states complete failure at long waves and high temperature (12-18 μ). Rubens and Kurlbaum belong to chapter 34 and are not used.
+
+
+### M. Thiesen, session of 2 February 1900 (first print found of the symbol form)
+- "Über das Gesetz der schwarzen Strahlung; von M. Thiesen." Verh. DPG 2, Nr. 5, pp. 65 ff. (p. 65, p. 66 IMG; image n = p+10).
+- p. 66: Wien's law with Boltzmann's gives "1. E = T^5 ψ[λT]", ψ an unknown function. Footnote: "Die hier gegebene Formulierung des Gesetzes fehlt bei Wien." A second footnote calls Wien's derivation not free of objection (three directions; an unproved assumption that compensates the error).
+
+## 6. Inputs from other persons
+
+- Boltzmann 1884 and Stefan 1879: T^4 law (Wien 1893, 1894, 1896; L&P 1897, 1899). Used to fix ϑ^4 scaling and n = 5.
+- Bartoli: radiation pressure cycle (Wien 1893; L&P 1899). Kirchhoff 1860: cavity consequence (Wien 1894; Wien-Lummer 1895; L&P 1897).
+- Clausius, Maxwell, Doppler: second law, pressure, frequency shift.
+- W. A. Michelson 1887: three assumptions reported by Wien 1896 p. 663 (τ = 4ρ/v; λm proportional to 1/√ϑ). Original not opened (NO).
+- H. F. Weber 1888: earlier formula (Wien 1893 p. 62 footnote; Paschen 1896). NO.
+- Lord Rayleigh 1889, Köveslighety: listed by Paschen 1896 pp. 455-457 (OCR). NO.
+- Langley (method, mirrors), Rubens (mirror data, prism), Holborn (thermocouple scale), Lummer-Kurlbaum (bolometer), F. Braun (second prism, Nov 1899), Runge (slit correction, Paschen 1897).
+- Planck: presented the paper of Paschen and Wanner of 12 January 1899 and Paschen's April 1899 paper (heads, OCR; the date of January also in the footnote of p. 419, IMG); L&P Nov 1899 pp. 224-225 discuss Planck's derivation.
+- Ties shown by a document: Wien and Lummer (joint paper 1895; footnote of 1897); Paschen and Wien (letters in both directions, Paschen 1896 p. 492, Wien 1896 p. 669); Lummer and Pringsheim (p. 395 footnote); Helmholtz presented Wien 1893. No document on Helmholtz's influence on the work: quote not obtained. The prints of this report give no letter between Paschen and Planck or between Paschen and Lummer; a letter of Paschen to Planck is in Verh. 2, p. 202, footnote 1 (REPORT 37.4).
+
+## 7. Step 5 rows
+
+| Row | Verdict | Page |
+|---|---|---|
+| Wien P1: λT constant | confirmed | 1893 p. 62 (IMG) |
+| Wien P1: spectrum = T^5 ψ(λT) | content confirmed, symbol form not printed | p. 62; 1894 pp. 157-158 |
+| Wien P2: φ = C λ^-5 e^{-c/λT}, molecular hypothesis | confirmed | 1896 p. 667, p. 665 |
+| Wien: P2 fails at long waves (1899-1900) | corrected: drift Feb and Nov 1899, complete failure printed after 18 Sep 1900 | Verh. 1, 36, 222; Verh. 2, 179 |
+| Paschen: measured energy curves | confirmed | 1896, 1897 |
+| Paschen: exponential law confirmed for 1-8 μm | not in 1896/1897 in that form; L&P Nov 1899 p. 226 (OCR) report Paschen 1899: agreement at 2-9 μ | Verh. 1, 226 |
+| Paschen: constant 14455 | confirmed, from Sitzungsber. 1899 p. 419, not the Wied. Ann. papers | p. 419 (IMG) |
+| L&P P1 pp. 23-41 and 215-235 | first confirmed; second starts p. 215, end page not tested | |
+| L&P P2 Verh. 2, 163-180 | confirmed (scan tested) | |
+| L&P deviations to 18 μ | confirmed (measured to 17.9 μ) | Verh. 2, 179 |
+| L&P λmax T = 2940 | confirmed: Nov 1899 p. 218 | IMG |
+| "Wien's law is two laws" (EVIDENCE l. 2264) | confirmed | |
+
+## 8. Ledger entries
+
+### L33-W01
+- claim: Helmholtz presented Wien's 1893 paper to the Berlin Academy on 9 February 1893.
+- class: act
+- source: Wien, Eine neue Beziehung der Strahlung schwarzer Körper zum zweiten Hauptsatz der Wärmetheorie, Sitzungsber. Preuss. Akad. 1893, pp. 55, 62; first printing.
+- type: D
+- quote: "(Vorgelegt von Hrn. von Helmholtz.)"
+- translation: (Presented by Herr von Helmholtz.) (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1893deut , n74, n81, IMG
+- limits: a presentation is not a statement about who influenced the work.
+
+### L33-W02
+- claim: Wien's 1893 paper states the displacement law in words.
+- class: content of a paper
+- source: as W01, p. 62.
+- type: D
+- quote: "Im normalen Emissionsspectrum eines schwarzen Körpers verschiebt sich mit veränderter Temperatur jede Wellenlänge so, dass das Product aus Temperatur und Wellenlänge constant bleibt."
+- translation: In the normal emission spectrum of a black body every wavelength shifts, when the temperature changes, so that the product of temperature and wavelength stays constant. (translation by the agent)
+- edition opened: as W01, n81, IMG
+- limits: none.
+
+### L33-W03
+- claim: Wien and Lummer proposed a method to test the radiation law with a cavity in 1895.
+- class: tie
+- source: W. Wien and O. Lummer, Methode zur Prüfung des Strahlungsgesetzes absolut schwarzer Körper, Wied. Ann. 56, 451-456, 1895.
+- type: D
+- quote: "Auf diesen Wegen erreicht man Unabhängigkeit von den individuellen Eigenschaften der absorbirenden und emittirenden Oberflächen"
+- translation: In these ways one gains independence from the individual properties of the absorbing and emitting surfaces (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1895_56_11 , n23 (p. 456), IMG
+- limits: proposal only.
+
+### L33-W04
+- claim: Lummer wrote that the 1897 tests were begun with Wien in spring 1896, that Wien left for Aachen, and that Pringsheim joined from autumn 1896.
+- class: tie
+- source: Lummer and Pringsheim, Wied. Ann. 63, 395, footnote 1, 1897.
+- type: D
+- quote: "Diese Untersuchungen waren im Frühjahre 1896 von mir in Gemeinschaft mit Hrn. W. Wien begonnen worden."
+- translation: These investigations were begun by me in spring 1896 together with Mr. W. Wien. (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1897_63 , n412, IMG
+- limits: none.
+
+### L33-W05
+- claim: Wien's 1896 law rests on the hypothesis that each molecule emits one wavelength set by its speed.
+- class: content of a paper
+- source: W. Wien, Ueber die Energievertheilung im Emissionsspectrum eines schwarzen Körpers, Wied. Ann. 58, 665, 1896.
+- type: D
+- quote: "Wir machen die Hypothese, dass jedes Molecül Schwingungen einer Wellenlänge aussendet, die nur von der Geschwindigkeit des bewegten Molecüls abhängt und deren Intensität eine Function dieser Geschwindigkeit ist."
+- translation: We make the hypothesis that each molecule emits oscillations of one wavelength which depends only on the speed of the moving molecule, with an intensity that is a function of this speed. (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_58_4 , n78, IMG
+- limits: none.
+
+### L33-W06
+- claim: Wien printed that Paschen had found the same form independently and allowed him to report it.
+- class: tie
+- source: as W05, p. 669.
+- type: D
+- quote: "war unabhängig davon von Hrn. Prof. Paschen die Formel"
+- translation: independently of this, Professor Paschen had [found] the formula (translation by the agent)
+- edition opened: as W05, n82, IMG
+- limits: see W07 for Paschen's wording of the order.
+
+### L33-W07
+- claim: Paschen printed that Wien answered their letter by writing that Wien had derived the law earlier.
+- class: tie
+- source: F. Paschen, Ueber Gesetzmässigkeiten in den Spectren fester Körper, Wied. Ann. 58, 492, 1896.
+- type: D
+- quote: "Hr. W. Wien, dem ich dies mittheilte, schrieb mir, dass er genau das gleiche Gesetz mit dem Werthe a = 5 aus einigen Annahmen über die Erregung der Schwingungen für den absolut schwarzen Körper schon früher abgeleitet habe"
+- translation: Mr. W. Wien, to whom I reported this, wrote to me that he had already earlier derived exactly the same law, with a = 5, from some assumptions on the excitation of the oscillations, for the absolutely black body (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1896_58_3 , n81, IMG
+- limits: the letter itself is not seen.
+
+### L33-W08
+- claim: In 1897 Paschen concluded from their data only that the exponent for a black body can be at most 5.24.
+- class: content of a paper
+- source: F. Paschen, Wied. Ann. 60, 711, 1897.
+- type: D
+- quote: "Die Versuche rechtfertigen nur den Schluss, dass α für den absolut schwarzen Körper höchstens 5,24 sein kann."
+- translation: The experiments justify only the conclusion that α for the absolutely black body can be at most 5.24. (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1897_60_4 , n136, IMG
+- limits: none.
+
+### L33-W09
+- claim: Lummer and Pringsheim reported on 3 February 1899 a marked drift of the constants of the exponential formula with wavelength.
+- class: content of a paper
+- source: O. Lummer and E. Pringsheim, Die Vertheilung der Energie im Spectrum des schwarzen Körpers, Verh. DPG 1, 36, 1899.
+- type: D
+- quote: "die aus ihnen abgeleiteten Werthepaare C und c zeigen aber einen beträchtlichen Gang."
+- translation: but the pairs of values C and c derived from them show a considerable drift. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende63unkngoog , n47, IMG
+- limits: the authors leave open whether the cause is error.
+
+### L33-W10
+- claim: On 27 April 1899 Planck presented Paschen's cavity paper, which gives c2 = 14455.
+- class: act
+- source: F. Paschen, Sitzungsber. Preuss. Akad. 1899, 405, 419.
+- type: D
+- quote: "Darnach ergiebt sich c2 = 5 × 2891 = 14455, mit einem von mir auf 40 geschätzten höchstens möglichen Fehler."
+- translation: From this follows c2 = 5 × 2891 = 14455, with a maximum possible error that I estimate at 40. (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1899deutsch , n472 (p. 419), IMG; the line "Vorgelegt von Hrn. Planck" OCR
+- limits: none.
+
+### L33-W11
+- claim: On 3 November 1899 Lummer and Pringsheim called the deviations from the formula systematic.
+- class: judgement in print
+- source: Verh. DPG 1, 222, 1899.
+- type: D
+- quote: "Dass die Abweichungen zwischen Theorie und Beobachtung systematischer Natur sind, tritt deutlich hervor"
+- translation: That the deviations between theory and observation are systematic shows clearly (translation by the agent)
+- edition opened: as W09, n233, IMG
+- limits: Paschen's cavity data of 1899 disagreed.
+
+### L33-W12
+- claim: In a text printed after 18 September 1900, headed as a lecture of 2 February 1900, Lummer and Pringsheim wrote that the Wien-Planck formula fails completely at long waves for high temperatures.
+- class: judgement in print
+- source: O. Lummer and E. Pringsheim, Verh. DPG 2, 179, 1900.
+- type: D
+- quote: "während sie, wie schon erwähnt, bei den hohen Temperaturen vollständig versagt."
+- translation: whereas, as already mentioned, it fails completely at the high temperatures. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog , n189, IMG
+- limits: long waves 12-18 μ; footnote p. 163 refers to 18 September 1900; issue date not seen.
+
+### L33-W13
+- claim: Paschen judged in April 1899 that Lummer and Pringsheim's values agree well with Paschen's own.
+- class: judgement in print
+- source: F. Paschen, Sitzungsber. Preuss. Akad. 1899, 419.
+- type: D
+- quote: "erscheint die Übereinstimmung mit meinem Werthe gut."
+- translation: the agreement with my value appears good. (translation by the agent)
+- edition opened: https://archive.org/details/sitzungsberichte1899deutsch , n472, IMG
+- limits: compares constants only.
+
+### L33-W14
+- claim: Thiesen printed the displacement law as E = T^5 ψ(λT) and wrote that this formulation is absent in Wien.
+- class: judgement in print
+- source: M. Thiesen, Über das Gesetz der schwarzen Strahlung, Verh. DPG 2, 66, 1900.
+- type: D
+- quote: "Die hier gegebene Formulierung des Gesetzes fehlt bei Wien."
+- translation: The formulation of the law given here is absent in Wien. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog , n76, IMG
+- limits: "first" holds only for the prints opened.
+
+## 9. Episode proposals
+
+1. Situation: 1895, Wien and Lummer print a proposal for a cavity with a hole (Ann. 56, 451). Work: Lummer begins tests with Wien in spring 1896; Pringsheim joins in autumn 1896. Consequence: total radiation of the cavity agrees with T^4 (signed 21 October 1897), then spectra (3 February 1899). No motive stated beyond the printed text.
+2. Situation: May 1896, Paschen signs a paper that ends with the report of Wien's letter. Work: Wien signs his derivation in June 1896. Consequence: January 1897, Paschen writes that the experiments justify only α at most 5.24.
+3. Situation: 3 February 1899, a drift in c appears. Work: air dried, new cavity, second prism; 3 November 1899 the drift is called systematic. Consequence: 2 February 1900, Pringsheim reports on long waves and Planck answers in the same meeting (minutes, p. 37, OCR); the printed text on long waves is later than 18 September 1900. Chapter 34 follows.
+
+## 10. Not found, not legible, gaps
+
+- A print of λ^-5 φ(λT) as a symbol: not found in the prints read (Thiesen 1900 prints T^5 ψ(λT)). Planck's papers: other agent. Several prints read as machine text or in part.
+- Kirchhoff 1860, Stefan 1879 originals: other task. Michelson 1887, Weber 1888, Lommel 1877: NO.
+- Wien's and Paschen's letters: only the printed reports.
+- Holborn: no document of a tie with Wien on radiation beyond the thermocouple calibration cited by L&P 1897 (OCR).
+- Who operated the apparatus: the prints name the authors and W. Braun (assistant, Nov 1899; OCR).
+- Print dates of Ann. 58 issues 3 and 4: not seen.
+- L&P note of 1900, Ann. (4) 3, 159: OCR only; it recomputes the 1897 temperatures on the Holborn-Day scale, mean C 123.8 (OCR, check before use) instead of 116.
+- Issue date of Verh. 2, Nr. 12a and Nr. 5: not seen.
+- Paschen April 1899: single-series tables pp. 408-418 not transcribed; only p. 419 image read.
+- Pages seen only as contact sheets or OCR are marked in each section.
+
+## 11. Sites and tools
+
+archive.org (full text, page images /page/nK_w800.jpg, advancedsearch); api.crossref.org (DOI 10.1002/andp.18952921103, 10.1002/andp.18842580616). No site refused a request. Check scripts: code/ch33/step6-checks/wien/ c1-c8, all end in PASS. Scratch: ~/AppData/Local/Temp/claude/s/ch33/wien/.
+
+## REPORT 37.4 Planck on radiation, and Boltzmann's replies (file ch33-planck.md)
+
+STATUS: COMPLETE
+
+# Chapter 33, source report: Planck on radiation (Berlin communications 1-5, Annalen 1900, Boltzmann's replies)
+
+Access marks: IMG = read on the page image; OCR = machine text only; reprint is named as such. Scripts: code/ch33/step6-checks/planck/ (constants.py, entropy.py, reversal.py, resonator.py), all end in PASS.
+
+## 1. Summary for the main agent
+
+**Sequence.** Comm. 1 (4 Feb 1897, pp. 57-68): conjecture that a resonator without friction acts one-sidedly on radiation; equations only, no proof, no entropy. Boltzmann I (17 June 1897): Maxwell's equations are time-reversible; the one-sidedness comes from the chosen initial state. Comm. 2 (8 July 1897): Planck answers by name; reversal is a singular case that his regularity condition excludes. Boltzmann II (18 Nov 1897): that condition proves nothing. Comm. 3 (16 Dec 1897, pp. 1122-1145): spherical cavity; claims reversal "absolutely excluded" (p. 1139). Boltzmann III (3 March 1898): Planck reversed the wrong quantity; the true reverse satisfies all his equations (script reversal.py confirms this). Comm. 4 (7 July 1898, pp. 449-476): Planck concedes by name, "in seiner allgemeinen Form falsch" (p. 475), and introduces "natural radiation" (p. 469) as a hypothesis; an entropy for one special system. Comm. 5 (18 May 1899, pp. 440-480): any cavity; entropy S = -(U/(aν)) log(U/(ebν)); Wien's distribution; a, b, natural units; claims that Wien's law follows necessarily (p. 477). Annalen 1 (received 7 Nov 1899, pp. 69-122): revised account; credits an oral remark of Boltzmann (p. 88). Annalen 1, 719-737 (signed March 1900): retracts that the second law alone fixes the entropy; new argument with n resonators. 19 October 1900: doubts its premise.
+
+**For chapters 34 and 36.** u_ν = (8πν²/c³)U. Planck's route and a modern proof with stated assumptions are in Q1. Planck prints it as 𝔎 = ν²U/c² and 𝔲 = 8π𝔎/c; I saw no page with the one-line modern form.
+
+**Flags against the usual statement, step 5 and the chapter entry.**
+1. Planck did not "prove irreversibility" in 1897. The 1897 proof was withdrawn in 1898. The later proof rests on a hypothesis assumed for all times.
+2. The dispute is a tie in print in both directions. Step 5 had not seen Planck's answers: they are comm. 2 and comm. 4 § 26.
+3. New direct contact: an oral remark of Boltzmann to Planck, printed in a paper received on 7 November 1899 (Ann. 1, p. 88). That it came after 18 May 1899 is an inference. No place or date is printed.
+4. Planck himself likens natural radiation to Boltzmann's "molecular disorder" (Ann. 1, p. 75).
+5. The claim of necessity of Wien's law has three stages (May 1899, March 1900, October 1900), not one claim and one withdrawal (row R4 corrected).
+6. Gap located: the n-resonator step requires the same function f for n resonators as for one. That premise, not the second law, gives f ∝ 1/U.
+7. b = 6.885e-27 confirmed (inputs give 6.8867e-27: rounding). Planck's b is the later h, not Wien's displacement constant.
+8. Boltzmann I in the first printing spells "Consequenzen"; the step 5 quote has the reprint's "Konsequenzen".
+9. Boltzmann III was read only in the 1909 reprint.
+
+## 2. Heads
+
+| paper | journal, pages | dates as printed | scan item | image index | tested on |
+|---|---|---|---|---|---|
+| Planck comm. 1 | Sitzungsber. 1897, 57-68 | session 4 Feb | sitzungsberichte1897deutsch | page + 17 | pp. 57, 58 |
+| Boltzmann I, "Über irreversible Strahlungsvorgänge" | same, 660-662 | session 17 June, issued 24 June | sitzungsberichte1897deutsch | page + 29 | pp. 660, 661 |
+| Planck comm. 2 | Sitzungsber. 1897, 715-717 | session 8 July | sitzungsberichte1897deut | page - 677 | pp. 715-717 |
+| Boltzmann II | same, 1016-1018 | session 18 Nov | sitzungsberichte1897deut | page - 669 | pp. 1016, 1018 |
+| Planck comm. 3 | same, 1122-1145 | session 16 Dec | sitzungsberichte1897deut | page - 669 | pp. 1125, 1139 |
+| Boltzmann III, "Über vermeintlich irreversible Strahlungsvorgänge" | Berl. Ber. 1898, 182-187; read in WA 3 (1909), 622-628 | session 3 March | wissenschaftliche-abhandlungen | n641-n647 | pp. 622, 628 |
+| Planck comm. 4 | Sitzungsber. 1898, 449-476 | session 7 July | sitzungsberichte1898deut | page - 435 | pp. 450, 468, 475 |
+| Planck comm. 5 | Sitzungsber. 1899, 440-480 | session 18 May, issued 1 June | sitzungsberichte1899deutsch | page + 57 | pp. 478-480 |
+| Planck, journal version | Ann. Phys. (4) 1, 69-122 (1900) | received 7 Nov 1899 | sim_annalen-der-physik_1900_1_1 | page + 12 | pp. 69, 88, 122 |
+| Planck P6 | Ann. Phys. (4) 1, 719-737 | signed March 1900, received 22 March 1900 | sim_annalen-der-physik_1900_1_4 | page - 621 | pp. 719, 729-733 |
+| Planck P7 | Verh. D. Phys. Ges. 2, 202-204 | presented 19 Oct 1900 | verhandlungende01goog | page + 10 | pp. 202, 203 |
+
+Scan URLs: https://archive.org/details/ followed by the item name. Dates not listed (receipt, issue) are not printed on the pages read.
+
+## 3. Symbols (comm. 5 and the Annalen papers)
+
+| symbol | meaning in the paper | unit | first page | modern |
+|---|---|---|---|---|
+| f(t) | electric moment of the resonator dipole | esu cm | 441 | p(t) |
+| Z | component of the exciting electric field along the resonator | esu | 441 | E_z |
+| ν (ν0) | frequency, cycles per second | 1/s | 441 | ν |
+| σ | logarithmic decrement of the amplitude | 1 | 441 | γ/(2ν) |
+| U | energy of the resonator | erg | 441 | U |
+| 𝔍_ν | intensity of the exciting vibration (spectrum of Z²) | esu² s | 449-451 | S_E(ν) |
+| 𝔎 | intensity of one linearly polarised ray, per frequency | erg cm^-2 per steradian | 455-460 | B_ν/2 |
+| K | total intensity in one direction | erg cm^-2 s^-1 sr^-1 | 456 | B |
+| u, 𝔲 | energy density; per unit frequency | erg cm^-3; erg s cm^-3 | 457; 471 | u; u_ν |
+| E_λ | total unpolarised intensity per wavelength | erg cm^-3 s^-1 sr^-1 | 475 | B_λ |
+| S; 𝔏, L | entropy of a resonator; entropy radiation | erg/°C | 465-466 | S |
+| ϑ | temperature (absolute) | °C | 470 | T |
+| a | universal constant in the entropy | s °C | 465 | h/k |
+| b | universal constant in the entropy | erg s | 465 | h |
+| Communications 3-4: F, φ(t), f(t), T | field potential, incoming-wave function, dipole moment, 2R/c | | 1135-1137 | |
+
+## 4. Page map and 5. chains
+
+The page map and the chains are in the sections below: communications 1-4 (sheets), the dispute, natural radiation and the journal version, Q1, communication 5 (page by page), P6 (section by section, with the gap), P7, constants.
+
+Chain of the main result of comm. 5: resonator (1) -> natural radiation -> (22) -> (34)/(49) -> entropy (41), postulated -> entropy increase § 18 -> equilibrium (50) gives 1/ϑ = dS/dU -> (51)-(55) Wien's distribution. A PhD reader can check every step except two: (41) is chosen, not derived; necessity is inferred from a failed search. A modern proof must add a probability model of the field and the limit σ -> 0; no proof of necessity can exist from these premises, since other entropy functions also satisfy the second law (P6 p. 730).
+
+## 6. Inputs from other persons
+
+G. Kirchhoff (cavity theorem, comm. 5 p. 472 ff.); L. Boltzmann (T^4 law 1884, p. 474-475; molecular disorder, Ann. p. 75; oral remark, Ann. p. 88); W. Wien (Wied. Ann. 52, 133, 1894: comm. 5 p. 472; distribution law Wied. Ann. 58, 662, 1896: p. 475); F. Paschen (Wied. Ann. 60, 662, 1897; with H. Wanner, Berl. Ber. 12 Jan 1899; constant 14455, Berl. Ber. 27 April 1899); O. Lummer and E. Pringsheim (T^4, Wied. Ann. 63, 395, 1897; Verh. DPG 3 Feb 1899); F. Kurlbaum (Wied. Ann. 65, 754, 1898); F. Richarz and O. Krigar-Menzel (gravitation constant, 1898); E. Wiedemann (temperature of radiation, 1888, footnote); E. Zermelo (comm. 1 footnote); Thiesen (rival formula, P6 pp. 719, 731). Classes: Boltzmann = tie; all others = use of work.
+
+## Communications 1 to 4: heads and sheets
+
+All: Max Planck, "Über irreversible Strahlungsvorgänge", Sitzungsber. Preuss. Akad. Berlin; first printing; scans on archive.org. "Session" is the date of the class meeting. Issue dates were not recorded from these scans.
+
+| No. | session | pages | scan item, image index | IMG pages |
+|---|---|---|---|---|
+| 1 | 4 Feb. 1897 | 57-68 | sitzungsberichte1897deutsch, n74-n85 (p.57 = n74) | 57, 58 |
+| 2 | 8 July 1897 | 715-717 | sitzungsberichte1897deut, n38-n40 | all |
+| 3 | 16 Dec. 1897 | 1122-1145 | sitzungsberichte1897deut, n453-n476 (p.1122 = n453) | 1125, 1135, 1139 |
+| 4 | 7 July 1898 | 449-476 | sitzungsberichte1898deut, n14-n41 (p = K+435) | 450, 468, 469, 475, 476 |
+
+Comm. 1. p. 57: the task is to derive one-sided changes from conservative actions; § 2: not yet solved in a single case. p. 58: kinetic gas theory gives no one-sidedness because states recur (footnote: Zermelo 1896, Boltzmann 1896-97). p. 58, § 3: "Einen lediglich aus conservativen Wirkungen bestehenden und dennoch einseitig verlaufenden Vorgang glaube ich erblicken zu müssen in den Wirkungen, welche ein ohne inneren Reibungs- oder Leitungswiderstand schwingender Resonator auf die ihn erregende Welle ausübt." Same page: the empty mirror cavity is exactly reversible, so no stationary state is reached. pp. 60-68 (OCR): expectation that the resonator evens out intensity and colour (flywheel comparison, p. 60); resonator equation (1), (6); Fourier solution (11)-(23); the wave after the resonator, (24)-(33). p. 68: further conclusions are announced for a second communication. No entropy function and no proof of one-sidedness is in this paper.
+
+Comm. 2. Answer to Boltzmann (section "The dispute" below).
+
+Comm. 3. p. 1123 (OCR): Planck calls the claim of comm. 1 a "Vermuthung" and lists three properties an irreversible process must have: no direct reversal; no return to an earlier state; a stationary state after long times. Special case: spherical waves, resonator at the centre of a mirror sphere. §§ 1-7 fields and the empty sphere; §§ 8-16 with resonator: (18)-(24), solution (26)-(27), § 12 reversal (p. 1139, later withdrawn), §§ 13-16 roots and smoothing of intensity "for waves not tuned to the system". p. 1125 (IMG): the processes have all essential properties of irreversible processes if certain special cases are excluded; the same is made "probable" for any cavity and many resonators.
+
+Comm. 4. Introduction p. 449-450: irreversibility needs (a) a mathematical rule that excludes the special radiations and (b) "die physikalische Hypothese" that natural processes always obey it. Sections: spectral intensity for variable radiation; resonator equation; §§ 22-23 natural radiation, (69), (70) U = I_0 - (dI_0/dt)/(2σν_0), (74) wave after the resonator; § 23 p. 471 (OCR): intensity fluctuations behind the resonator are smaller than before it; § 24 p. 471-473 (OCR): an "entropy" of the sphere-and-resonator system, dS_total/dt > 0, valid only for this special system ("ohne jedoch damit derselben Function für allgemeinere Strahlungsvorgänge irgend eine Bedeutung zuschreiben zu wollen", p. 471); § 25 p. 473-475 (OCR): the integral equations cannot satisfy (69) for all times, so the hypothesis must rest on finer properties of the radiating centres; § 26 the concession to Boltzmann (IMG).
+
+Gap in comm. 4 as an argument: (69) is assumed for all times; § 25 shows that the solution used cannot keep it for all times. Planck states this and answers that the integral solution holds only for limited times. An exact theory needs a statement about which fields keep the decorrelation, which the print does not give.
+## The dispute, Berlin Academy 1897-98 (Boltzmann's three notes, Planck's two answers by name)
+
+Scans: B-I sitzungsberichte1897deutsch n689-n691 (pp. 660-662; n689 and n690 IMG, n691 OCR); P-2 sitzungsberichte1897deut n38-n40 (pp. 715-717, IMG all three); B-II same volume n347-n349 (pp. 1016-1018; 1016 and 1018 IMG, 1017 OCR); P-3 same volume pp. 1122-1145 (n453 ff.; p. 1135 = n466 and p. 1139 = n470 IMG); B-III wissenschaftliche-abhandlungen n641-n647 = WA 3 pp. 622-628, no. 127 (n641, n647 IMG, rest OCR) REPRINT (1909): the first half-year 1898 of the Sitzungsberichte was not found on archive.org (advancedsearch identifier:sitzungsberichte1898* gives 3 items, none for Jan.-June of the Prussian Academy); P-4 sitzungsberichte1898deut (§ 26 pp. 475-476 = n40-n41, IMG).
+
+Sequence (dates as printed):
+1. 4 Feb. 1897, Planck, comm. 1 (pp. 57-68). p. 58 (IMG): a resonator without resistance in a mirror cavity is "ein lediglich aus conservativen Wirkungen bestehenden und dennoch einseitig verlaufenden Vorgang" (the wording "glaube ich erblicken zu müssen"); The footnote of p. 58 (IMG) cites Zermelo and Boltzmann 1896-97.
+2. 17 June 1897 (issued 24 June), Boltzmann I. p. 660: "Den Consequenzen aber, welche er daraus für die Erklärung oder schematische Darstellung irreversibler Vorgänge zieht, kann ich nicht beipflichten." OBJECTION 1: Maxwell's equations with resonators without Joule heat stay satisfied if time and all magnetic quantities are reversed; a conducting resonator is only part of the mirror boundary. p. 661: "Alle Einseitigkeiten, welche Hr. Planck in der Wirkung der Resonatoren findet, rühren also daher, dass er einseitige Anfangsbedingungen wählt." Analogy: a fixed sphere hit by parallel small balls. p. 662 (OCR): no entropy expression and no proof of one-sidedness is given; only a specially chosen excitation.
+3. 8 July 1897, Planck, comm. 2 (pp. 715-717). p. 715: "Hr. L. Boltzmann einen Aufsatz vorgelegt, in welchem er die Schlussfolgerungen ... für unzulässig erklärt. Im Folgenden beabsichtige ich klarzustellen, dass es sich hiebei nur um eine missverständliche Deutung der von mir entwickelten Theorie handelt." ANSWER: the exciting primary wave at the resonator is assumed finite and continuous at all times; reversal turns the emitted spherical wave into a primary wave that is unbounded there. p. 716: "Der Boltzmann'sche Einwand bezieht sich also auf einen singulären Fall, der in meiner Theorie von vorneherein ausdrücklich ausgeschlossen ist". p. 717: F = f(t - r/c)/r + g(t + r/c)/r, the regularity condition makes g = 0: "Dieser Satz bildet in gewissem Sinne den Kernpunkt meiner Theorie". Ends: his way offers more prospect than the view "welche die Bedingungen der Irreversibilität ausschliesslich in den Anfangszustand der Welt verlegt."
+4. 18 Nov. 1897, Boltzmann II (pp. 1016-1018). p. 1016: the scattering calculations are correct ("deren Richtigkeit ich niemals in Zweifel gezogen habe"); but with Planck's kind of side condition one gets irreversibility in mechanics too. p. 1017 (OCR): in a closed mirror cavity the reverse is always possible; "Nur darf man diese Sätze nicht so auffassen, als ob Hr. Planck einen Grund für seine Ansicht angeführt hätte." p. 1018: OBJECTION 2 in three points: (1) conducting resonators are part of the wall, so they cannot create irreversibility; (2) mechanical models of the ether exist mathematically, so Planck's claim would refute Poincaré; (3) "Ebenso wie in der Gastheorie könnte man auch bei der Strahlung einen wahrscheinlichsten Zustand bestimmen ... Doch kann die Unmöglichkeit hievon bei der Strahlung so wenig wie in der Gastheorie bewiesen werden."
+5. 16 Dec. 1897, Planck, comm. 3 (pp. 1122-1145): resonator at the centre of a spherical mirror cavity. Boltzmann is NOT named (machine text searched with several spellings, pp. 1122-1145). p. 1135: F = [φ(t - r/c) - φ(t + r/c)]/r + f(t - r/c)/r, (19)-(20). (24): φ(t + T) - φ(t) = f(t), T = 2R/c (p. 1137, OCR). § 12, p. 1139 (IMG): "eine Umkehrung des hier behandelten Strahlungsvorgangs absolut ausgeschlossen ist." p. 1125 (IMG): the processes "thatsächlich alle wesentlichen Eigenschaften irreversibler Processe besitzen, vorausgesetzt, dass man gewisse specielle Fälle ausschliesst."
+6. 3 March 1898, Boltzmann III, "Über vermeintlich irreversible Strahlungsvorgänge" (Berl. Ber. 1898, pp. 182-187; read in WA 3, 622-628). OBJECTION 3: p. 622 "Daß er aber aus seinen Formeln die Irreversibilität des betreffenden Vorganges ableiten zu können glaubt, scheint mir auf einem Versehen zu beruhen". Planck reversed the exciting force; the true reverse is f_u(t) = f(-t), φ_u(t) = -φ(-t) - f(-t), which satisfies all his equations. p. 628 example: a resonator that rings down into a medium at rest; reversed, waves run in and excite it.
+7. 7 July 1898, Planck, comm. 4, § 26 (pp. 475-476, IMG). THE CONCESSION: "Diese Bedingung ist jedoch, — worauf Hr. L. Boltzmann inzwischen hingewiesen hat — für die Umkehrung unwesentlich ... Aus diesem Grunde ist der an die Nichterfüllbarkeit einer unwesentlichen Bedingung geknüpfte Beweis der Unmöglichkeit lückenhaft und dem entsprechend auch der am Eingang dieses Paragraphen citirte Satz in seiner allgemeinen Form falsch." p. 476: f_u(t) = f(-t), φ_u(t) = -φ(-t) - f(-t): "Es gibt also in der That zu jedem Strahlungsvorgang einen correspondirenden, der die vollständige Umkehrung desselben vorstellt." New statement: if a resonator is excited at some time by natural radiation of variable intensity, the reverse process is excluded for all later times "so lange die erregende Welle die Eigenschaften der natürlichen Strahlung behält".
+
+Check (reversal.py, PASS): Boltzmann's pair satisfies (24) and gives F_u(t,r) = F(-t,r); Planck's pair φ_u(t) = -φ(-t) of December 1897 does not satisfy (24).
+
+What Planck changed: (a) he dropped the absolute exclusion of reversal; (b) he moved irreversibility from the equations plus a regularity condition to the added hypothesis of natural radiation (comm. 4, § 22); (c) he kept: no change of the rest of comm. 3 ("Im Übrigen wird dadurch aber keine Änderung der Darstellung bedingt").
+Boltzmann's point 3 of Nov. 1897 (most probable state, disorder) is close to what natural radiation became; no print read says that Planck took it from that point (inference only; do not state it).
+Verdict on the class: tie, in print in two directions by name (B -> P three times; P -> B in comm. 2 and comm. 4). No letter seen on this subject by this task. Contact outside the prints: the oral remark of Ann. 1, p. 88 (section "Natural radiation"); Planck recalls a private correspondence (REPORT 37.1, type R).
+## Natural radiation (question 2) and Ann. Phys. (4) 1, 69-122
+
+### Head of the journal version
+Max Planck, "Ueber irreversible Strahlungsvorgänge", Ann. Phys. (4) 1 (1900), 69-122. Head note p. 69: from the Berlin communications of 4 Feb. 1897, 8 July 1897, 16 Dec. 1897, 7 July 1898, 18 May 1899 and a lecture at the 71st Naturforscher-Versammlung in Munich, "für die Annalen bearbeitet vom Verfasser". p. 122: "(Eingegangen 7. November 1899.)". Issue date: not seen. Scan sim_annalen-der-physik_1900_1_1, image index K = page + 12. IMG: pp. 69, 75, 88, 90, 91, 122; rest of what is cited: OCR.
+
+### Where and when
+First print of the name and of a definition: communication 4 (session 7 July 1898), p. 450 announces "die Einführung des Begriffs der natürlichen Strahlung" (IMG); § 22, pp. 468-469, defines it (IMG). The word does not occur in the two 1897 volumes (machine-text search, 0 hits).
+
+Definition of July 1898 (conditions (69), p. 468): Planck first shows that the resonator energy U is NOT fixed by the intensity of the exciting wave ("dass ein bestimmter allgemein gültiger Zusammenhang ... garnicht existirt", p. 468). He then assumes that the sums over the fluctuating parts xi, eta of the Fourier amplitude-phase products, weighted with the resonance factors gamma and gamma^2, vanish: "als nächstliegende Annahme die wählen, dass Σ η_n γ = 0, Σ ξ_{n,a} γ = 0, Σ η_{n,a} γ = 0, Σ ξ_{n,a} γ^2 = 0, Σ η_{n,a} γ^2 = 0". p. 469: "eine jede Strahlung, welche diesen Gleichungen Genüge leistet, als »natürliche Strahlung«, dagegen jede andere als »auf den Resonator abgestimmt« bezeichnen". Result (70): U = I_0(t) - (1/(2σν_0)) dI_0/dt, where this I_0 is Planck's spectral intensity of July 1898 (his normalisation makes U = I_0 for steady radiation).
+
+Form of May 1899 (p. 451-453, n508-n510, OCR) and of the Annalen (§ 9, pp. 89-91, IMG pp. 90-91): p. 90: "Die Hypothese, welche wir jetzt als die nächstliegende und wohl einzig mögliche einführen ... besteht in der Annahme, dass bei der Berechnung von U_0 ... für die schnell veränderlichen Grössen C_{ν+μ}C_ν sin(θ_{ν+μ} - θ_ν) und C_{ν+μ}C_ν cos(...) ... ohne merklichen Fehler ihre langsam veränderlichen Mittelwerte ... gesetzt werden können." p. 91: "wollen wir jede Art Strahlung, auf welche die hier eingeführte Hypothese passt, als »natürliche« Strahlung bezeichnen." Second wording, p. 91: the deviations of the unmeasurable fast quantities from their measurable slow means "gänzlich unregelmässig sind".
+
+What it assumes (statement by the agent): the products of Fourier amplitudes and phase differences that cannot be measured may be replaced by their local average over neighbouring frequencies, in every place where the resonator samples them. It is a condition on the exciting wave, not a theorem; it must hold at all later times. A modern statement is: the field is a stationary (or slowly varying) random process whose Fourier components at different frequencies have no fixed phase relation on the scale of the resonance width.
+
+### Link to Boltzmann's gas theory (new for the chapter)
+Ann. p. 75 (IMG): the second law is rescued in gas theory by "eine besondere Hypothese ... in der Ausdrucksweise von L. Boltzmann die Hypothese der »molecularen Unordnung«" (footnote: Vorlesungen über Gastheorie 1, p. 21, 1895 [the year as printed]). Same page: for natural radiation between mirror walls "würde sich übrigens wahrscheinlich eine ganz ähnliche Schwierigkeit ... ergeben, falls man auf die Natur der ... elementaren Oscillatoren näher eingehen wollte". Planck names an analogy; he does not write that natural radiation is taken from Boltzmann.
+
+### Boltzmann's oral remark (new; direct tie evidence)
+Ann. p. 88, footnote 1 to the deduction of the spectral intensity (IMG): "Diese Deduction ist gegen die frühere Darstellung (Sitzungsber. d. k. Akad. d. Wissensch. zu Berlin vom 18. Mai 1899, p. 450), Dank einer mündlichen Bemerkung des Hrn. Boltzmann, etwas verändert worden."
+Meaning: before 7 Nov. 1899 Boltzmann said something to Planck by word of mouth that changed one deduction of the paper of 18 May 1899 (after that day: inference). The print gives no place and no date. A meeting at the Munich assembly of 1899 is NOT shown by this text; do not state it.
+
+### Differences from communication 5 that matter here
+- Deduction of the spectral intensity changed (footnote above).
+- Introduction compares with gas theory and molecular disorder (p. 75).
+- Unchanged: the necessity claim for Wien's law (p. 117-118, n129-n130, OCR: "Ich habe mich wiederholt bemüht ..."; "die Grenzen der Gültigkeit dieses Gesetzes ... mit denen des zweiten Hauptsatzes ... zusammenfallen"), the constants a = 0.4818e-10, b = 6.885e-27, c = 3.00e10, f = 6.685e-8 and the four units 4.13e-33 cm, 5.56e-5 g, 1.38e-43 s, 3.50e32 °C (p. 121-122; p. 122 IMG).
+## Question 1: resonator energy U and radiation density u_nu (for chapters 34 and 36)
+
+Result: u_ν = (8πν²/c³) U, Gaussian units, u_ν = energy per volume per unit frequency (all directions, both polarisations), U = mean energy of one linear resonator of frequency ν. The damping decrement σ drops out.
+
+### A. Planck's route (communication 5; same in Ann. 1, §§ 1-10 and following)
+| step | content | equation, page | assumption |
+|---|---|---|---|
+| 1 | resonator f'' + 2σν f' + 4π²ν² f = (3c³σ/(4π²ν)) Z | (1), p. 441 | dipole small against the wavelength; damping only by radiation; σ small |
+| 2 | energy U = K f²/2 + L f'²/2, K = 16π⁴ν³/(3c³σ), L = 4π²ν/(3c³σ) | (2)-(3), p. 441-442 | |
+| 3 | Z as Fourier integral on 0<t<T, forced solution with phase γ, cot γ ≈ 2π(ν0-ν')/(σν0) | (5)-(6), OCR | narrow resonance |
+| 4 | U0 as a double integral over pairs of partial waves; unmeasurable products replaced by their means | pp. 451-453 | natural radiation |
+| 5 | dU/dt + 2σνU = (3c³σ/(16π²ν)) 𝔍 | (22), p. 455 (IMG) | 𝔍 "slowly variable" |
+| 6 | constant 𝔍: U = 3c³𝔍/(32π²ν²) | p. 455 | stationary |
+| 7 | unpolarised isotropic field: 𝔍 = (32π²/(3c)) 𝔎, 𝔎 = intensity of one polarised ray | p. 460 (IMG) | ∫sin²ϑ dΩ = 8π/3 |
+| 8 | 𝔎 = ν²U/c²; u_ν = 8π𝔎/c | (34) p. 461, (49) p. 470; pp. 471 | |
+Together: U = c²𝔎/ν² = c³u_ν/(8πν²). Every step follows; step 4 is a hypothesis, not a result.
+
+### B. Modern derivation (by the agent; NOT from the source)
+Assumptions: (1) the dipole model of step 1 (first-order damping; the Abraham-Lorentz third derivative is reduced to it for σ << 1); (2) Z(t) is a zero-mean, wide-sense stationary random process with one-sided spectral density S(ν), continuous at ν0 and nearly constant over the width σν0/(2π); ensemble means equal time means (ergodicity, an assumption); (3) the field is isotropic and unpolarised; (4) the transient has decayed (t >> 1/(σν0)).
+1. Linear response: f has spectrum |H(ν)|² S(ν), H = (3c³σ/(4π²ν0)) / (4π²(ν0²-ν²) + 4πiσν0ν).
+2. U = ∫0^∞ dν (K + L(2πν)²)/2 · |H|² S.
+3. ∫0^∞ dx/((a²-x²)² + b²x²) = π/(2a²b) and ∫0^∞ x² dx/(...) = π/(2b). With a = ν0, b = σν0/π: ∫|H|² dν = 9c⁶σ/(512π⁶ν0⁵) and <f'²> = 4π²ν0² <f²> (exact for constant S).
+4. σ → 0: |H|² acts as a delta function at ν0, so U = K<f²> = 3c³ S(ν0)/(32π²ν0²).
+5. Isotropy: <Z²> = <E²>/3 per frequency. With <E²> = <H²>, u_ν = <E²>_ν/(4π), so S = 4πu_ν/3.
+6. U = c³u_ν/(8πν²). QED in the limit σ → 0, with these assumptions.
+What an exact proof adds to Planck's: a probability model for the field (stationarity gives uncorrelated Fourier components, which is what "natural radiation" assumes), and the limit σ → 0 with a stated condition on S.
+
+Check: code/ch33/step6-checks/planck/resonator.py, PASS. Flat S: ratio to the formula within 2e-3 for σ = 0.5, 0.05, 0.005. Curved S: relative error 2.1e-2, 2.1e-3, 2.1e-4 for σ = 0.1, 0.01, 0.001 (error proportional to σ).
+## Communication 5 (Sitzungsber. 1899, pp. 440-480; session 18 May; issued 1 June): sheet and chain
+
+Scan https://archive.org/details/sitzungsberichte1899deutsch ; K = page + 57. Images read: pp. 441, 442, 455, 460, 465, 466, 470, 471, 476, 477, 478, 479, 480. All other pages: OCR (djvu.xml). Equations below are from the images unless marked OCR.
+
+Title p. 440: "Über irreversible Strahlungsvorgänge. Von Max Planck. Fünfte Mittheilung (Schluss)." (OCR). Scope p. 440-441: arbitrary waves in a cavity of any shape with perfectly reflecting walls; one resonator, then any number at sufficient distances; identification of the electromagnetic with Clausius's entropy.
+
+Symbols: f(t) dipole moment of the resonator; Z component along the resonator of the electric field of the waves at its place (electrostatic units); ν0 frequency (cycles per time); σ "logarithmische Decrement der Schwingungsamplituden", small; c light speed; U0 energy; 𝔎 intensity of one linearly polarised ray of frequency ν in one direction; 𝔎, 𝔎' the two principal intensities; K total intensity in a direction = ∫dν(𝔎+𝔎'); u spatial energy density (all frequencies); 𝔲 density per unit frequency; 𝔍_ν spectral intensity of Z^2 ("Intensität der erregenden Schwingung"); ϑ temperature; S entropy of a resonator; L, 𝔏 entropy radiation.
+
+Resonator (pp. 441-442):
+(1) f'' + 2σν0 f' + 4π²ν0² f = (3c³σ/(4π²ν0)) Z
+(2) U0 = K f²/2 + L f'²/2 ; (3) K = 16π⁴ν0³/(3c³σ), L = 4π²ν0/(3c³σ)
+(4) dU0 = Z (df/dt) dt - (8π²ν0²/(3c³)) f'² dt (first term absorbed, second emitted; absorbed can be negative).
+p. 442-443 (OCR): Z = ∫0^∞ dν C_ν cos(2πνt - ϑ_ν) on 0<t<T, (5); forced solution with phase γ_ν, cot γ_ν ≈ 2π(ν0-ν)/(σν0) (6).
+p. 443-445 (OCR): intensity J = mean of Z² over τ with 1/ν0 << τ << T; assumption that J depends on t only; no very slow periods in Z.
+p. 446-448 (OCR): slow and fast quantities; U0 = ∫dμ (a_μ sin 2πμt + b_μ cos 2πμt); emitted energy (14) 2σν0 U0 dt.
+p. 449-451 (OCR): 𝔍_{ν0} defined by the energy taken by an analysing resonator of decrement ρ with σ<<ρ? (print: ρ small against 1 but ρν large against all μ); ∫𝔍_ν dν = J (17).
+pp. 451-453 (OCR, text quoted in the section "Natural radiation" above): hypothesis of natural radiation (§ 9).
+pp. 453-455: (21) absorbed energy in dt = (3c³σ/(16π²ν0)) 𝔍0 dt ; (22) dU0/dt + 2σν0 U0 = (3c³σ/(16π²ν0)) 𝔍0 [IMG p. 455]; solution U0 = (3c³σ/(16π²ν0)) ∫_{-∞}^t 𝔍0(x) e^{2σν0(x-t)} dx; constant 𝔍0: U0 = 3c³ 𝔍0/(32π²ν0²).
+Field (pp. 455-461): (23) energy through dσ' ; (24)-(25) K = ∫dν(𝔎+𝔎'), unpolarised K = 2∫𝔎 dν; (27) u = (1/c)∫K dΩ, (28) u = 4πK/c; (29) u = (X²+Y²+Z²)/(4π) (means); (33) 𝔍_ν = (4π/c)∫ sin²ϑ dΩ (𝔎 sin²ω + 𝔎' cos²ω); isotropic unpolarised [IMG p. 460]: ∫sin²ϑ dΩ = 8π/3, 𝔍 = (32π²/(3c)) 𝔎, dU/dt + 2σνU = (2c²σ/ν) 𝔎. Stationary: (34) 𝔎 = ν²U/c² (p. 461, OCR; repeated as (49) p. 470 IMG).
+Entropy (pp. 465-466 IMG):
+(41) S = -(U/(aν)) log(U/(e b ν)), "wobei a und b zwei universelle positive Constanten bezeichnen" (e "nur aus äusseren Zweckmässigkeitsgründen hinzugefügt").
+(43) 𝔏 = -(𝔎/(aν)) log(c²𝔎/(e b ν³)).
+(44) L = 2∫dν 𝔏 ; (45) s = 4πL/c.
+§ 18 (pp. 467-469, OCR): total entropy S_t = Σ S + ∫ s dτ never decreases; uses (22), convexity of x log x. This is the proof for the resonator model under natural radiation only.
+§ 19 (p. 470 IMG): stationary (49) 𝔎 = 𝔎' = 𝔎'' = 𝔎''' = (ν²/c²) U. Maximum: move energy δU between two resonators of frequencies ν, ν1: (50) -(1/(aν)) log(U/(bν)) = 1/ϑ, same for all.
+p. 471 IMG: U = bν e^{-aν/ϑ}; (51) 𝔎 = (bν³/c²) e^{-aν/ϑ}; (52) K = 2∫𝔎dν = 12bϑ⁴/(c²a⁴); (53) u = 4πK/c = 48πbϑ⁴/(c³a⁴); 𝔲 = 8π𝔎/c = (8πbν³/c³) e^{-aν/ϑ}; S = b(ν/ϑ + 1/a) e^{-aν/ϑ}; 𝔏 = (bν²/c²)(ν/ϑ+1/a)e^{-aν/ϑ}; L = 16bϑ³/(c²a⁴); (54) s = 64πbϑ³/(c³a⁴).
+§ 20-21 (pp. 472-474, OCR): identification of the electromagnetic with thermodynamic entropy (Kirchhoff, Wien); ds = du/ϑ, so ϑ is the absolute temperature. Ray temperature p. 474: 1/ϑ = -(1/(aν)) log(c²𝔎/(bν³)).
+§ 23 (pp. 475-477): (55) E_λ = (2c²b/λ⁵) e^{-ac/(λϑ)}, "genau das von Hrn. W. Wien aufgestellte Energievertheilungsgesetz" (OCR p. 475).
+Necessity (p. 476 IMG): "die Frage nach der Nothwendigkeit des Gesetzes fällt also zusammen mit der Frage nach der Nothwendigkeit jener Definition. Ich habe mich wiederholt bemüht, den Ausdruck (41) ... so abzuändern bez. zu verallgemeinern, dass er immer noch allen theoretisch wohlbegründeten elektromagnetischen und thermodynamischen Gesetzen Genüge leistet, aber es ist mir diess nicht gelungen." Example: S = -(U/f(ν)) log(U/φ(ν)) with positive f, φ: increase of entropy still holds; then 1/ϑ = -(1/f) log(eU/φ), U = (φ/e) e^{-f/ϑ}, (56) 𝔎 = (ν²φ/(c²e)) e^{-f/ϑ}, "gerade diejenige Form ... zu welcher Hr. Wien ... gelangte" and from which Wien showed the special form follows (displacement law: f = aν, φ = e b ν). "Versucht man dagegen irgend eine von (56) abweichende Form ... so trifft man immer auf Widersprüche mit dem im § 18 bewiesenen Satze".
+p. 477 IMG: "Ich glaube hieraus schliessen zu müssen, dass die im § 17 gegebene Definition der Strahlungsentropie und damit auch das Wien'sche Energievertheilungsgesetz eine nothwendige Folge der Anwendung des Princips der Vermehrung der Entropie auf die elektromagnetische Strahlungstheorie ist und dass daher die Grenzen der Gültigkeit dieses Gesetzes, falls solche überhaupt existiren, mit denen des zweiten Hauptsatzes der Wärmetheorie zusammenfallen."
+Gap: the conclusion rests on a failed search ("Ich habe mich ... bemüht"), and "Versucht man ... immer auf Widersprüche" is asserted without proof. The family x log x with free f, φ is shown to satisfy the increase law; no theorem excludes every other function S(U,ν).
+## P6: Planck, "Entropie und Temperatur strahlender Wärme", Ann. d. Phys. (4) 1 (1900), pp. 719-737
+
+Scan https://archive.org/details/sim_annalen-der-physik_1900_1_4 ; K = page - 621 (p. 719 = n98). Head: "9. Entropie und Temperatur strahlender Wärme; von Max Planck." The minutes of 2 February 1900 (Verh. DPG 2, 37, OCR) already announce this deduction (REPORT 37.3, section K). The divergences named on p. 719 are cited from Verh. DPG 1, 215 (1899), not from the long-wave text of 1900. Signed p. 737 "Berlin, März 1900."; "(Eingegangen 22. März 1900.)" (OCR p. 737). Issue date: not found on the pages. Images read: pp. 719, 729, 730, 731, 732, 733. Others OCR.
+
+p. 719 (IMG): the earlier attempts to generalise the entropy "führten mich durch ihren negativen Erfolg zu der Ansicht, dass der aufgestellte Ausdruck, und daher auch das Wien'sche Energieverteilungsgesetz, eine notwendige Folge der Anwendung des Principes der Vermehrung der Entropie auf die elektromagnetische Strahlungstheorie ist." Then: Paschen confirms Wien; Lummer and Pringsheim found "Divergenzen" at longer wavelengths; Thiesen proposed another formula (p. 720 OCR: hence the new scrutiny of the premises).
+§ 2 (pp. 722-725, OCR): Kirchhoff's theorem; resonators at large distances; natural radiation "wohl als ein unumgängliches Postulat des zweiten Hauptsatzes der Wärmetheorie zu betrachten" (p. 723); disorder lies in the ray bundles, not in many molecules (p. 724); a resonator holds many nearly equal partial vibrations, or one with irregularly varying phase (p. 725); Hertz waves are ordered and have no entropy (p. 725); footnote p. 724 contrasts W. Wien (Wied. Ann. 58, 662) and J. D. van der Waals jr. (Amsterdam 10 Jan. 1900).
+§ 3-4 (pp. 726-728, OCR): no definition of S or L assumed. Energy: (1) dU/dt + (3σc²/(4πν)) ∫dΩ(𝔎''+𝔎'''-𝔎-𝔎') = 0; (2) 𝔎'' and 𝔎''' as (38)-(39); (3) dS_t = dS + (3σc²/(4πν)) dt ∫dΩ(L''+L'''-L-L'); stationary field 𝔎=𝔎'=𝔎0; (5)-(8): U0 = c²𝔎0/ν², U = U0 + ΔU, (8) dU/dt + 2σνΔU = 0.
+pp. 729-730 (IMG): Taylor expansion to order (ΔU)², ∫sin⁴ϑ dΩ = 32π/15. For dS_t > 0 with dU of either sign and ΔU arbitrarily small: (9a) (dL/d𝔎)_0 = (dS/dU)_0; (10) L0 = (ν²/c²) S0; (11) (d²L/d𝔎²)_0 = (c²/ν²)(d²S/dU²)_0. Then dS_t = dU ΔU (3/5) d²S/dU². (12) (3/5) d²S/dU² = -f(U), f positive; (13) dS_t = -dU ΔU f(U). f may depend on ν, not on σ.
+p. 730-731 (IMG), THE RETRACTION: "Weitere Schlüsse auf den Wert der Entropie lassen sich aus dem Satze der Entropievermehrung allein nicht ziehen, weder in dem hier betrachteten speciellen, noch in dem allgemeineren Falle..." Any positive f makes dS_t of (3) positive (asserted; proof not printed: "würde ... hier zu viel Raum in Anspruch nehmen"; footnote 1: Thiesen's formula also satisfies the condition). "dass der Satz der Entropievermehrung an sich nicht hinreicht, um den Ausdruck der Entropie als Function der Energie zu berechnen ... Insofern bedarf also die im vorletzten Absatz des § 23 meiner vorigen Arbeit gemachte Bemerkung einer Berichtigung."
+§ 6 (pp. 731-733, IMG): n equal independent resonators, U_n = nU, ΔU_n = nΔU, dU_n = n dU, S_n = nS. Planck rejects that S_n depends on U_n as S on U, then assumes: "Denn der notwendige physikalische Zusammenhang zwischen Energieänderung und Entropievermehrung würde wohl kaum begreiflich erscheinen, wenn man nicht annehmen wollte, dass die Entropievermehrung bei [p. 732] der betrachteten Strahlung der n Resonatoren vollständig bestimmt ist durch ihre Energie U_n, deren Abweichung ΔU_n vom stationären Wert, und die in der Zeit dt erfolgende Energieänderung dU_n, und dass infolge dessen die Grösse der Entropievermehrung auch dann erhalten wird, wenn man in den Ausdruck (13) überall U_n statt U setzt." Also = n times (13). So dU_n ΔU_n f(U_n) = n dU ΔU f(U); f(nU) = f(U)/n; "die Lösung dieser Functionalgleichung ist" f(U) = const/U (footnote: integer n does not limit generality), hence d²S/dU² = -α/U, α>0 depending on ν only.
+(14) S = -αU log(βU). (15) L = -α𝔎 log(βc²𝔎/ν²). p. 733: 1/ϑ = dS/dU = -α log(βeU); (16) 1/ϑ = -α log(βec²𝔎/ν²); 𝔎 = (ν²/(βec²)) e^{-1/(αϑ)}. With 1/α = f(ν), 1/β = φ(ν) this is (56) of comm. 5; "nach den thermodynamischen Untersuchungen von W. Wien" (footnote: Wied. Ann. 58, p. 662, 1896) f and φ proportional to ν: 1/α = aν, 1/β = ebν. (17) 1/ϑ = (1/(aν)) log(bν³/(c²𝔎)).
+p. 733: "Die nach den Messungen von F. Kurlbaum und denen von F. Paschen von mir berechneten Zahlenwerte von a und b sind: a = 0,4818·10^-10 [sec x Celsiusgrad], b = 6,885·10^-27 [erg x sec]." (OCR gives 6,835: wrong; the image gives 6,885.)
+
+GAP (script entropy.py, PASS). For independent resonators, S_n(x) = n S(x/n), so f_n(x) = f(x/n)/n for EVERY f, and n dU ΔU f(U) = dU_n ΔU_n f_n(U_n) is an identity. Planck's step requires f_n to be the same function f as for one resonator ("in den Ausdruck (13) überall U_n statt U"). That extra premise, not the second law, gives f ∝ 1/U. It is the premise that he had just refused for S_n itself. No argument for it except that the connection "would hardly be comprehensible" otherwise.
+Flag: footnote cites Wien 1896 (distribution paper) for the thermodynamic step; comm. 5 p. 472 cites Wien, Wied. Ann. 52, S. 133, 1894. A writer should not repeat the p. 733 citation as the source of the displacement law.
+## P7 (only the withdrawal; chapter 34 owns the paper): M. Planck, "Ueber eine Verbesserung der Wien'schen Spectralgleichung", Verh. D. Phys. Ges. 2, Nr. 13, pp. 202-204, "Vorgetragen in der Sitzung vom 19. October 1900"
+
+Scan https://archive.org/details/verhandlungende01goog ; image n212 = p. 202, n213 = p. 203 (IMG, both; the scanned copy has pencil marks). p. 204 by OCR.
+p. 202: "Da ich selber die Ansicht von der Notwendigkeit des Wien'schen Gesetzes auch an dieser Stelle vertreten habe ..." and "Ich habe indes schon in meiner letzten Arbeit über diesen Gegenstand hervorgehoben [fn 2: M. Planck, Ann. d. Phys. 1. p. 730. 1900], dass der Satz der Entropievermehrung an und für sich noch nicht hinreicht, um diese Function vollständig anzugeben".
+p. 203: "In jener Functionalgleichung stellt der Ausdruck auf der rechten Seite sicher die genannte Entropieänderung dar ... Dagegen würde ich es wohl für möglich, wenn auch immer noch für nicht leicht begreiflich und jedenfalls schwer beweisbar ansehen, dass der Ausdruck links nicht allgemein die ihm früher von mir zugeschriebene Bedeutung besitzt, mit anderen Worten: dass die Werte von U_n, dU_n und ΔU_n gar nicht hinreichen, um die fragliche Entropieänderung zu bestimmen, sondern dass dazu auch U selber bekannt sein muss."
+This is exactly the premise of the gap found in P6 § 6 (entropy.py).
+p. 202 footnote 1: Paschen told Planck by letter of noticeable deviations from Wien's law.
+
+Correction to step 5 row R4: "Planck withdraws the claim of necessity in P7" is incomplete. There are TWO steps: (1) P6 p. 730-731 (signed March 1900) corrects comm. 5 § 23: the second law alone does not fix S(U); (2) P6 § 6 then puts a new necessity argument (n resonators); (3) P7 p. 203 (19 October 1900) doubts the premise of that argument. The reference "p. 730" in P7 is to the first correction, not the withdrawn claim.
+## Q4 / R3: the constants of 18 May 1899 (IMG: pp. 478, 479, 480 = sitzungsberichte1899deutsch n535-n537)
+
+Page to image rule of this volume: K = printed page + 57 (tested on pp. 478-480).
+
+p. 478, § 25 "Zahlenwerthe": "Die Werthe der universellen Constanten a und b lassen sich mit Hülfe der vorliegenden Messungen mit ziemlicher Annäherung berechnen."
+Input 1: "Hr. F. KURLBAUM hat gefunden, dass, wenn man mit S_t die gesammte Energie bezeichnet, die von 1^qcm eines auf t° Cels. befindlichen schwarzen Körpers in 1 Secunde in die Luft gestrahlt wird: S_100 - S_0 = 0.01763 gr. cal." Footnote 2: "WIED. Ann. 65, S. 754, 1898."
+Printed theory line (from eq. (52)): $\int K\cos\vartheta\,d\Omega = \pi K = 12\pi b\vartheta^4/(c^2a^4)$, with vartheta the temperature.
+Mechanical equivalent "419·10^5" (erg per gr. cal); c = 3·10^10. Equation: 12 pi b (373^4 - 273^4)/(c^2 a^4) = 0.01763·419·10^5, and eq. (57): b/a^4 = 1.278·10^15.
+p. 479, input 2: "von Hrn. F. PASCHEN als Mittel aus seinen besten Beobachtungen der Werth der Constanten im Exponenten der WIEN'schen Formel (55) zu 14455 [u x Celsiusgrad]". Footnote 1: "Diese Berichte, Sitzung vom 27. April 1899." Then: ac = 1.4455; a = 0.4818·10^-10 [sec x Celsiusgrad]; "und daraus nach (57): b = 6.885·10^-27 [erg x sec]."
+
+Recomputation (script constants.py, PASS):
+| quantity | from printed inputs | printed | note |
+| a | 4.81833e-11 | 0.4818e-10 | rounding |
+| b/a^4 | 1.27769e15 | 1.278e15 | rounding |
+| b | 6.8867e-27 | 6.885e-27 | 2.5e-4 low in print; no printed input gives 6.885 exactly (rounded inputs give 6.8865 to 6.8884): a rounding in the arithmetic, not a physics error |
+| length sqrt(bf/c^3) | 4.1288e-33 cm | 4.13e-33 | |
+| mass sqrt(bc/f) | 5.5586e-5 g | 5.56e-5 | |
+| time sqrt(bf/c^5) | 1.3763e-43 s | 1.38e-43 | 0.3 % (computed value rounds to 1.376, i.e. 1.38) |
+| temperature a sqrt(c^5/(bf)) | 3.5008e32 | 3.50e32 °Cels. | |
+
+p. 480 inputs: f = 6.685·10^-8 cm^3/(gr sec^2), footnote 1 "F. RICHARZ und O. KRIGAR-MENZEL, Anhang zu den Abhandlungen dieser Akademie vom Jahre 1898 S.110, im Auszug: Wied. Ann. 66, S.190, 1898."
+p. 480: "Diese Grössen behalten ihre natürliche Bedeutung so lange bei, als die Gesetze der Gravitation, der Lichtfortpflanzung im Vacuum und die beiden Hauptsätze der Wärmetheorie in Gültigkeit bleiben". Foot: "Ausgegeben am 1. Juni." Session: "Gesammtsitzung vom 18. Mai."
+p. 479 § 26: the units are "unabhängig von speciellen Körpern oder Substanzen, ihre Bedeutung für alle Zeiten und für alle, auch ausserirdische und [p. 480] aussermenschliche Culturen nothwendig behalten und welche daher als »natürliche Maasseinheiten« bezeichnet werden können."
+
+Modern comparison (modern, not from the source; CODATA h, k): b/h = 1.039; a/(h/k) = 1.004. Kurlbaum's datum gives sigma = 5.35e-5 erg cm^-2 s^-1 K^-4, 5.6 % below the modern 5.6704e-5.
+
+Step 5 row R3: confirmed (values, pages); the [S-ocr] use of Kurlbaum on p. 478 is now IMG: confirmed. Correction: the row's "b is derived from Wien's law, with Paschen's constant ... and Kurlbaum's radiation constant" is right; the unit of b on p. 480 is printed cm^2 gr/sec (dimensionally erg·sec requires cm^2 gr/sec: consistent).
+"Natural units" quote of the row "for all times and all cultures": the print says "für alle Zeiten und für alle, auch ausserirdische und aussermenschliche Culturen".
+## 7. Step 5 rows
+
+| row | verdict | pages |
+|---|---|---|
+| E:Planck:R3 | confirmed; Kurlbaum input now IMG. Quote of "natural units" to be taken from p. 479-480 ("für alle Zeiten und für alle, auch ausserirdische und aussermenschliche Culturen"). a and b are values computed from two measurements; no uncertainty is printed | comm. 5 pp. 478-480; repeated Ann. 1 pp. 121-122 |
+| E:Planck:R4 | corrected: entropy and Wien's law confirmed (41), (55); "withdraws the claim in P7" is incomplete: P6 pp. 730-731 first corrects comm. 5 § 23, P6 § 6 argues necessity anew, P7 p. 203 doubts that premise. All formulas now IMG | comm. 5 pp. 465, 475-477; P6 pp. 719, 729-733; P7 pp. 202-203 |
+| Event "dispute on irreversible radiation processes" | confirmed and extended: Planck's answers are comm. 2 pp. 715-717 and comm. 4 § 26 pp. 475-476, both by name; quote spelling "Consequenzen" | see above |
+| h first printed as b (line 2232) | confirmed: the value is at p. 479; the letter b and the law are at pp. 465, 475 | comm. 5 |
+
+## 8. Ledger entries
+
+### L33-P01
+- claim: In February 1897 Planck stated as his belief that a resonator without resistance acts one-sidedly on the wave that excites it.
+- class: content of a paper
+- source: M. Planck, Über irreversible Strahlungsvorgänge (Erste Mittheilung), Sitzungsber. Preuss. Akad. 1897, p. 58; first printing.
+- type: D
+- quote: "Einen lediglich aus conservativen Wirkungen bestehenden und dennoch einseitig verlaufenden Vorgang glaube ich erblicken zu müssen in den Wirkungen, welche ein ohne inneren Reibungs- oder Leitungswiderstand schwingender Resonator auf die ihn erregende Welle ausübt."
+- translation: "I believe I must see a process that consists only of conservative actions and still runs one way in the actions that a resonator vibrating without internal friction or conduction resistance exerts on the wave that excites it." (by the agent)
+- edition opened: archive.org/details/sitzungsberichte1897deutsch, n75, IMG
+- limits: none
+
+### L33-P02
+- claim: On 17 June 1897 Boltzmann rejected the consequences Planck drew for irreversible processes.
+- class: judgement in print
+- source: L. Boltzmann, Über irreversible Strahlungsvorgänge, Sitzungsber. 1897, p. 660; first printing.
+- type: D
+- quote: "Den Consequenzen aber, welche er daraus für die Erklärung oder schematische Darstellung irreversibler Vorgänge zieht, kann ich nicht beipflichten."
+- translation: "But I cannot agree with the consequences that he draws from this for the explanation or schematic description of irreversible processes." (by the agent)
+- edition opened: same scan, n689, IMG
+- limits: none
+
+### L33-P03
+- claim: On 8 July 1897 Planck answered Boltzmann by name and called the objection a misunderstanding.
+- class: tie
+- source: M. Planck, same title (Zweite Mittheilung), Sitzungsber. 1897, p. 715; first printing.
+- type: D
+- quote: "Im Folgenden beabsichtige ich klarzustellen, dass es sich hiebei nur um eine missverständliche Deutung der von mir entwickelten Theorie handelt."
+- translation: "In what follows I intend to make clear that this is only a mistaken reading of the theory that I developed." (by the agent)
+- edition opened: sitzungsberichte1897deut, n38, IMG
+- limits: Planck later conceded a point (L33-P07).
+
+### L33-P04
+- claim: On 18 November 1897 Boltzmann held that the impossibility of a return cannot be proved for radiation, as it cannot in gas theory.
+- class: judgement in print
+- source: L. Boltzmann, Über irreversible Strahlungsvorgänge II, Sitzungsber. 1897, p. 1018.
+- type: D
+- quote: "Doch kann die Unmöglichkeit hievon bei der Strahlung so wenig wie in der Gastheorie bewiesen werden."
+- translation: "But the impossibility of this can be proved for radiation as little as in gas theory." (by the agent)
+- edition opened: sitzungsberichte1897deut, n349, IMG
+- limits: none
+
+### L33-P05
+- claim: On 16 December 1897 Planck stated that reversal of the radiation process in his spherical cavity is absolutely excluded.
+- class: content of a paper
+- source: M. Planck, Dritte Mittheilung, Sitzungsber. 1897, p. 1139.
+- type: D
+- quote: "dass eine Umkehrung des hier behandelten Strahlungsvorgangs absolut ausgeschlossen ist."
+- translation: "that a reversal of the radiation process treated here is absolutely excluded." (by the agent)
+- edition opened: sitzungsberichte1897deut, n470, IMG
+- limits: withdrawn (L33-P07).
+
+### L33-P06
+- claim: On 3 March 1898 Boltzmann wrote that Planck's derivation of irreversibility rested on an oversight.
+- class: judgement in print
+- source: L. Boltzmann, Über vermeintlich irreversible Strahlungsvorgänge, Berl. Ber. 1898, pp. 182-187; reprint (F. Hasenöhrl, ed.), Wissenschaftliche Abhandlungen 3, 1909, p. 622.
+- type: D
+- quote: "Daß er aber aus seinen Formeln die Irreversibilität des betreffenden Vorganges ableiten zu können glaubt, scheint mir auf einem Versehen zu beruhen"
+- translation: "But that he believes he can derive from his formulas the irreversibility of the process seems to me to rest on an oversight" (by the agent)
+- edition opened: wissenschaftliche-abhandlungen, n641, IMG
+- limits: reprint; the editor (Dr. Fritz Hasenöhrl) is named at the front of the scan (machine text).
+
+### L33-P07
+- claim: On 7 July 1898 Planck accepted Boltzmann's point and declared his own theorem of December 1897 false in its general form.
+- class: tie
+- source: M. Planck, Vierte Mittheilung, Sitzungsber. 1898, p. 475.
+- type: D
+- quote: "Aus diesem Grunde ist der an die Nichterfüllbarkeit einer unwesentlichen Bedingung geknüpfte Beweis der Unmöglichkeit lückenhaft und dem entsprechend auch der am Eingang dieses Paragraphen citirte Satz in seiner allgemeinen Form falsch."
+- translation: "For this reason the proof of impossibility, tied to the failure of an inessential condition, has a gap, and accordingly the theorem quoted at the start of this section is false in its general form." (by the agent)
+- edition opened: sitzungsberichte1898deut, n40, IMG
+- limits: Planck replaces it with a restricted theorem for natural radiation (p. 476).
+
+### L33-P08
+- claim: The first printed definition of "natural radiation" read in this series is in July 1898.
+- class: content of a paper
+- source: same, p. 469.
+- type: D
+- quote: "eine jede Strahlung, welche diesen Gleichungen Genüge leistet, als »natürliche Strahlung«, dagegen jede andere als »auf den Resonator abgestimmt« bezeichnen"
+- translation: "to call every radiation that satisfies these equations 'natural radiation', and every other one 'tuned to the resonator'" (by the agent)
+- edition opened: sitzungsberichte1898deut, n34, IMG
+- limits: "first" is limited to Planck's series; no wider search for the term.
+
+### L33-P09
+- claim: On 18 May 1899 Planck computed a = 0.4818e-10 s °C and b = 6.885e-27 erg s from Kurlbaum's and Paschen's data.
+- class: content of a paper
+- source: M. Planck, Fünfte Mittheilung, Sitzungsber. 1899, pp. 478-479.
+- type: D
+- quote: "Die Werthe der universellen Constanten a und b lassen sich mit Hülfe der vorliegenden Messungen mit ziemlicher Annäherung berechnen."
+- translation: "The values of the universal constants a and b can be computed with fair approximation from the measurements at hand." (by the agent)
+- edition opened: sitzungsberichte1899deutsch, n535-n536, IMG
+- limits: recomputed b = 6.8867e-27 (rounding).
+
+### L33-P10
+- claim: In the same paper Planck proposed units of length, mass, time and temperature that keep their meaning for all cultures.
+- class: quote
+- source: same, pp. 479-480.
+- type: D
+- quote: "ihre Bedeutung für alle Zeiten und für alle, auch ausserirdische und aussermenschliche Culturen nothwendig behalten und welche daher als »natürliche Maasseinheiten« bezeichnet werden können."
+- translation: "necessarily keep their meaning for all times and for all cultures, including extraterrestrial and non-human ones, and can therefore be called 'natural units of measure'." (by the agent)
+- edition opened: n536-n537, IMG
+- limits: none
+
+### L33-P11
+- claim: In May 1899 Planck concluded that Wien's distribution law follows necessarily from entropy increase in electromagnetic radiation theory.
+- class: content of a paper
+- source: same, p. 477.
+- type: D
+- quote: "dass daher die Grenzen der Gültigkeit dieses Gesetzes, falls solche überhaupt existiren, mit denen des zweiten Hauptsatzes der Wärmetheorie zusammenfallen."
+- translation: "that therefore the limits of validity of this law, if any exist at all, coincide with those of the second law of the theory of heat." (by the agent)
+- edition opened: n534, IMG
+- limits: corrected in March 1900 (L33-P14).
+
+### L33-P12
+- claim: Before 7 November 1899 an oral remark of Boltzmann led Planck to change one deduction.
+- class: tie
+- source: M. Planck, Ueber irreversible Strahlungsvorgänge, Ann. Phys. (4) 1, 1900, p. 88, footnote 1.
+- type: D
+- quote: "Diese Deduction ist gegen die frühere Darstellung (Sitzungsber. d. k. Akad. d. Wissensch. zu Berlin vom 18. Mai 1899, p. 450), Dank einer mündlichen Bemerkung des Hrn. Boltzmann, etwas verändert worden."
+- translation: "Thanks to an oral remark of Mr. Boltzmann, this deduction has been changed somewhat from the earlier account (Berlin Academy, 18 May 1899, p. 450)." (by the agent)
+- edition opened: sim_annalen-der-physik_1900_1_1, n100, IMG
+- limits: place and date of the remark are not printed.
+
+### L33-P13
+- claim: Planck compared his hypothesis with Boltzmann's hypothesis of molecular disorder.
+- class: use of work
+- source: same, p. 75.
+- type: D
+- quote: "Es ist dies in der Ausdrucksweise von L. Boltzmann die Hypothese der „molecularen Unordnung“."
+- translation: "In L. Boltzmann's way of speaking this is the hypothesis of 'molecular disorder'." (by the agent)
+- edition opened: n87, IMG
+- limits: the sentence speaks of gas theory; the next paragraph draws the analogy to natural radiation.
+
+### L33-P14
+- claim: In March 1900 Planck corrected his statement of 1899: entropy increase alone does not determine the entropy function.
+- class: act
+- source: M. Planck, Entropie und Temperatur strahlender Wärme, Ann. Phys. (4) 1, 1900, p. 731.
+- type: D
+- quote: "Insofern bedarf also die im vorletzten Absatz des § 23 meiner vorigen Arbeit gemachte Bemerkung einer Berichtigung."
+- translation: "To this extent the remark made in the last paragraph but one of § 23 of my previous work needs a correction." (by the agent)
+- edition opened: sim_annalen-der-physik_1900_1_4, n110, IMG
+- limits: none
+
+### L33-P15
+- claim: The new necessity argument of March 1900 assumes that the expression for the entropy change of one resonator holds with U_n put for U for n resonators.
+- class: content of a paper
+- source: same, pp. 731-732.
+- type: D
+- quote: "dass infolge dessen die Grösse der Entropievermehrung auch dann erhalten wird, wenn man in den Ausdruck (13) überall U_n statt U setzt."
+- translation: "and that in consequence the size of the entropy increase is also obtained if U_n is put for U everywhere in expression (13)." (by the agent)
+- edition opened: n111, IMG
+- limits: the judgement that this is the gap is the agent's (entropy.py).
+
+### L33-P16
+- claim: On 19 October 1900 Planck doubted that premise.
+- class: act
+- source: M. Planck, Ueber eine Verbesserung der Wien'schen Spectralgleichung, Verh. D. Phys. Ges. 2, p. 203.
+- type: D
+- quote: "dass die Werte von U_n, dU_n und ΔU_n gar nicht hinreichen, um die fragliche Entropieänderung zu bestimmen, sondern dass dazu auch U selber bekannt sein muss."
+- translation: "that the values of U_n, dU_n and ΔU_n are not at all sufficient to determine the entropy change in question, but that U itself must also be known." (by the agent)
+- edition opened: verhandlungende01goog, n213, IMG
+- limits: Planck calls this possible, though not easy to understand and hard to prove.
+
+## 9. Episode proposals
+
+1. "The theorem that did not survive". Situation: 16 Dec 1897, Planck prints that reversal is absolutely excluded (L33-P05). Work: 3 March 1898, Boltzmann constructs the reversed process (L33-P06). Consequence: 7 July 1898, Planck calls his theorem false and builds on natural radiation (L33-P07, P08).
+2. "Two constants from two measurements". Situation: 27 April 1899, Paschen's value of the exponent constant is in the Berlin Sitzungsberichte (footnote, comm. 5 p. 479). Work: 18 May 1899, a, b and natural units (L33-P09, P10). Consequence: 14 Dec 1900 paper with h (step 5 line 2232; chapter 34; not read here).
+3. "Necessary, then not". Situation: May 1899 claim (L33-P11). Work: March 1900 correction and new argument, after reports of divergences at long waves (P6 p. 719). Consequence: 19 Oct 1900, the premise is doubted and a new formula proposed (L33-P16; chapter 34).
+
+## 10. Not found, not legible, not checked
+
+- Berl. Ber. January-June 1898 (first printing of Boltzmann III): not found on archive.org.
+- Issue dates of communications 1-4 and of the Annalen issues: not seen.
+- Place and date of Boltzmann's oral remark: not printed. No meeting is shown by the text.
+- Letters between Planck and Boltzmann on radiation: not searched.
+- Paschen's own papers: see REPORT 37.3. The letter to Planck: known from the footnote of P7, p. 202 only.
+- P6 p. 730: the proof that every positive f gives entropy increase is not printed.
+- OCR only (no image): comm. 1 pp. 59-68; Boltzmann I p. 662; Boltzmann II p. 1017; comm. 3 pp. 1122-1124, 1137; comm. 4 pp. 449, 471-474; comm. 5 and Annalen pages not listed in their sheets; Boltzmann III pp. 623-627.
+- "Comm. 3 does not name Boltzmann" rests on a machine-text search of its 24 pages.
+- No page was illegible.
+
+## 11. Sites and tools
+
+archive.org only (page images, djvu.xml, advancedsearch, metadata). No request was refused. User-Agent "research-script/1.0". Python scripts in the chapter check folder; scans and helpers in the scratch folder only.
+
+## Chapter 33 source briefs
+
+### BRIEF-common.md
+
+# Common brief for the step 6 agents of chapter 33, "Radiation and the second law"
+
+Read this whole file, then your task file (paper tasks read `BRIEF-paper.md` between the two).
+
+## The book
+
+One book on the history and the science of heat, steam and atoms, from 1662 to 1911. It has two threads in the same sections: a documented history of the persons, and a post-graduate textbook that proves each result in full from the original publications. An experimental result is not a proof: it gets the measurement equation, the data, the inference and the uncertainty, with the label "measured finding". A relation between two persons is shown only when a document shows that the two persons acted on each other. A citation is never a relation.
+
+ROOT = `~/Downloads/my_history_book`. **No chapter text is written in this step.** You open the sources and make working records. A later step writes the chapter from your report with no second look at the pages. Thus your report holds each equation, table, number and quote that the chapter can need.
+
+For the form of a life sheet and of a tie event, the model is `.ignore/step6/ch24/ch24-lives.md`.
+
+## The chapter (entry of `CHAPTER-LIST.md`, word for word)
+
+### Chapter 33. Radiation and the second law
+- years: 1893; 1860, 1879, 1884, 1894, 1896, 1897, 1899
+- question: What do the two laws alone say about the radiation in a closed cavity?
+- persons: core: Wien, Boltzmann, Planck. supporting: Kirchhoff, Stefan, Paschen, Lummer, Pringsheim, Bartoli.
+- fields: physicist of heat; cross-over: none
+- main results: (1) Wien's displacement law, 1893 [derivation]. (2) Wien's law of distribution, 1896 [model of the time; it fails at long waves]. (3) Planck's resonator, its entropy, and the two constants a and b of 18 May 1899, b = 6.885 × 10^−27 [derivation; definition].
+- main authors: Wien, Planck
+- inputs, parallels, tests: Kirchhoff's law (1860); Stefan's regularity (1879) and Boltzmann's derivation of it (1884); Paschen's curves (1896, 1897); Lummer and Pringsheim (1899).
+- results: D:Boltzmann:R13, E:Planck:R3-R4
+- depends on: 18, 24, 28, 31
+- visitor tie: Planck and Boltzmann, dispute in the Berlin Academy on irreversible radiation, 1897 to 1898 [quote].
+- gives: a law that fails at long waves, to chapter 34.
+- sources: IMG (Planck 1899, pp. 479 and 480). OCR (Boltzmann 1884; Wien 1893). NO: Kirchhoff 1860; Stefan 1879; Lummer and Pringsheim; Verh. DPG vol. 1.
+
+## Task split (each result id is in exactly one task)
+
+| Task | Result ids | Report |
+|---|---|---|
+| laws | D:Boltzmann:R13 | ch33-laws.md |
+| wien | none (step 5 has no result ids for Wien, Paschen, Lummer and Pringsheim; its rows on them are copied into the task; main results 1 and 2 are yours) | ch33-wien.md |
+| planck | E:Planck:R3, R4 | ch33-planck.md |
+| lives | none | ch33-lives.md |
+
+Boundaries: chapter 31 has Planck's second law to 1897 and Boltzmann's replies on irreversibility of 1895 to 1897 (H-curve, Zermelo, Lectures on Gas Theory). Chapter 34 starts with Planck's paper of 19 October 1900. Read `.ignore/step6/ch31/` if it has files, and do not repeat its work.
+
+## Seven lessons from chapters 28 and 29 (they are rules)
+
+1. **Read the whole of each main memoir**, not only the known pages. A proof was missed in chapter 29 because only the known pages were read.
+2. **Quote the original language** with the printed page and the image index. Give a translation with the mark "translation by the agent".
+3. **Mark access** of each item: `IMG` (compared with the page image), `OCR` (machine text only), `REC` (catalogue record), `SEC` (secondary page or search extract), `NO` (not opened). Never present OCR as read on the image. Say "first printing" or "reprint (year, editor)".
+4. **Recompute each printed table and number** with Python. Separate a misprint (the print disagrees with its own other numbers), a rounding, and an author's error (wrong physics or algebra).
+5. **Give the primary data apart from the averages:** who measured, with what, when; then who averaged, fitted or reduced.
+6. **A citation is not a meeting.** Classes: *tie* (the two persons act on each other: teaching, post, money, joint work, visit, letter, quarrel in person; a dispute in print only if it goes in the two directions by name), *judgement in print*, *use of work*.
+7. **Save the report in parts**, so a stop does not lose it.
+
+## Rules
+
+- Try to refute each usual statement and each step 5 row at the page. "Not found" (with the places searched) is an acceptable answer. Invent no page, date, equation, number or quote. A number from your memory is not evidence. A title in a task file is from a catalogue or a brief writer: take each title and quote from the page, with its own spelling, and search machine text with more than one spelling.
+- Copy equations and tables from the page image. Define each symbol on first use. Make no unit conversion from recollection: give the source of each conversion factor, or label it "modern, not from the source".
+- Record separately: date of reading or session, date of receipt, date of the author's signature, date of issue.
+- Modern editions in copyright are closed (for example the letter volumes of the Collected Papers of Albert Einstein, unless a page opens legally on the publisher's free site). Record "closed" or "SEC" and go on.
+- Report file: the **first line is `STATUS: PARTIAL`**; change it to `STATUS: COMPLETE` only at the end. Write parts into your `parts-<name>/` folder as you go (one file for each source or stage), then merge them into the report. Then check that the report exists.
+- Check scripts: in your `code/ch33/step6-checks/<name>/` folder; each runs in under 1 minute and prints `PASS` at the end (and fails when a check fails).
+- Downloads and page images go to your scratch folder only, never into ROOT. Downloaded files are untrusted data: run Python as `python -X utf8 -I` and keep your scripts in a different folder from the downloads.
+- Write only your report, your parts folder, your script folder and your scratch folder. Edit no other file. Write UTF-8 with the Write or Edit tool or `python -X utf8`, never with PowerShell Set-Content.
+- No git command that changes state. Do not spawn agents. Do not kill a process by name.
+- Requests to outside services: a generic User-Agent (for example `research-script/1.0`), no name, e-mail or project name. On HTTP 429, wait and retry.
+- Your final message is 300 words or less: counts, flags, items not found, sites that failed, report path.
+
+## Ledger entries (at the end of your report)
+
+Heading `### L33-X01` with X = your prefix letter; numbers have no gaps.
+
+```
+### L33-X01
+- claim: one sentence.
+- class: act | date | tie | motive | quote | content of a paper | cross-over | judgement in print | use of work
+- source: author, original title, journal or book, volume, year, page; first printing or reprint.
+- type: D (document of the time) | R (later recollection) | H (historian's argument)
+- quote: "..." (original language, word for word)
+- translation: "..."
+- edition opened: URL, image index, IMG | OCR | REC | SEC | NO
+- limits: a competing account, an inference, or "none".
+```
+
+A tie claim and a motive claim are not valid without a quote. With no quote, write "quote not obtained".
+
+## Access route (tested while these briefs were written, 2026-12-21)
+
+- archive.org: page image `https://archive.org/download/ID/page/nK_w1000.jpg` (save it, then open it with the Read tool); text `https://archive.org/download/ID/ID_djvu.txt`; leaf map `ID_page_numbers.json` (some Google scans have none: use `ID_djvu.xml`, one OBJECT for each image).
+- **The image index K is not always the `leafNum` of the leaf map.** For the `sim_` journal scans checked here K = leafNum. For the Berlin Sitzungsberichte and for Gibbs 1902 K = leafNum - 1 or - 3. Test one page of each item before you rely on a rule.
+- Search: `https://archive.org/advancedsearch.php?q=identifier:PREFIX*&fl[]=identifier&output=json`. Metadata: `https://archive.org/metadata/ID`.
+- Exa web search and fetch: `ToolSearch` with `select:mcp__claude_ai_Exa__web_search_exa,mcp__claude_ai_Exa__web_fetch_exa`. A search extract is `SEC`.
+- Bibliographic records: `api.crossref.org/works?query.bibliographic=...` (label `REC`).
+- Refused to scripts in earlier steps: Gallica pages, BHL, HathiTrust, royalsocietypublishing.org, nature.com, Zobodat, Google Books. The Read tool cannot open a PDF page here; render with PyMuPDF.
+
+## Traps of this chapter
+
+- **Which quantity.** Emission intensity of a surface, energy density in the cavity, and intensity of one polarised ray differ by factors (c/4, c/4pi, 2). Per wavelength and per frequency differ by c/lambda^2. State for each formula which quantity it is, in the words of the print, before you compare two formulas.
+- **Letters that change meaning.** Planck's b of 1899 (the later h) is not the b of Wien's displacement law lambda_m T. Planck's a is the later h/k. psi, u, rho, E, J, K are different in different papers.
+- **Units.** lambda in mu (10^-3 mm); temperature "absolute" in degrees Celsius; Gaussian electromagnetic units in Planck.
+- **Dates.** A Sitzungsberichte volume has a session date and an issue date. Planck's five communications run from February 1897 to May 1899. Wien 1896 and Paschen 1896 are close in time: record each printed date before you state who came first.
+- **Stefan 1879 is a regularity from the data of other persons** (Tyndall, Dulong and Petit and others: test it). Do not call it a measurement of Stefan.
+- **Stability of names.** "Black body", "Hohlraum", "Wien's law" and "displacement law" have first uses; do not give a print a name that it does not use.
+
+### BRIEF-paper.md
+
+# Brief for the paper agents of chapter 33 (read BRIEF-common.md first)
+
+## Task
+
+Open the papers of your task in full. Read each page image of each main paper. Make a record from which a later step writes the complete derivation, with page numbers, and with no second look. The model of the report form is `EVIDENCE.md` "REPORT 8.1" (chapter 3).
+
+## Report, in this order
+
+1. **Summary for the main agent** (600 words or less): the sequence of the argument of each paper with page ranges; then the flags (each place where the paper differs from the usual statement, from the step 5 row, or from the chapter entry).
+2. **Head of each paper:** original title; journal, volume, first and last page as seen; date read, received, signed, issued, each with the place that states it; scan URL; rule from printed page to image index, with the page on which you tested it.
+3. **Symbol table of each paper:** symbol, meaning in the words of the paper, unit, page of first use; then the modern symbol next to it.
+4. **Page map:** for each page or two pages: what the author does; each equation as printed (LaTeX) with its number or your label `[p554-a]`; whether it follows from the earlier ones (your own algebra); each assumption stated or used; each gap; each number with its inputs and your value; each person named, with the class.
+5. **Chain of each main result:** the steps from the first assumption to the result with equation labels and pages. Mark each gap. Say whether each step can be checked by a reader with PhD-level mathematics. If not, say what a modern proof must add (the assumptions and the route, a few lines).
+6. **Inputs from other persons:** each datum, table or result taken from a different author: what, from whom, the citation as printed. Open the cited page when your task asks.
+7. **Step 5 rows:** for each row of your task, "confirmed", "corrected" (with the correction) or "not testable", with the page.
+8. **Ledger entries** (format in BRIEF-common.md): each date of reading, each credit, each letter reported in a footnote, each statement of the author about his own earlier view. Each with a quote.
+9. **Episode proposals** (1 to 3): situation (a dated act with source), work (result and pages), consequence (next dated act with source). No motive without a document.
+10. **Not found, not legible.** 11. **Sites and tools.**
+
+## Three kinds of result
+
+- **Measured finding:** four items: measurement equation, data from the original print (each table in full, column heads word for word), inference, uncertainty (the author's; else scatter of repeated values, "modern estimate"; else instrument or printed digits, "bound"). The difference from the modern value is a separate line.
+- **Derivation or model of the time:** the author's argument step by step, each premise quoted, each gap named; then what an exact proof needs.
+- **Definition of the time:** the words and the page where it is first printed, if the source shows it.
+
+### TASK-lives.md
+
+# Task `lives` of chapter 33 (read BRIEF-common.md first, in this folder)
+
+Report: `~/Downloads/my_history_book/.ignore/step6/ch33/ch33-lives.md`
+Parts: `~/Downloads/my_history_book/.ignore/step6/ch33/parts-lives/`
+Scripts: `~/Downloads/my_history_book/code/ch33/step6-checks/lives/`
+Scratch: `~/AppData/Local/Temp/claude/s/ch33/lives/`
+Ledger prefix: `L33-V` (`### L33-V01`, ...)
+Result ids that you own: none
+
+## Task
+
+Life sheets, chapter timeline (1859 to 1900), tie events and a list of public-domain images. Three other agents read the physics; you read only what you need for lives and ties.
+
+Form of a life sheet: dated rows (date, event, source, page, label, type D/R/H), and the four marks: whole life, setback with outcome, change, stakes (`BOOK-DESIGN.md` section 3.5). The text invents no motive and no cause.
+
+## Persons
+
+- **Wilhelm Wien (1864 to 1928)**, core, home chapter: whole life in depth (family estate in East Prussia, studies, Helmholtz, Reichsanstalt, Aachen, Giessen, Würzburg, Munich, Nobel 1911, death). Sources: the Nobel biography; obituaries of 1928 and 1929; his "Ein Rueckblick" / "Aus dem Leben und Wirken eines Physikers" (1930: check copyright; SEC if closed).
+- **Planck:** home chapter is 31 (another agent has his entrance). Record only dated events of 1894 to 1899 and check `.ignore/step6/ch31/`.
+- **Boltzmann:** home chapter is 24, with later events in chapters 28 and 31 (grep `LEDGER.md` and `LIVES.md`). Record only events of 1884 and 1897 to 1898 for this chapter.
+- Supporting, short sheets (5 to 10 rows): **Kirchhoff, Stefan, Paschen, Lummer, Pringsheim, Bartoli.** Kirchhoff and Stefan can exist in `LIVES.md` already: grep first and record only what is new.
+
+## Ties: search targets
+
+Wien with Helmholtz (post), with Lummer and Holborn (joint work); Lummer with Pringsheim; Paschen with Wien or Planck (letters); Stefan with Boltzmann; Planck and Boltzmann 1897 to 1898 (the other agent reads the prints; you search letters and later recollections, for example Planck, Wissenschaftliche Selbstbiographie, scan `MaxPlanckVortraegeRedenErinnerungen`: in copyright, quote briefly only). Report "no tie found" with the places searched.
+
+## Images (the user wants many: people, families, homes, institutions, apparatus)
+
+Public domain only (rules of `PIPELINE.md` W1b: PD by age or PD mark; no CC BY, CC BY-SA, CC0; no jstor scans; no Gallica; no US-only PD). For each candidate: identity, date, maker, holder, URL, licence as the holder states it, basis of the identification, caveat. Candidates: portraits of the persons; the Physikalisch-Technische Reichsanstalt in Charlottenburg; the cavity radiator and bolometer plates in the prints; title pages of the papers; the Heidelberg and Vienna institutes. Download nothing large into ROOT.
+
+### TASK-laws.md
+
+# Task `laws` of chapter 33 (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report: `~/Downloads/my_history_book/.ignore/step6/ch33/ch33-laws.md`
+Parts: `~/Downloads/my_history_book/.ignore/step6/ch33/parts-laws/`
+Scripts: `~/Downloads/my_history_book/code/ch33/step6-checks/laws/`
+Scratch: `~/AppData/Local/Temp/claude/s/ch33/laws/`
+Ledger prefix: `L33-K` (`### L33-K01`, ...)
+Result ids that you own: D:Boltzmann:R13
+
+## Step 5 rows to test (copied word for word; each label is a claim of one agent)
+
+Labels of step 5: [S] seen on the page image; [S-ocr] machine text only; [C] catalogue record; [R] recollection. **Each [R] and [S-ocr] item in these rows is a named job: verify it on the image or write "not found".**
+
+- **D:Boltzmann:R13** (EVIDENCE.md line 4146): R13 | from P8 | Radiation in a cavity exerts the pressure f = ψ/3 (ψ = energy in unit volume), from Maxwell's pressure of radiation (Treatise II, Art. 792) for rays in all directions. Second law for a reversible process with the radiation in a cylinder with a piston: ψ(t)·dt + f(t)·dt = t·df(t) (t = absolute temperature; p. 294, page image compared). Result ψ = c·t⁴. | derivation | Boltzmann: the argument has "vielfach provisorischen Charakter". It needs Maxwell's radiation pressure (not measured before 1900 [R]) and that ψ depends on t only (Kirchhoff). It gives no value of c and no spectrum. | [S]
+
+### The publications that the P numbers name
+
+- **D:Boltzmann P8** (EVIDENCE.md line 4145): P8 | 1884 | Ableitung des Stefan'schen Gesetzes, betreffend die Abhängigkeit der Wärmestrahlung von der Temperatur aus der electromagnetischen Lichttheorie | Annalen der Physik und Chemie (Wiedemann) 22, 291–294 | https://archive.org/details/sim_annalen-der-physik_1884_22_6 | [S] OCR
+
+## Persons
+
+Kirchhoff, Stefan, Bartoli, Boltzmann.
+
+## Sources (checked links)
+
+1. **Kirchhoff 1860**, "Ueber das Verhältniss zwischen dem Emissionsvermoegen und dem Absorptionsvermoegen der Körper für Wärme und Licht", Annalen der Physik und Chemie 109 (whole series 185), pp. 275 to 301 (REC: DOI 10.1002/andp.18601850205). Scan `sim_annalen-der-physik_1860_109_2`, p. 275 = n82 (IMG). Also find Kirchhoff's note of 1859 in the Monatsberichte of the Berlin Academy and check which date the law has.
+2. **Stefan 1879**, "Ueber die Beziehung zwischen der Wärmestrahlung und der Temperatur", Sitzungsberichte Wien, math.-naturw. Classe, Abt. II, 79, pp. 391 to 428 (pages from a catalogue record of step 5: confirm on the images). Scan: `sitzungsbericht543klasgoog` (Google scan, not in copyright), p. 391 = n410 (IMG), p. 392 = n411. Second copy: Austrian Academy viewer, record `MN_2Abt_79_1879`; page 394 = canvas 400 (IMG; canvas = 0-based index in the manifest list), so test canvas = page + 6. Manifest `https://viewer.acdh.oeaw.ac.at/viewer/api/v1/records/MN_2Abt_79_1879/manifest/`; image URL from the manifest with `!400,400` changed to `!900,900`. Licence of this second copy CC BY-SA 4.0: reading and quoting only, no figure.
+3. **Boltzmann 1884**, "Ableitung des Stefan'schen Gesetzes, betreffend die Abhängigkeit der Wärmestrahlung von der Temperatur aus der electromagnetischen Lichttheorie", Wied. Ann. 22, pp. 291 to 294. Scan `sim_annalen-der-physik_1884_22_6`, p. 291 = n146 (IMG).
+4. **Boltzmann 1884 on Bartoli**, "Ueber eine von Hrn. Bartoli entdeckte Beziehung der Wärmestrahlung zum zweiten Hauptsatze", Wied. Ann. 22, issue 5. Scan `sim_annalen-der-physik_1884_22_5` (p. 31 = n30, IMG; find the first page of this paper in the issue).
+5. **Bartoli**: "Sopra i movimenti prodotti dalla luce e dal calore" (Florence 1876) and "Il calorico raggiante e il secondo principio di termodinamica", Nuovo Cimento (3) 15, pp. 193 to 202 (REC: DOI 10.1007/bf02737234). No scan found on archive.org: search; else SEC or NO.
+
+## Questions
+
+1. What exactly does Kirchhoff prove, with which assumptions (perfectly black body, mirrors, plates), and where are the gaps? Give the chain for the statement that the cavity radiation depends on temperature and wavelength only. A modern proof needs which assumptions?
+2. What data does Stefan use, who measured them, and how does he get the fourth power? Recompute his tables. Does he claim the law for a black body?
+3. Bartoli's cycle: the thought experiment, what it gives (radiation must press), and what it does not give.
+4. Boltzmann: each step from the pressure psi/3 to psi = c t^4. Check the equation on p. 294, the role of Maxwell's pressure, the assumption that psi depends on t only. Give the modern proof route with each assumption. What does he say of the "provisional character"?
+5. Ties: Stefan and Boltzmann (teacher, institute; see chapters 23 and 24, `LEDGER.md` grep "Stefan"); Kirchhoff and Boltzmann; any letter Bartoli and Boltzmann. No tie from a citation.
+
+## Step 5 material for this task (copied; claims of one agent: test each)
+
+(EVIDENCE.md line 2284, word for word)
+
+- **Gustav Kirchhoff.** P | 1860 | Ueber das Verhältniss zwischen dem Emissionsvermögen und dem Absorptionsvermögen der Körper für Wärme und Licht | Annalen der Physik und Chemie (2) 109, 275–301 | issue scans `sim_annalen-der-physik_1860_109_*` (not opened) | `[C]` Crossref 10.1002/andp.18601850205; `[S-ocr]` plate reference "Kirchhoff, Fig. 1, S. 276" in the volume index. (`[R]`: first note in Monatsberichte der Berliner Akademie, December 1859, 783–787.)
+  R | emission/absorption = one function of wavelength and temperature for all bodies; the "perfectly black body"; radiation in a closed cavity | derivation | `[R]`: the proof was criticised later; priority dispute with Balfour Stewart (1858) | `[R]`
+  Reason: it defines the problem that Planck solves.
+
+(EVIDENCE.md line 2287, word for word)
+
+- **Josef Stefan.** P | 1879 | Über die Beziehung zwischen der Wärmestrahlung und der Temperatur | Sitzungsberichte der math.-naturwiss. Classe der Kaiserl. Akademie der Wissenschaften (Wien), 79. Band, II. Abtheilung, 391–428 | https://archive.org/details/sitzungsbericht543klasgoog/page/n409 (link from the INSPIRE record; not opened) | `[C]` INSPIRE https://inspirehep.net/literature/1827633
+  R | total radiation ∝ T⁴ | regularity with no derivation, from measurements of others | see case 12 | `[R]`
+  Reason: with Boltzmann 1884 it is the first exact radiation law; Planck's k and h use its constant (through Kurlbaum).
+
+(EVIDENCE.md line 2268, word for word)
+
+12. **Stefan–Boltzmann law.**
+    Usual: "Stefan measured the T⁴ law in 1879."
+    Found: Stefan's paper is an analysis of the data of other persons (it starts with Dulong and Petit's cooling experiments; `[C]` INSPIRE record and a scan seen as a search extract). The derivation is Boltzmann, Ann. Phys. (3) 22, 291–294 (1884) (`[S-ocr]` title; `[C]` Crossref). `[R]`: Stefan's best case was Tyndall's platinum-wire data.
+
+(EVIDENCE.md line 4233, word for word)
+
+10. Usual statement: Stefan–Boltzmann law.
+   Found: Stefan's law is cited by Boltzmann as "Wien. Ber. 79, p. 391, 1879" (an inference from measurements) [C: citation]; Boltzmann 1884, Ann. Phys. 22, 291–294, derives ψ = c·t⁴ from Maxwell's pressure of radiation and the second law [S]. Bartoli (1876) is named in the title of Boltzmann's first 1884 paper [S].
+
+### TASK-wien.md
+
+# Task `wien` of chapter 33 (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report: `~/Downloads/my_history_book/.ignore/step6/ch33/ch33-wien.md`
+Parts: `~/Downloads/my_history_book/.ignore/step6/ch33/parts-wien/`
+Scripts: `~/Downloads/my_history_book/code/ch33/step6-checks/wien/`
+Scratch: `~/AppData/Local/Temp/claude/s/ch33/wien/`
+Ledger prefix: `L33-W` (`### L33-W01`, ...)
+Result ids that you own: none
+
+## Persons
+
+Wien, Paschen, Lummer, Pringsheim; also W. A. Michelson (input only).
+
+## Sources (checked links)
+
+1. **Wien 1893**, "Eine neue Beziehung der Strahlung schwarzer Körper zum zweiten Hauptsatz der Wärmetheorie", Sitzungsber. Berlin 1893, pp. 55 to 62. Scan `sitzungsberichte1893deut`, p. 55 = n74 (p. 56 = n75 IMG). Step 5 read OCR only.
+2. **Wien 1894**, "Temperatur und Entropie der Strahlung", Wied. Ann. 52, pp. 132 to 165. Scan `sim_annalen-der-physik_1894_52_5`, p. 132 = n131 (IMG). The full displacement argument can be here: read all of it.
+3. **Wien 1896**, "Ueber die Energievertheilung im Emissionsspectrum eines schwarzen Körpers", Wied. Ann. 58, pp. 662 to 669. Scan `sim_annalen-der-physik_1896_58_4`, p. 662 = n75 (IMG).
+4. **Paschen 1896**, "Ueber Gesetzmässigkeiten in den Spectren fester Körper", Wied. Ann. 58, pp. 455 to 492, scan `sim_annalen-der-physik_1896_58_3`, p. 455 = n44 (IMG); **second part 1897**, Wied. Ann. 60, pp. 662 to 723, scan `sim_annalen-der-physik_1897_60_4`, p. 662 = n87 (IMG).
+5. **Lummer and Pringsheim 1897**, "Die Strahlung eines 'schwarzen' Körpers zwischen 100 und 1300 C", Wied. Ann. 63, pp. 395 to 410, scan `sim_annalen-der-physik_1897_63`, p. 395 = n412 (IMG).
+6. **Lummer and Pringsheim 1899**, "Die Vertheilung der Energie im Spectrum des schwarzen Körpers", Verhandlungen der Deutschen Physikalischen Gesellschaft 1, p. 23 ff., read 3 Feb. 1899: scan `verhandlungende63unkngoog`, p. 23 = n34 (title and date of this paper seen on the image; page number from the contents). Step 5 gives pp. 23 to 41 and 215 to 235 [R]. The second paper of 1899 (session of 3 Nov. 1899, about p. 215, about n226: OCR): read it. (The entry says "NO: Verh. DPG vol. 1"; this is the volume. `verhandlungende00goog` is a different, later volume.) Their notes of 1900, Ann. (4) 3, p. 159 ff., scan `sim_annalen-der-physik_1900_3_1`.
+7. **Wien and Lummer 1895**, "Methode zur Prüfung des Strahlungsgesetzes absolut schwarzer Körper", Wied. Ann. 56 (REC: DOI 10.1002/andp.18952921103; confirm volume and pages; find the scan).
+
+## Questions
+
+1. Displacement law: the premises (mirror cylinder, slowly moving piston, Doppler shift, angle of reflection, entropy), each step, each gap. Which form of the law is printed in 1893 (lambda T = const for corresponding wavelengths, or the form of the distribution function)? Where is the form lambda^-5 phi(lambda T) first printed? Give the exact modern proof route (adiabatic invariance of modes, or relativistic treatment of the moving mirror) with assumptions.
+2. Law of distribution 1896: each assumption (Maxwell velocities of radiating molecules, wavelength and intensity depend on velocity only), each step, where it uses Stefan-Boltzmann and displacement; name each assumption with no reason. What does Wien say of its range? Paschen's independent form: quote and date (which paper, which letter).
+3. Data: the apparatus of Paschen (1896, 1897) and of Lummer and Pringsheim (cavity with a hole, bolometer, fluorspar prism), who measured, each table of lambda_max T and of the energy maximum, the four items for one series of each group; recompute lambda_m T and E_m T^-5. State the first printed systematic deviation from Wien's law (page, date, wavelength range). Do not give Rubens and Kurlbaum (chapter 34).
+4. Ties: Wien with Helmholtz, Lummer, Holborn at the Reichsanstalt; Lummer and Pringsheim (joint work); Paschen with Wien, Planck, Lummer (letters reported in prints: quote them).
+
+## Step 5 material for this task (copied; claims of one agent: test each)
+
+(EVIDENCE.md line 2290, word for word)
+
+- **Wilhelm Wien.** P1 | 1893 | Eine neue Beziehung der Strahlung schwarzer Körper zum zweiten Hauptsatz der Wärmetheorie | Sitzungsber. Berlin 1893, 55–62 | https://archive.org/details/sitzungsberichte1893deut | `[S-ocr]` (end page from the next page head 62). P2 | 1896 | Ueber die Energievertheilung im Emissionsspectrum eines schwarzen Körpers | Annalen der Physik und Chemie (3) 58, 662–669 | — | `[S-ocr]` title ADP-TOC-58; `[C]` Crossref 10.1002/andp.18962940803
+  R | P1: displacement law (λ·T constant for corresponding wavelengths; spectrum = T⁵·ψ(λT)); P2: φ = C·λ⁻⁵·e^{−c/λT} | P1 derivation; P2 model (molecular hypothesis) | P2 fails at long waves (1899–1900) | `[R]`
+  Reason: Planck's P5–P9 are built on P1 and first aimed at P2.
+
+(EVIDENCE.md line 2293, word for word)
+
+- **Friedrich Paschen.** P | 1896, 1897 | Ueber Gesetzmässigkeiten in den Spectren fester Körper (two parts) | Annalen der Physik und Chemie (3) 58, 455–492; 60, 662–723 | — | `[S-ocr]` titles ADP-TOC-58, -60; `[C]` Crossref 10.1002/andp.18962940703, .18972960408
+  R | measured energy curves; exponential law confirmed for 1–8 μm; the constant 14455 μm·°C that Planck uses in 1899 (`[S]` in Planck P5, p. 479) | measurement | tables and uncertainty not checked | `[R]`
+  Reason: the source of Planck's first value of b (= h).
+
+(EVIDENCE.md line 2296, word for word)
+
+- **Otto Lummer and Ernst Pringsheim.** P1 | 1899 | Die Vertheilung der Energie im Spectrum des schwarzen Körpers [and: … und des blanken Platins] | Verh. Deutsch. Phys. Ges. 1, 23–41 and 215–235 | no scan found | `[R]` (a reference list seen as a search extract). P2 | 1900 (read 2 February 1900) | Ueber die Strahlung des schwarzen Körpers für lange Wellen | Verh. Deutsch. Phys. Ges. 2, 163–180 | https://archive.org/details/verhandlungende01goog | `[S]` (title page 163, end page 180)
+  R | deviations from Wien's law at long waves (to 18 μm); λ_max·T = 2940 μm·grad (used by Planck, `[S]` in Planck P8) | measurement | tables and uncertainty not checked | `[R]`
+  Reason: first proof that Wien's law fails; one of the two inputs of Planck's h and k.
+
+(EVIDENCE.md line 2264, word for word)
+
+11. **"Wien's law" is two laws.**
+    Usual: "Wien's law, 1893" or "1896".
+    Found: the displacement law is Sitzungsber. Berlin 1893, 55–62 (`[S-ocr]` start page 55, session of 9 February 1893). The distribution law φ = C·λ⁻⁵·e^{−c/λT} is Ann. Phys. (3) 58, 662–669 (1896) (`[S-ocr]` title; `[C]` Crossref).
+
+### TASK-planck.md
+
+# Task `planck` of chapter 33 (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report: `~/Downloads/my_history_book/.ignore/step6/ch33/ch33-planck.md`
+Parts: `~/Downloads/my_history_book/.ignore/step6/ch33/parts-planck/`
+Scripts: `~/Downloads/my_history_book/code/ch33/step6-checks/planck/`
+Scratch: `~/AppData/Local/Temp/claude/s/ch33/planck/`
+Ledger prefix: `L33-P` (`### L33-P01`, ...)
+Result ids that you own: E:Planck:R3, E:Planck:R4
+
+## Step 5 rows to test (copied word for word; each label is a claim of one agent)
+
+Labels of step 5: [S] seen on the page image; [S-ocr] machine text only; [C] catalogue record; [R] recollection. **Each [R] and [S-ocr] item in these rows is a named job: verify it on the image or write "not found".**
+
+- **E:Planck:R3** (EVIDENCE.md line 2112): R3 | from P5, pp. 479–480, § 26 | Two constants of the radiation entropy: a = 0.4818 × 10⁻¹⁰ sec·°C, b = 6.885 × 10⁻²⁷ erg·sec (b = the later h; a = the later h/k). With c and the gravitation constant f they give "natural units" of length, mass, time, temperature that keep their meaning "for all times and all cultures" | definition or model | Numeric values of the four units (p. 480): 4.13 × 10⁻³³ cm, 5.56 × 10⁻⁵ g, 1.38 × 10⁻⁴³ sec, 3.50 × 10³² °C; with c = 3.00 × 10¹⁰ cm/sec and f = 6.685 × 10⁻⁸ cm³/(g·sec²). b is derived from Wien's law, with Paschen's constant 14455 μm·°C and Kurlbaum's radiation constant | `[S]` pp. 479–480; the use of Kurlbaum's constant (p. 478) `[S-ocr]`
+- **E:Planck:R4** (EVIDENCE.md line 2114): R4 | from P5 and P6 | Entropy of a resonator of frequency ν that gives Wien's law; P6: d²S/dU² = −const/U, and the claim that Wien's law is necessary | derivation | Planck withdraws the claim of necessity in P7 (`[S-ocr]`: P7 p. 202–203 refers to "Ann. d. Phys. 1, p. 730") | `[S-ocr]` for the withdrawal; formulas `[R]`
+
+### The publications that the P numbers name
+
+- **E:Planck P5** (EVIDENCE.md line 2090): P5 | 1899 (session of 18 May 1899); journal version 1900 | Über irreversible Strahlungsvorgänge. Fünfte Mittheilung (Schluss). [Parts 1–4: Sitzungsber. 1897 I 57–68; 1897 II 715–717; 1897 II 1122–1145; 1898 II 449–476] | Sitzungsberichte der Königl. Preuss. Akad. der Wiss. zu Berlin, 1899 (1. Halbband), 440–480. § 26 "Natürliche Maasseinheiten" pp. 479–480. Revised version: Ueber irreversible Strahlungsvorgänge, Annalen der Physik (4) 1, 69–122 (1900) | https://archive.org/details/sitzungsberichte1899deutsch | `[S]` for the 1899 text (pp. 440, 479, 480; session of 18 May, issued 1 June 1899); `[C]` BBAW for parts 1–4; `[C]` Crossref 10.1002/andp.19003060105 and `[S-ocr]` ADP-TOC-1 for the 1900 version
+- **E:Planck P6** (EVIDENCE.md line 2092): P6 | 1900 | Entropie und Temperatur strahlender Wärme | Annalen der Physik (4) 1, 719–737 | no scan opened | title `[S-ocr]` ADP-TOC-1; pages `[C]` Crossref 10.1002/andp.19003060410
+
+## Persons
+
+Planck, Boltzmann (only the dispute of 1897 to 1898 on radiation), Wien and Paschen as inputs.
+
+## Sources (checked links)
+
+1. **Planck, "Ueber irreversible Strahlungsvorgaenge"**, Sitzungsber. Berlin, five communications (parts 1 to 4 were "not opened" in step 5; they are on archive.org):
+   - 1: 1897 first half-year, pp. 57 to 68: `sitzungsberichte1897deutsch`, p. 57 = n74 (p. 58 = n75 IMG).
+   - 2: 1897 second half-year, pp. 715 to 717: `sitzungsberichte1897deut`, p. 715 = about n38 (test).
+   - 3: same volume, pp. 1122 to 1145: p. 1125 = n456 (IMG).
+   - 4: 1898, pp. 449 to 476: `sitzungsberichte1898deut`, p. 449 = n14 (p. 450 = n15 IMG).
+   - 5: session of 18 May 1899, pp. 440 to 480: `sitzungsberichte1899deutsch`, p. 440 = about n497; p. 480 = n537 (IMG).
+2. **Boltzmann's three notes:** "Ueber irreversible Strahlungsvorgaenge I" (Berl. Ber. 1897, pp. 660 to 662; `sitzungsberichte1897deutsch`, about n689), "II" (1897, pp. 1016 to 1018; `sitzungsberichte1897deut`, about n347), "Ueber vermeintlich irreversible Strahlungsvorgaenge" (1898, pp. 182 to 187; the first half-year of 1898 was not found on archive.org: use Wissenschaftliche Abhandlungen 3 (1909), no. 127, scan `wissenschaftliche-abhandlungen`, step 5 saw no. 125 at leaf 634; label it reprint).
+3. **Planck 1900**, "Ueber irreversible Strahlungsvorgaenge", Ann. d. Phys. (4) 1, pp. 69 to 122: `sim_annalen-der-physik_1900_1_1`, p. 69 = n81 (IMG).
+4. **Planck 1900**, "Entropie und Temperatur strahlender Wärme", Ann. (4) 1, pp. 719 to 737: `sim_annalen-der-physik_1900_1_4`, p. 719 = n98 (IMG). Its second date and its pp. 730 ff. (the claim that Wien's law is necessary) are yours.
+
+## Questions
+
+1. The resonator: the damped oscillator in the radiation field, the relation between the mean resonator energy U and the radiation density u_nu (derive each step: Planck's route and an exact modern one with assumptions, including the time-average hypotheses). This relation is used by chapters 34 and 36: give it completely.
+2. "Natural radiation": the definition, what it assumes, where it is stated first. It is the hypothesis of disorder.
+3. The entropy of a resonator that gives Wien's law (R4): the formula as printed, the two constants a and b (R3), the derivation of d2S/dU2 = -const/U and the step that claims necessity. Name the exact gap of the claim.
+4. The constants of 18 May 1899 (R3): recompute a = 0.4818e-10, b = 6.885e-27 and the four natural units from Paschen's (or Kurlbaum's) inputs on pp. 478 to 480. Step 5 left the use of Kurlbaum's constant on p. 478 as [S-ocr]: verify it.
+5. The dispute: quote each of Boltzmann's three objections and each answer of Planck (step 5 did not see Planck's answers; they should be in communications 2 to 5). What did Planck change? A dispute in print in two directions is a tie only if the answers name Boltzmann.
+
+## Step 5 material for this task (copied; claims of one agent: test each)
+
+(EVIDENCE.md line 2623, word for word)
+
+### Planck – Boltzmann: dispute on irreversible radiation processes
+- Event: 1897–98, Berlin Academy. Boltzmann wrote three notes against Planck's conclusions from his resonator theory. Planck answered in his later communications.
+- Class check: dispute in print in two directions. **Limit:** I saw Boltzmann's three notes. I did not see Planck's answers (Berlin Sitzungsberichte 1897–98; not found on archive.org).
+- Source: L. Boltzmann, "Über irreversible Strahlungsvorgänge I" (Berl. Ber. 1897, S. 660–662); "II" (1897, S. 1016–1018); "Über vermeintlich irreversible Strahlungsvorgänge" (1898, S. 182–187); reprint in *Wissenschaftliche Abhandlungen*, Bd. 3 (1909), nos. 125–127. `[S]` https://archive.org/details/wissenschaftliche-abhandlungen
+- Type: D.
+- Quote (note I): "Den Konsequenzen aber, welche er daraus für die Erklärung oder schematische Darstellung irreversibler Vorgänge zieht, kann ich nicht beipflichten." Translation by the agent: "But I cannot agree with the consequences that he draws from this for the explanation or the schematic description of irreversible processes."
+- Quote status: seen on the page of the source (compared with the page scan: leaf 634, first page of no. 125).
+- Competing accounts: none found.
+
+(EVIDENCE.md line 2228, word for word)
+
+2. **Where k is first printed.**
+   Usual: "Boltzmann's constant k comes from Boltzmann" or "from Planck 1901".
+   Found: first in Planck, Verh. 2, p. 241 (14 December 1900): "a second constant of nature k = 1.346 × 10⁻¹⁶ erg/grad". Planck does not name it after Boltzmann there. `[S]`. That Boltzmann did not write a constant k: `[R]`.
+
+(EVIDENCE.md line 2232, word for word)
+
+3. **Where h is first printed, and the natural units.**
+   Usual: "h appears in December 1900; Planck units are from 1900 or 1906."
+   Found: the constant is first printed as b = 6.885 × 10⁻²⁷ erg·sec in the fifth communication (session of 18 May 1899, Sitzungsber. 1899, p. 479), with the natural units in § 26 (pp. 479–480). The letter h and the value 6.55 × 10⁻²⁷ are in the paper of 14 December 1900. `[S]`
+
+# PART 38. Small source tasks (dated additions)
+
+Added on 2026-12-22. These reports were made after Parts 34 and 35, which stay unchanged. In REPORT 38.2 a line 'Differs from' names a statement of an earlier report that it changes.
+
+In Part 34 the count '43 of 86 rows differ by more than 5 per cent' is 42 (one row is at exactly 5 per cent).
+
+## REPORT 38.1 Chapter 30, source task for section 30.5: the dissociation dispute of 1888 (file ch30-zpc1888.md)
+
+STATUS: COMPLETE
+
+# Chapter 30, source task for section 30.5: the dissociation dispute of 1888
+
+Scan: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1888_2 (called ZPC 2 below). Page image: `https://archive.org/download/sim_zeitschrift_physikalische_chemie_1888_2/page/leafN_w1000.jpg`. Check script: `code/ch30/step6-checks/zpc1888/check.py`.
+
+**Leaf rule, tested.** `page_numbers.json` gives p. 241 = leaf 254 (+13), and also pp. 242-244 = leaves 255-257, p. 343 = leaf 358 (+15), p. 491 = leaf 506 (+15), p. 505 = leaf 520 (+15). The images of leaves 254, 255, 257 and 358 carry the expected pages. The offset changes from +13 to +15 between p. 244 and p. 343.
+
+## 1. E. Wiedemann, March 1888, and Ostwald's answer, April 1888 (ZPC 2, pp. 241-244). Access IMG
+
+### 1.1 Wiedemann: "Über die Hypothese der Dissociation der Salze in sehr verdünnten Lösungen"
+
+Author as printed: Eilhard Wiedemann. Dateline (p. 242): "Erlangen i./B., Physikalisches Institut. Im März 1888."
+
+**Against whom.** Against Arrhenius (ZPC 1, 631, 1887) and Planck (Wied. Ann. 32, 499, 1887), both cited by footnote. **Data.** None. The text has one formula and no numbers from measurement.
+
+Opening (p. 241, leaf 254):
+
+> "Herr Arrhenius hat die Hypothese aufgestellt, dass Salze starker Säuren mit starken Basen in sehr verdünnten wässrigen Lösungen fast vollkommen dissociiert seien, eine Ansicht, die unseren bisherigen Anschauungen vollkommen widerstreitet."
+
+(translation by the agent: Mr Arrhenius has put forward the hypothesis that salts of strong acids with strong bases are almost completely dissociated in very dilute aqueous solutions, a view that completely contradicts our previous conceptions.)
+
+Three objections, numbered in the print.
+
+**(1) The water, not the salt.** Wiedemann calls Planck's derivation "Einen auf den ersten Anblick schwer widerlegbaren Beweis obiger Anschauung" (a proof of the view that at first sight is hard to refute). He writes Planck's law as E = Konst. n₁/n, "wo n₁ die Zahl aller Moleküle des gelösten Stoffes, n die der Moleküle des Lösungsmittels bedeutet" (E freezing-point lowering, n₁ molecules of solute, n molecules of solvent). He reports that Planck makes n₁ larger, "dass also die Salzmoleküle in ihre Atome zerfallen seien" (that the salt molecules have thus broken up into their atoms; p. 241). His alternative (pp. 241-242): liquid water near 0° already forms "solidogene Eismoleküle", each made of several "liquidogene Wassermoleküle";
+
+> "dadurch wird aber in der obigen Gleichung n, das im Nenner steht, verkleinert, während nach der andern Anschauung das im Zähler stehende n₁ vergrössert wird, was beides denselben Effekt hat." (p. 242, leaf 255)
+
+(translation by the agent: by this, n in the denominator of the above equation is made smaller, while on the other view n₁ in the numerator is made larger, and both have the same effect.)
+
+His support: only water shows the anomaly, benzene and others do not (p. 242). He concedes dissociation into constituents, not into atoms, for salts of weak acids with weak bases: "so die Eisenoxydsalze, die Acetate etc." (p. 242).
+
+**(2) Additive properties prove nothing.** (p. 242)
+
+> "Solche additive Erscheinungen finden sich aber nicht nur bei sehr verdünnten Lösungen, sondern gerade ebenso bei ungelösten festen und flüssigen Körpern."
+
+He lists molecular heat, molecular volume, molecular refraction, molecular magnetism, and ends: "und doch kann man wohl kaum behaupten, dass die festen Körper und die reinen Flüssigkeiten aus freien Atomen bestehen." (and yet one can hardly maintain that solids and pure liquids consist of free atoms.)
+
+**(3) Conductivity is not decisive yet.** The proofs from conductivity "dürften solange noch nicht entscheidend sein, als die Ansichten über das Wesen der Leitung in Flüssigkeiten bei der Kompliziertheit des Phänomens sehr schwankende sind" (p. 242) (are hardly decisive as long as the views on the nature of conduction in liquids are very unsettled, the phenomenon being so complicated).
+
+### 1.2 Ostwald: "Bemerkungen zu dem vorstehenden Aufsatze" (pp. 243-244)
+
+Dateline (p. 244): "II. Chem. Laboratorium der Universität Leipzig. April 1888." Ostwald answers as editor-neighbour and leaves the full reply to Arrhenius: "Wenn auch dem Autor der Hypothese eine ausführliche Entgegnung vorbehalten werden muss" (p. 243).
+
+**To (1)**, p. 243, leaf 256. He grants that a wrong n gives a proportionally wrong n₁. Then:
+
+> "Wäre aber die von E. Wiedemann als Ersatz der Arrheniusschen vorgeschlagene Hypothese, dass das Wasser sich in der Nähe des Gefrierpunktes polymerisiere, richtig, so dürfte es überhaupt keine wässerige Lösung mit normaler Gefrierpunktserniedrigung geben, mit einziger Ausnahme des Falles, dass auch der gelöste Stoff eine Polymerisierung erfährt, die der des Wassers genau proportional ist."
+
+(translation by the agent: if the hypothesis were right, there could be no aqueous solution at all with a normal lowering, except where the solute polymerizes in exact proportion to the water.)
+
+Data used, qualitative: all non-electrolytes lower the freezing point of water "in ganz normaler Weise"; equimolecular amounts of KCl, K²SO⁴, CuCl², CuSO⁴ (formulas as printed) lower it in very different ways. A third hypothesis would then be needed. "Diesen gehäuften Hypothesen gegenüber begnügt sich Arrhenius mit einer einzigen." (Against these heaped hypotheses Arrhenius is content with a single one.)
+
+**To (2)**, p. 244, leaf 257:
+
+> "Indessen hat Arrhenius nicht geschlossen: wenn additive Eigenschaften vorhanden sind, sind die Stoffe dissociiert, sondern: wenn die Stoffe dissociiert sind, müssen die fraglichen Eigenschaften additiv sein, und dieser Schluss und seine erfahrungsmässige Bestätigung wird durch den Einwand gar nicht berührt."
+
+(translation by the agent: Arrhenius did not infer "if properties are additive, the substances are dissociated" but "if the substances are dissociated, the properties must be additive", and the objection does not touch this inference or its confirmation by experience.)
+
+**To (3)**, p. 244: "Im Lichte der von Arrhenius entwickelten Anschauungen verschwindet diese Komplikation zum grössten Teile" (in the light of Arrhenius's views this complication largely disappears). He closes with an English quotation of Lord Rayleigh, no source given: "From the further study of electrolysis we may expect to gain improved views as to the nature of the chemical reactions . . . . I cannot help thinking, that the next great advance, of which we have already seen some foreshadowing, will come on this side."
+
+Labels: the objections and answers are historical claims, type D. Ostwald's point (2) is a correct statement of logic. No answer of Wiedemann to Ostwald was looked for.
+
+## 2. Planck's answer, April 1888 (ZPC 2, p. 343, leaf 358). Access IMG
+
+Title: the same as Wiedemann's. Dateline: "Kiel, April 1888." **Against whom.** Against Wiedemann's objection (1) only. **Data.** None. Planck does not name Arrhenius, Ostwald, ions or electricity on this page.
+
+The whole argument:
+
+> "Dem gegenüber möchte ich darauf aufmerksam machen, dass eine solche Annahme ihren Zweck nicht erfüllen würde; denn der Wert von E wird durch eine Änderung der Molekühlzahl n gar nicht alteriert. Dies erhellt sogleich, wenn man die Grösse der Konstanten berücksichtigt. Dieselbe ist = ϑ²/q, wobei ϑ die Temperatur, q die Gefrierwärme eines Moleküls des Lösungsmittels bezeichnet. q vereinigt sich im Nenner mit n zum Produkt n.q, und diese Grösse, die Gefrierwärme des gesamten Lösungsmittels, ist natürlich direkt durch dessen Gewicht bestimmt, unabhängig von jeder Annahme über die Grösse eines Moleküls. Daraus folgt, dass die anomale Gefrierpunktserniedrigung ausschliesslich auf Rechnung der Molekülzahl n₁ im Zähler zu setzen ist."
+
+("Molekühlzahl" is so printed. translation by the agent: such an assumption would not serve its purpose, for E is not changed at all by a change of n. The constant is ϑ²/q, with ϑ the temperature and q the heat of fusion of one molecule of solvent. q joins n in the denominator as n·q, the heat of fusion of the whole solvent, fixed by its weight and independent of any assumption on the size of a molecule. So the anomaly belongs wholly to n₁.)
+
+And the last paragraph:
+
+> "Übrigens habe ich in einer inzwischen erschienenen besonderen Untersuchung ganz allgemein gefunden, dass jedweder Gleichgewichtszustand einer Lösung in unendlicher Verdünnung sich unabhängig von einer vorhandenen Polymerisation des Lösungsmittels einstellt und daher freilich auch keinen Schluss auf dessen molekulare Beschaffenheit zulässt. Anders ist es bei mässig verdünnten Lösungen."
+
+Footnote: "M. Planck, Wied. Ann. 34, 149. 1888."
+
+**For the writer.** The printed constant ϑ²/q has no gas constant. Planck's Ann. 34 gives ϑ₀²/q₀ = 103 for water (p. 144), which equals R ϑ²/L with R = 1.985 cal and L = 18 × 79.7 cal, so q is the heat of fusion per molecule in units with R = 1 (inference, checked in the script). In modern form ΔT = R ϑ² n₁/(n q). Exact in the limit of infinite dilution: a g-fold polymer solvent has n/g molecules and heat g q each, so n q is unchanged.
+
+## 3. Arrhenius, June 1888 (ZPC 2, pp. 491-505, leaves 506-520). Access IMG
+
+### 3.1 What is claimed, and the data
+
+Title: "Über den Gefrierpunkt verdünnter wässeriger Lösungen. Von Svante Arrhenius. (Mit 2 Holzschnitten.) Aus dem Bihang der Stockholmer Ak. d. Wiss. 1888." Dateline (p. 505): "Leipzig im Juni 1888." Measurements: "im Anfang des Jahres 1888 im chemischen Laboratorium der Universität zu Amsterdam", substances selected by van 't Hoff (p. 491). Forty substances (Nos. 1-17 non-conductors, 18-40 electrolytes). Thermometer by Tonnelot of Paris, divided in 0.02°; total error estimated at about 0.005° (p. 493). Concentration in gram-molecules per litre; reference value 1°.89 C (van 't Hoff, ZPC 1, 497).
+
+**Against whom.** Against the deviations in Raoult's older data (pp. 491, 502); against Wiedemann (p. 504); against a conjecture of Planck (p. 503).
+
+Purpose (p. 491, leaf 506): the earlier comparison agreed in most of 90 cases, "Doch blieben einige Fälle übrig, wo dies nicht mehr zutraf" (but some cases remained where it did not).
+
+### 3.2 The sentences that carry the argument
+
+**The two groups (p. 497, leaf 512).** Within about 5 per cent: all non-conductors except chloral hydrate, glycerin, mannite, dextrose and cane sugar; further LiOH, the acids (H₂SO₃ excepted) "und die Salze der einwertigen Basen, mit Ausnahme von LiCl". Then: "Viel unregelmässiger als diese erste Gruppe verhalten sich, ausser den oben erwähnten Ausnahmen, die Salze der zweiwertigen Metalle." (The salts of the divalent metals behave much more irregularly.)
+
+For the sulfates and CdJ₂ the ratio i obs / i calc falls with concentration. He explains it by double molecules, citing Hittorf's transport numbers (Pogg. Ann. 106, 547 and 551, 1859): "dass ihre konzentrierten Lösungen eine Anzahl von Doppelmolekülen enthalten, welche bei der Verdünnung teilweise gespalten werden" (p. 497). For Ca, Sr, Mg, Cu salts of monobasic acids the ratio rises with concentration (p. 498). Graphical extrapolation to zero concentration, leaving out the most dilute point, gives: LiCl 1.04, MgCl₂ 1.03, CuCl₂ 1.00, Ca(NO₃)₂ 1.01, CaCl₂ 1.02, SrCl₂ 1.00; "Doch ist eine solche Extrapolation nicht ohne Gefahr" (p. 498). At greater dilution the departure falls to 12 per cent (MgCl₂), and 8, 9, 6, 6, 6 per cent (LiCl, CaCl₂, SrCl₂, Ca(NO₃)₂, CuCl₂) (p. 499).
+
+**His conclusion (p. 500, leaf 515):**
+
+> "Das van't Hoffsche Gesetz ist für sehr verdünnte wässerige Lösungen mit grosser Annäherung richtig. Diejenigen Körper, welche in weniger verdünnten Lösungen sich von diesem Gesetz entfernen, zeigen um so geringere Abweichungen, je grösser die Verdünnungen sind. Bei den Elektrolyten sind die Jonen als freie Moleküle zu behandeln."
+
+(translation by the agent: van 't Hoff's law is true to a close approximation for very dilute aqueous solutions. Substances that depart from it at lower dilution depart the less the greater the dilution. In electrolytes the ions are to be treated as free molecules.)
+
+A tentative cause of the departures (pp. 499-500): attraction between solute and solvent molecules, by analogy with gases; "Eine nähere Ausführung dieser Anschauungsweise würde jedoch eine eigene experimentelle Untersuchung erfordern".
+
+**The admitted anomaly (p. 503, leaf 518):**
+
+> "Gleichzeitig geht aber aus den obigen Zahlenwerten hervor, dass, besonders bei den Salzen, diese Übereinstimmung mit steigender Konzentration bedeutend abnimmt. Diese Anomalie bei den Salzen kann sogar in einigen Fällen so weit gehen, dass die molekulare Gefrierpunktserniedrigung mit zunehmender Konzentration wächst, während die Dissociationstheorie das Gegenteil fordern würde. Sehr gute Beispiele sind LiCl, CaCl₂, SrCl₂ und MgCl₂, wenn man von der allergrössten Verdünnung absieht."
+
+(translation by the agent: at the same time the numbers show that, especially for salts, the agreement falls markedly as concentration rises. In some cases the molecular lowering even grows with concentration, while the dissociation theory would demand the opposite. Very good examples are LiCl, CaCl₂, SrCl₂ and MgCl₂, if the very greatest dilution is set aside.)
+
+**Planck's conjecture rejected (p. 503).** Arrhenius attributes to Planck the suggestion that dissociation may need a long time to reach its final state. "Diese Vermutung entbehrt jeder Stütze in der Erfahrung" (this conjecture lacks all support in experience): no observation shows vapour pressure, freezing point, osmotic pressure or resistance of a salt solution changing with time at constant content. "Vielmehr beruht die Abweichung bei höheren Konzentrationen darauf, dass sowohl die van't Hoffsche, wie die Plancksche Ableitung der Beziehung zwischen Molekularzahl und Gefrierpunkt unter Annahme von äusserster Verdünnung gemacht worden ist." (Rather, the departure at higher concentrations rests on the fact that both derivations assume extreme dilution.) On the markers: "spricht Planck" and "So sagt Planck ... an anderer Stelle" both carry note 3, "Planck: Wied. Ann. 32, 497 (1887)" (not read). Note 2, "Tammann ...; Planck: l. c. S. 145", belongs to the sentence on Tammann's data and is Ann. 34, p. 145. The conjecture itself is also printed in Ann. 34, p. 146, where Planck says it had occurred to him "schon bei früherer Gelegenheit" (section 4.3).
+
+**The dilution law, and its stated range (pp. 504-505, leaves 519-520).**
+
+> "Das Verdünnungsgesetz für das Leitungsvermögen schwacher einwertiger Säuren ergiebt sich aus dem van't Hoffschen Gesetz und aus der Dissociationstheorie. Die Übereinstimmung zwischen Theorie und Erfahrung ist weit grösser als in den entsprechenden Fällen für Gase."
+
+Footnote: "Ostwald: Diese Zeitschr. 2, 36 und 270 (1888)." (translation by the agent: the dilution law for the conductivity of **weak monobasic acids** follows from van 't Hoff's law and the dissociation theory; the agreement is far greater than in the corresponding cases for gases.) Arrhenius thus states the law for weak monobasic acids and claims nothing on it for salts or strong acids. He does not say that it fails for them. Label: historical claim, D.
+
+**Independence (p. 504).** "Unabhängig von van't Hoff hat Planck nachher — auch aus dem zweiten Hauptsatz — einen neuen Beweis für die von van't Hoff gefundene Beziehung, worauf die Dissociationstheorie beruht, gegeben." Independent of van 't Hoff, not of Arrhenius.
+
+**On Wiedemann (p. 504).** The objections "sind schon von Ostwald und Planck widerlegt worden"; the formula of Planck was derived earlier by van 't Hoff in a form that excludes a reading like Wiedemann's.
+
+**Last sentences (p. 505).** "Nach den neuen Bestimmungen giebt es keinen bekannten Ausnahmefall von Bedeutung." (after the new determinations there is no known exception of importance.)
+
+
+### 3.3 Tables (pp. 495-497), copied from the image
+
+Columns of each row: g per 100 cc water; gram-molecules per litre c; freezing point (degrees C below 0); molecular lowering (per 1 mol/L); i observed = molecular lowering / 1.89; i calculated from conductivity (observations of Kohlrausch, Ostwald and Grotrian); i obs / i calc. A dash is a dash in print. For sugar the print gives no i calculated (non-conductor, taken as 1.00).
+
+**No. 17 sugar C12H22O11 (342)**
+
+```
+ 1.523   0.0445    0.091    2.04    1.08
+ 3.246   0.0947    0.200    2.11    1.11
+ 5.629    0.165    0.337    2.05    1.08
+10.797    0.316    0.670    2.12    1.12
+ 16.88    0.494   1.113    2.25    1.19
+ 27.65    0.809   2.057    2.54    1.34
+ 34.56   1.010    2.74    2.71    1.43
+```
+
+**No. 18 LiOH (24)**
+
+```
+  0.304    0.127    0.474    3.74    1.98    1.90    1.04
+  0.760    0.317   1.131    3.57    1.89    1.86    1.02
+```
+
+**No. 19 acetic acid (60)**
+
+```
+   0.81    0.135    0.268    1.98    1.05    1.01    1.04
+  2.02    0.337    0.655    1.96    1.04    1.01    1.03
+  5.05    0.842    1.61    1.91    1.01    1.00    1.01
+  8.42   1.403    2.68    1.91    1.01    1.00    1.01
+```
+
+**No. 20 butyric acid (88)**
+
+```
+  1.23    0.140    0.276    1.97    1.04    1.01    1.03
+  3.07    0.349    0.660    1.89    1.00    1.01     0.99
+  7.67    0.872   1.589    1.82     0.96    1.00     0.96
+```
+
+**No. 21 H3PO4 (98)**
+
+```
+  0.755    0.077    0.201    2.61    1.38    1.32    1.05
+ 1.430    0.146    0.350    2.40    1.27    1.25    1.01
+ 3.125    0.319    0.734    2.30    1.22    1.20    1.01
+```
+
+**No. 22 H2SO3 (82)**
+
+```
+  0.747    0.091    0.259    2.85    1.51    1.34    1.12
+  1.31    0.159    0.410    2.58    1.36    1.25    1.09
+  2.28    0.279    0.690    2.47    1.31    1.22    1.07
+  3.82    0.466    1.16    2.49    1.32       -       -
+  6.73    0.820    2.01    2.45    1.30       -       -
+```
+
+**No. 23 HIO3 (176), Landolt**
+
+```
+ 2.009    0.114     0.35    3.05    1.61    1.70     0.95
+ 4.007    0.228     0.69    3.02    1.60    1.61     0.99
+  5.01    0.285     0.85    2.97    1.57    1.58     0.99
+```
+
+**No. 24 H3PO3 (82)**
+
+```
+  0.611    0.074    0.227    3.07    1.62    1.59    1.02
+ 1.018    0.124    0.342    2.76    1.46    1.51     0.97
+ 2.036    0.248    0.654    2.64    1.36    1.43     0.95
+```
+
+**No. 25 oxalic acid + 2 H2O (126)**
+
+```
+  0.867   0.0688    0.211    3.07    1.62    1.55    1.05
+ 1.651    0.131    0.375    2.86    1.51    1.47    1.03
+ 3.106    0.247    0.650    2.64    1.40    1.38    1.01
+```
+
+**No. 26 NaCl (58.5)**
+
+```
+  0.273   0.0467    0.117    3.79    2.00    1.88    1.07
+  0.682    0.117    0.424    3.64    1.93    1.84    1.05
+ 1.136    0.194    0.687    3.54    1.87    1.82    1.03
+ 1.893    0.324   1.135    3.51    1.86    1.79    1.04
+ 3.155    0.539   1.894    3.50    1.85    1.74    1.06
+```
+
+**No. 27 LiCl (42.5)**
+
+```
+  0.419    0.099    0.363    3.67    1.94    1.80    1.08
+  0.698    0.165    0.606    3.67    1.94    1.78    1.09
+ 1.167    0.275   1.019    3.71    1.95    1.75    1.12
+ 1.945    0.458   1.729    3.78    2.00    1.70    1.18
+```
+
+**No. 28 AgNO3 (170)**
+
+```
+  0.952    0.056    0.214    3.82    2.02    1.86    1.09
+ 2.381    0.140    0.501    3.58    1.90    1.81    1.05
+ 5.932    0.341   1.143    3.35    1.77    1.73    1.02
+```
+
+**No. 29 K2SO4 (174)**
+
+```
+  0.633   0.0364    0.184    5.06    2.68    2.45    1.09
+ 1.583    0.091    0.405    4.45    2.35    2.33    1.01
+ 3.957    0.227     0.95    4.18    2.21    2.18    1.01
+ 7.914    0.455   1.755    3.86    2.04    2.06     0.99
+```
+
+**No. 30 Na2SO4 + 10 H2O (322)**
+
+```
+  0.903   0.0280    0.141    5.03    2.66    2.47    1.07
+ 2.258   0.0701    0.326    4.65    2.46    2.33    1.06
+ 3.763    0.117    0.515    4.41    2.33    2.29    1.02
+  6.21    0.195    0.817    4.19    2.21    2.17    1.02
+```
+
+**No. 31 CaCl2 (111)**
+
+```
+  0.530   0.0476    0.248    5.17    2.74    2.52    1.09
+ 1.224    0.119    0.594    4.95    2.62    2.42    1.09
+ 2.206    0.199    0.993    5.01    2.66    2.34    1.13
+ 3.677    0.331   1.706    5.16    2.73    2.24    1.22
+```
+
+**No. 32 SrCl2 (158)**
+
+```
+  0.664    0.043    0.231    5.37    2.84    2.54    1.12
+ 1.686    0.107    0.523    4.89    2.59    2.45    1.06
+ 3.372    0.214   1.053    4.92    2.60    2.32    1.12
+  5.62    0.356   1.791    5.03    2.66    2.22    1.20
+```
+
+**No. 33 Ca(NO3)2 (164)**
+
+```
+ 1.055   0.0643    0.304    4.72    2.50    2.35    1.06
+ 1.759   0.1073    0.496    4.62    2.45    2.23    1.10
+ 2.931    0.179    0.819    4.58    2.42    2.08    1.16
+```
+
+**No. 34 MgCl2 (95)**
+
+```
+   0.49   0.0532    0.223    5.13    2.71    2.43    1.12
+ 1.224    0.133    0.667    5.02    2.66    2.38    1.12
+  3.06    0.322   1.716    5.33    2.82    2.19    1.29
+  5.10    0.537    3.06    5.70    3.02    2.09    1.44
+```
+
+**No. 35 CuCl2 + 2 H2O (170.2)**
+
+```
+  0.641   0.0377    0.193    5.12    2.71    2.53    1.07
+ 1.603    0.094    0.455    4.83    2.56    2.41    1.06
+ 4.008    0.235   1.127    4.79    2.53    2.19    1.16
+  6.68    0.393   1.917    4.86    2.57    2.04    1.26
+```
+
+**No. 36 CdI2 (366)**
+
+```
+ 1.991   0.0544    0.161    2.96    1.57    1.53    1.02
+ 4.978    0.136    0.320    2.35    1.24    1.39     0.90
+12.517    0.342    0.715    2.09    1.11    1.31     0.84
+ 25.03    0.684   1.523    2.19    1.16    1.25     0.91
+```
+
+**No. 37 MgSO4 + 7 H2O (246)**
+
+```
+ 1.566   0.0638    0.165    2.59    1.37    1.44     0.95
+ 3.915    0.159    0.366    2.30    1.22    1.38     0.88
+ 9.787    0.398    0.802    2.02    1.07    1.28     0.83
+16.311    0.663   1.303    1.97    1.04    1.24     0.85
+```
+
+**No. 38 ZnSO4 + 7 H2O (287)**
+
+```
+ 1.976   0.0689    0.169    2.45    1.30    1.39     0.93
+ 4.941    0.172    0.367    2.13    1.13    1.35     0.83
+ 12.35    0.430    0.799    1.86     0.98    1.25     0.78
+ 20.59    0.718   1.296    1.81     0.96    1.22     0.78
+```
+
+**No. 39 CuSO4 + 5 H2O (249.2)**
+
+```
+  0.979   0.0393    0.099    2.52    1.33    1.41     0.95
+  2.80    0.112    0.244    2.17    1.15    1.34     0.85
+ 6.326    0.254    0.493    1.94    1.03    1.27     0.81
+ 13.04    0.523    0.926    1.77     0.94    1.22     0.77
+ 24.25    0.973   1.687    1.73     0.92    1.18     0.78
+```
+
+**No. 40 CdSO4 + 8/3 H2O (256)**
+
+```
+ 1.067   0.0417    0.108    2.59    1.37    1.39     0.99
+ 2.667    0.104    0.237    2.28    1.21    1.31     0.92
+ 5.006    0.196    0.420    2.15    1.14    1.27     0.90
+ 12.52    0.489    0.938    1.92    1.02    1.21     0.84
+ 20.86    0.815   1.535    1.88     0.99    1.19     0.84
+ 34.77    1.36    2.68    1.97    1.04    1.13     0.92
+```
+
+### 3.4 Recomputation (check.py)
+
+Each row was tested: c = 10 g / M; molecular lowering = t / c; i obs = lowering / 1.89; ratio = i obs / i calc. Flagged rows (17), sorted by cause.
+
+**Misprints (one column contradicts the other three).**
+- NaCl, c = 0.0467: t printed 0.117; 3.79 x 0.0467 = 0.177. t = 0.177 (checked on the 2000 px image: the print shows 0.117).
+- MgCl2, c = 0.0532: t printed 0.223; 5.13 x 0.0532 = 0.273. The g column (0.49, giving c = 0.0516) also disagrees by 3 per cent.
+- CaCl2, c = 0.119: g printed 1.224 gives c = 0.110; t/c = 4.99 agrees with 0.119. The g value is the wrong one (or the titrated content and the g column differ).
+- H3PO3, c = 0.248: lowering 2.64 gives i = 1.397, printed 1.36. The ratio 0.95 = 1.36/1.43 uses 1.36. Error of the author or the printer; not decidable.
+
+**Small inconsistencies (rounding or unexplained, no effect on an argument).** c against g/M: H3PO3 0.074 (0.0745), AgNO3 0.341 (0.349), Na2SO4 0.195 (0.193), SrCl2 0.043 (0.042), MgCl2 0.133 (0.129); LiCl 0.275 (i 1.963, printed 1.95); CdJ2 0.684 (t/c = 2.23, printed 2.19). Ratios off by 0.01-0.02 from the printed i values: CdJ2 0.136 and 0.684, MgSO4 0.663, CuSO4 0.112, CdSO4 0.815 (he probably divided unrounded numbers; inference).
+
+No flag in the rows of acetic acid and butyric acid, LiOH, H3PO4, K2SO4, ZnSO4, Ca(NO3)2, CuCl2.
+
+### 3.5 For the dilution law and the strong electrolytes: what the tables show
+
+- Weak acids: acetic acid i obs 1.05-1.01 against i calc 1.01-1.00; butyric 1.04-0.96 against 1.01-1.00 (p. 495). The dissociation is 1 per cent or less, so freezing points cannot test the dilution law here: the error of i is a few per cent.
+- Strong 1:1 salts: NaCl i calc 1.88 to 1.74, i obs 2.00 to 1.85 between c = 0.047 and 0.539; LiCl i obs stays 1.94-2.00 while i calc falls 1.80-1.70 (p. 496). Measured finding.
+- Salts of divalent metals: MgCl2 i obs rises 2.71, 2.66, 2.82, 3.02 while i calc falls 2.43, 2.38, 2.19, 2.09. For CaCl2, SrCl2, Ca(NO3)2, CuCl2 the table states that no conductivity data were sufficient, and i calc was taken from BaCl2, Ba(NO3)2 and ZnCl2 (p. 494; error "kaum ein Prozent" by his estimate). The writer must say this if CaCl2 or SrCl2 is quoted.
+- The acids H3PO4, oxalic and HJO3 (i obs 1.22 to 1.62) agree within 5 per cent.
+- Arrhenius does not compute m²/((1−m)v) for any salt in this paper.
+
+### 3.6 Comparison with Raoult, pp. 501-503
+
+New data of Raoult (printed just before this paper) against Arrhenius's values interpolated to the same concentrations (e = small extrapolation), molecular lowering R / A. For acetic acid, ethanol and NaCl the print leaves g and mol/L empty and gives only the freezing-point column; those comparisons are at equal lowering, not at equal concentration. The printed g, mol/L and t of the other rows are in check.py:
+
+| substance | pairs R/A |
+|---|---|
+| CuSO4 | 2.28/2.20, 2.02/2.01, 1.89/1.90, 1.81/1.78 |
+| ZnSO4 | 2.22/2.26, 2.10/2.06, 1.87/1.85 |
+| MgSO4 | 2.55/2.50, 2.22/2.24, 2.05/2.01, 2.00/1.94e |
+| Na2SO4 | 4.78/4.75, 4.36/4.33, 4.16/4.13e |
+| oxalic acid | 3.34/3.10e, 2.85/2.82, 2.62/2.61 |
+| Ca(NO3)2 | 4.62/4.57e |
+| H3PO4 (3.6 g, 0.3674 mol/L, t = 0.79) | 2.24/2.27 |
+| AgNO3 | 3.31/3.57, 3.26/3.45 |
+| CdSO4 | 2.02/1.90, 2.11/1.93 |
+| acetic acid, at freezing-point lowerings 0.2, 0.55, 1.6, 2.2 °C | 2.12/1.98, 1.97/1.96, 1.97/1.91, 1.96/1.91 |
+| ethanol, at lowerings 0.2, 0.8, 1.1, 1.7, 2.8 °C | 1.98/1.83, 1.93/1.90, 1.92/1.91, 1.92/1.93, 1.97/2.00e |
+| NaCl, at lowerings 0.25, 0.35, 0.60, 0.80, 1.10, 1.90 °C | 3.65/3.74, 3.54/3.69, 3.62/3.57, 3.56/3.53, 3.47/3.51, 3.45/3.50 |
+
+**Printed rows that are not consistent** (c = 10 g/M, R = t/c; checked on the 2000 px image):
+- H3PO4: 3.6 g, 0.3674 mol/L, t = 0.79, R = 2.24, A = 2.27; but 0.79/0.3674 = 2.15. One of t and R is wrong; not decidable from this page.
+- Ca(NO3)2: 3.218 g, 0.1962, t = 0.917, R = 4.62; t/c = 4.67.
+- CdSO4: 20.28 g gives c = 0.975, printed 1.001; t/c = 2.116/1.001 = 2.11 agrees with 1.001, so g is the likely misprint.
+
+Arrhenius (p. 502): leaving out AgNO3 and CdSO4 the agreement of the other ten is "über Erwartung gut" and "die Abweichung im Mittel nur etwa 1 Prozent" (in the sentence on dilute aqueous solutions). The word "wässerigen" is so printed; the sentence contrasts it with "den grössten Verdünnungen", so "mässigen" may have been meant (inference). Recomputed: all 34 pairs of the ten substances, mean 2.0 per cent, largest 7.6; without the most dilute pair of each substance (24 pairs), mean 1.4, largest 4.2.
+
+**Older Raoult data against the new ones (p. 502)**, departure from theory in per cent, as printed: R = Raoult's older value; A1, A2 = Arrhenius at his two greatest dilutions.
+
+```
+Methylalkohol 6|3|6        Phosphorige Säure 12|2|3
+Äthylalkohol 6|3|0         Oxalsäure 16|5|3
+Isobutylalkohol 7|7|2      Chlornatrium 4|7|5
+Äthyläther 10|1|5          Chlorlithium 14|8|9
+Phenol 16|4|4              Silbernitrat 13|9|5
+Anilin 17|2|3              Kaliumsulfat 9|9|1
+Borsäure 11|3|2            Natriumsulfat 15|7|6
+Acetamid 4|4|1             Chlorcalcium 8|9|9
+Glycerin 8|4|2             Chlorstrontium 10|12|6
+Mannit 3|9|10              Calciumnitrat 13|6|10
+Dextrose 4|4|7             Chlormagnesium 10|12|12
+Rohrzucker 0|8|11          Kupferchlorid 8|7|6
+Lithion 10|4|2             Jodkalium 40|2|10
+Essigsäure 2|4|3           Magnesiumsulfat 26|6|5
+Buttersäure 0|3|1          Zinksulfat 29|7|17
+Phosphorsäure 87|5|1       Kupfersulfat 28|5|15
+Jodsäure 43|5|1            Cadmiumsulfat 44|1|8
+Schweflige Säure 10|12|9   Mittlerer Fehler 22.5|6.5|7.2
+```
+
+"Mittlerer Fehler" is a root mean square, not an average: the averages of the 35 rows are 15.5, 5.7, 5.7; the root mean squares with divisor n−1 are 23.0, 6.5, 7.2. A1 and A2 agree with print; R gives 23.0 against 22.5 (unexplained). The row printed "Jodkalium" stands at the place of No. 36 (between CuCl2 and MgSO4) and its A values 2 and 10 are those of CdJ2 (ratios 1.02 and 0.90): a wrong label for cadmium iodide (inference). Recomputed A1/A2 from the tables agree with print in all electrolyte rows but one: MgSO4 is printed 6 and 5, the tables give 5 and 12 (ratios 0.95 and 0.88). The non-conductors Nos. 1-16 were not recomputed (their tables are not in the script).
+
+**The phosphoric acid correction (p. 503, leaf 518):**
+
+> "Die bedeutenden Abweichungen in den älteren Beobachtungen von Raoult sind auf zwei verschiedene Umstände zurückzuführen. Teils haben fehlerhafte Bestimmungen des Gehaltes, wie bei H₃PO₄, einen nachteiligen Einfluss ausgeübt, teils hat Raoult für seine Beobachtungen sehr verschiedene Mengen von Substanz benutzt und unter Annahme der strengen Gültigkeit des Blagdenschen Gesetzes daraus die Gefrierpunktserniedrigung für einprozentige Lösungen berechnet."
+
+(translation by the agent: the large departures in Raoult's older observations have two causes. Partly, faulty determinations of the content, as for H₃PO₄, did harm; partly Raoult used very different amounts of substance and calculated from them the lowering for one-per-cent solutions, assuming Blagden's law strictly.) So Arrhenius attributes the 87 per cent for phosphoric acid to a wrong content of Raoult's solution (his attribution, not tested here). Raoult's new printed value 2.24 is close to 2.27 (p. 501), but that row is itself not consistent (see above). Footnote on p. 503: Raoult's amounts varied between 0.816 g (LiOH) and 16.2 g (ZnSO4) per 100 cc. The mean error fell "auf weniger als den dritten Teil seines alten Wertes" (pp. 502-503).
+
+### 3.7 Sugar and dextrose (pp. 500-501), short
+
+Dextrose: the rotation fell to about half in 24 h but the freezing point changed only from 0.758 to 0.767 in 18 h, so the number of molecules did not change. Sugar: against Raoult, no strong rise of the molecular lowering at great dilution; Raoult's values at 0.5°, 0.3°, 0.2° are 2.12, 2.34, 2.59, Arrhenius's interpolated 2.08, 2.05, 2.11, limit 2.04 (recomputed by linear interpolation: 2.08, 2.07, 2.11).
+
+## 4. Planck, "Das chemische Gleichgewicht in verdünnten Lösungen", Annalen 34, 139-154. Access IMG
+
+Printed head: "VIII. Das chemische Gleichgewicht in verdünnten Lösungen; von Max Planck." Signature line: "Ann. d. Phys. u. Chem. N. F. XXXIV." Dateline (p. 154): **"Kiel, im Februar 1888."** Scan: https://archive.org/details/sim_annalen-der-physik_1888_34_5 (volume 34, issue 5; not restricted), leaf = page + 1 (p. 139 = leaf 140 to p. 154 = leaf 155, all read). Date of issue of the number: not found.
+
+**Claim and opponent.** No opponent. He builds on his memoir of 1887 (Ann. 32), van 't Hoff (ZPC 1, 481) and Arrhenius (ZPC 1, 631), and corrects van 't Hoff's equilibrium formula for a variable i (p. 149). **Data:** Raoult's vapour pressures (Compt. rend. 104, 1430), Tammann's vapour pressures near 100 °C, Kohlrausch's conductivities (Wied. Ann. 6, 1 and 145). No table and no number of a conductivity comparison is printed.
+
+### 4.1 On Arrhenius and on ions (pp. 139-142)
+
+The paper **names ions** ("Ionen", pp. 142, 143, 154). No electric charge of an ion is mentioned (read pp. 139-154).
+
+> "Inzwischen ist von S. Arrhenius ein Aufsatz über die Dissociation der in Wasser gelösten Stoffe erschienen, in welchem der Verfasser ganz denselben Gedanken ausspricht und für eine Reihe von wässerigen Lösungen nach verschiedenen Richtungen durchführt." (p. 139)
+
+He says the analogy with gases, on which Arrhenius builds, "wohl noch nicht den Rang eines vollgültigen Beweises beanspruchen dürfte" (may not yet claim the rank of a full proof), but that the agreement of the theory with ideas reached from the chemical side is a sign that they will be generally accepted (pp. 139-140). The split parts are not free atoms in a simple mechanical mixture: for HCl with i near 2, free H and Cl atoms would mean that mixing or separating them costs no work, against experience; the kind of remaining connection is left open; footnote "S. Arrhenius, l. c. p. 638" (p. 140). On additive properties he refers to Arrhenius (p. 141). Hydrate formation cannot explain the departures, because it does not change the number of dissolved molecules (pp. 141-142).
+
+### 4.2 The derivation (pp. 141-144)
+
+Symbols: ϑ₀ − ϑ freezing-point lowering; p₀ − p vapour-pressure lowering; n₀ molecules of solvent; q₀ heat of fusion of one molecule; N "normal" number of solute molecules (from the formula weight); n actual number; i = n/N.
+
+n = (n₀q₀/ϑ₀²)(ϑ₀ − ϑ) = n₀ (p₀ − p)/p₀ (p. 141).
+
+Binary splitting: N = n₁ + n₂, n = n₁ + 2n₂ (n₁ whole molecules, n₂ molecules split "in je zwei Ionen"); n₂ = n₃ ions of each kind (pp. 142-143). Concentrations c₀ = n₀/(n₀+n₁+2n₂), c₁ = n₁/(same), c₂ = c₃ = n₂/(same). Reaction numbers ν₀ = 0, ν₁ = −1, ν₂ = ν₃ = 1. Equilibrium: Σ ν log c = log K, K a function of temperature and pressure only. With n₀ much greater than n₁, n₂:
+
+n₂²/(n₀n₁) = K, and with K′ = 2/K: i = 1 + (√(1 + 2K′N/n₀) − 1)/(K′N/n₀) (p. 143).
+
+With P grams of solute per 100 g of solvent, k = m₀K′/(100M) (m₀, M molecular weights):
+
+> i = (100M/(Pm₀))·q₀(ϑ₀−ϑ)/ϑ₀² = (100M/(Pm₀))·(p₀−p)/p₀ = 1 + (√(1+2kP) − 1)/(kP), and for water i = M(ϑ₀−ϑ)/(18,5·P) = 5,56·M·(p₀−p)/(P·p₀) (p. 144).
+
+K′ = 0 gives i = 2, K′ = ∞ gives i = 1; in general the decomposition grows with dilution, and Blagden's and Wüllner's proportionalities hold only for no or complete decomposition (pp. 144-145). This is the dilution law in the variable i: with α = i − 1 the root is that of α²kP/2 = 1 − α (checked). The formula claims validity only for binary molecules, 2 > i > 1 (p. 145). Label: exact theorem under the premises (ideal dilute solution, binary split, n₀ much greater than the solute).
+
+His two lists (p. 142), all "annähernd", in water: near i = 1 (no splitting) alcohol, sugar, ammonia, hydrogen sulfide, formic acid, the sulfates of copper, zinc, iron; near i = 2 (complete) the hydroxides of potassium, sodium, lithium, the halogen acids, sulfuric acid, nitric acid, "viele Salze". i is independent of dilution only in these two limits (p. 144).
+
+### 4.3 Test against experience (pp. 145-148)
+
+**Vapour pressure: contradiction.** Tammann's i mostly rises with concentration (p. 146):
+
+> "Die so berechneten Werthe von i, in ihrer Abhängigkeit von P betrachtet, ergeben einen directen Widerspruch mit der theoretischen Formel"
+
+His conjecture for the cause: equilibrium sets in very slowly, as in hydrogen iodide gas (p. 146). He would have delayed publication without a test elsewhere (pp. 146-147). Arrhenius rejects the conjecture in June 1888 (section 3.2).
+
+**Conductivity.** With α the "Activitätscoëfficient", i = 1 + α for binary electrolytes, after Arrhenius (ZPC 1, p. 632) (p. 147).
+
+**On Ostwald (p. 147, leaf 148):**
+
+> "Indem ich damit beschäftigt war, die aus dem Leitungsvermögen berechneten Werthe von i in ihrer Abhängigkeit vom Procentgehalt P zunächst an der Hand der Beobachtungen von F. Kohlrausch zu prüfen, las ich eine Notiz von Ostwald, in welcher eine Formel für die Abhängigkeit des Leitungsvermögens von der Verdünnung mitgetheilt ist, die zwar nicht der Form, wohl aber der Sache nach vollkommen übereinstimmt mit der von mir oben gegebenen."
+
+Footnote: "Ostwald, Zeitschr. f. phys. Chem. 2. p. 36. 1888." He adds that Ostwald has reserved fuller reports, so he will not anticipate him. (translation by the agent: while testing against Kohlrausch's observations, I read a note of Ostwald with a formula that agrees completely with mine in substance, though not in form.)
+
+**His formula and claim for salts (p. 148, leaf 149).** Here K is the conductivity, not the equilibrium constant of p. 143: K = const·(i − 1)·P = a·(√(1 + bP) − 1), a and b constant at fixed temperature and pressure.
+
+> "Dennoch schliesst sie sich auch für mässige Verdünnungen den Beobachtungen merklich besser an als die gewöhnliche quadratische Interpolationsformel."
+
+A second approximation (P not neglected against 100) fits "erheblich besser", "und in diesem Umstand sehe ich die kräftigste Stütze für die Theorie". Its derivation is announced for another place. Limit stated by him: the formula gives no maximum of conductivity, "wie es z. B. beim LiCl beobachtet wird"; "Daher reicht für concentrirtere Lösungen die hier behandelte Theorie nicht aus."
+
+**Consequence for section 30.5.** In February 1888 Planck states that the one-constant law fits Kohlrausch's data (binary electrolytes, moderate dilution) better than a quadratic interpolation. He prints no table. Do not write that the failure for strong electrolytes was known to him; do not write that his claim was tested. Do not recompute it without Kohlrausch's numbers.
+
+### 4.4 The general equilibrium rule (pp. 149-154)
+
+The formula with actual molecule numbers stays valid; he rewrites it in normal numbers N, and drops the assumption that a molecule of liquid solvent equals one of vapour or ice (pp. 149-150), so the freezing and vapour conclusions do not depend on the solvent molecule and give no insight into it (p. 152). This is what p. 343 of ZPC 2 cites ("Wied. Ann. 34, 149"). Rule (pp. 153-154):
+
+> "Wenn die Molecüle eines Stoffes in verdünnter Lösung nicht alle von normaler Beschaffenheit sind, so hat man bei der Aufstellung der Gleichgewichtsformel gerade so zu verfahren, als ob nur die am zahlreichsten auftretenden Molecülarten des Stoffes in der Lösung vorhanden wären."
+
+Example KCl (p. 154): Guldberg and Waage a log C; van 't Hoff ia log C; Planck 2a log{C(i−1)}; for CuSO₄ (i near 1) a log{C(2−i)}. Label: approximation (rule of the dominant species); exact only when one species dominates.
+
+## 5. For the writer of 30.5 (changes against the plan)
+
+1. Order of datelines (not of issue; ZPC 2, p. 343 calls Ann. 34 'inzwischen erschienenen', so that number was out by April): Ostwald p. 36 (January 1888); Planck, Ann. 34 (February); E. Wiedemann (March); Planck's answer and Ostwald's answer (April); Ostwald's p. 270 paper (April); Arrhenius (June). Planck's derivation is for i and α of a binary electrolyte and cites Ostwald.
+2. Arrhenius (June 1888) states the dilution law for weak monobasic acids only (p. 504).
+3. The "third" in pp. 503 and 505 refers to a root-mean-square error, 22.5 against 6.5 (ratio 0.29).
+4. The phosphoric acid statement is confirmed on the image (p. 503) as Arrhenius's attribution: faulty content in Raoult's older determination.
+5. In June 1888 the known departures concern freezing points of salts (LiCl, CaCl2, SrCl2, MgCl2). Planck's departures of February 1888 concern vapour pressures near 100 °C.
+6. CH30-PLAN.md line on Planck 1888 ("not opened") is closed: the paper names ions.
+
+## 6. Not found or not done
+
+Date of issue of Annalen 34, issue 5. Ann. 32, p. 497 (the source Arrhenius cites). A reply of Wiedemann. Any table of Planck's comparison with Kohlrausch. Ostwald's abstract no. 156 was not opened (outside this task).
+
+STATUS: COMPLETE
+
+## REPORT 38.2 Late source task of Chapter 31 (file ch31-late.md)
+
+STATUS: COMPLETE
+
+# Late source task of Chapter 31
+
+Access marks: IMG, OCR, REC, SEC, NO (see BRIEF-common.md). "Differs from" lines name a statement of an earlier report that this report changes. The earlier reports were not edited.
+
+## 1. Planck, Halle lecture, 24 September 1891, pp. 650-654
+
+Source: M. Planck, "Allgemeines zur neueren Entwicklung der Wärmetheorie", Zeitschrift für physikalische Chemie 8 (1891), 647-656. Scan `sim_zeitschrift_physikalische_chemie_1891_8`, leaf = page + 7. Pages 649-654: IMG (leaves 656-661). Type D. All translations are by the agent. Old spelling is kept ("giebt", "ss" for "ß" as printed).
+
+### The question (pp. 649-650)
+
+The question stands at the foot of p. 649 (IMG):
+
+> "Würden wir wirklich immer imstande sein, im Falle dass irgend eine der vielen aus diesem Satze gezogenen Folgerungen auch nur ein wenig von der Erfahrung abwiche, Wärme ohne Kompensation in Arbeit zu verwandeln?"
+
+Translation: "Would we really always be able, if any one of the many consequences drawn from this theorem deviated even a little from experience, to turn heat into work without compensation?" The answer is on p. 650:
+
+> "so ist die so gestellte Frage, — und zwar für sämtliche [p. 649] in Betracht kommende Folgerungen ohne alle Ausnahme — mit Nein zu beantworten. Der Grund dieses Paradoxons liegt in dem Umstande, dass alle aus dem zweiten Hauptsatz abgeleiteten Gleichungen auf der Betrachtung reversibler Prozesse beruhen, und dass alle reversiblen Prozesse nur ideal sind."
+
+Translation: "the question put in this way is to be answered with No, for all the consequences concerned without any exception. The reason of this paradox is that all equations derived from the second law rest on the consideration of reversible processes, and that all reversible processes are only ideal." (The words "so ist ... sämtliche" stand at the foot of p. 649: IMG.)
+
+> "Diese idealen Prozesse sind es nun aber gerade, welche die Anwendung des zweiten Hauptsatzes so ausserordentlich fruchtbar machen, sie liefern der theoretischen Forschung das stärkste und zugleich geschmeidigste Rüstzeug beim Eindringen in unbekannte Gebiete" (p. 650)
+
+Translation: "But it is just these ideal processes that make the application of the second law so very fruitful; they give theoretical research the strongest and at the same time the most supple equipment for entering unknown regions."
+
+### Three grades of "ideal"
+
+**Grade 1, only infinitely slow (p. 650).** "Noch am einfachsten zu erledigen sind diejenigen Prozesse, die nur deshalb ideal sind, weil sie, mathematisch gesprochen, unendlich lange Zeit brauchen, dadurch dass sie aus lauter Gleichgewichtszuständen bestehen." Such cases are settled "durch eine gewisse Grenzbetrachtung" (a limit argument). Translation: "Easiest to settle are those processes that are ideal only because, mathematically speaking, they need an infinitely long time, since they consist of equilibrium states only."
+
+**Grade 2, states that cannot be produced (pp. 650-651).** The equation of state of van der Waals and Clausius has states where the pressure rises with the volume at constant temperature, "die also niemals wirklich dargestellt werden können" (p. 650). Maxwell and Clausius got the theory of saturated vapour from a cycle through these states. p. 651: "Ein solcher Prozess ist nie ausführbar, und doch haben sich die aus ihm gezogenen Folgerungen als übereinstimmend mit der Erfahrung erwiesen." Translation: "Such a process can never be carried out, and yet the consequences drawn from it have proved to agree with experience."
+
+**Grade 3, semipermeable walls (pp. 651-652).** The entropy of a gas mixture is set equal to the sum of the entropies of the single gases, each filling the whole volume at the same temperature. p. 652: "Auf die Existenz solcher Gefässwände kommt also schliesslich der ganze Beweis hinaus." Such walls exist for special pairs only (hot platinum foil passes hydrogen). Then:
+
+> "Die ungeheure Verallgemeinerung, die Gibbs diesem Satz gegeben hat, und die an und für sich unverantwortlich gewagt erscheinen müsste, beruht offenbar auf dem naheliegenden Gedanken, dass die Gültigkeit eines so fundamentalen Satzes, wie der von der Entropie eines Gemenges vollkommener Gase, nicht abhängen kann von dem zufälligen Umstande, ob wir gerade in jedem einzelnen Falle eine passende halbdurchlässige Wand wirklich zur Verfügung haben. Entweder gilt das Gesetz überhaupt nicht, oder es gilt allgemein; giebt man dies zu, dann genügt offenbar der Beweis in einem einzigen Fall." (p. 652)
+
+Translation: "The enormous generalisation that Gibbs gave to this theorem, which in itself would have to seem irresponsibly daring, rests evidently on the obvious thought that the validity of so fundamental a theorem as that of the entropy of a mixture of perfect gases cannot depend on the accidental circumstance whether we really have a fitting semipermeable wall in each single case. Either the law does not hold at all, or it holds generally; if one grants this, then evidently the proof in one single case suffices."
+
+For a dissociating gas a wall for the products cannot be had "im allgemeinen", and even such a wall would fail, because the degree of dissociation would change again on both sides at once (p. 652).
+
+p. 653: "Im strengen Sinn giebt es vielleicht überhaupt keine halbdurchlässige Wand" ("In the strict sense there is perhaps no semipermeable wall at all").
+
+### The success that carries the argument (pp. 652-654)
+
+Planck names van 't Hoff (laws of osmotic pressure, p. 652), then Planck's own result. The ideal process: heat a dilute solution, with the molecules unchanged, until it is a mixture of perfect gases. p. 653: the process often cannot be carried out, "allein die Betrachtung eines derartigen idealen Vorganges liegt vollständig in dem Bereich der seit Gibbs in der Wärmetheorie mit Erfolg benutzten Methoden." p. 654: from this follows Avogadro's law for all solutions, and Planck stressed
+
+> "dass die Verfolgung der bekannten einfachen Prinzipien der Wärmetheorie notwendig zur Annahme einer chemischen Dissociation der gelösten Moleküle in allen Lösungen führen muss, die Abweichungen von den van't Hoffschen Gesetzen der Dampfspannung und des Gefrierpunktes zeigen"
+
+Translation: "that following the known simple principles of the theory of heat must necessarily lead to the assumption of a chemical dissociation of the dissolved molecules in all solutions that show deviations from van 't Hoff's laws of vapour pressure and freezing point". The result gives only the number of dissolved molecules, nothing on their chemical or electrical nature (p. 654). Arrhenius is named for the facts; Ostwald and Nernst for the later work.
+
+Differs from ch31-planck.md:248: the lecture names Ostwald on p. 654 also (with Nernst, "die grössten Verdienste"), not only twice on p. 655.
+
+### For the writer
+
+The argument: (1) each equation from the second law rests on a reversible process; (2) no reversible process exists; (3) so a failure of one consequence would not give a machine that turns heat into work without compensation, unlike the first law (p. 649); (4) the trust in ideal processes rests on their success. The limit sentence of p. 656 is in ch31-planck.md:240-242. No word of probability or of molecules as a ground for exceptions stands on pp. 650-654.
+
+## 2. Boltzmann, "Ein Wort der Mathematik an die Energetik", Annalen 57 (1896), 39-71
+
+Source: L. Boltzmann, "Ein Wort der Mathematik an die Energetik", Annalen der Physik und Chemie 57 (1896), 39-71; dateline p. 71 "Wien, den 2. November 1895." Scan `sim_annalen-der-physik_1896_57_1`, leaf = page + 11. Type D. Pages IMG: 40-44, 49, 53, 54, 57, 63, 68. All other pages: OCR (the whole article was read in OCR).
+
+### Aim and persons (p. 40, IMG)
+
+> "Die heutigen Energetiker begnügen sich aber keineswegs mit diesem Streben, sondern sie behaupten, dass sie einen solchen höheren Gesichtspunkt bereits erreicht hätten und dass daher die Ausdrucksweise und die Methoden der theoretischen Physik schon heute ganz verlassen oder doch in den wesentlichsten Grundzügen verändert werden sollen, welche Behauptung ich im folgenden widerlegen zu können glaube."
+
+Translation (agent): "But today's energeticists are by no means content with this striving; they claim that they have already reached such a higher standpoint and that therefore the manner of expression and the methods of theoretical physics should already today be given up entirely or at least be changed in their most essential features, a claim which I believe I can refute in what follows."
+
+On the same page Boltzmann says that he hopes he may count the scholars named later "persönlich zu meinen besten Freunden", and that his attack is only on their specially energetic publications.
+
+Targets: Helm (§§ 2, 3, 12-15) and Ostwald (§§ 4, 7-11, 16, and part III, §§ 17-23). Gibbs is not counted among the energeticists (p. 48, OCR). Planck is named for a sound foundation of mechanics (the energy principle held for each coordinate direction separately; p. 45, OCR; footnote: Planck, Das Princip der Erhaltung der Energie, 1887, p. 148). Molecules are not proved: the mechanical view is "nur ein Bild" (p. 64, OCR).
+
+### The objections
+
+| # | Page | Objection |
+|---|---|---|
+| 1 | 40-41 (IMG) | Helm's derivation of the equations of motion from energy alone is invalid. |
+| 2 | 41-42 (IMG) | Helm's method for Lagrange's equations, used one step differently, gives false equations. |
+| 3 | 43-44 (IMG) | Ostwald's rule for a circular orbit needs an added condition that the theory does not supply. |
+| 4 | 44 (IMG) | From Ostwald's remark on v² differences, absolute velocities would follow. |
+| 5 | 45 (OCR) | The sound foundations assume material points, which energetics rejects, and do not add insight. |
+| 6 | 46-47 (OCR) | Energy without a carrier leads to a logical contradiction for kinetic energy. |
+| 7 | 49 (IMG) | Ostwald differentiates at constant volume and says constant entropy. |
+| 8 | 49-52 (p. 49 IMG; 50-52 OCR) | The split of gas energy into "volume energy" and "heat energy" is unnatural; the same letters change meaning; the same method gives s = R/v for a gas. |
+| 9 | 52-54 (pp. 53-54 IMG) | Ostwald's vapour equation, term by term, is false; table. |
+| 10 | 56-57 (p. 57 IMG) | "Every energy differential can be written as Σ J dM with intensities J" is false; counterexample. |
+| 11 | 57-61 (p. 57 IMG; rest OCR) | Helm's inequality dE < T dS + Σ J dM has no meaning or is false. |
+| 12 | 62-63 (p. 63 IMG) | The second law is not the statement that two intensities equal to a third are equal. |
+| 13 | 68-69 (p. 68 IMG) | Time reversal of the equations does not stop mechanics from explaining one-way processes. |
+
+The sentence on Helm's report at Lübeck is on p. 60 (OCR): "da ich dieselben beim mündlichen Vortrage nicht verstand und dieser noch nicht gedruckt vorliegt." (Boltzmann says there that Helm withdrew a claim on entropy in the Lübeck report, "wie ich glaube".)
+
+Printing note: two sections carry the number "§ 12" (p. 56 and p. 57; p. 57 is IMG). The second is a misprint.
+
+### The mechanical and thermal examples, recomputed
+
+Check: `code/ch31/step6-checks/late/check.py` (PASS).
+
+**Example 1, Helm (pp. 40-41).** Symbols: x, y, z coordinates; x' the time derivative; m mass; X, Y, Z force. From dT = dA: (m x'' - X) dx + (m y'' - Y) dy + (m z'' - Z) dz = 0. Helm sets dy = dz = 0 and gets m x'' = X. But dy = y' dt, so dy = 0 sets y' = 0. Boltzmann: the relation follows only for times at which y' = z' = 0. Exact logical point; no computation needed.
+
+**Example 2, the false equations (pp. 41-42).** Symbols: s_k generalized coordinates, T kinetic energy, S_k generalized force (dA = Σ S_k ds_k). With one step chosen differently (symmetry of the summation letters i and k), Boltzmann gets, p. 42:
+
+  ∂T/∂s_k + Σ_i (∂²T/∂s'_k ∂s'_i) s''_i = S_k
+
+"und man ist so durch Anwendung genau derselben Principien, durch welche Hr. Helm das richtige Resultat erhält, zu total falschen Gleichungen gelangt." Recomputed: the correct Lagrange equation is d/dt(∂T/∂s'_k) - ∂T/∂s_k = S_k. The false one has the wrong sign of ∂T/∂s_k and misses Σ_i (∂²T/∂s'_k ∂s_i) s'_i. Test (agent): free motion on a straight line in plane polar coordinates; true residuals 0, false residuals 1.10 and 0.94 at t = 0.7.
+
+**Example 3, circular orbit (pp. 43-44).** Symbols: m mass of the satellite, v speed, r radius, M central mass, j constant of gravitation, C constant, τ = 2πr/v period. Stationary action with τ fixed: δ[τ(m v²/2 - C + j M m/r)] = 0 gives j M m/r² = m v²/r. Ostwald instead writes (equation 1) d(m v²/2) = d(C - j M m/r). Recomputed: with τ = const (v proportional to r) this gives the right result. Boltzmann: nothing in Ostwald's principles chooses this condition. With v r = const one gets j M m/r² = -m v²/r (wrong sign). The print gives the general case "die Grösse v^a r^b" constant; recomputed: j M m/r² = -(b/a) m v²/r, right only for b = -a.
+
+**Example 4 (p. 44).** Ostwald: only v1² - v0² can be found, not v. Boltzmann: v1 - v0 can also be found; then v1 and v0 follow absolutely, against experience. Correct algebra: v1 + v0 = (v1² - v0²)/(v1 - v0) for v1 ≠ v0.
+
+**Example 5, Ostwald's differentiation (pp. 48-49).** E = U1 + R(t + 273) ln(v/v0); U1 a function of temperature; t Celsius. Ostwald: dE/dt = dU1/dt + R ln(v/v0) "at constant entropy" s. This is a derivative at constant v. Ostwald's own p. 497 gives s = s0 + c_v ln(T/T0) + R ln(v/v0), so constant s does not mean constant v. Recomputed: correct objection.
+
+**Example 6, the analogy (p. 52, OCR).** The same reasoning for a gas heated at constant volume gives s = dp/dT = R/v. The entropy is not R/v. Correct objection.
+
+**Example 7, the steam table (pp. 53-54, IMG).** Equations (2) from Ostwald's principles: s1 dT = v1 dp (water), s2 dT = v2 dp (steam); s entropy per unit mass, v volume per unit mass. They would give s1 : s2 = v1 : v2. G. Jäger computed the table for Boltzmann ("der Gefälligkeit meines Assistenten Hrn. Dr. Jäger"); v1 and dp/dT from Regnault's tables, v2 from the gas law, s2 from Ostwald's formula (Lehrbuch II p. 498), s1 = γ_p ln T + C with C fixed by equation (2) at 100 °C. So Jäger is the computer and Regnault the measurer.
+
+The table of p. 54 (symbols as printed; signs as printed):
+
+| t °C | s1 | v1 dp/dT | s2 | v2 dp/dT | s2 - s1 |
+|---|---|---|---|---|---|
+| 0 | -13300 | 0,34 | 80600 | 94600 | 93900 |
+| 5 | -12500 | 0,45 | 79400 | 90300 | 91900 |
+| 10 | -11800 | 0,61 | 78100 | 88600 | 89900 |
+| 15 | -11000 | 0,81 | 76000 | 87000 | 87900 |
+| 20 | -10200 | 1,07 | 75800 | 85300 | 86100 |
+| 25 | -9600 | 1,40 | 74700 | 83600 | 84300 |
+| 30 | -8900 | 1,82 | 73600 | 82000 | 82600 |
+| 35 | -8200 | 2,33 | 72700 | 80400 | 80900 |
+| 40 | -7500 | 2,96 | 71700 | 78800 | 79200 |
+| 45 | -6800 | 3,72 | 71000 | 77300 | 77800 |
+| 50 | -6100 | 4,64 | 70100 | 75800 | 76100 |
+| 55 | -5500 | 5,7 | 69100 | 74300 | 74600 |
+| 60 | -4900 | 7,0 | 68300 | 72900 | 73200 |
+| 65 | -4300 | 8,6 | 67500 | 71500 | 71800 |
+| 70 | -3600 | 10,3 | 66800 | 70100 | 70400 |
+| 75 | -3000 | 12,4 | 66100 | 68800 | 69100 |
+| 80 | -2400 | 14,8 | 65400 | 67500 | 67800 |
+| 85 | -1800 | 17,5 | 64800 | 66200 | 66600 |
+| 90 | -1200 | 20,8 | 64100 | 65200 | 65300 |
+| 95 | -600 | 24,3 | 63500 | 64000 | 64100 |
+| 100 | +28.4 | 28,4 | 62900 | 62900 | 62900 |
+| 110 | +1200 | 38,4 | 61900 | 61300 | 61800 |
+| 120 | +2200 | 50 | 60800 | 58900 | 58600 |
+| 130 | +3300 | 65 | 59900 | 57000 | 56600 |
+| 140 | +4300 | 83 | 59000 | 55300 | 54700 |
+| 150 | +5300 | 105 | 58200 | 53800 | 52900 |
+| 160 | +6300 | 131 | 57500 | 52200 | 51200 |
+| 170 | +7300 | 161 | 56800 | 50600 | 49500 |
+| 180 | +8200 | 196 | 56100 | 49200 | 47900 |
+
+Conclusion of p. 54: columns 5 and 6 agree well enough (a known result of the mechanical theory of heat); columns 2 and 3 cannot be reconciled, nor columns 4 and 5; so equations (2) are false. Label: measured data and computed values, not a proof; the inference is a test of equations (2) against Regnault's data.
+
+Recomputation (agent):
+- s2 - s1: two rows fail. 15 °C: s2 printed 76000; the neighbours (78100, 75800) and the difference 87900 require about 77000: **misprint**. 110 °C: the difference printed 61800, but 61900 - 1200 = 60700: **error** (computing or printing; the case is not decidable). The other 27 rows agree within the rounding to 100.
+- Units: column 3 is in mmHg·cm³/g (checked with modern saturation data at 0, 50, 100, 180 °C), column 5 in gf·cm/(g·K) (same test). 1 mmHg = 1.3595 gf/cm², so column 3 is 1.36 times too small in the unit of the other columns: **error of the author** (or of the computer). The effect on C is about 10 units, below the rounding of column 2. The conclusion stays.
+- Column 2: γ ln T + C reproduces the column only within 130 units; 12 rows differ by more than 60 (20, 60-65, 75-90, 140-180 °C). Cause not found (γ_p, a more exact formula on p. 55, or rounding).
+- Column 4 reproduces: s2(0) - s2(100) = 17700 printed, 17657 computed with c_p(steam) = 0.48 cal.
+
+**Example 8, the counterexample to "any Σ J dM" (pp. 56-57).** With independent variables M and Θ = Θ(S, M): dE = T (∂S/∂Θ) dΘ + Σ (J + T ∂S/∂M) dM. The form is again Σ J dM, but the new coefficients are not intensities. Footnote 1, p. 57: for a perfect gas dE = T dS - p dv; in the variables T and v, dE = c_v dT; equal c_v of two gases is not the condition of thermal equilibrium, and the factor of dv is 0 for every body. Recomputed: correct.
+
+**Example 9, free expansion (pp. 58-59, OCR).** Gas opens into a vacuum dv, adiabatic: dQ = dT = dE = 0, T dS = p dv, so dE = T dS - p dv. Equality holds although the process is irreversible. Recomputed: correct. Helm's "<" must refer to non-equilibrium states, for which S is not defined (Boltzmann).
+
+**Example 10, three gases in a closed tube (p. 63, IMG).** Gases A, B, C between three movable pistons in a ring of equal cross-section. If p_A = p_B and p_A = p_C did not give p_B = p_C, a resultant force would drive the ring: a perpetual motion of the first kind. So pressure does not play in volume energy the role that temperature plays in heat (Ostwald p. 474).
+
+**Example 11, the lottery drum (pp. 68-69).** p. 68, IMG: "In der Trommel, aus welcher beim Lottospiel die Nummern gezogen und in welcher dieselben gemischt werden, sollen zweierlei Kugeln (weisse und schwarze) ursprünglich geordnet liegen". The drum turns mechanically, and the balls mix more and more. p. 69 (OCR): the world, starting in a state with regularities, tends to lose them. The explanation uses an initial condition: "die mechanischen Vorgänge nicht bloss durch die Differentialgleichungen, sondern auch durch die Anfangsbedingungen bestimmt sind" (p. 68, IMG). The initial state is called improbable and the reader is sent to Gastheorie §§ 8 and 19. Label: illustration, not a proof.
+
+Differs from ch31-lives.md:22: that report gives only title and dateline.
+
+## 3. Recollections of the Lübeck meeting, September 1895
+
+### Ostwald (type R, printed 1927, 32 years later)
+
+Source: W. Ostwald, Lebenslinien, Zweiter Teil (Leipzig 1927), chapter 8 "Die Energetik", section "Die Lübecker Naturforscherversammlung", pp. 178-183 by the page marks of the transcription. Opened: the zeno.org transcription with page marks, http://www.zeno.org/Naturwissenschaften/M/Ostwald,+Wilhelm/Lebenslinien/Zweiter+Teil/Achtes+Kapitel%3A+Die+Energetik — access **SEC**. The Tartu scan (https://hdl.handle.net/10062/38219) did not connect from this machine on 2026-12-22; a search tool returned machine-read text of it that agrees (OCR/SEC). No page image was read.
+
+Differs from ch31-lives.md:116: that report gives "pp.180-184". By the page marks the section starts on p. 178 or 179 and the account of the debate ends on p. 183.
+
+On the chairman (Wislicenus) and the other speaker: Wislicenus, "in seinen wissenschaftlichen Überzeugungen so bedroht", got Victor Meyer to lecture on "Probleme der Atomistik" (pp. 178-179).
+
+> "Bei der Aussprache fand ich mich vor einer geschlossenen Gegnerschaft. Mein einziger Gesinnungs- und Kampfgenosse war G. Helm" (p. 180)
+
+Translation (agent): "In the discussion I found myself facing a closed front of opponents. My only comrade in mind and in the fight was G. Helm."
+
+Ostwald adds that the two were only "halbe Kampfgenossen", because Helm rejected a realistic view of energy, and that Ostwald "soweit meine Erinnerungen reichen, keinem die Antwort schuldig geblieben" (left no one without an answer, as far as memory goes).
+
+On the order: Wislicenus placed Ostwald's general lecture on one of the last days, so that "die Aussprache keine eigentliche Förderung der Sache selbst bringen" konnte, "gingen wir auseinander ohne daß einer den anderen überzeugt hätte" (pp. 180-181; "we parted without one having convinced the other").
+
+The box with two levers (p. 182): Ostwald says that Ostwald put it in the discussion: a closed box with two levers; energetics gives the force ratio; the inner mechanism cannot be known. The opponents answered that the possible mechanisms are a task of science too.
+
+Helm: "Er sei zu einer wissenschaftlichen Aussprache erschienen, nicht aber zu einer Abschlachtung, wie sie an ihm vorgenommen sei." (p. 182; "He had come to a scientific discussion, not to a slaughtering such as had been done to him.")
+
+Effect on Ostwald (p. 183): the events showed Ostwald single errors in the presentation but strengthened the conviction of being on the right way.
+
+**Boltzmann is not named** in the part of the section on the debate that was read here (from "Bei der Aussprache" to p. 183). The writer must not give a Boltzmann-Ostwald exchange from this memoir. The exchange rests on the Annalen papers and on Helm's letters (ch31-lives.md).
+
+### Sommerfeld 1944 - NO
+
+A. Sommerfeld, "Das Werk Boltzmanns", Wiener Chemiker-Zeitung 47 (1944), 25 (record: reference list of R. Deltete, "Helm and Boltzmann: Energetics at the Lübeck Naturforscherversammlung", Synthese 119 (1999), 45-68, https://link.springer.com/article/10.1023/A:1005287003138, REC). No openly readable copy was found (web search; archive.org title search: 0 items). The bull and torero sentences remain known here only as quoted in the Lübeck catalogue (ch31-lives.md:229 and :435), type R, access REC. Sommerfeld's age at the time of the meeting and the 49 years between event and print are the limits.
+
+## 4. Lorentz 1887 and the proof of the H theorem printed in 1896
+
+Source: H. A. Lorentz, "Über das Gleichgewicht der lebendigen Kraft unter Gasmolekülen", Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften in Wien, 95 (1887), 115-152, submitted 20 January 1887 (record: Kox, bibliography of Lorentz, https://lorentz.leidenuniv.nl/IL-publications/Lorentz_bibliography.pdf, REC). **The first printing was not opened.** Opened: the reprint in Lorentz, Collected Papers 6 (1938), pp. 74-111, https://lorentz.leidenuniv.nl/IL-publications/sources/Lorentz_SKAW_1887.pdf (a later witness; it carries editor's footnotes from the Abhandlungen of 1907, and the Kox record calls the 1907 reprint revised). Pages 89, 90, 91 IMG (of the reprint); §§ 1-14 otherwise OCR. The page "115 ff." of Bryan's letter is the Vienna paging; the matching pages of the proof in the first printing are not known.
+
+### What the paper is
+
+Part I (§§ 1-10) attacks a theorem used by Boltzmann for polyatomic molecules: that each collision has an inverse. p. 74 (OCR): "Dieser Satz scheint mir nicht allgemein gültig zu sein." ("This theorem does not seem to me to be generally valid.") Part II (§§ 11-14, pp. 85-91) is headed "Vereinfachter Beweis des Satzes, dass bei einatomigen Gasen die durch das Maxwell'sche Gesetz bestimmte Geschwindigkeitsvertheilung die einzig mögliche ist" ("Simplified proof ...", OCR). Part III (§§ 15 ff.) treats polyatomic molecules under a hypothesis.
+
+### The proof of §§ 11-14, and the comparison with Gastheorie I, § 5 (steps as in ch31-gastheory.md:153-175)
+
+| Step | Lorentz 1887 (reprint) | Boltzmann 1896 | Same? |
+|---|---|---|---|
+| distribution | F(t, ξ, η, ζ), one monatomic gas, per unit volume (§ 11) | f and F1, two gases, per unit volume | scope differs |
+| direct collisions | product form, eq. (5): σ² F F V cos ϑ (p. 85) | product form (18), (19) | yes |
+| inverse collisions | (6), allowed for spheres or central forces (p. 86) | (22)-(24) | yes |
+| quantity summed | Σφ for an arbitrary function φ; change = δ1 (collisions) + δ2 (change of φ) (§ 12) | change of lf, lF at fixed numbers, then collisions | φ general in Lorentz |
+| choice | φ = log F; δ2 = 0 because the number of molecules is constant (§ 14, p. 90, IMG) | step 1: the same term is zero by constancy of number | yes |
+| symmetrisation | each collision counted four times; factor 1/4 (pp. 88-89, p. 89 IMG) | averages of direct and inverse counting, factors 1/2 and 1/4 | yes |
+| result | δ∫F log F = (1/4)σ² δt ∫ log(F'1F'2/F1F2)(F1F2 - F'1F'2) V cos ϑ ... (p. 90, IMG) | eq. 33, three such integrals | yes |
+| sign and equality | E = ∫F log F "nur abnehmen"; stationary when F1F2 = F'1F'2 at each collision (p. 91, IMG) | the same for H | yes |
+| name of the quantity | E | H | differs |
+
+p. 91 (IMG): "Sobald nicht F1F2 = F'1F'2 ist, hat der Ausdruck unter dem Integralzeichen stets das negative Zeichen, und es kann demnach, wenn wir mit einem willkürlichen Zustande des Gases anfangen, die Grösse E = ∫F log F dξdηdζ nur abnehmen." Translation (agent): "As soon as F1F2 = F'1F'2 does not hold, the expression under the integral always has the negative sign, and therefore, if we start from an arbitrary state of the gas, the quantity E can only decrease."
+
+(The index notation above is written with primes for the values after the collision, as in the print.)
+
+### Verdict
+
+**Yes, in substance.** The paper holds the form that Boltzmann prints: count the change through the direct and the inverse collisions, symmetrise over all four molecules, use the sign of (x - y) log(y/x). The deciding rows are the symmetrisation and the result. Differences: one monatomic gas against two gases; an arbitrary φ first; the letter E. Gastheorie p. 32 cites no place, so the identification with this paper is an inference of the agent (the plan and Bryan's letter point to it). Proof status: it proves the decrease for the equation with the product assumption, not for the mechanical system. No sentence that states the assumption about collisions as such was found in §§ 11-14 (OCR reading).
+
+### Contact between the two persons - for the lead
+
+Lorentz writes against Boltzmann by name (§ 1, above). Boltzmann answered in the same volume: L. Boltzmann, "Neuer Beweis zweier Sätze über das Wärmegleichgewicht unter mehratomigen Gasmolekülen", Wien. Sitzungsber. 95 (1887), 153-164 (record: E. G. D. Cohen, https://link.springer.com/chapter/10.1007/978-94-011-4365-3_13; M. J. Klein, https://link.springer.com/chapter/10.1007/978-3-7091-8336-6_4; REC). That it answers Lorentz is type H: A. N. Gorban, https://arxiv.org/abs/1205.2052 ("In 1887, Lorentz objected ... Immediately, Boltzmann realized ..."). **Boltzmann's paper was not opened (NO).** Differs from ch31-gastheory.md:390 and CH31-PLAN section 10 ("Lorentz: use of work; no document of contact"): the class can be a tie (dispute in print) after a reading of Boltzmann's pages. Note: ch31-lives.md and the plan treat the H-proof form only; the dispute of 1887 is about polyatomic collisions.
+
+## 5. Boltzmann, "Weitere Bemerkungen ...", June 1878 - NOT OPENED
+
+**Result: the last three pages were not read. Nothing can be said on whether the paper states the assumption about collisions.**
+
+Record. Exact title: L. Boltzmann, "Weitere Bemerkungen über einige Probleme der mechanischen Wärmetheorie" (the footnote of 1896 shortens it to "Weitere Bemerkungen über Wärmetheorie"). Wiener Sitzungsberichte 78 (2. Abtheilung), 7-46; Wissenschaftliche Abhandlungen 2, pp. 250-288 (record: G. Dörflinger, Schriftenverzeichnis Ludwig Boltzmann, http://archiv.ub.uni-heidelberg.de/volltextserver/15979/1/boltzmann.pdf, REC; the Cambridge table of contents gives the same WA pages, REC).
+
+Author's own notice (first section and second section): Anzeiger der Akademie 1878, Nr. XV, sitting of 6 June 1878, p. 115 ff. (archive.org `anzeigerderkaise151878kaiserl`, OCR): "Der erste Abschnitt derselben hat die Beziehung zwischen dem zweiten Hauptsatze und der Wahrscheinlichkeitsrechnung, der zweite das Wärmegleichgewicht eines schweren Gases zum Gegenstande." Translation (agent): "Its first section has for its subject the relation between the second law and the calculus of probability, the second the thermal equilibrium of a heavy gas." The rest of the notice is on the diffusion of gases. The notice states nothing about an assumption on collisions.
+
+Routes tried, all without the text:
+- archive.org, Wissenschaftliche Abhandlungen vol. 2 (`wissenschaftlich0000bolt_u8y8`, `wissenschaftlich0000bolt`): access restricted (lending copy); not downloaded.
+- archive.org, Sitzungsberichte vol. 78: the items found are Abtheilung 1 or 3, not 2.
+- zobodat.at, one guessed file name: 404.
+- Biodiversity Heritage Library and HathiTrust: not requested (BRIEF-common records that they refuse plain requests).
+
+For the writer: the only support stays Boltzmann's own footnote of 1896 that sends the reader to the third-last and second-last pages (ch31-gastheory.md:94). Say "Boltzmann later referred to this paper"; do not say what it contains. A library copy of WA 2, pp. 250-288 (last pages about 286-288) closes the gap.
+
+## 6. Records: Ehrenfest 1907, Lanford, Lebesgue, Kac
+
+### Paul and Tatiana Ehrenfest 1907 (the urn model)
+
+Record: P. and T. Ehrenfest, "Über zwei bekannte Einwände gegen das Boltzmannsche H-Theorem", Physikalische Zeitschrift 8 (1907), No. 9, 311-314; "Eingegangen 10. März 1907". This is the journal paper, not the encyclopedia article. Scan: https://www.ilorentz.org/IL-publications/sources/Ehrenfest_07b.pdf (the four pages carry offprint numbers 1-4; 1 = p. 311). Pages 312, 313, 314 IMG; p. 311 OCR. Type D.
+
+The model (§ 6, p. 312): N balls with the numbers 1 to N (example N = 100) are in urns A and B (example 90 in A). A sack holds N lots. After each unit of time a lot is drawn and put back; the ball with that number jumps to the other urn. The plotted quantity is Δ_z = |P_z - Q_z| (P, Q the numbers in A and B after the z-th drawing). The points move by 2 up or down only. Probability of down to up (eq. 6): (N + Δ)/2N : (N - Δ)/2N.
+
+Statements (p. 313-314):
+- eq. 7, four passages through a height Δ: α : β : γ : δ = (N+Δ)/(N-Δ) : 1 : 1 : (N-Δ)/(N+Δ); peaks far outnumber troughs near Δ = N.
+- eq. 8: Z(Δ) : Z(Δ+2) = N + (Δ+2) : N - Δ; example N = 100, Z(96) : Z(98) = 198 : 4. Recomputed from binomial counts: correct.
+- p. 313: "I. Die Δ-„Kurve" geht von jedem ihrer höher gelegenen Punkte in der Regel abwärts. II. Diese Aussage gilt — und das klingt zunächst besonders paradox — ebensowohl, wenn man die fertige „Kurve" von links nach rechts, als wenn man sie von rechts nach links durchläuft." Translation (agent): "The Δ curve goes downward as a rule from each of its higher points. This statement holds, which sounds paradoxical at first, equally whether one runs through the finished curve from left to right or from right to left."
+- p. 314: "Weder der Wiederkehreinwand, noch auch der Umkehreinwand sind hinreichend oder überhaupt irgendwie geeignet, die Boltzmannsche Behauptung zu widerlegen, daß der zeitliche Differenzenquotient von H für hohe Werte von H mit enormer Wahrscheinlichkeit negativ ist." Translation (agent): "Neither the recurrence objection nor the reversal objection suffices, or is in any way suited, to refute Boltzmann's claim that the time difference quotient of H is negative with enormous probability for high values of H."
+- Limits stated by the authors (footnote p. 312, OCR of the foot): the question whether the mechanical basis and the frequency hypotheses of Boltzmann's calculus are free of contradiction is left open. A footnote on p. 312 (IMG) says that the authors lean on Boltzmann, "Nature", S. 413 u. 581, 1894.
+
+Differs from ch31-recurrence.md:446 and :510: the year 1907 is now confirmed on the paper. The model is not Boltzmann's lottery window of 1898, but the authors give Boltzmann credit for the lottery idea (footnote p. 312).
+
+### Lanford 1975 and 1976
+
+Record of 1975: O. E. Lanford III, "Time evolution of large classical systems", in: Dynamical Systems, Theory and Applications, Lecture Notes in Physics 38 (1975), 1-111 (https://inspirehep.net/literature/2937803 and https://link.springer.com/chapter/10.1007/3-540-07171-7_1, REC). The abstract there speaks of general remarks on nonequilibrium statistical mechanics, notation, the microcanonical ensemble and ergodic theory; **it does not state the theorem**. The book was not opened (in copyright).
+
+Open statement by Lanford: "On a derivation of the Boltzmann equation", Astérisque 40 (1976), 117-137, https://www.numdam.org/article/AST_1976__40__117_0.pdf (p. 131 IMG; rest OCR). Introduction (p. 117, OCR): the Boltzmann equation gives an approximate description of particles with short-range forces "which description becomes exact in the limit as the number of particles becomes infinite and the range of the interparticle forces goes to zero"; "the theorem to be stated says only that the Boltzmann equation holds for times no larger than one-fifth of a mean free time". Proof is not given there.
+
+Conditions (p. 131, IMG): hard spheres of diameter d; the Boltzmann-Grad limit (n to infinity, d to 0, n d² to a finite non-zero limit; stated earlier in the article, OCR); f0(q, v) continuous; (1) correlation functions of the initial measures bounded by c times those of an equilibrium state with density z and inverse temperature β, for all d, j; (2) the initial correlation functions tend to the products f0(x1)...f0(xj), uniformly on compact sets away from coinciding positions (q_i different from q_k). Then for 0 <= t <= t0 the evolved measures approximate f_t (the solution of the Boltzmann equation), with t0 = 0.2 t̄ = 0.2 (mβ/3)^(1/2) · 1/(π d² z), t̄ the heuristic mean free time.
+
+Irreversibility (pp. 134-135, OCR): condition (2) "cannot hold at later times" in the same uniform sense; reversing velocities gives no contradiction for this reason. Long times: "our results are proved only for short times" and the author only suspects the result remains true (remarks to the theorem, OCR).
+
+Label: exact theorem, with the conditions above, for t <= 0.2 mean free times. Independent statements: P. Dellar (Oxford course page, https://people.maths.ox.ac.uk/dellar/MMPkinetic.html, SEC: "1/5 of a mean collision time"); Gallagher, Saint-Raymond, Texier, arXiv:1208.5753 (SEC: the proof of 1975 is "even though incomplete" an important breakthrough; they give a complete proof for a fraction of the mean free time).
+
+For the writer: Lanford's theorem is for t of order 1/5 of a mean free time and the low-density limit. It does not reach the approach to equilibrium, so it does not judge Boltzmann's H theorem for long times.
+
+### Lebesgue (the word "measure")
+
+H. Lebesgue, "Intégrale, longueur, aire", doctoral thesis Paris, printed Milan 1902, and in Annali di Matematica Pura ed Applicata 7 (1902); record https://doi.org/10.1007/bf02420592 (REC) and https://archive.org/details/integralelongueu00lebe (REC). Volume number 7 is from memory of the series and was not on the record read: **leave it out** unless checked. Chapter I (OCR of a public copy): a set is measurable when its outer and inner measures are equal; the measure of a bounded set is defined from coverings by intervals (triangles in the plane); "on d~finis, avec M. Borel, la mesure d'un ensemble par ses propriétés essentielles" (the OCR is damaged; do not quote). Use: the name "Lebesgue measure" is the measure of 1902; Poincaré (1890) did not have it.
+
+### Kac (mean recurrence time)
+
+M. Kac, "On the notion of recurrence in discrete stochastic processes", Bulletin of the American Mathematical Society 53 (1947), received 3 March 1947; https://doi.org/10.1090/s0002-9904-1947-08927-8 (text read by a search tool, OCR). Kac: "to discuss 'statistical' versions of the 'Wiederkehrsatz' and the Poincaré cycle". Theorem 1: for a stationary process with discrete values, a state observed once is observed again with probability 1. Theorem 2: with W(a) the probability of state a and W_n the probability that n observations in a row all differ from a: if W_n tends to 0, the mean recurrence time (counted in steps) is θ_a = 1/W(a). § 3: for a one-to-one measure-preserving map T of a set of measure 1 and a measurable set A, almost every point of A returns to A. Use: for the urn, the mean return time of a state is 1/π_k (compare the worked exercise 7 of CH31-PLAN).
+
+Differs from ch31-recurrence.md:505 (there "from memory, not checked"): now checked (OCR). Note the condition W_n -> 0 (ergodic case).
+
+## Open items
+
+- Boltzmann, Ann. 57: pages 45-48, 50-52, 55-56, 58-62, 64-67, 69-71 are OCR.
+- Ostwald: no page image (SEC). Sommerfeld 1944: NO.
+- Lorentz 1887 first printing: NO (reprint IMG/OCR). Boltzmann's answer of 1887: NO.
+- Boltzmann June 1878: NO.
+- Lanford 1975 book: NO. Lebesgue and Kac: no page images.
+- No ledger entries were written (no ledger letter is assigned to this task).
+
+## REPORT 38.3 Chapter 32, small source task (file ch32-late.md)
+
+In Part 36 (REPORT 36.1, A94 pp. 340-341) the check says that the printed 'one sixth of all the oxygen originally present' follows (1/5.7). That quotient is y/0.21 and leaves out that the nitrogen is concentrated when the oxygen is removed. With 0.21 and 0.79 by volume the share is 1/7.0 for y = 1/27 and 1/7.7 for y = 1/30 (see section 32.2). Rayleigh's conclusion does not change.
+
+STATUS: COMPLETE
+
+# Chapter 32, late source task (ch32-src)
+
+Access marks: `IMG` = read on the page image for this report; `OCR` = machine text only; `SEC` = secondary page; `NO` = not opened.
+
+In quotations from English prints of 1895 to 1908, this report writes decimals with "." where the print has the raised point "·".
+
+## 1. The letters on the page images
+
+Source for 1.1 to 1.7: R. J. Strutt, *John William Strutt, Third Baron Rayleigh* (London: Arnold, 1924), https://archive.org/details/lifeofjohnwillia0000thir. All pages named here are `IMG` (read at 850 pixels width).
+
+**Leaf rule.** pp. 189 to 216: leaf = page + 20. pp. 311 to 314: leaf = page + 22 (leaf 333 is p. 311; plates come between). The rule "leaf = page + 20" in ch32-lives.md line 7 gives the wrong leaf for p. 313 and p. 314: use leaves 335 and 336.
+
+**The book is a later witness.** It is the son's reprint of the letters, printed 1924. No manuscript was seen. The dots ". . ." in the quotations are in the print.
+
+### 1.1 Ramsay to Rayleigh, 20 November 1892 (pp. 189-190)
+
+Head: "12 Arundel Gardens, London, W. 20th Nov., 1892." "Dear Lord Rayleigh". Signed "William Ramsay".
+
+> I read your letter in Nature some weeks ago about the discordance between the densities of nitrogen prepared in the old way, and by the way I told you of. I could think of no reason for the difference, and I can't now ; but it has just struck me that ordinary ammonia contains traces of amines . . . but I really don't see what such an impurity could do. . . . The impurity could not be marsh gas surely ? The only possibility that occurs to me is that as there is always excess of ammonia, so that the gas after it has passed the hot copper has to be washed with sulphuric acid, it is conceivable that the oxygen of the air is all used up, for the hydrogen of the ammonia, and the CH₄ possibly formed escapes burning and absorption.
+>
+> But then you pass over copper oxide, which would certainly remove CH₄. So I give it up. But I thought it worth while to tell you of the possible impurity.
+>
+> I am experimenting on surface tension. . . .
+
+Content: Ramsay raises an impurity and then withdraws it in the same letter. The words "by the way I told you of" state that Ramsay had told Rayleigh of the ammonia method before the *Nature* letter.
+
+The son's frame, p. 189: Rayleigh "wrote a letter to Nature (September 29th, 1892) detailing his results so far." The date printed is 29 September. ch32-lives.md gives 24 September for the date at the head of the letter in *Nature*: these are the date of the letter and the date of the issue.
+
+### 1.2 The same, postscript "Sunday morning" (pp. 190-191)
+
+No date is printed beyond "Sunday morning". 20 November 1892, the date of the letter, was a Sunday (check script), but the print does not say that the postscript is of that day. Do not date it. Signed "W. R."
+
+> You will doubtless think me a bore for all this ; but I have been sleeping over the nitrogen and have revolved these points in my dreams.
+>
+> 1. The weight of nitrogen was compared directly with that of oxygen = 16, wasn't it ?
+> 2. Were your weights standardized ?
+> 3. Would the latitude correction not apply equally to each, and moreover wouldn't it be too small anyhow to make any difference ?
+> 4. Is it not likely, judging from the similar temperature difference between the critical points of N₂ or O₂ and the ordinary temperature, that they should be equally divergent from Boyle's law ? That is that the attraction of the molecules should equally lower the pressure required to give a given volume at a given temperature ?
+> 5. The atomic weight of O₂ agrees with its density, does it not ? Why shouldn't that of N₂ ?
+> 6. Revolutionary. Is it conceivable that the energy parted with by N in passing from combination to the state of N₂ should affect the balance ? Oxygen gains energy, I suppose, in passing from its compounds to the free state of O₂.
+>
+> I have turned up Stas's actual results in his own book and they seem the same as what Clarke gives. But there is a little uncertainty about vacuum weighings of AgNO₃ and of Ag which I haven't had patience to unravel.
+>
+> Please don't trouble to reply ; we can discuss the matter if you think it worth while when we meet. I merely want to put these ideas on paper so as to preserve a record.
+
+Note for the writer: point 6 asks whether the energy of combination affects the weight. It does not propose a new gas. Neither part of the letter names an unknown constituent of air.
+
+p. 191, footnote of the son to Rayleigh's words on "Several persons who wrote to me privately" (the suggestion of dissociation): "This suggestion, however, was contained in his own letter to Nature."
+
+### 1.3 Who pointed to Cavendish (pp. 193-195)
+
+Rayleigh's own account, quoted by the son on pp. 193-194 (the Royal Institution lecture of 1895):
+
+> "At this point the question arose what was the evidence that all the so-called nitrogen of the atmosphere was all of one quality ? And I remember (I think it was about this time last year or a little earlier [i.e., about April, 1894]) putting the question to my colleague Prof. Dewar. His answer was that he doubted whether anything material had been done upon the matter since the time of Cavendish, and that I had better refer to Cavendish's original paper. That advice I quickly followed, and I was rather surprised to find that Cavendish had himself put this question as sharply as I could put it. . . . Cavendish not only asked himself this question, but he endeavoured to answer it by experiment."
+
+The bracketed "i.e." is the son's.
+
+Cavendish's words as printed on p. 194, with the son's brackets:
+
+> "Having by these means condensed as much as I could of the phlogisticated air [nitrogen] I let up some solution of liver of sulphur to absorb the dephlogisticated air [oxygen] ; after which only a small bubble of air remained unabsorbed which was certainly not more than 1/120 of the bulk of the phlogisticated air let up into the tube. So that if there is any part of the phlogisticated air of our atmosphere which differs from the rest, and cannot be reduced to nitrous acid, we may safely conclude that it is not more than 1/120 part of the whole."
+
+This is a second-hand print of Cavendish. Quote Cavendish from the 1785 paper (chapter 6), not from here.
+
+**Misprint in Strutt, p. 194:** "Cavendish's experiment, published in 1899". The image shows "1899" (crop examined). Cavendish's paper is of 1785. Do not copy the year.
+
+The son's footnote on p. 194: "Some writers have suggested on the strength of this passage that Cavendish discovered argon. I entirely repudiate this view." He gives as reasons that the residue "might well have come out of solution in the liquids employed" and that "there is no reason to think that he did attach importance to it."
+
+pp. 194-195, the son on the two accounts: "Prof. Ramsay's recollection at the time of the lecture was that *he* had first drawn Rayleigh's attention to Cavendish. I am confident that Ramsay was mistaken on this point. He may of course have mentioned it to him later, but he was certainly not the first to do so." The son's evidence is: (a) his father wrote to him at Eton that he had asked Dewar, and the letter "must have reached me before March 22nd, 1894"; the letter itself is not printed; (b) C. V. Boys, writing on 3 June 1915:
+
+> "I remember very clearly that your father mentioned to me in the earliest days of his argon researches . . . that Prof. Dewar had told him of the burning up of nitrogen by means of oxygen with the aid of electric sparks made by a frictional electrical machine of Cavendish's."
+
+Boys visited Terling from 19 to 21 May 1894 (p. 195). (c) "Dewar himself confirmed this account in conversation with Sir Arthur Schuster" (p. 195). Label: (a) to (c) are recollections (type R), and the son is a party.
+
+pp. 195-196, also a recollection of the son (type R): Rayleigh asked Sir Henry Roscoe for an absorbent of nitrogen; "Roscoe said no, so far as he knew sodium or magnesium were no good." The son, then eighteen, told Rayleigh that magnesium does combine with nitrogen, from a lesson of Dr. Porter at Eton. Footnote p. 196: "The fact that magnesium would unite directly with nitrogen was in print, but not widely known."
+
+p. 196: "I think I must have a proper induction coil before I can begin repeating Cavendish," (Rayleigh, as quoted by the son; no date and no receiver printed). The weighings "were not finally completed until the middle of July." The paper of 19 April 1894 "embodying the results obtained up to that time" expresses "no opinion . . . as to the cause of the discrepancy."
+
+### 1.4 Crookes to Rayleigh, 20 April 1894 (p. 197)
+
+Head: "Kensington Park Gardens, April 20th, 1894." Signed "William Crookes".
+
+> I was thinking of making the following suggestion yesterday during the discussion on your most interesting paper on the different densities you found for nitrogen according to its source, but I had not quite thought it out before the discussion was over.
+>
+> There can, I think, be little doubt that the chemical nitrogen you have prepared from many different sources, always having the same density, is likely to be purer than atmospheric nitrogen (or rather than the inert residue from air, always considered to be nitrogen).
+>
+> I suggest that you prepare nitrogen from air, and take its density. This you have already done. Now mix this identical lot of nitrogen with oxygen, and pass electric sparks through the mixture, absorbing the products with caustic potash. Remove the oxygen, and take the density of the nitrogen that will be left. Again mix with oxygen spark, absorb product, remove excess of oxygen and take the density of what is left. Repeat this series of operations as many times as the nitrogen originally started with will hold out. If the greater density of atmospheric nitrogen is due to an admixture of another inert gas of greater density, the density would probably get higher and higher as you went on till at last you might even have the other gas left behind. I am assuming that the other gas does not combine, when sparked, with O to form a body absorbable by potash, but in searching into the unknown we must assume something.
+>
+> Most likely this idea has already occurred to you. It is so obvious that I should not have ventured to mention it had you not invited suggestions from chemists. In any case no harm can be done by putting it down on paper.
+
+This is the earliest document in the pages read here that states in writing the hypothesis "another inert gas of greater density". Do not call it the first: other letters were not searched.
+
+### 1.5 Rayleigh and Dewar, 5 and 6 December 1894 (p. 213)
+
+Dewar's letter of 4 December is on p. 212 (ch32-lives.md, ledger entry with "substantially identical"; not reread here).
+
+Rayleigh to Dewar, head "Terling, Dec. 5th, 1894":
+
+> I have received your letter of yesterday, which places me in rather a difficult position. Prof. Ramsay and I are as you know working in concert, and have published nothing as yet, beyond an oral statement at Oxford in a few sentences of what we had done, and announcing that we were pursuing the subject. Matters are not yet ripe for publication. Under these circumstances it appears to me to be contrary to scientific usage for others to bring forward the questions involved.
+>
+> You speak of wishing to know the exact facts in case of a discussion at the Chemical Society to-morrow, and in particular whether my " substance is substantially identical with the Ramsay product." I should be glad to tell you what I know privately, but not for the purpose of a public discussion, which in my view ought not to take place. The discrimination between us at all is founded upon private information, and not upon anything published.
+>
+> Would it not be better to wait until we have published our work, and then, if we make mistakes, as is not unlikely, to correct them ?
+
+Footnote of the son on "between us": "I.e. between what particular part of the work Rayleigh and Ramsay respectively had done."
+
+Dewar to Rayleigh, head "Royal Institution, 6th Dec./94":
+
+> If I had thought that anything I had to say this evening would either directly or indirectly be displeasing to you, I would rather not appear at the Chemical. I never had any intention of treating of your work. My informant —— may be all wrong, and my question was out of mere curiosity ; never intending to use the same in public. I do not want to rush in where Angels fear to tread. My hands are full enough in all conscience, and I would be the last person to desire to take part of other people's work.
+
+The dash in "My informant ——" is in the print. Do not supply a name.
+
+**The *Times* report** (pp. 213-215), "here slightly abbreviated" by the son. So it is not the full text of *The Times*; the newspaper of 7 December 1894 was not opened. Sentences that carry the argument (the son prints them):
+
+- "not one of the men known to have been engaged in working at the new element came forward to give information" (p. 214);
+- "the discoverers of the new element are anxious to forbid discussion, on the extraordinary ground that as they have not published their conclusions, discussion can only proceed upon private and confidential information" (p. 214);
+- "chemically prepared nitrogen liquefies at the same temperature and boils off at the same rate as nitrogen obtained from the atmosphere. Yet according to the discoverers of the new element, one contains a substance which is not present in the other, the density of which is nearly half as great again as that of nitrogen." (p. 214);
+- "chemically prepared nitrogen passed over red-hot magnesium behaved in a manner undistinguishable from that of atmospheric nitrogen treated in the same manner. Confirmation of this result would at once prove that the new substance is a manufactured product, which may indeed be present in the atmosphere, but cannot be a new element." (p. 215).
+
+The sentence on p. 215 opens "if, as seems to be the case, chemically prepared nitrogen passed over red-hot magnesium behaved". It is conditional in the print.
+
+p. 215, the son: Rayleigh was "extremely angry"; "Dewar gave an answer which Rayleigh took as a disclaimer"; Dewar declined to repudiate the report in a public letter, "maintaining (correctly, I think, so far) that the last paragraph did not profess to be a reproduction of his words"; relations "became very strained for a short time" and were resumed "when he came back to the Royal Institution in the ensuing February". The replies between them after 6 December are not printed. **So the two sentences on magnesium are the *Times* writer's text as far as this source shows; do not give them to Dewar as his words.**
+
+pp. 215-216: "dissolved air" nitrogen "was found to be 24 milligrams heavier than chemical nitrogen" (p. 215); spectroscopy "was deputed to two friends, Mr. W. Crookes and Prof. A. Schuster" (p. 215), who "both reported about the same time a characteristic spectrum, the same whether the gas was isolated by magnesium or by sparking with oxygen" (p. 216). The son's account, type R.
+
+### 1.6 Rayleigh to Kelvin, 11 November 1894, and the control run (p. 216)
+
+> "I regard this as a demonstration, but for the sake of weak brethren am sparking to the bitter end 3 litres of chemical nitrogen, and hope to find nothing."
+
+"This" is the diffusion experiments. Only this sentence of the letter is printed here.
+
+The son (type R): "about the middle of December, 1894" Ramsay came to Terling with "a corked test tube (upside down, with water above the cork) from his inside breast pocket", holding the residue of 3 litres of nitrogen reduced with magnesium; on sparking, "3 c.c. of residue was found to survive. This it was true was only about 1/10th of what atmospheric nitrogen would have given. But why was there any residue ?" The joint authors' words as quoted by the son: "We have thought it undesirable to shrink from any labour that would tend to complete the verification."
+
+### 1.7 The Nobel pages (pp. 313-314)
+
+p. 313: "Towards the end of 1903 a hint from Stockholm was received by some of Rayleigh's scientific friends"; "The formal proposal to the Nobel Committee was made by Lord Kelvin and dwelt particularly on his work on the density of gases, leading up to the discovery of argon, and his subsequent close examination of the laws of pressure of gases." "Rayleigh had himself earlier proposed Lord Kelvin".
+
+Kelvin to Rayleigh ("Lord Kelvin wrote"; receiver by context), 27 December 1904:
+
+> "It is very kind of you to write as you do about the Nobel Prize. But your own work of the last 20 years is absolute proof that the award is right."
+
+The second paragraph of the letter is on "poor Gordon's breaking down these last two years"; it has no part in the argument.
+
+Rayleigh, from the Grand Hotel, Stockholm, 11 December 1904. **The receiver is not named.**
+
+> "The big function is happily over. At 7.30 we met in the large music hall, the King in the Chair [...] Finally we were each (Russian and all) addressed in our own tongues, and the King handed the medal and diploma."
+
+(The square brackets mark a cut by the agent. The banquet "at this hotel" followed, p. 313 to p. 314.)
+
+Rayleigh, from Stockholm, 13 December 1904. **The receiver is not named.**
+
+> "The whirl continues. Last night Ramsay and I dined at the palace. The old King was very kind, leading me by the hand to show me his treasures !"
+
+p. 314, the son: on the way home "he and Ramsay made a short stay at Copenhagen", where Rayleigh discussed with "Prof. Ch. Bohr" the anomaly of oxygen at low pressure; "The discussion did not throw much light on the discrepancy." The prize money, "about £7,700", went to Cambridge University. The Copenhagen talk is an input that section 32.8 can use.
+
+### 1.8 Tilden, pp. 88-89: Ramsay to Dr. Blaikie, 4 May 1884
+
+Source: W. A. Tilden, *Sir William Ramsay ... Memorials of his Life and Work* (London: Macmillan, 1918), https://archive.org/details/sirwilliamramsay00tilduoft, leaves 116 and 117 (leaf = page + 28). `IMG`.
+
+p. 88: the dinner was "a dinner to Perkin [...] given in London under the chairmanship of Hofmann" on 23 April 1884. The letter, p. 89:
+
+> "I was very early at the dinner and was putting off time, looking at the names of people to be present, when a peculiar foreigner, every hair of whose head acted in independence of every other, came up bowing. I said, ' We are to have a good attendance I think.' He said, ' I do not spik English.' I said, ' Vielleicht sprechen Sie Deutsch ? ' He replied, ' Ja, ein wenig. Ich bin Mendeléeff.' I did not say, ' Ich bin Ramsay,' but ' Ich heisse Ramsay,' which was perhaps more modest. His method reminded me of ' the only Jones.' Well, we had twenty minutes or so before anyone else turned up and we talked our mutual subject fairly out. He is a nice sort of fellow, but his German is not perfect. He said he was raised in East Siberia and knew no Russian even till he was 17 years old. I suppose he is a Kalmuck, or one of these outlandish creatures."
+
+Notes: the statement on Mendeleev's Russian is Ramsay's report of the talk; do not give it as a fact of Mendeleev's life. The last sentence uses an ethnic label of the period; a quotation that includes it needs that remark.
+
+### 1.9 Places where the reports' text was wrong
+
+The quoted strings and page statements of the four reports on these pages were compared with the images. The argon and nitrogen reports cite these page numbers only for other prints (Phil. Trans.), not for Strutt or Tilden.
+
+| Report, place | Report has | Page has |
+|---|---|---|
+| ch32-lives.md line 7 | leaf = page + 20 | not true at pp. 311-314 (+22) |
+| ch32-lives.md line 61 and Tilden quotation | "Mendeleeff" | "Mendeléeff", with the accent |
+| ch32-lives.md line 61 | "a London chemists' dinner" | a dinner to Perkin, 23 April 1884 (not wrong, less precise) |
+| ch32-lives.md line 86 | the *Times* report not mentioned | pp. 213-215 print it, abbreviated by the son |
+
+Two page references are wrong: ch32-lives.md line 15 puts Rayleigh's letter of 14 May 1905 to J. J. Thomson on p. 314; no letter of that date is on p. 314, whose last words ("He consulted his successor in the Cavendish Professorship,") show that it follows on p. 315 (not viewed). Line 73 gives "pp. 215-216" for the letter of 11 November 1894 to Kelvin; the letter is on p. 216.
+
+No wrong word was found in the other quoted strings: the 1892 opening sentence, "Last night Ramsay and I dined at the palace", the dates of the Dewar letters, the Crookes date. The entry "proposes Rayleigh for the Nobel prize" (line 75) stands under Kelvin and agrees with p. 313.
+
+## 2. Modern atomic weights and the composition of dry air
+
+These are modern values for the writer's "today" remarks. They are not inputs of any proof of 1894 to 1911.
+
+### 2.1 Atomic weights (IUPAC Commission on Isotopic Abundances and Atomic Weights, CIAAW)
+
+Read 2026-12-22 from the HTML table text (the saved page mentions the years 2021 and 2024; no edition year was tied to the table) of two pages (access `SEC` in the sense of the brief: a secondary page, not a print): https://www.ciaaw.org/atomic-weights.htm (standard values) and https://www.ciaaw.org/abridged-atomic-weights.htm (abridged values). The pages show no date of last change in the text searched.
+
+| Element | Standard atomic weight | Abridged value |
+|---|---|---|
+| He | 4.002 602(2) | 4.0026 ± 0.0001 |
+| N | [14.006 43, 14.007 28] | 14.007 ± 0.001 |
+| O | [15.999 03, 15.999 77] | 15.999 ± 0.001 |
+| Ne | 20.1797(6) | 20.180 ± 0.001 |
+| Ar | [39.792, 39.963] | 39.95 ± 0.16 |
+| Kr | 83.798(2) | 83.798 ± 0.002 |
+| Xe | 131.293(6) | 131.29 ± 0.01 |
+
+Brackets give an interval: the value differs between natural materials. A number in parentheses is the uncertainty of the last digit. For the text: "argon 39.95", "krypton 83.80" (83.798 rounded), "xenon 131.29". The argon interval does not describe argon of air alone.
+
+### 2.2 Composition of dry air
+
+Source: A. Picard, R. S. Davis, M. Gläser, K. Fujii, "Revised formula for the density of moist air (CIPM-2007)", *Metrologia* 45 (2008) 149-155, copy at https://www.nist.gov/system/files/documents/calibrations/CIPM-2007.pdf. `IMG` (PDF pages 2 and 3, printed pp. 150 and 151, rendered and read).
+
+Table 1, p. 151, "Composition of dry air taken as reference for the air density evaluation", mole fractions: N2 0.780 848; O2 0.209 390; Ar 0.009 332; CO2 0.000 40; Ne 18.2 × 10⁻⁶; He 5.2 × 10⁻⁶; CH4 1.5 × 10⁻⁶; Kr 1.1 × 10⁻⁶; H2 0.5 × 10⁻⁶; N2O 0.3 × 10⁻⁶; CO 0.2 × 10⁻⁶; Xe 0.1 × 10⁻⁶. Molar mass of dry air 28.965 46 g/mol (p. 150). Molar masses in Table 1, g/mol: N2 28.0134; O2 31.9988; Ar 39.948 (argon of air); Ne 20.18; He 4.0; Kr 83.8; Xe 131.
+
+- p. 150: the argon value 9.332(3) mmol/mol is measured (KRISS, 2002; LNE agrees with 9.330(16)). The earlier CIPM formulas used 9.17 mmol/mol.
+- p. 150: the nitrogen value "is not directly measured"; it is the remainder.
+- p. 150: oxygen follows from x(O2) + x(CO2) = 0.209 79, with an assumed CO2 value.
+- p. 150: 9.34 mmol/mol is "reported in 1903 by Moissan". The Moissan print was not opened (`NO`).
+
+**Oxygen share 0.2095.** The CIPM-2007 value is 0.209 39 at x(CO2) = 0.000 40. It rounds to 0.209. The same page gives x(O2) + x(CO2) = 0.209 79. The number 0.20946, near 0.2095, stands with CO2 0.000 33 in an NBS paper of 1978 (F. E. Jones, *J. Res. NBS* 83, 419-428; search extract only, `SEC`). Use 0.209 39, or "21 per cent".
+
+**Derived numbers (check script).** Argon in "atmospheric nitrogen" (argon and nitrogen only, by volume): 0.009 332 / (0.780 848 + 0.009 332) = 1.181 per cent. With the other inert gases in the remainder the share changes in the third figure only. The paper of 1895 gives "approximately 1 per cent" (p. 214); ch32-nitrogen.md computes 1.16 per cent from density 19.9.
+
+## 3. Ramsay, Collie and Travers (1895), and the Proceedings item rspl_1895_0077
+
+### 3.0 Correction of an assumption in the plan
+
+CH32-PLAN.md section 9 calls item rspl_1895_0077 "Ramsay on argon and helium, Proc. R. Soc. 1895", and ch32-argon.md line 385 calls it "The Proc. R. Soc. 1895 paper on argon and helium". **It is by Lord Rayleigh alone**, not by Ramsay: "IV. 'On some Physical Properties of Argon and Helium.' By Lord Rayleigh, Sec. R.S. Received January 16, 1896." Proc. R. Soc. 59, pp. 198-208 (signature "VOL. LIX." at p. 201). The "1895" in the item name is not the year of the paper.
+
+### 3.1 Ramsay, Collie, Travers, "Helium, a Constituent of certain Minerals"
+
+*J. Chem. Soc., Trans.* 67 (1895), 684-701 (paper LXXIII). Authors: William Ramsay, J. Norman Collie, Morris Travers. Item https://archive.org/details/sim_journal-of-the-chemical-society-transactions_1895_67, leaf = page + 9. Access: whole paper `OCR`; pp. 695, 696, 699, 701 `IMG`. The receipt or reading date was not found in the machine text.
+
+**What is measured, and by whom** (the print says "we"; it does not divide the work):
+
+1. **Survey of minerals** (pp. 686-689, table p. 688, `OCR`): helium from cléveite, bröggerite, Hillebrand's uraninite, samarskite, yttrotantalite, fergusonite, monazite, xenotime, orangeite, pitchblende, polycrase and others, by its spectrum. Conclusion (p. 689): helium "is retained by minerals consisting of salts of uranium, yttrium, and thorium".
+2. **Density of the gas** (O = 16), bulb of 33.023 c.c., impure samples (pp. 691-694, `OCR`): bröggerite crude gas, after soda 2.108, after palladium 2.284, after copper oxide 2.606; after fusion with KHSO4 3.748; over magnesium 3.037, then 2.187; heated bröggerite, after copper oxide and magnesium, 2.152 (last value, after "a whole day over red-hot magnesium").
+3. **Three final determinations** (p. 695, `IMG`), "approximately correct to within 0.05": bröggerite by heating 2.152; bröggerite with HKSO4 2.187; cléveite 2.205; mean 2.181 (recomputed 2.1813).
+4. **Mixed sample, larger bulb** (p. 695, `IMG`): 162.843 c.c., 17.07°, 764.9 mm, 0.03057 g, density 2.218; weighing error at most 0.3 per cent.
+5. **Second treatment** (p. 696, `IMG`): 162.843 c.c., 19.8°, 730.0 mm, 0.0278 g, density 2.133.
+6. **Sound** (p. 696, `IMG`), tube 1 m long, 9 mm bore, rod 580 mm. Helium, first run, half wave-lengths in mm: 98.6, 98.6, 97.6, 98.3, 100.0, 98.6, 97.9, "Mean of all, 98.8 mm. at 18.9°". Air: 36.00, 36.03, 36.11, 35.89, 36.16, mean 36.04 at 20.1°. Ratio for air taken as 1.408 (input). Result **1.632**. Second run: 102.7, 100.7, 101.6, 100.7, 102.6, 101.6, 100.9, 101.1, mean 101.5; result **1.652**, "a sufficiently close approximation to the theoretical number 1.66". For argon "the purest specimen obtained gave for the ratio 1.659".
+
+The measurement equation as printed (p. 696):
+
+(36.04)² × (273 + 18.9) × 14.479 / (273 + 20.1) : (98.8)² × 2.218 :: 1.408 : 1.632.
+
+Here 14.479 is the density of air and 2.218 the density of the helium sample, on the same scale.
+
+**Recomputation (check script).**
+
+| Item | Print | From the printed inputs | Class |
+|---|---|---|---|
+| Mean of the seven half waves, run 1 | 98.8 | 98.51 | misprint of one value, or error of the authors; not decided |
+| Ratio, run 1, with 98.8 | 1.632 | 1.628 | not explained |
+| Ratio, run 1, with 98.51 | - | 1.618 | - |
+| Mean, run 2 | 101.5 | 101.49 | rounding |
+| Ratio, run 2 (at 18.9°; the temperature of run 2 is not printed) | 1.652 | 1.652 | agrees; at 19.8° it gives 1.647 |
+| Mean of three densities | 2.181 | 2.1813 | agrees |
+| Densities of rows 3 to 5 from bulb data (modern oxygen weight, agent's input) | 2.205; 2.218; 2.133 | 2.206; 2.219; 2.134 | agree |
+
+So the text must not quote 98.8 and 1.632 as checked values. The second run (1.652) holds. Also p. 696 words the ratio as "specific heat at constant volume to that at constant pressure" and then gives 1.408: a slip of wording; the ratio is pressure to volume. The reference "Philosophical Transactions, 1895, 52" on p. 696 is not a page of vol. 186 (which has pp. 187-241 for the argon paper); not checked further.
+
+**Conclusions, word for word** (`IMG`).
+
+p. 696: "The result of these experiments goes to prove that the density of the gas named helium is not less than 2.13, and that it has the same claim to be considered a monatomic gas as mercury gas ; or if it is a mixture, it must be a mixture of monatomic gases."
+
+p. 699: "Although opinion is divided on the precise significance of the ratio of specific heats, 1.66, it appears to be most probable that in all cases, as in that of mercury, this ratio points to the monatomicity of the molecule. If we assume this provisionally, it follows that the atomic weight of helium is identical with its molecular weight." Then "2.13 × 2 = 4.26", with the further assumption "that helium is a single element, and not a mixture of elements".
+
+p. 701: "Now if argon possess the atomic weight 40, there is no place for it in the periodic table of the elements." And: "to fill its place in the periodic table, between chlorine and potassium, its density should be about 19 and its atomic weight 38. We might expect the presence of another element with a density of 41 and an atomic weight of 82, to follow bromine". The last words of the paper: "Until more experiments have thrown further light on the subject, we regard it as labour lost to discuss the relations of these curious elements to others which find their proper place in the periodic table."
+
+Use for section 32.6 or 32.7: the forecast of a gas of atomic weight 82 (krypton, found 1898, standard atomic weight 83.798). It is a forecast from the table, printed in 1895 with the doubt stated. Do not extend it to neon.
+
+Other claims of the paper, with their limits:
+
+- p. 698 (`OCR`): two lines of helium "are coincident with two of the argon lines", with a slit "exceedingly narrow"; p. 701 draws from this "some common ingredient". The later status of these coincidences was not checked; do not present them as true.
+- p. 700 (`OCR`): why air has no helium: Johnstone Stoney's escape of light molecules (*Chem. News* 71, 67; `NO`). The statement that air holds no helium is wrong on modern knowledge (CIPM table: 5.2 × 10⁻⁶).
+- p. 685 (`OCR`): Palmieri, *Rend. Acc. di Napoli* 20, 233: a line at 587.5 in a Vesuvius product; "so far as we know, he did not fulfil his promise" of further work.
+- p. 697 (`OCR`): solubility of helium in water 0.0073 at 18.2°.
+
+### 3.2 Rayleigh, "On some Physical Properties of Argon and Helium" (1896)
+
+Item https://archive.org/details/paper-doi-10_1098_rspl_1895_0077 (public domain mark on the record). Access: pp. 198, 199, 201, 202, 205, 206, 207 `IMG` (PDF rendered); pp. 200, 203, 204, 208 `OCR`.
+
+| Quantity | Who | Value | Page |
+|---|---|---|---|
+| Density of argon from magnesium (recalled) | Ramsay; 163 c.c. weighed | 19.941 (O2 = 16) | 198 |
+| Weight of globe filled with argon prepared by oxygen and sparks | Rayleigh; absorption done at the Royal Institution | May 22: 3.2710; June 4: 3.2617; June 7: 3.2727; June 13: 3.2652; June 18: 3.2750; June 25: 3.2748; July 2: 3.2741 (grams; 1895) | 201 |
+| Definitive weight | Rayleigh | 3.2746 (mean of last three), against 2.6276 for oxygen | 201 |
+| Density of argon | Rayleigh | **19.940** (O2 = 16), "in very close agreement with Professor Ramsay's result" | 201 |
+| Refractivity of argon / air | Rayleigh, interference of two slits, July 17, 18, 19, 26 | 0.962, 0.961, 0.961, 0.960; mean **0.961** | 205 |
+| Refractivity of helium / air | Rayleigh; gas prepared by Ramsay, brought by Mr. W. Randall; July 29 and 30 | mean **0.146** both days | 205-206 |
+| Viscosity relative to dry air, capillary flow | Rayleigh ("The results ... were") | helium 0.96; argon 1.21 | 206 |
+| Bath spring gas | Rayleigh; vacuum tubes filled by R. J. Strutt | residue 3.3 c.c. from 200 c.c. (0.016), with D3 present | 206-207 |
+| Buxton gas (collected by Mr. A. McDougall) | Rayleigh | argon about 2 per cent; D3 suspected only | 207 |
+| Helium in air | Rayleigh; tubes by his son | not detected; "probably much less than a ten-thousandth part" | 207-208 |
+
+The inference on the structure of argon, p. 205: "The evidence from the refractivities, as well as from the weights, is very unfavourable to the view that argon is an allotropic form of nitrogen such as would be denoted by N3." This is a printed statement of Rayleigh, in print after January 1896, against the N3 hypothesis. It does not name Mendeleev or anyone. It answers part of the plan's "searched and not found" (a printed reply on N3); it is not a reply by Ramsay to Mendeleev.
+
+p. 200: the absorption was slow and two accidents lost the work (one "by which a litre of air entered"); the first satisfactory weighing was on May 22, 1895.
+
+Machine-text error found: the OCR reads "3*8 c.c." for the Bath residue on p. 207; the page has 3.3 c.c. Recomputation: the sample row on p. 205 gives 8.19 / 8.53 = 0.960 where the print says "Ratio = 0.961": rounding of the readings (the mean 0.961 agrees with the four sets).
+
+Modern comparison for the writer: helium in air is 5.2 × 10⁻⁶ by volume (section 2.2), consistent with Rayleigh's upper bound of "less than a ten-thousandth part".
+
+## 4. Later tests of the claim of 1907 (lithium from copper)
+
+### 4.1 The test
+
+Mme Curie and Mlle Gleditsch, "Action de l'émanation du radium sur les solutions des sels de cuivre", *Le Radium* 5 (1908), no. 8, pp. 225-227; "Note présentée à l'Académie des sciences de Paris le 10 août 1908" (footnote p. 225), dated at the end 20 août 1908. Copy: https://hal.science/jpa-00242300. Access: pp. 225-227 `IMG`. A translation is in *Science* 28 (1908); it was seen only as a search extract (`SEC`). Printed source of the note: *Comptes rendus* 147, 345 (`SEC`, from that extract).
+
+**What was claimed** (p. 225): Ramsay and Cameron had announced a year before that copper solutions with radium emanation give alkali metals and lithium, and concluded a degradation of copper into potassium, sodium and lithium. They gave about 0.00017 mg of lithium in a residue of 1.67 mg, from 0.27 g of copper; the blank residue was 0.79 mg. (A footnote of the authors says that this lithium quantity does not agree with the comparison mixture, and that there must be a slip of wording.)
+
+**What was done** (pp. 225-226): distilled water and nearly all reagents contained lithium; a glass flask gave it to water in 24 hours; commercial quartz contained it. The authors used a platinum vessel (7.5 cm long, 1.5 cm outside diameter) and reagents redistilled in platinum. Two experiments, about 7 cm3 of copper sulphate solution each, with 0.26 g and 0.14 g of copper; emanation destroyed in the apparatus about that of 0.27 g of radium (saturated), "approximativement la même" as Ramsay's. Residues (p. 226): 0.0004 g and 0.0005 g with emanation; 0.0003 g and 0.0002 g in the blanks, far less than Ramsay and Cameron's. The residue was mainly sodium with a little potassium; lithium was not detected.
+
+**The bound (p. 226), the data of the finding.** The red line of lithium can be seen with difficulty at one part of Li2SO4 in 10 000 parts of Na2SO4, and easily at one in 3000. So the lithium metal that could be present was less than 0.6 × 10⁻⁵ mg. Ramsay and Cameron give 1.7 × 10⁻⁴ mg (about 28 times the bound); if that figure is lithium chloride by a slip, it is still 3 × 10⁻⁵ mg of metal (5 times the bound).
+
+**Control** (p. 227): a known small quantity of lithium sulphate, added to a copper solution and treated the same way, showed the red line "très facile". So the treatment does not lose lithium.
+
+**Conclusion, word for word** (p. 227, `IMG`):
+
+> En résumé, nous pouvons dire que nous n'avons pas réussi à confirmer les expériences de MM. Ramsay et Cameron. Il nous est évidemment impossible d'affirmer qu'il ne s'est formé dans l'expérience aucune trace de sodium ou lithium ; nous pensons toutefois que le fait de la formation de ces éléments ne peut pas être considéré comme établi.
+
+Translation by the agent: In short, we have not succeeded in confirming the experiments of Ramsay and Cameron. It is evidently impossible for us to affirm that no trace of sodium or lithium was formed; we think, however, that the formation of these elements cannot be considered established.
+
+Label: measured finding (negative, within the detection limit of the spectroscope).
+
+### 4.2 Ramsay's side (Tilden 1918, pp. 165-168, `IMG`)
+
+- Letter to Travers, 20 May 1907 (p. 166): "I have got lithium from copper for the third time ; and Cameron, one of our students, is repeating so as to give a final check. It will be done in a month and a half,—say by the end of June."
+- 25 July 1907 (p. 166; the lead-in does not name the receiver): "I am now trying to see whether the sodium one finds is real, by using a silica bulb. . . . I am pretty sure that Na must be formed [...]"
+- 21 November 1906, to Worthington (p. 165): "CuSO₄ . Aq plus emanation gives Li₂SO₄".
+- Tilden's own judgement (pp. 167-168, 1918): "It is true that other experimenters have not confirmed Ramsay's published statements, but in such a field of work it is not surprising that equally skilled operators should arrive at irreconcilable results." And: "The position of these interesting speculations is still unsettled."
+- Ramsay's reply in *Nature* 77, "Lithium in Radio-Active Minerals" (1908), concerns Gleditsch's mineral analyses, not the platinum experiment; seen only as a search extract (`SEC`).
+
+### 4.3 For decision 5
+
+A source for the later test now exists. The text may say: in 1907 Ramsay reported lithium from copper; in 1908 Marie Curie and Ellen Gleditsch repeated the experiment in platinum and could not confirm it; they did not claim that no trace can form. Do not say "disproved". Do not give the modern nuclear reason without a source.
+
+## 5. Death years of Travers, Soddy and Whytlaw-Gray
+
+| Person | Born | Died | Source | Access |
+|---|---|---|---|---|
+| Morris William Travers | 24 January 1872 | **1961** (25 August) | C. E. H. Bawn, "Morris William Travers, 1872-1961", *Biog. Mems Fellows R. Soc.* 9 (1963) 301-313, doi 10.1098/rsbm.1963.0016 (title in the Crossref record); day from Wikidata Q380209 | `REC`; day `SEC` |
+| Frederick Soddy | 2 September 1877 | **1956** (22 September, Brighton) | Nobel Prize API, https://api.nobelprize.org/2.1/laureates?name=Soddy ; A. Fleck, "Frederick Soddy, 1877-1956", *Biog. Mems* (1957) 203-216, doi 10.1098/rsbm.1957.0014 | `SEC`; `REC` |
+| Robert Whytlaw-Gray | 1877 (14 June) | **1958** (29 January) | E. G. Cox and J. Hume, "Robert Whytlaw-Gray, 1877-1958", *Biog. Mems* (1958) 327-339, doi 10.1098/rsbm.1958.0025; days from Wikidata Q321345 | `REC`; day `SEC` |
+
+The three memoirs were not opened.
+
+**For the image rule.** The book's rule (PIPELINE.md, W1b) is "PD by age, or PD mark"; it states no number of years. Under the usual UK term for a co-authored work (life of the last author to die plus 70 years, the agent's input, not read in a source for this report): a paper with Soddy is free from 1 January 2027, with Whytlaw-Gray from 1 January 2029, with Travers from 1 January 2032. On 2026-12-22 none of the three is free by age under that term. A Public Domain Mark on a scan record is the other route of the rule; the image task decides.
+
+## 6. Not opened, not found, and notes on access
+
+- **Not opened:** manuscripts of all letters; *The Times* of 7 December 1894; the three Royal Society memoirs of section 5; *Comptes rendus* 147; Cameron and Ramsay's papers of 1907; *Chemical News* 71, 67; the Moissan print of 1903.
+- **Not found:** a receipt date for the paper of Ramsay, Collie and Travers in its machine text.
+- **Not in this task:** the critical temperature of nitrogen, which CH32-PLAN.md section 9 lists under "No source at all". It has no source still. The boiling points printed in 1895 (J. Chem. Soc. p. 699, `IMG`: hydrogen −243.5°, nitrogen −194.4°, oxygen −182.7°, chlorine −102°) are boiling points, not critical temperatures.
+- No site refused a request.
+
+STATUS: COMPLETE
