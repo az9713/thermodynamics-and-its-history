@@ -1959,7 +1959,7 @@ $$
 \end{gathered}\tag{33.436}
 $$
 
-*Second datum.* Paschen's constant of the exponent, $c_2=14455$ μ·°C, the mean of the best observations. With $c_2=ac$ it gives $a=0.4818\cdot10^{-10}$ s·°C, and then $b=6.885\cdot10^{-27}$ erg·s. From the printed inputs this book computes $b=6.8867\cdot10^{-27}$, higher by 2.5 parts in 10,000; the difference is a rounding.
+*Second datum.* Paschen's constant of the exponent, $c_2=14455$ μ·degree (absolute), the mean of the best observations. With $c_2=ac$ it gives $a=0.4818\cdot10^{-10}$ s·degree (absolute), and then $b=6.885\cdot10^{-27}$ erg·s. From the printed inputs this book computes $b=6.8867\cdot10^{-27}$, higher by 2.5 parts in 10,000; the difference is a rounding.
 
 The paper prints no uncertainty for $a$ or $b$. Paschen had estimated the largest possible error of $c_2$ at 40 (§33.6). Since $b$ goes as $a^4$, this alone is 1.1 percent in $b$. The choice of the measurement matters more. With 14395, five times the displacement constant of Lummer and Pringsheim of February 1899, $b$ becomes $6.773\cdot10^{-27}$; with 14955, their second value of the same paper, $7.890\cdot10^{-27}$. Both numbers are this book's. In later letters, $b$ is Planck's constant $h$ and $a$ is $h/k$; the present values differ from those of 1899 by 3.9 and 0.4 percent. In the paper of 1899, $b$ is a constant in a formula for an entropy.
 
@@ -2249,7 +2249,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $x$, $d$ | Any angle in Kirchhoff's identity for $\sin^4x$; $d$ before a quantity marks a small part of it. |
 | $K_\nu$, $B_\nu$, $u_\nu$ | Intensity of one polarization, and of both (erg/(cm² sr)); energy density per unit frequency (erg s/cm³). |
 | $E_\nu$, $A_\nu$, $E$, $A$ | Emissive power (as $B_\nu$) and absorbed fraction (a pure number). In the accounts of 1859 and 1860, $E$ and $A$ are these two quantities for the body $C$. |
-| $I_1$, $I_2$, $\Delta$, $\delta A$, $\Omega$, $\theta$, $\varepsilon$, $\eta$ | Intensities at the window from two cavities; net power (erg/s); area of the window (cm²); direction, with solid angle $d\Omega$ (sr); angle of the channel with the normal of a wall; polarization; a small difference of temperature (K). Subscripts 1 and 2 name the cavity. |
+| $I_1$, $I_2$, $\Delta$, $\delta A$, $\Omega$, $\theta$, $\varepsilon$, $\eta$ | Intensities at the window from two cavities; net power (erg/s); area of the window (cm²); direction, with solid angle $d\Omega$ (sr); angle of the channel with the normal of a wall; polarization; a small difference of temperature (K). Subscripts 1 and 2 name the cavity or the window on its side. |
 | $\beta$ | Reflected intensity for each unit of power that falls on a unit of area (1/sr). |
 | $C$, $c$, $e$, $a$, $\Lambda$, $k$ | Print of 1859: two plates (where $c$ names a plate); emission and absorbed fraction of the plate $c$; the one wavelength of the plate $C$ (cm); $k=(1-A)(1-a)$. |
 | $J$, $e$, $w_1$, $w_2$, $s$ | Print of 1860: intensity of one polarization per unit wavelength; emission of a black body; areas of the two openings as seen along the pencil (cm²); their distance (cm). |
@@ -2380,7 +2380,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 ## Not found
 
 - **Kirchhoff.** The first printing of the note of December 1859 was not opened; it is read in the reprint of 1898. The theorem on the paths of reflected and refracted rays was read in the machine text of the scan.
-- **The fourth power.** No derivation of it was found in Stefan's paper. The memoirs of Dulong and Petit, Wüllner's textbook, Tyndall's experiments, Draper's memoirs and Ericsson's volume were not opened. The paper states no uncertainty for its series, and one sign among its printed differences is not legible.
+- **The fourth power.** No derivation of it was found in Stefan's paper. The memoirs of Dulong and Petit, Wüllner's textbook, Tyndall's experiments, Draper's memoirs, Ericsson's volume and the work of Reiter and Feichtinger of 2022 on Stefan were not opened. The paper states no uncertainty for its series, and one sign among its printed differences is not legible.
 - **Pressure.** Bartoli's memoir of 1876 and Eddy's paper were not opened. A letter between Bartoli and Boltzmann was not found. Boltzmann gives no results of the experiments with a hole.
 - **The slow mirror.** No document of 1893 on Helmholtz's hesitation was found. The recollection of Wien was read in a transcription that was not compared with the print. H. F. Weber's paper of 1888 was not opened.
 - **The formula of 1896.** The letters between Wien and Paschen were not found, and the prints do not settle which of the two had the formula first. Nothing read for this book shows that they met. Wien gives no mechanical or electrical ground for the two hypotheses on molecules.
@@ -2413,7 +2413,7 @@ Each problem states its data and assumptions. Where a problem takes values from 
 
 ## Solutions
 
-**Solution 33.1.** (a) On a sphere a chord of length $d$ makes the same angle $\theta$ with the two normals, with $\cos\theta=d/2R$, where $R$ is the radius. So the light reflected diffusely at one point falls evenly on the whole sphere. At each strike on the wall the ray is absorbed with probability $A_w$. Otherwise it is reflected, and it then leaves by a hole with probability $\sigma_1$ or $\sigma_2$, or strikes the wall again in the same situation as before. So its path ends at a given strike with the probability
+**Solution 33.1.** (a) By §33.1, subsection 5, the light that the wall of the sphere reflects diffusely falls evenly on the whole sphere. So at each strike on the wall the ray is absorbed with probability $A_w$. Otherwise it is reflected, and it then leaves by a hole with probability $\sigma_1$ or $\sigma_2$, or strikes the wall again in the same situation as before. So its path ends at a given strike with the probability
 
 $$q=A_w+(1-A_w)(\sigma_1+\sigma_2).$$
 
@@ -2430,7 +2430,7 @@ $$
 
 $$\sigma_1+\sigma_2=\frac{A_w\,(1-P_{\rm abs})}{P_{\rm abs}\,(1-A_w)}=\frac{0.001}{0.891}=0.00112.$$
 
-(e) Premise (iv), that at each frequency the walls absorb enough for their temperature to fix the steady state. For $A_w=0$, $P_{\rm abs}=0$: the ray leaves as it came, by one hole or the other, and the sphere is not black however small the holes are.
+(e) Premise (iv): at each frequency the walls absorb in such a way that the temperature of the walls fixes the steady state. For $A_w=0$, $P_{\rm abs}=0$: the ray leaves as it came, by one hole or the other, and the sphere is not black however small the holes are.
 
 **Solution 33.2.** (a) $1473/798=1.8459$, and $n=\ln 11.7/\ln 1.8459=4.01$. (b) The interval is 675 degrees: $1.0077^{675}=177$. (c) $d\ln T^4/dT=4/T$ and $d\ln a^t/dT=\ln a$ agree at $T=4/\ln a=521$ degrees absolute, about 248 °C. The data between 353 and 513 degrees absolute lie below this temperature and near it, where the exponential follows the power closely; they cannot separate the two laws well. The reading at 1473 degrees absolute is far above it, where the exponential grows much faster.
 
