@@ -31,25 +31,31 @@ def bisect(f, lo, hi):
 
 
 def problem1():
-    absorb = lambda a, s: a / (a + s * (1 - a))
+    def ends(a, s1, s2, strikes=20000):
+        """Follow the probability strike by strike: absorbed, out by hole 1, out by hole 2, mean strikes."""
+        live, out, count = 1.0, [0.0, 0.0, 0.0], 0.0
+        for _ in range(strikes):
+            count += live
+            out[0] += live * a
+            out[1] += live * (1 - a) * s1
+            out[2] += live * (1 - a) * s2
+            live *= (1 - a) * (1 - s1 - s2)
+        return (*out, count)
 
-    def series(a, s):
-        total, left = 0.0, 1.0
-        for _ in range(100000):
-            total += left * a
-            left *= (1 - a) * (1 - s)
-        return total
-
-    for a, printed in ((0.1, "0.917"), (0.5, "0.990")):
-        near(absorb(a, 0.01), printed)
-        near(series(a, 0.01), printed)
-    hole = 0.1 * 0.01 / (0.99 * 0.9)
-    near(hole, "0.00112")
-    near(absorb(0.1, hole), "0.99")
-    wall = 0.99 * 0.01 / (0.01 + 0.99 * 0.01)
-    near(wall, "0.497")
-    near(absorb(wall, 0.01), "0.99")
-    assert absorb(0.0, 0.01) == 0
+    for s2, q, printed in ((0.01, "0.118", ("0.847", "0.076", "0.076", "8.5")),
+                           (0.0, "0.109", ("0.917", "0.083", "0.000", "9.2"))):
+        near(0.1 + 0.9 * (0.01 + s2), q)
+        got = ends(0.1, 0.01, s2)
+        for value, shown in zip(got, printed):
+            near(value, shown)
+        near(got[3], f"{1 / (0.1 + 0.9 * (0.01 + s2)):.1f}")
+        assert math.isclose(sum(got[:3]), 1)
+    assert ends(0.1, 0.01, 0.01)[0] < ends(0.1, 0.01, 0.0)[0]
+    assert ends(0.1, 0.01, 0.01)[1] < ends(0.1, 0.01, 0.0)[1]     # hole 2 takes from both other ends
+    holes = 0.1 * 0.01 / (0.99 * 0.9)
+    near(holes, "0.00112")
+    near(ends(0.1, holes / 2, holes / 2)[0], "0.99")
+    assert ends(0.0, 0.01, 0.01, 2000)[0] == 0
 
 
 def problem2():

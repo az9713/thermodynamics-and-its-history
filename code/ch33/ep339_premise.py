@@ -89,4 +89,63 @@ for nu_ in (0.5, 1.3, 4.0):
     for T in (0.7, 2.0):
         U = nu_ * b * exp(-a * nu_ / T)                 # h(y) = b exp(-a y)
         assert abs((Sig((U + e * U) / nu_) - Sig((U - e * U) / nu_)) / (2 * e * U) - 1 / T) < 1e-6
+# (33.482): omega is the angle between the electric field of K and the normal n of the plane ray-axis.
+# The share of a ray that drives the resonator is the squared component of its field along the axis.
+dot = lambda p, q: sum(i * j for i, j in zip(p, q))
+for th, om in ((0.3, 0.0), (1.1, 0.7), (2.0, 1.4), (1.5, pi / 2)):
+    axis = (0, 0, 1)
+    ray = (sin(th), 0, cos(th))
+    nrm = (0, 1, 0)                                            # normal of the plane ray-axis
+    inp = (cos(th), 0, -sin(th))                               # in that plane, across the ray
+    assert abs(dot(ray, nrm)) < 1e-12 and abs(dot(ray, inp)) < 1e-12
+    E1 = tuple(cos(om) * i + sin(om) * j for i, j in zip(nrm, inp))     # field of K
+    E2 = tuple(-sin(om) * i + cos(om) * j for i, j in zip(nrm, inp))    # field of K'
+    assert abs(dot(E1, axis)**2 - sin(th)**2 * sin(om)**2) < 1e-12     # z = K sin^2 + K' cos^2
+    assert abs(dot(E2, axis)**2 - sin(th)**2 * cos(om)**2) < 1e-12
+
+# part 7, first function: with the displacement law g = 8 pi k/(c^3 (y - kappa)), infinite total energy
+for kap in (0.0, -0.8):
+    g1 = lambda y: 8 * pi * 2.0 / (c**3 * (y - kap))
+    assert abs(1e6**3 * g1(1e6) / (2e6**3 * g1(2e6)) - 0.25) < 1e-5            # grows as y^2
+
+# part 7, second function: g(y) = y^(-1/2) exp(-a y); G = g (the factor c^3/8 pi only rescales U)
+from math import sqrt, erfc, gamma
+av, nu2 = 0.8, 1.3
+G = lambda y: y**-0.5 * exp(-av * y)
+Sg = lambda y: y * G(y) + sqrt(pi / av) * erfc(sqrt(av * y))     # entropy as a function of y
+
+
+def y_of(U):
+    lo, hi = 1e-14, 1e3
+    for _ in range(200):
+        mid = (lo * hi)**0.5
+        lo, hi = (mid, hi) if nu2 * G(mid) > U else (lo, mid)
+    return lo
+
+
+S_new = lambda U: Sg(y_of(U))
+S1_new = lambda U: y_of(U) / nu2
+for y in (0.05, 0.7, 3.0):
+    U = nu2 * G(y)
+    h = 1e-4 * U
+    assert abs((S_new(U + h) - S_new(U - h)) / (2 * h) - y / nu2) < 1e-6 * max(1, y)
+    S2n = (S_new(U + h) - 2 * S_new(U) + S_new(U - h)) / h**2
+    assert S2n < 0 and abs(-0.6 * S2n / (3 / (5 * nu2 * U * (av + 0.5 / y))) - 1) < 1e-4
+UPhi = [3 / (5 * nu2 * (av + 0.5 / y)) for y in (0.1, 1.0, 10.0)]
+assert UPhi[0] < UPhi[1] < UPhi[2]
+# total energy: integral of y^3 g dy is finite, Gamma(7/2)/a^(7/2); with y = w^2 the integrand is smooth
+h = 1e-3
+tot = sum(2 * ((i + .5) * h)**6 * exp(-av * ((i + .5) * h)**2) * h for i in range(12000))
+assert abs(tot / (gamma(3.5) / av**3.5) - 1) < 1e-6, tot
+# theorem of part 4 for this entropy, intensities between two positive bounds
+for _ in range(150):
+    U = random.uniform(0.05, 6)
+    flux = gain = 0.0
+    for t, w in ang[::4]:
+        x, x1, om = random.uniform(0.05, 6), random.uniform(0.05, 6), random.uniform(0, pi)
+        z = x * sin(om)**2 + x1 * cos(om)**2
+        x2 = x * cos(om)**2 + x1 * sin(om)**2
+        x3 = z * cos(t)**2 + U * sin(t)**2
+        br = S_new(x2) + S_new(x3) - S_new(x) - S_new(x1)
+        assert br >= sin(t)**2 * S1_new(U) * (U - z) - 1e-9
 print("PASS")

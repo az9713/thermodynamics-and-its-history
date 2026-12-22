@@ -1,6 +1,6 @@
 ## Chapter 33. Radiation and the second law
 
-In 1897 Max Planck and Ludwig Boltzmann read the second law in two ways. Boltzmann's theory of gases made it a statement of probability. Planck's textbook, finished in April of that year, left it to experience and allowed no exception (§31.8). Two months before the date of the book, on 4 February 1897, Planck had told the Berlin Academy of a process in which nothing is lost to friction and which still, in Planck's belief, runs only one way: “Einen lediglich aus conservativen Wirkungen bestehenden und dennoch einseitig verlaufenden Vorgang glaube ich erblicken zu müssen in den Wirkungen, welche ein ohne inneren Reibungs- oder Leitungswiderstand schwingender Resonator auf die ihn erregende Welle ausübt.” In this book's translation: “I believe I must see a process that consists only of conservative actions and still runs one way in the actions that a resonator, vibrating without internal friction or resistance of conduction, exerts on the wave that excites it.”[^330-1]
+In 1897 Max Planck and Ludwig Boltzmann read the second law in two ways. Boltzmann's theory of gases made it a statement of probability. Planck's textbook, finished in April of that year, left it to experience and allowed no exception (§31.8). Two months before the date of the book, on 4 February 1897, Planck had told the Berlin Academy of a process in which nothing is lost to friction and which still, in Planck's belief, runs only one way: “Einen lediglich aus conservativen Wirkungen bestehenden und dennoch einseitig verlaufenden Vorgang glaube ich erblicken zu müssen in den Wirkungen, welche ein ohne inneren Reibungs- oder Leitungswiderstand schwingender Resonator auf die ihn erregende Welle ausübt.” In this book's translation: “A process consisting solely of conservative actions and nevertheless running one-sidedly I believe I must see in the actions which a resonator, oscillating without any internal resistance of friction or of conduction, exerts on the wave that excites it.”[^330-1]
 
 The process needs a place: a space closed by walls and filled with radiation. This place was already nearly forty years old in the theory of heat. In January 1860 Gustav Kirchhoff had written of a space enclosed by bodies of one temperature, through which no rays can pass. In it every pencil of rays is “seiner Qualität und Intensität nach gerade so beschaffen, als ob es von einem vollkommen schwarzen Körper derselben Temperatur herkäme”: in quality and intensity just as if it came from a perfectly black body of the same temperature.[^330-2] The material of the walls does not matter. Then the radiation must follow a law of its own, and the two laws of thermodynamics apply to it as they apply to steam.
 
@@ -8,7 +8,7 @@ The process needs a place: a space closed by walls and filled with radiation. Th
 
 The chapter goes back to 1859 and follows the answer for forty years. The laws say that the radiation depends on frequency and temperature only. With the pressure that light exerts in Maxwell's theory, they say how the total energy grows with the temperature. With a mirror that moves slowly, they say how the whole spectrum at one temperature turns into the spectrum at another. Then they stop. One curve stays unknown, and each formula for it has needed something more: a picture of molecules, a set of measurements, or an entropy for a small vibrating body.
 
-In the last sections Planck supplies such an entropy and in May 1899 calls it necessary. In March 1900 Planck writes that the increase of entropy alone does not fix it. By then, measurements in Charlottenburg have shown that the constant of the distribution formula of 1896, taken from single wavelengths, grows as the waves grow longer.
+In the last sections Planck supplies such an entropy and in May 1899 calls it necessary. In March 1900 Planck writes that the increase of entropy alone does not fix it. By then, measurements in Charlottenburg show a drift: the constant of the distribution formula of 1896, taken from single wavelengths, grows as the waves grow longer. Measurements in Hannover, at lower temperatures, show no such trend.
 
 ### Starting quantities
 
@@ -28,14 +28,14 @@ A letter that a section uses in another sense is listed after the last section.
 | $S$, $s$ | Entropy of the body named in the text; entropy density of radiation | In §§33.8 and 33.9, $S$ is the entropy of one resonator. |
 | $\bar a$ | Constant of the fourth power, $u=\bar aT^4$ | The usual letter is $a$. The bar keeps it apart from Planck's $a$. |
 | $g$, $\psi$ | The unknown functions of one variable | $u_\nu=\nu^3g(\nu/T)$, $u_\lambda=T^5\psi(\lambda T)$. In a quotation from Boltzmann or Wien $\psi$ is a density. |
-| $A$ | Displacement constant, $\lambda_mT$ | μ·°C. The letter of Lummer and Pringsheim. No print read here calls it $b$. |
-| $c_2$ | Constant of the exponent in Wien's distribution law | μ·°C or cm·°C. Wien and Lummer–Pringsheim print $c$; Paschen prints $c_2$. |
+| $A$ | Displacement constant, $\lambda_mT$ | μ·degree (absolute). The letter of Lummer and Pringsheim. No print read here calls it $b$. |
+| $c_2$ | Constant of the exponent in Wien's distribution law | μ·degree or cm·degree (absolute). Wien and Lummer–Pringsheim print $c$; Paschen prints $c_2$. |
 | $C$ | Constant factor of that law | |
 | $v$, $L$, $\theta$ | Speed of the mirror; edge of the cavity; angle of a ray with the normal of the mirror | |
 | $f(t)$, $\sigma$ | Dipole moment of a resonator; its logarithmic decrement | $\sigma$ is a small pure number, not the constant of emission. |
 | $\varphi(t)$, $R$, $\tau$ | Function of the incoming spherical wave; radius of the sphere; $\tau=2R/c$ | These meanings are those of §33.7. The print of 1897 has a German capital T for $\tau$. |
 | $U$ | Mean energy of one resonator | erg. In §§33.3 and 33.4, $U=uV$ is the energy of the whole cavity. |
-| $a$, $b$ | Planck's two constants of 1899 | s·°C; erg·s. $a=c_2/c$. Later letters: $a$ is $h/k$ and $b$ is $h$. |
+| $a$, $b$ | Planck's two constants of 1899 | s·degree (absolute); erg·s. $a=c_2/c$. |
 | $\Phi(U)$ | Positive function in the paper of March 1900 | The print has $f$. |
 
 Four words need care. A **black body** absorbs all rays that fall on it. **Cavity radiation** is the radiation in a closed space of one temperature; a small hole in the wall sends it out. The **displacement law** joins the spectra of two temperatures. The **distribution law** gives the spectrum itself.
@@ -49,7 +49,7 @@ Four words need care. A **black body** absorbs all rays that fall on it. **Cavit
 <figcaption><strong>Fig. 33.1.</strong> Gustav Kirchhoff. Engraving signed Kruell, printed in 1888 in <em>Popular Science Monthly</em> 33. <a href="https://commons.wikimedia.org/wiki/File:PSM_V33_D010_Gustav_Robert_Kirchhoff.jpg">Wikimedia Commons</a></figcaption>
 </figure>
 
-On 15 December 1859 a communication of Gustav Kirchhoff, professor at Heidelberg, was presented to the Berlin Academy. Kirchhoff, born at Königsberg on 12 March 1824, was then 35 years old. Kirchhoff had been professor there since 1854 and from 1857 worked with Bunsen on the analysis of substances by the spectra of flames.[^331-1]
+On 15 December 1859 a communication of Gustav Kirchhoff, professor at Heidelberg, was presented to the Berlin Academy. Kirchhoff, born at Königsberg on 12 March 1824, was then 35 years old and had been professor at Heidelberg since 1854. From 1859 Kirchhoff and the chemist Bunsen studied the spectra of flames as a means of analyzing substances.[^331-1]
 
 The communication of December followed one of October on the dark lines of the solar spectrum. It opens with that link: the earlier observations had seemed of interest “weil sie Schlüsse über die chemische Beschaffenheit der Sonnenatmosphäre ermöglichen” (“because they permit conclusions about the chemical constitution of the atmosphere of the sun”, this book's translation). From them Kirchhoff had passed “durch eine sehr einfache theoretische Betrachtung” (“by a very simple theoretical consideration”) to a general theorem. The example on the same page is the flame of a Bunsen lamp with sodium chloride or lithium chloride in it. Such a flame, the note says, gives a glowing body that emits light of a certain wavelength and no other, and absorbs light of that wavelength and no other.[^331-2]
 
@@ -185,11 +185,11 @@ Kirchhoff's plate is a device that separates wavelengths, and the Fourier step u
 
 - (i) Each cavity is closed, and at each temperature of its walls the radiation in it has a steady state.
 - (ii) The second law in the form of Clausius: no process has as its sole result the passage of heat from a colder body to a hotter one (§18.10 has the entropy that Clausius built on it).
-- (iii) There are ideal lossless devices: a filter that passes a narrow band of frequency, a narrow cone of directions and one polarization, and reflects everything else; and a retarding plate that changes one polarization into another without loss.
-- (iv) At each frequency some wall absorbs; the steady state is then fixed by the temperature of the walls, and its intensity depends continuously on that temperature.
-- (v) The window between two cavities is small, so that opening it does not disturb the radiation inside either of them.
+- (iii) There are ideal lossless devices: a filter that passes a narrow band of frequency, a narrow cone of directions and one polarization, and reflects everything else; a retarding plate that changes one polarization into another without loss, and plane mirrors that reflect everything.
+- (iv) At each frequency the walls absorb in such a way that the temperature of the walls fixes the steady state, and the intensity depends continuously on that temperature.
+- (v) A window in the wall of a cavity is small, so that opening it does not disturb the radiation inside.
 - (vi) For the last step: the surface is opaque, it gives back no radiation at another frequency than it received, the absorbed energy becomes heat, and ray paths can be run backwards (no magnetic rotation of the plane of polarization).
-- (vii) A cavity is empty, with index of refraction one; radiation travels in it along rays, and the intensity does not change along a ray. This description is good when the cavity and its parts are large against the wavelength.
+- (vii) A cavity is empty, with index of refraction one, and so is a channel that leads from one cavity to another. Radiation travels in them along rays, and the intensity does not change along a ray, also when a plane mirror of (iii) turns the ray. This description is good when the cavities, their windows and their parts are large against the wavelength.
 
 Premise (iv) cannot be dropped. Take an empty box of perfect mirrors. Whatever radiation is put into it stays, at any temperature of the mirrors. Each such state is steady, as (i) asks, but the temperature fixes nothing, and no statement like (33.1) holds for it.
 
@@ -203,7 +203,9 @@ Suppose that $\Delta>0$ at the common temperature $T$. By premise (iv) the brack
 
 $$I_1(\nu,\Omega,\varepsilon)=I_2(\nu,-\Omega,\varepsilon).\tag{33.14}$$
 
-Now choose a fixed reference cavity as cavity 2. It can be turned as a whole before it is joined: a turned cavity is another admissible cavity. By (33.14), $I_1(\nu,\Omega,\varepsilon)$ equals the reference intensity in any direction and any linear polarization that a rotation can reach from $(-\Omega,\varepsilon)$. Rotations reach every direction, and every linear polarization across it. So the reference intensity, and with it $I_1$, is the same for all directions and linear polarizations. A rotation does not turn right circular polarization into left. For that, put the retarding plate of premise (iii) into the window, so that right circular light of cavity 1 enters cavity 2 as left circular light. The argument of (33.13) applies unchanged and gives the equality of the two. Therefore
+The two windows need not face each other directly. Let plane mirrors make a channel from a window of area $\delta A_1$, at any place in the wall of cavity 1, to a window of area $\delta A_2$, at any place in the wall of cavity 2, each window closed by a filter. Let $\theta_1$ and $\theta_2$ be the angles of the channel with the two wall normals. The mirrors can be set so that these angles have any values. Choose the shapes and areas of the windows so that both have the same cross-section across the channel; the areas then satisfy $\delta A_1\cos\theta_1=\delta A_2\cos\theta_2$. A plane mirror changes neither the cross-section of a pencil nor its solid angle. Take the solid angle $d\Omega$ so small that the pencil does not widen noticeably on its way, so that all of it but a negligible part passes through both windows. Let $\Omega_1$ be the direction in which this pencil leaves cavity 1, and $\Omega_2$ the direction in which the pencil of the opposite sense leaves cavity 2; for a single window shared by the two cavities, $\Omega_1=\Omega$ and $\Omega_2=-\Omega$. Let $\varepsilon_1$ and $\varepsilon_2$ be the polarizations that the two filters pass. Retarding plates in the channel turn the one into the other, and they can be chosen so that $\varepsilon_2$ is any polarization, linear or circular, for a given $\varepsilon_1$. So (33.13) holds with $\delta A_1\cos\theta_1$ in place of $\delta A\cos\theta$, and the second law gives $I_1(\nu,\Omega_1,\varepsilon_1)=I_2(\nu,\Omega_2,\varepsilon_2)$.
+
+Now take as cavity 2 a fixed reference cavity with one window, one direction and one polarization. The right side is then one number for each $\nu$ and $T$, while cavity 1, the place of its window, the direction and the polarization are free. Cavity 1 may also be a copy of the reference cavity. Therefore
 
 $$I_1(\nu,\Omega,\varepsilon)=K_\nu(T),\qquad B_\nu(T)=2K_\nu(T),\tag{33.15}$$
 
@@ -241,7 +243,7 @@ A ray that enters through the hole strikes the wall. There it is absorbed with p
 
 $$P=\frac{A_w}{A_w+\sigma_h\,(1-A_w)}.\tag{33.19}$$
 
-With a hole of one hundredth of the surface, $\sigma_h=0.01$, a wall with $A_w=0.5$ gives $P=0.990$, and a wall with $A_w=0.1$ gives $P=0.917$. A wall that absorbs a tenth of what strikes it gives a hole that absorbs more than nine tenths. As $\sigma_h$ goes to zero at fixed $A_w>0$, $P$ goes to 1. At $A_w=0$, $P=0$ for every hole, however small: this is the box of mirrors again. The hole is nearly black when $\sigma_h$ is small against $A_w$, not when it is small alone.
+With a hole of one hundredth of the surface, $\sigma_h=0.01$, a wall with $A_w=0.5$ gives $P=0.990$, and a wall with $A_w=0.1$ gives $P=0.917$. With this hole, a wall that absorbs a tenth of what strikes it gives a hole that absorbs more than nine tenths. As $\sigma_h$ goes to zero at fixed $A_w>0$, $P$ goes to 1. At $A_w=0$, $P=0$ for every hole, however small: this is the box of mirrors again. The hole is nearly black when $\sigma_h$ is small against $A_w$, not when it is small alone.
 
 The same balance is at work in Kirchhoff's §16. The paper states the cavity theorem and gives its reason in one sentence: a pencil of the same shape and of the opposite direction, followed through the infinitely many reflections that it suffers one after another at the bodies, “vollständig absorbirt wird” (“is completely absorbed”).[^331-18] Equation (33.19) shows what the sentence needs: the walls must absorb. With walls that reflect perfectly at some wavelength, the pencil is not absorbed at all, however many reflections it suffers. Kirchhoff's condition is that no rays pass through the bodies; the condition that they absorb is not stated there.
 
@@ -259,7 +261,7 @@ The same balance is at work in Kirchhoff's §16. The paper states the cavity the
 
 The emissive power of a platinum wire or a sheet of glass depends on the substance. The quotient of emission by absorption does not. In the cavity statement the paper puts it so: in a space closed by bodies of one temperature, through which no rays can pass, each pencil of rays is in quality and intensity “gerade so beschaffen, als ob es von einem vollkommen schwarzen Körper derselben Temperatur herkäme”, and is thus “unabhängig von der Beschaffenheit und Gestalt der Körper und nur durch die Temperatur bedingt” (“just as if it came from a perfectly black body of the same temperature”; “independent of the nature and shape of the bodies and fixed by the temperature alone”, this book's translations).[^331-19]
 
-Kirchhoff drew consequences from it in the same paper. As a platinum wire is heated, rays of shorter and shorter wavelength appear, while the intensity of the longer ones grows; and it follows, the paper says, that all bodies begin to glow red at the same temperature. How brightly they glow is another matter, since the intensity is proportional to the absorbed fraction. So metal glows more strongly than glass at one temperature, and glass more than a gas. Kirchhoff melted some sodium phosphate in a small ring of platinum wire in the flame of a Bunsen burner. The salt formed a clear liquid lens and did not shine at all, while the ring that touched it gave out the brightest light.[^331-20] A flame with sodium in it, placed before a hotter source, leaves dark lines where by itself it would shine, and so the dark lines of the solar spectrum can be read as a chemical analysis of the atmosphere of the sun.[^331-21]
+Kirchhoff drew consequences from it in the same paper. As a platinum wire is heated, rays of shorter and shorter wavelength appear, while the intensity of the longer ones grows; and it follows, the paper says, that all bodies begin to glow red at the same temperature. A footnote at this place cites Draper, who had written on the glow of heated bodies in 1847. How brightly they glow is another matter, since the intensity is proportional to the absorbed fraction. So metal glows more strongly than glass at one temperature, and glass more than a gas. Kirchhoff melted some sodium phosphate in a small ring of platinum wire in the flame of a Bunsen burner. The salt formed a clear liquid lens and did not shine at all, while the ring that touched it gave out the brightest light.[^331-20] A flame with sodium in it, placed before a hotter source, leaves dark lines where by itself it would shine, and so the dark lines of the solar spectrum can be read as a chemical analysis of the atmosphere of the sun.[^331-21]
 
 The paper also ventures a property of the unknown function. With the highest degree of probability, it says, the function shows, at a constant temperature, no strongly marked maxima or minima as the wavelength changes.[^331-22] This too is an expectation and not a theorem.
 
@@ -267,14 +269,16 @@ What the theorem does not give is the function. Kirchhoff says so: “Es ist ein
 
 
 <figure id="fig33-7" class="fig gallery">
-<a href="img/stewart-engraving-1877.jpg"><img src="img/stewart-engraving-1877.jpg" alt="Balfour Stewart. Engraving of 1877, Popular Science Monthly 11; the engraver is not identified." width="1300" height="1500"></a>
-<figcaption><strong>Fig. 33.7.</strong> Balfour Stewart. Engraving of 1877, <em>Popular Science Monthly</em> 11; the engraver is not identified. <a href="https://commons.wikimedia.org/wiki/File:PSM_V11_D270_Balfour_Stewart.jpg">Wikimedia Commons</a></figcaption>
+<a href="img/stewart-engraving-1877.jpg"><img src="img/stewart-engraving-1877.jpg" alt="Balfour Stewart. Engraving of 1877, Popular Science Monthly 11; the engraver is not identified, and the monogram on the plate was not read." width="1300" height="1500"></a>
+<figcaption><strong>Fig. 33.7.</strong> Balfour Stewart. Engraving of 1877, <em>Popular Science Monthly</em> 11; the engraver is not identified, and the monogram on the plate was not read. <a href="https://commons.wikimedia.org/wiki/File:PSM_V11_D270_Balfour_Stewart.jpg">Wikimedia Commons</a></figcaption>
 </figure>
-A paper by Balfour Stewart, read to the Royal Society of Edinburgh on 15 March 1858, reaches a statement about each kind of ray by another road. It compares, with a thermopile, the heat from polished plates of various substances and thicknesses with the heat from lamp-black at the same temperature, and states the law so: “The absorption of a plate equals its radiation, and that for every description of heat.” The argument offered as more rigorous places two equal plates inside a body at one uniform temperature and follows a ray through them. It assumes “an equal and independent radiation of each particle”, and up to that point the paper takes no account of reflection at the surfaces of the plates.[^331-24] The premises of the two proofs differ. Stewart's argument rests on the particles that radiate inside plates and leaves reflection aside, while Kirchhoff's of 1860 rests on black bodies, perfect mirrors and a thin plate that sorts wavelengths, and then treats a body that may reflect.
+A paper by Balfour Stewart, read to the Royal Society of Edinburgh on 15 March 1858, reaches a statement about each kind of ray by another road. It compares, with a thermopile, the heat from polished plates of various substances and thicknesses with the heat from lamp-black at the same temperature, and states the law so: “The absorption of a plate equals its radiation, and that for every description of heat.” The argument offered as more rigorous places two equal plates inside a body at one uniform temperature and follows a ray through them. It assumes “an equal and independent radiation of each particle”, and up to that point the paper takes no account of reflection at the surfaces of the plates.[^331-24]
+
+The paper then turns to reflection, at the surface of a body so thick that all the heat which enters is absorbed. For one case it shows that the heat radiated and reflected together equals the heat that a surface of lamp-black would radiate. It extends this to an enclosure, as a general principle drawn from that case; of its argument for one chosen form of enclosure the paper says that it makes the general case “highly probable (if not rigidly demonstrating)”. With walls “of any shape, or any variety of substances (all at a uniform temperature)”, the heat that leaves any part of the surface, radiated and reflected together, is what lamp-black would radiate from that part.[^331-24] The premises of the two proofs differ. Stewart works with particles that radiate equally and independently, with reflection and refraction at a surface, and with lamp-black as the standard of comparison. Kirchhoff works with black bodies defined as such, perfect mirrors and a thin plate that sorts wavelengths.
 
 In 1898 Max Planck edited Kirchhoff's three papers on emission and absorption for Ostwald's series of classics. One of the editor's notes points to an assumption about the surfaces of the bodies that Kirchhoff's text makes without stating it. (The paper of 1860 does say, in a footnote, that it neglects the bending of rays at the openings.) An exact definition of a perfectly black body that can be applied to waves of any length has not yet been found, the note says, because the waves that fall on a body are in general not independent of the body itself; to assume that they are is right only when the wavelengths are vanishingly small against the radii of curvature of all surfaces. The remark is made on the longer version of the paper that Kirchhoff published in 1862.[^331-25] The modern proof above avoids the difficulty in one way: it speaks of intensities inside a cavity and of ideal filters, and it assumes the description by rays, premise (vii).
 
-Ludwig Boltzmann, who was to use the theorem at Graz in 1884 (§33.3), said there in November 1887, in a speech on Kirchhoff, to have had dealings with Kirchhoff “nur einmal vor etwa 17 Jahren ganz flüchtig und vorübergehend” (“only once, about 17 years ago, quite fleetingly and in passing”, this book's translation).[^331-26]
+Ludwig Boltzmann, who was to use the theorem at Graz in 1884 (§33.3), spoke there on Kirchhoff in November 1887. In the preface to the printed speech Boltzmann writes of having had dealings with Kirchhoff “nur einmal vor etwa 17 Jahren ganz flüchtig und vorübergehend” (“only once, about 17 years ago, quite fleetingly and in passing”, this book's translation).[^331-26]
 
 So in January 1860 the radiation in a closed space of one temperature is known to depend on two things, the wavelength and the temperature, and the dependence on them is not known. What does the function do when the temperature rises?
 
@@ -300,13 +304,13 @@ $$-\,\mathcal C\,\frac{dT_1}{dt}=F\big[H(T_1)-H(T_2)\big]+Q_{\text{gas}}+Q_{\tex
 
 The left side is read from the thermometer and the clock. The premise about radiation is sufficient when the vessel is black, or when its surface is very large against that of the bulb; it is this book's statement in modern form. A second premise is needed for the difference of emissions: the fraction that the bulb at $T_1$ absorbs from the radiation of the vessel must equal the fraction that it would emit and absorb as a surface at $T_2$. It is sufficient that the absorbed fraction of the bulb be the same at all frequencies and temperatures. The quantity wanted is $H$, and everything else in (33.61) has to be removed.
 
-Dulong and Petit removed the gas in two ways. They pumped the vessel out, so that in most runs the pressure left did not exceed 2 mm of mercury, and then they subtracted what remained by a formula for the effect of the air, derived from runs at higher pressures. The numbers on which their law rests are these corrected numbers, the cooling speeds for an empty space. Stefan's first objection is to the correction. The dynamical theory of gases says that the heat conducted by a gas does not depend on its density, and Stefan had confirmed this by experiments of Stefan's own for air from two atmospheres down to 4 mm. So a thermometer in air at 2 mm loses about as much heat by conduction as one in air at full pressure, and only the part carried by currents falls with the density. If the gas at 2 mm still carried currents, their effect was not what a formula taken from higher pressures gives; if it carried none, the amounts that Dulong and Petit subtracted have no meaning. The uncorrected speeds are not reported, so Stefan can only estimate the doubt from the size of the corrections: for a remaining pressure of 2 or 3 mm, 7 or 9 percent of the speed at 80° and 5 or 6 percent at 240°.[^332-3] And the paper warns that a formula which reproduces the speeds faithfully is no proof that it gives the heat radiated: “Es liefert übrigens die Probe, dass eine Formel die von Dulong und Petit bestimmten Abkühlungsgeschwindigkeiten getreu darstellt, noch nicht den Beweis, dass sie auch nur innerhalb der Grenzen der Beobachtung die von dem Thermometer ausgestrahlte Wärmemenge angibt.” (“Moreover, the test that a formula faithfully represents the cooling speeds determined by Dulong and Petit does not yet give the proof that, even within the limits of the observation, it states the heat radiated by the thermometer”, this book's translation.)[^332-4]
+Dulong and Petit removed the gas in two ways. They pumped the vessel out, so that in most runs the pressure left did not exceed 2 mm of mercury (one of their two publications says 3 mm), and then they subtracted what remained by a formula for the effect of the air, derived from runs at higher pressures. The numbers on which their law rests are these corrected numbers, the cooling speeds for an empty space. Stefan's first objection is to the correction. The dynamical theory of gases says that the heat conducted by a gas does not depend on its density, and Stefan had confirmed this by experiments of Stefan's own for air from two atmospheres down to 4 mm. So a thermometer in air at 2 mm loses about as much heat by conduction as one in air at full pressure, and only the part carried by currents falls with the density. If the gas at 2 mm still carried currents, their effect was not what a formula taken from higher pressures gives; if it carried none, the amounts that Dulong and Petit subtracted have no meaning. The uncorrected speeds are not reported, so Stefan can only estimate the doubt from the size of the corrections: for a remaining pressure of 2 or 3 mm, 7 or 9 percent of the speed at 80° and 5 or 6 percent at 240°.[^332-3] And the paper warns that a formula which reproduces the speeds faithfully is no proof that it gives the heat radiated: “Es liefert übrigens die Probe, dass eine Formel die von Dulong und Petit bestimmten Abkühlungsgeschwindigkeiten getreu darstellt, noch nicht den Beweis, dass sie auch nur innerhalb der Grenzen der Beobachtung die von dem Thermometer ausgestrahlte Wärmemenge angibt.” (“Moreover, the test that a formula faithfully represents the cooling speeds determined by Dulong and Petit does not yet give the proof that, even within the limits of the observation, it states the heat radiated by the thermometer”, this book's translation.)[^332-4]
 
 #### 2. The assumption, and the first table
 
 <figure id="fig33-8" class="fig gallery">
-<a href="img/wienber-1879-p392-two-formulas.jpg"><img src="img/wienber-1879-p392-two-formulas.jpg" alt="Page 392 of the Vienna Sitzungsberichte, 1879: the formula of Dulong and Petit and the fourth power beside one set of data." width="823" height="1052"></a>
-<figcaption><strong>Fig. 33.8.</strong> Page 392 of the Vienna <em>Sitzungsberichte</em>, 1879: the formula of Dulong and Petit and the fourth power beside one set of data. <a href="https://archive.org/details/sitzungsbericht543klasgoog/page/n411">Internet Archive</a></figcaption>
+<a href="img/wienber-1879-p392-two-formulas.jpg"><img src="img/wienber-1879-p392-two-formulas.jpg" alt="Page 392 of the Vienna Sitzungsberichte, 1879: the cooling speeds of Dulong and Petit, the values that the fourth power gives and the differences between the two. The differences that the formula of Dulong and Petit leaves stand under the table and are not in the picture." width="823" height="1052"></a>
+<figcaption><strong>Fig. 33.8.</strong> Page 392 of the Vienna <em>Sitzungsberichte</em>, 1879: the cooling speeds of Dulong and Petit, the values that the fourth power gives and the differences between the two. The differences that the formula of Dulong and Petit leaves stand under the table and are not in the picture. <a href="https://archive.org/details/sitzungsbericht543klasgoog/page/n411">Internet Archive</a></figcaption>
 </figure>
 
 Dulong and Petit's formula, Stefan says, is purely empirical, and other formulas would do the same. One of them has as much simplicity, or even more, and is preferable in theory. The paper does not say at that place what the theoretical advantage is. The formula is introduced so: numbers very close to the measured speeds are obtained “wenn man annimmt, dass die von einem Körper ausgestrahlte Wärmemenge der vierten Potenz seiner absoluten Temperatur proportional ist” (“if one assumes that the heat radiated by a body is proportional to the fourth power of its absolute temperature”).[^332-5] In the letters of this section, with $T=273+t$ for a temperature $t$ on the Celsius scale, the two laws are
@@ -341,7 +345,7 @@ The largest relative difference of the fourth power is at 80°: 0·08 in 1·74, 
 
 <figure id="fig33-9" class="fig drawn">
 <a href="fig/two-cooling-laws.svg"><img src="fig/two-cooling-laws.svg" alt="Emission against absolute temperature from 300 to 1500, on a logarithmic scale. The curves of the fourth power and of Dulong and Petit lie close together from 353 to 513 and part above; at 1500 they stand at 262 and 5680 times the value at 373." width="600" height="675"></a>
-<figcaption><strong>Fig. 33.9.</strong> Modern reconstruction. Total emission of one surface by the fourth power (solid) and by Dulong and Petit’s $a^t$ with a = 1·0077 (dashed), both set to 1 at 373 degrees absolute. These are the two laws, not measurements. The hatched band is the range of Stefan’s first table. </figcaption>
+<figcaption><strong>Fig. 33.9.</strong> Modern reconstruction. Total emission of one surface by the fourth power (solid) and by Dulong and Petit’s $a^t$ with a = 1·0077 (dashed), both set to 1 at 373 degrees absolute. These are the two laws, not measurements. The shaded band is the range of Stefan’s first table. </figcaption>
 </figure>
 
 The reason can be read off the two laws themselves. The step is this book's. Compare the rates at which the two emissions grow, measured in relative terms:
@@ -373,9 +377,9 @@ where $w_1$ and $w_1'$ are the cooling speeds of the bare and the silvered bulb 
 | 180° | 11·76 | 6·02 | 5·74 |
 | 200° | 14·04 | 6·93 | 7·11 |
 
-The paper's quotients by $a^{\delta}-1$ are 1·911, 1·977, 1·950, 1·947, 1·944, 1·972 (this book's recomputation agrees within 0·002 except at 120°, where it gives 1·973 for the printed 1·977); those by the difference of fourth powers are 1329, 1363, 1343, 1341, 1345, 1375. (The paper drops the decimal places of the second list and gives the mean, 1350, as 135·10⁻¹².) Both lists spread over 3.4 percent of their mean, a figure of this book. The paper concludes that the differences agree “Ebenso gut” (“just as well”) with the fourth power. These data do not decide either.[^332-7]
+The paper's quotients by $a^{\delta}-1$ are 1·911, 1·977, 1·950, 1·947, 1·944, 1·972 (this book's recomputation agrees within 0·002 except at 120°, where it gives 1·973 for the printed 1·977); those by the difference of fourth powers are 1329, 1363, 1343, 1341, 1345, 1375, in units of $10^{-13}$. (The paper drops the decimal places of the second list and gives the mean, 1350, as 135·10⁻¹².) Both lists spread over 3.4 percent of their mean, a figure of this book. The paper concludes that the differences agree “Ebenso gut” (“just as well”) with the fourth power. These data do not decide either.[^332-7]
 
-**De la Provostaye and Desains**, a cylindrical thermometer, bare and silvered, in a blackened vessel at 14°7, pressure 6 mm. Here, the paper argues, the air can have acted by conduction alone, and that drops out of the difference. The speeds are per second.[^332-8]
+**De la Provostaye and Desains**, a cylindrical thermometer, bare and silvered, in a blackened vessel at 14°7, pressure 6 mm. Here, the paper argues, the air can have acted by conduction alone, and that drops out of the difference. The speeds are per second. Here $t$ is the temperature of the thermometer and the excess is $\delta=t-14{\cdot}7$. In this table and in the quotients that follow it, the quotients by fourth powers are in units of $10^{-15}$, those by $a^{\delta}-1$ in units of $10^{-5}$.[^332-8]
 
 | $t$ | glass | silver | difference | by fourth powers | by $a^{\delta}-1$ |
 |---|---|---|---|---|---|
@@ -410,18 +414,18 @@ $$n=\frac{\ln 11.7}{\ln(1473/798)}=4.01 .\tag{33.68}$$
 
 This measured finding has four parts. The equation is that the ratio of the two intensities equals the ratio of the two emissions, $(T_{\text{hot}}/T_{\text{cold}})^n$, for one surface at one area. The printed data are the two temperatures, each with “about” and each named by the color of the glow, and the two intensities. The inference is (33.68). No uncertainty is stated. A small computation of this book shows what it would cost: if the upper temperature were 1100° instead of 1200°, $n$ would be 4.53; if it were 1300°, $n$ would be 3.62. An error of 100° in a temperature that is read from a color moves the exponent by about half a unit. The observation shows that the exponent is near 4 and not near the value that would give 177. It does not fix the exponent to 4.01.
 
-The paper then takes Draper's measurements of 1847 on a platinum wire heated by a current, whose temperature Draper found from the expansion of the wire. The table has thirteen temperatures from 800 to 1566 on the absolute scale, with intensities from 0·87 to 15·50. The paper gives twelve quotients by the fourth powers, from 18 to 25, for the thirteen rows; recomputed, the thirteen quotients run from 17.8 to 25.8, so the largest is 45 percent above the smallest. “Diese gehen wohl sehr weit aus einander” (“These do lie very far apart”), the paper says, but it adds that with observations of such low precision the differences do not weigh heavily. A straight line through the logarithms of the thirteen pairs, fitted by this book, has the slope 4.39 with a standard error of 0.13, which holds the scatter and nothing else. For the old law the paper gives the sharper comparison: between 800 and 1200 and 1600 on the absolute scale the emissions stand as 1 : 5 : 16 by the fourth power and as 1 : 21·5 : 462·2 by Dulong and Petit, and the coarse pattern of Draper's numbers is that of the first.[^332-13]
+The paper then takes Draper's measurements of 1847 on a platinum wire heated by a current, whose temperature Draper found from the expansion of the wire, a measure that the paper calls not quite definite. The table has thirteen temperatures from 800 to 1566 on the absolute scale, with intensities from 0·87 to 15·50. The paper gives twelve quotients by the fourth powers, from 18 to 25, for the thirteen rows; recomputed, the thirteen quotients run from 17.8 to 25.8, so the largest is 45 percent above the smallest. “Diese gehen wohl sehr weit aus einander” (“These do lie very far apart”), the paper says, but it adds that with observations of such low precision the differences do not weigh heavily. A straight line through the logarithms of the thirteen pairs, fitted by this book, has the slope 4.39 with a standard error of 0.13, which holds the scatter and nothing else. For the old law the paper gives the sharper comparison: between 800 and 1200 and 1600 on the absolute scale the emissions stand as 1 : 5 : 16 by the fourth power and as 1 : 21·5 : 462·2 by Dulong and Petit, and the coarse pattern of Draper's numbers is that of the first.[^332-13]
 
-The last high-temperature data are Ericsson's. A calorimeter stood on a white-hot iron block, and the heat that it took up in a minute was recorded for temperature differences from 100° to 1600°. From 3·1 at 100° to 242·9 at 1600° the ratio is 78 by this book's division; the paper says about 80. The fourth power gives 805 and the old law 177000.[^332-14] The paper says that the assumption behind the raw ratio, that the calorimeter receives its heat by radiation alone, is wrong, since much of it arrives by conduction. It removes a part proportional to the temperature difference. To find its size $x$ at 100°, it requires that the corrected readings at 100° and 200° stand in the ratio that the fourth power predicts for them, 3·16:
+The last high-temperature data are Ericsson's. A calorimeter stood on a white-hot iron block, and the heat that it took up in a minute was recorded for temperature differences from 100° to 1600°. From 3·1 at 100° to 242·9 at 1600° the ratio is 78 by this book's division; the paper says about 80. With the surroundings at 15 °C, the fourth power gives 805 and the old law 177000.[^332-14] The paper says that the assumption behind the raw ratio, that the calorimeter receives its heat by radiation alone, is wrong, since much of it arrives by conduction. It removes a part proportional to the temperature difference. The reading at 200° is 6·5. To find the size $x$ of this part at 100°, the paper requires that the corrected readings at 100° and 200° stand in the ratio that the fourth power predicts for them, 3·16:
 
 $$\frac{6.5-2x}{3.1-x}=3.16,\qquad x=2.84 .\tag{33.69}$$
 
-It then corrects the reading at 1600° by the same conduction, finds a number near 200 against 0·25 by radiation at 100°, and calls the two in very exact agreement with 805 to 1. The paper also estimates the radiation at 100° in a second way, from an assumed emissive power of iron of a quarter of that of soot, and finds a value close to the first.[^332-15] The agreement with 805 is not an independent test of the fourth power: the value of $x$ was found by assuming it at the two low temperatures, and the second estimate rests on an assumed emissive power. The result is also sensitive to $x$. This book's arithmetic with (33.69) gives a ratio $(242.9-16x)/(3.1-x)$ of about 760 for $x=2.84$, 660 for $x=2.80$ and 980 for $x=2.90$.
+It then corrects the reading at 1600° by the same conduction, finds a number near 200 against 0·25 by radiation at 100°, and calls the two in very exact agreement with 805 to 1. It notes that the conduction at 1600° is probably less than 16 times that at 100°, so that the amount subtracted is, if anything, too large. The paper also estimates the radiation at 100° in a second way, from an assumed emissive power of iron of a quarter of that of soot, and finds a value close to the first.[^332-15] The agreement with 805 is not an independent test of the fourth power: the value of $x$ was found by assuming it at the two low temperatures, and the second estimate rests on an assumed emissive power. The result is also sensitive to $x$. This book's arithmetic with (33.69) gives a ratio $(242.9-16x)/(3.1-x)$ of about 760 for $x=2.84$, 660 for $x=2.80$ and 980 for $x=2.90$.
 
 
 <figure id="fig33-11" class="fig gallery">
-<a href="img/draper-engraving-1874.jpg"><img src="img/draper-engraving-1874.jpg" alt="John William Draper. Engraving of the 1870s, Popular Science Monthly 4; the engraver is not identified." width="1161" height="1500"></a>
-<figcaption><strong>Fig. 33.11.</strong> John William Draper. Engraving of the 1870s, <em>Popular Science Monthly</em> 4; the engraver is not identified. <a href="https://commons.wikimedia.org/wiki/File:PSM_V04_D270_John_William_Draper.jpg">Wikimedia Commons</a></figcaption>
+<a href="img/draper-engraving-1874.jpg"><img src="img/draper-engraving-1874.jpg" alt="John William Draper. Engraving of the 1870s, Popular Science Monthly 4, signed “Bross” or “Bruss”; the engraver is not identified, and the year of the engraver’s death was not checked." width="1161" height="1500"></a>
+<figcaption><strong>Fig. 33.11.</strong> John William Draper. Engraving of the 1870s, <em>Popular Science Monthly</em> 4, signed “Bross” or “Bruss”; the engraver is not identified, and the year of the engraver’s death was not checked. <a href="https://commons.wikimedia.org/wiki/File:PSM_V04_D270_John_William_Draper.jpg">Wikimedia Commons</a></figcaption>
 </figure>
 #### 6. The amount of the radiation
 
@@ -441,7 +445,7 @@ The paper ends with the sun. Pouillet had found that a square centimeter of its 
 
 $$t_{\odot}=273\Big(\frac{84888}{0.4\,\varepsilon}\Big)^{1/4}-273 .\tag{33.71}$$
 
-For $\varepsilon=1$ this is 5586°; for $\varepsilon=0.1$ it is 10147°. The old law had given 1461° and 1761° for the same two assumptions. Soret's experiments with a heated disk of zirconia lead the paper to 5307° to 5565°. The last paragraph adds that Rosetti gives 9965°4 as a lower limit.[^332-19] The premises of (33.71) are a sun that radiates as a surface of one temperature with one emissive power, Pouillet's value of the sun's heat, and the extrapolation of a law compared with data that reach about 1890 on the absolute scale.
+For $\varepsilon=1$ this is 5586°; for $\varepsilon=0.1$ it is 10147°. Pouillet, with the law of Dulong and Petit, had found 1461° and 1761° for the same two assumptions. With the constant 0·87 of subsection 6 the paper finds 1497° and 1797° from the old law. Soret's experiments with a heated disk of zirconia lead the paper to 5307° to 5565°, on the assumption that the sun and the disk have the same emissive power. The paper also notes that Violle's newer measurement of the sun's heat, 1·44 times Pouillet's, would raise the fourth-power figures of 5586° and 10147° by 10 percent. The last paragraph adds that Rosetti gives 9965°4 as a lower limit.[^332-19] The premises of (33.71) are a sun that radiates as a surface of one temperature with one emissive power, Pouillet's value of the sun's heat, and the extrapolation of a law compared with data that reach about 1890 on the absolute scale.
 
 ### Consequence
 
@@ -461,7 +465,7 @@ The later name “Stefan–Boltzmann law” joins two things that stand apart in
 
 In July 1876 Adolfo Bartoli published at Florence a memoir on the motions that light and heat produce and on the radiometer of Crookes. Born at Florence in 1851, Bartoli had studied at Pisa under Betti and Felici and was assistant at Bologna from 1874 to 1876. The memoir held a thought experiment with mirrors in a space full of radiation, and from it Bartoli drew a conclusion about the second law: heat could be carried from a cold body to a hot one without a price, unless something was wrong in the description of the radiation. The text is read here in the reprint that Bartoli made of those pages in 1884.[^333-1]
 
-Josef Stefan's statement of the fourth power, the subject of §33.2, came in March 1879, as a regularity that Stefan read in the measurements of other persons, and it had no derivation. Ludwig Boltzmann had been Stefan's student and then for years Stefan's assistant.[^333-2] In 1884, at Graz, Boltzmann met Bartoli's mirrors and, within two papers of one volume of the *Annalen der Physik und Chemie*, turned the argument into a derivation of Stefan's law. The new ingredient was a force. Boltzmann opens the second paper with it: “Maxwell hat aus seiner electromagnetischen Lichttheorie das Resultat abgeleitet, dass ein Strahl von Licht oder strahlender Wärme auf die Flächeneinheit bei senkrechter Incidenz einen Druck ausüben muss, welcher gleich ist der in der Volumeneinheit Aether infolge der Lichtbewegung enthaltenen Energie.” In this book's translation: “Maxwell has derived from his electromagnetic theory of light the result that a ray of light or of radiant heat, at perpendicular incidence, must exert on unit area a pressure equal to the energy contained in unit volume of ether because of the motion of the light.”[^333-3]
+Josef Stefan's statement of the fourth power, the subject of §33.2, came in March 1879, as a regularity that Stefan read in the measurements of other persons, and it had no derivation. Ludwig Boltzmann had been Stefan's student and then for years Stefan's assistant.[^333-2] Boltzmann learned of Bartoli's mirrors when writing an abstract, printed in 1883, of a related paper. In 1884, in two papers of one volume of the *Annalen der Physik und Chemie*, the first signed at Graz, Boltzmann turned the argument into a derivation of Stefan's law. The new ingredient was a force. Boltzmann opens the second paper with it: “Maxwell hat aus seiner electromagnetischen Lichttheorie das Resultat abgeleitet, dass ein Strahl von Licht oder strahlender Wärme auf die Flächeneinheit bei senkrechter Incidenz einen Druck ausüben muss, welcher gleich ist der in der Volumeneinheit Aether infolge der Lichtbewegung enthaltenen Energie.” In this book's translation: “Maxwell has derived from his electromagnetic theory of light the result that a ray of light or of radiant heat, at perpendicular incidence, must exert on unit area a pressure equal to the energy contained in unit volume of ether because of the motion of the light.”[^333-3]
 
 > **Question.** Why must radiation press on a mirror, and what does the pressure do to the energy in a cavity?
 
@@ -487,7 +491,7 @@ $$p=E_J\,\frac{2Q}{v} \tag{33.122}$$
 
 where $Q$ is the heat that one square meter of the shell receives in one second, $v$ the speed of a heat ray and $E_J$ the mechanical equivalent of heat. (The print writes $E$; the letter is changed here to keep it apart from the energy $E$.) Bartoli applies the formula to a plane, perfectly reflecting surface that stands square to a beam of sunlight. With Pouillet's value for the heat of sunlight, $Q=0{,}293833$ calories, Joule's $E_J=428$ kilogram-meters and $v=298\,000\,000$ meters, the print gets $p=0{,}84$ milligram on a square meter. The product recomputes to 0.844.[^333-6]
 
-The number is a prediction, and Bartoli had already searched for the force. In experiments at Bologna in 1874, with thin aluminum vanes in evacuated glass bulbs, sunlight and concentrated sunlight produced no rotation. The memoir concluded: “Mi sembra quindi vittoriosamente dimostrato che non si può attribuire alla luce ordinaria come alla luce polarizzata nessun sensibile potere impulsivo sopra i corpi su cui cade” (“It thus seems to me victoriously shown that no sensible impulsive power can be attributed to ordinary light, or to polarized light, on the bodies on which it falls”, this book's translation). The same memoir adds that the results do not exclude a very weak action, too small for the means used. A test of the same summer with a mirror on a long lever gave a small change in the damping of its swings under sunlight, and Bartoli could not tell whether the radiation or a disturbance caused it.[^333-7]
+The number is a prediction, and Bartoli had already searched for the force. In experiments at Bologna in 1874, with thin aluminum vanes in evacuated glass bulbs, sunlight and concentrated sunlight produced no rotation. The memoir concluded: “Mi sembra quindi vittoriosamente dimostrato che non si può attribuire alla luce ordinaria come alla luce polarizzata nessun sensibile potere impulsivo sopra i corpi su cui cade” (“It thus seems to me victoriously shown that no sensible impulsive power can be attributed to ordinary light, or to polarized light, on the bodies on which it falls”, this book's translation). The same memoir adds that the results do not exclude a very weak action, too small for the means used. A test of the same summer with a mirror on a long lever gave a small change in the damping of its swings under sunlight, and Bartoli could not tell whether the radiation or a disturbance caused it. Bartoli adds that a later experiment of another form gave results, still incomplete, that went into a sealed packet given to an academy in March 1882.[^333-7]
 
 So the pressure was one way out among several. A note printed after the reprint lists four: a pressure on every surface that the rays strike; work needed to move a mirror in the radiation; an emissive power of a body that depends on its surroundings, down to zero inside a perfect mirror, which Bartoli calls improbable; and an ether with a temperature of its own and a kind of friction against radiation.[^333-8] Bartoli's argument thus shows that something in the simple picture must give. It does not show which thing, and it gives no law for the temperature.
 
@@ -495,13 +499,19 @@ So the pressure was one way out among several. A note printed after the reprint 
 
 The road to Graz went through a review. Boltzmann wrote an abstract of a paper by H. T. Eddy, whose title Boltzmann prints as “radiant heat as an exception of the second law of thermodynamics”, and E. Wiedemann drew Boltzmann's attention to Bartoli's memoir of 1876.[^333-9] The paper that followed is signed at Graz in March 1884. Boltzmann writes that the views in it are not yet settled and that it is meant to draw others into the discussion: “um entweder Hrn. Bartoli selbst oder andere Physiker zur weiteren Discussion dieses Gegenstandes anzuregen” (“to move either Mr. Bartoli himself or other physicists to discuss this subject further”, this book's translation).[^333-10]
 
-Boltzmann puts the cycle in a more general form. Four closed surfaces lie one inside the other: A, then B, then C, then D. A and D are perfectly black, B and C perfect mirrors on both sides that conduct no heat, D is hotter than A, and the space between A and D is empty. B has a hole, so that A fills the space between B and C with its radiation. The hole of B closes and a hole opens in C. B shrinks until the space between B and C is very small, and almost all the energy that was there goes to D. The holes are reset and B takes its old shape. Heat has passed from the colder body to the hotter one without compensation, so that one of the ideas used must be corrected.[^333-11]
+Boltzmann puts the cycle in a more general form. Four closed surfaces lie one inside the other, from the outside inward: A, then B, then C, then D. A and D are perfectly black, B and C perfect mirrors on both sides that conduct no heat, D is hotter than A, and the space between A and D is empty. B has a hole, so that A fills the space between B and C with its radiation. The hole of B closes and a hole opens in C. B shrinks until the space between B and C is very small, and almost all the energy that was there goes to D. The holes are reset and B takes its old shape. Heat has passed from the colder body to the hotter one without compensation, so that one of the ideas used must be corrected.[^333-11]
 
 Boltzmann then removes the objections that a reader can raise against the apparatus. Perfect mirrors do not exist, but layered walls with mirrors outside and a poor conductor between them can be used with larger volumes: the heat held in the walls grows as their area, and the energy of the radiation as the volume. Holes can be closed by plates of rock salt. After these remarks Boltzmann states the way out: “Ein Ausweg scheint mir blos in der Annahme zu liegen, dass die Wärmestrahlung selbst, oder das dieselbe vermittelnde Medium Kräfte auf die Körper ausübt.” (“A way out seems to me to lie only in the assumption that the radiation of heat itself, or the medium that carries it, exerts forces on the bodies”, this book's translation.)[^333-12]
 
 To compute the force, Boltzmann assumes that the pressure on a wall is always perpendicular to it, that in a closed space surrounded by bodies of one temperature it is a function $f(t)$ of the absolute temperature $t$ alone, and, by Kirchhoff's theorem, that the energy of the radiation in the space is the volume times a function of $t$. The process is made reversible: the surface C has the same volume as B at the start, C has a hole and B is closed. B grows by a volume $v$, irradiated inside by D at $t_2$ and outside by A at $t_1$; C closes; B grows by a further volume $w$, until the radiation between B and C has cooled to $t_1$; then B gets a hole and shrinks back at one temperature, with no work and no heat. The inner face of B and the outer face of C are given “eine Spur von Emissionsvermögen” (“a trace of emissive power”, this book's translation) and a negligible mass, so that the trapped radiation has a temperature. In the print, $\varphi(t)$ is the heat that unit area of a black surface sends out in unit time, $J$ the heat equivalent of work, and the radiation in unit volume is, as printed, $\pi\varphi(t)/c$. (The factor $\pi$ is wrong, as shown below; the next two relations are those of the print.) The second law requires the heat taken from D, divided by $t_2$, to equal the heat given to A, divided by $t_1$:
 
-$$\frac{[af(t_2)+\varphi(t_2)]\,v}{t_2}=\frac{[af(t_1)+\varphi(t_1)]\,(v+w)}{t_1},\qquad a=\frac{Jc}{\pi} \tag{33.123}$$
+$$
+\begin{gathered}
+\frac{[af(t_2)+\varphi(t_2)]\,v}{t_2}\\
+=\frac{[af(t_1)+\varphi(t_1)]\,(v+w)}{t_1},\\
+a=\frac{Jc}{\pi}
+\end{gathered}\tag{33.123}
+$$
 
 The step in which the trapped radiation cools is adiabatic, $(\pi/c)\,d[v\varphi(t)]=-Jf(t)\,dv$. This gives $\ln[(v+w)/v]$ as an integral over $\varphi'$, and the two statements together lead, for arbitrary $t_1$ and $t_2$, to $d[(af+\varphi)/t]=\varphi'(t)\,dt/t$. (The print has a misprint in the line before, where $\varphi$ is missing from the denominator.) Integrating once more gives
 
@@ -513,19 +523,21 @@ There is also an error of the author in the factor. For the radiation from unit 
 
 $$u=\frac{4\varphi}{c} \tag{33.125}$$
 
-and not the printed $\pi\varphi/c$; the correct value is larger by the factor $4/\pi=1.27$. The second paper uses $4\varphi$, with $J$ in the denominator, and refers to page 35 without saying that a change was made.[^333-14] The error changes the numbers and leaves the form of the argument. With $\psi=4\varphi/(cJ)$, the energy density in units of work, the relation above becomes $f=t\int\psi\,dt/t^2$, or in differential form
+and not the printed $\pi\varphi/c$; the correct value is larger by the factor $4/\pi=1.27$. The second paper uses $4\varphi$, with $J$ in the denominator, and refers to page 35 without saying that a change was made.[^333-14] The error changes the numbers and leaves the form of the argument. With $\psi=4\varphi/(cJ)$, the energy density in units of work, and with 4 in place of $\pi$ in (33.124), that relation becomes $f=t\int\psi\,dt/t^2$, or in differential form
 
 $$t\,df-f\,dt=\psi\,dt \tag{33.126}$$
 
 This equation says that the two unknown functions, the pressure and the energy density, are tied by the second law. It does not fix either of them.
 
-In this first paper the direction of the inference runs from Stefan's law to the pressure. For $\varphi=At^4$ the integral gives, apart from a constant multiplied by $t$, a pressure proportional to $\varphi$; the constant, in the words of the print, is one “welche aus diesen Betrachtungen nicht bestimmt werden kann und wohl am zweckmässigsten gleich 0 gesetzt wird” (“which cannot be determined from these considerations and is probably most suitably set equal to 0”, this book's translation). The print gets $f=\pi\varphi/3c$, which agrees with Bartoli's result apart from the numerical factor. With the correct factor of (33.125) it is $f=4\varphi/(3c)$, or $f=\psi/3$ in units of work.[^333-15]
+In this first paper the direction of the inference runs from Stefan's law to the pressure. For $\varphi=At^4$ the integral gives, apart from a constant multiplied by $t$, a pressure proportional to $\varphi$; the constant, in the words of the print, is one “welche aus diesen Betrachtungen nicht bestimmt werden kann und wohl am zweckmässigsten gleich 0 gesetzt wird” (“which cannot be determined from these considerations and is probably most suitably set equal to 0”, this book's translation). The print gets $f=\pi\varphi/3c$, which agrees with Bartoli's result apart from the numerical factor. With the correct factor of (33.125) it is $f=4\varphi/(3cJ)=\psi/3$.[^333-15]
 
 Boltzmann also computes a size. A surface irradiated from one side by a body at 100 °C and from the other by one at 0 °C feels a difference of pressure. With 0,0167 gram calories per second and square centimeter for the difference of the two radiations, the print gives 0,00002 milligram weight on a square centimeter. The printed formula gives 0.000025, and the correct factor gives 0.000032. The print adds that the force would be 10000 times larger at 3000°, where air currents would disturb the observation even more. With 3000 read as degrees Celsius, the ratio of the differences of fourth powers is $8.3\times10^3$, so the printed figure is a round one. The page prints 3000° without naming the scale; read as absolute temperature, the ratio is $5.9\times10^3$. The difference between 0,00002 and 0.000025 is what a value cut to one digit gives, but the page does not decide whether that or an error of arithmetic is the cause.[^333-16]
 
 Boltzmann also objects to Bartoli's formula for the heat that the black sphere gains, $\Theta=2KRs/v$, where $K$ is the heat that unit area sends out in one second, $s$ the surface of the sphere and $R$ the radius of the mirror shell. The formula, Boltzmann writes, “scheint mir blos diejenigen Wärmestrahlen zu umfassen, welche nahe radial die Kugel durchlaufen” (“seems to me to cover only those heat rays that cross the sphere nearly radially”, this book's translation), and the rays along all other chords of the sphere have to be added as soon as the sphere has the least emissive and absorbing power.[^333-17]
 
 One more remark in this paper matters for §33.6. Boltzmann reports experiments, begun some time before, in which the radiation that leaves a small hole or slit of an enclosure with walls at one temperature stands in place of the radiation of a black body, using a principle that Christiansen had applied to scratched metals. No results are given.[^333-18]
+
+Near the end the paper names another way out and does not reject it. The contradiction could also be removed if the medium resisted bodies that move in it, as friction does. Heat passing through the walls, or taken up and given off by them, can remove the contradiction when the mirror moves slowly, so such a resistance might matter only at high speeds. The process could then hardly be computed, because it would not be reversible.[^333-30]
 
 The paper closes with a reason for wanting the proof even if the force can never be shown: “Aber sollten selbst diese ponderomotorischen Kräfte des die Wärmestrahlung fortpflanzenden Mittels für immer ausserhalb des Bereiches des experimentell Nachweisbaren liegen, so schien es mir doch von hohem Interesse zu sein, wenn sich deren Existenz aus dem zweiten Hauptsatze a priori beweisen liesse.” (“But even if these ponderomotive forces of the medium that carries radiant heat should lie forever outside what experiment can show, it seemed to me of great interest if their existence could be proved a priori from the second law”, this book's translation.)[^333-19]
 
@@ -640,7 +652,7 @@ A value for $\bar a$ is later knowledge: it is $7.57\times10^{-16}$ J m⁻³ K�
 
 The derivation changed the status of Stefan's rule. Stefan had a fit to data. Boltzmann had a theorem, on premises that a reader can list and test one by one. The theorem needed a result from the theory of electricity, and Boltzmann's words on the provisional character of the calculations stand beside it. It also had a limit that the papers do not hide: the constant $\bar a$ stays open, and the law concerns the total energy, summed over all colors.
 
-In Florence, Bartoli signed on 1 May 1884 the note that carries the reprinted pages. Its stated purpose was to establish Bartoli's priority, by eight years, over Eddy. A postscript, added as the manuscript went to the press, reports that the number of the *Annalen* with Boltzmann's first paper has arrived, a paper “che non ho ancora avuto il tempo di esaminare attentamente, ma dove la mia priorità sull'Eddy è indubbiamente riconosciuta” (“which I have not yet had time to examine with attention, but where my priority over Eddy is undoubtedly acknowledged”, this book's translation).[^333-26] The exchange was in print. A letter between Bartoli and Boltzmann was not found.
+In Florence, Bartoli signed on 1 May 1884 the note that carries the reprinted pages. Its stated chief purpose was to establish Bartoli's priority, by eight years, over Eddy. A postscript, added as the manuscript went to the press, reports that the number of the *Annalen* with Boltzmann's first paper has arrived, a paper “che non ho ancora avuto il tempo di esaminare attentamente, ma dove la mia priorità sull'Eddy è indubbiamente riconosciuta” (“which I have not yet had time to examine with attention, but where my priority over Eddy is undoubtedly acknowledged”, this book's translation).[^333-26] The exchange was in print. A letter between Bartoli and Boltzmann was not found.
 
 The second paper also reaches beyond its premises. Its last pages suggest that hypotheses like Kirchhoff's could prove the law not only for the total heat but for each kind of ray, “sodass bei allen Temperaturen die von einem schwarzen Körper ausgesandte Wärme einer gewissen Strahlengattung der gleiche Bruchtheil der gesammten ausgesandten Wärme sein müsste, wie unter anderen Lecher vermuthete” (“so that at all temperatures the heat of a certain kind of ray sent out by a black body would have to be the same fraction of the total heat sent out, as Lecher among others conjectured”, this book's translation).[^333-27] The conjecture is false. In symbols it says that the energy density at the frequency $\nu$ is $u_\nu=k(\nu)\,T^4$ for all $\nu>0$ and $T>0$. Section 33.4 will show that $u_\nu=\nu^3g(\nu/T)$, (33.181). Take as a last premise that the total $\int u_\nu\,d\nu$ is finite, as (33.121) says. Put $\nu=xT$ in both: $k(xT)\,T^4=x^3T^3g(x)$, so that $k(xT)\,xT=x^4g(x)$. The left side depends on the product $xT$ only, and the right side on $x$ only, so both are one constant $C_0$. Then $k(\nu)=C_0/\nu$, and
 
@@ -657,19 +669,19 @@ Section 33.4 takes up the question below with a paper by Wilhelm Wien in the pro
 ### Situation
 
 <figure id="fig33-15" class="fig gallery">
-<a href="img/helmholtz-gartenlaube-1891.jpg"><img src="img/helmholtz-gartenlaube-1891.jpg" alt="Hermann von Helmholtz. Engraved portrait in Die Gartenlaube, 1891." width="1000" height="1257"></a>
-<figcaption><strong>Fig. 33.15.</strong> Hermann von Helmholtz. Engraved portrait in <em>Die Gartenlaube</em>, 1891. <a href="https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_%281891%29_b_594.jpg">Wikimedia Commons</a></figcaption>
+<a href="img/helmholtz-gartenlaube-1891.jpg"><img src="img/helmholtz-gartenlaube-1891.jpg" alt="Hermann von Helmholtz. Engraved portrait in Die Gartenlaube, 1891. The engraver is not named, and the Wikimedia Commons page of the picture states no license." width="1000" height="1257"></a>
+<figcaption><strong>Fig. 33.15.</strong> Hermann von Helmholtz. Engraved portrait in <em>Die Gartenlaube</em>, 1891. The engraver is not named, and the Wikimedia Commons page of the picture states no license. <a href="https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_%281891%29_b_594.jpg">Wikimedia Commons</a></figcaption>
 </figure>
 
 On 9 February 1893 a paper was laid before the physical-mathematical class of the Berlin Academy. Its title was “Eine neue Beziehung der Strahlung schwarzer Körper zum zweiten Hauptsatz der Wärmetheorie” (A new relation of the radiation of black bodies to the second law of the theory of heat). Its author was Dr. Willy Wien in Charlottenburg, and von Helmholtz presented it.[^334-1] The number of the *Sitzungsberichte* that holds it was issued on 16 February.[^334-2]
 
 The paper starts from what Boltzmann had done nine years before. Boltzmann had shown, on a process that Bartoli had devised, that the second law requires a pressure of radiation on a surface; the electromagnetic theory of light gives such a pressure; and from the relation Boltzmann had derived Stefan's fourth-power law for black bodies (§33.3). Wien then states the task of the new paper: “Diese Schlüsse sind noch einer Vervollständigung fähig, wenn man sich nicht auf die Betrachtung der Gesammtstrahlung beschränkt, sondern die Strahlung nach ihren Wellenlängen zerlegt denkt.” In this book's translation: these conclusions can still be completed if one does not restrict oneself to the total radiation but thinks of the radiation as resolved into its wavelengths.[^334-3]
 
-The gap was large. Kirchhoff's argument of 1860 shows that the radiation in a closed space of one temperature depends on the wavelength and the temperature, and on nothing that belongs to the walls (§33.1). That is a function of two variables about which the argument says nothing further. The fourth power (33.121) fixes one number that this function yields at each temperature: its integral. Boltzmann's own guess that each kind of ray keeps a fixed share of the total does not hold (§33.3): measured spectra move toward short waves when a body grows hotter.
+The gap was large. Kirchhoff's argument of 1860 shows that the radiation in a closed space of one temperature depends on the wavelength and the temperature, and on nothing that belongs to the walls (§33.1). That is a function of two variables about which the argument says nothing further. The fourth power (33.121) fixes one number that this function yields at each temperature: its integral. The conjecture that Boltzmann took up in 1884, that each kind of ray keeps a fixed share of the total, does not hold (§33.3); and measured spectra move toward short waves when a body grows hotter.
 
-Wien was 29 years old. A recollection written in 1927 and printed in 1930 gives the path to this paper. Wien was born on 13 January 1864 at Gaffken near Fischhausen in East Prussia, the only child of a farming family.[^334-4] An injury of the spine from childhood grew worse until the father could be moved only in a wheelchair, and the mother ran much of the farm. In 1879 the director of the school at Rastenburg advised that the boy leave and become a farmer. The parents took Wien out of the school and arranged private lessons. Wien then entered a school in Königsberg, went to Göttingen in 1882, left before the end of the semester, and learned farming on a neighboring estate. Then came Berlin, mathematics and physics, and from the winter of 1883–84 the laboratory of Helmholtz. The doctorate of 1886 was on the diffraction of light at sharp edges.[^334-5]
+Wien was 29 years old. A recollection written in 1927 and printed in 1930 gives the path to this paper. Wien was born on 13 January 1864 at Gaffken near Fischhausen in East Prussia, the only child of a farming family.[^334-4] An injury of the spine from childhood grew worse until the father could be moved only in a wheelchair, and the mother ran much of the farm. In 1879 the director of the school at Rastenburg advised that the boy leave and become a farmer. The parents held that the son must still complete the school; they took Wien out and had teachers of the school give private lessons to close the gaps. Wien then entered a school in Königsberg, went to Göttingen in 1882, left before the end of the semester, and learned farming on a neighboring estate. Then came Berlin, mathematics and physics, and from the winter of 1883–84 the laboratory of Helmholtz. The doctorate of 1886 was on the diffraction of light at sharp edges.[^334-5]
 
-The farm came back. At Easter 1886 a fire burned buildings of the family estate of Drachenstein, and Wien stayed to help rebuild. In 1889 a drought destroyed the harvest, and in spring 1890 the estate was sold. The risk, as the recollection puts it, was that with the farm given up for good and no success in science, Wien's life could easily be a failed one.[^334-6] In the same spring of 1890 Wien became Helmholtz's assistant at the Physikalisch-Technische Reichsanstalt, the imperial institute for physics and technology in Charlottenburg. The first task there was work on a new unit of light, for which Wien heated a sheet of platinum and measured its temperature with a thermocouple. Then followed measurements of high temperatures with Ludwig Holborn, published from 1892.[^334-7] The paper of February 1893 came from a man whose daily work was the measurement of hot bodies.
+At Easter 1886 a fire burned buildings of the family estate of Drachenstein, and Wien stayed to help rebuild. The choice of a career stayed open for years. The risk, as the recollection puts it, was that with the farm given up for good and no success in science, Wien's life could easily be a failed one. In 1889 a drought destroyed the harvest, and in spring 1890 the estate was sold.[^334-6] In the same spring of 1890 Wien became Helmholtz's assistant at the Physikalisch-Technische Reichsanstalt, the imperial institute for physics and technology in Charlottenburg. The first task there was work on a new unit of light, for which Wien heated a sheet of platinum and measured its temperature with a thermocouple. Then followed measurements of high temperatures with Ludwig Holborn, published from 1892.[^334-7] At the time of the paper of February 1893, the measurement of hot bodies was part of Wien's daily work.
 
 According to the recollection of 1927, thirty-four years after the event, Helmholtz did not accept the paper at once. Helmholtz had held that radiation could no longer be treated by thermodynamics, hesitated, and then told Wien of being convinced that the argument was right.[^334-8] No document of 1893 about this was found.
 
@@ -680,15 +692,21 @@ The argument needs a process that changes the radiation in a cavity without any 
 ### Work
 
 <figure id="fig33-16" class="fig gallery">
-<a href="img/university-berlin-1890s.jpg"><img src="img/university-berlin-1890s.jpg" alt="The University of Berlin, Unter den Linden. Photochrom of about 1890 to 1900." width="1006" height="741"></a>
-<figcaption><strong>Fig. 33.16.</strong> The University of Berlin, Unter den Linden. Photochrom of about 1890 to 1900. <a href="https://www.loc.gov/pictures/item/2002713618/">Library of Congress</a></figcaption>
+<a href="img/university-berlin-1890s.jpg"><img src="img/university-berlin-1890s.jpg" alt="The University of Berlin, Unter den Linden. Photochrom of about 1890 to 1900. The photographer is not named; the Library of Congress reports no known restrictions, which is not an explicit mark of the public domain." width="1006" height="741"></a>
+<figcaption><strong>Fig. 33.16.</strong> The University of Berlin, Unter den Linden. Photochrom of about 1890 to 1900. The photographer is not named; the Library of Congress reports no known restrictions, which is not an explicit mark of the public domain. <a href="https://www.loc.gov/pictures/item/2002713618/">Library of Congress</a></figcaption>
 </figure>
 
 #### 1. The result
 
 The answer is yes. There is a function $g$ of one variable such that the energy density of cavity radiation per unit frequency is
 
-$$u_\nu(\nu,T)=\nu^3\,g\!\left(\frac{\nu}{T}\right),\qquad\text{the same as}\qquad u_\lambda(\lambda,T)=T^5\,\psi(\lambda T).\tag{33.181}$$
+$$
+\begin{gathered}
+u_\nu(\nu,T)=\nu^3\,g\!\left(\frac{\nu}{T}\right),\\
+\text{the same as}\\
+u_\lambda(\lambda,T)=T^5\,\psi(\lambda T).
+\end{gathered}\tag{33.181}
+$$
 
 Here $u_\nu\,d\nu$ is the energy in unit volume between the frequencies $\nu$ and $\nu+d\nu$, $u_\lambda\,d\lambda$ is the same energy counted by wavelength, $T$ is the absolute temperature, and $g$ and $\psi$ are functions that this argument does not determine. This is the displacement law. It rests on the pressure and the fourth power (33.121), on a mirror that moves slowly against the speed of light, on walls that mix the directions of the rays many times during the motion, and on the statement that the slow change leaves the radiation black.
 
@@ -731,7 +749,12 @@ $$d\lambda=-\frac{dx}{3(a-x)}\,\lambda,\qquad \lambda=\sqrt[3]{\frac{a-x}{a}}\;\
 
 **The energy.** The piston is pressed by one third of the energy density, $\psi/3$. The work of the piston goes into the radiation, so $d\psi=\tfrac43\psi\,dx/(a-x)$, and
 
-$$\psi=\left(\frac{a}{a-x}\right)^{4/3}\psi_0,\qquad\text{hence}\qquad\frac{\psi}{\psi_0}=\frac{\lambda_0^4}{\lambda^4}.\tag{33.186}$$
+$$
+\begin{gathered}
+\psi=\left(\frac{a}{a-x}\right)^{4/3}\psi_0,\\
+\text{hence}\quad\frac{\psi}{\psi_0}=\frac{\lambda_0^4}{\lambda^4}.
+\end{gathered}\tag{33.186}
+$$
 
 (Here $\psi$ is Wien's letter for the total density, not the function of (33.181).) By Stefan and Boltzmann, $\psi/\psi_0=\vartheta^4/\vartheta_0^4$. Comparing the two,[^334-16]
 
@@ -749,7 +772,7 @@ $$\varphi=\varphi_0\,\frac{\vartheta^5}{\vartheta_0^5}.\tag{33.188}$$
 
 The paper reaches the right curve. Seven places in it need more than it gives.
 
-First, the filter. A plate that prefers one band is assumed to exist. The paper also states that $Q$ is gained from heat and that nothing else changes, without writing out the account for the two bodies $A$ and $D$. Written out, it holds; the account is this book's. The pressure $u/3$ does not depend on the spectrum. So the return stroke of $B$ gives back the work of the forward stroke, and space 2 ends with the density that it had at the start. The body $A$, which fills space 2 at the start and at the end, has given and taken equal amounts of energy. The energy of $Q$ has then come from $D$ alone.
+First, the filter. A plate that prefers one band is assumed to exist. The paper also states that $Q$ is gained from heat and that nothing else changes, without writing out the account for the two bodies $A$ and $D$. Written out, it holds; the account is this book's. The pressure $u/3$ does not depend on the spectrum. Let $C$ go back with its shutter open. This costs no work, because the pressures on its two sides are equal, and $D$ keeps both spaces at its density. Then close the shutter of $C$ again. So the return stroke of $B$ gives back the work of the forward stroke, and space 2 ends with the density that it had at the start. The body $A$, which fills space 2 at the start and at the end, has given and taken equal amounts of energy. The energy of $Q$ has then come from $D$ alone.
 
 Second, the cube. One third of the energy normal to the piston and two thirds parallel to it is a mean value put in place of all directions. Thiesen wrote in 1900 that this simplification is “hier nicht ohne weiteres zulässige”, not admissible here without more (this book's translation).[^334-20]
 
@@ -783,7 +806,12 @@ One convention for signs: $v>0$ means that the mirror recedes and the cavity gro
 
 Let the mirror be the plane $x=vt$. A plane wave of frequency $\nu$ whose direction makes the angle $\theta$ with the $x$ axis strikes it and leaves with the frequency $\nu'$ at the angle $\theta'$ to the backward direction. The phases are $\nu\,(t-(x\cos\theta+y\sin\theta)/c)$ and $\nu'\,(t-(-x\cos\theta'+y\sin\theta')/c)$. They agree on $x=vt$ for all $t$ and $y$. With $\beta=v/c$ this gives two equations,
 
-$$\nu\,(1-\beta\cos\theta)=\nu'\,(1+\beta\cos\theta'),\qquad \nu\sin\theta=\nu'\sin\theta' .\tag{33.189}$$
+$$
+\begin{gathered}
+\nu\,(1-\beta\cos\theta)=\nu'\,(1+\beta\cos\theta'),\\
+\nu\sin\theta=\nu'\sin\theta' .
+\end{gathered}\tag{33.189}
+$$
 
 Put $\alpha=\nu'/\nu$. The first equation gives $\alpha\cos\theta'=(1-\alpha-\beta\cos\theta)/\beta$, the second $\alpha\sin\theta'=\sin\theta$. Square both and add. The result is $(1-\alpha)\,[\alpha(1-\beta^2)-(1-2\beta\cos\theta+\beta^2)]=0$. The root $\alpha=1$ is the incoming wave itself. The other is
 
@@ -795,11 +823,21 @@ A ray reaches the receding mirror if $\cos\theta>\beta$. For a head-on ray the e
 
 A packet of energy $E$ strikes the mirror and leaves with energy $E'$. The momentum normal to the mirror changes from $E\cos\theta/c$ to $-E'\cos\theta'/c$. The mirror receives the difference, $(E\cos\theta+E'\cos\theta')/c$, and moves on with its speed $v$, held by whatever drives it. The work done on the mirror is this momentum times $v$, and it is taken from the packet:
 
-$$E-E'=\beta\,(E\cos\theta+E'\cos\theta'),\qquad\text{so}\qquad E\,(1-\beta\cos\theta)=E'\,(1+\beta\cos\theta').\tag{33.191}$$
+$$
+\begin{gathered}
+E-E'=\beta\,(E\cos\theta+E'\cos\theta'),\\
+\text{so}\quad E\,(1-\beta\cos\theta)=E'\,(1+\beta\cos\theta').
+\end{gathered}\tag{33.191}
+$$
 
 This is the relation that the frequencies obey. Therefore
 
-$$\frac{E'}{\nu'}=\frac{E}{\nu}\qquad\text{exactly, at every angle and every speed.}\tag{33.192}$$
+$$
+\begin{gathered}
+\frac{E'}{\nu'}=\frac{E}{\nu}\\
+\text{exactly, at every angle and speed.}
+\end{gathered}\tag{33.192}
+$$
 
 The momentum along the mirror is unchanged, since $E\sin\theta=E'\sin\theta'$ by (33.192) and the second phase equation; the mirror needs no force along its own surface. Equation (33.192) is the statement that carries the whole proof. It concerns a packet, whose energy is counted once; the intensity of a steady beam, which also counts how close the packets follow one another, changes by a different factor.
 
@@ -823,7 +861,12 @@ In one dimension, with no angles at all, the exact factor of each reflection can
 
 **The band.** The rays that had frequencies between $\nu$ and $\nu+d\nu$ in the volume $V_0$ have, in $V_1$, frequencies between $k\nu$ and $k(\nu+d\nu)$, with $k=(V_0/V_1)^{1/3}$. Each keeps $E/\nu$. So their total energy divided by the frequency is unchanged, $V_1u'(k\nu)\,k\,d\nu/(k\nu)=V_0u(\nu)\,d\nu/\nu$, where $u$ and $u'$ are the densities per unit frequency before and after. Since $V_0/V_1=k^3$,
 
-$$u'(k\nu)=k^3\,u(\nu),\qquad\text{that is}\qquad\frac{u'(\nu')}{\nu'^3}=\frac{u(\nu)}{\nu^3}.\tag{33.195}$$
+$$
+\begin{gathered}
+u'(k\nu)=k^3\,u(\nu),\\
+\text{that is}\quad\frac{u'(\nu')}{\nu'^3}=\frac{u(\nu)}{\nu^3}.
+\end{gathered}\tag{33.195}
+$$
 
 This holds for any isotropic spectrum $u$, black or not. It uses mechanics and the momentum of light, and no law of heat.
 
@@ -853,7 +896,7 @@ A second route avoids rays and so also holds for long waves, for a cube with mir
 
 #### 9. Black before and after
 
-Up to here nothing says that the compressed or expanded radiation is black radiation of some temperature. The following argument is this book's arrangement of a modern one, and it replaces the cylinder with two bodies. Its premises: a speck of black matter with negligible heat capacity absorbs and emits at all frequencies; put into a cavity, it turns whatever radiation is there into black radiation of the same energy, and black radiation of a given energy and volume is one definite state (33.1); and a change that happens by itself cannot be completely undone without leaving another change behind (the second law).
+Up to here nothing says that the compressed or expanded radiation is black radiation of some temperature. The following argument is this book's arrangement of a modern one, and it replaces the cylinder with two bodies. Its premises: a speck of black matter with negligible heat capacity absorbs and emits at all frequencies; put into a cavity, it turns whatever radiation is there into black radiation of the same energy, and black radiation of a given energy and volume is one definite state (33.1), (33.121); a mirror that moves slowly with the speck inside leaves the radiation black at each moment; and a change that happens by itself cannot be completely undone without leaving another change behind (the second law).
 
 Start with black radiation of temperature $T_0$ in the volume $V_0$, the speck inside. Take the speck out. Move the mirror slowly to $V_1$; the energy becomes $U_1=U_0(V_0/V_1)^{1/3}$ by (33.199). Now put the speck in. Suppose the radiation were not black. Then the speck would change it, at fixed energy, into black radiation at $(U_1,V_1)$. Leave the speck inside and move the mirror slowly back. The radiation stays in equilibrium with the speck, its pressure is $u/3$, and so (33.199) holds again: at $V_0$ the energy is $U_0$, and the radiation, black, is the radiation of the start. The work taken on the way out equals the work returned. No heat has passed. Every body is as before, so the change made by the speck has been completely undone, which the second law excludes. Therefore the speck changes nothing: the slowly changed radiation is black already.
 
@@ -874,7 +917,12 @@ The same follows from the constant entropy $S=\tfrac43\bar aT^3V$ of a reversibl
 
 In wavelength, $u_\lambda\,|d\lambda|=u_\nu\,|d\nu|$ and $\nu=c/\lambda$ give $u_\lambda=(c/\lambda^2)\,u_\nu$, hence
 
-$$u_\lambda=\frac{c^4}{\lambda^5}\,g\!\left(\frac{c}{\lambda T}\right)=T^5\,\psi(\lambda T),\qquad\psi(y)=\frac{c^4}{y^5}\,g\!\left(\frac cy\right).\tag{33.201}$$
+$$
+\begin{gathered}
+u_\lambda=\frac{c^4}{\lambda^5}\,g\!\left(\frac{c}{\lambda T}\right)=T^5\,\psi(\lambda T),\\
+\psi(y)=\frac{c^4}{y^5}\,g\!\left(\frac cy\right).
+\end{gathered}\tag{33.201}
+$$
 
 If $\psi$ has a greatest value at one point $y=A$, then the maximum of $u_\lambda$ at the temperature $T$ lies at the wavelength $\lambda_m$ with
 
@@ -904,7 +952,7 @@ In June 1896 Wien signed in Charlottenburg a second paper on the same curve. Wha
 
 Friedrich Paschen dated at Hannover, May 1896, the first part of a long paper on the spectra of solid bodies. The paper ends with an addition headed June 1896, and the closing lines of that addition, just above the date of May, report an exchange. Paschen had found that a formula with a falling power and an exponential fitted the blacker bodies well, and writes: “Hr. W. Wien, dem ich dies mittheilte, schrieb mir, dass er genau das gleiche Gesetz mit dem Werthe a = 5 aus einigen Annahmen über die Erregung der Schwingungen für den absolut schwarzen Körper schon früher abgeleitet habe, und dass er seine Ableitung nunmehr publiciren wolle.” In this book's translation: Mr. W. Wien, to whom I told this, wrote to me that he had already derived exactly the same law with a = 5, from some assumptions on the excitation of the vibrations, for the absolutely black body, and that he now intended to publish his derivation.[^335-1] Wien signed that derivation at Charlottenburg in June 1896.[^335-2]
 
-Paschen was born at Schwerin on 22 January 1865, had studied at Strasbourg and Berlin, had been assistant to W. Hittorf at Münster and then to H. Kayser at the technical high school in Hannover, and in 1895 had become extraordinary professor. In 1893 Paschen had built a sensitive galvanometer, the instrument on which the measurement of weak heat radiation depended.[^335-3]
+Paschen was born at Schwerin on 22 January 1865, had studied at Strasbourg and Berlin, had been assistant to W. Hittorf at Münster and then to H. Kayser at the Technische Hochschule (technical university) in Hannover, and in 1895 had become extraordinary professor. In 1893 Paschen had built a sensitive galvanometer, the instrument on which the measurement of weak heat radiation depended.[^335-3]
 
 The two authors came to the same curve from two sides. The two laws of thermodynamics, with the pressure of Maxwell's theory, leave one function of one variable free (33.181). Paschen measured radiating surfaces and looked for a formula that reproduced the numbers. Wien looked for assumptions about matter from which the function would follow. Neither had a black body to measure: Paschen's surfaces were platinum, lamp soot, iron oxide, copper oxide and graphite, and the first part of the paper reports iron oxide alone.[^335-4]
 
@@ -916,13 +964,19 @@ The two authors came to the same curve from two sides. The two laws of thermodyn
 
 The formula that both reached is
 
-$$u_\lambda=\frac{C}{\lambda^5}\,e^{-c_2/\lambda T},\qquad\text{the same as}\qquad u_\nu=\frac{C}{c^4}\,\nu^3\,e^{-c_2\nu/cT}.\tag{33.241}$$
+$$
+\begin{gathered}
+u_\lambda=\frac{C}{\lambda^5}\,e^{-c_2/\lambda T},\\
+\text{the same as}\\
+u_\nu=\frac{C}{c^4}\,\nu^3\,e^{-c_2\nu/cT}.
+\end{gathered}\tag{33.241}
+$$
 
 Here $u_\lambda$ is the energy density per unit wavelength, $C$ and $c_2$ are positive constants, $c$ is the speed of light, and $T$ is the absolute temperature. It is the distribution law of 1896. Wien prints it for an intensity $\varphi_\lambda$; the constant of the intensity and the constant $C$ of the density differ by a factor that the paper does not fix. It is not the displacement law of 1893, which is a consequence of premises on radiation alone. This formula needs (33.181) and, in addition, an exponential form with a front factor free of the temperature,
 
 $$u_\lambda=F(\lambda)\,e^{-f(\lambda)/T},\tag{33.242}$$
 
-which Wien drew from two hypotheses about molecules and from Maxwell's law of speeds, written without its factor that depends on the temperature (subsection 5). It is a model of its time and not a theorem. The second form of (33.241) follows from $u_\nu=(c/\nu^2)\,u_\lambda$. It has the shape $\nu^3g(\nu/T)$ with $g(x)=(C/c^4)\,e^{-c_2x/c}$.
+which Wien drew from two hypotheses about molecules and from Maxwell's law of speeds, written without its factor that depends on the temperature. It needs one more assumption, on the absorption of the gas (subsection 5). It is a model of its time and not a theorem. The second form of (33.241) follows from $u_\nu=(c/\nu^2)\,u_\lambda$. It has the shape $\nu^3g(\nu/T)$ with $g(x)=(C/c^4)\,e^{-c_2x/c}$.
 
 #### 2. Paschen's way: a measured surface
 
@@ -970,6 +1024,8 @@ $$\varphi_\lambda=F(\lambda)\,e^{-f(\lambda)/\vartheta},\tag{33.244}$$
 
 where $\varphi_\lambda$ is the intensity per unit wavelength, $F$ and $f$ are unknown functions, and $\vartheta$ is the absolute temperature.[^335-13]
 
+Wien does not present the law as proved. The remaining hypotheses, the paper says before it starts, still leave uncertainty in the theoretical foundation; but the results can be compared with experience directly and widely, and experience will then decide whether the hypotheses are right.[^335-23]
+
 #### 4. The last step: from the form to the formula
 
 Wien fixes $f$ and $F$ with the two laws. By Boltzmann and by Wien's paper of 1893, the total grows as the fourth power of the temperature and each wavelength changes in inverse proportion to it. The paper concludes that $\lambda$ and $\vartheta$ can occur in the exponent only as the product $\lambda\vartheta$, so that $f(\lambda)/\vartheta=c/(\lambda\vartheta)$. (This $c$ is the constant of the exponent, $c_2$ here, not the speed of light.) Then the total $\int_0^\infty F(\lambda)e^{-c/\lambda\vartheta}d\lambda$ must be a constant times $\vartheta^4$. Wien expands $F$ in a series of powers of $1/\lambda$, integrates each term, which gives $a_n\,(\vartheta/c)^{n-1}\,\Gamma(n-1)$ for the term $a_n\lambda^{-n}$, and concludes that all coefficients vanish but the one with $n=5$. Hence[^335-14]
@@ -980,7 +1036,12 @@ The step has two assumptions that the paper does not state: that $F$ has such a 
 
 **Modern proof of the step.** Let $F(\lambda)>0$ and $f(\lambda)$ be any functions, and let
 
-$$F(\lambda)\,e^{-f(\lambda)/T}=T^5\,\psi(\lambda T)\qquad\text{for all }\lambda>0,\;T>0,\tag{33.246}$$
+$$
+\begin{gathered}
+F(\lambda)\,e^{-f(\lambda)/T}=T^5\,\psi(\lambda T)\\
+\text{for all }\lambda>0,\;T>0,
+\end{gathered}\tag{33.246}
+$$
 
 with some function $\psi$. Put $y=\lambda T$, take logarithms, and collect the terms:
 
@@ -996,7 +1057,7 @@ The fourth power has no separate role in this proof, because (33.181) already co
 
 #### 5. What is proved and what is assumed
 
-Three levels lie on top of one another. The first is what the two laws give with the pressure of light: (33.181), with $g$ free (§33.4). The second is the exponential form (33.244), with a front factor free of the temperature. It rests on H1, H2 and Maxwell's law without the factor that depends on the temperature. The third is the combination, (33.241), which follows from the first two by the proof above. A doubt about H1 or H2 passes to the formula; the doubt does not pass to (33.181).
+Three levels lie on top of one another. The first is what the two laws give with the pressure of light: (33.181), with $g$ free (§33.4). The second is the exponential form (33.244), with a front factor free of the temperature. It rests on H1, H2, Maxwell's law without the factor that depends on the temperature, and one more assumption: the spectrum of the cavity has the shape of the spectrum that the molecules emit. By (33.1) the black intensity is $E_\nu/A_\nu$, so the assumption holds if the gas absorbs the same fraction at all wavelengths and temperatures. This remark is this book's. The third is the combination, (33.241), which follows from the first two by the proof above. A doubt about H1, H2 or this assumption passes to the formula; the doubt does not pass to (33.181).
 
 A further point concerns the factor that Wien's text drops. Maxwell's law (22.20) has the factor $w^{-3}$ before $v^2$, proportional to $T^{-3/2}$. With H1 and H2, the number of molecules per unit volume being fixed, that factor stays in front: (33.244) reads $T^{-3/2}F(\lambda)e^{-f(\lambda)/T}$. The same proof, with $T^{-3/2}$ kept, gives
 
@@ -1033,25 +1094,25 @@ $$u=\int_0^\infty\frac{C}{\lambda^5}\,e^{-c_2/\lambda T}\,d\lambda=\frac{C\,T^4}
 
 So the constant of the fourth power is $\bar a=6C/c_2^4$: a measurement of $\bar a$ and of $c_2$ fixes $C$. Paschen's family with another exponent $\alpha$ gives a total that grows as $T^{\alpha-1}$; for $\alpha=5.560$ that is, by this book's count, $T^{4.56}$. Paschen's own figure for the total of iron oxide is $T^{4.708}$, the exponent $\alpha=5.658$ of the heights less $\beta=0.950$.[^335-16] Wien closes the paper with this remark: if $\alpha$ is not 5, the total emission would not follow Stefan's law.[^335-17] A surface such as iron oxide, which is not black, is under no such obligation, since its absorption can change with wavelength (33.1).
 
-**The shape.** The curve falls to zero at both ends. In units of $\lambda_m$ its two inflexions lie at $1\pm\sqrt{1/6}$. At every wavelength the value rises with the temperature, so curves of two temperatures do not cross. Wien checks this against a condition of 1894, that the fall toward long waves be slower than a constant times $\lambda^{-5}$, and finds it met: as $\vartheta$ grows, $\varphi_\lambda$ approaches $C/\lambda^5$.[^335-18]
+**The shape.** The curve falls to zero at both ends. In units of $\lambda_m$ its two inflexions lie at $1\pm\sqrt{1/6}$. At every wavelength the value rises with the temperature, so curves of two temperatures do not cross. Wien checks this against a condition of 1894: toward long waves the curve must fall more slowly than the curve $\text{const}/\lambda^5$, that is, the product $\lambda^5\varphi_\lambda$ must not fall as $\lambda$ grows. The formula meets it: the product is $C\,e^{-c/\lambda\vartheta}$, which rises.[^335-18]
 
 ### Consequence
 
 Each paper says that the other side acted first or independently. Paschen reports that Wien had derived the law earlier. Wien writes that when the formula had been derived, Paschen had found, independently of it, the formula $\varphi_\lambda=(C/\lambda^\alpha)\,e^{-c/\lambda\vartheta}$ as the one that reproduced Paschen's observations best, and had permitted its mention.[^335-19] Both statements are printed. The dates do not settle the order: Paschen's date of May stands below a text that includes an addition headed June, and Wien's paper is dated June. The letters themselves were not found, and this book does not decide who was first. Nothing read here shows that Wien and Paschen met.
 
-Paschen's second part, signed at Hannover in January 1897, extends the measurements to copper oxide, soot, carbon filaments and platinum, still without a cavity. For copper oxide the mean of $\lambda_mT$ is 2562 and the mean exponent from the curves 5.618.[^335-20] For the black body the paper draws a limit: “Die Versuche rechtfertigen nur den Schluss, dass α für den absolut schwarzen Körper höchstens 5,24 sein kann.” (The experiments justify the conclusion that α for the absolutely black body can be at most 5.24, in this book's translation.) On the history of the formula Paschen adds: “Diese Formel konnte ich allein aus einer Discussion der Eigenschaften der in logarithmischen Maassen dargestellten Energiecurven ableiten, bevor ich von Wien's Ableitung Kenntniss hatte.” (I could derive this formula from a discussion of the properties of the energy curves drawn in logarithmic measure, before I knew of Wien's derivation, in this book's translation.) And on Wien's second assumption the paper says that nothing is known about its justification; for Wien's hypothesis to be confirmed, it would have to be proved that it is the one that yields the final formula.[^335-21]
+Paschen's second part, signed at Hannover in January 1897, extends the measurements to copper oxide, soot, carbon filaments and platinum, still without a cavity. For copper oxide the mean of $\lambda_mT$ is 2562 and the mean exponent from the curves 5.618.[^335-20] For the black body the paper draws a limit: “Die Versuche rechtfertigen nur den Schluss, dass α für den absolut schwarzen Körper höchstens 5,24 sein kann.” (The experiments justify the conclusion that α for the absolutely black body can be at most 5.24, in this book's translation.) On the history of the formula Paschen adds: “Diese Formel konnte ich allein aus einer Discussion der Eigenschaften der in logarithmischen Maassen dargestellten Energiecurven ableiten, bevor ich von Wien's Ableitung Kenntniss hatte.” (I could derive this formula solely from a discussion of the properties of the energy curves drawn in logarithmic measure, before I knew of Wien's derivation, in this book's translation.) Paschen counts two assumptions that Wien added to those of 1893: Maxwell's law of speeds, and that the wavelength a molecule emits depends on its speed alone (H1). One may accept the first, the paper says, but nothing is known about the justification of the second; for Wien's hypothesis to be confirmed, it would have to be proved that it is the only one that yields the final formula.[^335-21]
 
-That last demand is met in part by the proof of subsection 4 and missed by the observation of subsection 5. The formula is the one that fits the exponential form with a temperature-free factor; it does not show that molecules emit as H1 and H2 say.
+Neither proof above meets that demand. The proof of subsection 4 shows that only one formula of the exponential form obeys (33.181), and the observation of subsection 5 shows that the factor free of the temperature is a further assumption. Neither shows that molecules must emit as H1 and H2 say.
 
-Both lines of work lacked a black body. A surface such as platinum or iron oxide has properties of its own, and the law to be tested belongs to black radiation. In the same paper of January 1897 Paschen takes up a proposal that Wien and Otto Lummer had made in 1895: to realize black radiation in a hollow space and let it out through a small opening. Paschen expects it to work at low temperatures and to be costly at high ones.[^335-22] Who would heat such a cavity, and what would its spectrum show?
+Both lines of work lacked a black body. A surface such as platinum or iron oxide has properties of its own, and the law to be tested belongs to black radiation. In the same paper of January 1897 Paschen takes up a proposal that Wien and Otto Lummer had made in 1895: to realize black radiation in a hollow space and let it out through a small opening. Paschen expects it to work at low temperatures, for which some measurements by F. Kurlbaum already seem to speak, and to be costly at high ones; for these the paper proposes another arrangement, a glowing body inside a reflecting cavity.[^335-22] Who would heat such a cavity, and what would its spectrum show?
 
 ## 33.6 Charlottenburg, 1895 to 3 November 1899. A hole in a heated vessel
 
 ### Situation
 
 <figure id="fig33-23" class="fig gallery">
-<a href="img/reichsanstalt-postcard-1913.jpg"><img src="img/reichsanstalt-postcard-1913.jpg" alt="The Physikalisch-Technische Reichsanstalt in Charlottenburg on a postcard of 1913, later than the events." width="1500" height="961"></a>
-<figcaption><strong>Fig. 33.23.</strong> The Physikalisch-Technische Reichsanstalt in Charlottenburg on a postcard of 1913, later than the events. <a href="https://commons.wikimedia.org/wiki/File:Berlin-Charlottenburg_Postkarte_080.jpg">Wikimedia Commons</a></figcaption>
+<a href="img/reichsanstalt-postcard-1913.jpg"><img src="img/reichsanstalt-postcard-1913.jpg" alt="A postcard of 1913, later than the events. The card prints “Technische Reichsanstalt”; that it shows the Physikalisch-Technische Reichsanstalt in Charlottenburg is an inference." width="1500" height="961"></a>
+<figcaption><strong>Fig. 33.23.</strong> A postcard of 1913, later than the events. The card prints “Technische Reichsanstalt”; that it shows the Physikalisch-Technische Reichsanstalt in Charlottenburg is an inference. <a href="https://commons.wikimedia.org/wiki/File:Berlin-Charlottenburg_Postkarte_080.jpg">Wikimedia Commons</a></figcaption>
 </figure>
 
 Three laws were waiting for a test. The total energy density of black radiation grows as $T^4$ (33.121). The spectrum at one temperature fixes the spectrum at any other (33.181). And the formula of 1896, $u_\lambda=C\lambda^{-5}e^{-c_2/\lambda T}$ (33.241), gives the whole spectrum with two constants. The surfaces that Paschen had measured were not black (§33.5), and a surface that is something else does not refute a law for black radiation.
@@ -1078,21 +1139,15 @@ Much of the work was done at the Reichsanstalt in Charlottenburg (§33.4). Lumme
 
 Wien and Lummer proposed in 1895 the following. From a known consequence of Kirchhoff's law, they write, the space inside bodies of one temperature holds radiation of the density that black bodies would produce. And to make this a practical method, “muss man einen Hohlraum auf möglichst gleichmässige Temperatur bringen und durch eine Öffnung seine Strahlung nach aussen gelangen lassen” (one must bring a cavity to a temperature as uniform as possible and let its radiation pass out through an opening, in this book's translation). The paper notes that the opening disturbs the equilibrium, the more the larger it is against the inner surface, and that the disturbance can be calculated.[^336-4] It is a proposal; no measurement is reported.
 
-The calculation can be done exactly in one case. It is the count of §33.1 for a hole in a diffuse sphere, with $a$ for the absorbed fraction of the wall and $f$ for the share of the hole. Take these premises.
+The calculation can be done exactly in one case, the sphere of §33.1, subsection 5, with a flat opening in place of the cap. Let $a>0$ be the absorbed fraction of the diffusely reflecting wall ($A_w$ there), and let $f$ be the area of the cap divided by the area of the whole sphere ($\sigma_h$ there). By the count there, the opening absorbs the fraction
 
-1. The cavity is a sphere of radius $R$ from which a small cap has been cut off, so that the opening is flat. All walls have one temperature $T$.
-2. At each wavelength the wall absorbs a fraction $a>0$ of the radiation that falls on it and reflects the rest diffusely, with the intensity the same in all directions.
-3. Kirchhoff's law (§33.1) holds for the cavity as a whole: the opening sends out, at each wavelength, the fraction of black radiation that equals the fraction it absorbs of radiation falling on it from outside.
+$$\alpha_{\rm eff}=\frac{a}{a+f(1-a)}\tag{33.301}$$
 
-Let $f$ be the area of the cap divided by the area of the whole sphere. Light reflected at a point $P$ reaches an element $dA$ of the sphere at $Q$. Both normals make the same angle $\theta$ with the chord $PQ$, and the chord has the length $2R\cos\theta$. The fraction of the reflected light that reaches $dA$ is $\cos^2\theta\,dA/\pi(2R\cos\theta)^2=dA/4\pi R^2$. It does not depend on $P$ or on the place of $Q$. So of the light reflected anywhere, the fraction $f$ passes out through the opening and $1-f$ strikes the wall again. Light that enters from outside strikes the wall at once. At each strike the wall absorbs $a$; of what is reflected, $(1-a)$ of the strike, the fraction $1-f$ strikes again. The absorbed fraction of the entering light is the sum of a geometric series,
-
-$$\alpha_{\rm eff}=a\sum_{n=0}^{\infty}\big[(1-a)(1-f)\big]^n=\frac{a}{a+f(1-a)},\tag{33.301}$$
-
-and the opening falls short of a black surface by
+of the light that enters. By Kirchhoff's law (§33.1) it sends out, at each wavelength, the same fraction of black radiation. So it falls short of a black surface by
 
 $$1-\alpha_{\rm eff}=\frac{f(1-a)}{a+f(1-a)}.\tag{33.302}$$
 
-With $f=0.01$, a wall with $a=0.9$ falls short by 0.11 percent, and a bright wall with $a=0.1$ by 8.3 percent. At the same opening, the blacker wall reduces the shortfall from 8.3 to 0.11 percent. The sphere and the numbers are this book's; the vessels of 1897 had other shapes.
+With $f=0.01$, a wall with $a=0.9$ falls short by 0.11 percent, and a bright wall with $a=0.1$ by 8.3 percent. At the same opening, the blacker wall reduces the shortfall from 8.3 to 0.11 percent. The sphere with a flat opening and the numbers are this book's; of the vessels of 1897, one was a hollow copper sphere with a neck, and the correction for the opening was not applied to it.
 
 #### 2. Three heated vessels, 1897
 
@@ -1103,12 +1158,12 @@ With $f=0.01$, a wall with $a=0.9$ falls short by 0.11 percent, and a bright wal
 
 Lummer began the work in the spring of 1896 “in Gemeinschaft mit Hrn. W. Wien” (together with Mr. Wien, in this book's translation), as a footnote signed by Lummer says. Wien left the institute for a call to Aachen after the preliminary experiments, and Pringsheim joined in the autumn of 1896.[^336-5] Their paper, signed on 21 October 1897, begins with a judgment on the earlier tests of the fourth power: “Allen bisher zur Prüfung des Stefan-Boltzmann'schen Gesetzes angestellten Versuchen haftet mehr oder weniger der Mangel an, dass sie nicht mit vollkommen schwarzen Körpern durchgeführt worden sind.” (All experiments made so far to test the Stefan–Boltzmann law suffer more or less from the defect that they were not carried out with perfectly black bodies, in this book's translation.)[^336-6]
 
-Three arrangements cover three ranges. At 100 °C a vessel was heated with boiling water. From 200 to 600 °C the cavity was a hollow copper sphere in a bath of molten saltpeter inside an iron kettle, with thermometers up to about 500 °C. Above 500 °C an iron vessel in a furnace took over, and the temperature was read with three thermocouples that had been compared with the gas thermometer of Holborn and Wien. The bath was held constant for half an hour to within 1 or 2 degrees. The surfaces inside were copper blackened with platinum chloride at the low temperatures and iron oxide at the high ones, both with low reflectivity; the absorbing receiver was covered with platinum black. The corrections for the opening were not applied. The authors argue that with such walls they cannot matter much.[^336-7] Equation (33.302) shows what that rests on: $a$ must be close to 1 at all the wavelengths that carry energy.
+Three arrangements cover three ranges. At 100 °C a vessel was heated with boiling water. From 200 to 600 °C the cavity was a hollow copper sphere in a bath of molten saltpeter inside an iron kettle; the bath could be held for half an hour or longer to within 1 or 2 degrees. For the higher temperatures an iron vessel in a furnace took over; the table below has furnace runs from 526 °C and bath runs up to 604 °C. Thermometers served up to about 500 °C; above that the temperature was read with three thermocouples that Holborn and Wien had compared with a gas thermometer. The surfaces inside were copper blackened with platinum chloride at the low temperatures and iron oxide at the high ones, both with low reflectivity; the receiver was a surface bolometer of Lummer and Kurlbaum, its platinum strips covered with platinum black. The corrections for the opening were not applied. The authors argue that with such walls they cannot matter much.[^336-7] Equation (33.302) shows what that rests on: $a$ must be close to 1 at all the wavelengths that carry energy.
 
 
 <figure id="fig33-27" class="fig gallery">
-<a href="img/annalen-1897-p401-cavity-vessel.jpg"><img src="img/annalen-1897-p401-cavity-vessel.jpg" alt="Page 401, Figs. 2 and 3: the cavity as a vessel in a bath." width="970" height="1500"></a>
-<figcaption><strong>Fig. 33.27.</strong> Page 401, Figs. 2 and 3: the cavity as a vessel in a bath. <a href="https://archive.org/details/sim_annalen-der-physik_1897_63/page/n418">Internet Archive</a></figcaption>
+<a href="img/annalen-1897-p401-cavity-vessel.jpg"><img src="img/annalen-1897-p401-cavity-vessel.jpg" alt="Page 401, Figs. 2 and 3: the iron cavity in its furnace, and the cavity alone." width="970" height="1500"></a>
+<figcaption><strong>Fig. 33.27.</strong> Page 401, Figs. 2 and 3: the iron cavity in its furnace, and the cavity alone. <a href="https://archive.org/details/sim_annalen-der-physik_1897_63/page/n418">Internet Archive</a></figcaption>
 </figure>
 #### 3. The total radiation
 
@@ -1123,7 +1178,7 @@ $$D=C\,\big(T^4-290^4\big).\tag{33.303}$$
 
 If the fourth power holds from 290 degrees upward, $C$ must come out the same at all temperatures.
 
-**The printed data.** The thirteen runs of March to May 1897 are these. $D$ is the deflection reduced to one measure, the computed column is $116\,(T^4-290^4)$ on the same scale, and $T$ is in degrees absolute.[^336-9]
+**The printed data.** The thirteen runs of March to May 1897 are these. $D$ is the deflection reduced to one measure, the computed column, as printed, agrees within 0.5 percent with $116\,(T^4-290^4)$ on the same scale, and $T$ is in degrees absolute.[^336-9]
 
 | $T$ | $C$ | $D$ observed | computed |
 |---|---|---|---|
@@ -1141,7 +1196,7 @@ If the fourth power holds from 290 degrees upward, $C$ must come out the same at
 | 1522 | 113 | 60600 | 62400 |
 | 1561 | 114 | 67800 | 69100 |
 
-**The inference.** The mean is printed as 116, and the single values run from 110 to 127. The authors call the differences very small for so difficult an experiment. They explain the low values of the runs at 799, 1106 and 1125 degrees by a lack of thermal equilibrium in the furnace of fire clay, saying that an error of 10 degrees in the temperature would be enough; a change of 10 degrees at 799 changes $C$ by 5.1 percent. Without these three runs the values still show a small trend, which the authors leave open because the results are provisional. The trend nearly disappears if the fourth power is replaced by the power 3.96. A least-squares fit of all thirteen printed deflections by this book gives 3.93. The conclusion of the paper is: “Es ist somit die Richtigkeit des Stefan-Boltzmann'schen Strahlungsgesetzes für einen schwarzen Körper innerhalb der absoluten Temperaturen 290 und 1560° als erwiesen zu betrachten.” (The correctness of the Stefan–Boltzmann radiation law for a black body between the absolute temperatures 290 and 1560° is thus to be considered proved, in this book's translation.)[^336-10]
+**The inference.** The mean is printed as 116, and the single values run from 110 to 127. The authors call the differences very small for so difficult an experiment. They explain the low values of the runs at 799, 1106 and 1125 degrees by a lack of thermal equilibrium in the furnace of fire clay, saying that an error of 10 degrees in the temperature would be enough; a change of 10 degrees at 799 changes $C$ by 5.1 percent. Without these three runs the values still show a small trend, which the authors leave open because the results are provisional. The trend nearly disappears if the fourth power is replaced by the power 3.96. A least-squares fit by this book of the logarithms of all thirteen printed deflections gives 3.93; a fit of the deflections themselves, in which the hottest runs weigh most, gives 4.02. The conclusion of the paper is: “Es ist somit die Richtigkeit des Stefan-Boltzmann'schen Strahlungsgesetzes für einen schwarzen Körper innerhalb der absoluten Temperaturen 290 und 1560° als erwiesen zu betrachten.” (The correctness of the Stefan–Boltzmann radiation law for a black body between the absolute temperatures 290 and 1560° is thus to be considered proved, in this book's translation.)[^336-10]
 
 **The uncertainty.** The authors state none for the constant or for the exponent. The standard error of the mean of $C$, computed here from the scatter of the thirteen values, is 1.4; it says nothing about errors that all runs share, such as the temperature scale.
 
@@ -1152,7 +1207,7 @@ If the fourth power holds from 290 degrees upward, $C$ must come out the same at
 <figcaption><strong>Fig. 33.29.</strong> Page 221 of the <em>Annalen</em>, 1892, Fig. 5: the surface bolometer of Lummer and Kurlbaum. <a href="https://archive.org/details/sim_annalen-der-physik_1892_46_6/page/n44">Internet Archive</a></figcaption>
 </figure>
 
-The spectrum needs more than one reading. In the paper presented to the Physical Society at Berlin on 3 February 1899, Lummer and Pringsheim describe an electrically heated cylindrical cavity whose temperature is measured with a thermocouple and stays constant within a few degrees for hours. Its total radiation had been shown to follow the fourth power; the authors cite work of Lummer with F. Kurlbaum for this. A mirror spectrometer with a prism of fluorite, lent by Professor Rubens, spreads the radiation from 0.7 to 6 μ, and a bolometer strip 0.6 mm wide, with a slit of the same width, takes one narrow piece of it.[^336-11]
+The spectrum needs more than one reading. In the paper presented to the Physical Society at Berlin on 3 February 1899, Lummer and Pringsheim describe an electrically heated cylindrical cavity whose temperature is measured with a thermocouple and stays constant within a few degrees for hours. For this electrically heated black body they cite a paper of 1898 by Lummer with F. Kurlbaum, and they say that its total radiation had been shown to follow the fourth power. A mirror spectrometer with a prism of fluorite, lent by Professor Rubens, spreads the radiation from 0.7 to 6 μ, and a bolometer strip 0.6 mm wide, with a slit of the same width, takes one narrow piece of it. The strip was made in the manner of the surface bolometer of Lummer and Kurlbaum.[^336-11] The same paper objects to the derivation of 1896: its hypotheses, the authors write, are arbitrary, and to apply the result for a gas to a cavity seems to them inadmissible.[^336-11]
 
 **Turning the reading into a quantity.** Take these premises: the slit and the strip subtend the same small angle $\Delta\theta$ at the prism; the deflection $D$ is proportional to the power on the strip; and a fraction $\tau(\lambda)$ of the light of wavelength $\lambda$ survives the mirrors, the prism and the air. The strip at the angle $\theta$ collects the wavelengths in the interval $|d\lambda/d\theta|\,\Delta\theta$. With an apparatus constant $k$,
 
@@ -1179,6 +1234,8 @@ $$c=\alpha A.\tag{33.306}$$
 
 $$C=B\,A^{\alpha}e^{\alpha}.\tag{33.307}$$
 
+With $\alpha\ne5$ this formula does not have the form (33.181); a radiator that follows it is not black, if (33.181) holds.
+
 **The printed data of February.** The first series is of July 1898; $T$ is in degrees absolute, $\lambda_m$ in μ.[^336-14]
 
 | $T$ | $\lambda_m$ | $E_m\cdot10^{-7}$ | $A=\lambda_mT$ | $B=E_mT^{-5}\cdot10^{9}$ |
@@ -1187,6 +1244,8 @@ $$C=B\,A^{\alpha}e^{\alpha}.\tag{33.307}$$
 | 1087 | 2.61 | 795 | 2837 | 5227 |
 | 1377 | 2.10 | 2662 | 2892 | 5377 |
 | 1416 | 2.02 | 3070 | 2860 | 5393 |
+
+For 1087 degrees $E_mT^{-5}$ is 5239 against the printed 5227; the mean of the recomputed values is 5348.
 
 The means are $A=2879$ and $B=5345\cdot10^{-9}$. The paper concludes that $A$ and $B$ are “nahezu constant” (nearly constant, in this book's translation), as the displacement law requires, and from $\alpha=5$ it takes $c=5A=14395$. The page prints $C=AB^5e^5=1569\cdot10^{11}$; equation (33.307) requires $C=BA^5e^5$, which gives that number, while the printed order of the letters does not. It is a misprint.[^336-15]
 
@@ -1234,7 +1293,7 @@ The maximum uses one point of each curve. The formula says more: at each fixed w
 
 $$\lg E=\gamma_1-\frac{\gamma_2}{T},\qquad c=\frac{\lambda\,\gamma_2}{\lg e},\tag{33.308}$$
 
-where $\lg$ is the logarithm to base 10.[^336-24] Plotting $\lg E$ against $1/T$ gives an isochromate, a line for one color. The formula requires every isochromate to be straight and every line to give the same $c$. The converse holds too: if every isochromate is straight for all $T$, then $u_\lambda=F(\lambda)e^{-f(\lambda)/T}$, and the proof in subsection 4 of §33.5, which uses (33.181), gives (33.241). So a $c$ that differs between lines is a failure of the formula, or of the apparatus, or of the premise that the radiation is black. The test does not need the exponent 5.
+where $\lg$ is the logarithm to base 10.[^336-24] Plotting $\lg E$ against $1/T$ gives an isochromate, a line for one color. The formula requires every isochromate to be straight and every line to give the same $c$. The converse holds too: if every isochromate is straight for all $T$, then $u_\lambda=F(\lambda)e^{-f(\lambda)/T}$, and the proof in subsection 4 of §33.5, which uses (33.181), gives (33.241). Lummer and Pringsheim argued in this way in November 1899: perfectly straight isochromates force the form $F(\lambda)e^{-f(\lambda)/T}$, and from that form Wien had derived the law.[^336-32] So a $c$ that differs between lines is a failure of the formula, or of the apparatus, or of the premise that the radiation is black. The test does not need the exponent 5.
 
 A measured line covers a finite range of temperatures, and over such a range a slope is an average of local slopes. Define the local constant $c_{\rm app}(\lambda,T)=-\lambda\,\partial\ln u_\lambda/\partial(1/T)$. By (33.181), $u_\lambda=\lambda^{-5}\chi(x)$ with $x=\lambda T$ and $\chi(x)=x^5\psi(x)$. At fixed $\lambda$, $1/T=\lambda/x$, so
 
@@ -1249,9 +1308,9 @@ For black radiation the local constant is a function of the product $\lambda T$ 
 | $c$ | 13510 | 13810 | 14240 | 14800 | 16510 |
 | $C\cdot10^{-11}$ | 1067 | 1219 | 1449 | 1771 | 2261 |
 
-The constant rises by 22 percent. The paper prints these pairs and not the measured ordinates, so $c$ cannot be recomputed from printed readings; what can be recomputed is the distance of each pair from the single formula with $c=14395$ and $C=1569\cdot10^{11}$. At 836.5 degrees the ratio of the two runs from 1.63 at 1.21 μ to 0.87 at 4.96 μ, and at 1416 degrees from 1.14 to 1.07, with values near 1 in between. The paper says that deviations above 10 percent occur only at the extreme end of the rising branch; 0.87 at 4.96 μ lies 3 points beyond that. The pairs are fitted straight lines and need not pass through each observed point, so this book does not call it an error.[^336-26] On the cause the authors wrote: “Ob aber dieser Gang von $C$ und $c$ im Wesen der Strahlung des schwarzen Körpers begründet ist oder von systematischen, schwer controlirbaren Beobachtungsfehlern (wie z. B. die durch diffuse Strahlung hervorgerufene Unreinheit des Spectrums) herrühren, dürfte erst durch Versuche entschieden werden können, die sich über ein grösseres Wellenlängengebiet und über ein grösseres Temperaturintervall erstrecken.” (Whether this trend of $C$ and $c$ is founded in the nature of the radiation of the black body, or comes from systematic errors of observation that are hard to control, such as the impurity of the spectrum caused by diffuse radiation, can probably be decided only by experiments over a larger range of wavelengths and of temperatures, in this book's translation.)[^336-25]
+The constant rises by 22 percent. The paper prints these pairs and not the measured ordinates, so $c$ cannot be recomputed from printed readings; what can be recomputed is the distance of each pair from the single formula with $c=14395$ and $C=1569\cdot10^{11}$. At 836.5 degrees the ratio of the two is 1.63 at 1.21 μ, 1.11 at 1.96 μ and 0.87 at 4.96 μ; at 1416 degrees it is 1.14 at 1.21 μ and 1.07 at 4.96 μ. The paper says that deviations above 10 percent occur only at the extreme end of the rising branch; the value 0.87, on the falling branch, does not fit that statement.[^336-26] The pairs are fitted straight lines and need not pass through each observed point, so this book does not call it an error. On the cause the authors wrote: “Ob aber dieser Gang von $C$ und $c$ im Wesen der Strahlung des schwarzen Körpers begründet ist oder von systematischen, schwer controlirbaren Beobachtungsfehlern (wie z. B. die durch diffuse Strahlung hervorgerufene Unreinheit des Spectrums) herrühren, dürfte erst durch Versuche entschieden werden können, die sich über ein grösseres Wellenlängengebiet und über ein grösseres Temperaturintervall erstrecken.” (Whether this trend of $C$ and $c$ is founded in the nature of the radiation of the black body, or comes from systematic errors of observation that are hard to control, such as the impurity of the spectrum caused by diffuse radiation, can probably be decided only by experiments over a larger range of wavelengths and of temperatures, in this book's translation.)[^336-25]
 
-Paschen's paper, 83 days later, prints the ordinates for one bolometer. The logarithms $\lg J$ are given at 373, 462.4, 577.1 and 723 degrees for six wavelengths, and Paschen reports that the isochromates “waren innerhalb der Messungsfehler gerade Linien” (were straight lines within the errors of measurement, in this book's translation).[^336-27] A least-squares line through the printed ordinates, computed here, gives these constants.
+Paschen's paper, 83 days later, prints the ordinates for one bolometer. The logarithms $\lg J$ are given for six wavelengths: at 373, 462.4, 577.1 and 723 degrees for the four longest, at the last three temperatures for 2.280 μ, and at the last two for 1.887 μ, where two points cannot test a straight line.[^336-27] And Paschen reports that the isochromates “waren innerhalb der Messungsfehler gerade Linien” (were straight lines within the errors of measurement, in this book's translation).[^336-27] A least-squares line through the printed ordinates, computed here, gives these constants.
 
 | $\lambda$, μ | 1.887 | 2.280 | 3.355 | 4.663 | 6.263 | 7.738 |
 |---|---|---|---|---|---|---|
@@ -1269,7 +1328,7 @@ The two sets overlap in $\lambda T$. Paschen's line at 7.738 μ covers $\lambda 
 <figcaption><strong>Fig. 33.32.</strong> Page 217, Fig. 1: black body, Series IV; observed and calculated curves part at long waves, November 1899. <a href="https://archive.org/details/verhandlungende63unkngoog/page/n228">Internet Archive</a></figcaption>
 </figure>
 
-On 3 November 1899 Lummer and Pringsheim presented three new series. In series III the back wall of the cylindrical cavity was a bundle of small porcelain tubes, and the measurements were pushed to longer waves. Series IV used a better cavity over the widest range of temperatures that the authors had reached, and series V repeated measurements with a second fluorite prism, lent by F. Braun at Strasbourg, to see how much the results depend on the spectrometer.[^336-28] Series IV is printed thus; $T_B$ is the temperature computed from the mean of $B$, in degrees absolute, and $E_m$ is in the authors' measure.[^336-29]
+On 3 November 1899 Lummer and Pringsheim presented three new series. A footnote of the paper says that the results had in the main been reported on 19 September 1899 to the physics section of the Naturforscherversammlung (the assembly of German scientists) at Munich.[^336-28] In series III the back wall of the cylindrical cavity was a bundle of small porcelain tubes, and the measurements were pushed to longer waves. Series IV used a better cavity over the widest range of temperatures that the authors had reached, and series V repeated measurements with a second fluorite prism, lent by F. Braun at Strasbourg, to see how much the results depend on the spectrometer.[^336-28] Series IV is printed thus; $T_B$ is the temperature computed from the mean of $B$, in degrees absolute, and $E_m$ is in the authors' measure.[^336-29]
 
 | $T$ | $\lambda_m$, μ | $E_m$ | $A$ | $B\cdot10^{17}$ | $T_B$ |
 |---|---|---|---|---|---|
@@ -1282,9 +1341,11 @@ On 3 November 1899 Lummer and Pringsheim presented three new series. In series I
 | 723 | 4.08 | 4.28 | 2950 | 2166 | 721.5 |
 | 621.2 | 4.53 | 2.026 | 2814 | 2190 | 621.3 |
 
+In the first row $E_mT^{-5}$ is $2240\cdot10^{-17}$ against the printed 2246; the printed $T_B$ agrees with 2240.
+
 The mean of $A$ is printed as 2940 and that of $B$ as $2188\cdot10^{-17}$. The eight printed values of $A$ give 2941.5, which rounds to the printed 2940; in the first row $1646\times1.78$ is 2930 against a printed 2928, within the rounding of $\lambda_m$. The authors conclude that (33.305) holds. They give no error for 2940 or for any $c$; the standard error of the mean of the eight values of $A$, computed here, is 19. The scatter of $A$ about its mean, which this book computes as 4.3 percent below to 1.4 percent above, lies within the accuracy with which $\lambda_m$ can be read, they say. Temperatures above 1000 degrees rest on an extrapolation with a quadratic formula of L. Holborn and L. Day, so that there the constancy of $B$ tests the law and the temperature scale together; at 1646 degrees the authors hold the 1653 computed from the radiation to be the more reliable value, which is to use the law to measure the temperature. Series III also gave $\lambda_mT=2940$, but $E_m$ grew there as $T^{5.05}$, which the authors put down to unequal brightness inside that radiator. Series V gave $\lambda_mT=2930$, and its curves differ nowhere by more than 3.5 percent from those of the first prism.[^336-30] The constant for the maximum, $5\times2940=14700$ (the product is this book's), is not the constant of February.
 
-The isochromates bore on the question of chance. The paper states: “Dass die Abweichungen zwischen Theorie und Beobachtung systematischer Natur sind, tritt deutlich hervor, wenn man aus den beobachteten Curven die „isochromatischen Geraden“ […] bildet” (that the deviations between theory and observation are of a systematic nature appears clearly when one forms from the observed curves the isochromatic straight lines, in this book's translation; the dots in brackets stand for a formula). In every series so far, $c$ at the same place of the spectrum comes out nearly the same. It rose in series I from 13500 to 16500 between 1.2 and 5 μ, and in series III to about 18500 at 8.3 μ. The authors add that this agrees with H. Beckmann, who, as they report, found $c=24000$ near 24 μ. In the same year H. Rubens reworked Beckmann's measurements on rays reflected four times from fluorite. With one wavelength of 24.4 μ, as Beckmann had assumed, the constant had come out as 24250; with two bands, at 24 and 32 μ, the data require 26000, where 14500 holds at short waves. One might be tempted, Rubens writes, to conclude that the formula with 14500 gives quite false results in the far infrared, but on a closer view it still gives values that do not differ much from the right ones.[^336-31] From the common course of $c$ in different arrangements and radiators Lummer and Pringsheim draw a careful conclusion: it “ist wahrscheinlich gemacht, dass die Abweichungen zwischen der beobachteten und nach Formel (3) berechneten Energiecurven nicht auf zufälligen Beobachtungsfehlern beruhen” (it has been made probable that the deviations between the observed curves and those computed from formula (3) do not rest on accidental errors of observation, in this book's translation). Formula (3) is (33.241).[^336-32]
+With these values of $A$ and $B$, they write, formula (3) of their paper, which is (33.241), in general represents the experiments well.[^336-30] The isochromates bore on the question of chance. The paper states: “Dass die Abweichungen zwischen Theorie und Beobachtung systematischer Natur sind, tritt deutlich hervor, wenn man aus den beobachteten Curven die „isochromatischen Geraden“ […] bildet” (that the deviations between theory and observation are of a systematic nature appears clearly when one forms from the observed curves the isochromatic straight lines, in this book's translation; the dots in brackets stand for a formula). In every series so far, $c$ at the same place of the spectrum comes out nearly the same. It rose in series I from 13500 to 16500 between 1.2 and 5 μ, and in series III to about 18500 at 8.3 μ. The authors add that this agrees with H. Beckmann, who, as they report, found $c=24000$ near 24 μ. In 1899 H. Rubens reworked Beckmann's measurements on rays reflected four times from fluorite. With one wavelength of 24.4 μ, as Beckmann had assumed, the constant had come out as 24250; with two bands, at 24 and 32 μ, the data require 26000, where 14500 holds at short waves. One might be tempted, Rubens writes, to conclude that the formula with 14500 gives quite false results in the far infrared, but on a closer view it still gives values that do not differ much from the right ones.[^336-31] From the common course of $c$ in different arrangements and radiators Lummer and Pringsheim draw a careful conclusion: it “ist wahrscheinlich gemacht, dass die Abweichungen zwischen der beobachteten und nach Formel (3) berechneten Energiecurven nicht auf zufälligen Beobachtungsfehlern beruhen” (it has been made probable that the deviations between the observed curves and those computed from formula (3) do not rest on accidental errors of observation, in this book's translation).[^336-32]
 
 And the lines are not straight. Looking again, the authors found that the isochromates are slightly convex toward the axis of $1/T$, a criterion so insensitive, they write, that it had escaped them before. The cavity that they had used does not reproduce the formula exactly, so that it cannot both obey the Stefan–Boltzmann law and the displacement law and have straight isochromates.[^336-33] On the theory that Planck had given the formula (§33.8) they wrote: “Soviel uns scheint, wäre die Planck'sche Theorie erst zwingend, wenn wirklich nachgewiesen werden kann, dass jede von obiger Gleichung abweichende Form zu einem Ausdruck der Entropie führt, der dem Entropiegesetz widerspricht.” (As it seems to us, Planck's theory would be compelling only if it could really be shown that every form differing from the equation above leads to an expression for the entropy that contradicts the law of entropy, in this book's translation.)[^336-34]
 
@@ -1295,12 +1356,11 @@ And the lines are not straight. Looking again, the authors found that the isochr
 </figure>
 #### 9. What can make a drift
 
-The table puts the isochromate constants side by side, one row for each wavelength. All are values of the constant of the exponent, in μ·degree. The February series and the November values are those of Lummer and Pringsheim, the April columns those of Paschen's bolometer V; November is printed only in round form.[^336-35]
+The table puts the isochromate constants side by side, one row for each wavelength. All are values of the constant of the exponent, in μ·degree. The February series and the November value are those of Lummer and Pringsheim, the April columns those of Paschen's bolometer V; the November value is printed only in round form.[^336-35]
 
-| $\lambda$, μ | series I, February | series II, February | April, printed | April, fitted here | November, round |
+| $\lambda$, μ | series I, February | series II, February | April, printed | April, fitted here | November, series III (round) |
 |---|---|---|---|---|---|
 | 1.01 |  | 13560 |  |  |  |
-| 1.2 |  |  |  |  | about 13500 |
 | 1.21 | 13510 |  |  |  |  |
 | 1.30 |  | 14330 |  |  |  |
 | 1.59 |  | 14230 |  |  |  |
@@ -1318,13 +1378,12 @@ The table puts the isochromate constants side by side, one row for each waveleng
 | 4.64 |  | 15810 |  |  |  |
 | 4.663 |  |  | 14450 | 14466 |  |
 | 4.96 | 16510 | 15890 |  |  |  |
-| 5 |  |  |  |  | about 16500 |
 | 5.73 |  | 16130 |  |  |  |
 | 6.263 |  |  | 14460 | 14511 |  |
 | 7.738 |  |  | 14440 | 14506 |  |
 | 8.3 |  |  |  |  | about 18500 |
 
-Series II, whose radiator the authors distrusted, was computed with $\alpha=5.2$; the slope, and so $c$, does not depend on $\alpha$. It rises from 13560 to 16130, by 19 percent, but not at every step: it falls three times between neighbors. The first series rises by 22 percent, and the round values of November by 37 percent. No ordinates and no pairs are printed for November, so those constants cannot be recomputed from printed numbers. Paschen's printed values, at the low temperatures, show no trend.
+Series II, whose radiator the authors distrusted, was computed with $\alpha=5.2$; the slope, and so $c$, does not depend on $\alpha$. It rises from 13560 to 16130, by 19 percent, but not at every step: it falls three times between neighbors. The first series rises by 22 percent, and series III of November reached about 18500 at 8.3 μ, 37 percent above the round value of 13500 that the authors give for series I at 1.2 μ. No ordinates and no pairs are printed for November, so that constant cannot be recomputed from printed numbers. Paschen's printed values, at the low temperatures, show no trend.
 
 Which errors could make such a rise? Three cases can be decided.
 
@@ -1344,9 +1403,9 @@ where $S$ is the least-squares slope of $1/h(T)$ against $1/T$ over those temper
 
 $$c_{\rm app}-c=\frac{s}{E+s}\,\big(m\lambda T-c\big).\tag{33.312}$$
 
-Stray light lowers the local constant where $\lambda T<c/m$ and raises it where $\lambda T>c/m$. With $m=5$, the growth of the light near the maximum, the crossing lies at the maximum itself. This is the direction of the drift that was found. Paschen had explained points that lay too high at the short end by light of longer waves, with $c_2$ too small there. The size is another matter. To give 16510 at 4.96 μ and 1100 degrees if the true constant were 14395, stray light would have to make up 16 percent of the reading for $m=5$, or 28 percent for $m=4$. The authors judged it too small, in these words of November: “Die mit der Temperatur zunehmenden Abweichungen übertreffen jedenfalls an Grösse beträchtlich die Fehler, welche von der Verunreinigung des Spectrums durch diffuse Strahlung herrühren.” (The deviations, which increase with temperature, in any case considerably exceed in size the errors that arise from the contamination of the spectrum by diffuse radiation, in this book's translation.) They print no number for the stray light, and this book cannot test the judgment from what is printed.[^336-37]
+Stray light lowers the local constant where $\lambda T<c/m$ and raises it where $\lambda T>c/m$. With $m=5$, the growth of the light near the maximum, the crossing lies at the maximum itself. This is the direction of the drift that was found. Paschen had explained points that lay too high at the short end by light of longer waves, with $c_2$ too small there. The size is another matter. To give 16510 at 4.96 μ and 1100 degrees if the true constant were 14395, stray light would have to make up, as an estimate with the fitted slope taken as the local value at 1100 degrees, 16 percent of the reading for $m=5$, or 28 percent for $m=4$. The authors judged it too small, in these words of November: “Die mit der Temperatur zunehmenden Abweichungen übertreffen jedenfalls an Grösse beträchtlich die Fehler, welche von der Verunreinigung des Spectrums durch diffuse Strahlung herrühren.” (The deviations, which increase with temperature, in any case considerably exceed in size the errors that arise from the contamination of the spectrum by diffuse radiation, in this book's translation.) They print no number for the stray light, and this book cannot test the judgment from what is printed.[^336-37]
 
-One source of error remains outside these three: a radiator whose emission at a given wavelength changes with temperature. The authors name it, and answer that series II, with a radiator that was not black, gave nearly the same $c$.[^336-36]
+Other errors lie outside these three cases, among them a deflection that is not proportional to the power, and a radiator whose emission at a given wavelength changes with temperature. The authors name such a radiator, and answer that series II, with a radiator that was not black, gave nearly the same $c$.[^336-36]
 
 ### Consequence
 
@@ -1354,8 +1413,8 @@ By November 1899 the three laws had been tested on cavities, with different resu
 
 | Value | Whose | When | From which test |
 |---|---|---|---|
+| 14440 | Wanner and Paschen | 12 January 1899 | isochromates between 0.48 and 0.67 μ, by photometry, from platinum coated with iron oxide in a reflecting envelope[^336-38] |
 | 14395 | Lummer and Pringsheim | 3 February 1899 | five times the mean $\lambda_mT=2879$ of series I |
-| 14440 | Wanner and Paschen | reported February and April 1899 | isochromates between 0.48 and 0.67 μ, by photometry[^336-38] |
 | 14455, greatest error 40 | Paschen | 27 April 1899 | five times $\lambda_mT=2891$ from four bolometers |
 | 13510 to 16510, then about 18500 | Lummer and Pringsheim | 3 February and 3 November 1899 | single isochromates at different wavelengths |
 | 26000 | Rubens, from Beckmann's measurements | 1899 | residual rays of fluorite at 24 and 32 μ |
@@ -1363,15 +1422,15 @@ By November 1899 the three laws had been tested on cavities, with different resu
 
 Later knowledge: the value of $c_2$ accepted today is 14388 μ·degree; the drift at long waves is taken up in Chapter 34.[^336-39]
 
-The paper of November closes its first part with a restraint. For low temperatures, from 373 to 723 degrees absolute, Paschen had found complete agreement between 2 and 9 μ; their own deviations grow with the temperature; and before giving a final judgment on the validity of the formula they hold it necessary to extend the experiments to a wider range of temperatures and wavelengths. On 2 February 1900 Pringsheim reported to the Physical Society on joint experiments at long waves.[^336-40] What Lummer and Pringsheim had printed by 3 November 1899 went no further than this: the deviations are of a systematic nature, and probably not accidental.
+The paper of November closes its first part with a restraint. For low temperatures, from 373 to 723 degrees absolute, Paschen had found complete agreement between 2 and 9 μ; their own deviations grow with the temperature; and before giving a final judgment on the validity of the formula they hold it necessary to extend the experiments to a wider range of temperatures and wavelengths. On 2 February 1900 Pringsheim reported to the Physical Society on joint experiments at long waves.[^336-40] In the paper presented on 3 November 1899 Lummer and Pringsheim claimed this much: the deviations are of a systematic nature and probably not accidental, and the cavity that they had used does not reproduce the formula exactly. On the validity of the formula they reserved a final judgment.
 
 ## 33.7 Berlin, 4 February 1897 to 7 July 1898. The reversed wave
 
 ### Situation
 
 <figure id="fig33-34" class="fig gallery">
-<a href="img/university-vienna-1890s.jpg"><img src="img/university-vienna-1890s.jpg" alt="The University of Vienna on the Ring. Photochrom of about 1890 to 1900." width="1006" height="736"></a>
-<figcaption><strong>Fig. 33.34.</strong> The University of Vienna on the Ring. Photochrom of about 1890 to 1900. <a href="https://www.loc.gov/pictures/item/2002708401/">Library of Congress</a></figcaption>
+<a href="img/university-vienna-1890s.jpg"><img src="img/university-vienna-1890s.jpg" alt="The main building of the University of Vienna on the Ring, not the physics institute in the Türkenstrasse. Photochrom of about 1890 to 1900. The photographer is not named; the Library of Congress reports no known restrictions, which is not an explicit mark of the public domain." width="1006" height="736"></a>
+<figcaption><strong>Fig. 33.34.</strong> The main building of the University of Vienna on the Ring, not the physics institute in the Türkenstrasse. Photochrom of about 1890 to 1900. The photographer is not named; the Library of Congress reports no known restrictions, which is not an explicit mark of the public domain. <a href="https://www.loc.gov/pictures/item/2002708401/">Library of Congress</a></figcaption>
 </figure>
 
 This section goes back from the measurements of November 1899 to February 1897. On 4 February 1897 Max Planck placed before the Berlin Academy the first of a series of papers, “Über irreversible Strahlungsvorgänge” (on irreversible processes of radiation). Planck's textbook of thermodynamics, finished two months later, took the second law from experience (§31.8). The paper set out to derive one-way change from forces that lose no energy:[^337-1]
@@ -1429,9 +1488,11 @@ Charge is conserved, since $\dot\rho=-\dot f\,\partial h/\partial z=-\nabla\cdot
 **Theorem (reversal).** If $(\mathbf E,\mathbf H,f)$ solves (33.361) with the wall condition, then so does
 
 $$
-\mathbf E_u(\mathbf x,t)=\mathbf E(\mathbf x,-t),\quad
-\mathbf H_u(\mathbf x,t)=-\mathbf H(\mathbf x,-t),\quad
-f_u(t)=f(-t).\tag{33.362}
+\begin{gathered}
+\mathbf E_u(\mathbf x,t)=\mathbf E(\mathbf x,-t),\\
+\mathbf H_u(\mathbf x,t)=-\mathbf H(\mathbf x,-t),\\
+f_u(t)=f(-t).
+\end{gathered}\tag{33.362}
 $$
 
 *Proof.* From $f_u(t)=f(-t)$ follow $\rho_u(t)=\rho(-t)$, $\mathbf j_u(t)=-\mathbf j(-t)$ and $\ddot f_u(t)=\ddot f(-t)$. In the first equation the left side is $\nabla\times\mathbf E$ taken at $-t$. On the right, $\partial\mathbf H_u/\partial t$ is $\dot{\mathbf H}$ taken at $-t$, with two changes of sign that cancel. So the right side is $-\dot{\mathbf H}(-t)/c$, and the equation at $t$ is the original equation at $-t$. In the second equation the left side changes sign, $-\nabla\times\mathbf H(-t)$; on the right, $\dot{\mathbf E}_u(t)=-\dot{\mathbf E}(-t)$ and $\mathbf j_u(t)=-\mathbf j(-t)$ both change sign. The two equations for the divergences and the resonator equation keep their form, and $\mathbf n\times\mathbf E_u=0$ on the wall. ∎
@@ -1439,12 +1500,17 @@ $$
 The reversed motion is the only motion that starts from the reversed state. To show this, take the energy
 
 $$
-W=\frac1{8\pi}\int_V(\mathbf E^2+\mathbf H^2)\,d^3x+\tfrac12\left(Kf^2+L\dot f^2\right).\tag{33.363}
+\begin{aligned}
+W={}&\frac1{8\pi}\int_V(\mathbf E^2+\mathbf H^2)\,d^3x\\
+&{}+\tfrac12\,(Kf^2+L\dot f^2).
+\end{aligned}\tag{33.363}
 $$
 
 By the first two equations, $\mathbf E\cdot\dot{\mathbf E}+\mathbf H\cdot\dot{\mathbf H}=-c\,\nabla\cdot(\mathbf E\times\mathbf H)-4\pi\,\mathbf E\cdot\mathbf j$. The integral of the first term is a flux through the wall, and $(\mathbf E\times\mathbf H)\cdot\mathbf n=(\mathbf n\times\mathbf E)\cdot\mathbf H=0$ there. Hence the field loses energy at the rate $\int\mathbf E\cdot\mathbf j\,d^3x=\dot f\int E_zh\,d^3x$. By the last equation this is the rate $\dot f\,(L\ddot f+Kf)$ at which the resonator gains it. So $dW/dt=0$. The equations are linear, so the difference of two solutions is a solution. If two solutions agree at one instant, the difference has $W=0$ then, hence always, and every term of $W$ is nonnegative. The two solutions are the same. That a solution exists for the given start is assumed here and not proved.
 
 The theorem has a consequence that goes beyond the example of the plane wave. Call the *state* at time $t$ the set $X=(\mathbf E,\mathbf H,f,\dot f)$, and let $\mathsf TX=(\mathbf E,-\mathbf H,f,-\dot f)$ be the reversed state. Let $\mathcal A$ be a set of solutions that contains with each solution its reverse (33.362), and let $S$ be a function of the state with $S(\mathsf TX)=S(X)$. Energies, squares of field strengths and sums over all directions of intensities are functions of this kind.
+
+A solution on an interval of time has its reverse on the mirrored interval.
 
 **Corollary.** If $S(X(t))$ never decreases along any solution in $\mathcal A$, then $S$ is constant along every solution in $\mathcal A$.
 
@@ -1462,15 +1528,20 @@ Planck replied in the next session of the class, 21 days after the objection:[^3
 
 > “Der BOLTZMANN'sche Einwand bezieht sich also auf einen singulären Fall, der in meiner Theorie von vorneherein ausdrücklich ausgeschlossen ist”
 
-In this book's translation: Boltzmann's objection thus refers to a singular case that my theory expressly excludes from the outset. In formulas, the field near the resonator is a sum $f(t-r/c)/r+g(t+r/c)/r$ of an outgoing and an incoming wave. The condition of finiteness forces $g=0$, and Planck called this statement in a certain sense the core of the theory. The paper ends by preferring its own way to the view that puts the conditions of irreversibility “ausschliesslich in den Anfangszustand der Welt”, exclusively in the initial state of the world.[^337-6]
+In this book's translation: Boltzmann's objection thus refers to a singular case that my theory expressly excludes from the outset. In formulas, the field near the resonator is a sum $f(t-r/c)/r+g(t+r/c)/r$ of an outgoing and an incoming wave. Planck assigned the incoming wave $g$ to the exciting wave, which must be finite, and concluded that $g=0$; Planck called this statement in a certain sense the core of the theory. The paper ends by preferring its own way to the view that puts the conditions of irreversibility “ausschliesslich in den Anfangszustand der Welt”, exclusively in the initial state of the world.[^337-6]
 
 The argument has a gap, and this book's step shows it. Let the original motion have the exciting wave $F^p(t,r)$, finite at $r=0$, and the outgoing wave $f(t-r/c)/r$ of the resonator. In the reversed motion the total is $F^p(-t,r)+f(-t-r/c)/r$. Put $g(s)=f(-s)$, so that the second term is $g(t+r/c)/r$, incoming. In the reversed motion the resonator has the moment $g(t)$, and a resonator that vibrates sends out the wave $g(t-r/c)/r$. The exciting wave is what remains of the total after this wave is taken away:
 
 $$
-F^p(-t,r)+\frac{g(t+r/c)-g(t-r/c)}{r}\;\xrightarrow{\;r\to0\;}\;F^p(-t,0)+\frac{2}{c}\,g'(t).\tag{33.364}
+\begin{gathered}
+F^p(-t,r)\\
+{}+\frac{g(t+r/c)-g(t-r/c)}{r}\\
+\xrightarrow{\;r\to0\;}\;F^p(-t,0)\\
+{}+\frac{2}{c}\,g'(t).
+\end{gathered}\tag{33.364}
 $$
 
-It is finite and continuous if $f$ has a continuous derivative. The incoming wave alone is singular at the center, but the incoming wave alone is not the exciting wave. The side condition therefore does not exclude the reversed motion. Planck had noted that in the reversed motion the resonator would have to do nothing but soak up spherical waves, against the theory's rule that a vibrating resonator always sends waves out. The communication of December 1897 itself writes the exciting wave as a difference of this kind (part 5). The split (33.364) removes this conflict too: the resonator sends out a wave and receives a stronger one.
+The difference of the two waves in $g$ has the form of a primary wave with $\varphi(t)=-g(t)$, so by (33.367) (part 5) its field at the center is $-4g'''(t)/3c^3$, beside that of $F^p$. Function and field stay finite and continuous if $f$ has a continuous third derivative. The incoming wave alone is singular at the center, but the incoming wave alone is not the exciting wave. The side condition therefore does not exclude the reversed motion. Planck had noted that in the reversed motion the resonator would have to do nothing but soak up spherical waves, against the theory's rule that a vibrating resonator always sends waves out. The communication of December 1897 itself writes the exciting wave as a difference of this kind (part 5). The split (33.364) removes this conflict too: the resonator sends out a wave and also takes energy from the exciting wave; where it lost energy in the forward motion, it gains energy in the reversed one.
 
 #### 4. Boltzmann's second note, 18 November 1897
 
@@ -1526,7 +1597,7 @@ The term with $\dddot f$ is the reaction of the emitted radiation. It is the onl
 
 **The solution is fixed.** Given $\varphi$ from $t=0$ to $t=\tau$ and the values of $f$, $\dot f$ and $\ddot f$ at $t=0$, (33.368) gives $f$ up to $\tau$; then (33.366) gives $\varphi$ up to $2\tau$; then (33.368) gives $f$ up to $2\tau$; and so on by turns. The print needs only $f(0)$ and $f'(0)$, because it first reduces (33.368) to an equation of the second order.[^337-13]
 
-**The claim.** Planck then asked what a reversal at $t=0$ would need. The electric force at every point at time $t$ must equal the force at $-t$. So the resonator must have the moment $f_u(t)=f(-t)$. Planck also required the exciting force to reverse, $E^p_u(t)=E^p(-t)$, which by (33.367) means $\varphi_u(t)=-\varphi(-t)$. These two functions do not satisfy (33.366), and Planck concluded[^337-15]
+**The claim.** Planck then asked what a reversal at $t=0$ would need. The electric force at every point at time $t$ must equal the force at $-t$. So the resonator must have the moment $f_u(t)=f(-t)$. Planck also required the exciting force to reverse, $E^p_u(t)=E^p(-t)$, which by (33.367) holds for $\varphi_u(t)=-\varphi(-t)$. These two functions do not satisfy (33.366), and Planck concluded[^337-15]
 
 > “dass eine Umkehrung des hier behandelten Strahlungsvorgangs absolut ausgeschlossen ist.”
 
@@ -1539,9 +1610,9 @@ The term with $\dddot f$ is the reaction of the emitted radiation. It is the onl
 <figcaption><strong>Fig. 33.36.</strong> Modern reconstruction, a schematic of (33.369). The moment of the reversed motion is that of the forward motion read backward in time. Rings and traces are not computed fields. </figcaption>
 </figure>
 
-Boltzmann answered 77 days later, under the title “Über vermeintlich irreversible Strahlungsvorgänge” (on supposedly irreversible processes of radiation). Planck had integrated Maxwell's equations for a special case by a very interesting method, Boltzmann wrote, but the conclusion did not follow:[^337-16]
+Boltzmann answered 77 days later, under the title “Über vermeintlich irreversibele Strahlungsvorgänge” (on supposedly irreversible processes of radiation). Planck had integrated Maxwell's equations for a special case by a very interesting method, Boltzmann wrote, but the conclusion did not follow:[^337-16]
 
-> “Daß er aber aus seinen Formeln die Irreversibilität des betreffenden Vorganges ableiten zu können glaubt, scheint mir auf einem Versehen zu beruhen, wie ich im folgenden zeigen will.”
+> “Dass er aber aus seinen Formeln die Irreversibilität des betreffenden Vorganges ableiten zu können glaubt, scheint mir auf einem Versehen zu beruhen, wie ich im Folgenden zeigen will.”
 
 In this book's translation: but that Planck believes the irreversibility of this process can be derived from these formulas seems to me to rest on an oversight, as I will show in what follows. The reversed motion is given by[^337-17]
 
@@ -1568,13 +1639,13 @@ $$
 
 Boltzmann closed with a case in which the difference is the whole force. A resonator vibrates at first, and the unbounded medium around it is at rest. Waves go out, and the resonator soon comes close to rest, while no exciting force ever acts on it. Now reverse. The waves run in and set it vibrating.[^337-18]
 
-> “Während also beim direkten Vorgange die erregenden elektrischen Kräfte fehlen, sind sie beim umgekehrten vorhanden.”
+> “Während also beim directen Vorgange die erregenden elektrischen Kräfte fehlen, sind sie beim umgekehrten vorhanden.”
 
 (This book's translation: thus while the exciting electric forces are absent in the direct process, they are present in the reversed one.)
 
 #### 7. The second requirement
 
-Planck's second property, no return to an earlier state, meets a difficulty of its own. The communication of December 1897 states that return is possible only for waves that are “tuned” to the system of sphere and resonator, and that in all other cases an exact or approximate return is excluded.[^337-19] The following theorem is modern and is this book's.
+Planck's second property, no return to an earlier state, is stated with a limit of time. The communication of December 1897 says that a return is possible only for waves that are “tuned” to the system of sphere and resonator. For other waves, with a finite but not too small number of partial vibrations, an approximate return is excluded “für alle Zeiten, auf die überhaupt die vorliegenden Gleichungen einen Schluss gestatten” (for all times about which the present equations permit any conclusion at all). The equations hold only below the time $\tau^2/\tau_0$, where $\tau_0$ is the period of the resonator's own vibration, and Planck argues that the time of return in general grows very fast with the number of partial vibrations, so that it passes this bound already for a moderate number.[^337-19] The following theorem is modern and is this book's. It shows what the exact system does without the limit of time.
 
 *Premises.* The conservative linear system, field and resonator together, has a complete set of normal modes with discrete angular frequencies $\omega_1,\omega_2,\ldots$ (some may be zero). The state is then a list of complex numbers $z_k(t)=z_k(0)\,e^{-i\omega_kt}$, and the energy is $W=\sum_k|z_k|^2<\infty$. That a sphere with a resonator has such a set is assumed here, not proved.
 
@@ -1584,9 +1655,9 @@ $$
 \sum_k|z_k(t)-z_k(0)|^2<\varepsilon^2 .\tag{33.370}
 $$
 
-*Proof.* Choose $N$ so large that the modes above $N$ carry less than $\varepsilon^2/8$ of the energy. Each term $|z_k(t)-z_k(0)|^2$ is at most $4|z_k(0)|^2$, so these modes add less than $\varepsilon^2/2$ to the sum at any time. For the first $N$ modes choose a whole number $M$ with $(2\pi/M)^2W<\varepsilon^2/2$, and a time $T_1>T_0$. Look at the points with coordinates $\omega_knT_1/2\pi$, $k=1,\ldots,N$, each reduced to its fractional part, for $n=0,1,\ldots,M^N$. Cut the unit cube into $M^N$ equal boxes. There are $M^N+1$ points, so two of them, with numbers $n<n'$, share a box. Put $t=(n'-n)T_1$, which is at least $T_1$. Each $\omega_kt$ then differs from a whole multiple of $2\pi$ by less than $2\pi/M$, so $|e^{-i\omega_kt}-1|<2\pi/M$. The first $N$ modes add less than $(2\pi/M)^2W<\varepsilon^2/2$. ∎
+*Proof.* Choose $N$ so large that $\sum_{k>N}|z_k(0)|^2<\varepsilon^2/8$. Each term $|z_k(t)-z_k(0)|^2$ is at most $4|z_k(0)|^2$, so these modes add less than $\varepsilon^2/2$ to the sum at any time. For the first $N$ modes choose a whole number $M$ with $(2\pi/M)^2W<\varepsilon^2/2$, and a time $T_1>T_0$. Look at the points with coordinates $\omega_knT_1/2\pi$, $k=1,\ldots,N$, each reduced to its fractional part, for $n=0,1,\ldots,M^N$. Cut the unit cube into $M^N$ equal boxes. There are $M^N+1$ points, so two of them, with numbers $n<n'$, share a box. Put $t=(n'-n)T_1$, which is at least $T_1$. Each $\omega_kt$ then differs from a whole multiple of $2\pi$ by less than $2\pi/M$, so $|e^{-i\omega_kt}-1|<2\pi/M$. The first $N$ modes add less than $(2\pi/M)^2W<\varepsilon^2/2$. ∎
 
-Under the premises, every state of finite energy returns as closely as one likes, measured by the energy of the difference, whether it is tuned or not. The theorem concerns the exact linear system for all times. It does not say that the return falls inside the range of times to which Planck had restricted the statements, and the count of boxes $M^N$ shows how large the wait may become (compare §31.7). It bears out the second and third of Boltzmann's points of November: from mechanical models of the ether, and from a version of the equations with finite differences, Boltzmann had argued that such returns occur. The proof here needs neither.
+Under the premises, every state of finite energy returns as closely as one likes, measured by the energy of the difference, whether it is tuned or not. The theorem concerns the exact linear system for all times. It gives no return time inside the range for which Planck had claimed the exclusion, and so does not contradict that claim; the count of boxes $M^N$ gives only an upper bound for the wait, which grows exponentially with the number $N$ of modes kept (compare §31.7). It bears out the second and third of Boltzmann's points of November: from mechanical models of the ether, and from a version of the equations with finite differences, Boltzmann had argued that such returns occur. The proof here needs neither.
 
 #### 8. The concession, 7 July 1898
 
@@ -1625,17 +1696,17 @@ $$
 P_{a,u}(t)=-P_a(-t)+2P_e(-t).
 $$
 
-For the resonator that rings down with no exciting wave, $P_a=0$, so the reversed wave delivers twice the power that the resonator sends out. The energy grows. The power delivered is $4\sigma\nu_0$ times the energy of the resonator itself (by this book's average of $\dot f^2$ over a period, $P_e=2\sigma\nu_0U$ in the mean). A natural wave delivers a mean power fixed by its own intensity, whatever the resonator does. The reversed wave is fixed by the state of the resonator: it is tuned in the sense of the definition. In a steady state, by contrast, the mean of $P_a$ equals the mean of $P_e$, so $P_{a,u}$ has the same mean as $P_a$, and the balance of energy does not tell the two directions apart. This is why the new theorem of the paper speaks of radiation of variable intensity:[^337-25]
+For the resonator that rings down with no exciting wave, $P_a=0$, so the reversed wave delivers twice the power that the resonator sends out. The energy grows. The power delivered is $4\sigma\nu_0$ times the energy of the resonator itself (by this book's average of $\dot f^2$ over a period, $P_e=2\sigma\nu_0U$ in the mean). A natural wave delivers a mean power fixed by its own intensity, whatever the resonator does. The reversed wave is fixed by the state of the resonator. It is therefore not natural radiation in the sense of the model of §33.8; this book has not tested it against the equations (69) of the paper. In a steady state, by contrast, the mean of $P_a$ equals the mean of $P_e$, so $P_{a,u}$ has the same mean as $P_a$, and the balance of energy does not tell the two directions apart. This agrees with the new theorem of the paper, which speaks of radiation of variable intensity:[^337-25]
 
 > “Wenn ein Resonator zu irgend einer Zeit durch natürliche Strahlung von veränderlicher Intensität erregt wird, so ist der Eintritt des umgekehrten Vorgangs für alle späteren Zeiten absolut ausgeschlossen, so lange die erregende Welle die Eigenschaften der natürlichen Strahlung behält”.
 
 (This book's translation: if a resonator is excited at some time by natural radiation of variable intensity, then the occurrence of the reversed process is absolutely excluded for all later times, so long as the exciting wave keeps the properties of natural radiation.) The last clause carries the weight. It fits the corollary of part 2: the set of natural motions is not closed under reversal.
 
-**The gap that the paper names.** The clause has to hold for all later times, and the paper itself says that its solution cannot guarantee this. The integral expressions on which all the calculations rest “unmöglich für alle Zeiten den Bedingungen (69) der natürlichen Strahlung entsprechen”: they cannot satisfy the conditions for all times; sooner or later they will fail them. Planck's reply in the same section is that these expressions are approximations for limited times only, and that a resonator given by frequency and damping alone does not have a definite solution for all times. If irreversibility is to hold for all times in closed spaces, its ground must then lie also in finer properties of the radiating centers, of which one could learn only by measuring the single vibrations.[^337-26] So the hypothesis is not derived, and no proof is given that any field keeps it for all times.
+**An objection that the paper raises and answers.** The clause has to hold for all later times. Planck saw no obstacle to assuming this, and raised an obvious doubt against it: the integral expressions on which all the calculations rest “unmöglich für alle Zeiten den Bedingungen (69) der natürlichen Strahlung entsprechen” (cannot possibly satisfy the conditions of natural radiation for all times); sooner or later they will fail them. The doubt, Planck answered, rests on a false premise. The integral expressions are approximations for limited times only, and a resonator given by frequency and damping alone does not have a definite solution for all times. So the doubt is no obstacle in principle. It gives a result instead: if irreversibility is to hold for all times in closed spaces, its ground must lie also in finer properties of the radiating centers, of which one could learn only by measuring the single vibrations.[^337-26] The answer removes the objection. It does not derive the hypothesis, and it gives no proof that any field keeps it for all times.
 
 ### Consequence
 
-In 518 days, from February 1897 to July 1898, the source of the one-way change moved. In February 1897 it was to be the resonator, under equations without friction. In July 1897 it was a condition of finiteness at the center, which (33.364) shows to be met by the reversed motion too. In December 1897 it was a proof that rested on the reversal of the exciting force. In July 1898 it is a hypothesis about the radiation that comes in. Boltzmann's third point of November 1897, a most probable state of disorder that can be overturned only in exceptional cases, stands near to this hypothesis, but no print read here says that Planck took it from there. What Planck wrote in the journal version of the series, received in November 1899, is an analogy. In gas theory the second law is saved by a special hypothesis: “Es ist dies in der Ausdrucksweise von L. Boltzmann die Hypothese der „molecularen Unordnung“” (in Boltzmann's way of speaking, the hypothesis of molecular disorder), and natural radiation between mirror walls would probably meet a very similar difficulty, if asked to hold without limit and if one looked closer into the nature of the oscillators.[^337-27] In recollections of 1945 Planck wrote that Boltzmann had held a tone of irritation toward Planck, both in publications and in private correspondence, on account of the earlier dispute with Zermelo; no letter between them of these years was found for this book.[^337-28]
+In 518 days, from February 1897 to July 1898, the source of the one-way change moved. In February 1897 it was to be the resonator, under equations without friction. In July 1897 it was a condition of finiteness at the center, which (33.364) shows to be met by the reversed motion too. In December 1897 it was a proof that rested on the reversal of the exciting force. In July 1898 it is a hypothesis about the radiation that comes in. Already on 17 June 1897 Boltzmann had written that pictures of dissipative phenomena made with electromagnetic waves would again need “der übrigens nicht neuen, sondern uralten Hypothese”, the hypothesis, not new but very old, that the initial states are ordered in a special way.[^337-3] Boltzmann's third point of November 1897, a most probable state of disorder that can be overturned only in exceptional cases, stands near to this hypothesis, but no print read here says that Planck took it from there. What Planck wrote in the journal version of the series, received in November 1899, is an analogy. In gas theory the second law is saved by a special hypothesis: “Es ist dies in der Ausdrucksweise von L. Boltzmann die Hypothese der „molecularen Unordnung“” (in Boltzmann's way of speaking, the hypothesis of molecular disorder), and natural radiation between mirror walls would probably meet a very similar difficulty, if asked to hold without limit and if one looked closer into the nature of the oscillators.[^337-27] In recollections of 1945 Planck wrote that Boltzmann had held a tone of irritation toward Planck, both in publications and in private correspondence, on account of the earlier dispute with Zermelo; no letter between them of these years was found for this book.[^337-28]
 
 The second law of §31.8 and the theory of gases had disagreed about exceptions. The radiation of July 1898 has a law of one direction as well, and it rests on a premise about disorder that the equations do not supply. The premise can still be useful: (33.371) relates the energy of a resonator to the intensity of the wave that excites it. What remains is to relate that energy to the intensity of the radiation around the resonator, and to ask what entropy belongs to it. That is the work of 18 May 1899.
 
@@ -1649,7 +1720,7 @@ The resonator had a history of its own. In a paper of 21 March 1895 Planck had s
 
 > “Dieselbe ist vielmehr angeregt worden durch die Frage nach den stationären Strahlungsvorgängen innerhalb eines mechanisch ruhenden Mediums, welches sich auf gleichmässiger constanter Temperatur befindet und von Körpern der nämlichen Temperatur umgeben ist.”
 
-In this book's translation: it was prompted rather by the question of the steady processes of radiation inside a medium at mechanical rest, which is at a uniform constant temperature and surrounded by bodies of the same temperature. This is the cavity of Kirchhoff (§33.1). A second paper, of 20 February 1896, gave the equation of a resonator that is damped only by its own radiation. Neither paper relates the energy of the resonator to the density of the radiation around it.[^338-3] With the hypothesis of natural radiation of July 1898 (§33.7) Planck could now make that relation. Three weeks before 18 May, on 27 April, Planck had presented to the Academy Friedrich Paschen's measurements of cavity radiation, with the constant of Wien's distribution law (§33.6).
+In this book's translation: it was prompted rather by the question of the steady processes of radiation inside a medium at mechanical rest, which is at a uniform constant temperature and surrounded by bodies of the same temperature. This is the cavity of Kirchhoff (§33.1). A second paper, of 20 February 1896, gave the equation of a resonator that is damped only by its own radiation. Neither paper relates the energy of the resonator to the density of the radiation around it.[^338-3] With the hypothesis of natural radiation of July 1898 (§33.7) Planck could now make that relation. Three weeks before 18 May, on 27 April, Planck had presented to the Academy Friedrich Paschen's measurements of cavity radiation, with the constant of Wien's distribution law (§33.6).[^338-22]
 
 > **Question.** What does the entropy of a resonator have to be, so that its equilibrium with radiation gives a spectrum?
 
@@ -1678,7 +1749,11 @@ $$
 where $Z$ is the component, along the dipole, of the electric field of the waves at the place of the resonator, and a dot means a derivative with respect to time. The energy of the resonator is[^338-5]
 
 $$
-U=\tfrac12K f^2+\tfrac12L\dot f^2,\qquad K=\frac{16\pi^4\nu^3}{3c^3\sigma},\qquad L=\frac{4\pi^2\nu}{3c^3\sigma}.\tag{33.423}
+\begin{gathered}
+U=\tfrac12K f^2+\tfrac12L\dot f^2,\\
+K=\frac{16\pi^4\nu^3}{3c^3\sigma},\\
+L=\frac{4\pi^2\nu}{3c^3\sigma}.
+\end{gathered}\tag{33.423}
 $$
 
 Here $K/L=4\pi^2\nu^2$, so the resonator has the frequency $\nu$. Multiplying (33.422) by $L\dot f$ gives $\dot U=Z\dot f-2\sigma\nu L\dot f^2$: the first term is the power taken from the field, the second the power sent out. The paper notes that the first can be negative, when $Z$ points against the current in the resonator.[^338-5]
@@ -1715,7 +1790,7 @@ $$
 Z(t)=\sum_k C_k\cos(2\pi\nu_kt-\vartheta_k),\tag{33.426}
 $$
 
-with fixed amplitudes $C_k$ and phases $\vartheta_k$ that are chosen independently and uniformly from 0 to $2\pi$. Averages over the choice of the phases are written $\langle\ \rangle$. The frequencies are so dense that sums over $k$ may be replaced by integrals, with $\sum_{\nu_k\in d\nu}C_k^2/2=S_E(\nu)\,d\nu$. The function $S_E$, the *spectral density* of the field, is nonnegative, bounded, has a finite integral, and is continuous at the frequency of the resonator, written $\nu_0$ in this part and the next. The equivalent of $\mathfrak J_\nu$ is $S_E$.
+with fixed amplitudes $C_k$ and phases $\vartheta_k$ that are chosen independently and uniformly from 0 to $2\pi$. Averages over the choice of the phases are written $\langle\ \rangle$. The frequencies are so dense that sums over $k$ may be replaced by integrals, with $\sum_{\nu_k\in d\nu}C_k^2/2=S_E(\nu)\,d\nu$. The function $S_E$, the *spectral density* of the field, is nonnegative, bounded, and is continuous at the frequency of the resonator, written $\nu_0$ in this part and the next. The equivalent of $\mathfrak J_\nu$ is $S_E$.
 
 The average of a product $\cos(2\pi\nu_kt-\vartheta_k)\cos(2\pi\nu_lt-\vartheta_l)$ over the phases is zero for $k\ne l$ and one half for $k=l$, at every instant. That is the whole use of the phases, and it is the point where natural radiation enters. One field with fixed phases loses the cross terms only in a mean over a time long against $1/|\nu_k-\nu_l|$. Over shorter times they stay, and the intensity fluctuates. Planck's hypothesis removes them at the level that a measurement can see.
 
@@ -1730,7 +1805,13 @@ $$
 The equation is linear, so the steady solution for (33.426) is the sum of these, each wave with its own phase. The transient dies as $e^{-\sigma\nu_0t}$ and is taken to be gone. The phase average removes the cross terms in $f^2$ and in $\dot f^2$, and
 
 $$
-\langle U\rangle=\int_0^\infty S_E(\nu)\,|H(\nu)|^2\,\frac{K+4\pi^2\nu^2L}{2}\,d\nu=\frac{3c^3}{32\pi^2\nu_0^2}\int_0^\infty S_E(\nu)\,w_\sigma(\nu)\,d\nu,\tag{33.427}
+\begin{gathered}
+\langle U\rangle\\
+=\int_0^\infty S_E(\nu)\,|H(\nu)|^2\\
+{}\times\frac{K+4\pi^2\nu^2L}{2}\,d\nu\\
+=\frac{3c^3}{32\pi^2\nu_0^2}\\
+{}\times\int_0^\infty S_E(\nu)\,w_\sigma(\nu)\,d\nu,
+\end{gathered}\tag{33.427}
 $$
 
 where
@@ -1761,7 +1842,7 @@ The field is isotropic and unpolarized, so the mean square of the component $Z$ 
 
 The relation (33.421) is for a steady field. Equation (33.424) says more: how the energy follows a field whose intensity changes slowly. The following proof of it is again this book's.
 
-*Premises.* Near the frequency $\nu$ of the resonator the field $Z$ is white noise: its values at different times are independent, and it delivers in a short time $dt$ a random push $\int Z\,dt$ with mean zero and variance $\tfrac12\mathfrak J(t)\,dt$. The intensity $\mathfrak J(t)$, the one-sided spectral density, changes little during one period. The push in $(t,t+dt)$ is independent of the earlier motion of the resonator.
+*Premises.* Replace the field $Z$ by white noise whose intensity is that of $Z$ near the frequency $\nu$ of the resonator; this is an idealization for a spectrum that is flat over a band much wider than $\sigma\nu$. Its values at different times are independent, and it delivers in a short time $dt$ a random push $\int Z\,dt$ with mean zero and variance $\tfrac12\mathfrak J(t)\,dt$. The intensity $\mathfrak J(t)$, the one-sided spectral density, changes little during one period. The push in $(t,t+dt)$ is independent of the earlier motion of the resonator.
 
 By (33.422) the push changes the velocity $\dot f$ by $\Delta=A\int Z\,dt$, with $A=3c^3\sigma/4\pi^2\nu$. The change of $\tfrac12L\dot f^2$ is $L\dot f\Delta+\tfrac12L\Delta^2$. The first term has mean zero, because the push is independent of $\dot f$. The second has the mean $\tfrac14LA^2\mathfrak J\,dt$. Since $LA=1$, the mean power delivered is $A\mathfrak J/4$, and
 
@@ -1794,7 +1875,7 @@ where $a$ and $b$ are two universal positive constants and $e$ is the base of th
 
 **Why it can serve as an entropy.** The paper proves that the total entropy of resonators and radiation never decreases in the processes of this theory, which it calls far from the most general; the proof uses the convex shape of $x\ln x$.[^338-13] The case that shows the mechanism is this book's.
 
-*Premises.* A mirror cavity holds, per unit volume, $n$ resonators of frequency $\nu$ with all orientations, far from each other. The radiation stays homogeneous, isotropic and unpolarized, and its density $u_\nu$ is nearly constant over a narrow band $\Delta\nu$ with which the resonators exchange energy. The band holds $u_\nu\Delta\nu$ energy per unit volume.
+*Premises.* A mirror cavity holds, per unit volume, $n$ resonators of frequency $\nu$ with all orientations, far from each other. The radiation stays homogeneous, isotropic and unpolarized, and its density $u_\nu$ is nearly constant over a narrow band $\Delta\nu$ with which the resonators exchange energy, and the exchanged energy is spread evenly over the band. The band holds $u_\nu\Delta\nu$ energy per unit volume.
 
 Write $u_\nu=8\pi\nu^2V/c^3$. Then $V$ is the energy that a resonator would have in balance with the present radiation, and by (33.424) $\dot U=2\sigma\nu\,(V-U)$. The entropy per volume of the radiation in the band is $(8\pi\nu^2/c^3)\,S(V)\,\Delta\nu$, so its change is $S'(V)$ times the change of its energy. Energy is conserved, so the radiation loses $n\,dU$. The total entropy therefore changes at the rate $n\dot U\,[S'(U)-S'(V)]$, and with $S'(U)=-(1/a\nu)\ln(U/b\nu)$,
 
@@ -1853,7 +1934,7 @@ $$
 \ln\frac{\varphi(\nu)}{\nu}-x\,\frac{f(\nu)}{\nu}=\ln g(x)+\mathrm{const}.\tag{33.435}
 $$
 
-The right side does not contain $\nu$. Comparing two values of $x$ shows that $f/\nu$ is constant, and then $\varphi/\nu$ is constant: $f=a\nu$, $\varphi=eb\nu$. So within this family the displacement law leaves only (33.430). The family is a choice. The search changes two functions inside the shape $U\ln U$; the paper states that any form of the distribution law that departs from this one leads to contradictions with the increase of entropy, and prints no proof of it.[^338-17] The conclusion is put as a belief that the search compels:[^338-18]
+The right side does not contain $\nu$. Comparing two values of $x$ shows that $f/\nu$ is constant, and then $\varphi/\nu$ is constant: $f=a\nu$, $\varphi=eb\nu$. So within this family the displacement law leaves only (33.430). The family is a choice. The search changes two functions inside the shape $U\ln U$; the paper states that any form of the distribution law that departs from the form with the two functions $f$ and $\varphi$ leads to contradictions with the increase of entropy, and prints no proof of it.[^338-17] The conclusion is put as a belief that the search compels:[^338-18]
 
 > “Ich glaube hieraus schliessen zu müssen, dass die im §17 gegebene Definition der Strahlungsentropie und damit auch das Wien'sche Energievertheilungsgesetz eine nothwendige Folge der Anwendung des Princips der Vermehrung der Entropie auf die elektromagnetische Strahlungstheorie ist und dass daher die Grenzen der Gültigkeit dieses Gesetzes, falls solche überhaupt existiren, mit denen des zweiten Hauptsatzes der Wärmetheorie zusammenfallen.”
 
@@ -1871,10 +1952,14 @@ The constants $a$ and $b$ are not derived. They are computed from two measuremen
 *First datum.* Ferdinand Kurlbaum had found in 1898 that 1 cm² of a black body at 100 °C sends into the air each second 0.01763 gram calories more than at 0 °C. By (33.434) the emission of a surface, $cu/4$, is $12\pi bT^4/c^2a^4$. With $c=3\cdot10^{10}$ cm/s and $419\cdot10^5$ erg for one calorie,
 
 $$
-\frac{12\pi b}{c^2a^4}\,(373^4-273^4)=0.01763\cdot419\cdot10^5,\qquad\frac{b}{a^4}=1.278\cdot10^{15}.\tag{33.436}
+\begin{gathered}
+\frac{12\pi b}{c^2a^4}\,(373^4-273^4)\\
+=0.01763\cdot419\cdot10^5,\\
+\frac{b}{a^4}=1.278\cdot10^{15}.
+\end{gathered}\tag{33.436}
 $$
 
-*Second datum.* Paschen's constant of the exponent, $c_2=14455$ μ·°C, the mean of the best observations. With $c_2=ac$ it gives $a=0.4818\cdot10^{-10}$ s·°C, and then $b=6.885\cdot10^{-27}$ erg·s. From the printed inputs this book computes $b=6.8867\cdot10^{-27}$, higher by 2.6 parts in 10,000; the difference is a rounding.
+*Second datum.* Paschen's constant of the exponent, $c_2=14455$ μ·°C, the mean of the best observations. With $c_2=ac$ it gives $a=0.4818\cdot10^{-10}$ s·°C, and then $b=6.885\cdot10^{-27}$ erg·s. From the printed inputs this book computes $b=6.8867\cdot10^{-27}$, higher by 2.5 parts in 10,000; the difference is a rounding.
 
 The paper prints no uncertainty for $a$ or $b$. Paschen had estimated the largest possible error of $c_2$ at 40 (§33.6). Since $b$ goes as $a^4$, this alone is 1.1 percent in $b$. The choice of the measurement matters more. With 14395, five times the displacement constant of Lummer and Pringsheim of February 1899, $b$ becomes $6.773\cdot10^{-27}$; with 14955, their second value of the same paper, $7.890\cdot10^{-27}$. Both numbers are this book's. In later letters, $b$ is Planck's constant $h$ and $a$ is $h/k$; the present values differ from those of 1899 by 3.9 and 0.4 percent. In the paper of 1899, $b$ is a constant in a formula for an entropy.
 
@@ -1899,11 +1984,11 @@ The letter $f$ is here the constant of gravitation, not the dipole moment. Since
 </figure>
 ### Consequence
 
-The number of 18 May 1899 was issued in print on 1 June. It joins a relation that is proved, (33.421), to an entropy that is defined, (33.430). From the two follow Wien's distribution law, the fourth power with the right relation between energy and entropy, and two universal constants. The relation holds under premises of the model, with natural radiation as one of them. The entropy is a choice that the search of § 23 supports and does not prove.
+The number of 18 May 1899 was issued in print on 1 June. It joins a relation that is proved, (33.421), to an entropy that is defined, (33.430). From the two follow Wien's distribution law and the fourth power with the right relation between energy and entropy; two measurements fix the two universal constants. The relation holds under premises of the model, with natural radiation as one of them. The entropy is a choice that the search of § 23 supports and does not prove.
 
-After 18 May and before the journal version was received on 7 November 1899, Boltzmann made a remark to Planck by word of mouth. A footnote to the deduction of the intensity $\mathfrak J_\nu$ says that the deduction had been somewhat changed from the account of 18 May, “Dank einer mündlichen Bemerkung des Hrn. Boltzmann” (thanks to an oral remark of Mr. Boltzmann). The footnote gives no place and no day.[^338-21]
+After 18 May and before the journal version was received on 7 November 1899, Boltzmann made a remark to Planck by word of mouth. A footnote to the deduction of the intensity $\mathfrak J_\nu$ says that the deduction had been somewhat changed from the account of 18 May, “Dank einer mündlichen Bemerkung des Hrn. Boltzmann” (thanks to an oral remark of Mr. Boltzmann). The footnote gives no place and no day.[^338-21] The same version lists the measurements that confirm the law, and a footnote added in proof says that the last three works it cites, those of Lummer and Pringsheim, of Beckmann and of Rubens, find deviations from Wien's law.[^338-23]
 
-The claim stands at the end of the paper in its author's words: Wien's distribution law is “eine nothwendige Folge”, a necessary consequence, of the increase of entropy, and its limits are the limits of the second law. The measurements of the Reichsanstalt were now a test of both. The question that the claim leaves open for a reader is whether the increase of entropy leaves no other function for the entropy of a resonator.
+The measurements of the Reichsanstalt were now a test of Wien's law and, if the claim holds, of the second law too. The question that the claim leaves open for a reader is whether the increase of entropy leaves no other function for the entropy of a resonator.
 
 ## 33.9 Berlin, 2 February to March 1900. The premise that the second law does not give
 
@@ -1914,7 +1999,7 @@ The claim stands at the end of the paper in its author's words: Wien's distribut
 <figcaption><strong>Fig. 33.42.</strong> Page 37 of the <em>Verhandlungen</em>, 1900: the minutes of 2 February with Thiesen, Pringsheim and Planck. <a href="https://archive.org/details/verhandlungende01goog/page/n47">Internet Archive</a></figcaption>
 </figure>
 
-In May 1899 Max Planck had held that Wien's distribution law is a necessary consequence of the increase of entropy (§33.8). The ground was a search that had found no other entropy for a resonator. By then a drift had appeared in the measurements: Lummer and Pringsheim had found on 3 February 1899 that the constants of the formula, taken from their cavity, drifted with the wavelength, and on 3 November 1899 they wrote that the deviations between theory and observation were of a systematic nature, and that it had been made probable that they did not rest on accidental errors of observation (§33.6).
+In May 1899 Max Planck had held that Wien's distribution law is a necessary consequence of the increase of entropy (§33.8). The ground was a search that had found no other entropy for a resonator. The measurements had meanwhile shown a drift. Lummer and Pringsheim had found on 3 February 1899, before that claim, that the constants of the formula, taken from their cavity, drifted with the wavelength, and on 3 November 1899, after it, they wrote that the deviations between theory and observation were of a systematic nature, and that it had been made probable that they did not rest on accidental errors of observation (§33.6).
 
 The German Physical Society met on 2 February 1900 with E. Warburg in the chair. After a remark on heat conduction by H. Diesselhorst, M. Thiesen spoke on the law of black radiation, and Pringsheim gave an account of experiments made with Lummer on the radiation of the black body and of platinum at long waves. Planck followed. The minutes say that Planck discussed at length, in connection with the two lectures before, the premises of the theory of radiation, and told of[^339-1]
 
@@ -1953,14 +2038,20 @@ The paper that carries out the deduction is signed “Berlin, März 1900” and 
 
 (This book's translation: in either case one can speak of a disorder, and hence also of an entropy and a temperature of the resonator.) The word points to the molecular disorder of Boltzmann's theory of gases, with which Planck had compared natural radiation (§33.7).
 
-*The energy.* Around the resonator, take in the solid angle $d\Omega$ the two rays that fall on it with linear polarizations at right angles, of intensities $\mathfrak K$ and $\mathfrak K'$, and the two that leave on the other side, $\mathfrak K''$ and $\mathfrak K'''$. All are intensities per unit frequency at the resonator's frequency $\nu$. With $\theta$ the angle between ray and resonator, and $\omega$ the angle between the polarization of $\mathfrak K$ and the plane through ray and axis,[^339-6]
+*The energy.* Around the resonator, take in the solid angle $d\Omega$ the two rays that fall on it with linear polarizations at right angles, of intensities $\mathfrak K$ and $\mathfrak K'$, and the two that leave on the other side, $\mathfrak K''$ and $\mathfrak K'''$. All are intensities per unit frequency at the resonator's frequency $\nu$. With $\theta$ the angle between ray and resonator, and $\omega$ the angle between the electric field of the ray $\mathfrak K$ and the normal of the plane through ray and axis,[^339-6]
 
 $$
 \frac{dU}{dt}+\frac{3c^2\sigma}{4\pi\nu}\int d\Omega\,(\mathfrak K''+\mathfrak K'''-\mathfrak K-\mathfrak K')=0,\tag{33.481}
 $$
 
 $$
-\mathfrak K''=\mathfrak K\cos^2\omega+\mathfrak K'\sin^2\omega,\qquad\mathfrak K'''=(\mathfrak K\sin^2\omega+\mathfrak K'\cos^2\omega)\cos^2\theta+\frac{\nu^2U}{c^2}\sin^2\theta.\tag{33.482}
+\begin{gathered}
+\mathfrak K''=\mathfrak K\cos^2\omega\\
+{}+\mathfrak K'\sin^2\omega,\\
+\mathfrak K'''=\cos^2\theta\\
+{}\times(\mathfrak K\sin^2\omega+\mathfrak K'\cos^2\omega)\\
+{}+\frac{\nu^2U}{c^2}\sin^2\theta.
+\end{gathered}\tag{33.482}
 $$
 
 The wave whose electric field is across the resonator passes by. The other wave keeps the share $\cos^2\theta$ and receives in exchange the share $\sin^2\theta$ of $\nu^2U/c^2$, the intensity that would be in balance with the resonator.
@@ -1968,7 +2059,10 @@ The wave whose electric field is across the resonator passes by. The other wave 
 *The entropy.* The resonator has an entropy $S$, a function of its energy $U$ and of $\nu$. A ray has an entropy intensity $\mathfrak L$, a function of $\mathfrak K$ and $\nu$. Both functions are unknown. The entropies add, so the change of the total entropy $S_t$ that the resonator causes in the time $dt$ is
 
 $$
-dS_t=dS+\frac{3c^2\sigma}{4\pi\nu}\,dt\int d\Omega\,(\mathfrak L''+\mathfrak L'''-\mathfrak L-\mathfrak L').\tag{33.483}
+\begin{gathered}
+dS_t=dS+\frac{3c^2\sigma}{4\pi\nu}\,dt\\
+{}\times\int d\Omega\,(\mathfrak L''+\mathfrak L'''-\mathfrak L-\mathfrak L').
+\end{gathered}\tag{33.483}
 $$
 
 *The second law.* $dS_t$ is never negative.
@@ -1980,13 +2074,21 @@ $$
 Take a field that does not change in time, is unpolarized and is the same in all directions, $\mathfrak K=\mathfrak K'=\mathfrak K_0$. By (33.482), $\mathfrak K''=\mathfrak K_0$. Write $U_0=c^2\mathfrak K_0/\nu^2$ for the energy in balance with this field, and let the resonator have a little more or less, $U=U_0+\Delta U$. Then[^339-7]
 
 $$
-dU=-2\sigma\nu\,\Delta U\,dt,\qquad\mathfrak K'''=\mathfrak K_0+\frac{\nu^2}{c^2}\sin^2\theta\,\Delta U.\tag{33.484}
+\begin{gathered}
+dU=-2\sigma\nu\,\Delta U\,dt,\\
+\mathfrak K'''=\mathfrak K_0\\
+{}+\frac{\nu^2}{c^2}\sin^2\theta\,\Delta U.
+\end{gathered}\tag{33.484}
 $$
 
 Only $\mathfrak L'''$ differs from the entropy intensity of the incoming rays. Expand it to the second order in $\Delta U$ and integrate with $\int\sin^2\theta\,d\Omega=8\pi/3$ and $\int\sin^4\theta\,d\Omega=32\pi/15$. Expand $dS=S'(U)\,dU$ about $U_0$ as well. The result is
 
 $$
-dS_t=dU\left[S'(U_0)-\frac{d\mathfrak L}{d\mathfrak K}+\left(S''(U_0)-\frac{2\nu^2}{5c^2}\frac{d^2\mathfrak L}{d\mathfrak K^2}\right)\Delta U\right],\tag{33.485}
+\begin{gathered}
+dS_t=dU\,\bigg[S'(U_0)-\frac{d\mathfrak L}{d\mathfrak K}\\
+{}+\bigg(S''(U_0)\\
+{}-\frac{2\nu^2}{5c^2}\frac{d^2\mathfrak L}{d\mathfrak K^2}\bigg)\Delta U\bigg],
+\end{gathered}\tag{33.485}
 $$
 
 with the derivatives of $\mathfrak L$ taken at $\mathfrak K_0$. The sign of $dU$ is opposite to that of $\Delta U$, and $\Delta U$ may have either sign and be as small as one likes. The first term in the bracket therefore makes $dS_t$ negative for one of the two signs, unless it vanishes. So the second law requires $d\mathfrak L/d\mathfrak K=S'(U_0)$ at $\mathfrak K_0$.
@@ -2009,15 +2111,20 @@ The paper writes $f(U)$ for $\Phi(U)$. Since $dU\,\Delta U$ is negative, the sec
 
 #### 4. Nothing more follows
 
+<figure id="fig33-44" class="fig gallery">
+<a href="img/annalen-1900-p730-planck.jpg"><img src="img/annalen-1900-p730-planck.jpg" alt="Page 730 of the Annalen, 1900: equations (12) and (13), and the sentence that the increase of entropy alone allows no further conclusion." width="941" height="1500"></a>
+<figcaption><strong>Fig. 33.44.</strong> Page 730 of the <em>Annalen</em>, 1900: equations (12) and (13), and the sentence that the increase of entropy alone allows no further conclusion. <a href="https://archive.org/details/sim_annalen-der-physik_1900_1_4/page/n109">Internet Archive</a></figcaption>
+</figure>
+
 Here the paper takes back a sentence:[^339-9]
 
 > “Weitere Schlüsse auf den Wert der Entropie lassen sich aus dem Satze der Entropievermehrung allein nicht ziehen, weder in dem hier betrachteten speciellen, noch in dem allgemeineren Falle, dass sich der Resonator in einem beliebigen Strahlungsfelde befindet.”
 
-(This book's translation: no further conclusions about the value of the entropy can be drawn from the principle of the increase of entropy alone, neither in the special case considered here nor in the more general case that the resonator is in an arbitrary field of radiation.) Every positive $\Phi$, the paper states, makes the general change (33.483) positive; the proof would take too much space. A footnote says that Thiesen's formula satisfies the condition too. The paper concludes that the remark in the last but one paragraph of § 23 of the earlier work needs a correction.[^339-9] In the journal version of that work the paragraph states that every distribution law departing from Wien's form leads to contradictions with the increase of entropy. The claim of necessity rested on it.[^339-10]
+(This book's translation: no further conclusions about the value of the entropy can be drawn from the principle of the increase of entropy alone, neither in the special case considered here nor in the more general case that the resonator is in an arbitrary field of radiation.) Every positive $\Phi$, the paper states, makes the general change (33.483) positive; the proof would take too much space. A footnote says that Thiesen's formula satisfies the condition too. The paper concludes that the remark in the last but one paragraph of § 23 of the earlier work needs a correction.[^339-9] In the journal version of that work the paragraph states that every distribution law that departs from the form with two free functions of the frequency, at which Wien had first arrived, leads to contradictions with the increase of entropy. The claim of necessity rested on it.[^339-10]
 
 The proof that the paper does not print is short. It is this book's.
 
-**Theorem.** In the natural field of the paper, let $S$ be concave and differentiable for positive energies, let $\mathfrak L$ be given by (33.486), and let $U$, $\mathfrak K$ and $\mathfrak K'$ be positive. Then $dS_t\ge0$ in (33.483), for rays of any intensities in all directions.
+**Theorem.** In the natural field of the paper, let $S$ be concave and differentiable for positive energies, let $\mathfrak L$ be given by (33.486), let $U$ be positive, and let the intensities in all directions lie between two positive bounds. Then $dS_t\ge0$ in (33.483), for all such rays.
 
 *Proof.* Measure each ray by the resonator energy that would balance it: $x=c^2\mathfrak K/\nu^2$, and likewise $x'$, $x''$, $x'''$. Put $z=x\sin^2\omega+x'\cos^2\omega$, the part that the resonator can take up. Then (33.482) reads $x''+z=x+x'$ and $x'''=z\cos^2\theta+U\sin^2\theta$. So (33.481) becomes
 
@@ -2028,7 +2135,11 @@ $$
 and (33.483) becomes
 
 $$
-\frac{dS_t}{dt}=S'(U)\,\frac{dU}{dt}+\frac{3\sigma\nu}{4\pi}\int d\Omega\,\big[S(x'')+S(x''')-S(x)-S(x')\big].\tag{33.489}
+\begin{gathered}
+\frac{dS_t}{dt}=S'(U)\,\frac{dU}{dt}\\
+{}+\frac{3\sigma\nu}{4\pi}\int d\Omega\,\big[S(x'')\\
+{}+S(x''')-S(x)-S(x')\big].
+\end{gathered}\tag{33.489}
 $$
 
 Concavity is used three times. For the two weighted means $x''$ and $z$ of $x$ and $x'$ it gives, on adding, $S(x'')+S(z)\ge S(x)+S(x')$. For the weighted mean $x'''$ of $z$ and $U$ it gives $S(x''')\ge\cos^2\theta\,S(z)+\sin^2\theta\,S(U)$. Together,
@@ -2039,14 +2150,9 @@ $$
 
 Last, a concave function lies below its tangent, $S(z)\le S(U)+S'(U)(z-U)$, so the right side is at least $S'(U)\sin^2\theta\,(U-z)$. By (33.488) the integral in (33.489), with its factor, is then at least $-S'(U)\,dU/dt$. Hence $dS_t/dt\ge0$. ∎
 
-So the increase of entropy, for this resonator in any natural field, holds for every concave $S$. It chooses none of them.
+So the increase of entropy, for this resonator in any natural field whose intensities lie between two positive bounds, holds for every concave $S$. It chooses none of them.
 
 #### 5. The new premise
-
-<figure id="fig33-44" class="fig gallery">
-<a href="img/annalen-1900-p730-planck.jpg"><img src="img/annalen-1900-p730-planck.jpg" alt="Page 730 of the Annalen, 1900: the step on which Planck builds." width="941" height="1500"></a>
-<figcaption><strong>Fig. 33.44.</strong> Page 730 of the <em>Annalen</em>, 1900: the step on which Planck builds. <a href="https://archive.org/details/sim_annalen-der-physik_1900_1_4/page/n109">Internet Archive</a></figcaption>
-</figure>
 
 To fix the function the paper turns to many resonators. Put $n$ resonators, equal in all respects, into the stationary field, and let the same processes run in each, independently. Their energy, its excess and its change are $U_n=nU$, $\Delta U_n=n\,\Delta U$ and $dU_n=n\,dU$, and their entropy is $S_n=nS$. The paper first rejects a tempting guess, that $S_n$ depends on $U_n$ as $S$ does on $U$: no physical reason supports it, since an entropy by itself has no physical meaning. Only its increase has one. The premise is then laid on the increase:[^339-11]
 
@@ -2054,13 +2160,13 @@ To fix the function the paper turns to many resonators. Put $n$ resonators, equa
 
 In this book's translation: for the necessary physical connection between change of energy and increase of entropy would hardly be conceivable if one were unwilling to assume that the increase of entropy in the radiation of the $n$ resonators considered is completely determined by their energy $U_n$, its deviation $\Delta U_n$ from the stationary value and the change of energy $dU_n$ in the time $dt$, and that in consequence the amount of the increase is obtained also by putting $U_n$ everywhere for $U$ in expression (13). Expression (13) of the print is (33.487).
 
-The increase is also $n$ times that of one resonator. The two expressions give $dU_n\,\Delta U_n\,\Phi(U_n)=n\,dU\,\Delta U\,\Phi(U)$, that is,
+The increase is also $n$ times that of one resonator. The two expressions give $dU_n\,\Delta U_n\,\Phi(U_n)=n\,dU\,\Delta U\,\Phi(U)$, that is, for every whole number $n$ and every $U>0$,
 
 $$
-\Phi(nU)=\frac{\Phi(U)}{n}\qquad\text{for every whole number }n\text{ and every }U>0.\tag{33.490}
+\Phi(nU)=\frac{\Phi(U)}{n}.\tag{33.490}
 $$
 
-**Solution.** The paper states that the solution is a constant divided by $U$, and notes that the restriction to whole $n$ does no harm. One premise is needed: $\Phi$ is continuous. Apply (33.490) at $U/n$ to get $\Phi(U/n)=n\,\Phi(U)$. Then at $mU/n$ it gives $\Phi(mU/n)=(n/m)\,\Phi(U)$ for all whole $m$ and $n$. So $\Phi(q)=\Phi(1)/q$ for rational $q$, and by continuity for all positive $q$. ∎ Two integrations of $\tfrac35S''=-\Phi$ then give, with positive $\alpha$ and $\beta$ that may depend on $\nu$, and without an additive constant,
+**Solution.** The paper states that the solution is a constant divided by $U$, and notes that the restriction to whole $n$ does no harm. The proof uses that $\Phi$ is continuous, which the premise of smoothness gives. Apply (33.490) at $U/n$ to get $\Phi(U/n)=n\,\Phi(U)$. Then at $mU/n$ it gives $\Phi(mU/n)=(n/m)\,\Phi(U)$ for all whole $m$ and $n$. So $\Phi(q)=\Phi(1)/q$ for rational $q$, and by continuity for all positive $q$. ∎ Two integrations of $\tfrac35S''=-\Phi$ then give, with positive $\alpha$ and $\beta$ that may depend on $\nu$, and without an additive constant,
 
 $$
 S=-\alpha U\ln(\beta U).\tag{33.491}
@@ -2084,15 +2190,23 @@ $$
 
 Then $dU_n\,\Delta U_n\,\Phi_n(U_n)=n\,dU\,\Delta U\,\Phi(U)$ is an identity. It holds for every positive $\Phi$. Additivity and the increase of entropy are both satisfied, and no condition on $\Phi$ results.
 
-The sentence quoted above can thus be read in two ways. First: for a given number $n$, the increase is determined by $U_n$, $\Delta U_n$ and $dU_n$. This is true for every $\Phi$, by (33.492). Second: it is determined by these three whatever the number is, so that the system has the same function as one resonator, $\Phi_n=\Phi$. Planck's step (33.490) needs the second. It is a premise of its own. It says that $n\,S(x/n)$ and $S(x)$ differ only by a term of the first degree in $x$, for every $n$. No step from the second law leads there.
+The sentence quoted above can thus be read in two ways. First: for a given number $n$, the increase is determined by $U_n$, $\Delta U_n$ and $dU_n$. This is true for every $\Phi$, by (33.492). Second: it is determined by these three whatever the number is, so that the system has the same function as one resonator, $\Phi_n=\Phi$. Planck's step (33.490) needs the second. It is a premise of its own. It says that $n\,S(x/n)$ and $S(x)$ differ only by a linear function of $x$ (a multiple of $x$ plus a constant), for every $n$. No step from the second law leads there.
 
 #### 7. A second function
 
-Take $\Phi(U)=\gamma/U^2$, with $\gamma$ a positive constant. It is positive, so the increase (33.487) is positive. Its $S$ is concave, so by the theorem of part 4 the general increase (33.483) is never negative. It satisfies the second law.
+Take $\Phi(U)=\gamma/U^2$, with $\gamma$ a positive constant. It is positive, so the increase (33.487) is positive. Its $S$ is concave, so by the theorem of part 4 the general increase (33.483) is never negative for intensities between two positive bounds. It satisfies the second law.
 
 It fails the premise. For $n=10$ the system has $\Phi_{10}(x)=10\,\gamma/x^2$, ten times $\Phi(x)$. In any unit of energy take $U=1$, $\Delta U=0.01$ and $dU=-0.001$. The ten resonators together gain the entropy $10\times10^{-5}\gamma=10^{-4}\gamma$. Planck's substitution, with $U_{10}=10$, $\Delta U_{10}=0.1$ and $dU_{10}=-0.01$, gives $10^{-5}\gamma$, one tenth of that. With $\Phi=\alpha'/U$, $\alpha'$ constant, both give $10^{-4}\alpha'$.
 
-So there is a function that obeys the second law and not the premise. The premise is what excludes it.
+So there is a function that obeys the second law and not the premise. Its spectrum, however, has an infinite total energy. Its entropy is $(5\gamma/3)\ln U$ plus a term linear in $U$. With the displacement law (33.181) this gives $g(y)=8\pi k/[c^3(y-\kappa)]$ with $y=\nu/T$ and constants $k>0$ and $\kappa\le0$. The integrand $y^3g(y)$ then grows as $y^2$, against the finite energy that (33.121) requires.
+
+A function that passes this test too, and still fails the premise, is the entropy of the spectrum (33.181) with $g(y)=y^{-1/2}e^{-ay}$, where $a$ is any positive constant. Here $g'<0$, and $\int_0^\infty y^3g(y)\,dy$ is finite, so the total energy is finite. By (33.421) the energy of the resonator is $U=\nu G(y)$ with $G=c^3g/8\pi$, and $G$ falls from infinity to zero as $y$ grows from zero to infinity. So every positive energy has one value of $y$. Since $dS/dU=1/T=y/\nu$, and $y$ falls as $U$ grows, $S$ is concave. One more derivative gives $S''=1/[\nu^2G'(y)]$, where $G'/G=-(a+1/(2y))$, so that
+
+$$
+\Phi=\frac{3}{5\,\nu\,U\,(a+1/(2y))}.
+$$
+
+By the theorem of part 4 this entropy satisfies the second law. The product $U\Phi$ changes with $U$, because $y$ changes with $U$. So (33.490) fails. The premise excludes a function that the second law, the displacement law and a finite total energy allow.
 
 #### 8. What the two laws leave open
 
@@ -2135,7 +2249,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $x$, $d$ | Any angle in Kirchhoff's identity for $\sin^4x$; $d$ before a quantity marks a small part of it. |
 | $K_\nu$, $B_\nu$, $u_\nu$ | Intensity of one polarization, and of both (erg/(cm² sr)); energy density per unit frequency (erg s/cm³). |
 | $E_\nu$, $A_\nu$, $E$, $A$ | Emissive power (as $B_\nu$) and absorbed fraction (a pure number). In the accounts of 1859 and 1860, $E$ and $A$ are these two quantities for the body $C$. |
-| $I_1$, $I_2$, $\Delta$, $\delta A$, $\Omega$, $\varepsilon$, $\eta$ | Intensities at the window from two cavities; net power (erg/s); area of the window (cm²); direction, with solid angle $d\Omega$ (sr); polarization; a small difference of temperature (K). |
+| $I_1$, $I_2$, $\Delta$, $\delta A$, $\Omega$, $\theta$, $\varepsilon$, $\eta$ | Intensities at the window from two cavities; net power (erg/s); area of the window (cm²); direction, with solid angle $d\Omega$ (sr); angle of the channel with the normal of a wall; polarization; a small difference of temperature (K). Subscripts 1 and 2 name the cavity. |
 | $\beta$ | Reflected intensity for each unit of power that falls on a unit of area (1/sr). |
 | $C$, $c$, $e$, $a$, $\Lambda$, $k$ | Print of 1859: two plates (where $c$ names a plate); emission and absorbed fraction of the plate $c$; the one wavelength of the plate $C$ (cm); $k=(1-A)(1-a)$. |
 | $J$, $e$, $w_1$, $w_2$, $s$ | Print of 1860: intensity of one polarization per unit wavelength; emission of a black body; areas of the two openings as seen along the pencil (cm²); their distance (cm). |
@@ -2168,7 +2282,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $t$, $t_0$, $t_1$, $t_2$, $f$, $\varphi$, $J$ | Boltzmann: absolute temperature; pressure of the radiation; emission of a unit of area of a black surface; heat equivalent of work. |
 | $a$, $v$, $w$ | In the cycle of March 1884: $a=Jc/\pi$; two volumes. In the cylinder, $a$ and $x$ are distances. |
 | $\psi$, $\vartheta$, $c$, $A$ | Energy in unit volume in units of work; angle of a ray with the normal; in (33.128) a constant of integration; in $\varphi=At^4$ a constant. |
-| $U$, $V$, $S$, $S_0$, $W$, $w$ | Energy of the whole cavity (J), volume (m³), entropy (J/K) and a constant in it; volume in (33.137); in subsection 6, $w$ is the constant in $p=wu$. |
+| $U$, $V$, $S$, $S_0$, $w$ | Energy of the whole cavity (J), volume (m³), entropy (J/K) and a constant in it; in subsection 6, $w$ is the constant in $p=wu$. |
 | $n_x$, $n_y$, $n_z$, $d\Omega$, $\Omega$ | Components of the unit vector along a ray; element of solid angle. |
 | $k$, $g$, $x$, $C_0$ | A function of the frequency in the conjecture of 1884; the function of (33.181); $x=\nu/T$; a constant. |
 
@@ -2197,12 +2311,13 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $v$, $w$, $N$ | Speed of a molecule and the parameter of Maxwell's law (cm/s); number of molecules in unit volume. |
 | $a_n$, $n$, $\Gamma$ | Coefficients of Wien's series, their index, and Euler's Gamma function. |
 | $\psi$, $y$, $g$, $x$ | Functions and variables of (33.181); $y=\lambda T$; $x=c_2/\lambda T$. |
+| $E_\nu$, $A_\nu$ | Emissive power and absorbed fraction, as in §33.1. |
 
 ### §33.6
 
 | Symbols | Meaning in this section |
 |---|---|
-| $a$, $f$, $\alpha_{\rm eff}$, $R$, $P$, $Q$, $dA$, $\theta$, $n$ | Subsection 1: absorbed fraction of the wall; area of the cap over the whole sphere; absorbed fraction of the opening; radius; two points; element of area; angle; index of a sum. |
+| $a$, $f$, $\alpha_{\rm eff}$ | Subsection 1: absorbed fraction of the wall ($A_w$ of §33.1); area of the cap over the whole sphere ($\sigma_h$ there); absorbed fraction of the opening. |
 | $D$, $C$, $T$ | Deflection of the galvanometer; constant of (33.303), not the $C$ of the spectrum; absolute temperature. |
 | $E$, $J$, $E_m$, $J_m$, $\lambda_m$ | Emission per unit wavelength in the measures of the observers, their greatest values, and the wavelength there (μ). |
 | $\theta$, $\Delta\theta$, $k$, $\tau$ | Angle in the spectrometer; angle subtended by slit and strip; an apparatus factor; fraction of light that survives. |
@@ -2223,6 +2338,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $X$, $\mathsf T$, $S$, $\mathcal A$, $t$ | State; operation of reversal; a function of the state; a set of solutions; time. |
 | $F$, $F^p$, $r$, $g$, $s$ | The function from which the field comes and its primary part; distance from the center (cm); $g(s)=f(-s)$. |
 | $R$, $\theta$, $\lambda$, $\sigma$ | Radius of the sphere (cm); angle with the axis; wavelength; logarithmic decrement. |
+| $\tau_0$ | Part 7: period of the resonator's own vibration (s). |
 | $\varphi$, $\tau$, $E^p$, $E_z$, $E_\theta$, $F_0$, $F_2$ | Function of the incoming spherical wave; $\tau=2R/c$ (s); exciting field at the resonator; components of the field; coefficients of an expansion. |
 | $\omega_k$, $z_k$, $k$, $N$, $M$, $n$, $n'$, $T_0$, $T_1$, $\varepsilon$ | Part 7: frequencies and amplitudes of the modes, their index, a cut, a number of boxes, counting numbers, times and a tolerance. |
 | $U$, $I_0$, $\nu_0$, $\Gamma$, $E$, $E_u$ | Energy of the resonator (erg); intensity of the exciting wave as normed in 1898; frequency of the resonator; $\Gamma=2\sigma\nu_0L$; exciting force in part 8. |
@@ -2239,7 +2355,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $C_k$, $\vartheta_k$, $\nu_k$, $\nu_l$, $k$, $l$, $S_E$, $\nu_0$, $\mathbf E$ | Amplitudes, phases and frequencies of the model field; their indices; its spectral density; frequency of the resonator; electric field. |
 | $H(\nu)$, $\mathrm{Re}$, $i$, $w_\sigma$, $b_0$, $s$, $\delta$ | Response of the resonator to a unit wave; real part; imaginary unit; a weight; $b_0=\sigma\nu_0/\pi$; a flat spectrum; a half width. |
 | $D$, $a$, $b$, $x$, $y$ | Letters of the lemma in part 4; there $a$ and $b$ are not Planck's constants. |
-| $Z$, $\Delta$, $t$ | A push and the change of velocity that it makes; time. |
+| $\int Z\,dt$, $\Delta$, $t$ | A push of the field and the change of velocity that it makes; time. |
 | $S$, $\mathfrak L_\nu$, $e$, $\ln$, $n$, $\Delta\nu$, $S_t$ | Entropy of a resonator (erg/degree); entropy intensity of one ray; base of natural logarithms; resonators in unit volume; a band; total entropy in unit volume. |
 | $T$, $\vartheta$, $a$, $b$, $C$, $c_2$, $g$, $E_\lambda$, $s$, $u$ | Absolute temperature, written $\vartheta$ in the print; Planck's two constants; constants of (33.241); function of (33.181); unpolarized intensity per unit wavelength; entropy and energy densities. |
 | $f(\nu)$, $\varphi(\nu)$ | In part 8, two positive functions of the frequency. |
@@ -2252,13 +2368,14 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $d$ | Sign of a differential. |
 | $U$, $U_0$, $\Delta U$, $S$, $S_t$, $T$ | Energy of one resonator; its value in balance with the steady field; the excess (erg); entropy; total entropy (erg/degree); temperature. |
 | $\mathfrak K$, $\mathfrak K'$, $\mathfrak K''$, $\mathfrak K'''$, $\mathfrak K_0$, $\mathfrak L$ | Intensities of linearly polarized rays; entropy intensity of one ray. |
-| $\theta$, $\omega$, $\Omega$, $t$, $\sigma$ | Angle of a ray with the axis of the resonator; angle of its polarization; solid angle; time; logarithmic decrement. |
+| $\theta$, $\omega$, $\Omega$, $t$, $\sigma$ | Angle of a ray with the axis of the resonator; angle between the electric field of the ray $\mathfrak K$ and the normal of the plane through ray and axis; solid angle; time; logarithmic decrement. |
 | $\Phi$ | $\Phi=-\tfrac35S''$; the print has $f(U)$. |
 | $x$, $x'$, $x''$, $x'''$, $z$ | $c^2\mathfrak K/\nu^2$ for the four rays (erg), and the part that the resonator can take up. |
 | $n$, $m$, $q$, $U_n$, $\Delta U_n$, $S_n$, $\Phi_n$ | Number of resonators; a second whole number; a rational number; the quantities of the system. |
 | $\alpha$, $\beta$, $\alpha'$, $\gamma$ | Positive constants. |
-| $\Sigma$, $h$, $G$, $g$, $y$, $E$, $\psi$ | Functions of one variable and their argument; in the quotation of Thiesen, $E$ is the intensity and $\psi$ the unknown function. |
-| $a$, $b$, $e$ | Planck's constants; base of natural logarithms. |
+| $\Sigma$, $h$, $G$, $g$, $y$, $E$, $\psi$ | Functions of one variable and their argument, with $y=\nu/T$ in part 7; in the quotation of Thiesen, $E$ is the intensity and $\psi$ the unknown function. |
+| $a$, $b$, $e$ | Planck's constants; base of natural logarithms. In the second function of part 7, $a$ is any positive constant. |
+| $k$, $\kappa$ | Constants of the spectrum that belongs to the first function of part 7. |
 
 ## Not found
 
@@ -2268,7 +2385,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 - **The slow mirror.** No document of 1893 on Helmholtz's hesitation was found. The recollection of Wien was read in a transcription that was not compared with the print. H. F. Weber's paper of 1888 was not opened.
 - **The formula of 1896.** The letters between Wien and Paschen were not found, and the prints do not settle which of the two had the formula first. Nothing read for this book shows that they met. Wien gives no mechanical or electrical ground for the two hypotheses on molecules.
 - **The cavities.** The papers of St. John, of Lummer with Kurlbaum and of Wanner with Paschen, and Beckmann's dissertation, were not opened. No uncertainty is printed for the constant of 1897 or for the constants of 1899 by Lummer and Pringsheim. For November 1899 no ordinates are printed for the lines of one wavelength, and no number for the stray light.
-- **Reversal.** The first printing of Boltzmann's third note was not seen. No letter between Planck and Boltzmann of 1897 to 1899 was found. No print read says that Planck took natural radiation from Boltzmann.
+- **Reversal.** No letter between Planck and Boltzmann of 1897 to 1899 was found. No print read says that Planck took natural radiation from Boltzmann.
 - **The resonator.** The paper of May 1899 prints no uncertainty for its two constants. The place and the day of Boltzmann's oral remark are not given.
 - **March 1900.** The minutes of 2 February give no formula. Planck states without a printed proof that every positive function $\Phi$ satisfies the second law in the general case.
 
@@ -2276,7 +2393,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 
 Each problem states its data and assumptions. Where a problem takes values from a section, it says so. Other numbers are set for the exercises; they are not measurements and are not claims about the past.
 
-**Problem 33.1. A hole in a hollow sphere (§33.1).** A hollow sphere of radius $R$ has an inner wall that absorbs the fraction $A_w$ of the light that strikes it and reflects the rest diffusely, with the same intensity in all directions. A hole takes the fraction $\sigma_h$ of the whole sphere surface; light that reaches it leaves. A ray of one frequency enters through the hole and strikes the wall. (a) Find the probability $P$ that it is absorbed. (b) Give $P$ for $\sigma_h=0.01$ with $A_w=0.1$ and with $A_w=0.5$. (c) With $A_w=0.1$, how small must $\sigma_h$ be for $P=0.99$? (d) With $\sigma_h=0.01$, which $A_w$ gives $P=0.99$? (e) Which premise of the proof of (33.1) fails for $A_w=0$, and what is $P$ then?
+**Problem 33.1. Two holes in a hollow sphere (§33.1).** Take the sphere of §33.1: its inner wall reflects diffusely and absorbs the fraction $A_w$ of the light that strikes it. Now it has two holes, which take the fractions $\sigma_1$ and $\sigma_2$ of the whole sphere surface. A ray of one frequency enters through the first hole and strikes the wall. (a) Find the probabilities that the ray is absorbed, leaves by the first hole and leaves by the second. (b) Find the mean number of times that it strikes the wall. (c) Give these numbers for $A_w=0.1$ and $\sigma_1=\sigma_2=0.01$, and compare them with the case $\sigma_2=0$. (d) With $A_w=0.1$, how small must $\sigma_1+\sigma_2$ be for the ray to be absorbed with probability 0.99? (e) Which premise of the proof of (33.1) fails for $A_w=0$, and what becomes of the ray then?
 
 **Problem 33.2. A glowing wire (§33.2).** By §33.2, the intensity of the radiation of a glowing platinum wire rose by the factor 11.7 between about 525 and 1200 °C. Add 273 for the absolute temperature, and take the intensity as proportional to the emission of one surface. (a) Find the exponent $n$ if the emission goes as the $n$th power of the absolute temperature. (b) What factor does the law of Dulong and Petit, emission proportional to $a^t$ with $a=1.0077$ and $t$ in °C, give for the same two temperatures? (c) At which temperature do $T^4$ and $a^t$ have the same relative slope $d\ln H/dT$, and what does that say about data between 80 and 240 °C?
 
@@ -2296,20 +2413,24 @@ Each problem states its data and assumptions. Where a problem takes values from 
 
 ## Solutions
 
-**Solution 33.1.** (a) On a sphere a chord of length $d$ makes the same angle $\theta$ with the two normals, with $\cos\theta=d/2R$. Of the light reflected diffusely at one point, the share $\cos^2\theta\,dF/(\pi d^2)=dF/(4\pi R^2)$ falls on the element $dF$, the same from each point. So each reflection ends on the hole with probability $\sigma_h$. The ray that strikes the wall is absorbed with probability $A_w$. With probability $1-A_w$ it is reflected, and then with probability $1-\sigma_h$ it strikes the wall again, in the same situation as before:
+**Solution 33.1.** (a) On a sphere a chord of length $d$ makes the same angle $\theta$ with the two normals, with $\cos\theta=d/2R$, where $R$ is the radius. So the light reflected diffusely at one point falls evenly on the whole sphere. At each strike on the wall the ray is absorbed with probability $A_w$. Otherwise it is reflected, and it then leaves by a hole with probability $\sigma_1$ or $\sigma_2$, or strikes the wall again in the same situation as before. So its path ends at a given strike with the probability
 
-$$P=A_w+(1-A_w)(1-\sigma_h)P,\qquad P=\frac{A_w}{A_w+\sigma_h(1-A_w)}.$$
+$$q=A_w+(1-A_w)(\sigma_1+\sigma_2).$$
 
-(b) $P=0.1/0.109=0.917$ and $P=0.5/0.505=0.990$. (c) and (d) Solving for the hole and for the wall gives
+The three ends share this in proportion:
 
 $$
-\begin{aligned}
-\sigma_h&=\frac{A_w(1-P)}{P(1-A_w)}=\frac{0.001}{0.891}=0.00112,\\
-A_w&=\frac{P\sigma_h}{1-P+P\sigma_h}=\frac{0.0099}{0.0199}=0.497.
-\end{aligned}
+\begin{gathered}
+P_{\rm abs}=\frac{A_w}{q},\\
+P_1=\frac{(1-A_w)\,\sigma_1}{q},\qquad P_2=\frac{(1-A_w)\,\sigma_2}{q}.
+\end{gathered}
 $$
 
-(e) Premise (iv), that at each frequency some wall absorbs. $P=0$ for every $\sigma_h>0$: the ray leaves as it came, and the hole is not black however small it is.
+(b) The path reaches its $n$th strike with probability $(1-q)^{n-1}$, so the mean number of strikes is $\sum_{n\ge1}(1-q)^{n-1}=1/q$. (c) With two holes $q=0.118$: the ray is absorbed with probability 0.847, leaves by each hole with probability 0.076 and strikes the wall 8.5 times in the mean. With $\sigma_2=0$, $q=0.109$: it is absorbed with probability 0.917, as in §33.1, leaves with probability 0.083 and strikes 9.2 times. The second hole takes its light from both other ends. (d) Solving $P_{\rm abs}=0.99$ for the openings gives
+
+$$\sigma_1+\sigma_2=\frac{A_w\,(1-P_{\rm abs})}{P_{\rm abs}\,(1-A_w)}=\frac{0.001}{0.891}=0.00112.$$
+
+(e) Premise (iv), that at each frequency the walls absorb enough for their temperature to fix the steady state. For $A_w=0$, $P_{\rm abs}=0$: the ray leaves as it came, by one hole or the other, and the sphere is not black however small the holes are.
 
 **Solution 33.2.** (a) $1473/798=1.8459$, and $n=\ln 11.7/\ln 1.8459=4.01$. (b) The interval is 675 degrees: $1.0077^{675}=177$. (c) $d\ln T^4/dT=4/T$ and $d\ln a^t/dT=\ln a$ agree at $T=4/\ln a=521$ degrees absolute, about 248 °C. The data between 353 and 513 degrees absolute lie below this temperature and near it, where the exponential follows the power closely; they cannot separate the two laws well. The reading at 1473 degrees absolute is far above it, where the exponential grows much faster.
 
@@ -2342,16 +2463,22 @@ By (33.366) at the time $-t-\tau$ the bracket is $f(-t-\tau)$, so the sum is $f(
 
 **Solution 33.8.** $c_2=1.4395$ cm·degree, so $a=c_2/c=4.798\times10^{-11}$ s·degree. From the two temperatures,
 
-$$\frac{12\pi b}{c^2a^4}\,(373^4-273^4)=0.01763\times419\times10^5,\qquad\frac{b}{a^4}=1.278\times10^{15}.$$
+$$
+\begin{gathered}
+\frac{12\pi b}{c^2a^4}\,(373^4-273^4)\\
+=0.01763\times419\times10^5,\\
+\frac{b}{a^4}=1.278\times10^{15}.
+\end{gathered}
+$$
 
 Hence $b=6.773\times10^{-27}$ erg·s. With $c_2=14455$ μ·degree, $a=4.818\times10^{-11}$ s·degree and $b=6.887\times10^{-27}$ erg·s, which is 1.7 percent more: $b$ goes as $a^4$.
 
-**Solution 33.9.** (a) $S_n''(x)=S''(x/n)/n$, so $\Phi_n(x)=\Phi(x/n)/n$. The increase of the system is $-\Phi_n(U_n)\,dU_n\,\Delta U_n=-(\Phi(U)/n)\,n^2\,dU\,\Delta U$, which is $n$ times the increase of one resonator, for every $\Phi$. (b) The premise is $\Phi_n=\Phi$, that is $\Phi(nU)=\Phi(U)/n$. It gives $\Phi(U/n)=n\,\Phi(U)$ and then $\Phi(mU/n)=(n/m)\,\Phi(U)$ for all whole $m$ and $n$. So $\Phi(q)=\Phi(1)/q$ for rational $q$, and by continuity $\Phi$ is a constant divided by $U$. (c) With $\Phi=\gamma/U^2$ one resonator gains $10^{-5}\gamma$ and ten gain $10^{-4}\gamma$. The substitution $U_{10}=10$, $\Delta U_{10}=0.1$, $dU_{10}=-0.01$ gives $10^{-5}\gamma$, one tenth as much. With $\Phi=\alpha'/U$ both ways give $10^{-4}\alpha'$.
+**Solution 33.9.** (a) $S_n''(x)=S''(x/n)/n$, so $\Phi_n(x)=\Phi(x/n)/n$. The increase of the system is $-\Phi_n(U_n)\,dU_n\,\Delta U_n=-(\Phi(U)/n)\,n^2\,dU\,\Delta U$, which is $n$ times the increase of one resonator, for every $\Phi$. (b) The premise is $\Phi_n=\Phi$, that is $\Phi(nU)=\Phi(U)/n$. It gives $\Phi(U/n)=n\,\Phi(U)$ and then $\Phi(mU/n)=(n/m)\,\Phi(U)$ for all whole $m$ and $n$. So $\Phi(q)=\Phi(1)/q$ for rational $q$, and by continuity $\Phi$ is a constant divided by $U$. (c) With $\Phi=\gamma/U^2$ one resonator gains $10^{-5}\gamma$ and ten gain $10^{-4}\gamma$. The substitution $U_{10}=10$, $\Delta U_{10}=0.1$, $dU_{10}=-0.01$ gives $10^{-5}\gamma$, one tenth as much. With $\Phi=\alpha'/U$ both ways give $10^{-4}\alpha'$. The function $\gamma/U^2$ tests the premise only: the spectrum that belongs to it has an infinite total energy, and §33.9, part 7, gives a second function with a finite one.
 
 [^330-1]: Type D. Max Planck, “Über irreversible Strahlungsvorgänge”, [*Sitzungsberichte* of the Berlin Academy 1897](https://archive.org/details/sitzungsberichte1897deutsch), p. 58, session of 4 February 1897.
 [^330-2]: Type D. G. Kirchhoff, “Ueber das Verhältniss zwischen dem Emissionsvermögen und dem Absorptionsvermögen der Körper für Wärme und Licht”, [*Annalen der Physik und Chemie* 109](https://archive.org/details/sim_annalen-der-physik_1860_109_2), 1860, pp. 300–301; signed “Heidelberg, im Januar 1860”.
 
-[^331-1]: Type H. “Kirchhoff, Gustav Robert”, [*Neue Deutsche Biographie*](https://www.deutsche-biographie.de/gnd118723146.html), vol. 11, for the birth, the call to Heidelberg in 1854 and the years 1857 to 1863 of work with Bunsen; the date 12 March 1824 also in the [Heidelberg institute's account](https://www.kip.uni-heidelberg.de/oeffwiss/kirchhoff). For the date 15 December 1859 see note 5.
+[^331-1]: Type H. The [Heidelberg institute's account](https://www.kip.uni-heidelberg.de/oeffwiss/kirchhoff) for the birth, the call to Heidelberg in 1854 and the joint study of spectra from 1859; also “Kirchhoff, Gustav Robert”, [*Neue Deutsche Biographie*](https://www.deutsche-biographie.de/gnd118723146.html), vol. 11. For the date 15 December 1859 see note 5.
 [^331-2]: Type D, reprint. G. Kirchhoff, “Ueber den Zusammenhang zwischen Emission und Absorption von Licht und Wärme”, in [*Abhandlungen über Emission und Absorption*](https://archive.org/details/abhandlungenber00kircgoog), ed. Max Planck (Ostwald's Klassiker 100, Leipzig 1898), p. 6. The editor's note on p. 37 gives the first printing as the *Monatsberichte* of the Berlin Academy, December 1859, and dates the earlier paper to October 1859. The first printing of the December note was not opened.
 [^331-3]: Type D. G. Kirchhoff, “Ueber das Verhältniss zwischen dem Emissionsvermögen und dem Absorptionsvermögen der Körper für Wärme und Licht”, [*Annalen der Physik und Chemie* 109](https://archive.org/details/sim_annalen-der-physik_1860_109_2), 1860, p. 275. In quotations from this print the long s is written as s.
 [^331-4]: Type D. Same paper, p. 276.
@@ -2370,17 +2497,17 @@ Hence $b=6.773\times10^{-27}$ erg·s. With $c_2=14455$ μ·degree, $a=4.818\time
 [^331-17]: Type D. Same paper, p. 276.
 [^331-18]: Type D. Same paper, p. 300.
 [^331-19]: Type D. Same paper, pp. 300 to 301.
-[^331-20]: Type D. Same paper, pp. 292 to 293.
+[^331-20]: Type D. Same paper, pp. 292 to 293. The footnote on p. 293 cites Draper, *Phil. Mag.* 30, p. 345.
 [^331-21]: Type D. Same paper, p. 298.
 [^331-22]: Type D. Same paper, p. 293, section 13. This book's paraphrase.
 [^331-23]: Type D. Same paper, p. 292.
-[^331-24]: Type D. Balfour Stewart, “An Account of some Experiments on Radiant Heat, involving an extension of Prevost's Theory of Exchanges”, [*Transactions of the Royal Society of Edinburgh* 22](https://archive.org/details/transactionsofro22royal), Part I, pp. 1, 13 and 14; read 15 March 1858. The law is stated in Article 19, the argument is Article 20, and Article 24 turns to reflection.
+[^331-24]: Type D. Balfour Stewart, “An Account of some Experiments on Radiant Heat, involving an extension of Prevost's Theory of Exchanges”, [*Transactions of the Royal Society of Edinburgh* 22](https://archive.org/details/transactionsofro22royal), Part I, pp. 1, 13 to 19; read 15 March 1858. The law is stated in Article 19 and the argument for plates is Article 20. Articles 24 to 33, pp. 14 to 19, treat reflection; the words on what is highly probable are in Article 24, the words on the enclosure in Article 32, p. 18, and Article 33 says that the relation used must hold for every individual description of heat.
 [^331-25]: Type D. Klassiker 100 (note 2), p. 38, note 6 of the editor, which refers to p. 13 of that volume; p. 38 also says that the text so annotated is the one in the second edition, 1862, of Kirchhoff's researches on the solar spectrum, and that the *Annalen* paper of 1860 is a shorter account. This book's paraphrase.
-[^331-26]: Type R. L. Boltzmann, [*Populäre Schriften*](https://archive.org/details/populreschrifte00boltgoog), Leipzig 1905, pp. 51 to 52; a speech given at the University of Graz on 15 November 1887.
+[^331-26]: Type R. L. Boltzmann, [*Populäre Schriften*](https://archive.org/details/populreschrifte00boltgoog), Leipzig 1905, pp. 51 to 52, in the preface to the speech given at the University of Graz on 15 November 1887.
 
 
 
-[^332-1]: Type D. *Sitzungsberichte der mathematisch-naturwissenschaftlichen Classe* of the Academy of Sciences at Vienna 79, [II. Abtheilung](https://archive.org/details/sitzungsbericht543klasgoog), 1879, session of 20 March 1879, pp. 387 to 388. For the birth: Boltzmann, *Populäre Schriften*, Leipzig 1905, p. 92, footnote 1, type R; for the direction of the institute from October 1866, type H.
+[^332-1]: Type D. *Sitzungsberichte der mathematisch-naturwissenschaftlichen Classe* of the Academy of Sciences at Vienna 79, [II. Abtheilung](https://archive.org/details/sitzungsbericht543klasgoog), 1879, session of 20 March 1879, pp. 387 to 388. For the birth: Boltzmann, *Populäre Schriften*, Leipzig 1905, p. 92, footnote 1, type R; for the direction of the institute from October 1866: Reiter and Feichtinger, 2022 (Austrian Academy of Sciences, *Denkschriften* 88), type H; this work was not opened for this book.
 [^332-2]: Type D. J. Stefan, “Über die Beziehung zwischen der Wärmestrahlung und der Temperatur”, same volume, p. 391. Dulong and Petit's memoirs are cited on p. 393 as *Annales de chimie et de physique* VII (1817) and *Journal de l'école polytechnique* XI; they were not opened for this book.
 [^332-3]: Type D. Same paper, pp. 393 and 394, and pp. 395 to 397 read in the machine text of the scan. The figures of uncertainty, 7 or 9 percent at 80° and 5 or 6 percent at 240°, are on p. 397.
 [^332-4]: Type D. Same paper, p. 393.
@@ -2427,18 +2554,19 @@ Hence $b=6.773\times10^{-27}$ erg·s. With $c_2=14455$ μ·degree, $a=4.818\time
 [^333-22]: Type D. Boltzmann, second paper, p. 293.
 [^333-23]: Type D. Boltzmann, second paper, p. 294.
 [^333-24]: Type D. J. C. Maxwell, [*A Treatise on Electricity and Magnetism*](https://archive.org/details/electricandmagne02maxwrich), vol. II, first edition, Oxford 1873, Art. 792, p. 391. P. Lebedew, “Untersuchungen über die Druckkräfte des Lichtes”, [*Annalen der Physik* (4) 6](https://archive.org/details/sim_annalen-der-physik_1901_6_3), 1901, pp. 433–458, at p. 457 for the error and p. 458 for the conclusion.
-[^333-25]: Type H. Computed from the constants of nature that are fixed in the SI (Chapter 21), by a formula of a later theory that is not derived here.
+[^333-25]: Computed from the constants of nature that are fixed in the SI (Chapter 21), by a formula of a later theory that is not derived here.
 [^333-26]: Type D. Bartoli, reprint of 1884, p. 200 (purpose and date) and p. 202 (postscript).
 [^333-27]: Type D. Boltzmann, second paper, pp. 293–294. The footnote cites Lecher, *Wien. Ber.* 85, p. 441, and *Annalen* 17, p. 477, 1882.
 [^333-28]: Type D. Wilhelm Wien, [*Sitzungsberichte* of the Berlin Academy 1893](https://archive.org/details/sitzungsberichte1893deut), pp. 55–62, session of the physical-mathematical class of 9 February 1893, issued 16 February.
 [^333-29]: Type D. E. F. Nichols and G. F. Hull, “Über Strahlungsdruck”, [*Annalen der Physik* (4) 12](https://archive.org/details/sim_annalen-der-physik_1903_12_2), 1903, from p. 225; the table is on p. 261 and the conclusion on p. 263.
+[^333-30]: Type D. Boltzmann, first paper, pp. 38–39.
 
 
 
 [^334-1]: Type D. W. Wien, “Eine neue Beziehung der Strahlung schwarzer Körper zum zweiten Hauptsatz der Wärmetheorie”, [*Sitzungsberichte* of the Berlin Academy 1893](https://archive.org/details/sitzungsberichte1893deut), pp. 55–62; p. 55: “Von Dr. Willy Wien in Charlottenburg. (Vorgelegt von Hrn. von Helmholtz.)” The session of 9 February is in the running heads.
 [^334-2]: Type D. The same volume, foot of p. 62: “Ausgegeben am 16. Februar.”
 [^334-3]: Type D. Wien 1893, p. 55. The footnote there reads “Wied. Ann. Bd. 32 S. 31 und 291. 1884.”; Boltzmann's two papers of 1884 are in volume 22 (§33.3).
-[^334-4]: Type R. W. Wien, “Ein Rückblick”, written 1927, printed in *Aus dem Leben und Wirken eines Physikers*, Leipzig 1930; read in an online transcription on zeno.org, not compared with the print, pp. 1, 4.
+[^334-4]: Type R. W. Wien, “Ein Rückblick”, written 1927, printed in *Aus dem Leben und Wirken eines Physikers*, Leipzig 1930; read in an online transcription on zeno.org, not compared with the print, pp. 1, 5.
 [^334-5]: Type R. The same, pp. 2, 4–10. The year of the doctorate is also given by S. L. Wolff, “Wien, Wilhelm”, [*Neue Deutsche Biographie* 28](https://www.deutsche-biographie.de/gnd118767844.html), 2024, pp. 80–83 (type H).
 [^334-6]: Type R. “Ein Rückblick”, pp. 10–12; the sentence on the risk is on p. 11.
 [^334-7]: Type R. “Ein Rückblick”, pp. 12–18. The first paper with Holborn: L. Holborn and W. Wien, “Ueber die Messung hoher Temperaturen”, *Annalen der Physik und Chemie* 47, 1892, pp. 107–134 (type D).
@@ -2482,8 +2610,9 @@ Hence $b=6.773\times10^{-27}$ erg·s. With $c_2=14455$ μ·degree, $a=4.818\time
 [^335-18]: Type D. Wien 1896, pp. 667–668; the condition of 1894 is in Wien, *Annalen der Physik und Chemie* 52, p. 159.
 [^335-19]: Type D. Wien 1896, p. 669: “Als ich die Formel für φλ aus den erwähnten theoretischen Ueberlegungen abgeleitet hatte, war unabhängig davon von Hrn. Prof. Paschen die Formel [the formula with α] (wo α eine Constante ist), als die, seine Beobachtungen am besten wiedergebende, gefunden, und er hatte die Freundlichkeit, mir davon Nachricht zu geben und die Mittheilung seiner Formel an dieser Stelle zu gestatten.” (When I had derived the formula from the theoretical considerations mentioned, Prof. Paschen had found, independently of it, the formula with α as the one that reproduced the observations best, and was so kind as to inform me and to permit its communication here; in this book's translation.)
 [^335-20]: Type D. F. Paschen, “Ueber Gesetzmässigkeiten in den Spectren fester Körper (Zweite Mittheilung)”, [*Annalen der Physik und Chemie* 60](https://archive.org/details/sim_annalen-der-physik_1897_60_4), 1897, pp. 662–723, signed “Hannover, Januar 1897”; Table III, pp. 674–675.
-[^335-21]: Type D. Paschen 1897, pp. 710–711.
+[^335-21]: Type D. Paschen 1897, pp. 709–711.
 [^335-22]: Type D. Paschen 1897, p. 719, which cites W. Wien and O. Lummer, *Annalen der Physik und Chemie* 56, 1895, p. 451.
+[^335-23]: Type D. Wien 1896, pp. 663–664.
 
 
 
@@ -2493,11 +2622,11 @@ Hence $b=6.773\times10^{-27}$ erg·s. With $c_2=14455$ μ·degree, $a=4.818\time
 [^336-4]: Type D. W. Wien and O. Lummer, “Methode zur Prüfung des Strahlungsgesetzes absolut schwarzer Körper”, [*Annalen der Physik und Chemie* 56](https://archive.org/details/sim_annalen-der-physik_1895_56_11), 1895, pp. 451–456, at p. 453. The words quoted are printed in italics.
 [^336-5]: Type D. Lummer and Pringsheim 1897, p. 395, note 1, signed “Lummer”.
 [^336-6]: Type D. Lummer and Pringsheim 1897, p. 396.
-[^336-7]: Type D. Lummer and Pringsheim 1897, pp. 396 and 400–401. The gas thermometer is described by L. Holborn and W. Wien, *Annalen der Physik und Chemie* 47, 1892, and 56, 1895.
+[^336-7]: Type D. Lummer and Pringsheim 1897, pp. 396–397 and 400–401, and Table II, p. 408, for the runs in the furnace and in the bath. The comparison of the thermocouples with the gas thermometer is described by L. Holborn and W. Wien, *Annalen der Physik und Chemie* 47, 1892, and 56, 1895.
 [^336-8]: Type D. Lummer and Pringsheim 1897, p. 409. The premises are stated by this book.
 [^336-9]: Type D. Lummer and Pringsheim 1897, Table II, p. 408. The computed column is printed there; the factor 116 is the mean of the column $C$.
-[^336-10]: Type D. Lummer and Pringsheim 1897, pp. 409–410. The fit with 3.93 is this book's.
-[^336-11]: Type D. O. Lummer and E. Pringsheim, “Die Vertheilung der Energie im Spectrum des schwarzen Körpers”, [*Verhandlungen der Deutschen physikalischen Gesellschaft* 1](https://archive.org/details/verhandlungende63unkngoog), 1899, pp. 23–41, at pp. 31–32. The paper on the fourth power is O. Lummer and F. Kurlbaum, Physical Society of Berlin, 1898, not opened for this book.
+[^336-10]: Type D. Lummer and Pringsheim 1897, pp. 409–410. The fits with 3.93 (logarithms of the deflections) and 4.02 (deflections) are this book's.
+[^336-11]: Type D. O. Lummer and E. Pringsheim, “Die Vertheilung der Energie im Spectrum des schwarzen Körpers”, [*Verhandlungen der Deutschen physikalischen Gesellschaft* 1](https://archive.org/details/verhandlungende63unkngoog), 1899, pp. 23–41, at pp. 30–32. The paper on the fourth power is O. Lummer and F. Kurlbaum, Physical Society of Berlin, 1898, not opened for this book.
 [^336-12]: Type D. Lummer and Pringsheim, February 1899, p. 32, and p. 36 with its note, which runs on to p. 37. Equation (33.304) and its premises are this book's.
 [^336-13]: Type D. Lummer and Pringsheim, February 1899, pp. 32–33.
 [^336-14]: Type D. Lummer and Pringsheim, February 1899, p. 32 for the date of the series and Table I, p. 33. The standard error and the reading of the last column as 4 degrees are this book's.
@@ -2518,13 +2647,13 @@ Hence $b=6.773\times10^{-27}$ erg·s. With $c_2=14455$ μ·degree, $a=4.818\time
 [^336-29]: Type D. Lummer and Pringsheim, November 1899, Table I, p. 218. The last column of the print, the difference of $T_B$ from $T$, is left out here.
 [^336-30]: Type D. Lummer and Pringsheim, November 1899, pp. 219–221. L. Holborn and L. Day are cited there for the extrapolation.
 [^336-31]: Type D. Lummer and Pringsheim, November 1899, p. 222, which cites H. Beckmann, dissertation, Tübingen 1898, and H. Rubens, *Annalen der Physik und Chemie* 69, 1899, p. 576. Beckmann's dissertation was not opened; the value 24000 is given here as Lummer and Pringsheim give it. The paper of Rubens is “Ueber die Reststrahlen des Flussspathes”, [*Annalen der Physik und Chemie* 69](https://archive.org/details/sim_annalen-der-physik_1899_69_3), 1899, pp. 576–588; the values 24250 and 26000 are on pp. 583 and 585–586.
-[^336-32]: Type D. Lummer and Pringsheim, November 1899, p. 223.
+[^336-32]: Type D. Lummer and Pringsheim, November 1899, pp. 223–224.
 [^336-33]: Type D. Lummer and Pringsheim, November 1899, p. 224.
 [^336-34]: Type D. Lummer and Pringsheim, November 1899, p. 225. The formula printed above these words on that page has the exponent $-\lambda/cT$, a misprint for $-c/\lambda T$, which p. 224 prints. The translation is this book's.
 [^336-35]: Type D. Lummer and Pringsheim, February 1899, pp. 36 and 40 (Tables II and IV); Paschen 1899, p. 416; Lummer and Pringsheim, November 1899, p. 222.
 [^336-36]: Type D. Lummer and Pringsheim, November 1899, p. 223.
 [^336-37]: Type D. Paschen 1899, p. 416, note 4, on the short end; Lummer and Pringsheim, November 1899, p. 226. Equations (33.310) to (33.312), and the shares of 16 and 28 percent, are this book's.
-[^336-38]: Type D. Lummer and Pringsheim, February 1899, p. 37, note 3, and Paschen 1899, p. 419. The paper of H. Wanner and Paschen, *Sitzungsberichte* of the Berlin Academy 1899, pp. 5–11, was not opened for this book.
+[^336-38]: Type D. Lummer and Pringsheim, February 1899, p. 37, note 3, and Paschen 1899, p. 419. The paper of H. Wanner and Paschen, *Sitzungsberichte* of the Berlin Academy 1899, pp. 5–11, was not opened for this book. Paschen 1899, p. 419, gives the date, 12 January 1899, and calls the value considerably less accurate than that of April. Lummer and Pringsheim wrote in February that the conclusions of Paschen and Wanner cannot be judged until it is known how closely their radiator obeys the formula (p. 37, note 3, running on to p. 38). The description of the radiator is theirs.
 [^336-39]: Type H. The value $c_2=14388$ μ·degree is computed from the constants of nature that are fixed in the SI (Chapter 21).
 [^336-40]: Type D. Lummer and Pringsheim, November 1899, p. 226. For 2 February 1900, [*Verhandlungen der Deutschen physikalischen Gesellschaft* 2](https://archive.org/details/verhandlungende01goog), 1900, p. 37.
 
@@ -2532,7 +2661,7 @@ Hence $b=6.773\times10^{-27}$ erg·s. With $c_2=14455$ μ·degree, $a=4.818\time
 
 [^337-1]: Type D. Max Planck, “Über irreversible Strahlungsvorgänge. Erste Mittheilung”, [*Sitzungsberichte* of the Berlin Academy 1897](https://archive.org/details/sitzungsberichte1897deutsch), session of 4 February 1897, pp. 57–68: the task on p. 57, the gas theory and the footnote on Zermelo and Boltzmann on p. 58.
 [^337-2]: Type D. The same paper, p. 58.
-[^337-3]: Type D. Ludwig Boltzmann, “Über irreversible Strahlungsvorgänge”, the same volume, pp. 660–662, session of 17 June 1897, p. 660. The paper ends on p. 662 with the date of issue, 24 June.
+[^337-3]: Type D. Ludwig Boltzmann, “Über irreversible Strahlungsvorgänge”, the same volume, pp. 660–662, session of 17 June 1897, p. 660. The paper ends on p. 662 with the date of issue, 24 June. The words on the hypothesis are on p. 661.
 [^337-4]: Type D. The same note, pp. 660–661. The example of the plane wave begins on p. 660 and ends on p. 661, where the quotation stands. The premise stated there is that there is neither Joule heat nor a process outside Maxwell's equations, such as hysteresis.
 [^337-5]: Type D. M. Planck, the same title, “Zweite Mittheilung”, [*Sitzungsberichte* 1897, second half](https://archive.org/details/sitzungsberichte1897deut), session of 8 July 1897, pp. 715–717: the quotation and the condition on p. 715, the reversal and the second quotation on p. 716.
 [^337-6]: Type D. The same paper, p. 717. The paper writes $f$ and $g$ for the two waves.
@@ -2545,10 +2674,10 @@ Hence $b=6.773\times10^{-27}$ erg·s. With $c_2=14455$ μ·degree, $a=4.818\time
 [^337-13]: Type D. The same paper, § 10, p. 1137: equation (24), its reading in words, and the statement of when the solution is fixed.
 [^337-14]: Type D. The same paper, equation (22), used on p. 1137. The split into two halves and the account of $K$ and $L$ are this book's.
 [^337-15]: Type D. The same paper, § 12, p. 1139. The print writes the particular solutions out in sines and cosines; the general form given here is this book's.
-[^337-16]: Type D. L. Boltzmann, “Über vermeintlich irreversible Strahlungsvorgänge”, *Sitzungsberichte* of the Berlin Academy 1898, pp. 182–187, session of 3 March 1898; read in the reprint in [*Wissenschaftliche Abhandlungen*](https://archive.org/details/wissenschaftliche-abhandlungen), vol. III (Leipzig, 1909), pp. 622–628, p. 622. The first printing was not seen.
-[^337-17]: Type D. The same note in the reprint; the two functions are also printed in Planck's paper of 7 July 1898, p. 476. The proof in two lines is this book's arrangement.
-[^337-18]: Type D. The same note in the reprint, pp. 627–628; the quotation is on p. 628. Boltzmann notes there that in this example the derivative of the function of the wave jumps at one place, which does not matter for the point.
-[^337-19]: Type D. Planck's paper of 16 December 1897, pp. 1124–1125. The section that proves the statement, § 15, was not checked for this book.
+[^337-16]: Type D. L. Boltzmann, “Über vermeintlich irreversibele Strahlungsvorgänge. Dritte Mittheilung”, [*Sitzungsberichte* of the Berlin Academy 1898](https://archive.org/details/sitzungsbericht33unkngoog), pp. 182–187, session of 3 March 1898, issued 10 March; p. 182.
+[^337-17]: Type D. The same note, p. 183; the two functions are also printed in Planck's paper of 7 July 1898, p. 476. The proof in two lines is this book's arrangement.
+[^337-18]: Type D. The same note, pp. 186–187; the quotation is on p. 187. Boltzmann notes there that in this example the derivative of the function of the wave jumps at one place, which does not matter for the point.
+[^337-19]: Type D. Planck's paper of 16 December 1897, pp. 1124–1125, and § 15, pp. 1141–1143; the quoted words and the bound are on p. 1143. The print writes a German capital T for $\tau=2R/c$.
 [^337-20]: Type D. M. Planck, “Vierte Mittheilung”, [*Sitzungsberichte* of the Berlin Academy 1898](https://archive.org/details/sitzungsberichte1898deut), session of 7 July 1898, pp. 449–476, § 26, p. 475.
 [^337-21]: Type D. The same section, p. 476.
 [^337-22]: Type D. The same paper, § 22, pp. 468–469.
@@ -2582,15 +2711,17 @@ Hence $b=6.773\times10^{-27}$ erg·s. With $c_2=14455$ μ·degree, $a=4.818\time
 [^338-19]: Type D. The same paper, § 25, pp. 478–479, equation (57). Kurlbaum's measurement is cited there from *Annalen der Physik und Chemie* 65 (1898), p. 754; Paschen's value from the *Sitzungsberichte* of 27 April 1899. The value 14455 with its error of 40 is on p. 419 of that paper (§33.6).
 [^338-20]: Type D. The same paper, § 26, pp. 479–480. The value of the constant of gravitation is cited from F. Richarz and O. Krigar-Menzel (1898).
 [^338-21]: Type D. M. Planck, “Ueber irreversible Strahlungsvorgänge”, [*Annalen der Physik* (4) 1](https://archive.org/details/sim_annalen-der-physik_1900_1_1), 1900, pp. 69–122, received 7 November 1899, p. 88, footnote 1. The footnote names p. 450 of the paper of 18 May. That the remark came after 18 May is this book's inference from the wording.
+[^338-22]: Type D. Paschen's paper is headed “Vorgelegt von Hrn. Planck” (*Sitzungsberichte* of the Berlin Academy 1899, p. 405).
+[^338-23]: Type D. The journal version, p. 117, footnote 3, “Anm. bei d. Corr.”
 
 
 
-[^339-1]: Type D. [*Verhandlungen der Deutschen Physikalischen Gesellschaft* 2](https://archive.org/details/verhandlungende01goog), 1900, Nr. 3, p. 37, minutes of the session of 2 February 1900.
+[^339-1]: Type D. [*Verhandlungen der Deutschen Physikalischen Gesellschaft* 2](https://archive.org/details/verhandlungende01goog), 1900, Nr. 3, p. 37, minutes of the session of 2 February 1900. On 19 October Planck wrote of having maintained the necessity of Wien's law before the Society also (the same volume, p. 202).
 [^339-2]: Type D. M. Thiesen, “Über das Gesetz der schwarzen Strahlung”, the same volume, Nr. 5, pp. 65–66, headed as a lecture of 2 February; the day of issue of the number was not seen. The footnote on p. 66 says that the form given is absent in Wien.
 [^339-3]: Type D. M. Planck, “Entropie und Temperatur strahlender Wärme”, [*Annalen der Physik* (4) 1](https://archive.org/details/sim_annalen-der-physik_1900_1_4), 1900, pp. 719–737, signed March 1900, received 22 March: pp. 719–720. The paper cites Paschen's observations from the *Sitzungsberichte* of 1899, p. 959, and Lummer and Pringsheim from the *Verhandlungen* 1, 1899, p. 215.
 [^339-4]: Type D. The same paper, p. 720.
 [^339-5]: Type D. The same paper, p. 725.
-[^339-6]: Type D. The same paper, equations (1)–(3), pp. 726–727. The paper writes $\vartheta$ for the angle written $\theta$ here.
+[^339-6]: Type D. The same paper, equations (1)–(3), pp. 726–727. The paper writes $\vartheta$ for the angle written $\theta$ here. The paper names the angle between the plane of polarization of $\mathfrak K$ and that plane; the plane of polarization of that usage stands at right angles to the electric field.
 [^339-7]: Type D. The same paper, equations (4)–(9), p. 728.
 [^339-8]: Type D. The same paper, equations (9a)–(13), pp. 729–730.
 [^339-9]: Type D. The same paper, pp. 730–731; the footnote on Thiesen is on p. 730.

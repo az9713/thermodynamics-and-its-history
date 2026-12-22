@@ -9,7 +9,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $x$, $d$ | Any angle in Kirchhoff's identity for $\sin^4x$; $d$ before a quantity marks a small part of it. |
 | $K_\nu$, $B_\nu$, $u_\nu$ | Intensity of one polarization, and of both (erg/(cm² sr)); energy density per unit frequency (erg s/cm³). |
 | $E_\nu$, $A_\nu$, $E$, $A$ | Emissive power (as $B_\nu$) and absorbed fraction (a pure number). In the accounts of 1859 and 1860, $E$ and $A$ are these two quantities for the body $C$. |
-| $I_1$, $I_2$, $\Delta$, $\delta A$, $\Omega$, $\varepsilon$, $\eta$ | Intensities at the window from two cavities; net power (erg/s); area of the window (cm²); direction, with solid angle $d\Omega$ (sr); polarization; a small difference of temperature (K). |
+| $I_1$, $I_2$, $\Delta$, $\delta A$, $\Omega$, $\theta$, $\varepsilon$, $\eta$ | Intensities at the window from two cavities; net power (erg/s); area of the window (cm²); direction, with solid angle $d\Omega$ (sr); angle of the channel with the normal of a wall; polarization; a small difference of temperature (K). Subscripts 1 and 2 name the cavity or the window on its side. |
 | $\beta$ | Reflected intensity for each unit of power that falls on a unit of area (1/sr). |
 | $C$, $c$, $e$, $a$, $\Lambda$, $k$ | Print of 1859: two plates (where $c$ names a plate); emission and absorbed fraction of the plate $c$; the one wavelength of the plate $C$ (cm); $k=(1-A)(1-a)$. |
 | $J$, $e$, $w_1$, $w_2$, $s$ | Print of 1860: intensity of one polarization per unit wavelength; emission of a black body; areas of the two openings as seen along the pencil (cm²); their distance (cm). |
@@ -42,7 +42,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $t$, $t_0$, $t_1$, $t_2$, $f$, $\varphi$, $J$ | Boltzmann: absolute temperature; pressure of the radiation; emission of a unit of area of a black surface; heat equivalent of work. |
 | $a$, $v$, $w$ | In the cycle of March 1884: $a=Jc/\pi$; two volumes. In the cylinder, $a$ and $x$ are distances. |
 | $\psi$, $\vartheta$, $c$, $A$ | Energy in unit volume in units of work; angle of a ray with the normal; in (33.128) a constant of integration; in $\varphi=At^4$ a constant. |
-| $U$, $V$, $S$, $S_0$, $W$, $w$ | Energy of the whole cavity (J), volume (m³), entropy (J/K) and a constant in it; volume in (33.137); in subsection 6, $w$ is the constant in $p=wu$. |
+| $U$, $V$, $S$, $S_0$, $w$ | Energy of the whole cavity (J), volume (m³), entropy (J/K) and a constant in it; in subsection 6, $w$ is the constant in $p=wu$. |
 | $n_x$, $n_y$, $n_z$, $d\Omega$, $\Omega$ | Components of the unit vector along a ray; element of solid angle. |
 | $k$, $g$, $x$, $C_0$ | A function of the frequency in the conjecture of 1884; the function of (33.181); $x=\nu/T$; a constant. |
 
@@ -71,12 +71,13 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $v$, $w$, $N$ | Speed of a molecule and the parameter of Maxwell's law (cm/s); number of molecules in unit volume. |
 | $a_n$, $n$, $\Gamma$ | Coefficients of Wien's series, their index, and Euler's Gamma function. |
 | $\psi$, $y$, $g$, $x$ | Functions and variables of (33.181); $y=\lambda T$; $x=c_2/\lambda T$. |
+| $E_\nu$, $A_\nu$ | Emissive power and absorbed fraction, as in §33.1. |
 
 ### §33.6
 
 | Symbols | Meaning in this section |
 |---|---|
-| $a$, $f$, $\alpha_{\rm eff}$, $R$, $P$, $Q$, $dA$, $\theta$, $n$ | Subsection 1: absorbed fraction of the wall; area of the cap over the whole sphere; absorbed fraction of the opening; radius; two points; element of area; angle; index of a sum. |
+| $a$, $f$, $\alpha_{\rm eff}$ | Subsection 1: absorbed fraction of the wall ($A_w$ of §33.1); area of the cap over the whole sphere ($\sigma_h$ there); absorbed fraction of the opening. |
 | $D$, $C$, $T$ | Deflection of the galvanometer; constant of (33.303), not the $C$ of the spectrum; absolute temperature. |
 | $E$, $J$, $E_m$, $J_m$, $\lambda_m$ | Emission per unit wavelength in the measures of the observers, their greatest values, and the wavelength there (μ). |
 | $\theta$, $\Delta\theta$, $k$, $\tau$ | Angle in the spectrometer; angle subtended by slit and strip; an apparatus factor; fraction of light that survives. |
@@ -97,6 +98,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $X$, $\mathsf T$, $S$, $\mathcal A$, $t$ | State; operation of reversal; a function of the state; a set of solutions; time. |
 | $F$, $F^p$, $r$, $g$, $s$ | The function from which the field comes and its primary part; distance from the center (cm); $g(s)=f(-s)$. |
 | $R$, $\theta$, $\lambda$, $\sigma$ | Radius of the sphere (cm); angle with the axis; wavelength; logarithmic decrement. |
+| $\tau_0$ | Part 7: period of the resonator's own vibration (s). |
 | $\varphi$, $\tau$, $E^p$, $E_z$, $E_\theta$, $F_0$, $F_2$ | Function of the incoming spherical wave; $\tau=2R/c$ (s); exciting field at the resonator; components of the field; coefficients of an expansion. |
 | $\omega_k$, $z_k$, $k$, $N$, $M$, $n$, $n'$, $T_0$, $T_1$, $\varepsilon$ | Part 7: frequencies and amplitudes of the modes, their index, a cut, a number of boxes, counting numbers, times and a tolerance. |
 | $U$, $I_0$, $\nu_0$, $\Gamma$, $E$, $E_u$ | Energy of the resonator (erg); intensity of the exciting wave as normed in 1898; frequency of the resonator; $\Gamma=2\sigma\nu_0L$; exciting force in part 8. |
@@ -113,7 +115,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $C_k$, $\vartheta_k$, $\nu_k$, $\nu_l$, $k$, $l$, $S_E$, $\nu_0$, $\mathbf E$ | Amplitudes, phases and frequencies of the model field; their indices; its spectral density; frequency of the resonator; electric field. |
 | $H(\nu)$, $\mathrm{Re}$, $i$, $w_\sigma$, $b_0$, $s$, $\delta$ | Response of the resonator to a unit wave; real part; imaginary unit; a weight; $b_0=\sigma\nu_0/\pi$; a flat spectrum; a half width. |
 | $D$, $a$, $b$, $x$, $y$ | Letters of the lemma in part 4; there $a$ and $b$ are not Planck's constants. |
-| $Z$, $\Delta$, $t$ | A push and the change of velocity that it makes; time. |
+| $\int Z\,dt$, $\Delta$, $t$ | A push of the field and the change of velocity that it makes; time. |
 | $S$, $\mathfrak L_\nu$, $e$, $\ln$, $n$, $\Delta\nu$, $S_t$ | Entropy of a resonator (erg/degree); entropy intensity of one ray; base of natural logarithms; resonators in unit volume; a band; total entropy in unit volume. |
 | $T$, $\vartheta$, $a$, $b$, $C$, $c_2$, $g$, $E_\lambda$, $s$, $u$ | Absolute temperature, written $\vartheta$ in the print; Planck's two constants; constants of (33.241); function of (33.181); unpolarized intensity per unit wavelength; entropy and energy densities. |
 | $f(\nu)$, $\varphi(\nu)$ | In part 8, two positive functions of the frequency. |
@@ -126,23 +128,24 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $d$ | Sign of a differential. |
 | $U$, $U_0$, $\Delta U$, $S$, $S_t$, $T$ | Energy of one resonator; its value in balance with the steady field; the excess (erg); entropy; total entropy (erg/degree); temperature. |
 | $\mathfrak K$, $\mathfrak K'$, $\mathfrak K''$, $\mathfrak K'''$, $\mathfrak K_0$, $\mathfrak L$ | Intensities of linearly polarized rays; entropy intensity of one ray. |
-| $\theta$, $\omega$, $\Omega$, $t$, $\sigma$ | Angle of a ray with the axis of the resonator; angle of its polarization; solid angle; time; logarithmic decrement. |
+| $\theta$, $\omega$, $\Omega$, $t$, $\sigma$ | Angle of a ray with the axis of the resonator; angle between the electric field of the ray $\mathfrak K$ and the normal of the plane through ray and axis; solid angle; time; logarithmic decrement. |
 | $\Phi$ | $\Phi=-\tfrac35S''$; the print has $f(U)$. |
 | $x$, $x'$, $x''$, $x'''$, $z$ | $c^2\mathfrak K/\nu^2$ for the four rays (erg), and the part that the resonator can take up. |
 | $n$, $m$, $q$, $U_n$, $\Delta U_n$, $S_n$, $\Phi_n$ | Number of resonators; a second whole number; a rational number; the quantities of the system. |
 | $\alpha$, $\beta$, $\alpha'$, $\gamma$ | Positive constants. |
-| $\Sigma$, $h$, $G$, $g$, $y$, $E$, $\psi$ | Functions of one variable and their argument; in the quotation of Thiesen, $E$ is the intensity and $\psi$ the unknown function. |
-| $a$, $b$, $e$ | Planck's constants; base of natural logarithms. |
+| $\Sigma$, $h$, $G$, $g$, $y$, $E$, $\psi$ | Functions of one variable and their argument, with $y=\nu/T$ in part 7; in the quotation of Thiesen, $E$ is the intensity and $\psi$ the unknown function. |
+| $a$, $b$, $e$ | Planck's constants; base of natural logarithms. In the second function of part 7, $a$ is any positive constant. |
+| $k$, $\kappa$ | Constants of the spectrum that belongs to the first function of part 7. |
 
 ## Not found
 
 - **Kirchhoff.** The first printing of the note of December 1859 was not opened; it is read in the reprint of 1898. The theorem on the paths of reflected and refracted rays was read in the machine text of the scan.
-- **The fourth power.** No derivation of it was found in Stefan's paper. The memoirs of Dulong and Petit, Wüllner's textbook, Tyndall's experiments, Draper's memoirs and Ericsson's volume were not opened. The paper states no uncertainty for its series, and one sign among its printed differences is not legible.
+- **The fourth power.** No derivation of it was found in Stefan's paper. The memoirs of Dulong and Petit, Wüllner's textbook, Tyndall's experiments, Draper's memoirs, Ericsson's volume and the work of Reiter and Feichtinger of 2022 on Stefan were not opened. The paper states no uncertainty for its series, and one sign among its printed differences is not legible.
 - **Pressure.** Bartoli's memoir of 1876 and Eddy's paper were not opened. A letter between Bartoli and Boltzmann was not found. Boltzmann gives no results of the experiments with a hole.
 - **The slow mirror.** No document of 1893 on Helmholtz's hesitation was found. The recollection of Wien was read in a transcription that was not compared with the print. H. F. Weber's paper of 1888 was not opened.
 - **The formula of 1896.** The letters between Wien and Paschen were not found, and the prints do not settle which of the two had the formula first. Nothing read for this book shows that they met. Wien gives no mechanical or electrical ground for the two hypotheses on molecules.
 - **The cavities.** The papers of St. John, of Lummer with Kurlbaum and of Wanner with Paschen, and Beckmann's dissertation, were not opened. No uncertainty is printed for the constant of 1897 or for the constants of 1899 by Lummer and Pringsheim. For November 1899 no ordinates are printed for the lines of one wavelength, and no number for the stray light.
-- **Reversal.** The first printing of Boltzmann's third note was not seen. No letter between Planck and Boltzmann of 1897 to 1899 was found. No print read says that Planck took natural radiation from Boltzmann.
+- **Reversal.** No letter between Planck and Boltzmann of 1897 to 1899 was found. No print read says that Planck took natural radiation from Boltzmann.
 - **The resonator.** The paper of May 1899 prints no uncertainty for its two constants. The place and the day of Boltzmann's oral remark are not given.
 - **March 1900.** The minutes of 2 February give no formula. Planck states without a printed proof that every positive function $\Phi$ satisfies the second law in the general case.
 
@@ -150,7 +153,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 
 Each problem states its data and assumptions. Where a problem takes values from a section, it says so. Other numbers are set for the exercises; they are not measurements and are not claims about the past.
 
-**Problem 33.1. A hole in a hollow sphere (§33.1).** A hollow sphere of radius $R$ has an inner wall that absorbs the fraction $A_w$ of the light that strikes it and reflects the rest diffusely, with the same intensity in all directions. A hole takes the fraction $\sigma_h$ of the whole sphere surface; light that reaches it leaves. A ray of one frequency enters through the hole and strikes the wall. (a) Find the probability $P$ that it is absorbed. (b) Give $P$ for $\sigma_h=0.01$ with $A_w=0.1$ and with $A_w=0.5$. (c) With $A_w=0.1$, how small must $\sigma_h$ be for $P=0.99$? (d) With $\sigma_h=0.01$, which $A_w$ gives $P=0.99$? (e) Which premise of the proof of (33.1) fails for $A_w=0$, and what is $P$ then?
+**Problem 33.1. Two holes in a hollow sphere (§33.1).** Take the sphere of §33.1: its inner wall reflects diffusely and absorbs the fraction $A_w$ of the light that strikes it. Now it has two holes, which take the fractions $\sigma_1$ and $\sigma_2$ of the whole sphere surface. A ray of one frequency enters through the first hole and strikes the wall. (a) Find the probabilities that the ray is absorbed, leaves by the first hole and leaves by the second. (b) Find the mean number of times that it strikes the wall. (c) Give these numbers for $A_w=0.1$ and $\sigma_1=\sigma_2=0.01$, and compare them with the case $\sigma_2=0$. (d) With $A_w=0.1$, how small must $\sigma_1+\sigma_2$ be for the ray to be absorbed with probability 0.99? (e) Which premise of the proof of (33.1) fails for $A_w=0$, and what becomes of the ray then?
 
 **Problem 33.2. A glowing wire (§33.2).** By §33.2, the intensity of the radiation of a glowing platinum wire rose by the factor 11.7 between about 525 and 1200 °C. Add 273 for the absolute temperature, and take the intensity as proportional to the emission of one surface. (a) Find the exponent $n$ if the emission goes as the $n$th power of the absolute temperature. (b) What factor does the law of Dulong and Petit, emission proportional to $a^t$ with $a=1.0077$ and $t$ in °C, give for the same two temperatures? (c) At which temperature do $T^4$ and $a^t$ have the same relative slope $d\ln H/dT$, and what does that say about data between 80 and 240 °C?
 
@@ -170,20 +173,24 @@ Each problem states its data and assumptions. Where a problem takes values from 
 
 ## Solutions
 
-**Solution 33.1.** (a) On a sphere a chord of length $d$ makes the same angle $\theta$ with the two normals, with $\cos\theta=d/2R$. Of the light reflected diffusely at one point, the share $\cos^2\theta\,dF/(\pi d^2)=dF/(4\pi R^2)$ falls on the element $dF$, the same from each point. So each reflection ends on the hole with probability $\sigma_h$. The ray that strikes the wall is absorbed with probability $A_w$. With probability $1-A_w$ it is reflected, and then with probability $1-\sigma_h$ it strikes the wall again, in the same situation as before:
+**Solution 33.1.** (a) By §33.1, subsection 5, the light that the wall of the sphere reflects diffusely falls evenly on the whole sphere. So at each strike on the wall the ray is absorbed with probability $A_w$. Otherwise it is reflected, and it then leaves by a hole with probability $\sigma_1$ or $\sigma_2$, or strikes the wall again in the same situation as before. So its path ends at a given strike with the probability
 
-$$P=A_w+(1-A_w)(1-\sigma_h)P,\qquad P=\frac{A_w}{A_w+\sigma_h(1-A_w)}.$$
+$$q=A_w+(1-A_w)(\sigma_1+\sigma_2).$$
 
-(b) $P=0.1/0.109=0.917$ and $P=0.5/0.505=0.990$. (c) and (d) Solving for the hole and for the wall gives
+The three ends share this in proportion:
 
 $$
-\begin{aligned}
-\sigma_h&=\frac{A_w(1-P)}{P(1-A_w)}=\frac{0.001}{0.891}=0.00112,\\
-A_w&=\frac{P\sigma_h}{1-P+P\sigma_h}=\frac{0.0099}{0.0199}=0.497.
-\end{aligned}
+\begin{gathered}
+P_{\rm abs}=\frac{A_w}{q},\\
+P_1=\frac{(1-A_w)\,\sigma_1}{q},\qquad P_2=\frac{(1-A_w)\,\sigma_2}{q}.
+\end{gathered}
 $$
 
-(e) Premise (iv), that at each frequency some wall absorbs. $P=0$ for every $\sigma_h>0$: the ray leaves as it came, and the hole is not black however small it is.
+(b) The path reaches its $n$th strike with probability $(1-q)^{n-1}$, so the mean number of strikes is $\sum_{n\ge1}(1-q)^{n-1}=1/q$. (c) With two holes $q=0.118$: the ray is absorbed with probability 0.847, leaves by each hole with probability 0.076 and strikes the wall 8.5 times in the mean. With $\sigma_2=0$, $q=0.109$: it is absorbed with probability 0.917, as in §33.1, leaves with probability 0.083 and strikes 9.2 times. The second hole takes its light from both other ends. (d) Solving $P_{\rm abs}=0.99$ for the openings gives
+
+$$\sigma_1+\sigma_2=\frac{A_w\,(1-P_{\rm abs})}{P_{\rm abs}\,(1-A_w)}=\frac{0.001}{0.891}=0.00112.$$
+
+(e) Premise (iv): at each frequency the walls absorb in such a way that the temperature of the walls fixes the steady state. For $A_w=0$, $P_{\rm abs}=0$: the ray leaves as it came, by one hole or the other, and the sphere is not black however small the holes are.
 
 **Solution 33.2.** (a) $1473/798=1.8459$, and $n=\ln 11.7/\ln 1.8459=4.01$. (b) The interval is 675 degrees: $1.0077^{675}=177$. (c) $d\ln T^4/dT=4/T$ and $d\ln a^t/dT=\ln a$ agree at $T=4/\ln a=521$ degrees absolute, about 248 °C. The data between 353 and 513 degrees absolute lie below this temperature and near it, where the exponential follows the power closely; they cannot separate the two laws well. The reading at 1473 degrees absolute is far above it, where the exponential grows much faster.
 
@@ -216,8 +223,14 @@ By (33.366) at the time $-t-\tau$ the bracket is $f(-t-\tau)$, so the sum is $f(
 
 **Solution 33.8.** $c_2=1.4395$ cm·degree, so $a=c_2/c=4.798\times10^{-11}$ s·degree. From the two temperatures,
 
-$$\frac{12\pi b}{c^2a^4}\,(373^4-273^4)=0.01763\times419\times10^5,\qquad\frac{b}{a^4}=1.278\times10^{15}.$$
+$$
+\begin{gathered}
+\frac{12\pi b}{c^2a^4}\,(373^4-273^4)\\
+=0.01763\times419\times10^5,\\
+\frac{b}{a^4}=1.278\times10^{15}.
+\end{gathered}
+$$
 
 Hence $b=6.773\times10^{-27}$ erg·s. With $c_2=14455$ μ·degree, $a=4.818\times10^{-11}$ s·degree and $b=6.887\times10^{-27}$ erg·s, which is 1.7 percent more: $b$ goes as $a^4$.
 
-**Solution 33.9.** (a) $S_n''(x)=S''(x/n)/n$, so $\Phi_n(x)=\Phi(x/n)/n$. The increase of the system is $-\Phi_n(U_n)\,dU_n\,\Delta U_n=-(\Phi(U)/n)\,n^2\,dU\,\Delta U$, which is $n$ times the increase of one resonator, for every $\Phi$. (b) The premise is $\Phi_n=\Phi$, that is $\Phi(nU)=\Phi(U)/n$. It gives $\Phi(U/n)=n\,\Phi(U)$ and then $\Phi(mU/n)=(n/m)\,\Phi(U)$ for all whole $m$ and $n$. So $\Phi(q)=\Phi(1)/q$ for rational $q$, and by continuity $\Phi$ is a constant divided by $U$. (c) With $\Phi=\gamma/U^2$ one resonator gains $10^{-5}\gamma$ and ten gain $10^{-4}\gamma$. The substitution $U_{10}=10$, $\Delta U_{10}=0.1$, $dU_{10}=-0.01$ gives $10^{-5}\gamma$, one tenth as much. With $\Phi=\alpha'/U$ both ways give $10^{-4}\alpha'$.
+**Solution 33.9.** (a) $S_n''(x)=S''(x/n)/n$, so $\Phi_n(x)=\Phi(x/n)/n$. The increase of the system is $-\Phi_n(U_n)\,dU_n\,\Delta U_n=-(\Phi(U)/n)\,n^2\,dU\,\Delta U$, which is $n$ times the increase of one resonator, for every $\Phi$. (b) The premise is $\Phi_n=\Phi$, that is $\Phi(nU)=\Phi(U)/n$. It gives $\Phi(U/n)=n\,\Phi(U)$ and then $\Phi(mU/n)=(n/m)\,\Phi(U)$ for all whole $m$ and $n$. So $\Phi(q)=\Phi(1)/q$ for rational $q$, and by continuity $\Phi$ is a constant divided by $U$. (c) With $\Phi=\gamma/U^2$ one resonator gains $10^{-5}\gamma$ and ten gain $10^{-4}\gamma$. The substitution $U_{10}=10$, $\Delta U_{10}=0.1$, $dU_{10}=-0.01$ gives $10^{-5}\gamma$, one tenth as much. With $\Phi=\alpha'/U$ both ways give $10^{-4}\alpha'$. The function $\gamma/U^2$ tests the premise only: the spectrum that belongs to it has an infinite total energy, and §33.9, part 7, gives a second function with a finite one.

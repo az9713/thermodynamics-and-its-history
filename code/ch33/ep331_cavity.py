@@ -93,9 +93,4 @@ for al in (0.5, 0.1):
 assert round(P(0.5, 0.01), 3) == 0.990 and round(P(0.1, 0.01), 3) == 0.917
 assert P(0.1, 1e-9) > 0.99999999 and P(0.0, 1e-9) == 0.0
 print("P(0.5)=%.6f P(0.1)=%.6f age=%d" % (P(0.5, 0.01), P(0.1, 0.01), age))
-# exercise 1, parts (c) and (d)
-s_c = 0.1*0.01/(0.99*0.9)
-A_d = 0.99*0.01/(1 - 0.99 + 0.99*0.01)
-assert abs(P(0.1, s_c) - 0.99) < 1e-12 and round(s_c, 5) == 0.00112
-assert abs(P(A_d, 0.01) - 0.99) < 1e-12 and round(A_d, 3) == 0.497
 print("PASS")

@@ -72,7 +72,7 @@ The section that owns the range states the result and prints it as its **first n
 | (33.1) | $E_\nu/A_\nu=B_\nu(T)$, $u_\nu=4\pi B_\nu/c$ | steady state at one temperature; second law; at each frequency some wall absorbs; ideal filter for frequency, direction and polarization, retarding plate and plane mirrors; small hole; reversible ray paths. The second equation: isotropic field |
 | (33.121) | $p=\tfrac13u$, $u=\bar aT^4$, $s=\tfrac43\bar aT^3$ | (33.1); momentum of radiation is energy over $c$; isotropic field; reversible changes; $u$ differentiable; $s\to0$ with $T$ |
 | (33.181) | $u_\nu=\nu^3g(\nu/T)$, the same as $u_\lambda=T^5\psi(\lambda T)$ | (33.121); mirror slow against $c$; directions mixed many times; the slow change leaves the radiation black |
-| (33.241) | $u_\lambda=C\lambda^{-5}e^{-c_2/\lambda T}$, the same as $u_\nu=(C/c^4)\,\nu^3e^{-c_2\nu/cT}$ | (33.181) and the exponential form, from two hypotheses on molecules and Maxwell's law of speeds. A model of the time, not a theorem |
+| (33.241) | $u_\lambda=C\lambda^{-5}e^{-c_2/\lambda T}$, the same as $u_\nu=(C/c^4)\,\nu^3e^{-c_2\nu/cT}$ | (33.181) and the exponential form, from two hypotheses on molecules, Maxwell's law of speeds and the assumption that the gas absorbs the same fraction at all wavelengths and temperatures. A model of the time, not a theorem |
 | (33.421) | $u_\nu=\dfrac{8\pi\nu^2}{c^3}\,U$ | dipole small against $\lambda$; damping by radiation only; $\sigma\to0$; stationary random field with a continuous spectrum near $\nu$; isotropic, no polarization |
 
 Cited from finished chapters, not numbered again: (18.544), (22.20), (28.1)–(28.4).

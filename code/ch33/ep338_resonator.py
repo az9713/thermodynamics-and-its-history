@@ -126,7 +126,7 @@ assert round(ratio / 1e15, 3) == 1.278
 av = 1.4455 / cl
 bv = ratio * av**4
 assert round(av * 1e10, 4) == 0.4818
-assert abs(bv / 6.8867e-27 - 1) < 1e-4 and abs((bv / 6.885e-27 - 1) * 1e4 - 2.6) < 0.3, bv
+assert abs(bv / 6.8867e-27 - 1) < 1e-4 and round((bv / 6.885e-27 - 1) * 1e4, 1) == 2.5, (bv / 6.885e-27 - 1) * 1e4
 b_of = lambda c2: ratio * (c2 * 1e-4 / cl)**4
 assert abs(b_of(14395) / 6.773e-27 - 1) < 2e-4 and abs(b_of(14955) / 7.890e-27 - 1) < 2e-4
 assert round(1.4395 / cl * 1e10, 4) == 0.4798

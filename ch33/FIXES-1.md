@@ -7,7 +7,7 @@ Line numbers are those of the section file after the repair. `frame` = CH33-FRAM
 - A2 not done here: §33.5, sent 2.
 - N1 done. ep331 127.
 - N2 done. ep331 184.
-- N3 not done here: sent 2 (33.6 cites the sphere of §33.1 in words) and sent 3. The calculation stays in §33.1. Wording of Solution 33.1 proposed to ch33-fix-3; no answer yet.
+- N3 not done here: sent 2 (33.6 cites the sphere of §33.1 in words) and sent 3. The calculation stays in §33.1. ch33-fix-3 replaced Problem 33.1 with a new question (two holes); the hidden exercise note of ep331.md and its old assertions in ep331_cavity.py are removed.
 - N4 done, with B1-N4. ep332 144. Changed from the proposal: the paper itself (pp. 425-426, machine text) gives 1497° and 1797° with the constant 0.87, and names 1461° and 1761° as Pouillet's.
 - N5 done. ep332 120. The 15 °C is in the machine text of the paper, after the Ericsson table.
 - N6 done. ep332 86, 88. Units asserted in ep332_stefan.py.
@@ -39,13 +39,13 @@ Line numbers are those of the section file after the repair. `frame` = CH33-FRAM
 - N11 done. ep333 217.
 
 ## REVIEW-B3
-- 11 done. frame 13. It rests on ep336 225 ("show no trend"); ch33-fix-2 has not yet confirmed that the sentence stays.
+- 11 done. frame 13. It rests on ep336 223 ("show no trend"); ch33-fix-2 confirms that the sentence stays.
 - 13 done. frame 40.
 - 18 done. frame 5 (English of §31.8, taken from ch31/ep318.md).
 - 14, my formula: (33.123) split, ep333 47-52. (33.18), (33.130), (33.135) left: the review says that they may stay. Not rendered by me.
 
 ## Changes that no review asked for
 - Premise (v) of §33.1 now speaks of each window, ep331 128; premise (vii) names the channel and the mirrors, ep331 130.
-- Part 2 of the frame, row (33.1): retarding plate and plane mirrors added.
+- Part 2 of the frame, row (33.1): retarding plate and plane mirrors added. Row (33.241): the third assumption of 33.5 added (asked by ch33-fix-2).
 - ep332_stefan.py: assertions for the old-law sun values, Violle's 10 percent, the units of the quotients and 45.4.
 - Symbols of the new proof sent 3 for the symbol table. The END-MATTER quotation of the old premise (iv) sent 3.

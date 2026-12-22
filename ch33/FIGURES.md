@@ -1,6 +1,6 @@
 # Chapter 33 figures
 
-The [source manifest](img/MANIFEST.md) records source, maker and rights of each historical image; 34 are placed. Not placed: `stewart-engraving-1877.jpg`, because the text of §33.1 does not name Stewart. 9 drawn figures are added.
+The [source manifest](img/MANIFEST.md) records source, maker and rights of each historical image; 35 are placed. 9 drawn figures are added.
 
 The [plotting program](../code/ch33/figures.py) takes the data from the section scripts and checks each take; [add_figures.py](../code/ch33/add_figures.py) holds captions and places. Each output was rendered at 390 px width and looked at. No figure uses a source of October 1900 or later, and no curve of a later law is drawn.
 
@@ -32,7 +32,7 @@ The [plotting program](../code/ch33/figures.py) takes the data from the section 
 
 **Text alternative.** Emission against absolute temperature from 300 to 1500, on a logarithmic scale. The curves of the fourth power and of Dulong and Petit lie close together from 353 to 513 and part above; at 1500 they stand at 262 and 5680 times the value at 373.
 
-**Caption.** Modern reconstruction. Total emission of one surface by the fourth power (solid) and by Dulong and Petit’s $a^t$ with a = 1·0077 (dashed), both set to 1 at 373 degrees absolute. These are the two laws, not measurements. The hatched band is the range of Stefan’s first table.
+**Caption.** Modern reconstruction. Total emission of one surface by the fourth power (solid) and by Dulong and Petit’s $a^t$ with a = 1·0077 (dashed), both set to 1 at 373 degrees absolute. These are the two laws, not measurements. The shaded band is the range of Stefan’s first table.
 
 **Data.** `ep332_stefan.py`: `a` (1.0077), `Tstar` (the crossing of slopes). Normalization at 373 and axis range 300 to 1500 are those of the closing comment of §33.2.
 
@@ -98,7 +98,7 @@ The [plotting program](../code/ch33/figures.py) takes the data from the section 
 
 **Spectrum.** No spectrum.
 
-## [entropy-slope.svg](fig/entropy-slope.svg) (§33.8, '#### 7. The equilibrium, and Wien's law')
+## [entropy-slope.svg](fig/entropy-slope.svg) (§33.8, '#### 7. The equilibrium, and the distribution law')
 
 **Text alternative.** Above, the entropy of one resonator against its energy, with a top at the energy b nu. Below, the slope of that curve, which falls through zero there.
 

@@ -65,6 +65,15 @@ for t in (0.3, 1.7):
     Ez = E_vec(prim, 0.02, 0.015, t)[1]
     assert abs(Ez - 4 / (3 * c**3) * D(phi, t, 3)) < 3e-2, (Ez, 4 / (3 * c**3) * D(phi, t, 3))
 
+# the two waves in g: a primary wave with phi = -g, field -4 g'''/(3 c^3) at the center
+diff = lambda r, t: (g(t + r / c) - g(t - r / c)) / r
+for t in (0.3, 1.7):
+    Ez = E_vec(diff, 0.02, 0.015, t)[1]
+    assert abs(Ez + 4 / (3 * c**3) * D(g, t, 3)) < 3e-2, (Ez, D(g, t, 3))
+
+# (33.370): the modes above N, with less than eps^2/8, add less than eps^2/2
+assert 4 / 8 == 1 / 2
+
 # E_theta = sin th (F_tt/c^2 - F_r/r)
 for r, th, t in ((1.4, 0.7, 0.3), (2.2, 2.0, 1.1)):
     x, z = r * sin(th), r * cos(th)

@@ -22,38 +22,38 @@ engine.CAPTIONS = {
     "pogg-1860-p292-the-task.jpg": "Page 292: to find the function of wavelength and temperature is “eine Aufgabe von hoher Wichtigkeit”, a task of great importance.",
     "pogg-1860-p300-cavity.jpg": "Page 300, section 16: the statement on the closed cavity.",
     "pogg-1860-taf3-kirchhoff-figures.jpg": "Plate III of volume 109, Figs. 1 to 4: Kirchhoff’s screens with openings and the body C. Joined from the two halves of a folded plate; figures of other papers are erased.",
-    "wienber-1879-p392-two-formulas.jpg": "Page 392 of the Vienna *Sitzungsberichte*, 1879: the formula of Dulong and Petit and the fourth power beside one set of data.",
+    "wienber-1879-p392-two-formulas.jpg": "Page 392 of the Vienna *Sitzungsberichte*, 1879: the cooling speeds of Dulong and Petit, the values that the fourth power gives and the differences between the two. The differences that the formula of Dulong and Petit leaves stand under the table and are not in the picture.",
     "tyndall-engraving-1872.jpg": "John Tyndall. Engraving of the 1870s, *Popular Science Monthly* 2; the engraver is not identified.",
-    "draper-engraving-1874.jpg": "John William Draper. Engraving of the 1870s, *Popular Science Monthly* 4; the engraver is not identified.",
+    "draper-engraving-1874.jpg": "John William Draper. Engraving of the 1870s, *Popular Science Monthly* 4, signed “Bross” or “Bruss”; the engraver is not identified, and the year of the engraver’s death was not checked.",
     "annalen-1884-p292-fourth-power.jpg": "Page 292 of Wiedemann’s *Annalen*, 1884: Boltzmann reaches the fourth power in a few lines.",
     "annalen-1884-p293-provisional.jpg": "Page 293: Boltzmann calls the calculations in many ways provisional.",
-    "helmholtz-gartenlaube-1891.jpg": "Hermann von Helmholtz. Engraved portrait in *Die Gartenlaube*, 1891.",
-    "university-berlin-1890s.jpg": "The University of Berlin, Unter den Linden. Photochrom of about 1890 to 1900.",
+    "helmholtz-gartenlaube-1891.jpg": "Hermann von Helmholtz. Engraved portrait in *Die Gartenlaube*, 1891. The engraver is not named, and the Wikimedia Commons page of the picture states no license.",
+    "university-berlin-1890s.jpg": "The University of Berlin, Unter den Linden. Photochrom of about 1890 to 1900. The photographer is not named; the Library of Congress reports no known restrictions, which is not an explicit mark of the public domain.",
     "sitzber-1893-p62-wien-law.jpg": "Page 62 of the Berlin *Sitzungsberichte*, 1893: the sentence in spaced print and the rule with the fifth power.",
     "annalen-1896-p492-paschen.jpg": "Page 492 of the *Annalen*, 1896: the end of an addition headed June, in which Paschen reports Wien’s letter; the date below it is Hannover, May 1896.",
     "annalen-1896-p669-wien.jpg": "Page 669: Wien names Paschen’s formula; signed Charlottenburg, June 1896.",
-    "reichsanstalt-postcard-1913.jpg": "The Physikalisch-Technische Reichsanstalt in Charlottenburg on a postcard of 1913, later than the events.",
+    "reichsanstalt-postcard-1913.jpg": "A postcard of 1913, later than the events. The card prints “Technische Reichsanstalt”; that it shows the Physikalisch-Technische Reichsanstalt in Charlottenburg is an inference.",
     "wien-zumbusch-1913.jpg": "Wilhelm Wien, painted by Ludwig von Zumbusch, as printed in 1913, later than the events.",
     "annalen-1895-p451-wien-lummer.jpg": "Page 451 of the *Annalen*, 1895: Wien and Lummer on the cavity method.",
     "annalen-1897-p395-lummer-pringsheim.jpg": "Page 395 of the *Annalen*, 1897: the first page of Lummer and Pringsheim, with a footnote on the start with Wien.",
-    "annalen-1897-p401-cavity-vessel.jpg": "Page 401, Figs. 2 and 3: the cavity as a vessel in a bath.",
+    "annalen-1897-p401-cavity-vessel.jpg": "Page 401, Figs. 2 and 3: the iron cavity in its furnace, and the cavity alone.",
     "kurlbaum-duehrkoop-1907.jpg": "Ferdinand Kurlbaum. Photogravure by Rudolf Dührkoop, 1907, later than the events.",
     "annalen-1892-p221-bolometer.jpg": "Page 221 of the *Annalen*, 1892, Fig. 5: the surface bolometer of Lummer and Kurlbaum.",
     "vdpg-1899-p34-curves-february.jpg": "Page 34 of the *Verhandlungen*, 1899, Fig. 1: observed and calculated curves, February 1899.",
     "vdpg-1899-p217-november-curves.jpg": "Page 217, Fig. 1: black body, Series IV; observed and calculated curves part at long waves, November 1899.",
     "vdpg-1899-p218-november.jpg": "Page 218: the text and Table I of November 1899.",
-    "university-vienna-1890s.jpg": "The University of Vienna on the Ring. Photochrom of about 1890 to 1900.",
+    "university-vienna-1890s.jpg": "The main building of the University of Vienna on the Ring, not the physics institute in the Türkenstrasse. Photochrom of about 1890 to 1900. The photographer is not named; the Library of Congress reports no known restrictions, which is not an explicit mark of the public domain.",
     "sitzber-1897-p660-boltzmann-objection.jpg": "Page 660 of the Berlin *Sitzungsberichte*, 1897: the first page of Boltzmann’s objection.",
     "sitzber-1898-p475-planck-concession.jpg": "Page 475, 1898, section 26: Planck concedes that the proof of impossibility has a gap and that the theorem is false in its general form.",
     "sitzber-1899-p465-entropy.jpg": "Page 465, 1899: the entropy of a resonator, Planck’s equation (41).",
     "sitzber-1899-p479-constants.jpg": "Page 479, 1899: the constants a and b and the section on natural units.",
     "sitzber-1899-p480-units.jpg": "Page 480: the natural units of length, mass, time and temperature.",
     "vdpg-1900-p37-minutes.jpg": "Page 37 of the *Verhandlungen*, 1900: the minutes of 2 February with Thiesen, Pringsheim and Planck.",
-    "annalen-1900-p730-planck.jpg": "Page 730 of the *Annalen*, 1900: the step on which Planck builds.",
+    "annalen-1900-p730-planck.jpg": "Page 730 of the *Annalen*, 1900: equations (12) and (13), and the sentence that the increase of entropy alone allows no further conclusion.",
     "annalen-1900-p731-correction.jpg": "Page 731: Planck corrects an earlier remark.",
 }
 
-engine.CAPTIONS["stewart-engraving-1877.jpg"] = "Balfour Stewart. Engraving of 1877, *Popular Science Monthly* 11; the engraver is not identified."
+engine.CAPTIONS["stewart-engraving-1877.jpg"] = "Balfour Stewart. Engraving of 1877, *Popular Science Monthly* 11; the engraver is not identified, and the monogram on the plate was not read."
 
 # Where each source image goes, inside the section that the manifest names.
 engine.ANCHORS = {
@@ -91,7 +91,7 @@ engine.ANCHORS = {
     "sitzber-1899-p480-units.jpg": "<### Consequence",
     "vdpg-1900-p37-minutes.jpg": "### Situation",
     "annalen-1900-p731-correction.jpg": "#### 1. Why Planck went back",
-    "annalen-1900-p730-planck.jpg": "#### 5. The new premise",
+    "annalen-1900-p730-planck.jpg": "#### 4. Nothing more follows",
 }
 
 # In img/ and in the manifest, but to be placed only if the text names the person.
@@ -146,7 +146,7 @@ engine.DRAWN = {
         "Modern reconstruction, a schematic of (33.13). The filter passes one frequency, one cone of directions and one polarization, and reflects the rest."),
     "two-cooling-laws.svg": (2, "#### 3. Why the table could not decide",
         "Emission against absolute temperature from 300 to 1500, on a logarithmic scale. The curves of the fourth power and of Dulong and Petit lie close together from 353 to 513 and part above; at 1500 they stand at 262 and 5680 times the value at 373.",
-        "Modern reconstruction. Total emission of one surface by the fourth power (solid) and by Dulong and Petit’s $a^t$ with a = 1·0077 (dashed), both set to 1 at 373 degrees absolute. These are the two laws, not measurements. The hatched band is the range of Stefan’s first table."),
+        "Modern reconstruction. Total emission of one surface by the fourth power (solid) and by Dulong and Petit’s $a^t$ with a = 1·0077 (dashed), both set to 1 at 373 degrees absolute. These are the two laws, not measurements. The shaded band is the range of Stefan’s first table."),
     "cylinder-pistons.svg": (3, "#### 4. The second paper: the fourth power",
         "A cylinder between a base B and a face G, drawn twice. First the piston S moves from B to the distance a. Then a second piston T shuts B off, and S moves on by x.",
         "Modern reconstruction of the cylinder of 1884, a schematic of (33.129). S is pushed by the pressure of the radiation behind it."),
