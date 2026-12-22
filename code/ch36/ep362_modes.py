@@ -68,6 +68,28 @@ cross = [k2 * A3 - k3 * A2, k3 * A1 - k1 * A3, k1 * A2 - k2 * A1]
 dot = k1 * A1 + k2 * A2 + k3 * A3
 assert sp.expand(sum(c * c for c in cross) - (k1 ** 2 + k2 ** 2 + k3 ** 2) * (A1 ** 2 + A2 ** 2 + A3 ** 2) + dot ** 2) == 0
 
+# the projections of the completeness proof, on a cube of side 1
+phi = lambda n: [sp.cos(n[0] * sp.pi * x) * sp.sin(n[1] * sp.pi * y) * sp.sin(n[2] * sp.pi * z),
+                 sp.sin(n[0] * sp.pi * x) * sp.cos(n[1] * sp.pi * y) * sp.sin(n[2] * sp.pi * z),
+                 sp.sin(n[0] * sp.pi * x) * sp.sin(n[1] * sp.pi * y) * sp.cos(n[2] * sp.pi * z)]
+integral = lambda g: sp.integrate(sp.integrate(sp.integrate(sp.expand(g), (x, 0, 1)), (y, 0, 1)), (z, 0, 1))
+# a field with no tangential part on the walls, not free of divergence
+E = [(1 + x ** 2) * y * (1 - y) * z * (1 - z), x * (1 - x) * (2 + y) * z * (1 - z), x * (1 - x) * y * (1 - y) * (1 + z ** 3)]
+for n in [(1, 1, 1), (3, 1, 1)]:
+    s_ = sp.sin(n[0] * sp.pi * x) * sp.sin(n[1] * sp.pi * y) * sp.sin(n[2] * sp.pi * z)
+    for i, v in enumerate((x, y, z)):
+        assert sp.simplify(sp.diff(s_, v) - n[i] * sp.pi * phi(n)[i]) == 0   # gradient = k_i x the products
+        assert s_.subs(v, 0) == 0 and s_.subs(v, 1) == 0                     # s is zero on all six faces
+        assert sp.diff(phi(n)[i], v).subs(v, 0) == 0 and sp.diff(phi(n)[i], v).subs(v, 1) == 0
+        assert integral(phi(n)[i] ** 2) == sp.Rational(1, 8)
+    lhs = integral(s_ * sum(sp.diff(E[i], v) for i, v in enumerate((x, y, z))))
+    coef = [8 * integral(E[i] * phi(n)[i]) for i in range(3)]
+    k_dot_a = sum(n[i] * sp.pi * coef[i] for i in range(3))
+    assert sp.simplify(lhs + k_dot_a / 8) == 0 and sp.simplify(k_dot_a) != 0
+# one number zero: the product of sines vanishes identically; only one product is left, with k_1 = 0
+s0 = sp.sin(0 * x) * sp.sin(2 * sp.pi * y) * sp.sin(3 * sp.pi * z)
+assert s0 == 0 and phi((0, 2, 3))[1] == 0 and phi((0, 2, 3))[2] == 0 and phi((0, 2, 3))[0] != 0
+
 # Rayleigh's chain: (7)/l^3 = 32 pi, (8) = 32 pi e, (9) = 4 x (8) = 128 pi e
 kk, th, lam, l, a, f, c, V, K = sp.symbols("k theta lambda l a f c V K", positive=True)
 shell_f = 4 * sp.pi * (2 * l / a) ** 3 * f ** 2

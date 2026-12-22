@@ -12,7 +12,7 @@ Chapter 35 left one question open: is a space full of radiation a system to whic
 
 The answers have different reach. Within the range of Wien's formula, Einstein finds that the entropy of radiation depends on the volume as if the energy consisted of independent parts of the size $h\nu$. The words “as if” belong to the result. In 1906 energies in whole multiples of $h\nu$, with equal weights, are shown to be sufficient for Planck's law. In 1908 Hendrik Antoon Lorentz accepts Planck's theory. In 1909 Planck's law gives a fluctuation with two terms, one like that of particles and one like that of waves. At Salzburg, in September of that year, Planck and Einstein agree that quanta are needed. They do not agree on the place where they are needed.
 
-The chapter begins with the first two numbered sections of Einstein's paper, follows the letters in *Nature* and Planck's answer to Jeans, and then returns to the same paper of March 1905. Its last section ends with a mirror that trembles in a box of light.
+The chapter begins with the first two numbered sections of Einstein's paper, follows the letters in *Nature* and Planck's answer to Jeans, and then returns to the same paper of March 1905. Its last section treats a mirror that moves in a box of radiation.
 
 ### Starting quantities
 

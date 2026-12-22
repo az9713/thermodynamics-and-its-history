@@ -78,6 +78,31 @@ Pg = Dg / m - gg * m * v2
 show("power gas -> resonator", Pg, gg * gr * (kT - Uf) / G, 1e-5)
 show("power resonator -> field", -(Dr / m - gr * m * v2), Pg, 1e-5)
 
+print("-- premise (d): a force with the spectrum of (36.1), u ~ w^2 (cut off by exp(-w))")
+C = lambda s: mp.re(2 / (1 - 1j * s) ** 3)        # = int_0^oo w^2 e^-w cos(ws) dw
+assert abs(C(0.7) - quad(lambda o: o**2 * mp.exp(-o) * mp.cos(0.7 * o), [0, 10, 40, inf])) < 1e-12
+absint = 2 * quad(lambda s: abs(C(s)), [0, 1, 10, inf])
+for L in (10, 100, 1000):
+    part = 2 * quad(C, [0, 1, 3, 10, L])
+    show(f"int of C over |s| < {L}", float(part))
+    assert abs(part) < 5 / L**2
+assert absint > 1
+
+print("-- premise (d): colored force, falling damping; U -> D(w0)/(m Gamma)")
+spec_w = lambda o: (o / w0) ** 2 * mp.exp(-((o - w0) / (3 * w0)) ** 2)   # 1 at w0, cut off far above
+errs = []
+for Gm in (0.4, 0.2, 0.1, 0.05):
+    f = lambda o: spec_w(o) * (o**2 + w0**2) / ((w0**2 - o**2) ** 2 + (Gm * o) ** 2)
+    pts = [0, w0 - 3 * Gm, w0 - Gm / 2, w0, w0 + Gm / 2, w0 + 3 * Gm, 3 * w0, 12 * w0, inf]
+    ratio = float(2 * quad(f, pts, maxdegree=8) / mp.pi / 2 * Gm)       # U / (D/(m Gamma)) with D = m = 1
+    errs.append(abs(ratio - 1))
+    show(f"Gamma/w0 = {Gm / w0:.4f}: U m Gamma / D", ratio)
+assert all(1.7 < a / b < 2.3 for a, b in zip(errs, errs[1:]))   # error proportional to Gamma/w0
+
+print("-- matter with a number of resonators that grows like nu_m^2")
+shares = [(1.5 * 10 + v**2) / (1.5 * 10 + v**2 + 8 * pi * v**3 / 3) for v in (1e1, 1e3, 1e5)]
+assert shares[0] > shares[1] > shares[2] and shares[2] < 2e-6
+
 print("-- time means of a free oscillation; canonical oscillator")
 t, w, A, Th, q, p, mm = sp.symbols("t omega A Theta q p m", positive=True)
 xt = A * sp.cos(w * t)

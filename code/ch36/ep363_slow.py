@@ -42,6 +42,29 @@ for wt in (1, 10):
     val = mp.quad(lambda s: mp.exp(-s - 1j * wt * s), mp.linspace(0, 40, 80))
     assert abs(val - 1 / (1 + 1j * wt)) < 1e-10
 
+# M(sigma') of the pulse 1/(1+t^2) (tau = 1, strip |Im t| < 1): finite below 1, grows without bound at 1
+M = lambda sp_: 2 * mp.quad(lambda v: 1 / abs(1 + (v - 1j * sp_) ** 2), [0, mp.mpf("1e-6"), mp.mpf("1e-3"), 1, mp.inf])
+Ms = [M(mp.mpf(1) - mp.mpf(10) ** -k) for k in (1, 3, 5)]
+assert Ms[0] < Ms[1] < Ms[2] and Ms[2] - Ms[1] > 4 and Ms[1] - Ms[0] > 4
+for wt in (2, 8):                                   # the bound (36.123)
+    assert mp.pi * mp.exp(-wt) <= M(mp.mpf("0.9")) * mp.exp(-wt * mp.mpf("0.9"))
+
+# F = (1-t^2)^2 on |t|<1: no jump, no corner; transform 16 j_2(w)/w^2, so energy envelope 1/w^6
+u_ = sp.symbols("u")
+f = (1 - u_ ** 2) ** 2
+for end in (-1, 1):
+    assert f.subs(u_, end) == 0 and sp.diff(f, u_).subs(u_, end) == 0 and sp.diff(f, u_, 2).subs(u_, end) == 8
+j2 = lambda z: mp.sqrt(mp.pi / (2 * z)) * mp.besselj(2.5, z)
+for wt in (3, 17, 60):
+    val = mp.quad(lambda v: (1 - v * v) ** 2 * mp.cos(wt * v), mp.linspace(-1, 1, 41))
+    assert abs(val - 16 * j2(wt) / wt ** 2) < 1e-15
+peak = max(abs(16 * j2(v) / v ** 2) * v ** 3 for v in mp.linspace(1000, 1007, 700))
+assert abs(peak / 16 - 1) < 0.01
+
+# 17 March to 13 April 1905
+from datetime import date
+assert (date(1905, 4, 13) - date(1905, 3, 17)).days == 27
+
 # exercise, w tau = 10
 smooth = pi ** 2 * exp(-20)
 kink = 1 / 101
