@@ -10,9 +10,9 @@ A resonator is not the only body with an entropy. Boltzmann had found in 1877 th
 
 > **Question.** Which entropy of a resonator gives the measured spectrum, and what does it count?
 
-The answer comes in the opposite order. In October 1900 Planck writes down a second derivative that joins two limits, and a formula of two constants follows. In December Planck finds a count that leads to the same formula. The count needs equal parts of energy of a finite size, and it needs a hypothesis on what is equally probable. In January 1901 the size of the parts follows from the displacement law.
+The answer comes in the opposite order. In October 1900 Planck chooses a second derivative of the entropy that passes into Wien's form at small energies and into the form for long waves at large ones, and a formula of two constants follows. In December Planck finds a count that leads to the same formula. The count needs equal parts of energy of a finite size, and it needs a hypothesis on what is equally probable. In January 1901 the size of the parts follows from the displacement law.
 
-The two constants then get numbers from two measurements on black bodies. One of them stands in the entropy of the resonators where a gas has the gas constant for one molecule. So a measurement of heat and wavelength gives the mass of an atom. The last section compares that number with the numbers that the theory of gases had.
+The two constants then get numbers from two measurements on black bodies. One of them stands in the entropy of the resonators where a gas has the gas constant for one molecule. So a measurement of heat and wavelength gives the mass of an atom. The last section compares that number, and the charge that follows from it, with the numbers that others had found.
 
 ### Starting quantities
 
@@ -25,7 +25,7 @@ A letter that a section uses in another sense is listed after the last section.
 | $T$ | Absolute temperature | Rayleigh and Planck have $\theta$ or $\vartheta$ in several prints. |
 | $\nu$, $\lambda$, $c$ | Frequency; wavelength; speed of light | $\nu\lambda=c$. Planck uses $c=3\times10^{10}$ cm/s. |
 | $u_\nu$, $u$ | Energy density of the radiation per frequency; in all | Both polarizations, as in Chapter 33. |
-| $E$ | Intensity per wavelength in the formulas of October 1900, on a free scale | In §§34.5 and 34.6, $E$ is an energy: that of a group of resonators. |
+| $E$ | Intensity per wavelength in the formulas of October 1900, on a free scale | Elsewhere also an energy: of a group of resonators (§34.5), per volume and wavelength (§34.6), or of gas and resonators (§34.8). |
 | $U$, $S$ | Mean energy and entropy of one resonator | erg; erg/degree. |
 | $U_N$, $S_N$ | Energy and entropy of $N$ equal resonators | $U_N=NU$, $S_N=NS$. |
 | $c_2$ | Constant of the exponent | cm·degree or μ·degree. The print of 19 October 1900 writes $c$. |
@@ -40,13 +40,13 @@ A letter that a section uses in another sense is listed after the last section.
 | $R$ | Gas constant for one gram-molecule | $8.31\times10^7$ erg/degree in Planck's prints. |
 | $\omega$ | Mass of a molecule over the mass of a gram-molecule | $1/\omega$ is the number of molecules in a gram-molecule, the later $N_{\rm A}$. |
 | $e$ | Elementary electric charge | In an exponent $e$ is the base of the natural logarithms. |
-| $\sigma$ | Constant of the total emission of a black surface | In Chapter 33 $\sigma$ is a decrement. |
+| $\sigma$ | Constant of the total emission of a black surface | In Chapter 33 and in §34.6 $\sigma$ is a decrement. |
 
 Three words need care. A **resonator** is a small vibrating body with one frequency, a tool of the theory. A **complexion** is one full assignment: how many elements each numbered resonator has. An **energy element** is one of the equal parts into which the energy of a group is divided. The prints of 1900 and 1901 read here do not say what energies one resonator can have.
 
 ### Notes of the chapter head
 
-[^340-1]: Type D. Lord Rayleigh, “Remarks upon the Law of Complete Radiation”, [*Philosophical Magazine* (5) 49](https://archive.org/details/londonedinburgh549190lond), 1900, p. 539. The month is from a catalogue record; the pages do not print it.
+[^340-1]: Type D. Lord Rayleigh, “Remarks upon the Law of Complete Radiation”, [*Philosophical Magazine* (5) 49](https://archive.org/details/londonedinburgh549190lond), 1900, p. 539. The month is from a catalog record; the pages do not print it.
 
 # Part 2. Writing and assembly instructions
 
