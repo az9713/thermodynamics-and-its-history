@@ -125,3 +125,34 @@ for name, rows_ in th.items():
 print("means printed rows", pm, sum(pm) / 3, "recomputed", rm, sum(rm) / 3)
 near(sum(pm) / 3, 0.84, 0.005)
 print("PASS")
+
+# Tab. V column V with conductivities of Kohlrausch, Wied. Ann. 26 (1885), Tab. IV, pp.195-197
+# (10^8 k/m; page images read). Interpolation linear in log m (agent's choice; the paper states none).
+LAM = {"HCl": {0.01: 3416, 0.03: 3369, 0.1: 3244, 0.5: 3017},
+       "KCl": {0.01: 1147, 0.03: 1107, 0.1: 1047, 0.5: 958},
+       "NaCl": {0.01: 962, 0.03: 920, 0.1: 865, 0.5: 757},
+       "LiCl": {0.01: 875, 0.1: 775},
+       "NH4Cl": {0.01: 1142, 0.1: 1035},
+       "KAc": {0.01: 879, 0.03: 841, 0.1: 784, 0.5: 671},
+       "NaOH": {0.03: 1800, 0.05: 1740, 0.1: 1700, 0.5: 1630},
+       "KOH": {0.01: 2124, 0.1: 1986},
+       "NH3": {0.03: 50, 0.05: 43, 0.1: 31, 0.5: 12}}
+
+def lam(name, m):
+    t = LAM[name]
+    ks = sorted(t)
+    if m in t:
+        return t[m]
+    lo = max(k for k in ks if k < m); hi = min(k for k in ks if k > m)
+    w = (log(m) - log(lo)) / (log(hi) - log(lo))
+    return t[lo] + w * (t[hi] - t[lo])
+
+table_for = {"HBr": "HCl", "NaBr": "NaCl", "NaAc": "KAc", "NH4OH": "NH3"}
+print("-- column V")
+for name, a, b, m1, m2, obs, corr, unc in tabV:
+    tn = table_for.get(name, name)
+    ratio = m1 * lam(tn, m1) / (m2 * lam(tn, m2))
+    calc = K * 291 * 2 * a / (a + b) * log(ratio)
+    print(f"{name:6s} V recomputed {calc:.4f} printed {corr:.4f} table {tn}")
+near(log(10.47 / 1.147), log(0.1 * lam("KCl", 0.1) / (0.01 * lam("KCl", 0.01))), 1e-9)
+print("PASS")

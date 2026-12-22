@@ -18,16 +18,17 @@ Main source: W. Höflechner (ed.), Katalog "Ludwig Boltzmann 2006", Graz (https:
 | 1894-1900 | Vienna, Türkenstraße 3 flat in the institute building; lectures a burden; assistant Gustav Jäger 1894-97 | p.50, p.62 |
 | 17-19 Sep 1895 | Lübeck (part 10) | D |
 | 12 Feb 1898 | to Felix Klein: in a neurasthenic attack, fear "daß die ganze H-Kurve ein Unsinn sei" (quoted D via H) | p.58 |
-| 1899-1900 | Leipzig call; 10 Apr 1900 request for release; summer 1900 left Vienna "in voller Verwirrung" (H's words, "in völliger Verwirrung"); 17 Aug 1900 appointment Leipzig | p.65-66 |
+| 1899-1900 | Leipzig call; 10 Apr 1900 request for release; summer 1900 left Vienna "in völliger Verwirrung" (H's words); 17 Aug 1900 appointment Leipzig | p.65-66 |
+| spring 1899 | Henriette Boltzmann writes to Ostwald, secretly, to press for the Leipzig call: in Vienna her husband "fühlt ... sich so maßlos unglücklich" (D quoted in H, p.66) | H quoting D |
 | Nov 1900 | Leipzig inaugural lecture | Pop. Schriften, OCR |
-| Jul-Oct 1901 | journey with son Arthur Ludwig | H |
-| 1 Jun 1902 | appointed Vienna again; Oct 1902 inaugural lecture: third time in Vienna; first lecture 33 years before in Graz (OCR) | H; Pop. Schriften |
+| Jul-Oct 1901 | Mediterranean journey with son Arthur Ludwig | H p.70 |
+| 1 Jun 1902 | appointed Vienna again; Oct 1902 inaugural lecture: third time in Vienna; first lecture 33 years before in Graz (OCR) | H p.74; Pop. Schriften |
 | 1903 on | lectures on natural philosophy (successor to Mach's chair duties) | H |
 | 1904 | answers Ostwald's lecture on happiness in the Vienna Philosophical Society; thanks Ostwald for "den hohen Genuß und die mannigfaltigen geistigen Anregungen" (Pop. Schriften no.20, p.364ff, OCR) | OCR |
-| 26 Dec 1904, 16 Jan 1906 | letters to Brentano on neurasthenia (Katalog p.78: philosophy "often to blame", Boltzmann's words) | H quoting D |
+| 26 Dec 1904, 16 Jan 1906 | letters to Brentano on neurasthenia (Katalog p.78 and p.83: philosophy "often to blame", Boltzmann's words) | H quoting D |
 | last years | eyes worse: colleagues wrote large for Boltzmann; a reader engaged; wife wrote lecture manuscripts; asthma, bronchial catarrh | p.78 |
-| 5 May 1906 | dean reports severe neurasthenia to the ministry | H |
-| 5 Sep 1906 | dies at Duino; Neue Freie Presse and Die Zeit of 7 Sep report death by hanging in the hotel room. State act and date only; no motive. CONFLICT: Saxon Academy archive gives 6 Sep | SEC; ÖBL https://www.biographien.ac.at/oebl_1/100.pdf |
+| 5 May 1906 | dean reports severe neurasthenia to the ministry; lectures on natural philosophy drop | H p.83-84 |
+| 5 Sep 1906 | dies at Duino; secondary sources report suicide (newspapers of 7 Sep not opened; manner not stated here). No motive. CONFLICT: Saxon Academy archive gives 6 Sep | SEC; ÖBL https://www.biographien.ac.at/oebl_1/100.pdf |
 | 8 Sep 1906 | funeral, Döbling cemetery | SEC |
 
 Four marks (1889-1906 addition): exit: Duino (above); setbacks: Berlin reversal 1888 (outcome: Munich 1890), Leipzig crisis 1900 (outcome: back to Vienna 1902), illness 1904-06; change: experimental and Graz professor to theoretical professor and then philosophy lecturer; stakes: eyesight (the 1888 attest), ability to work. Entrance: see earlier parts of LIVES.md and ch28.

@@ -17,7 +17,7 @@
 - type: D
 - quote: "Vortrag, gehalten in der dritten öffentlichen Sitzung der Naturforscher-Versammlung in Lübeck, am 20. September 1895. Von W. Ostwald."
 - translation: "Lecture given in the third public session of the meeting at Lübeck on 20 September 1895. By W. Ostwald." (translation by the agent)
-- edition opened: https://archive.org/details/sim_zeitschrift-physikalische-chemie_1895_18, leaf 314, IMG
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1895_18, leaf 314, IMG
 - limits: Ostwald lecture came after the two discussion days.
 
 ### L31-V03
@@ -93,21 +93,21 @@
 ### L31-V10
 - claim: Planck recalls that Boltzmann did not welcome Planck's support.
 - class: tie
-- source: Planck, Wissenschaftliche Selbstbiographie (1945), reprint Vorträge Reden Erinnerungen, about p.52
+- source: Planck, Wissenschaftliche Selbstbiographie (1945), reprint Vorträge Reden Erinnerungen, p.63
 - type: R
-- quote: "Ich selbst konnte dabei nach dem Gesagten nur die Rolle eines Sekundanten von Boltzmann spielen, dessen Dienste von diesem freilich gar nicht anerkannt, ja nicht einmal gern gesehen wurden."
+- quote: "Ich selber konnte dabei nach dem Gesagten nur die Rolle eines Sekundanten von Boltzmann spielen, dessen Dienste von diesem freilich gar nicht anerkannt, ja nicht einmal gern gesehen wurden."
 - translation: "I could only play the part of a second to Boltzmann, whose services he did not acknowledge and did not even welcome." (translation by the agent)
-- edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, OCR
-- limits: Recollection 50 years later; printed page number from OCR running head.
+- edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, leaf 64, IMG
+- limits: Recollection 50 years later.
 
 ### L31-V11
 - claim: Planck recalls approving Zermelo's paper.
 - class: tie
-- source: same, about p.52
+- source: same, p.63
 - type: R
 - quote: "weil doch die Zermelosche Arbeit mit meiner Genehmigung erschienen war"
 - translation: "because Zermelo's work had appeared with my approval" (translation by the agent)
-- edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, OCR
+- edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, leaf 64, IMG
 - limits: Recollection.
 
 ### L31-V12

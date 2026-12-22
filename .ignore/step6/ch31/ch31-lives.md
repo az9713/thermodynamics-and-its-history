@@ -1,4 +1,4 @@
-STATUS: PARTIAL
+STATUS: COMPLETE
 
 # Chapter 31, lives (stage S6b)
 
@@ -20,9 +20,9 @@ Method marks: D document, R recollection, H historian; IMG page image seen, OCR 
 Items: Ann. 57 = `sim_annalen-der-physik_1896_57_1` (p. 39 = leaf 50, p. 71 = leaf 82, p. 72 = leaf 83, p. 73 = leaf 84, p. 78 = leaf 89); `..._57_4` (p. 646 = leaf 57, p. 656 = leaf 67); `..._58_1` (p. 154 = leaf 165, p. 159 = leaf 170, p. 165 = leaf 176); `..._58_3` (p. 595 = leaf 184).
 
 - Boltzmann, "Ein Wort der Mathematik an die Energetik", Ann. 57, 39-71. Dateline p. 71: "Wien, den 2. November 1895."
-- Planck, "Gegen die neuere Energetik", Ann. 57, 72-78. Dateline p. 78: "Berlin, December 1895." Names no living opponent on pp. 72, 73, 78 (images); OCR of the whole article agrees with step 5.
+- Planck, "Gegen die neuere Energetik", Ann. 57, 72-78. Dateline p. 78: "Berlin, December 1895." Names no living opponent on pp. 72, 73, 78 (images); A search of the OCR of the whole article (pp.72-78) finds no "Ostwald", "Helm", "Boltzmann" or "Mach".
 - Helm, "Zur Energetik", Ann. 57, 646 ff. p. 646: answers Boltzmann by name. p. 656: "aber ich habe bei Ueberreichung des Berichtes in Luebeck diesen Fehler ausdruecklich bezeichnet" (D, IMG). p. 647 (OCR): "Ich habe sogleich, als ich in Luebeck seine Einwaende hoerte, die Verbesserung der Form zugegeben".
-- Ostwald, "Zur Energetik", Ann. 58, 154 ff. Dateline (OCR before the next article): "Berlin, den 29. Februar 1896" is NOT verified as Ostwald's; check. p. 154: "Wenn die Verhandlungen auf der Luebecker Naturforscherversammlung zwar kein Einverstaendniss, aber doch einen Ausgleich ... ergeben zu haben schienen, so ist durch eine in diesen Annalen erschienene Abhandlung von Hrn. Boltzmann ein solcher Anschein auf das Vollstaendigste zerstoert". p. 159: "Im folgenden Jahre (1892) erhielt ich von Hrn. Boltzmann die Einladung, eine Skizze der Energetik fuer die wissenschaftliche Beilage des Katalogs der Ausstellung mathematischer Instrumente in Muenchen zu schreiben." He sent the sketch to Boltzmann "mit der Bitte um ruecksichtslose Kritik"; Boltzmann agreed to take it. p. 165: thanks Boltzmann for the care; names "ein anderer Gegner", footnote "M. Planck, Wied. Ann. 57. p. 78. 1896".
+- Ostwald, "Zur Energetik", Ann. 58, 154 ff. No dateline of the reply found ("Berlin, den 29. Februar 1896" in the OCR ends a different article, on absorption of waves in rocks). p. 154: "Wenn die Verhandlungen auf der Luebecker Naturforscherversammlung zwar kein Einverstaendniss, aber doch einen Ausgleich ... ergeben zu haben schienen, so ist durch eine in diesen Annalen erschienene Abhandlung von Hrn. Boltzmann ein solcher Anschein auf das Vollstaendigste zerstoert". p. 159: "Im folgenden Jahre (1892) erhielt ich von Hrn. Boltzmann die Einladung, eine Skizze der Energetik fuer die wissenschaftliche Beilage des Katalogs der Ausstellung mathematischer Instrumente in Muenchen zu schreiben." He sent the sketch to Boltzmann "mit der Bitte um ruecksichtslose Kritik"; Boltzmann agreed to take it. p. 165: thanks Boltzmann for the care; names "ein anderer Gegner", footnote "M. Planck, Wied. Ann. 57. p. 78. 1896".
 - Boltzmann, "Zur Energetik", Ann. 58, 595-598 (OCR): names Planck and Helm; "Waehrend der Correctur kommt mir H. Ostwalds Replik (p. 154) zu Gesichte."
 - Boltzmann on Helm at Luebeck, Ann. 57 (OCR, section II par. 14): "da ich dieselben beim muendlichen Vortrage nicht verstand und dieser noch nicht gedruckt vorliegt."
 - Boltzmann section III par. 17 (OCR): "Hr. Ostwald in der letzten allgemeinen Sitzung zu Luebeck".
@@ -34,7 +34,7 @@ Item: `Tageblatt der 67. Versammlung ... in Luebeck vom 16. bis 21. September 18
 - p. 105 / PDF 53: held on Tuesday 17 Sept in physics: Helm "Ueber Energie", Schuetz (Goettingen), Sommerfeld, ...; resolution "Fortsetzung der Discussion ueber Energie".
 - p. 125 / PDF 64: programme for Thursday 19 Sept, 9 Uhr, Haupt-Turnhalle: "Fortsetzung der Discussion zum Vortrage von Prof. Helm"; morning chair Prof. von Oettingen; afternoon chair Boltzmann.
 - p. 143 / PDF 72: held Thursday 19 Sept 9 Uhr: "Fortsetzung der Discussion zum Vortrage von Prof. Helm (Dresden)". Boltzmann's function talk is not in the list of talks held.
-- Ostwald lecture: Z. phys. Chem. 18, 305 (leaf 314 = p. 305 by page_numbers.json, checked on the image; leaf 318 = p. 309; the "off by 4" note of the task is wrong): "gehalten in der dritten oeffentlichen Sitzung ... am 20. September 1895" (IMG). Friday, after the two discussion days.
+- Ostwald lecture: Z. phys. Chem. 18, 305 (leaf 314 = p. 305 by page_numbers.json, checked on the image; leaf 318 = p. 309): "gehalten in der dritten oeffentlichen Sitzung ... am 20. September 1895" (IMG). Friday, after the two discussion days.
 
 
 # Supporting persons and ties (part 20)
@@ -59,7 +59,7 @@ Item: `Tageblatt der 67. Versammlung ... in Luebeck vom 16. bis 21. September 18
 - Obituaries: Bryan, Nature 87 (1911) 281-282; Proc. Roy. Soc. A 88 (not opened).
 
 ## Edward Parnall Culverwell (1855 – 15 April 1931)
-- REC: Nature 127 (6 June 1931) 862 obituary abstract (https://www.nature.com/articles/127862b0.pdf): born 1855; fellow of Trinity College Dublin 1883; died 15 April 1931. Professor of Education 1905-15 (Who Was Who record).
+- REC: Nature 127 (6 June 1931) 862 obituary abstract (https://www.nature.com/articles/127862b0.pdf): born 1855; fellow of Trinity College Dublin 1883; died 15 April 1931. Professor of Education 1905-15 (Who Was Who record). CONFLICT: Who Was Who gives the death date as 17 April 1931.
 
 ## Kirchhoff (lectures that Planck edited)
 - IMG/OCR: Kirchhoff, Vorlesungen über die Theorie der Wärme (vol. 4 of the lectures), ed. Planck, "Vorwort des Herausgebers", dated "Berlin, im December 1893." Signed "Max Planck." (OCR; https://archive.org/details/rcin.org.pl.WA35_14012_5266_Vorlesungen_73731). Planck states that the book gives the Berlin lectures of summer 1876, 1878, 1880, 1882, 1884 from Kirchhoff's own notebook; thanks Dr. Eugen Röber.
@@ -77,7 +77,7 @@ Item: `Tageblatt der 67. Versammlung ... in Luebeck vom 16. bis 21. September 18
 
 # Planck 1879-1898 and Ostwald 1891-1898 (part 30)
 
-Planck recollections below come from: Planck, Vorträge Reden Erinnerungen (Springer reprint; https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen), chapters "Persönliche Erinnerungen aus alten Zeiten" and "Wissenschaftliche Selbstbiographie" (written 1945). Type R, OCR (djvu text). Printed page numbers as they appear in the OCR running heads (approximately pp.51-58). The volume is in copyright: quote short.
+Planck recollections below come from: Planck, Vorträge Reden Erinnerungen (Springer reprint; https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen), two chapters with parallel but not identical wording: "Persönliche Erinnerungen aus alten Zeiten" (about pp.41-53) and "Wissenschaftliche Selbstbiographie" (written 1945; from p.54). Type R. The quotes on Lübeck below are from the Selbstbiographie, pp.62-63; p.63 = leaf 64, IMG. The volume is in copyright: quote short.
 
 ## Planck, life table
 | Date | Event | Source, type, access |
@@ -103,9 +103,9 @@ Conflict for the reader: the HU Berlin biography says the 1879 doctorate was at 
 Four marks, Planck: whole life: entrance: jurist family, Munich Gymnasium, Munich and Berlin study, doctorate 1879 (documented above). Exit of the whole life (1947) is outside this chapter: give only as date (4 Oct 1947, Göttingen; BBAW REC). Setback with outcome: dissertation ignored, years waiting for a chair; outcome Kiel 1885 (R). Change: move to Berlin 1889 as Kirchhoff's successor, contact with Helmholtz (R). Stakes (what could be lost): career as a theoretical physicist when the subject did not count as a separate one (R: "die theoretische Physik damals noch nicht als besonderes Fach galt").
 
 ## Planck on the Lübeck period (all R, 1945, OCR)
-- On energetics: "Gegen die Autorität von Männern wie W. Ostwald, Ch. Helm, E. Mach war eben nicht aufzukommen." [OCR prints "Ch. Helm"; Helm was Georg. Check image before a quote with the initial.]
-- "Ich selbst konnte dabei nach dem Gesagten nur die Rolle eines Sekundanten von Boltzmann spielen, dessen Dienste von diesem freilich gar nicht anerkannt, ja nicht einmal gern gesehen wurden." Reason given: Planck was then not only indifferent but somewhat opposed to atomism, and took the entropy law as exact without exception.
-- On Zermelo: "ein talentvoller Schüler von mir, Ernst Zermelo" pointed out the gap; Boltzmann answered "dem jungen Zermelo mit beißender Schärfe, von der auch ein Teil mich selbst traf, weil doch die Zermelosche Arbeit mit meiner Genehmigung erschienen war." Boltzmann kept an irritated tone, in print and in private correspondence, until late in life, when Planck reported the atomistic foundation of the radiation law and got friendly agreement.
+- On energetics: "Gegen die Autorität von Männern wie W. Ostwald, Ch. Helm, E. Mach war eben nicht aufzukommen." (Selbstbiographie p.62, OCR; the parallel chapter reads "Ch. Helm" in OCR.)
+- "Ich selber konnte dabei nach dem Gesagten nur die Rolle eines Sekundanten von Boltzmann spielen, dessen Dienste von diesem freilich gar nicht anerkannt, ja nicht einmal gern gesehen wurden." (p.63, IMG) Reason given: Planck was then not only indifferent but somewhat opposed to atomism, and took the entropy law as exact without exception.
+- On Zermelo: "ein talentvoller Schüler von mir, E. Zermelo" (p.63, IMG) pointed out the gap; Boltzmann answered "dem jungen Zermelo mit beißender Schärfe, von der auch ein Teil mich selber traf, weil doch die Zermelosche Arbeit mit meiner Genehmigung erschienen war." Boltzmann kept an irritated tone, in print and in private correspondence, until late in life, when Planck reported the atomistic foundation of the radiation law and got friendly agreement.
 - On Ostwald: "ein ausgedehnter Briefwechsel mit Wilhelm Ostwald", critical but "immer im freundschaftlichen Ton"; subject: Ostwald's three "energies"; Planck replied that there is no "Volumenenergie" in Ostwald's sense.
 - Consequence for the chapter: "Boltzmann and Planck together demolished energetics" is NOT supported as an alliance: Planck calls the help unrecognised and unwelcome (R), and Boltzmann in Dec 1895 / Jan 1896 is printed beside Planck, not with Planck.
 
@@ -139,16 +139,17 @@ Main source: W. Höflechner (ed.), Katalog "Ludwig Boltzmann 2006", Graz (https:
 | 1894-1900 | Vienna, Türkenstraße 3 flat in the institute building; lectures a burden; assistant Gustav Jäger 1894-97 | p.50, p.62 |
 | 17-19 Sep 1895 | Lübeck (part 10) | D |
 | 12 Feb 1898 | to Felix Klein: in a neurasthenic attack, fear "daß die ganze H-Kurve ein Unsinn sei" (quoted D via H) | p.58 |
-| 1899-1900 | Leipzig call; 10 Apr 1900 request for release; summer 1900 left Vienna "in voller Verwirrung" (H's words, "in völliger Verwirrung"); 17 Aug 1900 appointment Leipzig | p.65-66 |
+| 1899-1900 | Leipzig call; 10 Apr 1900 request for release; summer 1900 left Vienna "in völliger Verwirrung" (H's words); 17 Aug 1900 appointment Leipzig | p.65-66 |
+| spring 1899 | Henriette Boltzmann writes to Ostwald, secretly, to press for the Leipzig call: in Vienna her husband "fühlt ... sich so maßlos unglücklich" (D quoted in H, p.66) | H quoting D |
 | Nov 1900 | Leipzig inaugural lecture | Pop. Schriften, OCR |
-| Jul-Oct 1901 | journey with son Arthur Ludwig | H |
-| 1 Jun 1902 | appointed Vienna again; Oct 1902 inaugural lecture: third time in Vienna; first lecture 33 years before in Graz (OCR) | H; Pop. Schriften |
+| Jul-Oct 1901 | Mediterranean journey with son Arthur Ludwig | H p.70 |
+| 1 Jun 1902 | appointed Vienna again; Oct 1902 inaugural lecture: third time in Vienna; first lecture 33 years before in Graz (OCR) | H p.74; Pop. Schriften |
 | 1903 on | lectures on natural philosophy (successor to Mach's chair duties) | H |
 | 1904 | answers Ostwald's lecture on happiness in the Vienna Philosophical Society; thanks Ostwald for "den hohen Genuß und die mannigfaltigen geistigen Anregungen" (Pop. Schriften no.20, p.364ff, OCR) | OCR |
-| 26 Dec 1904, 16 Jan 1906 | letters to Brentano on neurasthenia (Katalog p.78: philosophy "often to blame", Boltzmann's words) | H quoting D |
+| 26 Dec 1904, 16 Jan 1906 | letters to Brentano on neurasthenia (Katalog p.78 and p.83: philosophy "often to blame", Boltzmann's words) | H quoting D |
 | last years | eyes worse: colleagues wrote large for Boltzmann; a reader engaged; wife wrote lecture manuscripts; asthma, bronchial catarrh | p.78 |
-| 5 May 1906 | dean reports severe neurasthenia to the ministry | H |
-| 5 Sep 1906 | dies at Duino; Neue Freie Presse and Die Zeit of 7 Sep report death by hanging in the hotel room. State act and date only; no motive. CONFLICT: Saxon Academy archive gives 6 Sep | SEC; ÖBL https://www.biographien.ac.at/oebl_1/100.pdf |
+| 5 May 1906 | dean reports severe neurasthenia to the ministry; lectures on natural philosophy drop | H p.83-84 |
+| 5 Sep 1906 | dies at Duino; secondary sources report suicide (newspapers of 7 Sep not opened; manner not stated here). No motive. CONFLICT: Saxon Academy archive gives 6 Sep | SEC; ÖBL https://www.biographien.ac.at/oebl_1/100.pdf |
 | 8 Sep 1906 | funeral, Döbling cemetery | SEC |
 
 Four marks (1889-1906 addition): exit: Duino (above); setbacks: Berlin reversal 1888 (outcome: Munich 1890), Leipzig crisis 1900 (outcome: back to Vienna 1902), illness 1904-06; change: experimental and Graz professor to theoretical professor and then philosophy lecturer; stakes: eyesight (the 1888 attest), ability to work. Entrance: see earlier parts of LIVES.md and ch28.
@@ -156,30 +157,34 @@ Four marks (1889-1906 addition): exit: Duino (above); setbacks: Berlin reversal 
 
 # Image register (part 50)
 
-Licence data = the extmetadata of each Commons file page, read through the Commons API (licence tag, maker, date, categories). The API does not show the full licence text of the page. Nothing was downloaded into ROOT. File URL form: https://commons.wikimedia.org/wiki/File:<name with underscores>.
+Licence data = extmetadata and the wikitext of each usable file page, read through the Commons API. Nothing was downloaded into ROOT. File URL form: https://commons.wikimedia.org/wiki/File:<name with underscores>.
 
 ## Usable under W1b (basis stated; maker with death year, or PD by age)
 | # | Subject | File | Maker, date | Basis / licence | Caveat |
 |---|---|---|---|---|---|
 | I1 | Boltzmann, lithograph 1898 | Ludwig Boltzmann 1898.jpg (448x647); larger copy Boltzmann 10566.jpg (805 px) | Rudolf Fenzl (1867-1908), 1898 | PD-old-70; University of Vienna image | small |
-| I2 | Boltzmann carte de visite | Ludwig Boltzmann by Leopold Bude (Kunstbibliothek Berlin).jpg (946x1500) | Leopold Bude, 1870-1885 | PD-old-100; SMB object 1817303 | maker death year not shown in metadata: check the file page (ch28 register I1 used it) |
-| I3 | Group: Boltzmann, Nernst, Arrhenius, Kohlrausch, Streintz, Klemenčič, Graz | Boltzmann-grp.jpg (1024x685) | unknown, Oct 1887 | "author died more than 100 years ago" tag; University of Graz | anonymous: publication year not documented on the page |
+| I2 | Boltzmann carte de visite | Ludwig Boltzmann by Leopold Bude (Kunstbibliothek Berlin).jpg (946x1500) | Leopold Bude, 1870-1885 | PD-old-100; SMB object 1817303 | Bude 1840-1907 (Wikidata Q34457051) |
 | I4 | Boltzmann, Gastheorie 1896, title page | Boltzmann, Ludwig – Theorie der Gase ... 1896 – BEIC 10990650.jpg | 1896 book | PD-old-70 expired; BEIC | |
-| I5 | Physikalisch-chemisches Institut Leipzig, pen drawing | Federzeichnung des Physikalisch-chemischen Instituts, Leipzig.jpg | unknown, 1898 | PD-old-70; Wilhelm-Ostwald-Institut archive | anonymous; publication of 1898 inferred from date |
-| I6 | Same institute, floor plans | Grundriss PCI Erdgeschoss / 1. Obergeschoss, Universität Leipzig.jpg | unknown, 1898 | as I5 | |
-| I7 | Ostwald portrait | Ostwald-Klamroth.jpg (311x458) | Anton Eduard Klamroth, before 1905 | PD-old-95 (PD-Art) | small |
+| I7 | Ostwald portrait | Ostwald-Klamroth.jpg (311x458) | Anton Eduard Klamroth (d. 1929, file page), before 1905 | PD-old-auto-expired (PD-Art) | small |
 | I8 | Ostwald, photogravure | Wilhelm Ostwald 01.jpg (ZPC 46, 1903) | unknown; published 1903 | PD Old | anonymous, publication year documented (1903): meets W1b |
 | I9 | van 't Hoff and Ostwald | Van 't Hoff und Ostwald 01.jpg (ZPC 50, 1905) | Photogravure Bruckmann, 1905 | PD Old | publication year documented |
-| I10 | Helmholtz, painting 1891 | Hermann von Helmholtz by Hans Schadow.jpg | Hans Schadow (d. 1924), 1891 | PD-old-100 tag; BBAW archive | death year from general record, not from metadata |
+| I10 | Helmholtz, painting 1891 | Hermann von Helmholtz by Hans Schadow.jpg | Hans Schadow (d. 1924), 1891 | PD-old-100 tag; BBAW archive | death year 1924 stated in the file page licence tag |
 | I11 | Poincaré 1887 | Poincare.jpg (283x388) | Eugène Pirou (1841-1909) | PD-old-100 | small |
-| I12 | Kirchhoff | Gustav Robert Kirchhoff.jpg (2425x3417) | unknown, 19th c. | PD-old-100; Smithsonian Libraries SIL14-k002-03 | anonymous: check publication year |
 | I13 | Lübeck map 1890 | Lübeck MKL Bd. 10 1890 (128444154).jpg | Meyers Konversations-Lexikon 1890 | PD Meyers; publication year documented | a map, not the meeting |
+
+## Doubtful: anonymous maker and no documented publication year (W1b not met)
+| # | Subject | File | Maker, date | Basis / licence | Caveat |
+|---|---|---|---|---|---|
+| I3 | Group: Boltzmann, Nernst, Arrhenius, Kohlrausch, Streintz, Klemenčič, Graz | Boltzmann-grp.jpg (1024x685) | unknown, Oct 1887 | "author died more than 100 years ago" tag; University of Graz | anonymous: publication year not documented on the page |
+| I5 | Physikalisch-chemisches Institut Leipzig, pen drawing | Federzeichnung des Physikalisch-chemischen Instituts, Leipzig.jpg | unknown, 1898 | PD-old-70; Wilhelm-Ostwald-Institut archive | anonymous; publication of 1898 inferred from date |
+| I6 | Same institute, floor plans | Grundriss PCI Erdgeschoss / 1. Obergeschoss, Universität Leipzig.jpg | unknown, 1898 | as I5 | |
+| I12 | Kirchhoff | Gustav Robert Kirchhoff.jpg (2425x3417) | unknown, 19th c. | PD-old-100; Smithsonian Libraries SIL14-k002-03 | anonymous: check publication year |
 | I14 | Planck 1878 | Max Planck 1878.GIF (332x441) | unknown, 1878 | PD Old tag | anonymous, source a university web page; publication not documented: weak |
 
 ## Public-domain title and text pages from scans (by age; not on Commons)
 | # | Page | Source |
 |---|---|---|
-| S1 | Ostwald's lecture, first page, ZPC 18 (1895) p.305 | archive.org sim_zeitschrift-physikalische-chemie_1895_18, leaf 314 |
+| S1 | Ostwald's lecture, first page, ZPC 18 (1895) p.305 | archive.org sim_zeitschrift_physikalische_chemie_1895_18, leaf 314 |
 | S2 | Planck, "Gegen die neuere Energetik", p.72 | archive.org sim_annalen-der-physik_1896_57_1, leaf 83 |
 | S3 | Boltzmann, "Ein Wort der Mathematik an die Energetik", p.39 | same, leaf 50 |
 | S4 | Boltzmann with the Schütz idea, Nature 51 p.415 | archive.org sim_nature-uk_1895-02-28_51_1322, leaf 6 |
@@ -196,8 +201,8 @@ Caveat for the "sim_" scans: the page images are microfilm scans of 1895-1896 pr
 - Ernst Zermelo 1900s.jpg: Italian 20-year rule, Getty credit: reject. (UAZ) AB.1.1165 Zermelo.tif (Schmelhaus, Zurich 1914): later than the chapter; maker death year not checked.
 - Boltzmann-Ludwig.jpg (1902, University of Vienna): anonymous, no publication year: doubtful.
 
-## Not found on Commons (searched)
-No file for Georg Helm, Burbury (Royal Society RS.7820 portrait is copyright-marked by the holder), Culverwell, Schütz; no Boltzmann family photograph in the Boltzmann category (46 files, list read); no Duino, Türkenstraße institute, Munich institute or Leipzig theoretical-physics room of the period by text search.
+## Not found: scope of the search
+Commons API only. Category member lists (first 50 files): Ludwig Boltzmann (46 files, complete), Max Planck, Wilhelm Ostwald, Hermann von Helmholtz (these three have more than 50: not complete), Gustav Robert Kirchhoff, Arnold Sommerfeld, Henri Poincaré, Ernst Zermelo. File-title search "intitle:Boltzmann" (153 hits, all titles filtered for family and house words: none). Empty or no suitable result: categories Georg Helm, Samuel Hawksley Burbury, Duino Castle; text searches (limit 14) for the Munich and Vienna institutes, Leipzig institute 1900, Duino. Culverwell and Schütz: not searched as categories. The Royal Society has a Burbury portrait (RS.7820), marked copyright by the holder. This is not proof that no image exists.
 
 
 # Ties, timeline, stories, gaps (part 60)
@@ -207,7 +212,7 @@ No file for Georg Helm, Burbury (Royal Society RS.7820 portrait is copyright-mar
 |---|---|---|---|
 | Boltzmann - Helm | Lübeck discussion 17 and 19 Sept 1895; Boltzmann Ann. 57 p.39; Helm Ann. 57 p.646 answers Boltzmann by name; Helm's letters to Elise (quoted in H) | D, IMG | Tie: PROVED |
 | Boltzmann - Ostwald | 1891-92 Halle remark, invitation to the Munich exhibition catalogue (Ostwald Ann.58 p.159), Boltzmann's letter to Ostwald June 1892 (Katalog, D via H); Lübeck 1895 (Tageblatt, Ostwald R); Ann. 57 and 58 (1896); Leipzig call 1898-1900 (Ostwald inquires Dec 1898; Henriette Boltzmann writes to Ostwald spring 1899); Boltzmann's reply to Ostwald's happiness lecture 1904 | D/H/R | Tie: PROVED (friendship and dispute). CONFLICT on the 1892 catalogue manuscript: Ostwald says Boltzmann agreed to take it; the Katalog says Boltzmann and Dyck declined it |
-| Planck - Ostwald | correspondence from about 1889 (Planck R; Körber 1961 in copyright, not opened); Planck Ann.57 p.72-78 names no living opponent on pp.72, 73, 78 (checked pages only); Ostwald Ann.58 p.165 names "M. Planck, Wied. Ann. 57 p.78" in a footnote | R for the letters; D (IMG) one way | Letters: tie (R). Energetics 1896: Judgement in print, then Ostwald's answer; no Planck reply found (Annalen 59 contents OCR: no Planck entry) |
+| Planck - Ostwald | correspondence from about 1889 (Planck R; Körber 1961 in copyright, not opened); Planck Ann.57 p.72-78 names no living opponent on pp.72, 73, 78 (checked pages only); Ostwald Ann.58 p.165 names "M. Planck, Wied. Ann. 57 p.78" in a footnote | R for the letters; D (IMG) one way | Letters: tie (R). Energetics 1896: Judgement in print, then Ostwald's answer; no Planck reply found; scope of that search: the contents OCR of Annalen vols. 58 and 59 only |
 | Planck - Boltzmann | Munich Academy 1894, Ann. 55 (1895) 220-224 (EVIDENCE.md step 5); Ann. 57 (1896) Planck beside Boltzmann; Planck R on the Zermelo sharpness and on the friendly agreement late in life; radiation notes 1897-98 (chapter 33) | D, R | Tie: PROVED. "Allies" in 1895-96: NOT supported (Planck R: help not recognised, not welcome) |
 | Planck - Zermelo | assistant Dec 1894 - Sept 1897; Planck's assessment 7 Jul 1896; Planck R: paper appeared "mit meiner Genehmigung" | SEC quoting D; R | Tie: PROVED |
 | Boltzmann - Zermelo | Ann. 57 and 59 exchange (recurrence report) | D | print dispute, answered: Tie (details: recurrence agent) |
@@ -217,6 +222,15 @@ No file for Georg Helm, Burbury (Royal Society RS.7820 portrait is copyright-mar
 | Planck - Clausius | edition 1889-91 after Clausius died; letters unanswered (R, step 5) | OCR, R | no tie in life |
 | Boltzmann - Culverwell, Burbury | Nature 1894-95 (recurrence report); Oxford, Aug 1894, Boltzmann present (Katalog p.46, H) | D, H | Tie: print dispute with answer; presence at Oxford supported |
 | Boltzmann - Poincaré | none found by me (recurrence agent) | - | Use of work only, unless recurrence agent finds otherwise |
+
+## Key documents quoted in the Katalog (H; PDF pages; access REC)
+- p.48, Boltzmann to Ostwald, June 1892: "Dem Dogma, daß die Natur nur mechanisch (aus Atombewegungen) erklärt werden könne, möchte ich nicht das andere, daß sie nicht daraus erklärt werden könne und dürfe, entgegenstellen."
+- p.53, Katalog: Boltzmann was set on provoking "eine Debatte a la british association".
+- p.53-54, Sommerfeld (R, 1944): "Der Opponent war Boltzmann, sekundiert von Felix Klein." and the bull and fencer sentences.
+- p.54 (H): "Anwesend war auch Max Planck". Planck's presence at Lübeck rests on H here; I saw no document that puts Planck there.
+- p.55, Helm to his wife Elise after Tuesday (D quoted in H; archive source not located): Boltzmann began with friendly words and then attacked Helm's and Ostwald's work; then Klein, Nernst, Oettingen; "Ostwald und Boltzmann gerieten tüchtig aneinander"; 9 to after 12 o'clock in the large gymnasium, "ein paar hundert" present; Helm had already introduced himself and argued with Boltzmann in the street.
+- p.55, second letter two days later: no continuation on Tuesday afternoon; continued "heute früh" 9 to 11; Helm protested; Boltzmann "bäte um Verzeihung", said Helm's work was excellent; applause; about 150 people; v. Oettingen chaired.
+- p.56, Katalog: Boltzmann edited Maxwell, "Über physikalische Kraftlinien", for Ostwald's Klassiker (1898): contact resumed. Arrhenius's comment after the discussion (H).
 
 ## Chapter timeline
 | Date | Event | Access |
@@ -248,7 +262,8 @@ No file for Georg Helm, Burbury (Royal Society RS.7820 portrait is copyright-mar
 ## Not in the record (searched, not found)
 - Printed Verhandlungen of the Lübeck meeting (Helm's report II,1 pp.28-33; discussion): not found on archive.org; the ignt.de page lists scans that I did not check.
 - Any stenographic record of the discussion.
-- A Planck reply to Ostwald's footnote of 1896.
+- A Planck reply to Ostwald's footnote of 1896 (searched: contents OCR of vols. 58 and 59 only).
+- ignt.de (https://ignt.de/Energetik_Atomistik/Energetik_Atomistik.htm), fetched: it has scans of Verhandlungen Teil 1 (general sessions: title page and Ostwald's lecture) and of the Boltzmann and Planck articles; it has no Teil 2 (Helm's report) and no discussion.
 - The Planck - Ostwald letters themselves (Körber 1961, in copyright); Boltzmann - Ostwald letters except as quoted in the Katalog.
 - Planck's Antrittsrede 1894 (not opened).
 - Sommerfeld's 1944 text in the original.
@@ -260,7 +275,6 @@ No file for Georg Helm, Burbury (Royal Society RS.7820 portrait is copyright-mar
 - "Planck and Ostwald on energetics, 1896 [quote]": the print evidence is one-way (Planck names no living opponent on the pages checked; Ostwald names Planck by footnote). Quote Ostwald p.165 with Planck p.78, and do not call it an exchange.
 - Planck's paper dateline is December 1895; it is printed in volume 57 (1896).
 - "Zermelo's objection (1896)": Zermelo was then Planck's assistant; worth one sentence in the chapter.
-- TASK-lives says the ZPC 18 page offset is 4; page 305 is leaf 314 (checked on image).
 
 
 # Ledger entries (lives, chapter 31)
@@ -282,7 +296,7 @@ No file for Georg Helm, Burbury (Royal Society RS.7820 portrait is copyright-mar
 - type: D
 - quote: "Vortrag, gehalten in der dritten öffentlichen Sitzung der Naturforscher-Versammlung in Lübeck, am 20. September 1895. Von W. Ostwald."
 - translation: "Lecture given in the third public session of the meeting at Lübeck on 20 September 1895. By W. Ostwald." (translation by the agent)
-- edition opened: https://archive.org/details/sim_zeitschrift-physikalische-chemie_1895_18, leaf 314, IMG
+- edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1895_18, leaf 314, IMG
 - limits: Ostwald lecture came after the two discussion days.
 
 ### L31-V03
@@ -358,21 +372,21 @@ No file for Georg Helm, Burbury (Royal Society RS.7820 portrait is copyright-mar
 ### L31-V10
 - claim: Planck recalls that Boltzmann did not welcome Planck's support.
 - class: tie
-- source: Planck, Wissenschaftliche Selbstbiographie (1945), reprint Vorträge Reden Erinnerungen, about p.52
+- source: Planck, Wissenschaftliche Selbstbiographie (1945), reprint Vorträge Reden Erinnerungen, p.63
 - type: R
-- quote: "Ich selbst konnte dabei nach dem Gesagten nur die Rolle eines Sekundanten von Boltzmann spielen, dessen Dienste von diesem freilich gar nicht anerkannt, ja nicht einmal gern gesehen wurden."
+- quote: "Ich selber konnte dabei nach dem Gesagten nur die Rolle eines Sekundanten von Boltzmann spielen, dessen Dienste von diesem freilich gar nicht anerkannt, ja nicht einmal gern gesehen wurden."
 - translation: "I could only play the part of a second to Boltzmann, whose services he did not acknowledge and did not even welcome." (translation by the agent)
-- edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, OCR
-- limits: Recollection 50 years later; printed page number from OCR running head.
+- edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, leaf 64, IMG
+- limits: Recollection 50 years later.
 
 ### L31-V11
 - claim: Planck recalls approving Zermelo's paper.
 - class: tie
-- source: same, about p.52
+- source: same, p.63
 - type: R
 - quote: "weil doch die Zermelosche Arbeit mit meiner Genehmigung erschienen war"
 - translation: "because Zermelo's work had appeared with my approval" (translation by the agent)
-- edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, OCR
+- edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, leaf 64, IMG
 - limits: Recollection.
 
 ### L31-V12

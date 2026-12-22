@@ -25,7 +25,12 @@ pairs = [(0, 1), (1, 2), (2, 3), (4, 5), (5, 6), (6, 7), (7, 7)]
 air_print = [2.37686, 2.37651, 2.37653, 2.37646, 2.37668, 2.37679, 2.37647]
 air = []
 for (raw, t, corr, red), (i, j), p in zip(full, pairs, air_print):
-    near(raw + corr, red, 1.1e-5)
+    if raw == 0.53327:
+        # Sept 27 row, p. 142 (read on a zoom; same in Sci. Papers 4 by OCR):
+        # 0.53327 - 0.00112 = 0.53215, printed 0.53219. One digit of the row is wrong.
+        near(raw + corr, 0.53215, 1e-6)
+    else:
+        near(raw + corr, red, 1.1e-5)
     near(2.3766 * 0.000170 * (15 - t), corr, 1.6e-5)   # 0.000170 per degree (1905, p. 361)
     w = (empty[i] + empty[j]) / 2 - red
     near(w, p, 1.1e-5)

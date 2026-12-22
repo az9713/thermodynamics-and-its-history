@@ -32,3 +32,19 @@ None found.
 ### Checked and correct
 
 Opened on the image (first print, II 76): pp. 426, 427, 428, 429, 430, 431, 434, 435. All German quotations in 28.6 match word for word on the pages the notes give ("Beziehung der Entropie ...", "liefert dann auch ...", "Wir wissen, dass ...", "die mittlere lebendige Kraft ...", "Da hier N ...", "jede sogenannte umkehrbare ...", "Gemäss der Gleichung 65) ...", "bis auf einen constanten Factor und Addenden", "Setzen wir die Ausdehnbarkeit ...", the spaced general proposition, "um ebensoviel", "uncompensirte Verwandlung", "Mit negativem Zeichen ...", "Bis hieher ...", "wenngleich ..."). Translations are faithful. The p. 427 last line prints the exponent 2/3 as stated. The partition example and the two propositions are reported as printed. The 1872 sentence of p. 368 agrees with 24.321.
+
+## Section 28.7 (ch28/ep287.md)
+
+### Blocking
+
+None found in the quotations, dates, ties or note types.
+
+### Non-blocking
+
+1. ep287.md:249 (end of section). "Maxwell's answer to it" presents the 1878 paper as a reply to Watson. Check against 28.8; if no document calls it a reply, replace "Watson's book and Maxwell's answer to it are where that question was taken up." with "Watson's book and a paper of Maxwell's that drew on the same question are where it was taken up next."
+2. ep287.md:247. "proposed Warburg to the Berlin Academy" does not say for what. Replace with "proposed Warburg for membership of the Berlin Academy". In the same paragraph replace "one clean agreement" with "one agreement".
+3. ep287.md:63. "a method that one of the two authors had introduced earlier" leaves the reader to guess. Replace with "a method of Kundt's, which the paper calls the method given earlier by one of its two authors".
+
+### Checked and correct
+
+Opened on the image: Kundt and Warburg pp. 355, 356, 368, 369 (all quotations on those pages word for word: the premise, "Keine der oben angedeuteten Annahmen ...", "worauf Hr. Baeyer uns hinwies", "nicht in den Grundprincipien ...", the italic statement, "wenn die Molecüle ...", "Unsere Versuche genügen bisher nicht ..."; the three air values; c = 0,1027); Nature 11, pp. 375 and 376 (the three Maxwell quotations and "cannot have less than six variables"); Boltzmann 1876 pp. 553, 555, 556, 557 (presented 14 December 1876; "Es schien dies ein ungelöster Widerspruch ..."; "Ein Quecksilberdampfmolecül ..."; "dass sich die Quecksilbermoleküle ..."; the ether footnote; the Watson recommendation; 1·4 and 1·33). The nomination of 30 May 1895 (text layer of the archive PDF): eight signers, both German quotations correct, Strasbourg 1872 and Freiburg 1876. No personal tie is asserted beyond what the nomination states, and it is labelled R. No working names.

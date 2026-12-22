@@ -1,4 +1,4 @@
-# Chapter 28, review B1. Sections covered: chapter head, 28.1, 28.2, 28.3, 28.4, "Not found" (complete). 6 blocking (2A, 2B, 2C, 2D, 3A, 3B), 17 non-blocking
+# Chapter 28, review B1. Sections covered: chapter head, 28.1, 28.2, 28.3, 28.4, "Not found" (complete). 6 blocking (2A, 2B, 2C, 2D, 3A, 3B), 19 non-blocking
 
 Paths are relative to the book root. "Image" means I opened the page image in this review.
 

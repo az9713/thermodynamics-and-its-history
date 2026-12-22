@@ -20,7 +20,7 @@
 - Obituaries: Bryan, Nature 87 (1911) 281-282; Proc. Roy. Soc. A 88 (not opened).
 
 ## Edward Parnall Culverwell (1855 – 15 April 1931)
-- REC: Nature 127 (6 June 1931) 862 obituary abstract (https://www.nature.com/articles/127862b0.pdf): born 1855; fellow of Trinity College Dublin 1883; died 15 April 1931. Professor of Education 1905-15 (Who Was Who record).
+- REC: Nature 127 (6 June 1931) 862 obituary abstract (https://www.nature.com/articles/127862b0.pdf): born 1855; fellow of Trinity College Dublin 1883; died 15 April 1931. Professor of Education 1905-15 (Who Was Who record). CONFLICT: Who Was Who gives the death date as 17 April 1931.
 
 ## Kirchhoff (lectures that Planck edited)
 - IMG/OCR: Kirchhoff, Vorlesungen über die Theorie der Wärme (vol. 4 of the lectures), ed. Planck, "Vorwort des Herausgebers", dated "Berlin, im December 1893." Signed "Max Planck." (OCR; https://archive.org/details/rcin.org.pl.WA35_14012_5266_Vorlesungen_73731). Planck states that the book gives the Berlin lectures of summer 1876, 1878, 1880, 1882, 1884 from Kirchhoff's own notebook; thanks Dr. Eugen Röber.
