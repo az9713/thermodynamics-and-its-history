@@ -1,0 +1,9 @@
+## P7 (only the withdrawal; chapter 34 owns the paper): M. Planck, "Ueber eine Verbesserung der Wien'schen Spectralgleichung", Verh. D. Phys. Ges. 2, Nr. 13, pp. 202-204, "Vorgetragen in der Sitzung vom 19. October 1900"
+
+Scan https://archive.org/details/verhandlungende01goog ; image n212 = p. 202, n213 = p. 203 (IMG, both; the scanned copy has pencil marks). p. 204 by OCR.
+p. 202: "Da ich selber die Ansicht von der Notwendigkeit des Wien'schen Gesetzes auch an dieser Stelle vertreten habe ..." and "Ich habe indes schon in meiner letzten Arbeit über diesen Gegenstand hervorgehoben [fn 2: M. Planck, Ann. d. Phys. 1. p. 730. 1900], dass der Satz der Entropievermehrung an und für sich noch nicht hinreicht, um diese Function vollständig anzugeben".
+p. 203: "In jener Functionalgleichung stellt der Ausdruck auf der rechten Seite sicher die genannte Entropieänderung dar ... Dagegen würde ich es wohl für möglich, wenn auch immer noch für nicht leicht begreiflich und jedenfalls schwer beweisbar ansehen, dass der Ausdruck links nicht allgemein die ihm früher von mir zugeschriebene Bedeutung besitzt, mit anderen Worten: dass die Werte von U_n, dU_n und ΔU_n gar nicht hinreichen, um die fragliche Entropieänderung zu bestimmen, sondern dass dazu auch U selber bekannt sein muss."
+This is exactly the premise of the gap found in P6 § 6 (entropy.py).
+p. 202 footnote 1: Paschen told Planck by letter of noticeable deviations from Wien's law.
+
+Correction to step 5 row R4: "Planck withdraws the claim of necessity in P7" is incomplete. There are TWO steps: (1) P6 p. 730-731 (signed March 1900) corrects comm. 5 § 23: the second law alone does not fix S(U); (2) P6 § 6 then puts a new necessity argument (n resonators); (3) P7 p. 203 (19 October 1900) doubts the premise of that argument. The reference "p. 730" in P7 is to the first correction, not the withdrawn claim.
