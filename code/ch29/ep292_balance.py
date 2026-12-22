@@ -109,5 +109,8 @@ if __name__ == "__main__":
     relaxation()
     lyapunov_and_minimum()
     driven_cycle()
+    error = 4e-5 * 3e5 / (R * 1000)      # solids: V (p - p0) / RT, chosen values
+    assert round(error, 4) == 0.0014
+    print(f"limestone estimate V(p-p0)/RT = {error:.2e}")
     assert 2 + 2 - 3 == 1
     print("PASS")

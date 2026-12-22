@@ -83396,3 +83396,1113 @@ Give a proof of equipartition in a normalizable ensemble with the boundary condi
 Establish Maxwell's letter to J. W. Strutt listed in EVIDENCE.md near line 2533 with exact date, letter edition and short quote. Use the chapters 23–24 record for Boltzmann, Loschmidt, Thomson and Tait. Search for direct correspondence and recorded encounters, and separate any personal tie, direct reply in print, third-party account and later attribution. Dates 1873–79 for the main timeline. Record work-related facts for Kundt, Warburg and Watson as relevant. Exclude technical guesses about motives unless they are explicitly recorded. Locate Public Domain Mark or qualifying public-domain original prints, dated portraits, instrument plates and letter material. Check reproduction terms and local provenance for each candidate.
 
 Output `ch28-lives.md`, timeline and weekday checks, and ledger rows prefixed `L28-V`.
+
+# PART 33. Step 6 reports for chapter 29
+
+Four original-source reports and the six briefs.
+
+## REPORT 33.1 Rates, mobile equilibrium and the work of affinity (file ch29-dynamics.md)
+
+STATUS: COMPLETE
+
+# Chapter 29 dynamics, independent Step 6b
+
+Read the Amsterdam 1884 first-print scans for E:vantHoff:R1–R5. The report distinguishes van ’t Hoff’s observations, results credited by him to earlier experimenters, first-print variants and independent mathematical reconstruction. The local cache is under TEMP/claude/s/ch29/dynamics. The source PDF has 238 pages. For the numbered main matter in this scan, printed page p corresponds to one-based PDF page p+16. The title is PDF page 9 and the dedication is PDF page 11. The linked Arrhenius 1889 scan uses one-based PDF page p−225. The linked Berlin 1882 second half-year uses PDF pages 271 and 273 for printed pages 823 and 825. [First print](https://archive.org/details/etudesdedynamiqu00hoff), [Utrecht catalogue](https://dbc.library.uu.nl/handle/20.500.14918/319162), [Arrhenius](https://zenodo.org/records/1749766).
+
+The strongest worked chain uses the two-way N₂O₄ reaction twice. First, opposing rate laws give the equilibrium ratio and explain exactly why its temperature derivative cannot fix the separate rates. Then Deville–Troost vapor data and Berthelot–Ogier's independent heat series give close heat estimates after van ’t Hoff's reductions. Cooling favors dimer formation. The hydrate exchange gives a distinct example where a heat-releasing direction can change from delivering reversible work to requiring it at a finite transition temperature. Helmholtz supplies the connection to the electrical route. The normal-course titrations or Reicher’s dilution experiment show the empirical basis of the rate model.
+
+## Kinetic tests and limits of mechanistic inference
+
+- **L29-D01 [D, R3]**. Title page: *Études de dynamique chimique*, J. H. van ’t Hoff, Amsterdam, Frederik Muller & Co., 1884. Dedication identifies his pupil Jan Jacob van Valkenburg and dates the death to 4 December 1883. The dated page supports the dedication only. Page 5 contrasts = with opposed arrows for a chemical act proceeding simultaneously in opposite directions. It also introduces Debray's limestone example. I read the images. [Title](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=9), [dedication](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=11), [p. 5](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=21).
+- **L29-D02 [D, R3]**. Pages 14–17 turn a titration into a kinetic test. Dibromosuccinic acid in aqueous solution produces one unit of hydrobromic acid and one of bromomaleic acid for each initial molecule changed. The initially dibasic equivalents become roughly three per initial molecule when conversion finishes. If the initial titer is Y₀, a sample with titer Y has unreacted fraction 3−2Y/Y₀. Page 14 reports a slight excess over the predicted ultimate rise (50.28% in one cited observation). Figure I on p. 15 shows the flask, inner sample tube, sampling tube, marked receiving tube, and delivery tube. The text specifies 300 cm³ water at 100 °C, 3.696 g of acid, and cooling each drawn sample in ice water before titration. Page 16 is the titer table. Page 17 integrates the first-order law at constant volume and explicitly identifies the factor between the common-log tabulation and the coefficient in the natural-log differential equation. Table shares the same principle as, and is a distinct series from, the sealed-tube specimens at 50 °C on pp. 96–97. I read each image. [pp. 14–17](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=30).
+- **L29-D03 [D, R3]**. Pages 83–90 start with the hypothesis −dC/dt=kCⁿ and seek n from the observations. For the variable-volume test, ratios of measured concentration decay rates and concentration levels give n=ln(v₁/v₂)/ln(C₁/C₂). Page 88's \(1/2,1/4,1/8\) for doubling volume use concentration change per unit time as the observable. A total rate in moles per time includes a factor of volume. Pages 88–89 identify Reicher as the experimenter in van ’t Hoff's laboratory. The liquid-filled apparatus in Fig. XVIII avoids loss of bromine by evaporation. It measures bromine by drawing samples into potassium iodide and titrating with hyposulphite. Titer units are proportional to concentrations. p. 89 reports (0 min, 8.88) and (95 min, 7.87) before dilution, then (0, 3.81) and (132, 3.51). The slopes by differences are 0.0106316 and 0.00227273. Their ratio with the two arithmetic mean concentrations 8.375 and 3.66 yields n=1.86382, near his 1.87 on p. 90. The latter page's footnote displays a subtraction where the average and main result require addition. His text names secondary reactions in the fumaric-acid system, treats 1.87 as support for second-order behavior, and qualifies the expected integer result by absence of disturbances. See below on order and mechanism. I read the images. [p. 83](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=99), [pp. 88–90, Fig. XVIII on 89](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=104).
+- **L29-D04 [D, R3]**. Cyanic-acid polymerization already has material/product effects. Van ’t Hoff reports more than 500 experiments in pursuit of that problem, then distinguishes comparisons of initial rates in clean vessels from trials on coated walls under varied conditions. The seven reported exponents are 2.9, 3.3, 2.9, 2.8, 2.9, 3.0, and 3.2 (mean 3.0). He calls the trimolecular interpretation very probable, then retains doubt because a deposited layer can perturb rates substantially. These are campaign results and an expressly qualified inference. I read the narrative images, using the printed summary exponents. [pp. 90–91](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=106), [pp. 93–95, Fig. XIX on p. 93](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=109).
+- **L29-D05 [D, R3]**. At 50 °C in sealed tubes, the dibromo specimen gives common-log constants 0.000114 and 0.000113 per minute. The isodibromo specimen gives 0.00081, 0.00081, and 0.00077. The mixture gives 0.00068, 0.00056, and 0.00047. For the dibromo series with Y₀=10.095, t=214 min and Y=10.37 give \(k_{10}=\log_{10}[10.095/(3(10.095)-2(10.37))]/214=0.0001136934\); at 380 min and Y=10.57 it is 0.0001129542. The isodibromo footnote supplies Y₁=9.83 at solution preparation and Y₂=9.94 at the start of the timed experiment, so its numerator is 3Y₁−2Y₂. The mixture starts at 9.87; measured titers 10.31, 10.76, and 11.23 at 60, 155, and 300 minutes reproduce the printed decline. The calculation uses all eight entries. p. 97 gives the operative instruction, “Toute comparaison de vitesses doit être précédée de la réalisation d’une marche de transformation normale.” I read the images and recomputed. [pp. 95–97](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=111).
+
+**Modern calculation (independent).** With fixed ratios of all active concentration variables, scaling each by \(s\) changes an elementary mass-action concentration rate of total order \(n\) by \(s^n\). An experimental exponent supports a rate law under the conditions probed. Molecularity counts participants in one elementary step. A balanced net equation, coupled steps, wall effects, or coincident exponents can each defeat an attempt to infer mechanism from order alone.
+
+For two independent first-order components \(C(t)=C_{10}e^{-k_1t}+C_{20}e^{-k_2t}\), the apparent instantaneous rate constant in natural-log units is \(k_{\rm app}=-d\ln C/dt=\sum_i w_i k_i\), with \(w_i=C_i/C\). Hence \(dk_{\rm app}/dt=-\sum_i w_i(k_i-k_{\rm app})^2\leq0\), strictly negative if both components have positive concentrations and different rates. The tabulated common-log fitted rate is the time-average of that instantaneous rate divided by \(\ln 10\), so it declines too. Page 96’s footnote likewise notes the equal-rates exception. The two separated substances and their mix serve as contrasts. Other time-dependent effects can lead to curved \(\ln C(t)\), so this pattern alone does not identify an unknown specimen or a unique mechanism.
+
+## Opposing rates, equilibrium, and the temperature derivative
+
+- **L29-D06 [D, R1]**. Page 124 credits Pfaundler for the picture of two contrary transformations of equal speed and Horstmann for applying thermodynamics to chemical equilibrium. Pages 125–127 set \(k'C'=k''(C'')^2\) in the N₂O₄ case and call \(K=(C'')^{n''}/(C')^{n'}=k'/k''\) more generally. Page 126 acknowledges related results by Guldberg and Waage, Pfaundler, and Horstmann. It explicitly restricts the simple concentration rate law to weak concentrations called “gaseous.” The book's unit for the two systems here is 92 kg per m³, so the quoted concentration of the right-hand system represents pairs of NO₂, with the coefficient absorbed by the rate constant. Normalize modern forward and backward rates to reaction extent per unit volume and time. Page 127 identifies left and right by the presentation order, which may be reversed by interchanging assignments, replacing \(K\) by \(1/K\), and changing the sign of \(q\). I read the images. [pp. 124–127](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=140), [concentration unit p. 23](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=39).
+- **L29-D07 [D, R1]**. Page 115 gives \(d\ln k'/dT-d\ln k''/dT=q/(2T^2)\), where \(\log_n\) is natural logarithm. It explicitly pairs \(k'\) with N₂O₄→2NO₂ and \(k''\) with reverse association. \(q\) is the heat *evolved* by transforming the second system to the first at constant volume, for 92 kg in this example. Positive q is the positive forward dissociation \(\Delta U\) on the same quantity basis. The printed factor 2 represents \(R\) to historical calorie precision, roughly two kilogram-calories per kilomole per kelvin or 1.987 gram-calories per mole per kelvin. Page 127 states the same derivative for ln K. Page 128 says the sketch will limit itself to applications instead of the thermodynamic details of proof. Page 130 footnote specifies the rigorous deduction for a perfect gas and explains extension to dilute solutions by assumed negligible influence of the medium. A full first-print derivation is therefore absent from this location. I read each image. [p. 115](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=131), [pp. 127–128](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=143), [pp. 130–131](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=146).
+- **L29-D08 [D, R1]**. Pages 131–132 use Deville and Troost’s atmospheric-pressure density observations for N₂O₄⇌2NO₂. With \(D\) relative to air and the 3.179 density assigned to N₂O₄, \(x=3.179/D-1\) is the fraction dissociated. For fixed starting formula units, \(n_1=1-x\), \(n_2=2x\), total gas moles \(1+x\). Since \(c_i=y_i p/(RT)\), \(K_c\) is proportional to \(x^2/[T(1-x^2)]\) at constant p (the factor 4 and units disappear from its temperature ratio). Printed t=26.7 and 111.3 °C, D=2.65 and 1.65, x=0.1996 and 0.9267. The two-point, constant-q integration with \(T=t+273\) yields about 12,900 historical calories. Pages 133–134 separately allocate Berthelot and Ogier’s observed 12,620 calories among sensible heating (2,074), external work (577), and constant-volume conversion, then divide the remainder by the change in dissociated fraction, \(1-0.2015\). The table gives about 12,500. The calorimetric table spans 27–150 °C. The comparison is approximately 3.2% on the rounded figures. This is van ’t Hoff’s reconstruction from two sets of other investigators' measurements. The two-temperature slope gives a weighted heat average if heat varies with T. His methodological point at pp. 130–131 is the cross-check of data. p. 128's negligible-heat examples provide a contrasting case: esterification data credited to Berthelot give 65.2% at 10 °C and 66.5% at 220 °C, so use “nearly unchanged” in that example. I read the cited images. [pp. 128, 130–134](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=144), [density table](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=148), [calorimetric calculation and comparison](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=149).
+- **L29-D09 [D, R2]**. Page 115 proposes \(d\log k/dT=A/T^2+B\). Page 116 supplies three first approximations with separate coefficients: dibromosuccinic acid with \(A=0\) and \(\log_{10}k=0.0412t-6.02219\), sodium chloroacetate with caustic soda with \(A=0\) and \(\log_{10}k=0.0404t-5.91554\), and chloroacetic acid in water with \(B=0\), \(\log_{10}k=11.695-A/T\), and \(\log_{10}A=3.76125\). Here \(t\) is Celsius and \(T=t+273\). His p. 117 footnote allows A and B to depend on T, with A likely to vary with the heat of conversion. The p. 127 footnote says the opposite-rate equation makes the form *probable*. Pages 112–114 give means for each row, six observations on pp. 112 and 114, three to six on p. 113. Schwab in his laboratory performed the two series p. 113 names. Selected first-print issues for reproducing tables: p. 112 says the series is restricted to below 100 °C yet gives a first row of 101 °C, and cites increased secondary effects above the threshold. At 90 °C p. 113 prints calculated k=0.0525, while his fitted equation evaluates to 0.005253636 and the observed entry is 0.00499. Use the print reading if quoting the table and label the corrected calculation independently. I read these images. [pp. 112–117](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=128), [qualified wording p. 127](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=143).
+
+- **L29-D10 [D, R2]**. Arrhenius’s 1889 reply on p. 231 makes the missing premise explicit: the term common to both rate derivatives can be an arbitrary function \(F(T)\). Pages 229–230 reproduce van ’t Hoff’s three fits and attribute the three rate series collectively to Schwab. The 1884 book expressly names Schwab for two and uses the first person of van ’t Hoff for the separate secondary-reaction check on p. 111. Arrhenius’s 90 °C chloroacetate table gives 52.5 in its own scaled units for the calculation, consistent with 0.00525 for van ’t Hoff’s k. His active-sugar hypothesis follows on pp. 233–234. Use p. 231 for the mathematical objection and the 1884 book for the direction and sign. The 1896 Ewan translation draws on the later German edition and expands the discussion. I read Arrhenius pp. 229–231 and 233–234 and the French pp. 110–114. [Arrhenius pp. 229–231](https://zenodo.org/records/1749766/files/article.pdf#page=4), [pp. 233–234](https://zenodo.org/records/1749766/files/article.pdf#page=8), [Études pp. 110–114](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=126), [1896 pp. 122–123](https://archive.org/download/studiesinchemica00hoffrich/studiesinchemica00hoffrich.pdf#page=145).
+
+**Modern reconstruction (independent).** Define \(\nu_i>0\) for products and \(\nu_i<0\) for reactants in the chosen forward direction, and \(\Delta\nu=\sum_i\nu_i\). With ideal mass-action rates counted in the same chemical-extent units,
+\[
+r_+=k_+\prod_{\nu_i<0}c_i^{-\nu_i},\qquad
+r_-=k_-\prod_{\nu_i>0}c_i^{\nu_i}.
+\]
+At equilibrium \(r_+=r_-\), so \(K_c=(k_+/k_-)(c^\circ)^{-\Delta\nu}\) with fixed \(c^\circ\), or \(K_c=k_+/k_-\) for coefficients defined against dimensionless concentrations. This is a model of a paired forward and reverse channel. An arbitrary driven steady state with several channels need not be in detailed balance.
+
+An ideal gas obeys \(\mu_i=\mu_i^\circ(T;p^\circ)+RT\ln(p_i/p^\circ)\) at fixed reference \(p^\circ\). At equilibrium \(\sum_i\nu_i\mu_i=0\), hence \(\ln K_p=-\Delta_rG^\circ/(RT)\). Gibbs–Helmholtz and \(p_i=c_iRT\) then give
+\[
+\frac{d\ln K_p}{dT}=\frac{\Delta_r H^\circ}{RT^2},\qquad
+K_c=K_p\left(\frac{p^\circ}{RTc^\circ}\right)^{\Delta\nu},\qquad
+\frac{d\ln K_c}{dT}=\frac{\Delta_r H^\circ}{RT^2}-\frac{\Delta\nu}{T}
+=\frac{\Delta_r U^\circ}{RT^2}.
+\]
+The last equality uses \(H=U+pV\) and the ideal-gas law. The choice of quotient defines these slopes even if observations used to construct \(K_c\) were taken at constant total pressure. For a prescribed concentration standard in a nonideal system trace the standard states and activity coefficients explicitly. The \(1/T\) integral with constant \(\Delta_r U^\circ\) further assumes the heat-capacity correction is negligible in the interval.
+
+Choose any smooth \(h(T)\). With fixed units, \(\ln k_-=h(T)\) and \(\ln k_+=h(T)+\ln K_c(T)+\Delta\nu\ln c^\circ\) reproduce the same equilibrium and the same difference of derivatives. Thus the derivatives can carry \(h'(T)\) of any shape. Even for a constant q in \(q/(RT^2)\), the individual \(A/T^2+B\) with constant coefficients requires an additional rate premise. Fits distinguish models to the extent allowed by the conditions and precision. Keep \(B\) in log₁₀ fits distinct from \((\ln 10)B\) in natural-log formulas.
+
+## Mobile equilibrium and the thermochemical dispute
+
+- **L29-D11 [D, R4]**. The *principe de l’équilibre mobile* appears on pp. 161–162. On cooling, equilibrium shifts toward the system whose formation evolves heat. Page 161's footnote names constant volume as the implied condition. The chapter applies the deduction across heterogeneous, condensed, and homogeneous cases and physical analogues. The concise homogeneous application on pp. 167–169 combines the \(K\) derivative with constant \(C'+C''\) in the chosen concentration units and concludes specifically that cooling favors N₂O₄. Earlier pp. 128–130 include a case where reaction heat may locally reach zero, the water-gas equilibrium. A zero at one point need not persist across an interval. I read the images. [pp. 161–164](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=177), [pp. 167–169](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=183), [pp. 128–130](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=144).
+- **L29-D12 [D, R4]**. The discussion explicitly engages Thomsen and Berthelot and their heat-based rules for tendency on pp. 171–172. The print presents Thomsen’s 1853 statement and quotes Thomsen’s 1883 acknowledgment of anomalies. It presents Berthelot’s principle under 1867 and criticizes the attribution of endothermic reactions to intervention of external energy. Dates here are van ’t Hoff’s report. Pages 173–174 draw a broader historical inference about the preponderance of heat-evolving reactions at ordinary temperatures and the claimed zero-temperature limit. Distinguish that argument from the local response of a stable single equilibrium branch and from the sign of available work at a chosen finite temperature. The source establishes his temperature principle. A broader priority statement about multi-perturbation rules would require separate evidence. I read the images. [pp. 171–174](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=187).
+
+**Modern reconstruction (independent).** Take a smooth stable equilibrium branch with one independent reaction extent \(\xi\) in a closed system at fixed \(V\). Along the branch \(F_\xi=0\), \(F_{\xi\xi}>0\), and \(F_{\xi T}=-S_\xi\). The identity \(U=F+TS\) gives \(S_\xi=U_\xi/T\) at equilibrium. Thus
+\[
+\frac{d\xi_{\rm eq}}{dT}=-\frac{F_{\xi T}}{F_{\xi\xi}}
+=\frac{U_\xi}{T F_{\xi\xi}}.
+\]
+At fixed pressure and fixed other external conditions, use \(G,H\). In the ideal concentration case, \(d\ln Q_c/d\xi=\sum_i\nu_i^2/n_i>0\) for positive species amounts and fixed \(V\). Differentiating \(Q_c(\xi_{\rm eq})=K_c(T)\) gives the same expression since \(F_{\xi\xi}=RT\sum_i\nu_i^2/n_i\). Heating favors the chosen forward direction if it absorbs heat. Cooling favors it if it evolves heat. If the heat vanishes, the first-order shift vanishes. A sign that remains constant along the same stable branch extends monotonically across the interval. Branch changes, constraints, and coupled reactions require separate treatment. The curvature matrix controls coupled responses. For a switch between distinct phase branches, compare their potentials and distinguish the crossing from the smooth interior derivative.
+
+## Work of affinity, transition and electrical work
+
+- **L29-D13 [D, R5]**. Page 177 distinguishes affinity conceived as force from the work it can perform. Pages 186–190 give the ferrous/magnesium sulphate hydrate example. In the work convention, magnesium heptahydrate and ferrous hexahydrate exchange one water to form ferrous heptahydrate and magnesium hexahydrate. \(q\) is heat released in that direction. Page 188 reproduces Wiedemann’s earlier measurements and notes that later observations can change the values. The reported equal tensions are 77 mm at 50.4 °C. At 40.2 °C the ferrous and magnesium salt vapor tensions are 40.1 and 46.3 mm, giving \(A \simeq 2T\ln(S''/S')=+90.05\) in his calories and \(D \simeq 4.55T\ln(S''/S')=205\) atm as a pressure equivalent. At 60 °C the figures are 131.3 and 122.5 mm, leading to −46.20 and roughly −105 atm for the same reference direction. These pressures are calculated equivalents, alongside measured vapor tensions in millimeters. The work is for the molecular quantity in kilograms, including 18 kg of water transferred. In modern molar scale, 90 kilogram-calories per kilomole is numerically 90 gram-calories per mole. The p. 190 table gives +90, 0, −46. I read these images. [p. 177](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=193), [pp. 186–190](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=202), [tensions table p. 188](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=204).
+- **L29-D14 [D, R5]**. Pages 191–192 use \(d\ln(C''/C')/dT=-q/(2T^2)\), with \(q=q'-q''\), and explicitly treat q as almost temperature-independent when integrating. At absolute transition temperature \(P\) the two concentrations and their vapor tensions are equal. This sets the integration constant. The work becomes \(A=2T\ln(S''/S')=q(P-T)/P\). Pages 193–194 picture an isothermal reversible route with a weighted piston, vapor from the high-tension salt expanding, then being taken up by the low-tension salt. Page 195 connects the result to a reversible thermal cycle and displays \(q/(q-A)=P/T\). At \(P\) the endothermic step absorbs q. On reversing the reaction at \(T\), the system delivers work A and rejects \(q-A\), given the equal-heat-capacity approximation. The cycle equality gives \(A=q(P-T)/P\). **Print variants:** pp. 179 and 195 display \(T\) as the denominator. Their readings conflict with the algebra and the explicit \(P\) on pp. 177, 192, 196, 199, and 202. A figure of a page displaying \(T\) needs a note. Page 200 warns that when specific heats differ substantially the straight-line work plot represents behavior near the transition only. I read these images. [p. 177](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=193), [p. 179](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=195), [pp. 191–196](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=207), [pp. 199–202](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=215).
+- **L29-D15 [D, R5]**. Fig. XXVII on p. 197 plots a line from \(A=q\) at zero temperature to \(A=0\) at \(P\). Extended beyond \(P\), the sign reverses while the model retains q nearly constant. Its narrative uses 2,860 for the hydrate heat and \(P=273+50.4\). This gives +90.20 at 40.2 °C and −84.90 at 60 °C, whereas the p. 190 vapor-tension calculation gives −46 at 60 °C. This discrepancy in magnitude is visible from his two presentations. Page 188 flags later observations that can change the inputs. Without a further witness, leave open the contributions of experimental data, heat-capacity assumptions, and other possible causes. Page 196 historically extrapolates \(A=q\) to absolute zero. Page 201's separate Fig. XXIX intersects two sulfur work lines. Using Brodie's fusion temperatures 114.5 and 120 °C and the heat ratio \(0.19/0.15\) on p. 202 yields 95.18 °C, printed 95.2. The first method on pp. 159–161 gives 96.3 and reports Reicher's 95.6 as measured. Page 161 calls their agreement the origin of a friendship after naming Reicher on p. 160. Page 198 separately reports Reicher's 0.6 °C rise under an increase of 12 atmospheres. I read the images. [pp. 159–161](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=175), [figures XXVII–XXVIII](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=213), [Fig. XXIX and calculation](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=217).
+- **L29-D16 [D, R5]**. Pages 202–203 include electrical work as a reversible form. Van ’t Hoff names the Pfeffer apparatus, piston/vapor work, and sulfur volume change as three other ways to realize reversible work. His cell argument describes a change making a current and the inverse change being driven by it with equal electromotive force in the reversible limit. The footnote names Helmholtz, *Sitzungsberichte der königlich preußischen Akademie*, 1882, p. 823. Page 172 footnote names 1882 p. 22 in the discussion of thermochemistry. Page 203’s brief summary gives the opposite water transfer from the low-temperature path on pp. 187–194. The process is reversible. Retain one defined reference direction from the detailed path for its signed work. I read pp. 202–203. The p. 203 citation confirms a textual tie to the Chapter 27 subject. [pp. 202–203](https://archive.org/download/etudesdedynamiqu00hoff/etudesdedynamiqu00hoff.pdf#page=218).
+
+- **L29-D17 [D, R5]**. The lookup of van ’t Hoff’s p. 203 footnote gives a correctable page error. The original Berlin *Sitzungsberichte* p. 823 is Kronecker on subdeterminants. Helmholtz’s “Zweiter Beitrag”, on zinc chloride–calomel cells, begins at p. 825 in the 27 July 1882 proceedings. Helmholtz explicitly refers to his 2 February communication and requires two ways to use a chemical change for quantifiable reversible work when testing the theorems. He compares changing solution concentration by several routes. Page 825’s own footnote points back to p. 22 in the same year's proceedings. This corroborates the Chapter 27–29 join more closely than a general comparison of two modern equations. I turned the original images at pp. 823, 825, and 826. [Kronecker at p. 823](https://archive.org/download/sitzungsberichte1882deutsch/sitzungsberichte1882deutsch.pdf#page=271), [Helmholtz pp. 825–826](https://archive.org/download/sitzungsberichte1882deutsch/sitzungsberichte1882deutsch.pdf#page=273), [first memoir p. 22](https://digilib.bbaw.de/digitallibrary/digilib.html?fn=%2Fsilo10%2FBibliothek.tiff%2F10-sitz%2F1882-1%2Ftif%2F&pn=37).
+
+**Modern reconstruction (independent).** For two specified condensed states at the same pressure, define \(\Delta G=G_1-G_2\), \(W=-\Delta G\) as work delivered beyond ambient pressure–volume work in the direction 2→1, and \(q_{\rm out}=-\Delta H=H_2-H_1\) as heat evolved when delivering no other work. At constant volume the analogous definitions use \(\Delta F,\Delta U\). Gibbs–Helmholtz gives
+\[
+\frac{d(W/T)}{dT}=\frac{\Delta H}{T^2}=-\frac{q_{\rm out}(T)}{T^2}.
+\]
+The equilibrium ratio on p. 127 describes 1→2 while q there is released by 2→1. This W follows 2→1, the same direction as \(q_{\rm out}\). When \(P\) is a reversible coexistence temperature of those states and \(W(P)=0\),
+\[
+W(T)=T\int_T^P \frac{q_{\rm out}(\theta)}{\theta^2}\,d\theta.
+\]
+For constant q this gives \(q(1-T/P)\). With continuously differentiable q, \(W(T)=q(P)(P-T)/P+O((T-P)^2)\) near \(P\). If \(q_{\rm out}(T)=q_0+b(T-P)\), then \(W(T)=q_0(1-T/P)+bT[\ln(P/T)+1-P/T]\). For locally continuing branches with nonzero transition heat the sign reverses across \(P\). Phase changes can invalidate a global continuation of the states or the constant-q approximation.
+
+For a reversible cell at constant \(T,p\), \(W_{\rm el}=nFE_{\rm rev}=-\Delta G\) if electrical work is the useful work channel, with n moles of electrons transferred per mole of reaction as specified. In modern notation \(\Delta H=nF[T(dE_{\rm rev}/dT)-E_{\rm rev}]\) for the forward cell reaction. Joule losses and overpotentials lower actual work delivered. The modern equation reconstructs the connection the 1884 text makes.
+
+## Source figures and open evidence
+
+- Suggested first-print pages for selections: title (PDF 9), dedication (PDF 11), sampling apparatus Fig. I (printed p. 15), Fig. XVIII and its rate table (p. 89), pure/mixed tables (pp. 96–97), opposing-rate equation (p. 115), empirical fits (p. 116), \(K\) derivative and statement of scope (pp. 127–128), density estimate (p. 132), principle and fixed-volume footnote (p. 161), hydrate vapor pressures and work (pp. 188–190), formula with correct denominator (p. 192), historical work plot Fig. XXVII (p. 197), crossed sulfur work lines Fig. XXIX (p. 201), electrical work (pp. 202–203). These are candidate source leaves. No figure design or asset was commissioned in S6b.
+- Form, reason, and uncertainty in the experimental tables: 1884 p. 90 gives a subtraction sign in its average example. The arithmetic average as stated in words nearly reproduces 1.87. Arrhenius's table corroborates the corrected p. 113 calculated entry at 90 °C. Pages 179 and 195 show a printed work denominator conflicting with the cycle and other pages. Page 203's Helmholtz reference is two pages early. Page 112 reports a 101 °C row alongside text delimiting its regime. These variant readings are independently visible in the first edition. The source contains no raw replicates for the limited examples audited here, so observations per row support repeat measurement and give no independent confidence intervals.
+- Indexed source checks cover the 1884 presentation. This report did not reopen Deville and Troost’s original run records, Berthelot–Ogier's original thermal data, or both of Wiedemann's hydrate versions. The causal share of the high-side hydrate discrepancy remains open. Thomsen’s 1853 and 1883 dates and Berthelot’s 1867 date are attributions quoted by van ’t Hoff. A direct-source priority judgment, complete literature on mechanism, or a first date of the general Le Châtelier rule is outside this report.
+- The 1884 sketch explicitly omits the details of the original ideal-gas proof. The physical identity and ideal-gas standard-state conversion in this report are independent reconstructions. The historical priority and fit quality of Arrhenius’s hypothesis beyond the cited exchange belong to Chapter 30.
+
+## Supplementary calculations
+
+Run from the repository root.
+
+    python -X utf8 code/ch29/step6-checks/dynamics/historical_tables.py
+    python -X utf8 code/ch29/step6-checks/dynamics/thermodynamic_identities.py
+
+Both ran successfully. Historical checks reproduce the eight titer rates, Reicher’s \(n=1.86382\) using means, the three empirical fit tables with the identified slipped decimal, the 12,900.6 and 12,484.7 heat reductions, the hydrate pressure-work discrepancy, and the 95.1777 °C sulfur intersection. The largest observed relative residuals in the three selected temperature fit tables are 12.7%, 10.7%, and 3.9% in print order. The modern check verifies the separate ideal-gas temperature derivatives by finite difference, demonstrates freedom of three independent common temperature functions, solves the stable fixed-volume concentration equilibrium, and compares the reversible work formula against quadrature for constant and varying heat. These numerical checks supplement the written derivations.
+
+## REPORT 33.2 Reversible osmotic pressure and the empirical coefficient (file ch29-osmotic.md)
+
+STATUS: COMPLETE
+
+# Chapter 29. Reversible osmotic pressure and the empirical coefficient
+
+Scope E:vantHoff:R6 and R8. The primary questions are what the 1885–86 French witnesses and 1887 German paper prove under their own conditions, how the pressure units work, and what the reference to Arrhenius establishes. R7 separately covers the measurement comparisons.
+
+## Two verified primary printings
+
+**S. IMG.** J. H. van ’t Hoff, [*Lois de l’équilibre chimique dans l’état dilué, gazeux ou dissous*](https://archive.org/details/svenskavetenskap21kung2/page/n532/mode/1up), *Kongl. Svenska Vetenskaps-Akademiens Handlingar*, bandet 21, **N:o 17**, Stockholm, Kongl. Boktryckeriet, P. A. Norstedt & Söner, **1886**. The separate title leaf reads “Mémoire présenté à l’Académie Roy. des Sciences de Suède le 14 octobre 1885” (memoir presented to the Royal Swedish Academy of Sciences on **14 October 1885**). The title dates the presentation of the memoir. It supplies neither a personal appearance nor three separate presentation dates nor an exact issue day. Running heads and [p. 58, contents](https://archive.org/details/svenskavetenskap21kung2/page/n589/mode/1up) confirm 17. A small isolated 7 at the foot of p. 49 is the printer’s signature in sequence with 6 on p. 41. For printed page p, IA leaf n = p + 531, [PDF page](https://archive.org/download/svenskavetenskap21kung2/svenskavetenskap21kung2.pdf#page=533) = p + 532.
+
+| Work under this cover | Direct technical evidence |
+|---|---|
+| S1, title above, pp. 1–41, [introduction p. 3](https://archive.org/details/svenskavetenskap21kung2/page/n534/mode/1up) | [pp. 7–11](https://archive.org/details/svenskavetenskap21kung2/page/n538/mode/1up) selective wall, pressure, reversible work, temperature law. [pp. 13–14](https://archive.org/details/svenskavetenskap21kung2/page/n544/mode/1up) limiting ideal state, gas calibration and **PV = iRT**. [pp. 20–27](https://archive.org/details/svenskavetenskap21kung2/page/n551/mode/1up) four routes to i, method comparisons and explicit estimates by analogy. The earlier paper already uses the coefficient. |
+| S2, [*Une propriété générale de la matière diluée*, pp. 42–49](https://archive.org/details/svenskavetenskap21kung2/page/n573/mode/1up) | Reopens S1 and adds the equal-pressure statement for “la grande majorité des corps” (the great majority of substances), [p. 43](https://archive.org/details/svenskavetenskap21kung2/page/n574/mode/1up). The reversible proof uses dissolved gases obeying Henry’s law. An independent comparison uses the empirical normal freezing depression. [p. 49](https://archive.org/details/svenskavetenskap21kung2/page/n580/mode/1up) reports Pettersson’s check. |
+| S3, [*Conditions électriques de l’équilibre chimique*, pp. 50–58](https://archive.org/details/svenskavetenskap21kung2/page/n581/mode/1up) | Opening words “C’est la lecture de deux mémoires importants de M. Svante Arrhenius” (it was reading two important memoirs by Svante Arrhenius) introduce his investigation of equilibrium and electrical quantities. Footnote 1 identifies *Bihang* 8, nos. 13–14. A counter-electromotive force just arrests a reaction. This is a reading tie. The letter has separate evidence below. |
+
+**Z. IMG.** J. H. van ’t Hoff, [“Die Rolle des osmotischen Druckes in der Analogie zwischen Lösungen und Gasen”](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n486/mode/1up), *Zeitschrift für physikalische Chemie* 1, Heft 9, 481–508. [Contents V](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n4/mode/1up) dates issue 9 “Ausgegeben am 21. Oktober 1887” (issued **21 October 1887**). [p. 508](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n513/mode/1up) closes “Amsterdam, September 1887.” [Contents VI](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n5/mode/1up) puts Arrhenius’s paper on p. 631 in the combined Heft 11–12, issued 27 December 1887, 67 days later. This orders print appearances only. [Errata on p. 678](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n683/mode/1up) supply no repair for the discrepancies below. For p. 481–508, IA n = p + 5, [PDF page](https://archive.org/download/sim_zeitschrift_physikalische_chemie_1887_1/sim_zeitschrift_physikalische_chemie_1887_1.pdf#page=487) = p + 6.
+
+S and Z were checked independently on printed page images, including numerals and the credit on p. 501. IA OCR assisted navigation. Translations here are my own. Image consultation confers no reuse clearance.
+
+## Dutch issue and the later German edition
+
+**A. IMG.** J. H. van ’t Hoff, [“L’équilibre chimique dans les systèmes gazeux ou dissous à l’état dilué”](https://archive.org/details/archivesneerland2018baum/page/n272/mode/1up), *Archives néerlandaises des sciences exactes et naturelles*, tome XX, 3me livraison, pp. 239–302. **1885 on the issue wrapper, 1886 on the volume title.** The Arnold Arboretum copy retains the [third wrapper, n202](https://archive.org/details/archivesneerland2018baum/page/n202/mode/1up) “Harlem, Les Héritiers Loosjes. 1885.” The [volume title, n4](https://archive.org/details/archivesneerland2018baum/page/n4/mode/1up) reads “Haarlem, Les Héritiers Loosjes. 1886.” The [contents, n6](https://archive.org/details/archivesneerland2018baum/page/n6/mode/1up) list the article starting on 239 and de Jager’s next on 303. The [last page 302, n335](https://archive.org/details/archivesneerland2018baum/page/n335/mode/1up) precedes the [fourth wrapper, 1886, n340](https://archive.org/details/archivesneerland2018baum/page/n340/mode/1up). In this article IA n = p + 33, [PDF page](https://archive.org/download/archivesneerland2018baum/archivesneerland2018baum.pdf#page=273) = p + 34. No day of circulation follows from these imprints. The archive item’s generic serial date 1866 cannot date this issue. Avoid precedence inferences relative to the October presentation.
+
+| A, page images consulted | Content and differences |
+|---|---|
+| [242](https://archive.org/details/archivesneerland2018baum/page/n275/mode/1up), [245–248](https://archive.org/details/archivesneerland2018baum/page/n278/mode/1up), [250–252](https://archive.org/details/archivesneerland2018baum/page/n283/mode/1up) | Mechanical heat equivalent, narrow Carnot cycle, membrane and piston, isothermal logarithmic work and temperature law. **Eq. (5) on 246 prints P in the right numerator.** Read Q by direct cancellation on p. 245, the restatement on 251 and S1 p. 7. A p. 247 prints 50.5 mm, again contradicted by its own p. 272. |
+| [255–257](https://archive.org/details/archivesneerland2018baum/page/n288/mode/1up), [267–270](https://archive.org/details/archivesneerland2018baum/page/n300/mode/1up) | “la solution idéale” (the ideal solution) as a limit, $R=845.05$ from 0.08958, **$PV=iRT$** on 257. $i$ is “dépendant du cas que l’on considère” (depending on the case considered). P. 269 has the oxygen cycle, $bc$ for oxygen and $ab,cd$ for water. Piston 2 rises in prose despite a downward arrow in this printing. Gas changes to concentration $C'_B$, confirming the destination required in Z. P. 270 gives its logarithms and conditional $i=1$. |
+| [270–274](https://archive.org/details/archivesneerland2018baum/page/n303/mode/1up), [276–279](https://archive.org/details/archivesneerland2018baum/page/n309/mode/1up) | Alternative estimates via vapour, direct or isotonic pressure and freezing. Qualify the mislabelled sulphate and the imputed coefficients below. |
+| [297–302](https://archive.org/details/archivesneerland2018baum/page/n330/mode/1up) | §IX on reversible electrical work ends with the cycle of equilibrium constants. A therefore includes an electrical section as well as the osmotic one. S1 ends on p. 41 with the lead iodide example. S2 and S3 have their own headings and material, including the Pettersson and Arrhenius references. Avoid describing A as an identical printing of the three. |
+
+**B. IMG, later edited translation.** Georg Bredig, trans. and ed., J. H. van ’t Hoff, [*Die Gesetze des chemischen Gleichgewichtes für den verdünnten, gasförmigen oder gelösten Zustand*](https://archive.org/details/diegesetzedesch00bredgoog/page/n10/mode/1up), Leipzig, Wilhelm Engelmann, 1900. [PDF title, p. 11](https://archive.org/download/diegesetzedesch00bredgoog/diegesetzedesch00bredgoog.pdf#page=11) specifies Stockholm 21 no. 17. For the text of this copy use IA n = p + 9, PDF p + 10. [B p. 87](https://archive.org/details/diegesetzedesch00bredgoog/page/n96/mode/1up) states retrospectively that all three papers were presented on 14 October 1885, calls Z a short extract from the first two and records editorial corrections with the author’s consent. Thus date all three together **according to Bredig** if the distinction matters. [B p. 11](https://archive.org/details/diegesetzedesch00bredgoog/page/n20/mode/1up) retains 50.5 mm. [B p. 20](https://archive.org/details/diegesetzedesch00bredgoog/page/n29/mode/1up) retains 0.08958, 845.05 and $PV=iRT$. Printed bracketed numbers refer back to Stockholm pages. For historical wording cite A, S or Z directly.
+
+## R6. What the piston does
+
+[Z pp. 481–483, figs. 1–2](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n486/mode/1up) and [S1 pp. 7–8](https://archive.org/details/svenskavetenskap21kung2/page/n538/mode/1up). The solution lies behind a wall that passes water and retains sugar. The bath contains pure water. At common temperature and equal elevations, let the bath pressure be $p_0$ and impose an excess pressure on the solution. Below the balancing excess the solution gains water. Above it the solution loses water. Define $\Pi$ by zero *net* solvent transfer in equilibrium. Approach balance from either side with vanishing pressure differences, without friction, leakage or a finite temperature gap. This gives a reversible path in the ideal model. The manometer observes a static pressure. Reversibility requires the additional limiting construction.
+
+A practical cell used a precipitated copper ferrocyanide film in a wet porous pot. S1 p. 7 places copper sulphate inside and potassium ferrocyanide outside. Z p. 482 reverses the assignment. Retain the interface chemistry and attribute the exact preparation to its own source if needed. Both texts report **50.5 mm Hg** at 6.8 °C for the nominal 1% solution in the introductory passage. Z associates it with about 1/15 atmosphere, internally consistent with that reading. Yet [S1 p. 23](https://archive.org/details/svenskavetenskap21kung2/page/n554/mode/1up) prints **505 mm** at 6.8 °C and [S2 p. 43](https://archive.org/details/svenskavetenskap21kung2/page/n574/mode/1up) gives **0.664 atm** ($0.664\times760=504.64$ mm). S1’s formula leads to $i\simeq1.004$ with 505 and $0.1004$ with 50.5. Use 505 for the quantitative comparison with an explicit textual note. R7 owns the check against Pfeffer and the concentration conventions.
+
+Take work **delivered** as positive, in a single mechanical unit. When the solution expands by $dV$ while drawing the same volume from the pure solvent reservoir, the net delivery is $(p_0+\Pi)dV-p_0dV=\Pi dV$. More generally let $V_{\rm all}$ include the displaced bath. Account for a fixed common load $p_0$ by using $E=U_{\rm all}+p_0 V_{\rm all}$ for the closed combination. At fixed totals, with solvent transfer equilibrated and $V$ the controlled solution volume, $dE=T\,dS-\Pi\,dV$. This modern bookkeeping also covers a small net volume change on mixing.
+
+### Three different steps in the argument
+
+1. [S1 pp. 8–10](https://archive.org/details/svenskavetenskap21kung2/page/n539/mode/1up), [Z §II pp. 483–485](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n488/mode/1up). At fixed $T$, the historical particle argument assumes independent equal contributions from the dilute solute particles of a given kind, via solvent attraction or wall impacts. With negligible occupied volume and interaction, this motivates $\Pi\propto n/V$. The numerical coefficient remains free. For fixed $n$, set $B_s=\Pi V$. Isothermal work is $\int_{V_1}^{V_2} B_s\,dV/V=B_s\ln(V_2/V_1)=B_s\ln(c_1/c_2)$. Equal concentration ratios matter, irrespective of the units chosen for $c$.
+2. [S1 p. 7 eq. (5), pp. 10–11](https://archive.org/details/svenskavetenskap21kung2/page/n541/mode/1up), [Z §III pp. 485–486, fig. 3](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n490/mode/1up). Expand isothermally $a\to b$ by $dV$, cool adiabatically and reversibly $b\to c$ by a positive $\epsilon$, compress along the cooler isotherm $c\to d$, then return isentropically $d\to a$. The infinitesimal cycle encloses $(\partial\Pi/\partial T)_V\,\epsilon\,dV$ to leading order. Indeed the vertical separation of the isotherms at fixed $V$ is $\Pi_T\epsilon$, and shearing the parallelogram along its isothermal side preserves its area. Equivalently on the two-parameter patch let $V$ and $T$ be local coordinates, so $\oint\Pi\,dV$ integrates $\Pi_T\,dT\wedge dV$. Carnot efficiency is $\epsilon/T$. If $q_V\,dV$ is the reversible heat absorbed on the hot stroke, cancellation gives $T\Pi_T=q_V$. By the first law $q_V=\Pi+(\partial E/\partial V)_T$. Only with **negligible internal work of isothermal dilution** is $T\Pi_T=\Pi$, whence $\partial(\Pi/T)/\partial T=0$ at fixed amount and volume. S1 p. 13 explicitly calls the ideal state an unattained limit. Neither step fixes $B_s/(nT)$ nor establishes the size of errors at a particular concentration.
+3. The gas comparison below fixes this constant for the species and conditions it tests. [Z §VI p. 492](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n497/mode/1up) separately appeals to experiments with sugar. The broader generalization requires further evidence or additional premises.
+
+### Henry’s law and the two cylinders
+
+[S1 pp. 21–22](https://archive.org/details/svenskavetenskap21kung2/page/n552/mode/1up), [S2 pp. 44–46](https://archive.org/details/svenskavetenskap21kung2/page/n575/mode/1up), [Z §IV pp. 488–491, fig. 4 on p. 489](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n494/mode/1up). Use oxygen. Each cylinder holds gas A and its equilibrated aqueous solution B. In Z the partition $bc$ passes oxygen alone, while $ab$ passes water alone into or out of bath E. These are separate ideal selectivities. S2 labels its oxygen-selective partition $ab$. Do not transplant labels between diagrams.
+
+Fix an amount of oxygen. Z uses one unit of weight, S1 and S2 use 32 kg. At two gas–solution equilibria of common temperature let that amount occupy volumes $(v,V)$ and $(v',V')$ in gas and solution respectively. Write $B_g=p_g v$ and $B_s=\Pi V$ under their respective Boyle laws, keeping their values independent. Z’s $P,p$ are the respective numerical pressures for this amount in unit volume. The dimensionally safe products $B_g,B_s$ are each energies. If Henry’s law gives $c_s=H p_g$ with constant $H$ on this interval, then $n/V=H B_g/v$. Thus $v'/v=V'/V=\lambda$. Choose $\lambda>1$.
+
+| Z stroke | Reversible operation | Work delivered |
+|---|---|---:|
+| 1, 2 | Release this amount at fixed left concentrations, losing solution volume $V$ and gaining gas volume $v$ | $-B_s+B_g$ |
+| 3 | Expand the separated gas isothermally from $v$ to $v'$ | $B_g\ln(v'/v)$ |
+| 4, 5 | Redissolve at right concentrations, losing gas volume $v'$ and gaining solution volume $V'$ | $-B_g+B_s$ |
+| 6 | Return the solution amount from $V'$ to $V$ through reversible removal of water | $-B_s\ln(V'/V)$ |
+
+Restore the transferred portions, cylinders and bath to their original states. For the reversible cycle at one $T$, $\oint\delta Q=T\oint dS=0$ and $\oint dU=0$ give zero net work. The two fixed-concentration transformations cancel. The remaining equation is
+$$
+ B_g\ln(v'/v)=B_s\ln(V'/V).
+$$
+For unequal concentrations satisfying Henry’s law, both logarithms equal the same nonzero $\ln\lambda$. Thus $B_g=B_s$. This is the finite form in S2, with cylinder II the starting one. In S1 it reads $\ln(c'_A/c'_B)+i\ln(c''_B/c''_A)=0$, hence $c'/(c'')^i$ constant in fixed numerical concentration units. Henry proportionality forces $i=1$ over a nontrivial interval. Z takes the differential limit $B_g\,dv/v=B_s\,dV/V$. [p. 490](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n495/mode/1up) prints “linken” (left) for the target concentration of the expanded gas. The right-hand values $v+dv,V+dV$, arrow 3 and next pistons 4, 5 require **right**. Record the repair when using the figure.
+
+What is equal at a common temperature is the pressure at **equal concentration**. In a single equilibrated cylinder $\Pi/p_g=v/V$, which can differ greatly from unity. The proof allows an arbitrary solubility coefficient. It assumes linear pressure laws in addition to Henry partitioning, reversible selectivity, conservation of the transferred species and one temperature. It never establishes that all dissolved formula units act independently, or that a nonvolatile solid obeys the same law at every concentration.
+
+## R6. Calibration, heat units and work
+
+[A p. 256](https://archive.org/details/archivesneerland2018baum/page/n289/mode/1up), [S1 p. 13](https://archive.org/details/svenskavetenskap21kung2/page/n544/mode/1up) and [Z §V pp. 491–492](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n496/mode/1up) choose a molecular quantity measured in kilograms, citing Horstmann. Thus the historical hydrogen example uses **2 kg** as one kilogram-molecule. Z also gives 44 kg carbon dioxide. A pressure in kilograms per square metre here counts the *weight* of the kilograms. Multiplication by cubic metres gives kilogram-force metres. For density $\rho$ in kg m⁻³, $p=10333$ kgf m⁻² at one atmosphere, $T=273$ at 0 °C, $V=2/\rho$, so $R=p(2/\rho)/273$ for that unit amount.
+
+| Printed input | Recomputed V, m³ | Recomputed R, kgf m per kilogram-molecule per degree | Printed result |
+|---|---:|---:|---|
+| A p. 256 and S1 p. 13, 0.08958 | 22.326412 | 845.050611 | 845.05 |
+| Z p. 491, 0.08956 | 22.331398 | 845.239322 | 845.05 |
+
+The earlier reading accounts for all quoted digits of 845.05. Both calculations round to the integer 845 in $PV=845T$. S2 pp. 43–44 and Z p. 493 themselves use 0.08956 for the separate sugar comparison. There is no basis to change every occurrence. In conventional modern units [NIST SP 811, Appendix B.9](https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b9) gives $1\,\mathrm{kgf}=9.80665\,\mathrm N$. The *historical* 845.05 therefore converts to $845.05(9.80665)/1000=8.2871096$ J mol⁻¹ K⁻¹ on the kilogram-molecule scale. This conversion preserves his numerical calibration.
+
+Heat-equivalent $A$ changes between editions. A [p. 242](https://archive.org/details/archivesneerland2018baum/page/n275/mode/1up) and [p. 267](https://archive.org/details/archivesneerland2018baum/page/n300/mode/1up), [S1 p. 20](https://archive.org/details/svenskavetenskap21kung2/page/n551/mode/1up) use $1/423.55$ heat units per kgf m, hence $AR=1.995160$. [S3 p. 53](https://archive.org/details/svenskavetenskap21kung2/page/n584/mode/1up) and [B p. 79](https://archive.org/details/diegesetzedesch00bredgoog/page/n88/mode/1up) actually print $846.05/423.55=1.995$. The quotient is 1.997521, whereas 845.05 recovers their 1.995. Z uses $1/423$, hence $AR=1.997754$ (about 0.112% below 2). The thermal scale is kilogram-calories per kilogram-molecule per degree, numerically the same as calories per mole per degree. Do not apply a second modern calorie conversion to an already converted mechanical value.
+
+Z p. 492 uses this approximation in **two distinct operations**. Express the delivered work below in his thermal units, for $i=1$.
+
+- Add the volume occupied by one molecular quantity at fixed pressure and temperature, e.g. into a very large reservoir or in a saturated phase change. The constant-pressure product is $APV=ART\simeq2T$. Here one molecular quantity describes the increment in volume at the stated density.
+- Expand a **fixed** molecular quantity reversibly and isothermally. With $\delta=(V_2-V_1)/V_1$ and $\epsilon=(P_1-P_2)/P_1$, Boyle’s law gives $1+\delta=1/(1-\epsilon)$. Exact work in this model is $ART\ln(1+\delta)=-ART\ln(1-\epsilon)$. To first order $ART\delta\simeq2\delta T$. Z’s printed $2\Delta T$ means twice the small fraction times absolute temperature. Temperature stays fixed. At doubling, the fixed-amount work is $ART\ln 2$.
+
+## A modern derivation from the solvent’s chemical potential
+
+This reconstruction uses Chapter 27. Fix temperature $T$, pure solvent pressure $p_0$, and a uniform binary solution of solvent 1 and one stable neutral solute 2 with $x=n_2/(n_1+n_2)$. Assume no gravity head, electric potential difference, chemical reactions or solute leakage. Transfer of a small $dn_1$ from bath to solution changes the Gibbs energy of the two parts under their imposed pressures by $(\mu_1^{\rm sol}-\mu_1^*)dn_1$. Equilibrium for either sign gives equality. Use the pure liquid at $(T,p_0)$ for the solvent standard state and the dimensionless solvent activity $a_1$ at **that same pressure**. Since $(\partial\mu_1/\partial p)_{T,x}=\bar V_1$ by differentiating $G$ first in $p$ and then in $n_1$, comparison with the compressed solution gives exactly
+$$
+0=\mu_1(T,p_0+\Pi,x)-\mu_1^*(T,p_0)
+ = RT\ln a_1(T,p_0,x)+\int_0^\Pi\bar V_1(T,p_0+u,x)\,du .
+$$
+The integration at fixed composition compares equilibrium states. It need not describe the path of the osmosis experiment. Positive $\bar V_1$ and $a_1<1$ give a unique positive balancing pressure locally near pure solvent.
+
+An ideal mixture gives $a_1=1-x$ directly. The leading term needs less. At fixed $T,p_0$, extensivity gives $G=n_1\mu_1+n_2\mu_2$. Differentiating and subtracting $dG=\mu_1dn_1+\mu_2dn_2$ yields $(1-x)d\ln a_1+x\,d\ln a_2=0$. Assume a regular dilute solute activity on a fixed standard state, $a_2=K_*x\exp f(x)$ with $0<K_*<\infty$, $f(0)=0$ and bounded $f'$ near zero. This is an independent dilute mixing premise. Thus
+$$
+\frac{d\ln a_1}{dx}=-\frac{1+x f'(x)}{1-x},
+\qquad
+\ln a_1(x)=\ln(1-x)-\int_0^x\frac{y f'(y)}{1-y}\,dy=-x+O(x^2),
+$$
+using $a_1(0)=1$. Smooth volumes give $\bar V_1=V_1^*+O(x)+O(u)$ with $V_1^*>0$ the pure solvent molar volume at $(T,p_0)$. Boundedness away from zero first implies $\Pi=O(x)$, then the integral is $V_1^*\Pi+O(x^2)$. Hence $\Pi=RTx/V_1^*+O(x^2)$. As the actual solution molar volume $V/(n_1+n_2)=V_1^*+O(x)$ at the balancing pressure, $c_2=n_2/V=x/V_1^*+O(x^2)$. Consequently
+$$
+\lim_{x\to0}\frac{\Pi}{c_2 RT}=1,\qquad
+\Pi V=n_2RT[1+O(x)] .
+$$
+All big-O coefficients here are at fixed $T,p_0$. Even for exact ideal mixing and constant $\bar V_1$, the pressure is $-RT\ln(1-x)/\bar V_1$. Linear concentration dependence remains a leading approximation. The assumptions exclude concentration-dependent changes in particle number and do not supply a universal correction for aqueous salts.
+
+For the modern definition and incompressible special case compare [IUPAC Gold Book O04344](https://goldbook.iupac.org/terms/view/O04344). The pressure integral, expansion and explicit regularity assumptions above are a present-day reconstruction.
+
+## R8. From comparisons to the empirical coefficient
+
+Define $i_{\rm app}=\Pi V/(n_fRT)$ using the amount $n_f$ of solute from the weighed mass and chosen formula weight, with $V$ the **solution** volume. The ratio is available without a microscopic theory. With $n_f=1$ in historical units, A p. 257 and S1 p. 14 already print $PV=iRT$. [Z §X pp. 500–502](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n505/mode/1up) obtains $APV=2iT$ in rounded heat units. He identifies many unusually high pressures, including those of most salts, strong acids and bases. The factor may depend on concentration, temperature, solvent and which molecular weight was assigned.
+
+### Four ways to estimate i, and their limits
+
+1. **Dissolved gas.** For the same chemical species the two-cylinder argument yields $i=1$ conditional on the two Boyle laws and Henry’s law. It tests the normalization. It cannot determine the factor for an arbitrary electrolyte.
+2. **Vapour.** [A pp. 270–271](https://archive.org/details/archivesneerland2018baum/page/n303/mode/1up), [S1 p. 22](https://archive.org/details/svenskavetenskap21kung2/page/n553/mode/1up), [Z pp. 493–495](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n498/mode/1up). At fixed $T$ transfer solvent between two solutions via vapour at equal solvent vapour pressures, then return it through a selective wall. The first transfer needs no net work. In the common displaced-volume approximation, the return costs $(\Pi_1-\Pi_2)dV$ up to sign, hence the two pressures agree. The printed implication on Z p. 493 starts in the reverse direction. Reversing the comparison, equal osmotic pressures make the membrane transfer work-free, so reversible ideal-vapour compression must also cost zero and the pressures coincide. A volatile solute requires distinguishing solvent fugacity from total vapour pressure. Exact modern comparisons concern solvent chemical potential at a common liquid pressure. Converting a common chemical potential to a common finite pressure increment requires matching the solvent-volume integrals.
+
+   For one kilogram-molecule of water (18 kg), define $\Delta=1-p_{\rm sol}/p^*$ with both pressures referring to solvent vapour. Evaporate at $p_{\rm sol}$, compress isothermally to $p^*$, condense and return water via the membrane. The constant-pressure ideal-gas contributions to evaporation and condensation cancel to negligible liquid-volume corrections. Compression costs $RT[-\ln(1-\Delta)]$. At slope level this is $RT\Delta$. In the A and S1 preparation, 1 part solute in 100 parts water, specific gravity $s$ assumed equal for liquid and solution, the solution volume per molecular quantity of mass $m$ kg is $101m/(1000s)$ m³. Membrane delivery is $\Pi\,18/(1000s)=18iRT/(101m)$. Balancing gives $i\simeq(101/18)m\Delta\simeq5.6m\Delta$. For $\Delta=0.00604$, the error of linearizing the logarithm is about 0.30% of the logarithm. Z uses the dilute amount of **solvent** $100M/P$ kg per $M$ kg solute, with $P$ a concentration number. Inverting the cycle gives $2iT\simeq 2T\Delta\cdot100M/(P M^1)$ and $100K\simeq iM^1$, where $K=M\Delta/P$ and $M^1$ is solvent molecular weight. The predicted water value for $i=1$ is 0.18, the tabulated one 0.185. Here K is a vapour lowering, unrelated to a reaction equilibrium constant.
+3. **Direct pressure and isotonic comparisons.** [A pp. 272–273](https://archive.org/details/archivesneerland2018baum/page/n305/mode/1up), [S1 pp. 23–24](https://archive.org/details/svenskavetenskap21kung2/page/n554/mode/1up). The sucrose calibration takes $V=342(101)/1000=34.542$ m³ per kilogram-molecule (unit density assumed), $P=p\,10333/760\simeq13.6p$ for manometer $p$ in mm Hg. Hence $i\simeq0.556p/(273+t_{\rm C})$. The separate Z and S2 comparison uses 100.6 cm³ per gram of sugar. Do not silently merge volumes. Isotonicity at one temperature gives $i_1c_1=i_2c_2$ in this model. De Vries measured 1.81 (plasmolytic method) and 1.95 (transport method) for sucrose and took the mean 1.88 (V pp. 453, 479, 512). The 1885 article divides by 2, the rounded value of the group on his scale (A p. 273; V p. 428), and so takes sucrose as $i=1$. Each biological proxy requires effective retention of the relevant solutes.
+4. **Freezing.** [A pp. 273–274](https://archive.org/details/archivesneerland2018baum/page/n306/mode/1up), [S1 p. 24](https://archive.org/details/svenskavetenskap21kung2/page/n555/mode/1up), [Z pp. 496–497](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n501/mode/1up). Transfer a trace of solvent at the common freezing point as pure solid from one solution to another and return it through the selective wall. As with vapour, the assumed return work $V(\Pi_1-\Pi_2)$ must vanish. This requires the same solvent phase and pressure conventions, unchanged reservoirs and equal displaced volumes. For dilute solutions take the depression $\Delta_f$ proportional to concentration. Define the historical molecular depression $t=M\Delta_f/P$ at $P$ parts solute per 100 parts solvent. A and S1 use $P=1$. The sucrose reference $t=18.5$ gives the practical rule $i=t/18.5$. These numerical units do not equal the present molal cryoscopic constant.
+
+### A second freezing cycle predicts the scale
+
+[S2 pp. 46–48](https://archive.org/details/svenskavetenskap21kung2/page/n577/mode/1up), Z pp. 496–497 and [Z §XI p. 503](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n508/mode/1up). Extract solvent reversibly by a pressure excess at its pure freezing temperature $T$ from a reservoir so large that the concentration is effectively fixed. Freeze that solvent at $T$, taking off its heat of fusion. Cool solid and solution through $\Delta_f$, melt the solid into the solution at $T-\Delta_f$ and restore the temperature. To first order the work input for moving a latent heat $Q$ up this temperature interval is $Q\Delta_f/T$. Indeed for reversible transfer $Q_{\rm cold}/(T-\Delta_f)=Q_{\rm hot}/T$, and the difference is the work. Sensible heat exchange must be reversible. Heat-capacity differences are neglected explicitly in S2 p. 47 n. 1. The same leading term follows by integrating the entropy difference of liquid and solid, equal to $W/T$ per kg at the transition.
+
+- S2 takes **1 kg** of solvent with specific gravity $S$, latent heat $W$ per kg. Set $A\Pi/(1000S)\simeq W\Delta_f/T$. For a 1:100 preparation $\Pi\simeq i R T(1000S)/(101m)$, so $t=m\Delta_f\simeq iAR T^2/(101 W)$. S2 p. 47 computes the normal case with 0.08956 and $A=1/423.55$, giving 0.0197585 as the multiplier of $T^2/W$. Its final display prints **$T/W$**. The preceding equation and the p. 48 header require **$T^2/W$**. With 0.01976, 273 and 79 the result is 18.642, compared to printed 18.7 and reference 18.5. The stated rounded inputs do not reproduce the last tenth.
+- Z takes $100M/P$ kg of solvent. Extraction costs approximately $2iT$ heat units, so $100MW\Delta_f/(PT)=100Wt/T\simeq2iT$ and $t\simeq0.02\,iT^2/W$. At 273 and 79 the theoretical divisor is 18.868, tabulated as 18.9, while the empirical normalization remains 18.5. Distinguish the approximations in the two printings.
+- [S2 p. 49](https://archive.org/details/svenskavetenskap21kung2/page/n580/mode/1up) reports “en lui communiquant la valeur que j’attendais” (telling him the value I expected), a contemporary report of what van ’t Hoff sent Pettersson. The quoted reply is dated 29 June 1885. For ethylene dibromide $T=280.92$, printed mean $t=117.9$ for five of seven substances, hence $W=13.2263$ in S2’s units, predicted 13.2. The five numbers as printed average 117.96. The three reported checks 13.05, 12.88, 12.89 average 12.94. Z p. 497 cites 13 and 12.94. Avoid calling the check blind, inferring uncertainty from decimals or claiming independent inspection of an original letter. R7 holds the measurement trail.
+
+### Which numbers were observed, calculated or borrowed?
+
+| Item | Input reported by van ’t Hoff | Inference and constraint |
+|---|---|---|
+| NaCl, [A pp. 276–277](https://archive.org/details/archivesneerland2018baum/page/n309/mode/1up), [S1 pp. 25–26](https://archive.org/details/svenskavetenskap21kung2/page/n556/mode/1up) | Relative vapour lowering 0.00604 | $5.6(58.5)(0.00604)=1.979$. Printed vapour $i=1.98$, freezing 1.89, isotonic 1.60 and 1.76. These are method-dependent estimates. |
+| Sulphate row, A p. 276, S1 p. 26 | $\Delta=0.00114$, inferred $i=1.02$ by vapour and 0.98 by freezing | A plainly prints **SO₄Ca** there. S1 prints **SO₄Cu**. Taking 159.5 yields 1.01825, taking 136 yields 0.86822. [A pp. 278–279](https://archive.org/details/archivesneerland2018baum/page/n311/mode/1up) also assign CaSO₄ 1.04 and use CuSO₄ 0.98. Read the row as copper with this note. |
+| HgSO₄, A p. 279 and [S1 p. 27](https://archive.org/details/svenskavetenskap21kung2/page/n558/mode/1up) | ZnSO₄ and CuSO₄ each assigned 0.98 via freezing | HgSO₄ 0.98 is adopted “par analogie” (by analogy). The same qualification applies to the Ca, Ba and Mg bicarbonate values used later. The tables explicitly intermingle estimates and measurements. |
+
+Uncertainties for these inferred factors are unspecified. An $i$ below one in a particular table neither identifies association nor refutes electrolytic conduction. The resistant observation is disagreement between the simple count of weighed formula units and the colligative response.
+
+## R8. The letter credit and its boundary
+
+**Contemporary printed acknowledgment, IMG, [Z p. 501, §X, n506](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n506/mode/1up).** The exact credit clause, line-break hyphens joined, is
+
+> hätte nicht Arrhenius mich brieflich auf die Wahrscheinlichkeit hingewiesen, dass es sich bei Salzen und dergleichen um eine Spaltung in Jonen handelt
+
+“Had Arrhenius not drawn my attention by letter to the likelihood that, with salts and the like, what occurs is a splitting into ions.” The conditional governs van ’t Hoff’s decision to give the extension of Avogadro’s law such prominence. Retain the printing **Jonen**. He explicitly leaves an experimental test concerning other solutions outstanding and says Arrhenius’s assumption would permit calculating the deviation from conductivity. His indication of what he received supplies no date, archive identifier, exact original wording or separate proof of the ion hypothesis. The lives report owns the independent correspondence check. Do not date the original letter from the Amsterdam dateline. The 1885 issue already contains $i$ and the 1886 electrical paper names Arrhenius’s published work. The 1887 statement concerns the suggested explanation and the way the law was presented.
+
+### Extending the cycle to equilibrium
+
+[Z §§IX–X pp. 498–502, fig. 5](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n503/mode/1up). Compare two equilibria A, B at the same temperature. Transfer the first stoichiometric system into A while removing the second. Adjust each separated component of the second system to its pressure in B. Carry out the reverse conversion in B and readjust the first system to A. Each species has an ideal selectively permeable wall and piston. For fixed stoichiometric amounts and constant $i_j$, a constant-pressure transfer of component $j$ costs or produces $a_j i_j RT$, independent of the concentration. Opposite transfers cancel pairwise. For readjustment use $\int p_j\,dV_j=-a_j i_j RT\ln(p_{j,B}/p_{j,A})$ from A to B. Take $\nu_j$ positive in the second system and negative in the first. The return changes have the opposite sign. Zero net work gives
+$$
+ \sum_j\nu_j i_j\ln(p_{j,B}/p_{j,A})=0,\qquad
+ \sum_j\nu_j i_j\ln(c_j/c^\circ)=\text{constant}
+$$
+where the latter uses proportionality at fixed $T$ and one consistent concentration scale. In Z p. 500 the prose for stroke 6 lists a magnitude, while the combined equation assigns the required relative minus. Setting all $i_j=1$ gives the ordinary concentration formula under the ideal premises. Z p. 503 uses $K$ for the **logarithmic** constant and compares this expression with other fits. The $k$ in his eq. (2) denotes a fitted exponent. Neither symbol here is an individual kinetic rate constant.
+
+If $i_j$ varies, even the first cancellation can fail. Also $d(i\ln(c/c^\circ))=i\,d\ln c+\ln(c/c^\circ)\,di$. A changing pressure coefficient breaks the integration. For the modern equilibrium condition write $\mu_j=\mu_j^\circ+RT\ln a_j^{\rm act}$ with dimensionless activities at chosen standard states. Then $\sum_j\nu_j\mu_j=0$ implies $\prod_j(a_j^{\rm act})^{\nu_j}=\exp[-\sum_j\nu_j\mu_j^\circ/(RT)]$. A pure solid retains its standard activity at the specified $T,p$. Treating a saturated dissolved concentration as constant across mixtures, as in Z p. 505, requires further assumptions. Historical $i$ weights are a testable model.
+
+### Check on the printed applications
+
+[Z pp. 505–508](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n510/mode/1up), §XII, cases 1–7. The right column gives van ’t Hoff’s comparisons. No new measurements or uncertainty estimates are implied.
+
+| Case | Calculated from his $i$ values | Printed comparison |
+|---|---|---|
+| 1. Alkali carbonate and sulphate | $2.26/2.11=1.0711$ for K, $2.18/1.91=1.1414$ for Na | 1.07 and 1.14 compared with unit coefficients |
+| 2, 5. Carbonates | Reciprocal bicarbonate coefficients $1/2.56=0.390625$, $1/2.66=0.37594$, $1/2.64=0.37879$ for Ca, Ba and Mg | Z prints the calculated values as 0.39, 0.376 and 0.379. The reported values are 0.37866, 0.38045 and 0.37 respectively |
+| 3. Thomsen | First form magnitudes $(1.91,1.94,1.88,1.82)/1.82$ give $(1.0495,1.0659,1.0330,1)$. Second form $(1.91,3.88,2.06,3.64)/1.91$ gives $(1,2.0314,1.0785,1.9058)$. | Z prints 1.06 and 1.07 in two places where nearest hundredths give 1.07 and 1.08. These are comparisons with alternative coefficient choices. |
+| 4. ZnS and HCl | $r=2(1.98)/(1.04+2.53)\simeq1.11$. Starting with fixed acid amount and excess ZnS, acid scales as $(1-x)/V$ and both products as $x/V$. Absorb fixed stoichiometric factors into the constant. Rearrangement gives $xV^{r-1}/(1-x)^r$. | At $V=1,2,4,8$ and printed conversions the rounded exponent gives 0.04306, 0.04281, 0.04178, 0.04130. For sulphuric acid $r=2.06/(1.04+0.98)\simeq1.02$ and the corresponding values are 0.02473 to 0.02612. These are approximate fits. |
+| 6. Ammonium and copper sulphates | $0.98/2=0.49$ | 0.438 reported |
+| 7. Basic mercuric sulphate | $2(2.06)/(3(0.98))=1.40136$. The HgSO₄ input matches the earlier estimate by analogy. | 1.58 reported |
+
+### Bridge to Chapter 27
+
+[A pp. 297–302](https://archive.org/details/archivesneerland2018baum/page/n330/mode/1up) provides an unusually clear sign check. $E$ is the electrical **work in heat units** produced by converting the **second system into the first** at unit concentration. This symbol already incorporates the charge transferred. The loop delivers $E$, then $-AP_1\ln C_1$ to reach the first equilibrium concentration, zero electrical work on conversion at equilibrium, and $AP_2\ln C_2$ to return. Each $C$ is numerical relative to unit concentration, each $P$ the corresponding unit-volume pressure product in the historical numerical units. Writing $P_j=RTb_j$ with $b_j$ the stoichiometric count or the weighted sum gives
+$$
+ \ln K=b_2\ln C_2-b_1\ln C_1=-E/(ART)\simeq-E/(2T).
+$$
+Here $K$ is the quotient for **first to second**, hence the minus sign. Reversing the assigned electrical work reverses that sign. If three transformations sum to zero with matched reference states, their standard works sum to zero, so their $K$ values multiply to unity. [A p. 302](https://archive.org/details/archivesneerland2018baum/page/n335/mode/1up) gives Jellett’s empirical salt ratios $2.03(1.58)(0.32)=1.026368$, printed 1.026. That comparison also assumes similar exponents across the three examples. The exact thermodynamic cycle and this numerical approximation have different evidential roles.
+
+## Ledger L29-O
+
+Access: IMG = page image; OCR = machine text; REC = library record; SEC = later account; NO = not found. "Re-read" = compared with the page image in the final pass of this report. "Inherited" = IMG reading of the earlier pass, not compared again. Class: D = document of the time, R = later recollection, H = historian’s or editor’s later account. Result = E:vantHoff id. Short keys S, Z, A, B and their links are defined above. Translations are ours.
+
+### L29-O01
+- Claim: Stockholm memoir presented 14 October 1885, imprint 1886, Handlingar 21, N:o 17. Class D; result R6, R8. IMG, re-read.
+- Locator: S separate title leaf; running heads pp. 7, 13, 23, 43, 49, 53.
+- Quote: "Mémoire présenté à l’Académie Roy. des Sciences de Suède le 14 octobre 1885" (memoir presented to the Royal Swedish Academy of Sciences on 14 October 1885).
+- Limit: presentation date of the memoir. It shows no personal appearance and no issue day.
+
+### L29-O02
+- Claim: the Dutch article is in tome XX, third livraison (wrapper Harlem 1885), bound volume title Haarlem 1886, article begins p. 239. Class D; result R6, R8. IMG, re-read.
+- Locator: A wrapper n202, volume title n4, contents n6.
+- Quote: "3me Livraison. ... Harlem ... 1885." (third fascicle, Haarlem, 1885); "Tome XX. Haarlem ... 1886." (volume XX, Haarlem, 1886).
+- Limit: the wrapper page does not list articles and its verso in this copy (n203) is blank. Placement of the article in that livraison rests on leaf position between wrappers n202 and n340. Leaves n336–n339 (blank leaves and Plate VII) carry no contents list. No circulation day is known.
+
+### L29-O03
+- Claim: German paper issued 21 October 1887, Heft 9, pp. 481–508, dateline September 1887. Class D; result R6, R8. IMG, re-read.
+- Locator: Z vol. 1 contents p. V; p. 508.
+- Quote: "Ausgegeben am 21. Oktober 1887" (issued 21 October 1887); "Amsterdam, September 1887."
+
+### L29-O04
+- Claim: Arrhenius's paper (p. 631) is in Heft 11–12, issued 27 December 1887, 67 days later. Class D; result R6, R8. IMG, re-read.
+- Locator: Z contents p. VI.
+- Quote: "Ausgegeben am 27. Dezember 1887" (issued 27 December 1887); "Über die Dissociation der in Wasser gelösten Stoffe" (On the dissociation of substances dissolved in water).
+- Limit: orders print appearances only.
+
+### L29-O05
+- Claim: the selective wall passes water and not dissolved bodies; a precipitated copper ferrocyanide film in a porous pot realizes it. Class D; result R6. IMG, re-read.
+- Locator: S p. 7; A p. 246; Z p. 482.
+- Quote: "une paroi que nous appellerons sémi-perméable parce qu’elle laisse passer le dissolvant ... tandis qu’elle s’oppose au passage des corps dissous" (a wall that we call semipermeable because it lets the solvent pass and opposes the passage of dissolved bodies).
+- Limit: S p. 7 and A p. 246 put copper sulphate inside the pot. Z p. 482 puts potassium ferrocyanide inside and stands the pot in copper sulphate. Experiments are Pfeffer's.
+
+### L29-O06
+- Claim: moving a piston against the osmotic pressure makes a reversible concentration change. Class D; result R6. IMG, re-read.
+- Locator: Z p. 483; A p. 247.
+- Quote: "falls nur der Kolbendruck dem Gegendruck, d. i. also bei Lösungen dem osmotischen Druck, gleichkommt" (if only the piston pressure equals the counter-pressure, that is, for solutions, the osmotic pressure).
+
+### L29-O07
+- Claim: ideal solution means negligible mutual action and negligible molecular volume; the Stockholm and Dutch texts call it an unattained limit. Class D; result R6. IMG, re-read.
+- Locator: Z p. 483; S p. 13; A p. 256.
+- Quote: "ce n’est que dans cet état idéal ... que les relations déduites et celles qui seront obtenues ont une exactitude rigoureuse" (only in this ideal state do the relations have rigorous exactness).
+
+### L29-O08
+- Claim: a reversible Carnot cycle with the wall gives (dP/dT)_V = P/T, so P/T is constant at fixed volume, on the premise that no internal work is done on dilution. Class D; result R6. IMG, re-read.
+- Locator: Z pp. 485–486, fig. 3; S p. 7 eq. (5) for the general relation.
+- Quote: "innere Arbeit wird ja nicht geleistet, da es sich um eine so grosse Verdünnung handelt" (no internal work is done, because the dilution is so great).
+- Limit: the premise is assumed, not proved.
+
+### L29-O09
+- Claim: A p. 246 eq. (5) prints P where the heat Q belongs. Class D; result R6. IMG, re-read.
+- Locator: A p. 246; correct form S p. 7 eq. (5).
+- Quote: printed right side "(1/T)(δ.P/δ.V)_T". Limit: a misprint, read Q.
+
+### L29-O10
+- Claim: an isothermal reversible cycle with two selective walls gives equal gas and osmotic pressure at equal temperature and concentration, if Henry's law holds. Class D; result R6. IMG, re-read (Z pp. 489–490; A p. 269).
+- Locator: Z §IV pp. 488–490, fig. 4; A p. 269; S pp. 21–22 and 44–46 (inherited).
+- Quote: "falls dem Gesetze von Henry Genüge geleistet wird, auch der osmotische Druck in Lösung vollkommen der Spannkraft als Gas gleich ist" (if Henry's law is satisfied, the osmotic pressure in solution also equals the gas pressure).
+- Limit: needs ideal selectivity and Boyle's law on both sides. Z p. 490 prints "linken" where "rechten" is needed. A p. 269 says piston (2) rises while its arrow points down.
+
+### L29-O11
+- Claim: PV = RT for one kilogram-molecule, R = 845.05, for gases and dilute solutions, with P the osmotic pressure. Class D; result R6. IMG, re-read.
+- Locator: Z p. 491; S p. 13; A p. 256.
+- Quote: "P=10333, V=2/0·08956, T=273, R=845·05" (Z).
+- Limit: S and A print 0.08958, which gives 845.0506. Z prints 0.08956, which gives 845.2393. Units are kgf m per kilogram-molecule per degree; in modern units 845.05 is 8.2871096 J mol⁻¹ K⁻¹. Kilogram-molecule scale follows Horstmann, cited by all three.
+
+### L29-O12
+- Claim: in heat units APV = 2T, with AR = 2 "about one thousandth less", A = 1/423. Class D; result R6. IMG, re-read.
+- Locator: Z pp. 491–492.
+- Quote: "A R=2 (genau genommen etwa ein Tausendstel weniger)" (strictly about one thousandth less).
+- Limit: 845.05/423 = 1.997754, which is 0.112 per cent below 2.
+
+### L29-O13
+- Claim: S p. 53 and B p. 79 print AR = (1/423.55) × 846.05 = 1.995. Class D; result R6. IMG, re-read.
+- Locator: S p. 53; B p. 79.
+- Quote: "AR = 1/423,55 × 846,05 = 1,995".
+- Limit: the printed product is 1.997521. The value 845.05 gives 1.995160, so read 845.05.
+
+### L29-O14
+- Claim: for solutions PV = iRT, i near unity and dependent on the case, printed already in the 1885–86 texts. Class D; result R8. IMG, re-read.
+- Locator: A p. 257; S p. 14; B p. 20.
+- Quote: "i une valeur peu différente de l’unité et dépendant du cas que l’on considère" (a value little different from unity and depending on the case considered).
+
+### L29-O15
+- Claim: the 1887 paper writes APV = 2iT. Class D; result R8. IMG, re-read.
+- Locator: Z p. 501.
+- Quote: "verwandelt sich, wo der Druck im allgemeinen das i-fache des darin vorausgesetzten Wertes besitzt, in: APV=2iT" (becomes, where the pressure is in general i times the value presupposed there).
+- Limit: i is empirical in this paper.
+
+### L29-O16
+- Claim: van ’t Hoff states that a letter from Arrhenius pointing to ion splitting led to the decision to put the extended Avogadro law so prominently. Class D; result R8. IMG, re-read.
+- Locator: Z p. 501.
+- Quote: "hätte nicht Arrhenius mich brieflich auf die Wahrscheinlichkeit hingewiesen, dass es sich bei Salzen und dergleichen um eine Spaltung in Jonen handelt" (had Arrhenius not pointed out to me by letter the likelihood that with salts and the like a splitting into ions occurs).
+- Limit: no letter date, no wording, no archive location. The text leaves a further experimental test open.
+
+### L29-O17
+- Claim: the third Stockholm paper says that reading two memoirs of Arrhenius led to it. Class D; result R8. IMG, re-read.
+- Locator: S p. 50.
+- Quote: "C’est la lecture de deux mémoires importants de M. Svante Arrhenius" (it is the reading of two important memoirs of Mr Svante Arrhenius).
+- Limit: a reading tie. It shows no meeting and no correspondence.
+
+### L29-O18
+- Claim: van ’t Hoff asked Pettersson to measure the latent heat of ethylene dibromide and told him the expected value; Pettersson wrote on 29 June 1885 and reported values. Class D; result R8. IMG, re-read.
+- Locator: S p. 49.
+- Quote: "j’ai prié M. Pettersson de vouloir bien déterminer la chaleur latente ... en lui communiquant la valeur que j’attendais" (I asked Mr Pettersson to determine the latent heat, telling him the value I expected).
+- Limit: the test was not blind. The letter is known only from this printed extract. Predicted 13.2; reported 13.05, 12.88, 12.89.
+
+### L29-O19
+- Claim: the 1 per cent sugar pressure at 6.8 °C is printed as 50.5 mm in the introductions and 505 mm in the tables. Class D; result R6. IMG, re-read.
+- Locator: A pp. 247, 272; S pp. 23, 43; Z p. 482; B p. 11.
+- Quote: "50,5 Mm." (A p. 247); "505" (A p. 272, S p. 23); "0,664" atm (S p. 43).
+- Limit: use 505 for calculation. The primary Pfeffer value belongs to the measurements report.
+
+### L29-O20
+- Claim: the printed table of i from Pfeffer's pressures has one value that the printed inputs do not give. Class D; result R8. IMG, re-read.
+- Locator: A p. 272; S p. 23.
+- Quote: at t = 13.7, p = 525: "1,01".
+- Limit: 0.556 × 525 / 286.7 = 1.0181, which rounds to 1.02 against the printed 1,01. The other six rows round to the printed values.
+
+### L29-O21
+- Claim: the equilibrium cycle gives the Guldberg–Waage form in logarithms for unit coefficients, then the i-weighted form. Class D; result R8. IMG: p. 500 re-read, p. 502 re-read, the rest inherited.
+- Locator: Z §IX pp. 498–500, fig. 5; §X pp. 500–502.
+- Quote: "was nichts anderes ist, als die unter Logarithmen gebrachte Guldberg-Waagesche Formel" (which is nothing other than the Guldberg–Waage formula taken under logarithms).
+- Limit: needs constant i and concentration proportional to pressure.
+
+### L29-O22
+- Claim: the i-weighted relation is compared with published equilibrium data in seven cases. Class D; result R8. IMG: pp. 505–508 re-read.
+- Locator: Z §XII pp. 505–508.
+- Quote: "Im allgemeinen ist also auf eine sehr befriedigende Übereinstimmung hinzuweisen." (In general a very satisfactory agreement can be noted.)
+- Limit: calculated against found, Ca 0.39 / 0.37866, Ba 0.376 / 0.38045, Mg 0.379 / 0.37, Cu–NH4 0.49 / 0.438, Hg 1.4 / 1.58. No uncertainties printed. Some i values are assigned by analogy.
+
+### L29-O23
+- Claim: Bredig's 1900 translation says all three memoirs were presented on 14 October 1885, calls the 1887 paper a short extract of the first two, and reports removal of some printing errors with the author's consent. Class H; result R6, R8. IMG, re-read.
+- Locator: B p. 87.
+- Quote: "am 14. October 1885 in französischer Sprache vorgelegt worden" (presented in French on 14 October 1885).
+- Limit: B is a later edited translation.
+
+## Unresolved and not found
+
+1. Original Arrhenius letter: not searched here. Date and wording are unknown (lives report owns it).
+2. Circulation day of the Dutch third livraison and of the Stockholm memoir: not found. No priority order between them follows.
+3. The Dutch article's membership of the third livraison rests on leaf position (L29-O02).
+4. The 0.08956 / 0.08958 difference, the 846.05 print and the 1.01 table entry have no printed correction that we found. The Z vol. 1 errata (p. 678, re-read: four entries, none in this paper) do not repair them.
+5. S2 p. 47 prints T/W where T²/W is needed, and its stated inputs give 18.64 against printed 18.7 (page re-read).
+6. The sulphate row: A prints SO4Ca, S prints SO4Cu; read copper (inherited reading).
+7. Z p. 493 states the vapour-pressure implication in the reverse direction (inherited reading).
+8. Z p. 506 prints 1.06 and 1.07 where the listed i values give 1.07 and 1.08 to the nearest hundredth.
+9. Pettersson's own publication or letter: not searched.
+10. No uncertainty is printed for any i. None is assigned.
+11. Images: no reuse rights are cleared here.
+
+## Candidate episode hand-offs
+
+- Wall and piston: L29-O05, O06, with fig. 2 (Z p. 482) and the A p. 247 drawing.
+- Temperature law by a Carnot cycle: L29-O08, fig. 3 (Z p. 485); takes reversible heat and work from chapter 18.
+- Two cylinders and Henry's law: L29-O10, fig. 4 (Z p. 489, A p. 269).
+- The constant 845.05 and what a kilogram-molecule is: L29-O11 to O13.
+- The factor i and the letter: L29-O14 to O16; dated-life side to the lives report; test of i to chapter 30.
+- A prediction sent ahead: L29-O18 (Pettersson), a tie for the lives report.
+- Electrical work and the sign of ln K: join to chapter 27 (A pp. 297–302, S3).
+- Data conventions (50.5 / 505 mm, 34.54 against 100.6 cm³ per gram): to the measurements report.
+
+## REPORT 33.3 The osmotic-pressure comparisons (file ch29-measurements.md)
+
+STATUS: COMPLETE
+
+# Chapter 29. The three comparisons: who measured, who normalized
+
+Scope E:vantHoff:R7: van 't Hoff, Z. phys. Chem. 1 (1887), sections VI-VIII (pp. 492-497), and the witnesses behind its numbers. The osmotic report owns R6, R8 and the reversible cycles. Translations are mine. IMG = I read the page image.
+
+## Witnesses
+
+| Key | Work | Scan | Printed page to PDF page |
+|---|---|---|---|
+| Z | J. H. van 't Hoff, "Die Rolle des osmotischen Druckes in der Analogie zwischen Lösungen und Gasen", *Z. phys. Chem.* 1, 481-508 (1887) | https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1 | p+6 |
+| S | van 't Hoff, Stockholm memoirs, *K. Sv. Vet.-Akad. Handl.* 21 no. 17 (1886) | https://archive.org/details/svenskavetenskap21kung2 | p+532 |
+| A | van 't Hoff, *Archives néerl.* 20, 239-302 (issue 1885, volume 1886) | https://archive.org/details/archivesneerland2018baum | p+34 |
+| P | W. Pfeffer, *Osmotische Untersuchungen. Studien zur Zellmechanik*, Leipzig 1877 | https://archive.org/details/b28095649 | p+12 |
+| V | H. de Vries, "Eine Methode zur Analyse der Turgorkraft", *Jahrb. f. wiss. Botanik* 14, from p. 427 (1884) | https://archive.org/details/jahrbcherfrw14stra | p+16 |
+| R78 | F.-M. Raoult, *C. R.* 87, 167 (session in July 1878; issue scanned dated 22 July) | https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1878-07-22_87_4 | table p. 169 IMG, rest OCR |
+| R84 | Raoult, "Loi générale de congélation des dissolvants", *Ann. chim. phys.* (6) 2, from p. 66 (1884) | https://archive.org/details/s696id13665450 | p+0 |
+| R86 | Raoult, "Sur les tensions de vapeur des dissolutions faites dans l'éther", *C. R.* 103, 1125-1127, session of 6 December 1886 | https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1886-12-06_103_23 | p-1092 |
+| R87 | Raoult, "Loi générale des tensions de vapeur des dissolvants", *C. R.* 104, 1430-1433, session of 23 May 1887 | https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1887-05-21_104_21 | p-1386 |
+
+Session dates are read from OCR text. The year 1884 for V and R84 is from the scan catalogue record, not from a title page I read. The session dates are not personal meetings. The file name of the R87 scan carries 21 May; the text prints "SÉANCE DU LUNDI 23 MAI 1887".
+Van 't Hoff worked from published tables. None of these pages shows a meeting, a letter or joint work between him and Pfeffer, de Vries or Raoult.
+
+## Comparison 1. Pfeffer's sugar cells against a gas pressure
+
+### Apparatus and measurement equation (P, IMG)
+
+A porous clay cell carries a precipitated copper ferrocyanide membrane on its inner face, joined by glass pieces to a closed air manometer with mercury (Fig. 1, p. 5). The cell stands in water or a dilute copper solution. Water enters until the compressed air holds it.
+
+P pp. 23-24: with $v$ the trapped air volume at filling, $b$ the barometer, $d$ the mercury level difference, $c$ the capillary depression,
+$$v^0=v\,\frac{b\pm d-c}{1+\alpha t},\qquad D=\frac{v^0}{V}(1\pm\alpha t')=\frac{v^0}{V^0},\qquad O=D-(b'\pm d'-c+e)=D-S .$$
+$V$ is the final air volume (mm of tube), $e$ the head of the outer liquid, $O$ the osmotic "Druckhöhe" in cm of mercury. Appendix pp. 110-114 prints $\log v^0$, $V$, its temperature, $S$ and $O$. The script recomputes 20 such rows with $\alpha=0.003665$ (my value); the largest difference is 0.15 cm (row $t=15.9^\circ$, 52.25 against printed 52.1).
+
+The cell liquid was not sugar in pure water. To keep the membrane whole, the inner solution carried 0.1 % potassium ferrocyanide and the outer liquid 0.09 % copper nitrate, chosen to balance osmotically (pp. 25-26; Nr. VII, p. 110). Pfeffer tested 1 % sugar with and without them and found 48.9 and 49.8 cm (p. 27). (IMG, pp. 25-27.)
+
+Percent: pp. 26-27 reckon a "nach Gewichtsprocenten hergestellte Lösung" with its solute content "in der Gewichtseinheit" of solution. I read this as grams per 100 g of solution. Van 't Hoff takes 1 sugar to 100 water (Z p. 492). If the reading is right, his computed gas column should be 1.0 % higher. This is my inference from one passage; no preparation recipe for the sugar series states it.
+
+### The data: who measured, who converted
+
+Pfeffer measured. P p. 85, Table 12, IMG, "Versuche mit 1procentiger Rohrzuckerlösung", three cells a, b, c:
+
+| Cell | t, °C | Druckhöhe, cm Hg |
+|---|---:|---:|
+| a | 14.2 | 51.0 |
+| a | 32.0 | 54.4 |
+| b | 6.8 | 50.5 |
+| b | 13.7 | 52.5 |
+| b | 22.0 | 54.8 |
+| c | 15.5 | 52.0 |
+| c | 36.0 | 56.7 |
+
+The entries at 14.2, 13.7 and 15.5 are Pfeffer's means of two or three runs (p. 114; the script reproduces them).
+
+Van 't Hoff converted and reordered. Z p. 493, IMG, sorts the seven rows by temperature, merges the three cells into one column and divides cm by 76. He adds a computed column: 1 g sugar in 100.6 cm³, so $2/342$ g hydrogen in the same volume, $=0.0581$ g per litre; hydrogen at 1 atm and 0° weighs 0.08956 g per litre; hence $0.649(1+0.00367t)$ atm.
+
+| t | Pfeffer /76, atm | Van 't Hoff computed, atm | difference |
+|---:|---:|---:|---:|
+| 6.8 | 0.664 | 0.665 | -0.2 % |
+| 13.7 | 0.691 | 0.681 | +1.5 % |
+| 14.2 | 0.671 | 0.682 | -1.6 % |
+| 15.5 | 0.684 | 0.686 | -0.3 % |
+| 22 | 0.721 | 0.701 | +2.9 % |
+| 32 | 0.716 | 0.725 | -1.2 % |
+| 36 | 0.746 | 0.735 | +1.5 % |
+
+All seven measured entries equal P Table 12 divided by 76. In the computed column, the rows 13.7 and 14.2 give 0.6816 and 0.6828 from the printed 0.649 and 0.00367; the print has 681 and 682.
+
+His verdict: "der direkt ermittelte osmotische Druck einer Zuckerlösung ist also bei derselben Temperatur vollkommen der Spannkraft eines Gases gleich" (the directly determined osmotic pressure of a sugar solution is at the same temperature completely equal to the pressure of a gas with as many molecules in the same volume).
+
+### 50.5 mm against 505 mm
+
+Settled by the source. P Table 12 prints **50,5 Ctm.** at 6.8°, which is 505 mm; 505/760 = 0.664 atm. A p. 272 prints 505 mm (S p. 23 also, as read by the osmotic report). The "50.5 mm" in the introductory passage of Z (p. 482, IMG: "ein Druck von 50·5 mm Quecksilber") is a units error; the same reading in A and S is taken from the osmotic report.
+
+A p. 272, IMG, converts Pfeffer's Table 12 to mm and prints $i=0.556p/(t+273)$: (6.8, 505, 1), (13.7, 525, 1.01), (14.2, 510, 0.99), (15.5, 520, 1), (22, 548, 1.03), (32, 544, 0.99), (36, 567, 1.02). The 13.7 row computes to 1.018.
+
+### Inference and limits
+
+The comparison supports: for these seven sugar runs, $\Pi$ agrees with the gas pressure at equal molecular concentration within -1.6 % to +2.9 %.
+
+It does not support more than that.
+- **Cell dependence.** P Table 9 (p. 81, IMG) and Nr. VII (p. 110) give 1 % sugar as 53.8, 53.2, 53.5 cm in one cell and 47.2 cm in another, near 14-16°. 53.5/47.2 = 1.13. Pfeffer writes that results from different cells "sind ... nur unter sich vergleichbar, wenn sie auf eine commensurable Einheit reducirt werden" (p. 80: comparable among themselves only when reduced to a common unit). Z p. 493 does not mention this and uses the three cells of the temperature series, not the 47.2 cm cell.
+- **Temperature law.** Pfeffer claims only that the head "steigt ... ein wenig mit der Temperatur" (p. 85: rises a little with temperature). Within cells the pressure ratios are 1.067 (a), 1.085 (b), 1.090 (c) against absolute-temperature ratios 1.062, 1.054, 1.071.
+- **Concentration law.** P Table 9 also gives 101.6 (2 %), 151.8 (2.74 %), 208.2 (4 %), 307.5 (6 %) cm. The printed relative value 2.65 for 2.74 % does not follow from 151.8/53.5 = 2.84 (p. 110 also prints 151.8). The raw row (p. 110) reproduces 151.8 from $\log v^0$, $V$ and $S$, so the derived entries 2.65 and 0.97 are the ones that do not follow (2.84 and 1.04). P p. 110 states that in run 4 a solution of unknown concentration was taken by mistake and fixed afterwards at 2.74 % optically and by specific gravity. Z p. 493 does not use these rows.
+- **Uncertainty.** Pfeffer states a reading bound, p. 25: reading, temperature fluctuation and mercury setting together at most 0.4 mm of thread, giving "bei einem Ueberdruck von 1 Atmosphäre ... einen Fehler von etwa 3 Millim." and nearly 8 mm at 4 atm. It excludes membrane and cell effects, which are about 63 mm between the two cells above. Van 't Hoff gives no uncertainty.
+
+The handwritten numbers in the margins of this scanned copy (pp. 85, 114) are a reader's additions. They are not print and are not used.
+
+## Comparison 1b. De Vries's isotonic coefficients
+
+### Apparatus and measurement equation (V, IMG)
+
+Living plant cells are the indicator. Strips of tissue lie in graded solutions; under the microscope the observer scores plasmolysis, the pulling of the protoplast from the wall: n none, hp half, p present. The limit concentration is found for the substance and for potassium nitrate in the same plant (here *Curcuma rubricaulis*, *Tradescantia discolor*). A second method uses tissue tension of split shoots (pp. 438-439). A transport variant watches protoplasts grow or shrink on moving from nitrate to the test solution.
+
+$$\text{coefficient}=3\times\frac{C_{\rm KNO_3}}{C_{\rm substance}}\quad\text{at isotonic molecular concentrations.}$$
+
+The 3 for nitrate is de Vries's choice, made so that the groups come out near whole numbers: "Wir setzen also die Anziehung eines Molecüles Kalisalpeters zum Wasser in verdünnter Lösung = 3" (p. 431, so we set the attraction of one molecule of saltpetre for water in dilute solution equal to 3). The numbers are ratios only. No pressure is measured.
+
+### Data
+
+Cane sugar, p. 453 (rock sugar, ash under 1 mg per g; M = 342):
+
+| Run | sugar limit | KNO3 limit | ratio |
+|---|---:|---:|---:|
+| I | 0.22 | 0.13 | 0.591 |
+| II | 0.21 | 0.125 | 0.595 |
+| III | 0.21 | 0.13 | 0.619 |
+
+Mean 0.602; coefficient 1.81. Transport method, p. 479: ratio 0.65, coefficient 1.95. De Vries takes the mean, 1.88, and concedes observation errors of at least half the difference of the two, probably larger: "Thatsächlich halte ich die möglichen Beobachtungsfehler hier für noch etwas grösser."
+
+Invert sugar, p. 454 (M = 180): runs (nitrate, sugar) (0.14, 0.225), (0.125, 0.195), (0.13, 0.21); printed ratios 0.622, 0.641, **0.629**; 0.13/0.21 = 0.619. The printed mean 0.627 and coefficient 1.88 follow from 0.619, so 0.629 is a misprint.
+
+Summary table, pp. 512-513, IMG (plasmolytic / tissue tension): invert sugar 1.88/1.84, cane sugar 1.88/1.84, malic acid 1.98, tartaric 2.02, citric 2.02; Mg malate 1.88/1.63, MgSO4 1.96/1.78; for contrast KNO3-type salts about 3.0, K2SO4 3.9, K citrate 5.01, MgCl2 and CaCl2 4.33. On p. 512 the formulas of invert sugar and cane sugar are exchanged (cane sugar is printed C6H12O6).
+
+Rounded values in the introduction, p. 428 (OCR): organic metal-free compounds 2; alkali salts with 1, 2, 3 metal atoms 3, 4, 5; alkaline earth salts with 1 or 2 acid radicals 2, 4.
+
+### Who normalized
+
+De Vries measured and put the values on the scale KNO3 = 3. Van 't Hoff renormalized: Z p. 493 lists invert sugar, malic, tartaric, citric acid, magnesium malate and sulphate as showing the same osmotic pressure as cane sugar at equal molecular content, citing "de Vries' physiologischen Untersuchungen" (footnote: "Eine Methode zur Messung der Turgorkraft, 512"; the printed title of V says "Analyse", not "Messung"). He prints no numbers. A p. 273 and the osmotic report: cane sugar "has been expressed as 2" and $i$ is half the coefficient. A p. 273 also names Donders and Hamburger as sources of coefficients; I did not open them. V's measured sugar value is 1.88; 2 is the rounded group value.
+
+| Against cane sugar | ÷1.88 | ÷2 |
+|---|---:|---:|
+| invert sugar, Mg malate | 1.000 | 0.940 |
+| malic acid | 1.053 | 0.990 |
+| tartaric, citric | 1.074 | 1.010 |
+| MgSO4 | 1.043 | 0.980 |
+
+Inference: within about 7 % these substances are isotonic with sugar at equal molecular concentration. Uncertainty: the p. 479 remark, for sugar only. No error figure for the other rows was found on the pages read.
+
+## Comparison 2. Raoult's vapour pressures
+
+### Apparatus and measurement equation
+
+R86 pp. 1125-1126, IMG: Dalton's method. Barometer tubes about 1 m long, 0.01 m bore, hold mercury with pure ether or a solution above it; heights are read with a cathetometer, the liquid column is added to the mercury pressure, and the titre is corrected for solvent lost to vapour. Pressures "à 1/10 de millimètre près" (to within a tenth of a millimetre). R87 p. 1431: the same barometric method in a stirred water bath, temperature set so the pure solvent gives about 400 mm, readings 15 to 45 minutes after shaking.
+
+$$K=\frac{f-f'}{fP}\,M$$
+$f$ pure solvent pressure, $f'$ solution, $P$ grams of solute per 100 g solvent, $M$ solute molecular weight. R87 states the assumption of proportionality to concentration and that it "est rarement rigoureuse" (is rarely exact), so it compares solutions of 4 to 5 mol solute per 100 mol solvent; more dilute ones did not give exact enough measurements.
+
+### Data
+
+Ether, R86 p. 1127, 13 solutes, K: "Éthylène perchloré" (printed C2Cl6, 237) 0.71, turpentine 0.71, methyl salicylate 0.71, methyl azocuminate 0.68, cyanic acid 0.70, benzoic 0.71, trichloroacetic 0.71, benzaldehyde 0.72, caprylic alcohol 0.73, cyanamide 0.74, aniline 0.71, mercury ethyl 0.69, SbCl3 0.67. Mean 0.707. Z p. 494 reports 0.67 to 0.74, mean 0.71.
+
+Twelve solvents, R87 p. 1433, IMG:
+
+| Solvent | M' | K | K/M' printed | recomputed |
+|---|---:|---:|---:|---:|
+| water | 18 | 0.185 | 0.0102 | 0.01028 |
+| PCl3 | 137.5 | 1.49 | 0.0108 | 0.01084 |
+| CS2 | 76 | 0.80 | 0.0105 | 0.01053 |
+| CCl4 | 154 | 1.62 | 0.0105 | 0.01052 |
+| chloroform | 119.5 | 1.30 | 0.0109 | 0.01088 |
+| amylene | 70 | 0.74 | 0.0106 | 0.01057 |
+| benzene | 78 | 0.83 | 0.0106 | 0.01064 |
+| methyl iodide | 142 | 1.49 | 0.0105 | 0.01049 |
+| ethyl bromide | 109 | 1.18 | 0.0109 | 0.01083 |
+| ether | 74 | 0.71 | 0.0096 | 0.00959 |
+| acetone | 58 | 0.59 | 0.0101 | 0.01017 |
+| methanol | 32 | 0.33 | 0.0103 | 0.01031 |
+
+Water, R87 p. 1431: cane sugar, glucose, tartaric acid, citric acid and urea give "sensiblement la même" lowering, K = 0.185. Raoult says he leaves the mineral substances aside this time.
+
+R87 also states that in solvents other than water the values group around two, one double the other; the "normal" one is the larger.
+
+### Who measured, who normalized
+
+Raoult measured and normalized to K and K/M'. Z p. 495 reprints the K column with all twelve values unchanged. Two differences:
+1. Z prints **Brommethyl** 109; R87 prints "Bromure d'éthyle" 109. M = 109 is C2H5Br; methyl bromide is 95. Z is wrong.
+2. Z drops the K/M' column and says the molecular lowering is proportional to M' "und etwa ein Hundertstel davon beträgt" (and amounts to about a hundredth of it). Raoult's mean is 0.0105 (script: 0.01047).
+
+Z's footnote cites "Comptes rendus LXXXVII, 167; XLIV, 1431". The note is in vol. **104** p. 1431; "XLIV" is a misprint. R87 itself cites its ether note as "16 décembre 1886"; the note found is in the number for the session of 6 December 1886.
+
+Representative 1878 data (R78, p. 169, table IMG; method text pp. 167-168 OCR): salts in water, 1 g per 100 g, e.g. HgCl2 freezing lowering 0.048°, Hg(CN)2 0.059°, lead nitrate 0.104°; vapour pressures measured at 100°, two methods agreeing "à un vingtième près".
+
+### Inference and uncertainty
+
+Theory in this form is $100K=M'$, K/M' = 0.0100. Raoult's mean is about 5 % above it. An ideal solution at 4 to 5 mol per 100 has relative lowering per mole $1/(100+n)$ = 0.0096 to 0.0095, about 8 to 9 % below the mean. So the linear step does not account for the excess. This comparison is mine, assumes that K/M' was taken at the stated concentration, and identifies no cause.
+Uncertainty: Raoult states the 0.1 mm reading figure for the ether work. He gives no uncertainty for K or K/M'. Van 't Hoff gives none.
+
+## Comparison 3. Raoult's freezing points against heats of fusion
+
+### Apparatus and measurement equation (R84 and its companion, IMG)
+
+About 120 cm³ of liquid in a test tube, stirred, supercooled slightly below the freezing point and seeded; the highest steady reading of the rising thermometer is the freezing point (p. 93). Pages 93-94 belong to the next memoir in the same volume, Raoult, "Recherches sur le partage des acides et des bases par la méthode de congélation des dissolvants", not to "Loi générale". The lowering is the difference from the pure solvent, measured the same way. Dilutions give lowerings of 1° to 2° (p. 68).
+
+$$T_{\rm mol}=M\,A,$$
+$A$ the lowering per 1 g of substance in 100 g solvent, $M$ the atomic-formula molecular weight (p. 66).
+
+Precision stated by Raoult: the lowering can be determined to 1/200 degree (p. 68, referring back to an earlier paper, "ibid."); in the companion memoir the thermometer has 50 divisions per degree and tenths of a division are estimated, so the indications are given in 1/500 degree (p. 94).
+
+### Data
+
+Formic acid, Table II, p. 74 (all 9 normal rows): chloroform 26.5, benzene 29.4, ether 28.2, acetaldehyde 26.1, acetone 27.8, acetic acid 26.5, brucine formate 29.7, potassium formate 28.9, AsCl3 26.6. Mean **27.74**. (Mg formate 13.9, "anormal".)
+
+Nitrobenzene, Table IV, pp. 78-79 (all 13 normal rows): 69.9, 70.2, 69.8, 70.6, 73.6, 67.4, 73.2, 72.2, 70.3, 69.2, 73.5, 67.5, 71.4. Mean **70.68**. (Five alcohols and acids, 35.4 to 42.4, "anormaux".)
+
+Raoult's own round figures (pp. 88, 91): normal mean values 117 ethylene dibromide, 72 nitrobenzene, 49 benzene, 39 acetic, 28 formic, 37 water; maxima 119, 73, 50, 39, 29, 47. In water, organic non-saline substances all give **18.5** (pp. 84, 86).
+
+**Raoult's reading differs from van 't Hoff's.** For water R84 calls 37 (salts, strong acids and bases) the normal value and 18.5 the abnormal one (p. 86). Van 't Hoff takes 18.5 as the value that the gas analogy predicts.
+
+### Who measured, who normalized
+
+Raoult measured and multiplied by M. Van 't Hoff took averages. S p. 48, IMG, says so: "La valeur moyenne, évaluée d'après les données de M. Raoult, revient à 38,6", likewise 27.7 (formic), 50 (benzene) and 70.7 (nitrobenzene). The script reproduces 27.7 and 70.7 from the Raoult rows above. I did not recompute 38.6 (acetic, 56 of 59 substances) or benzene. Z p. 497 reprints these means under the heading "von Raoult erhaltenen molekularen Gefrierpunkterniedrigungen" without saying that they are his averages.
+S p. 48 and Z p. 497 footnotes cite "(5) XXVIII; (6) XI". The acetic/formic/benzene/nitrobenzene tables, with the counts that S quotes (56 of 59, 9 of 10, 42 of 51, 13 of 18), are in **(6) II**. "XI" is evidently a misreading or misprint of "II"; an OCR search of vol. (6) XI found no Raoult article.
+
+The heats of fusion W were not measured by van 't Hoff or Raoult. Z p. 497 and S p. 48 (note marks, IMG) credit acetic 43.2 and formic 55.6 to both Berthelot, *Essai de mécanique chimique*, and Pettersson, *J. prakt. Chem.* (2) 24, 129; benzene (29.1) and nitrobenzene 22.3 to Pettersson alone. I did not open either. The water value 79 has no footnote.
+
+Z p. 497, IMG ($t=0.02\,T^2/W$, T = 273 plus the listed freezing point):
+
+| Solvent | T | W, cal per g | calculated (printed) | recomputed | Raoult mean | (calc-obs)/obs |
+|---|---:|---:|---:|---:|---:|---:|
+| water | 273 | 79 | 18.9 | 18.87 | 18.5 | +2.0 % |
+| acetic acid | 289.7 | 43.2 | 38.8 | 38.85 | 38.6 | +0.7 % |
+| formic acid | 281.5 | 55.6 | 28.4 | 28.50 | 27.7 | +2.9 % |
+| benzene | 277.9 | 29.1 | 53 | 53.08 | 50 | +6.2 % |
+| nitrobenzene | 278.3 | 22.3 | 69.5 | 69.46 | 70.7 | -1.8 % |
+
+S p. 48 uses $t=0.01976\,T^2/W$ and freezing points 16.75, 8.52, 4.96, 5.28: printed 18.7, 38.3, 28.1, 52.5, 68.6; recomputed 18.64, 38.40, 28.17, 52.48, 68.62 (script; water, acetic and formic differ in the last printed digit). S p. 47 prints $t=0.01976\,T/W$; $T^2$ is required.
+
+Ethylene dibromide (117.9, predicted heat 13, Pettersson's 12.94) belongs to the osmotic report.
+
+### Inference and uncertainty
+
+Five solvents agree with the thermodynamic value to within 1 to 6 % with no fitted constant. The averages exclude the "abnormal" group, which in acids and alcohols lies near half; the agreement is conditional on that selection. Neither Z nor the reprinted table gives an uncertainty for W, T or the means.
+
+## From osmotic pressure to vapour pressure and freezing point
+
+**Modern reconstruction.** It starts from the equilibrium condition of the osmotic report ($RT\ln a_1+\int_0^\Pi\bar V_1\,du=0$, Chapter 27 potentials) and does not re-derive the historical cycles. $a_1$ is the solvent activity at $(T,p_0)$, $\bar V_1$ its partial molar volume, $n_2/n_1$ the mole ratio of solute to solvent.
+
+### Vapour pressure
+
+1. Assume the solute does not evaporate. Equilibrium of solvent: $\mu_1^{\rm sol}(T,p_v)=\mu^{\rm vap}(T,p_v)$, and for pure solvent $\mu_1^*(T,p^*)=\mu^{\rm vap}(T,p^*)$.
+2. Assume an ideal vapour: $\mu^{\rm vap}(p_v)-\mu^{\rm vap}(p^*)=RT\ln(p_v/p^*)$.
+3. Exactly, $\mu_1^{\rm sol}(p_v)=\mu_1^*(p_0)+RT\ln a_1+\int_{p_0}^{p_v}\bar V_1\,dp$ and $\mu_1^*(p^*)=\mu_1^*(p_0)+\int_{p_0}^{p^*}V_1^*dp$.
+4. Subtract, with $p_0$ set to $p^*$: $RT\ln(p_v/p^*)=RT\ln a_1-\int_{p_v}^{p^*}\bar V_1\,dp$.
+5. Neglect the last (Poynting) term: it is smaller than $\ln a_1$ by about $p^*V_1/RT$, liquid molar volume over vapour molar volume. Then $p_v/p^*=a_1$.
+6. So $-\ln(p_v/p^*)=\frac1{RT}\int_0^\Pi\bar V_1du\simeq\Pi V_1/RT$, taking $\bar V_1$ constant at the pure value $V_1$.
+7. Dilute: $\Pi V=n_2RT$ with $V\simeq n_1V_1$, so $-\ln(1-\Delta)=n_2/n_1$, $\Delta=(p^*-p_v)/p^*$.
+8. Linearize: $\Delta\simeq n_2/n_1$. (An ideal mixture gives $\Delta=n_2/(n_1+n_2)$ exactly.) Error of $-\ln(1-\Delta)\to\Delta$ at $\Delta=0.043$: 2.2 %.
+9. Units: $P$ g solute per 100 g solvent gives $n_2/n_1=(P/M)/(100/M')$. Hence $K=\Delta M/P=M'/100$. This is Z p. 495, $100K=M'$, and needs the solvent's molecular weight **in the vapour**.
+
+### Freezing point
+
+1. Assume pure solid solvent separates. At $T<T_f$: $\mu_1^{\rm s}(T)=\mu_1^*(T)+RT\ln a_1$.
+2. With $\Delta_{\rm fus}G=\mu_1^*-\mu_1^{\rm s}$: $\ln a_1=-\Delta_{\rm fus}G(T)/RT$.
+3. $\Delta_{\rm fus}G(T_f)=0$ and Gibbs-Helmholtz, $d(\Delta G/T)/dT=-\Delta H/T^2$, give $\ln a_1=-\int_T^{T_f}\Delta_{\rm fus}H(T')\,dT'/RT'^2$.
+4. Approximation 1: $\Delta_{\rm fus}H$ constant (heat capacities of solid and liquid taken equal). Then $\ln a_1=-\Delta H\,\theta/(RTT_f)$, $\theta=T_f-T$. The leading correction for unequal capacities is of order $\Delta C_p\theta^2/(2RT_f^2)$.
+5. Approximation 2: $T\simeq T_f$ in the denominator (0.7 % at 2 K below 273).
+6. Approximation 3: dilute and linear, $-\ln a_1=n_2/n_1$, neglecting the change of $a_1$ between $T_f$ and $T$. So $\theta=(RT_f^2/\Delta H)(n_2/n_1)$.
+7. Link with pressure: at $T_f$, $\Pi V_1=-RT_f\ln a_1=\Delta H\,\theta/T_f$. This is S p. 47 eq. (1), latent heat times $\Delta/T$.
+8. Units: $\Delta H=M'W$ per kilogram-molecule, $W$ the heat of fusion per kg (numerically cal per g), $R\simeq2$. Then $\theta=2T_f^2\,(PM'/100M)/(M'W)$, so $t=M\theta/P=0.02\,T_f^2/W$. $M'$ cancels: freezing needs the heat per gram and no molecular weight of the solvent liquid.
+
+### Concentration units and ratios
+
+- Molality (mol per kg solvent) is $m=10P/M$, so Raoult's $t$ is 10 times the modern constant $K_f$ in $\theta=K_fm$. 18.5 corresponds to 1.85 K kg/mol.
+- $t/K=2T_f^2/(M'W)$, using $R=2$. For water the theoretical values are $t=18.87$, $K=0.180$ (ratio 105); Raoult's measured 18.5 and 0.185 give 100, which R87 p. 1432 states as the ratio "égal à 100" (benzene 60).
+- Van 't Hoff's concentrations are by solvent mass; his osmotic law is by solution volume. They agree only in the dilute limit.
+
+### Why the fusion heat matters
+
+$\Pi$ measures the work of removing solvent. Freezing removes the same solvent as ice. $\Delta_{\rm fus}H/T_f$ is the entropy of fusion, the rate at which the free energy of ice separates from that of water per degree. A large heat per gram gives a small lowering: water (79) 18.5, nitrobenzene (22.3) 70.7.
+
+## Numbers that differ between papers or within a table
+
+| Item | Readings | Assessment |
+|---|---|---|
+| Sugar head at 6.8° | "50.5 mm" (A, S, Z introductions) against 505 mm (A p. 272; S p. 23 per osmotic report) | P Table 12 prints 50,5 Ctm. = 505 mm. Settled. |
+| H2 density, g per litre | 0.08956 (Z p. 491, p. 493; S pp. 43, 47) against 0.08958 (A p. 256, S p. 13) | 2 parts in 9000; the sugar column uses 0.08956. I read Z pp. 491 and 493; the A and S values are from the osmotic report. No source for either density value is named in my reading. |
+| 1 % sugar, two cells | 53.5 and 47.2 cm (P p. 81, p. 110) | Cell effect 13 %; Z omits. |
+| 2.74 % sugar | 151.8 cm against relative value 2.65 (2.84 expected) | Unresolved print inconsistency in P. |
+| Z p. 493 computed, 13.7° and 14.2° | 681, 682 printed; 0.6816, 0.6828 recomputed | Truncation or unrounded input. |
+| A p. 272, 13.7° | i = 1.01; 1.018 recomputed | Last digit. |
+| P appendix row 15.9° | 52.1 printed; 52.25 recomputed | Within 0.15 cm. |
+| V invert sugar run III | 0.629 printed; 0.619 from the columns | Misprint. |
+| V p. 512 | formulas of the two sugars exchanged | Misprint. |
+| V sugar coefficient | 1.81, 1.95, mean 1.88; rounded 2 | A uses 2 as divisor. |
+| Z p. 495 | "Brommethyl 109" against R87 "Bromure d'éthyle 109" | Z error. |
+| Z p. 494 footnote | "XLIV, 1431" | C. R. 104. |
+| S p. 48 / Z p. 497 footnote | "(6) XI" | Data are in (6) II. |
+| R87 K/M' | water 0.0102, C2H5Br 0.0109, acetone 0.0101 against 0.01028, 0.01083, 0.01017 | Last digit. |
+| Z p. 497 | acetic 38.8, formic 28.4 against 38.85, 28.50 | Last digit. |
+| S p. 48 | water 18.7, acetic 38.3, formic 28.1 against 18.64, 38.40, 28.17 | Last digit. |
+| Freezing points | Z 16.7, 8.5, 4.9, 5.3; S and R84 16.75, 8.52, 4.96, 5.28 | Z shortens to one decimal (4,96 to 4·9 is truncation). |
+| Ether table, first solute (R86 p. 1127) | name "Éthylène perchloré", formula C2Cl6, weight 237 | Name and formula disagree (C2Cl4 is 166). |
+| Water freezing | 18.5 observed; 18.7 (S), 18.9 (Z) calculated | Different constants. |
+
+## Ledger
+
+- **L29-M01 [D, R7]**. Pfeffer measured 1 % cane sugar in three cells at 6.8 to 36.0°: 50.5 to 56.7 cm Hg. Class: measurement, document of the time. Locator: P p. 85, Table 12. "Versuche mit 1procentiger Rohrzuckerlösung" (experiments with 1 percent cane sugar solution). Access: IMG. Limitation: three of seven entries are means of runs.
+- **L29-M02 [D, R7]**. Pfeffer states a reading bound of about 3 mm Hg at 1 atm, nearly 8 mm at 4 atm. Class: author's error statement. Locator: P p. 25. "einen Fehler von etwa 3 Millim." (an error of about 3 mm). Access: IMG. Limitation: excludes cell and membrane effects.
+- **L29-M03 [D, R7]**. Results from different cells need reduction to a common unit; 1 % sugar gave 53.5 and 47.2 cm. Class: measurement and author's caution. Locator: P pp. 80-81, 110. "nur unter sich vergleichbar" (comparable only among themselves). Access: IMG. Limitation: the two cells were not at identical temperatures (13.6 to 16.1°).
+- **L29-M04 [D, R7]**. Pfeffer claims a small rise with temperature, not a law. Class: author's conclusion. Locator: P p. 85. "steigt die Druckhöhe ein wenig mit der Temperatur" (the head rises a little with temperature). Access: IMG. Limitation: none.
+- **L29-M05 [D, R7]**. Cell liquids carried membrane-forming salts. Class: apparatus. Locator: P pp. 25-27, 110. "bei Gegenwart der Membranogene" (in the presence of the membrane formers). Access: IMG. Limitation: balance is Pfeffer's argument and test (48.9 against 49.8 cm).
+- **L29-M06 [D, R7]**. Van 't Hoff converted the seven readings to atm and set them beside a gas-law column. Class: comparison; technical use of published data. Locator: Z p. 493. "vollkommen der Spannkraft eines Gases gleich" (completely equal to the pressure of a gas). Access: IMG. Limitation: agreement -1.6 to +2.9 %; not a personal tie.
+- **L29-M07 [D, R7]**. 505 mm is the correct reading; "50.5 mm" is a units slip. Class: textual correction. Locator: P p. 85; A p. 272; Z p. 482 (the 50.5 mm reading). "50,5 Ctm.". Access: IMG. Limitation: none.
+- **L29-M08 [D, R7]**. De Vries fixes KNO3 = 3 and states ratios of isotonic concentrations. Class: definition. Locator: V p. 431. "Wir setzen also die Anziehung eines Molecüles Kalisalpeters zum Wasser in verdünnter Lösung = 3" (we set ... = 3). Access: IMG. Limitation: ratios only, no pressure.
+- **L29-M09 [D, R7]**. Cane sugar: 1.81 plasmolytic, 1.95 transport, mean 1.88, errors acknowledged. Class: measurement. Locator: V pp. 453, 479, 512. "die möglichen Beobachtungsfehler hier für noch etwas grösser" (I hold the possible observation errors here to be still somewhat larger). Access: IMG. Limitation: 2 is a rounded group value.
+- **L29-M10 [D, R7]**. Six other substances are near cane sugar (1.88 to 2.02). Class: measurement. Locator: V pp. 512-513. "Uebersichtstabelle der isotonischen Coëfficienten" (survey table). Access: IMG. Limitation: plant cells as indicator.
+- **L29-M11 [D, R7]**. Van 't Hoff cites de Vries for equal osmotic pressure of those substances. Class: citation; technical. Locator: Z p. 493. "bei gleichem Molekülgehalt der Lösungen denselben osmotischen Druck zeigen" (show the same osmotic pressure at equal molecular content). Access: IMG. Limitation: a citation is not a relation.
+- **L29-M12 [D, R7]**. Raoult: 13 solutes in ether give K 0.67 to 0.74, mean 0.71. Class: measurement. Locator: R86 p. 1127. "très voisines de la moyenne 0,71" (very close to the mean 0.71). Access: IMG. Limitation: pressures to 0.1 mm.
+- **L29-M13 [D, R7]**. Raoult: 12 solvents, K/M' near 0.0105, at 4 to 5 mol per 100 mol. Class: measurement and normalization by Raoult. Locator: R87 pp. 1431-1433. "voisines de la moyenne 0,0105" (close to the mean 0.0105). Access: IMG. Limitation: no uncertainty for K.
+- **L29-M14 [D, R7]**. Z reprints the K values, rounds the law to 1/100 and misprints ethyl bromide. Class: comparison. Locator: Z p. 495. "etwa ein Hundertstel davon" (about one hundredth of it). Access: IMG. Limitation: none.
+- **L29-M15 [D, R7]**. Raoult: lowering determinable to 1/200°. Class: author's precision statement. Locator: R84 p. 68. "à 1/200 de degré près" (to within 1/200 degree). Access: IMG. Limitation: reading precision, not total.
+- **L29-M16 [D, R7]**. Raoult calls 18.5 in water the abnormal value and 37 the normal one. Class: historical interpretation by the measurer. Locator: R84 pp. 85-86, 88. "l'abaissement moléculaire anormal 18,5" (the abnormal molecular lowering 18.5). Access: IMG. Limitation: reverses in van 't Hoff's account.
+- **L29-M17 [D, R7]**. The freezing means 38.6, 27.7, 50, 70.7 are van 't Hoff's averages of Raoult's data. Class: normalization, stated by the author. Locator: S p. 48. "La valeur moyenne, évaluée d'après les données de M. Raoult" (the mean value, evaluated from Raoult's data). Access: IMG. Limitation: only 27.7 and 70.7 recomputed.
+- **L29-M18 [D, R7]**. t = 0.02 T²/W agrees with five solvent means within 1 to 6 %. Class: comparison. Locator: Z p. 497. "eine höchst befriedigende Bestätigung" (a most satisfactory confirmation). Access: IMG. Limitation: W from others, not opened; selection of normal values.
+- **L29-M19 [D, R7]**. Heats of fusion are credited to Berthelot and Pettersson (acetic and formic to both). Class: attribution. Locator: Z p. 497 notes. "Berthelot. Essai de mécanique chimique.". Access: NO (sources); IMG (note). Limitation: originals not opened.
+- **L29-M20 [D, R7]**. Raoult 1878 measured freezing and vapour pressure of salt solutions. Class: measurement. Locator: R78 pp. 167-169. "à un vingtième près" (to within a twentieth). Access: IMG (table p. 169), OCR (quote). Limitation: page images not read.
+- **L29-M21 [D, R7]**. Z's 16 December / XLIV / (6) XI references are faulty. Class: textual. Locator: R87 p. 1431; Z pp. 494, 497. "Comptes rendus LXXXVII, 167; XLIV, 1431". Access: IMG. Limitation: "XI to II" is my identification from matching counts.
+
+## Not found, not done, open
+
+- No uncertainty from van 't Hoff for any of the three comparisons; none from Raoult for K or for the means; none from de Vries except the sugar remark.
+- Berthelot's and Pettersson's heats of fusion, and the source of W = 79 for water: not opened.
+- Acetic mean 38.6 and benzene mean 50: not recomputed (long tables, R84 pp. 71-72, 75-76).
+- Raoult's C. R. 94 to 101 notes and *Ann.* (5) 28: not read (18.5 is taken from R84's own restatement).
+- R78: OCR only.
+- A Pfeffer sugar preparation recipe that fixes the meaning of "1 Proc." was not found.
+- Whether the isotonic divisor should be 1.88 or 2 is a conflict with the osmotic draft's wording ("De Vries's isotonic coefficient assigns sucrose 2"): 2 is A's and V's rounded value, 1.88 is V's measured one. The osmotic file was not edited.
+- Handoff to episodes: the 505 mm correction, the two-cell spread, Raoult's opposite reading of 18.5, and van 't Hoff's own averaging.
+
+## REPORT 33.4 People, meetings, correspondence and images (file ch29-lives.md)
+
+STATUS: COMPLETE
+# L29 lives, ties, timeline and images: van 't Hoff and the Chapter 29 circle
+
+Scope: the chapter's years 1874 to 1901 (core 1884; 1877, 1882, 1885, 1886, 1887), and the whole life of van 't Hoff.
+
+**Reading key.** D = document of the time; R = later recollection; H = historian or later biographer. IMG = page image opened by me; OCR = machine text only; REC = reconstruction; SEC = quoted through another work; NO = not seen. Translations are mine unless a translator is named. Ledger ids L29-V01 onward are in section 7.
+
+**Principal results.**
+1. The first meeting of van 't Hoff and Ostwald that a source describes is in 1890, a few days before the Leeds British Association meeting, three years after their journal began (Ostwald, R). Their tie before that was by letter and by joint editorship.
+2. Arrhenius worked in van 't Hoff's Amsterdam laboratory at the start of 1888 and left two printed thank-you statements (D, IMG).
+3. Kolbe attacked van 't Hoff by name in 1877. That a printed reply exists on Berichte 10, p. 1620 is shown by a second Kolbe-journal document (D). I did not see the German reply.
+4. No tie found between van 't Hoff and Pfeffer, or between van 't Hoff and Helmholtz.
+
+## 1. Life of Jacobus Henricus van 't Hoff (1852–1911)
+
+Main sources: E. Cohen, *Jacobus Henricus van't Hoff* (Leipzig: Engelmann, 1899; preface Amsterdam, November 1899; Cohen was his pupil; H/R; OCR only, printed page numbers from running heads), IA `jacobushenricus00cohegoog`. J. Walker, "Van't Hoff Memorial Lecture" (delivered 22 May 1913; Chemical Society *Memorial Lectures 1901–1913*, 1914), IA `memoriallectures0002vari` (H/R).
+
+### 1.1 Family and training
+- Born Rotterdam, 30 August 1852. Father a physician with the same forenames, still in practice in 1899. Mother of the Kolff merchant family. Grandfather mayor of de Groote Lindt (Cohen p. 2; H; OCR).
+- Kindergarten at Middelharnis, then Delfos private school in Rotterdam (Cohen p. 2; OCR).
+- July 1869: leaving examination of the higher burgher school, first place in South Holland; it was also the entrance examination for the Delft Polytechnic (Cohen pp. 3–5; OCR).
+- 1869–1871: Delft; a sugar-factory season in North Brabant that he found monotonous; technologist diploma 1871 (Cohen pp. 5–7; OCR).
+- Leiden; candidate examination in mathematics and physics 1872 (Cohen pp. 7–8; OCR).
+- Bonn with Kekulé, doctoral examination at Utrecht, then Paris with Wurtz (Cohen pp. 9–12; OCR).
+- 5 September 1874: date signed on the Utrecht pamphlet *Voorstel tot uitbreiding ...* (J. Greven) (Cohen pp. 12–14; OCR).
+- 22 December 1874: doctorate at Utrecht, dissertation on cyanoacetic and malonic acid (Cohen pp. 22–23; OCR).
+- May 1875: *La chimie dans l'espace*.
+
+### 1.2 Setback and outcome (mark "setback")
+- After the doctorate he applied repeatedly and without success for a teaching post, asked his father for travel money, and gave private lessons in Utrecht. Cohen p. 23: "Fortwährendes vergebliches Nachsuchen um eine Lehrerstelle war eine bittere Erfahrung für ihn" ("Continual vain search for a teaching post was a bitter experience for him"; H; OCR).
+- Outcome: in March 1876 (Walker p. 263, IMG; Cohen p. 24) a post at the State Veterinary School in Utrecht to teach chemistry and physics. Walker calls it "assistant"; Cohen says docent. He held it for about two years.
+- 1877: German edition *Die Lagerung der Atome im Raume* (Vieweg; translator F. Herrmann; preface by Wislicenus). Kolbe's attack followed (section 2.3).
+
+### 1.3 Amsterdam (mark "change")
+- **The change:** from a post at a veterinary school (1876–1877) to a university chair (1878), which he held in Amsterdam for eighteen years (Walker p. 264; IMG, leaf 300).
+- Walker p. 264 (H): lecturer at the Town College of Amsterdam in September 1877, "which a month later was raised to the dignity of a State University" (Cohen pp. 25–26 gives 16 October 1877; OCR).
+- Professor of chemistry, mineralogy and geology in June 1878. Walker p. 264 prints "at the age of twenty-six". That is wrong for June 1878: born 30 August 1852, he was 25.
+- About six months after the appointment (Walker) he married Johanna Francina (Jenny) Mees, daughter of a Rotterdam merchant (Walker p. 264, IMG; Cohen p. 28, OCR). Four children (Ostwald, R, section 2.1). Wedding day: not found.
+- 1884: *Études de dynamique chimique* (Amsterdam: Frederik Muller).
+- 14 October 1885: presentation to the Swedish Academy of the memoir later printed with imprint 1886 (see `ch29-osmotic.md`). Cohen p. 32 prints "14. Oktober 1886" (IMG, leaf n45); that year conflicts with the title leaf of the memoir.
+- 1887: co-founder of the *Zeitschrift für physikalische Chemie* (section 2.1); paper on osmotic pressure in its Heft 9, issued 21 October 1887.
+- July 1887: offer from Leipzig; the Amsterdam council voted a new laboratory, built by 1891; he stayed (Cohen pp. 37–44; OCR).
+- 1889 honorary member of the German Chemical Society; 1893 declined a call from another Dutch university (Cohen pp. 37–44; OCR).
+- 1893: Davy Medal of the Royal Society, jointly with Le Bel, "in recognition of their introduction of the theory of asymmetric carbon" (*Nature* 49 (16 November 1893) 63–67; D; SEC, search extract). Lecture in Berlin, "Wie die Theorie der Lösungen entstand", December 1893 (Cohen, OCR). **Cohen p. 40 (OCR) puts the London journey and the lectures of 10 and 17 December in 1894. The 1893 *Nature* notice shows that the medal year is 1893. Do not print 1894.** 10 and 17 December were Sundays in 1893 and Mondays in 1894.
+- Christmas 1894: Planck came to offer the Berlin physics chair; van 't Hoff declined (Cohen pp. 37–44; OCR).
+
+### 1.4 Berlin, late years, death
+- April 1895: address at the Dutch Naturalists' Congress asking for posts whose duty is research (Cohen; Walker pp. 269–270). In spring 1895 such a post was offered in Berlin (Walker p. 270; IMG).
+- 17 March 1896: farewell by his Amsterdam pupils (Cohen; OCR). Spring 1896: moved to Berlin as member of the Prussian Academy and university professor with one lecture a week; small laboratory in a suburb; chief collaborator Meyerhoffer; work on the Stassfurt salt deposits (Walker p. 270; IMG).
+- 1901: journey to America; December 1901, Stockholm, first Nobel Prize for chemistry (Walker p. 270; IMG). 1902: Raoult Memorial Lecture in London.
+- Meyerhoffer died 1906. Van 't Hoff's own words, quoted by Walker p. 270 (R; IMG): his health "seemed in the summer of 1906 to be even better than usual". He continues: "In October came the first indications" of the illness that six months later stopped his work (Walker p. 271; R; IMG).
+- 1909: last research, on enzymes. Diary, 11 December 1910: "Article on 'Teaching and Research' finished: a last effort." (quoted by Walker p. 271; IMG).
+- Died 1 March 1911 at Steglitz near Berlin, pulmonary tuberculosis (Walker p. 271, IMG: "On the evening of March 1st, 1911, he died peacefully"; KNAW biography `dwc.knaw.nl/wp-content/berkelbio/20.vanthoff.pdf`; obituary, *Nature*, 16 March 1911, doi 10.1038/086084a0; H). He was 58.
+
+### 1.5 Stakes (mark "stakes")
+What was at risk is documented for 1875–1878: no teaching post for more than a year after the doctorate, then a public charge by a senior professor and editor that a teacher at a veterinary school should not theorise (section 2.3). I found no document in which van 't Hoff himself states what he stood to lose.
+
+## 2. Tie events
+
+A tie here is what BOOK-DESIGN §3.8 calls a tie: both persons act on each other. A citation or a use of numbers is not a tie.
+
+### 2.1 Ostwald
+| # | Date, place | Label | What happened | Source |
+|---|---|---|---|---|
+| O1 | 1886–1887, by letter | H | A rival journal plan (publisher Voss, with Traube) arose in mid-November 1886; van 't Hoff had first committed to Voss; after negotiation he joined Ostwald, sent Frowein's paper as the first article and wrote to French and Belgian chemists. | R. E. van den Berg, *Een gedreven buitenstaander* (Leiden thesis, 2021), journal chapter `item%3A3214883` (SEC; seen as search extract; no page) |
+| O2 | 15 February 1887, Leipzig | D | First issue. Title page of vol. 1: "herausgegeben von Wilh. Ostwald und J. H. van't Hoff" (edited by W. O. and J. H. v. 't H.). Heft 1 "Ausgegeben am 15. Februar 1887" contains van 't Hoff's communication with Frowein's paper. | ZPC 1 (1887), title and contents, IA `sim_zeitschrift_physikalische_chemie_1887_1` (OCR) |
+| O3 | 26 April 1887, Riga | D | Ostwald wrote to Gibbs that he was publishing the journal with van 't Hoff. | EVIDENCE.md (Gibbs correspondence V4, near line 82378); LIVES.md:5513 (SEC: project record, not reopened) |
+| O4 | January 1888, by letter | H | Ostwald asked van 't Hoff to tell Arrhenius of the dilution law. | van den Berg, ch. `item%3A3214885` (SEC) |
+| O5 | a few days before the Leeds meeting of 1890, Amsterdam and Rotterdam | R | First meeting, a few days before the Leeds meeting. Ostwald met the wife and children, the laboratory under construction, and van 't Hoff's parents. | Ostwald, *Lebenslinien* II (Berlin: Klasing, 1927), about pp. 130–131 (repository page image not opened; page approximate) |
+| O6 | January 1911 | H | Quarrel over summaries in Ido; van 't Hoff threatened to withdraw his name; Jenny van 't Hoff answered that he was too ill. His name stayed until his death. | van den Berg, ch. 3214883 (SEC) |
+
+Quotes for O5 (R; German; my translation; read as extracted text, not as page image):
+- "ich gedachte ihn einige Tage vorher in Amsterdam aufzusuchen, um ihn persönlich kennen zu lernen, was bisher nicht geschehen war." ("I meant to visit him in Amsterdam a few days before, to get to know him in person, which had not happened until then.")
+- "Da wir uns durch den mehrjährigen lebhaften Briefwechsel schon gut kannten, war auch das persönliche Verhältnis schnell hergestellt." ("Since we already knew each other well from several years of lively letters, the personal relation was quickly made.")
+
+The calendar day of the visit is not found.
+
+### 2.2 Arrhenius
+| # | Date, place | Label | What happened | Source |
+|---|---|---|---|---|
+| A1 | date of the review not given | H | Arrhenius reviewed the *Études* while "personally unknown to van't Hoff" (Walker's words). The review praises the book: "An enormous perspective has been opened up for future investigation." A review is a judgement in print, not a tie. | Walker p. 266 (IMG); Walker's English |
+| A2 | 30 March 1887, Würzburg | H | Arrhenius wrote to van 't Hoff about the Stockholm memoirs: "Die Verhandlung hat mir nämlich in unerhörtem Grade Klarheit geschafft über die Konstitution der Lösungen." ("The treatise has given me clarity, to an unheard-of degree, about the constitution of solutions.") | van den Berg (archive rmba-vth No. 31 as cited there; SEC, no page); date also in the DSB article on Encyclopedia.com |
+| A3 | September 1887, Amsterdam (dateline of the paper) | D | The paper on osmotic pressure thanks Arrhenius for a letter: "hätte nicht Arrhenius mich brieflich auf die Wahrscheinlichkeit hingewiesen, dass es sich bei Salzen und dergleichen um eine Spaltung in Jonen handelt" ("had not Arrhenius pointed out to me by letter the probability that salts and the like split into ions"). The print gives no date for the letter. | ZPC 1 (1887) 481–508, the clause on p. 501 (IMG in `ch29-osmotic.md`) |
+| A4 | 28 January 1888, Amsterdam | H | Arrhenius reported at the laboratory on the Groenburgwal; van 't Hoff had obtained faculty permission for him to attend lectures. | van den Berg, ch. 3214885 (SEC) |
+| A5 | early 1888, Amsterdam | D | Freezing-point experiments. "Die verwendeten Körper sind für diese Versuche in zuvorkommender Weise von Prof. van't Hoff mit besonderer Rücksicht auf ihre Reinheit ausgewählt. Die Versuche wurden im Anfang des Jahres 1888 im chemischen Laboratorium der Universität zu Amsterdam ausgeführt" ("The substances used were obligingly chosen for these experiments by Prof. van 't Hoff with particular regard to their purity. The experiments were carried out at the start of 1888 in the chemical laboratory of the University of Amsterdam"). He thanks van 't Hoff, who "mir sowohl in praktischen wie in theoretischen Fragen beigestanden hat" ("stood by me in practical as in theoretical questions"). | Arrhenius, ZPC 2 (1888) 491–492 (IMG; leaves 506, 507) |
+| A6 | March 1888, Amsterdam | D | End of the isohydric-solutions paper: "meinen tiefen Dank für das besondere Interesse auszusprechen, mit welchem er die Entwickelung der oben gezogenen Schlüsse verfolgt hat, und wodurch ich vielfach zu dieser Arbeit angeregt worden bin" ("my deep thanks for the particular interest with which he followed the development of these conclusions, by which I was often stimulated to this work"). Dated "Amsterdam, im März 1888". | Arrhenius, "Theorie der isohydrischen Lösungen", ZPC 2 (1888), p. 295 (IMG; leaf 308). p. 294 cites van 't Hoff's Stockholm memoir and ZPC 1, 481. |
+| A7 | September 1888, Amsterdam | D | Van 't Hoff and Reicher tested the dilution law that follows from Arrhenius's theory (Ostwald's and Planck's deduction). This is use of work; with A4–A6 it belongs to one working relation. | ZPC 2 (1888) 777–781; dateline on p. 781 (pp. 777 and 781 IMG, leaves 808 and 812) |
+| A8 | end of April 1888 | H | Arrhenius left Amsterdam. | van den Berg, ch. 3214885 (SEC) |
+
+Arrhenius's measurements and van 't Hoff's use of the letter show action in both directions: this is a tie by the §3.8 test.
+
+The exact date of the reply to A2 is given by secondary writers as about 7 April 1887. I did not verify it. Do not print it.
+
+### 2.3 Kolbe: three separate records
+**Kolbe's statements (D).**
+- "Zeichen der Zeit. II", *J. prakt. Chem.* (2) 15 (1877) 473–477. pp. 473–474 opened (IMG). The van 't Hoff passage is on p. 474: "Ein Dr. J. H. van't Hoff, an der Thierarzneischule zu Utrecht angestellt, findet, wie es scheint, an exakter chemischer Forschung keinen Geschmack. Er hat es bequemer erachtet, den Pegasus zu besteigen (offenbar der Thierarzneischule entlehnt) ..." ("A Dr. J. H. van 't Hoff, employed at the Veterinary School in Utrecht, has, it seems, no taste for exact chemical research. He found it more convenient to mount Pegasus (evidently borrowed from the Veterinary School) ...") The same page calls the German book one "von Phantasie-Spielereien strotzende Schrift" (a text bursting with games of fancy).
+- The article says it follows an earlier one of the same title, vol. 14, pp. 268 ff. I did not read that one; do not say it names van 't Hoff.
+- "Vertrauliches Schreiben an Professor Kolbe", signed "Dr. R.", *J. prakt. Chem.* (2) 16 (1877) 467–472 (p. 467 IMG, leaf 476). A. J. Rocke, *The Quiet Revolution* (1993), ch. 13 note 56, attributes it to Kolbe (H). Three dates that I do not reconcile: signature "31. December 1877", volume year 1877, DOI record date 11 August 1877. The signature date was read by search extract (SEC).
+
+**Reception (H).** Wislicenus wrote to Kolbe in protest, 24 November 1877 (known to me only through Rocke ch. 13, note 51).
+
+**Reply.**
+- Proof that a reply was printed (D; p. 467, IMG): the "Dr. R." letter refers to the correction that van 't Hoff gave Kolbe "in den diesjährigen Berichten ... S. 1620, ... wo er sich mit den Homerischen Helden vergleicht" (in this year's *Berichte*, p. 1620, where he compares himself with Homer's heroes). The same letter names the Kolbe article: "Zeichen der Zeit II".
+- Van 't Hoff, "Ueber den Zusammenhang zwischen optischer Activität und Constitution", *Ber.* 10 (1877) 1620–1623, received 6 August, signed "Utrecht, Thierarzenei-Schule, 3. August". **I did not see the German reply (NO).** The text that I retrieved through the DOI does not contain it.
+- Rocke's English of it (H, SEC; do not translate it back into German): "A theory that so far is contradicted by no single fact can only be further examined experimentally. Thus when someone, even so fine a chemist as Kolbe, avers that a chemist who is not yet well known and who is employed at a veterinary school should not bother himself with theories ... I can only say that such behavior fortunately is not a sign of the times, but rather must be regarded as a contribution to understanding a single individual."
+- Ten years later van 't Hoff reprinted Kolbe's attack in *Dix années dans l'histoire d'une théorie* (Rotterdam, 1887) and added "C'était le début" ("That was the beginning") and that Kolbe had since died and Wislicenus had his chair at Leipzig (D; Utrecht University Library full text `objects.library.uu.nl/download/1874-317804/fulltext`; page not verified).
+
+By §3.8, a print quarrel is a tie only if both act by name. Kolbe's side is seen (D). Van 't Hoff's side naming Kolbe rests on Rocke (H) and on the "Dr. R." reference.
+
+### 2.4 Le Bel
+- 1874, Paris: both worked in Wurtz's laboratory. Walker quotes van 't Hoff: "That shortly before this we had been working together in Wurtz's laboratory was purely fortuitous; we never exchanged a word about the tetrahedron there, though perhaps both of us cherished the idea in secret." (R; Walker p. 260; IMG). The two stereochemistry publications (September and November 1874) are parallel, not joint work.
+- Dedication to "M. J. A. Le Bel, En témoignage de ma respectueuse affection" in *Dix années* (1887) (D; Utrecht full text; page not verified). Cohen p. 21 calls the relation friendly (H).
+
+- 1893: the Davy Medal went to both (section 1.3). A joint award is an act of a third party, not a tie between them.
+
+### 2.5 Raoult
+Van 't Hoff, Raoult Memorial Lecture (1902): "As I had not the honour of being personally acquainted with Raoult and only occasionally corresponded with him ..." (R; *Memorial Lectures*, p. 57; IMG). Result: a tie by occasional letter; **no meeting**. A facsimile of a Raoult letter about the journal is printed with the lecture.
+
+### 2.6 Pfeffer
+**No tie found.** The link is reading: Hugo de Vries told van 't Hoff of Pfeffer's measurements. Van 't Hoff's Berlin lecture of December 1893, quoted by Cohen pp. 29–32: "Mit dieser Frage auf den Lippen aus dem Laboratorium kommend, begegnete ich dann meinem Kollegen Hugo de Vries und seiner Frau; der war gerade mit osmotischen Versuchen beschäftigt und machte mich mit Pfeffer's Bestimmungen bekannt." ("Coming out of the laboratory with this question on my lips, I met my colleague Hugo de Vries and his wife; he was just then busy with osmotic experiments and acquainted me with Pfeffer's determinations.") (R; OCR). Cohen then writes "Pfeffer, damals Professor in Basel" (Pfeffer, then professor in Basel). Pfeffer's preface is dated "Bonn, November 1876"; he was in Tübingen 1878–1887. The day of that meeting is not given.
+
+### 2.7 Helmholtz
+**No tie found.** Found: van 't Hoff read Helmholtz's Faraday lecture of 1881 (Cohen pp. 29–30); in 1894 he was asked to replace Helmholtz, ill after a stroke, for an address at Vienna, and declined (Cohen; OCR). Neither is an act between the two.
+
+### 2.8 De Vries
+Colleague at Amsterdam; the conversation in 2.6 (R). Ties of de Vries are not searched further here.
+
+### 2.9 Pettersson (Stockholm)
+Van 't Hoff asked Otto Pettersson to measure the latent heat of ethylene dibromide and told him the value he expected; Pettersson replied on 29 June 1885 with values (D; Stockholm memoir p. 49, IMG in `ch29-osmotic.md`, which reports the printed quotation "en lui communiquant la valeur que j'attendais", telling him the value I expected). Request and reply: a tie by letter. I did not see the letters themselves. A meeting: not found.
+
+
+## 3. Short life sheets (only where they touch this chapter)
+
+| Person | Dates | Posts and facts that touch the chapter | Source; label |
+|---|---|---|---|
+| Wilhelm Pfeffer | born Grebenstein 9 March 1845; died Leipzig 31 January 1920 | Extraordinarius Bonn 1873; *Osmotische Untersuchungen* (Leipzig: Engelmann, 1877; preface "Bonn, November 1876", D, OCR); full professor Basel 1877, Tübingen 1878–1887, Leipzig 1887 (Hessische Biografie; Deutsche Biographie). The Berlin-Brandenburg Academy prints Basel 1878; record the conflict. Cohen writes "damals Professor in Basel" (H). | reference works, H |
+| François-Marie Raoult | born Fournes (Nord) 10 May 1830; died 1 April 1901 | Grenoble from 1867; professor of chemistry 1870 until death; first freezing-point paper 1878; Davy Medal 1892 (van 't Hoff, Raoult Memorial Lecture, delivered 26 March 1902; p. 53 and p. 57 IMG; other pages OCR) | R |
+| Wilhelm Ostwald | born Riga 2 September 1853; died Leipzig 4 April 1932 | Professor Riga Polytechnic 1881; visited Uppsala to meet Arrhenius (1884); Leipzig chair of physical chemistry 1887; journal 1887; Nobel Prize 1909 (nobelprize.org biography) | H |
+| Svante Arrhenius | born Vik 19 February 1859; died Stockholm 2 October 1927 | Thesis 1884; docent Uppsala 1884; with Ostwald in Riga and Kohlrausch in Würzburg 1886; Boltzmann in Graz 1887; with van 't Hoff in Amsterdam 1888; Nobel Prize 1903 (nobelprize.org) | H |
+| Joseph-Achille Le Bel | born Pechelbronn 21 January 1847; died Paris 6 August 1930 | École Polytechnique 1867; Wurtz's laboratory; Bull. Soc. Chim. paper November 1874 (Fechete, *C. R. Chimie* 19 (2016); Société Chimique de France; BnF authority record) | H |
+| Hermann von Helmholtz | 1821–1894 | Use the existing sheet: EVIDENCE.md section 2.9 (HL1 to HL22, near line 55241) and 2.10 (four marks). Not repeated here. | project record |
+
+## 4. Chapter timeline, 1874–1901
+
+"Read" = read to a society or dated by the author; "issue" = printed number went out; "title" = year on the title page.
+
+| Date | Event | Kind of date | Label |
+|---|---|---|---|
+| 5 Sep 1874 | Van 't Hoff's Dutch pamphlet | signature date (Cohen) | H |
+| Nov 1874 | Le Bel's paper, Bull. Soc. Chim. | issue | H |
+| 22 Dec 1874 | Doctorate, Utrecht | act | H |
+| May 1875 | *La chimie dans l'espace* | issue | H |
+| Mar 1876 | Veterinary School, Utrecht | appointment | H |
+| Nov 1876 | Pfeffer's preface, Bonn | author's dateline | D |
+| 1877 | *Die Lagerung der Atome*; Pfeffer, *Osmotische Untersuchungen*; Kolbe's attack (J. prakt. Chem. 15) | title / volume year | D |
+| 3 and 6 Aug 1877 | Van 't Hoff's *Ber.* note: signed 3, received 6 | author / receipt | D |
+| 16 Oct 1877 | Athenaeum becomes University of Amsterdam | act | H |
+| 1878 | Professorship (June per Walker) | appointment | H |
+| 11 Oct 1878 | Inaugural lecture | delivered | H |
+| 1881 | Helmholtz's Faraday lecture | delivered | H |
+| 27 Jul 1882 | Helmholtz, second paper on reversible chemical work, Berlin Academy (van 't Hoff's *Études* p. 203 cites it with a wrong page; see `ch29-dynamics.md`, L29-D17) | proceedings date | D (from that report) |
+| 1884 | *Études de dynamique chimique*, Amsterdam | title | D |
+| 29 Jun 1885 | Reply quoted in Pettersson's communication (see `ch29-osmotic.md`) | letter | D |
+| 14 Oct 1885 | Stockholm memoir presented | read | D (from `ch29-osmotic.md`) |
+| 1885 / 1886 | Archives néerlandaises: wrapper 1885, bound title 1886 | issue / title | D (from `ch29-osmotic.md`) |
+| 1886 | Stockholm imprint | title | D (from `ch29-osmotic.md`) |
+| 15 Feb 1887 | ZPC vol. 1, Heft 1 | issue | D |
+| 8 Mar 1887 | ZPC vol. 1, Heft 2 | issue | D |
+| 30 Mar 1887 | Arrhenius's letter from Würzburg | letter | H |
+| Sep 1887 | Osmotic paper dateline "Amsterdam, September 1887" | author | D |
+| 21 Oct 1887 | Heft 9 with that paper | issue | D |
+| 27 Dec 1887 | Heft 11–12 with Arrhenius's paper (67 days later) | issue | D |
+| 28 Jan 1888 | Arrhenius starts at the Amsterdam laboratory | act | H |
+| Mar 1888 | Arrhenius's isohydric paper, "Amsterdam, im März 1888" | author | D |
+| Sep 1888 | Van 't Hoff and Reicher dateline | author | D |
+| Sep 1890 | Leeds meeting; first meeting with Ostwald shortly before | act | R |
+| Nov 1893 | Davy Medal, with Le Bel (award announced 16 Nov 1893) | announcement | D |
+| Dec 1893 | Berlin lecture on how the theory of solutions arose | delivered | H |
+| Christmas 1894 | Planck brings the Berlin offer | act | H |
+| 17 Mar 1896 | Farewell in Amsterdam | act | H |
+| spring 1896 | Move to Berlin | act | H |
+| Dec 1901 | First Nobel Prize in Chemistry, Stockholm | act | H |
+
+The year of the printed volume ZPC 1 is 1887 (title page).
+
+## 5. Image register (list only; nothing downloaded into the project)
+
+Licence basis (rows I1–I32) is the template set on the Commons file page, read through the API on 2026-12-21, or the scan's rights record. "PD-old" = author dead long enough; "anon-EU" = anonymous work over 70 years. All need a last look at the file page before use. Base URL for Commons files: `https://commons.wikimedia.org/wiki/` + file name.
+
+| # | Subject | File or source | Maker, date | Basis | Caveat |
+|---|---|---|---|---|---|
+| I1 | van 't Hoff, portrait | `File:Jacobus Henricus van ’t Hoff 01.jpg` (1250×2048) | M.R. & Co, Leipzig, heliogravure, ZPC 31, 1899 | PD-old | best portrait |
+| I2 | van 't Hoff, portrait | `File:Jacobus Henricus van 't Hoff.jpg` | unknown, published 1911 | PD-old | maker unknown |
+| I3 | van 't Hoff, 1904 | `File:Jacobus van 't Hoff by Perscheid 1904.jpg` | Nicola Perscheid (died 1930), 1904 | PD-old | Commons notes third-party copyright claims; check |
+| I4 | van 't Hoff, drawing | `File:Van ’t Hoff Gentz.jpg` (480×629) | Ismaël Gentz (died 1914), April 1905 | PD-old | small |
+| I5 | van 't Hoff, small portrait | `File:Vant Hoff.jpg` (280×396) | unknown, 1904 | PD-old | too small |
+| I6 | van 't Hoff and Ostwald together | `File:Van 't Hoff und Ostwald 01.jpg` (1500×1154) | Bruckmann photogravure, ZPC 50, 1905 | PD-old | date of the photograph not found |
+| I7 | tetrahedron figure 1874 | `File:J. H. van 't Hoff tetrahedral carbon 1874.png` | van 't Hoff | PD-old-70 | 154×130 only |
+| I8 | Arrhenius | `File:Svante Arrhenius 01.jpg` | Engelmann photogravure, ZPC 69, 1909 | anon-EU and US expired | |
+| I9 | Pfeffer | `File:W Hornung - 88074 Wilhelm Pfeffer (vor 1884).jpg` | Wilhelm Hornung, 1878–1883 | PD-old-100 | best Pfeffer portrait, chapter years |
+| I10 | Pfeffer's cell | `File:Pfeffer Osmotische Untersuchungen-1.png` (Fig. 1: the cell *z* with manometer); `...-5.png` (Figur 5: the cells in the water bath) | Pfeffer 1877 | PD-old | opened both; Fig. 1 carries a later handwritten mark beside the cell: crop or use the IA scan |
+| I11 | Kolbe | `File:Hermann Kolbe ca1865.jpg` | unknown, c. 1865 (reprinted in the 1885 obituary) | PD-old | not the Wellcome file (CC BY), not the Mondadori file |
+| I12 | Helmholtz | `File:Hermann von Helmholtz Litho.jpg` | Rudolf Hoffmann, 1857 | PD-old | already in LEDGER |
+| I13 | Delft Polytechnic | `File:Gebouw van de Polytechnische school te Delft.jpg`; `File:Oude Delft met Polytechnische School.jpg` | RVD c. 1900; postcard, late 19th century | PD-old-70 | later than van 't Hoff's study (1869–1871) |
+| I14 | Leipzig | `File:Uni-Viertel Leipzig 1895.jpg`; `File:Grundriss PCI Erdgeschoss, Universität Leipzig.jpg` (1898); `File:Chemisches inst liebigstr 18 (1890) - SGML bb043027.jpg` | various | PD-old | the third is the chemistry institute, not Ostwald's room |
+| I16 | Amsterdam, Groenburgwal | `File:Groenburgwal, Amsterdam (ansichtkaart).jpg` | before 1900 | anon-EU | shows the canal; I did not confirm that the laboratory is in view |
+| I17 | Raoult, portrait and signature | IA `memoriallectures0002vari`, leaf 56, frontispiece of the lecture | Swan Electric Engraving Co., published 1914 | PD by age of publication; photographer unknown | weak basis: record before use |
+| I18 | Raoult's letter, facsimile | same volume | Raoult (died 1901) | PD-old | leaf to be fixed at download |
+| I19 | title page, *Lagerung* 1877 | IA `dielagerungdera01hoffgoog` | Vieweg 1877 | PD-old; Google scan | |
+| I20 | title page and plates, Pfeffer 1877 | IA `osmotischeunter00pfefgoog` (Google) or `b28095649` | Engelmann 1877 | PD-old | do not use `osmotischeunters00pfef` (1921 reprint) |
+| I21 | title page, *Études* 1884 | IA `etudesdedynamiqu00hoff` or `tudesdedynamiqu00hoffgoog` | F. Muller 1884 | PD-old | check the scan's rights field at download |
+| I22 | title page, ZPC vol. 1 | IA `sim_zeitschrift_physikalische_chemie_1887_1` | Engelmann 1887 | PD by age | microfilm scan |
+| I23 | van 't Hoff, frontispiece with signature in Cohen 1899 | IA `jacobushenricus00cohegoog`, leaf n5 (opened) | heliogravure M.R. & Co, Leipzig, 1899 | PD by age; Google scan, NOT_IN_COPYRIGHT | |
+
+| I24 | Ostwald | `File:Wilhelm Ostwald 01.jpg` (1254×2048) | unknown to me; see file page | PD-old | open before use |
+| I25 | Ostwald | `File:Wilhelm Ostwald by Nicola Perscheid.jpg` | Perscheid (died 1930) | PD-old | |
+| I26 | Raoult | `File:Francois Marie Raoult 01.jpg` (859×1400) | see file page | PD-old | better than I17. Not the Piccardy Wellcome file (CC BY) |
+| I27 | Le Bel | `File:Joseph Achille Le Bel.jpg` (159×204) | see file page | PD-old | very small; the Wellcome files are CC BY |
+| I28 | Hugo de Vries, 1898 | `File:Hugo de Vries - Onze Hoogleeraren (1898).jpg` | unknown, 1898 | anon, expired | maker not recorded |
+| I29 | van 't Hoff, signature | `File:J. H. van 't Hoff - handtekening - signature.jpg` | van 't Hoff | PD-old-100 | |
+| I30 | Amsterdam Athenaeum (Agnietenkapel) | `File:Athenaeum Illustre, voormalige Agnietenkapel, Oudezijds Voorburgwal 231.jpg` | see file page | PD-old-70 | the Athenaeum's building, not the chemistry laboratory |
+| I31 | Amsterdam, Oudemanhuispoort c. 1900–1914 | `File:Oudemanhuispoort, Amsterdam ~1900-1914.jpg` | unknown | anon, expired | university site; link to van 't Hoff not checked |
+| I32 | Leipzig, Ostwald's institute | `File:Federzeichnung des Physikalisch-chemischen Instituts, Leipzig.jpg`; `File:Wilhelm Ostwald, Eröffnung des heutigen Wilhelm - Ostwald - Institut (Universität Leipzig, 1898).jpg` | 1898 | PD-old-70 | 1898 building, after the chapter's core years |
+
+**Weekdays.** I found no printed weekday for any date used here; the script prints computed weekdays and asserts none.
+
+**Not found:** family photographs; wife or children; birth house; parents' home; the Utrecht Veterinary School building; the Amsterdam chemistry laboratory. My first Commons searches failed without an error message; I ran the person and Amsterdam searches again. Excluded: gravestone photographs (CC), DPLA files, `File:Ostwald vant Hoff.jpg` (US-only tag), Popular Science files, and the Spaarnestad portrait (`PD US` mixed tags: check before any use).
+
+## 6. What the record does not have
+- Date of Arrhenius's letter in the 1887 print; a manuscript of it; van 't Hoff's reply (not opened).
+- The page of van 't Hoff's Davy journey in a second source.
+- The German text of van 't Hoff's reply to Kolbe on *Ber.* 10, p. 1620.
+- Day of the first Ostwald meeting; wedding day; day of the de Vries talk.
+- Any meeting with Pfeffer, Helmholtz or Raoult.
+- A statement by van 't Hoff of what he stood to lose.
+- Cohen, *Sein Leben und Wirken* (1912), which prints the correspondence: not opened (US-only access).
+
+**Exit and handoff for the chapter.** Exit: the factor i and Arrhenius's ions (L29-V06, V07), tested in Amsterdam in 1888 (V08–V10, V27). Handoff: the journal that carried both papers (V05, V23) and Ostwald (V04, V22). The chapter must not present a van 't Hoff–Pfeffer or van 't Hoff–Helmholtz meeting (V33, V34).
+
+## 7. Ledger (L29-V)
+| Id | Claim | Class | Locator | Quote | Access | Limitation |
+|---|---|---|---|---|---|---|
+| L29-V01 | born Rotterdam 30 Aug 1852 | H | Cohen p. 2 | — | OCR | pupil's biography |
+| L29-V02 | failed teaching search after doctorate | H | Cohen p. 23 | "Fortwährendes vergebliches Nachsuchen um eine Lehrerstelle war eine bittere Erfahrung für ihn" | OCR | |
+| L29-V03 | Utrecht Veterinary College, March 1876 | H | Walker p. 263, leaf 299 | "in March, 1876, he succeeded in becoming assistant" | IMG | Cohen says docent |
+| L29-V04 | Ostwald first met him 1890 | R | *Lebenslinien* II, about pp. 130–131 | "was bisher nicht geschehen war" | OCR | page not fixed |
+| L29-V05 | joint editorship on title page | D | ZPC 1 title | "herausgegeben von Wilh. Ostwald und J. H. van't Hoff" | OCR | |
+| L29-V06 | thanks for Arrhenius's letter | D | ZPC 1, 481–508 | "hätte nicht Arrhenius mich brieflich ... hingewiesen" | SEC | p. 501, read in `ch29-osmotic.md`; no date printed there |
+| L29-V07 | letter 30 March 1887 | H | van den Berg | "Die Verhandlung hat mir nämlich ..." | SEC | no page |
+| L29-V08 | substances chosen for purity | D | ZPC 2, 491, leaf 506 | "mit besonderer Rücksicht auf ihre Reinheit ausgewählt" | IMG | |
+| L29-V09 | van 't Hoff helped Arrhenius in practical and theoretical questions | D | ZPC 2, 491–492, leaves 506–507 | "mir sowohl in praktischen wie in theoretischen Fragen beigestanden hat" | IMG | |
+| L29-V10 | interest and stimulus | D | ZPC 2, 295, leaf 308 | "vielfach zu dieser Arbeit angeregt worden bin" | IMG | |
+| L29-V11 | Kolbe attack by name | D | J. prakt. Chem. 15, 474, leaf 485 | "Ein Dr. J. H. van't Hoff, an der Thierarzneischule zu Utrecht angestellt" | IMG | |
+| L29-V12 | printed reply existed | D | J. prakt. Chem. 16, 467 | "S. 1620 ... Homerischen Helden" | IMG leaf 476 | author Kolbe per Rocke |
+| L29-V13 | reply's words | H | Rocke ch. 13, note 52 | English only | SEC | German NO |
+| L29-V14 | no word about the tetrahedron with Le Bel | R | Walker p. 260, leaf 296 | "we never exchanged a word about the tetrahedron there" | IMG | Walker's English |
+| L29-V15 | Arrhenius "personally unknown" at review | H | Walker p. 266, leaf 302 | "at that time personally unknown to van't Hoff" | IMG | |
+| L29-V16 | no acquaintance with Raoult | R | Raoult Lecture p. 57, leaf 71 | "only occasionally corresponded with him" | IMG | |
+| L29-V17 | de Vries gave Pfeffer's data | R | Cohen pp. 29–32 | "machte mich mit Pfeffer's Bestimmungen bekannt" | OCR | |
+| L29-V18 | illness began October 1906 | R | Walker pp. 270–271, leaves 306–307 | "In October came the first indications" | IMG | |
+| L29-V19 | death 1 March 1911 | H | Walker p. 271, leaf 307 | "On the evening of March 1st, 1911, he died peacefully." | IMG | |
+| L29-V20 | Berlin move spring 1896 | H | Walker p. 270, leaf 306 | "in the spring of 1896, moved to Berlin" | IMG | |
+| L29-V21 | Pettersson replied 29 June 1885 | D | Stockholm memoir p. 49 | "en lui communiquant la valeur que j'attendais" | SEC | through `ch29-osmotic.md` |
+| L29-V22 | van 't Hoff chose Ostwald's journal plan over Voss's | H | van den Berg `item%3A3214883` (O1) | — | SEC | no page |
+| L29-V23 | Ostwald told Gibbs of the joint journal, 26 April 1887 | D | EVIDENCE.md near line 82378 (O3) | — | SEC | project record |
+| L29-V24 | Ostwald asked van 't Hoff to pass on the dilution law, January 1888 | H | van den Berg `item%3A3214885` (O4) | — | SEC | no page |
+| L29-V25 | Ido quarrel, January 1911 | H | van den Berg `item%3A3214883` (O6) | — | SEC | no page |
+| L29-V26 | Arrhenius at the laboratory 28 January to April 1888 | H | van den Berg `item%3A3214885` (A4, A8) | — | SEC | no page |
+| L29-V27 | van 't Hoff and Reicher confirm the dilution law | D | ZPC 2, 777–781, leaves 808–812 (A7) | "die treffliche Bestätigung ... welche hiermit das Ostwaldsche Verdünnungsgesetz erfahren hat" | IMG (pp. 777, 781) | |
+| L29-V28 | Wislicenus wrote to Kolbe, 24 November 1877 | H | Rocke ch. 13 note 51 | — | SEC | letter not seen |
+| L29-V29 | van 't Hoff reprinted Kolbe's attack in 1887 | D | *Dix années*, preface, Utrecht full text | "C'était le début" | SEC (text copy) | page not verified |
+| L29-V30 | dedication of *Dix années* to Le Bel | D | same | "En témoignage de ma respectueuse affection" | SEC (text copy) | page not verified |
+| L29-V31 | Davy Medal 1893 to van 't Hoff and Le Bel | D | *Nature* 49 (1893) 63–67 | "the Davy Medal to Messrs. J. H. van't Hoff and J. A. Le Bel" | SEC | Cohen prints 1894 |
+| L29-V32 | professor at 25, not 26 | REC | birth date and June 1878 | — | REC | Walker p. 264 prints 26 |
+| L29-V33 | no tie found with Pfeffer | H | searches above | — | NO | absence in what was searched |
+| L29-V34 | no tie found with Helmholtz | H | searches above | — | NO | absence in what was searched |
+
+## Chapter 29 source briefs
+
+### BRIEF-common.md
+
+# Chapter 29. Van 't Hoff and dilute solutions
+
+Read the Chapter 29 entry in CHAPTER-LIST.md, the van 't Hoff inventory in EVIDENCE.md Part 4, REPORT 4.2 (roughly lines 1992–2025), and PIPELINE.md. The chapter asks what thermodynamics says about chemical equilibrium, what it leaves to rates, and how the same balance can be applied to a dilute solution behind a selective wall. Chapter 18 supplies reversible heat and work, Chapter 27 the chemical-potential comparison and electrical work, and Chapter 10 the older gas-law background. Chapter 30 takes up the empirical factor i and individual rate laws.
+
+| Task | Exclusive result IDs | Report |
+|---|---|---|
+| dynamics | E:vantHoff:R1–R5 | ch29-dynamics.md |
+| osmotic | E:vantHoff:R6, R8 | ch29-osmotic.md |
+| measurements | E:vantHoff:R7 | ch29-measurements.md |
+| lives | life sheets, dated personal acts, transmission and image register | ch29-lives.md |
+
+Report in `.ignore/step6/ch29/`, preserve incremental files in `parts-<task>/`, and place numerical checks in `code/ch29/step6-checks/<task>/`. Use TEMP/claude/s/ch29/<task>/ for source files. Mark access IMG, OCR, REC, SEC, or NO. Quote a claimed personal act from the witness and label a contemporary document, later recollection, or historian's account. A citation or resemblance does not establish an encounter. Record dates of presentation, period-issue, title page and author's dateline separately. Use public-domain or PDM files for images. The existence of a scan does not establish reuse rights.
+
+Keep rate constant and equilibrium quotient separate. Define signs and standard states. Distinguish the author’s approximate 2 cal mol⁻¹ K⁻¹, historical gravitational energy units, and modern unit conversions. Never assign measured uncertainty from printed precision alone. Separate colligative measurements and rate-law correlations from exact identities under stated model assumptions. Leave i empirical here and give Chapter 30 the interpretation to test.
+
+### BRIEF-paper.md
+
+# Paper report
+
+Use PIPELINE.md S6b and EVIDENCE.md REPORT 8.1 as the report model. Begin with `STATUS: PARTIAL` and set `STATUS: COMPLETE` when the named witnesses, claims, checks and unresolved items are recorded. Give the original author, title, imprint or issue, printed page, PDF or scan leaf, and stable link. Record readings and short original-language evidence with translation where useful. A modern translation is a distinct witness.
+
+For a measured result give the apparatus or measurement equation, observations with original units, inference, and known uncertainty or missing uncertainty. Recompute examples with independent runnable Python checks ending in PASS. Separate theory and observation in the data tables. Distinguish a historical author's argument, exact statements within their premises, and modern repairs. Flag discrepancies and explain which reading is best supported.
+
+Use compact ledger entries with an ID, claim, evidence/tie classification, exact locator, quoted phrase or rule, and limitations. Scope technical connections by reading the actual pages. Document open searches and candidate episode handoffs. Leave shared files and chapter plan to S6c.
+
+### TASK-dynamics.md
+
+# Études (1884). Rates, mobile equilibrium, work of affinity
+
+Own E:vantHoff:R1–R5, `ch29-dynamics.md`, `parts-dynamics/`, and `code/ch29/step6-checks/dynamics/`. Use ledger prefix L29-D. Open the [1884 Amsterdam first printing](https://archive.org/details/etudesdedynamiqu00hoff), especially pp. 83–97, 112–118, 124–176, 177–203. Map printed pages to scan leaves. Check the work and sign language and the original derivation behind the cross-reference at p. 115. Tabulate at least a sample sufficient to recompute the fit examples and distinguish reported series sizes from precision.
+
+Derive the rate ratio at kinetic balance and the thermodynamic derivative for a dimensionless equilibrium constant. Give constant-volume/concentration and constant-pressure/distinct standard states separately. Show the sign of cooling or heating and the undetermined common temperature dependence of the individual rates. Compare the empirical A/T²+B forms with Arrhenius’s 1889 critique only at the boundary, with source and no duplicate Chapter 30 proof. Reconstruct maximum reversible work or affinity near a transition using the author's signs and the stability of the chosen branches. Identify when a linear result follows or needs heat-capacity assumptions. Open the electrical example and trace its relation to Chapter 27.
+
+### TASK-osmotic.md
+
+# Reversible osmotic pressure and the empirical factor
+
+Own E:vantHoff:R6 and R8, `ch29-osmotic.md`, `parts-osmotic/`, and `code/ch29/step6-checks/osmotic/`. Use ledger prefix L29-O. Open [Z. phys. Chem. 1 (1887), pp. 481–508](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1), locate sections IV, V, X and the September dateline. Seek original Archives néerlandaises vol. 20 pp. 239–302 (1885/86 witnesses) and the three Stockholm papers (meeting 14 October 1885, Stockholm title 1886, check number 7 or 17). Establish independently which venue printed which result. Compare Bredig 1900 only as a later edition. If another contributor finds a primary route, record which witness you independently saw.
+
+Read the reversible cycle and selective wall exactly, and derive the modern ideal-dilute result from the solvent chemical potential with approximations and partial molar volume. Reconstruct 845, 845.05 and its historical units and pressure work. Transcribe the exact credit to Arrhenius, with the vital distinction between the printed acknowledgment and the date/contents of any extant original letter (the lives researcher owns correspondence provenance). Keep i empirical here. R7 owns primary data comparisons, with which the technical result should join.
+
+### TASK-measurements.md
+
+# The osmotic-pressure comparisons
+
+Own E:vantHoff:R7, `ch29-measurements.md`, `parts-measurements/`, and `code/ch29/step6-checks/measurements/`. Use ledger prefix L29-M. Open sections VI–VIII and adjacent comparisons in [Z. phys. Chem. 1 (1887), pp. 481–508](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1). Seek [Pfeffer, Osmotische Untersuchungen (1877)](https://archive.org/search?query=title%3A%22Osmotische+Untersuchungen%22+AND+creator%3APfeffer), original van 't Hoff citations for de Vries's isotonics, and Raoult's original freezing/vapour-pressure sources. Record who measured the numbers and who normalized them. Take a tractable full table or representative rows sufficient to verify each of the three distinct collaborations/comparisons, without assuming personal contact.
+
+Compare osmotic-pressure units, temperature and dilute concentration law. Recover the connection to solvent vapour pressure and freezing depression with all approximations explicit. Explain the role of fusion enthalpy and concentration units, and specify rounding and unmeasured systematic uncertainty. Compare discrepant numbers across papers and tables explicitly. The osmotic task owns derivation of R6 and the empirical i statement R8, and the dynamics task owns the 1884 rate-test tables.
+
+### TASK-lives.md
+
+# People, meetings, correspondence and images
+
+Own `ch29-lives.md`, `parts-lives/`, and `code/ch29/step6-checks/lives/`. Use ledger prefix L29-V. Use BOOK-DESIGN.md §3.5 for van 't Hoff's dated whole-life events, setback with outcome, change and stakes. Give date, place and source labels for each. Trace training, jobs and scientific/industrial stakes, late years and death. Cover supporting Pfeffer, Raoult, Helmholtz, Ostwald, Arrhenius and briefly Le Bel where tied to this chapter.
+
+Seek event-level documents for van 't Hoff–Ostwald's journal and personal contacts, Arrhenius's letter explaining i and work with van 't Hoff in 1888, and any confirmed visit, reply, assistance, disagreement or appointment among these people. Do not merge parallel stereochemistry with collaboration, printed measurement use with a meeting, or 1887 letter acknowledgment with a manuscript dated by inference. If Kolbe's attack enters, separate his statements from reception and the text of a verified reply. Check the 1877, 1882, 1884–88 dates, including separate presentation/issue witnesses for Stockholm and the Archives, and give a source-backed exit and handoff.
+
+Propose at least a portrait, first-print title and device or experiment document. Give maker, actual date or uncertainty, archive and page, PD/PDM basis and caveat per candidate. Keep images and downloads outside ROOT at this stage.

@@ -2,9 +2,9 @@
 
 Read CH29-PLAN.md, CH29-FRAME.md and EVIDENCE.md Part 33. The dynamics and osmotic reports remain reproducible by the scripts in code/ch29/step6-checks. Cite the first prints with their page, and give presentation date, issue date, title-page year and author's dateline as separate things. Earlier work on the people is in LIVES.md.
 
-WAIT (integration): first lines of the four reports in EVIDENCE.md, first line of the ledger block in LEDGER.md and of the life block in LIVES.md.
+The four reports are in EVIDENCE.md Part 33, the ledger block for Chapter 29 in LEDGER.md and the life block in LIVES.md.
 
-The working scans are in ~/AppData/Local/Temp/claude/s/ch29/. The core person is van 't Hoff. Pfeffer, Raoult, Helmholtz, Ostwald and Arrhenius each contribute the documented act stated in the relevant section; Le Bel enters briefly. WAIT (lives): van Valkenburg, Reicher, Schwab, Pettersson, de Vries and the dated acts.
+The working scans are in ~/AppData/Local/Temp/claude/s/ch29/. The core person is van 't Hoff. Pfeffer, Raoult, Helmholtz, Ostwald and Arrhenius each contribute the documented act stated in the relevant section; Le Bel enters briefly. Also: van Valkenburg (the dedication), Reicher (experiments; 1888 test of the dilution law), Schwab (rate data), Pettersson (reply of 29 June 1885) and de Vries (who told van 't Hoff of Pfeffer's numbers, recalled in 1893, type R). The dated acts are in CH29-PLAN.md.
 
 ## Rules
 

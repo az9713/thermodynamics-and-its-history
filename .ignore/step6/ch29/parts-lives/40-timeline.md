@@ -32,7 +32,9 @@
 | Mar 1888 | Arrhenius's isohydric paper, "Amsterdam, im März 1888" | author | D |
 | Sep 1888 | Van 't Hoff and Reicher dateline | author | D |
 | Sep 1890 | Leeds meeting; first meeting with Ostwald shortly before | act | R |
-| 1894 | Davy Medal; Berlin lecture on how the theory of solutions arose | act | H |
+| Nov 1893 | Davy Medal, with Le Bel (award announced 16 Nov 1893) | announcement | D |
+| Dec 1893 | Berlin lecture on how the theory of solutions arose | delivered | H |
+| Christmas 1894 | Planck brings the Berlin offer | act | H |
 | 17 Mar 1896 | Farewell in Amsterdam | act | H |
 | spring 1896 | Move to Berlin | act | H |
 | Dec 1901 | First Nobel Prize in Chemistry, Stockholm | act | H |

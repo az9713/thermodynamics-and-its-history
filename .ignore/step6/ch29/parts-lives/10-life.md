@@ -19,15 +19,17 @@ Main sources: E. Cohen, *Jacobus Henricus van't Hoff* (Leipzig: Engelmann, 1899;
 - 1877: German edition *Die Lagerung der Atome im Raume* (Vieweg; translator F. Herrmann; preface by Wislicenus). Kolbe's attack followed (section 2.3).
 
 ### 1.3 Amsterdam (mark "change")
-- The Athenaeum became a university on 16 October 1877; van 't Hoff became lecturer there (Cohen pp. 25–26; Walker: September 1877). The two sources differ by month; 16 October is the date of the university, not a printed appointment date.
-- 1878: professor of chemistry, mineralogy and geology (Walker: June 1878). Born 30 August 1852, he was 25 in June 1878. A statement that he was professor "at 26" does not fit June 1878.
-- 11 October 1878: inaugural lecture "Phantasie in der Wissenschaft" (Imagination in science), which opens with Kolbe's criticism (Cohen pp. 25–26; OCR; I did not see the lecture itself).
-- About six months after the appointment (Walker) he married Johanna Francina (Jenny) Mees, daughter of a Rotterdam merchant (Cohen p. 28; Walker; OCR). Four children (Ostwald, R, section 2.1). Wedding day: not found.
+- **The change:** from a post at a veterinary school (1876–1877) to a university chair (1878), which he held in Amsterdam for eighteen years (Walker p. 264; IMG, leaf 300).
+- Walker p. 264 (H): lecturer at the Town College of Amsterdam in September 1877, "which a month later was raised to the dignity of a State University" (Cohen pp. 25–26 gives 16 October 1877; OCR).
+- Professor of chemistry, mineralogy and geology in June 1878. Walker p. 264 prints "at the age of twenty-six". That is wrong for June 1878: born 30 August 1852, he was 25.
+- About six months after the appointment (Walker) he married Johanna Francina (Jenny) Mees, daughter of a Rotterdam merchant (Walker p. 264, IMG; Cohen p. 28, OCR). Four children (Ostwald, R, section 2.1). Wedding day: not found.
 - 1884: *Études de dynamique chimique* (Amsterdam: Frederik Muller).
-- 14 October 1885: presentation to the Swedish Academy of the memoir later printed with imprint 1886 (see `ch29-osmotic.md`). Cohen p. 32 prints "14. Oktober 1886"; that year conflicts with the primary record.
+- 14 October 1885: presentation to the Swedish Academy of the memoir later printed with imprint 1886 (see `ch29-osmotic.md`). Cohen p. 32 prints "14. Oktober 1886" (IMG, leaf n45); that year conflicts with the title leaf of the memoir.
 - 1887: co-founder of the *Zeitschrift für physikalische Chemie* (section 2.1); paper on osmotic pressure in its Heft 9, issued 21 October 1887.
 - July 1887: offer from Leipzig; the Amsterdam council voted a new laboratory, built by 1891; he stayed (Cohen pp. 37–44; OCR).
-- 1889 honorary member of the German Chemical Society; 1893 declined a call from another Dutch university; 1894 Davy Medal (London), lectures in Berlin (10 December) and Paris (17 December); at Christmas 1894 Planck came to offer the Berlin physics chair, which he declined (Cohen pp. 37–44; OCR).
+- 1889 honorary member of the German Chemical Society; 1893 declined a call from another Dutch university (Cohen pp. 37–44; OCR).
+- 1893: Davy Medal of the Royal Society, jointly with Le Bel, "in recognition of their introduction of the theory of asymmetric carbon" (*Nature* 49 (16 November 1893) 63–67; D; SEC, search extract). Lecture in Berlin, "Wie die Theorie der Lösungen entstand", December 1893 (Cohen, OCR). **Cohen p. 40 (OCR) puts the London journey and the lectures of 10 and 17 December in 1894. The 1893 *Nature* notice shows that the medal year is 1893. Do not print 1894.** 10 and 17 December were Sundays in 1893 and Mondays in 1894.
+- Christmas 1894: Planck came to offer the Berlin physics chair; van 't Hoff declined (Cohen pp. 37–44; OCR).
 
 ### 1.4 Berlin, late years, death
 - April 1895: address at the Dutch Naturalists' Congress asking for posts whose duty is research (Cohen; Walker pp. 269–270). In spring 1895 such a post was offered in Berlin (Walker p. 270; IMG).

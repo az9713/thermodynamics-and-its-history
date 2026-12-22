@@ -10,7 +10,7 @@ The [plotting program](../code/ch29/figures.py) computes every plotted number an
 
 **Caption.** Modern reconstruction. The dated works and acts of this chapter. Entries known only to the year stand beside the middle of that year. Positions are to scale in time; the labels are spread to stay legible.
 
-## [two-rates.svg](fig/two-rates.svg) (29.2)
+## [two-rates.svg](fig/two-rates.svg) (29.3)
 
 **Text alternative.** Two pairs of rate curves against temperature, one pair for each choice of a common factor h(T). The logarithm of their ratio is the same curve for both choices.
 
@@ -42,6 +42,6 @@ The [plotting program](../code/ch29/figures.py) computes every plotted number an
 
 ## [seven-comparisons.svg](fig/seven-comparisons.svg) (29.8)
 
-**Text alternative.** Coefficients computed from the i values beside the coefficients found, for six of the seven comparisons, and the near-constant quantities of Ostwald’s zinc sulphide runs.
+**Text alternative.** Coefficients computed from the i values for six of the seven comparisons, beside the coefficients found or, in cases 1 and 3, the coefficient of Guldberg and Waage’s formula, and the near-constant quantities of Ostwald’s zinc sulphide runs.
 
-**Caption.** Modern reconstruction of the seven comparisons of 1887 (pp. 505–508). Above: coefficient computed from the i values beside the one found. For cases 1 and 3 the comparison value is the simple coefficient of Guldberg and Waage’s formula. Below: case 4, where the test is that a quantity stays constant on dilution.
+**Caption.** Modern reconstruction of the seven comparisons of 1887 (pp. 505–508). Above: coefficient computed from the i values beside the one found. Cases 1 and 3 compare with the coefficient of Guldberg and Waage’s formula, not with a measurement. Below: case 4, where the test is that a quantity stays constant on dilution.

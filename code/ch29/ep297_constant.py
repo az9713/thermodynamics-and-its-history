@@ -31,7 +31,7 @@ assert round(100 * (R / his_R_to_si() - 1), 1) == 0.3
 assert round(R_H / J_H, 6) == 1.997754 and round(R_H / J_H_1885, 6) == 1.995160
 assert round(100 * (1 - R_H / J_H / 2), 2) == 0.11
 assert round(846.05 / 423.55, 6) == 1.997521
-assert round(100 * (2 / 9000) / 1, 3) == 0.022
+assert round(100 * (RHO_H2_B - RHO_H2_A) / RHO_H2_A, 3) == 0.022
 
 # Z p. 493
 c = 2 / 342 / 100.6 * 1000
@@ -48,8 +48,6 @@ assert round(505 / 760, 3) == 0.664 and round(50.5 / 760, 3) == 0.066
 assert round(100.6 / 99.6, 4) == 1.0100 and round(100 * 100 / 101, 1) == 99.0
 assert round(100.6 * 100 / 101, 1) == 99.6
 # Pfeffer
-for p, T, q in [("a", (32.0, 14.2), (54.4, 51.0)), ("b", (22.0, 6.8), (54.8, 50.5)), ("c", (36.0, 15.5), (56.7, 52.0))]:
-    pass
 pr = [54.4 / 51.0, 54.8 / 50.5, 56.7 / 52.0]
 tr = [305 / 287.2, 295 / 279.8, 309 / 288.5]
 assert [round(x, 3) for x in pr] == [1.067, 1.085, 1.090]
@@ -83,7 +81,7 @@ assert [round(v / 1.88, 3) for v in tab.values()] == [1.000, 1.053, 1.074, 1.074
 assert [round(v / 2, 3) for v in tab.values()] == [0.940, 0.990, 1.010, 1.010, 0.940, 0.980]
 
 # vapour
-assert round(101 / 18, 1) == 5.6 and round(18 / (101), 4) == round(1 / (101 / 18), 4)
+assert round(101 / 18, 1) == 5.6
 d6 = 0.006
 assert round(100 * (1 - d6 / -log(1 - d6)), 2) == 0.30
 assert round(1 / (5.6 * 342), 6) == 0.000522
@@ -95,6 +93,7 @@ CR = [(18, .185, .0102), (137.5, 1.49, .0108), (76, .80, .0105), (154, 1.62, .01
       (58, .59, .0101), (32, .33, .0103)]
 for M, K, q in CR:
     eq(f"K/M {M}", K / M, q, 4)
+assert [round(K / M, 4) for M, K, q in CR] == [.0103, .0108, .0105, .0105, .0109, .0106, .0106, .0105, .0108, .0096, .0102, .0103]
 m = mean([K / M for M, K, q in CR])
 assert round(m, 5) == 0.01047 and round(100 * (m / 0.01 - 1)) == 5
 assert [round(1 / (100 + n), 4) for n in (4, 5)] == [0.0096, 0.0095]
@@ -133,6 +132,20 @@ obs = [13.05, 12.88, 12.89]
 assert round(mean(obs), 2) == 12.94 and round(sem(obs), 3) == 0.055
 assert round(13.2 - mean(obs), 2) == 0.26 and round(100 * (13.2 - mean(obs)) / 13.2) == 2
 
+# percent read per 100 g of solution: gas column x 1.0100
+old = [100 * (a - g) / g for _, _, a, g, _ in T12]
+new = [100 * (a - g * 1.0100) / (g * 1.0100) for _, _, a, g, _ in T12]
+assert [round(x, 1) for x in new] == [-1.1, 0.5, -2.6, -1.3, 1.8, -2.2, 0.5]
+assert all((x > 0) == (y > 0) for x, y in zip(old, new))
+assert round(mean(old), 1) == 0.4 and round(mean(new), 1) == -0.6
+# pressure ratio over temperature ratio; repeat-run spread in one cell
+assert [round(100 * (a / b - 1), 1) for a, b in zip(pr, tr)] == [0.4, 2.9, 1.8]
+assert round(100 * (53.8 / 53.2 - 1), 1) == 1.1
+# A p. 277: its isotonic i values are the coefficients divided by 1.88, not by 2
+A277 = {"invert": 1, "malic": 1.05, "tartaric": 1.07, "citric": 1.07, "Mg malate": 1, "MgSO4": 1.04}
+assert all(round(tab[k] / 1.88, 2) == v for k, v in A277.items())
+assert not all(round(tab[k] / 2, 2) == v for k, v in A277.items())
+assert [round(100 * (1 - x / 1.84)) for x in (1.63, 1.78)] == [11, 3]
 print("differs from print:", sorted(miss))
 assert miss == {"calc 13.7", "calc 14.2", "i 13.7", "K/M 18", "K/M 109", "K/M 58",
                 "Z acetic", "Z formic", "S water", "S acetic", "S formic"}, sorted(miss)

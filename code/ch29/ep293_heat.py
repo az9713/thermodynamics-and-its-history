@@ -1,8 +1,8 @@
-"""Chapter 29.3: d ln K / dT, the piston cycle, N2O4 from densities and from
+"""Chapter 29.3: d ln K / dT, the 1885 proof, the piston cycle, N2O4 from densities and from
 calorimetry, rounding interval, averaging of the two-point slope. Prints PASS."""
 
 from itertools import product
-from math import isclose, log
+from math import exp, isclose, log, sqrt
 
 R = 8.31446261815324             # J/(mol K)
 CAL = 4.184                      # J per small calorie
@@ -42,9 +42,15 @@ def densities():
     print(f"Delta U = {dU:.0f} J/mol")
     q273 = slope_heat(2.65, 26.7, 1.65, 111.3, zero=273.15)
     print(f"q with 273.15: {q273:.1f}")
-    dH = dU + R * (T1 * T2) ** 0.5
-    print(f"Delta H at {(T1 * T2) ** 0.5:.1f} K = {dH:.0f} J/mol; "
-          f"Delta n R T / Delta U at 300 K = {R * 300 / dU:.4f}")
+    K_p = [4 * x * x / (1 - x * x) * 101325 / 1e5 for x in (x1, x2)]
+    dH = R * log(K_p[1] / K_p[0]) / span
+    T_bar = log(T2 / T1) / span
+    assert isclose(dH, dU + R * T_bar, rel_tol=1e-12)
+    print(f"Kp={K_p[0]:.4f}, {K_p[1]:.2f}: mean Delta H = {dH:.0f} J/mol, R Tbar = {R * T_bar:.0f} J/mol")
+    print(f"Delta n R T / Delta U at 300 K = {R * 300 / dU:.4f}")
+    his = 423.55 * G0 / 1000
+    print(f"AR: 845.05/423.55 = {845.05 / KGFM_PER_KCAL:.4f}, 846.05/423.55 = {846.05 / KGFM_PER_KCAL:.4f}; "
+          f"2 against R in 423.55 calories: {R / his / 2 - 1:.4%}")
     return q
 
 
@@ -125,10 +131,58 @@ def derivatives_and_cycle():
     print(f"cycle: sum of Q/T between {Ta} and {Tb} K = {total:.2e}; W(Ta)={W(Ta):.1f} J, W(Tb)={W(Tb):.1f} J")
 
 
+def memoir_proof():
+    """Steps of the 1885 proof (pp. 19-20), checked on ideal N2O4 = 2 NO2.
+    SI units, so A = 1. P and S come from x(T, V); q is never read off the result."""
+    C1, C2 = 70.0, 40.0          # J/(mol K), constant volume, illustrative
+    T0, u1, u2, s1, s2 = 300.0, 10000.0, 33000.0, 300.0, 240.0
+    n1, n2 = 1, 2                # molecules in the two systems
+
+    def u(T):                    # molar energies of N2O4 and NO2
+        return u1 + C1 * (T - T0), u2 + C2 * (T - T0)
+
+    def s0(T):                   # molar entropies at c0 = 1000 mol/m3
+        return s1 + C1 * log(T / T0), s2 + C2 * log(T / T0)
+
+    def lnK(T):                  # K = (x/V)^2 / ((1-x)/V), V in m3, = Kc c0 / 4
+        (a, b), (sa, sb) = u(T), s0(T)
+        return -((2 * b - a) - T * (2 * sb - sa)) / (R * T) - 1 + log(1000 / 4)
+
+    def x(T, V):                 # root of x^2 = K V (1 - x)
+        y = exp(lnK(T)) * V
+        return (sqrt(y * y + 4 * y) - y) / 2
+
+    def P(T, V):
+        return R * T * (n1 * (1 - x(T, V)) + n2 * x(T, V)) / V
+
+    def S(T, V):
+        z, (sa, sb) = x(T, V), s0(T)
+        N1, N2 = 1 - z, 2 * z
+        return N1 * (sa - R * log(N1 / V / 1000)) + N2 * (sb - R * log(N2 / V / 1000))
+
+    for T, V in ((300.0, 0.03), (340.0, 0.06), (380.0, 0.2)):
+        hT, hV = 1e-3, V * 1e-5
+        dT = lambda f: (f(T + hT, V) - f(T - hT, V)) / (2 * hT)
+        dV = lambda f: (f(T, V + hV) - f(T, V - hV)) / (2 * hV)
+        z = x(T, V)
+        q = 2 * u(T)[1] - u(T)[0]                    # heat of 1 unit -> 2 NO2
+        dQdV = T * dV(S)
+        dlnK = (lnK(T + hT) - lnK(T - hT)) / (2 * hT)
+        lam = n2 / z + n1 / (1 - z)
+        assert isclose(dQdV, T * dT(P), rel_tol=1e-6)                     # relation (5)
+        assert isclose(q * dV(x), dQdV - P(T, V), rel_tol=1e-6)           # heat step
+        assert isclose(q * dV(x), T * T * dT(lambda t, v: P(t, v) / t), rel_tol=1e-6)
+        assert isclose(dV(x), (n2 - n1) / (V * lam), rel_tol=1e-6)        # partials
+        assert isclose(dT(x), dlnK / lam, rel_tol=1e-6)
+        assert isclose(dlnK, q / (R * T * T), rel_tol=1e-6)               # result
+        print(f"memoir proof at T={T}, V={V}: x={z:.4f}, q={q:.0f} J, dlnK/dT={dlnK:.6f}")
+
+
 if __name__ == "__main__":
     densities()
     rounding()
     calorimetry()
     averaging()
     derivatives_and_cycle()
+    memoir_proof()
     print("PASS")

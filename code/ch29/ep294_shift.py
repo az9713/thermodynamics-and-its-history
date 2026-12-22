@@ -59,6 +59,12 @@ def fits():
         print(f"other form through same rows: worst {worst_g:.1%}")
         print(f"rms of ln residual, least squares: exponential {least_squares(rows, 'exp'):.4f} inverse {least_squares(rows, 'inv'):.4f}")
         assert worst_p < .02
+    # printed constants against rows of the print
+    assert round(log10(.217) - .0404 * 130, 5) == -5.91554
+    a_acid, b_acid, _ = two_point(ACID, (130, 80), "inv")
+    assert round(a_acid, 2) == 11.70 and round(b_acid) == 5771
+    print("salt constant from the 130 row: %.5f; dibromo from the 101 and 70.1 rows with B=0.0412: %.5f %.5f"
+          % (log10(.217) - .0404 * 130, log10(.0138) - .0412 * 101, log10(.000734) - .0412 * 70.1))
     assert isclose(FITS[1][2](90), .005253636, rel_tol=1e-6)
     print("p. 113, 90 C: printed 0.0525, formula %.6f, observed 0.00499, ratio printed/formula %.3f"
           % (FITS[1][2](90), .0525 / FITS[1][2](90)))

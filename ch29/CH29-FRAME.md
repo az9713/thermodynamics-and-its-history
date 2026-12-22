@@ -10,7 +10,7 @@ His book of 1884 obtains from the balance of two rates an equation for the way t
 
 ### Starting quantities
 
-Chapter 10 gives Avogadro's hypothesis, and Chapter 13 (§13.6) the law of ideal gases in the form $pV=nRT$. Chapter 18 gives reversible heat, work and entropy. Chapter 27 gives the chemical potential, the condition of equilibrium among substances that can change into one another, and the electrical work of a cell. Van 't Hoff's own units are kilogram-calories, kilogram-force metres and a quantity of substance equal to its molecular weight in kilograms; each section states the conversion where it uses them.
+Chapter 10 gives Avogadro's hypothesis, and Chapter 13 (§13.6) the law of ideal gases in Clapeyron's form $pv=R(267+t)$, with $R$ taken for the weight considered. Chapter 18 gives reversible heat, work and entropy. Chapter 27 gives the chemical potential, the condition of equilibrium among substances that can change into one another, and the electrical work of a cell. Van 't Hoff's own units are kilogram-calories, kilogram-force metres and a quantity of substance equal to its molecular weight in kilograms; each section states the conversion where it uses them.
 
 | Symbol | Quantity | Meaning or units |
 |---|---|---|
