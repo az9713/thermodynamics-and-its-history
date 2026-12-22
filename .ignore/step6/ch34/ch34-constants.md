@@ -213,7 +213,7 @@ Level: a PhD reader can check every step. Proof status: steps 2, 3 are derivatio
 | datum | from | citation as printed | opened |
 | S_100 - S_0 = 0,0731 W/cm^2 | Kurlbaum | Wied. Ann. 65. p. 759. 1898 | IMG, whole paper |
 | lambda_m theta = 2940 mu grad | Lummer and Pringsheim | Verh. 2. p. 176. 1900 | IMG pp. 175-176 |
-| entropy of a monatomic gas | Boltzmann | Wien. Ber. (II) 76. p. 428. 1877 (A10 also p. 373) | not opened (chapter 28 record) |
+| entropy of a monatomic gas | Boltzmann | Wien. Ber. (II) 76. p. 428. 1877 (A10 also p. 373) | not opened by this task; p. 428 read on the image in the report `ch34-element.md` |
 | 640.10^21 | O. E. Meyer | Kinet. Theorie, 2. Aufl. p. 337. 1899 | English ed. p. 335 IMG; German not opened |
 | N = 2,1.10^19; alpha = 2,65.10^-16 | Drude | Ann. 1. p. 578. 1900 | IMG |
 | 1,29.10^-10 | Richarz | Wied. Ann. 52. p. 397. 1894 | IMG |
@@ -243,7 +243,7 @@ Persons: all are "use of work" (data or comparison values); no tie is shown by t
 - Erratum for Kurlbaum's 0,0731: not found (Wied. Ann. 65 pp. 746-760; machine text of Wied. Ann. 67 searched for 0,0731, 0,0734, 5,32; Verh. 14 pp. 576-580; one web search). Not searched: all other volumes.
 - Source and value of epsilon, R and H in Planck: not printed.
 - Uncertainty of h, k: not printed.
-- Boltzmann p. 428, Richarz pp. 395-396: not opened here.
+- Boltzmann p. 428: not opened here (read in the report `ch34-element.md`). Richarz pp. 395-396: not opened.
 - Wied. Ann. 67, 846 (1899) read in machine text in part; no numeric correction of sigma seen in the parts read.
 - Why Planck replaced Paschen's constant by L&P's 2940: no reason printed on the pages read.
 - Issue dates of the four main prints: not found on the pages read.

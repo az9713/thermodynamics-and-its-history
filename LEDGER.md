@@ -41705,3 +41705,1235 @@ The reports with each claim's access level are in EVIDENCE.md Part 37.
 - translation: "that the values of U_n, dU_n and ΔU_n are not at all sufficient to determine the entropy change in question, but that U itself must also be known." (by the agent)
 - edition opened: verhandlungende01goog, n213, IMG
 - limits: Planck calls this possible, though not easy to understand and hard to prove.
+
+# Chapter 35, "Statistical mechanics"
+
+The reports with each claim's access level are in EVIDENCE.md Part 39.
+
+## People, ties and images
+
+### L35-V01
+- claim: Einstein's first paper of the three is dated Bern, June 1902, and was received 26 June 1902.
+- class: date
+- source: A. Einstein, Kinetische Theorie des Wärmegleichgewichtes und des zweiten Hauptsatzes der Thermodynamik, Ann. Phys. (4) 9, 1902, p. 433; first printing
+- type: D
+- quote: "Bern, Juni 1902. (Eingegangen 26. Juni 1902.)"
+- translation: "Bern, June 1902. (Received 26 June 1902.)"
+- edition opened: https://archive.org/download/sim_annalen-der-physik_1902_9_2 n188, IMG
+- limits: none
+
+### L35-V02
+- claim: The second paper was received 26 January 1903.
+- class: date
+- source: A. Einstein, Eine Theorie der Grundlagen der Thermodynamik, Ann. (4) 11, 1903, p. 187; first printing
+- type: D
+- quote: "Bern, Januar 1903. (Eingegangen 26. Januar 1903.)"
+- translation: "Bern, January 1903. (Received 26 January 1903.)"
+- edition opened: https://archive.org/download/sim_annalen-der-physik_1903_11_1 n194, IMG
+- limits: the Cairn note says the article reached the Annalen on 28 January; the print says 26
+
+### L35-V03
+- claim: The third paper was signed Bern 27 March 1904 and received 29 March 1904.
+- class: date
+- source: A. Einstein, Zur allgemeinen molekularen Theorie der Wärme, Ann. (4) 14, 1904, p. 362; first printing
+- type: D
+- quote: "Bern, den 27. März 1904. (Eingegangen 29. März 1904.)"
+- translation: "Bern, 27 March 1904. (Received 29 March 1904.)"
+- edition opened: https://archive.org/download/sim_annalen-der-physik_1904_14_2 n157, IMG
+- limits: none
+
+### L35-V04
+- claim: Einstein wrote in 1910 (printed 1911) that he would not have published the papers of 1902 and 1903 if he had known Gibbs's book.
+- class: judgement in print
+- source: A. Einstein, Bemerkungen zu den P. Hertzschen Arbeiten, Ann. (4) 34, 1911, p. 176; first printing
+- type: R (written in October 1910 about 1902 and 1903)
+- quote: "Wenn mir das Gibbssche Buch damals bekannt gewesen wäre, hätte ich jene Arbeiten überhaupt nicht publiziert, sondern mich auf die Behandlung einiger weniger Punkte beschränkt."
+- translation: "If Gibbs's book had been known to me at that time, I would not have published those papers at all, but would have confined myself to the treatment of a few points."
+- edition opened: https://archive.org/download/sim_annalen-der-physik_1911_34_1 n187, IMG
+- limits: a statement about eight years (8.3 and 7.8) after the papers of 1902 and 1903, which are the only ones in the footnote on p. 175; one direction; not a tie
+
+### L35-V05
+- claim: Einstein thanked Besso for help and suggestions on the relativity paper.
+- class: tie
+- source: A. Einstein, Zur Elektrodynamik bewegter Körper, Ann. (4) 17, 1905, p. 921; first printing
+- type: D
+- quote: "mein Freund und Kollege M. Besso treu zur Seite stand"
+- translation: "my friend and colleague M. Besso stood loyally by me"
+- edition opened: https://archive.org/download/sim_annalen-der-physik_1905_17_5 n144, IMG
+- limits: outside the chapter's physics; dates the tie
+
+### L35-V06
+- claim: Einstein dedicated his 1905 thesis to Marcel Grossmann.
+- class: tie
+- source: A. Einstein, Eine neue Bestimmung der Moleküldimensionen, Inaugural-Dissertation Zürich, Bern, K. J. Wyss, 1905; first printing
+- type: D
+- quote: "Meinem Freunde Herrn Dr. Marcel Grossmann gewidmet"
+- translation: "Dedicated to my friend Dr Marcel Grossmann"
+- edition opened: https://www.research-collection.ethz.ch/entities/publication/c056a53d-2c2e-4034-8786-444320513126 PDF sheet 6, IMG
+- limits: none
+
+### L35-V07
+- claim: Grossmann, through his father, recommended Einstein to the Patent Office director.
+- class: tie
+- source: A. Einstein, Erinnerungen - Souvenirs, ETH centenary volume 1955, p. 147; first printing
+- type: R
+- quote: "Etwa ein Jahr nach Beendigung des Studiums empfahl er mich mit Hilfe seines Vaters an den Direktor (Haller) des Schweizerischen Patentamtes"
+- translation: "About a year after the end of the studies he recommended me, with his father's help, to the director (Haller) of the Swiss Patent Office"
+- edition opened: ETH-Bibliothek PDF Erinnerungen_1955_100JahreETHZ.pdf, image of p. 147, IMG
+- limits: a recollection printed in 1955, 53 years after the appointment
+
+### L35-V08
+- claim: The ETH examiners proposed diplomas for Einstein and Grossmann and not for Marić in July 1900.
+- class: act
+- source: Prof. A. Hurwitz to the Schulratspräsident, 27 July 1900, ETH archive
+- type: D
+- quote: "dagegen Frl. Maric nicht zu diplomiren"
+- translation: "but not to grant Miss Marić a diploma"
+- edition opened: ETH-Bibliothek Diplom_Einstein_ETHZ.pdf, IMG
+- limits: handwriting, read on the image at 160 dpi; Kurrent spelling "diplomiren"
+
+### L35-V09
+- claim: Einstein told Grossmann in April 1904 that he treats the atomistic theory of heat without the kinetic hypothesis.
+- class: quote
+- source: Einstein to M. Grossmann, 6 April 1904, CPAE vol. 5, Doc. 17, as quoted by J. Renn, Ann. Phys. (Leipzig) 14 Suppl., 2005
+- type: D
+- quote: "ich die atomistische Wärmelehre ohne die kinetische Hypothese"
+- translation: "I, the atomistic theory of heat without the kinetic hypothesis"
+- edition opened: https://www.physik.uni-augsburg.de/theo1/hanggi/History/Renn.pdf, SEC
+- limits: original letter not opened; the volume is closed
+
+### L35-V10
+- claim: Einstein wrote to Besso in January 1903 that he had sent off his paper on Monday.
+- class: tie
+- source: Einstein to M. Besso, Bern, Thursday [January 1903], Speziali No. 1
+- type: D
+- quote: quote not obtained (German not read)
+- translation: "I sent off my work on Monday in the end, after many modifications and corrections." (Christie's English)
+- edition opened: https://onlineonly.christies.com.cn/s/einstein-letters-friend-part-i/einstein-newly-married-man-1/42201, SEC
+- limits: translation, not the original; date of the letter is an editorial estimate
+
+### L35-V11
+- claim: Ehrenfest and Einstein first met in Prague in February 1912.
+- class: tie
+- source: D. van Delft, Albert Einstein in Leiden, Physics Today, April 2006, p. 57 ff.
+- type: H
+- quote: "They first met in February 1912 in Prague"
+- translation: -
+- edition opened: https://www.lorentz.leidenuniv.nl/history/einstein/vol59no4p57_62.pdf, SEC
+- limits: after the book's end; the diary was not read
+
+### L35-V12
+- claim: Ehrenfest took his doctorate under Boltzmann in Vienna on 23 June 1904.
+- class: tie
+- source: MacTutor, biography of Ehrenfest (O'Connor, Robertson); BWN (Casimir)
+- type: H
+- quote: "under Boltzmann's supervision"
+- translation: -
+- edition opened: https://mathshistory.st-andrews.ac.uk/Biographies/Ehrenfest/, SEC
+- limits: no document of the time read
+
+### L35-V13
+- claim: Gibbs died in New Haven on 28 April 1903.
+- class: date
+- source: H. A. Bumstead, Josiah Willard Gibbs, reprinted in Scientific Papers I, 1906, first page of the memoir
+- type: D
+- quote: "died in the same city, April 28, 1903"
+- translation: -
+- edition opened: https://archive.org/details/bub_gb_-neYVEbAm4oC PDF sheet 15, IMG
+- limits: reprint of 1906 of a 1903 text
+
+### L35-V14
+- claim: Einstein was technical expert III. class from 23 June 1902 at 3500 francs a year.
+- class: act
+- source: Eidgenössisches Institut für Geistiges Eigentum, FAQ
+- type: H
+- quote: "Einstein trat seine Anstellung als technischer Experte III. Klasse am 23. Juni 1902 an."
+- translation: "Einstein took up his post as technical expert III. class on 23 June 1902."
+- edition opened: https://www.ige.ch/de/ueber-uns/die-geschichte-des-ige/einstein/faq, SEC
+- limits: institution page; the Federal Council minute not opened
+
+## Gibbs, Elementary Principles in Statistical Mechanics, 1902
+
+### L35-G01
+- claim: The copyright leaf gives March 1902 as the month of publication.
+- class: date
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, copyright leaf; first printing.
+- type: D
+- quote: "Copyright, 1902, By Charles Scribner's Sons. Published, March, 1902."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n11, IMG
+- limits: US imprint; a separate London date not looked for
+
+### L35-G02
+- claim: Gibbs signed the preface at New Haven, dated December 1901.
+- class: date
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. xii; first printing.
+- type: D
+- quote: "New Haven, December, 1901"
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n17, IMG
+- limits: signature J. W. G.; time of composition of the text not stated
+
+### L35-G03
+- claim: Gibbs names Clausius, Maxwell and Boltzmann as the principal founders and gives Boltzmann (1871) the first explicit treatment of many systems, with 'perhaps'.
+- class: judgement in print
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. viii; first printing.
+- type: D
+- quote: "The explicit consideration of a great number of systems and their distribution in phase, and of the permanence or alteration of this distribution in the course of time is perhaps first found in Boltzmann's paper"
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n13, IMG
+- limits: Gibbs's judgement; not a tie
+
+### L35-G04
+- claim: Gibbs states that much of the matter of the book was obtained by those investigators.
+- class: judgement in print
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. x; first printing.
+- type: D
+- quote: "The matter of the present volume consists in large measure of results which have been obtained by the investigators mentioned above, although the point of view and the arrangement may be different."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n15, IMG
+- limits: none
+
+### L35-G05
+- claim: Density-in-phase is constant for a moving system if forces depend on coordinates, alone or with time.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. 9; first printing.
+- type: D
+- quote: "the density-in-phase is constant in time for the varying phases of a moving system; provided, that the forces of a system are functions of its co-ordinates, either alone or with the time."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n32, IMG
+- limits: the name Liouville is not in the book (pages read)
+
+### L35-G06
+- claim: Gibbs introduces the canonical distribution as the simplest case and does not derive it there.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. 33; first printing.
+- type: D
+- quote: "seems to represent the most simple case conceivable, since it has the property that when the system consists of parts with separate energies, the laws of the distribution in phase of the separate parts are of the same nature"
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n56, IMG
+- limits: a later argument from the microcanonical ensemble is on pp. 180-183
+
+### L35-G07
+- claim: Gibbs postpones the question whether the equal form of the equations proves thermodynamics.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. 45; first printing.
+- type: D
+- quote: "How far, or in what sense, the similarity of these equations constitutes any demonstration of the thermodynamic equations"
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n68, IMG
+- limits: none
+
+### L35-G08
+- claim: For large systems the energy deviations are in general not observable.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, pp. 74-75; first printing.
+- type: D
+- quote: "such ensembles would appear to human observation as ensembles of systems of uniform energy"
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n97-n98, IMG
+- limits: exception at critical values (phase change), p. 75
+
+### L35-G09
+- claim: Gibbs names the limit of the thin energy shell microcanonical.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. 115; first printing.
+- type: D
+- quote: "We shall call the limiting distribution at which we arrive by this process microcanonical."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n138, IMG
+- limits: none
+
+### L35-G10
+- claim: Gibbs states that the result of stirring depends on the order of two limits.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, pp. 145-146; first printing.
+- type: D
+- quote: "The case is evidently one of those in which the limit of a limit has different values, according to the order in which we apply the processes of taking a limit."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n168-n169, IMG
+- limits: analogy with an incompressible liquid, not a proof for a mechanical system
+
+### L35-G11
+- claim: Gibbs takes the direction of time from the probabilities used for real events, not from the dynamics.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, pp. 150-151; first printing.
+- type: D
+- quote: "it is rarely the case that probabilities of prior events can be determined from those of subsequent events"
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n173-n174, IMG
+- limits: Gibbs names no objection or objector here
+
+### L35-G12
+- claim: Gibbs states that theory gives a diatomic molecule six degrees of freedom and specific-heat experiments no more than five.
+- class: quote
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. x; first printing.
+- type: D
+- quote: "It is well known that while theory would assign to the gas six degrees of freedom per molecule, in our experiments on specific heat we cannot account for more than five. Certainly, one is building on an insecure foundation, who rests his work on hypotheses concerning the constitution of matter."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n15, IMG
+- limits: the sentence before starts on p. ix
+
+### L35-G13
+- claim: Gibbs repeats the diatomic-gas difficulty in chapter XIV and cites Boltzmann (1871).
+- class: quote
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. 167; first printing.
+- type: D
+- quote: "But the behavior of such a gas seems to indicate not more than five."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n190, IMG
+- limits: footnote to Boltzmann not opened
+
+### L35-G14
+- claim: A very small part of a large microcanonical system may be regarded as canonically distributed.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. 183; first printing.
+- type: D
+- quote: "If a system of a great number of degrees of freedom is microcanonically distributed in phase, any very small part of it may be regarded as canonically distributed."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n206, IMG
+- limits: argument in words; part must have separate energy (footnote)
+
+### L35-G15
+- claim: Gibbs cannot determine the constant that links statistical and thermometer units.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. 184; first printing.
+- type: D
+- quote: "We are not able to determine the numerical value of K, as it depends on the number of molecules in the bodies with which we experiment."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n207, IMG
+- limits: none
+
+### L35-G16
+- claim: Gibbs names phases that ignore exchange of like particles generic, the others specific.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. 188; first printing.
+- type: D
+- quote: "We shall call them phases determined by generic definitions, or briefly, generic phases."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n211, IMG
+- limits: definition
+
+### L35-G17
+- claim: Gibbs decides for generic phases in entropy because opening a valve between equal fluid masses must not change entropy.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, pp. 206-207; first printing.
+- type: D
+- quote: "it is equilibrium with respect to generic phases, and not with respect to specific, with which we have to do in the evaluation of entropy"
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n229-n230, IMG
+- limits: a thermodynamic requirement, not a dynamical derivation
+
+### L35-G18
+- claim: Gibbs gives the mean square of the deviation of particle number in a grand ensemble.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. 201; first printing.
+- type: D
+- quote: "The first members of these equations represent the average values of the quantities in the principal parentheses."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n224, IMG
+- limits: the result itself is equation (539): avg(ν1-ν̄1)² = Θ dν̄1/dμ1
+
+### L35-G19
+- claim: In an abstract of 1884 Gibbs gave the equation for the density of many systems under the title of statistical mechanics and did not claim it as new.
+- class: content of a paper
+- source: J. W. Gibbs, "On the fundamental formula of statistical mechanics, with applications to astronomy and thermodynamics", Proc. Amer. Assoc. Adv. Sci. 33 (1884), pp. 57-58; reprint (1906, ed. H. A. Bumstead and R. G. Van Name), Scientific Papers vol. 2, p. 16. First printing not opened.
+- type: D
+- quote: "The object of the paper is to establish this proposition (which is not claimed as new, but which has hardly received the recognition which it deserves) and to show its applications to astronomy and thermodynamics."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/scientificpapers02gibbuoft image n27, IMG
+- limits: the editors may have corrected misprints silently
+
+## Einstein 1902 to 1904, with Hertz 1910 and the Ehrenfests
+
+### L35-E01
+- claim: Einstein's first paper is signed "Bern, Juni 1902", was received on 26 June 1902 and was issued on 18 September 1902.
+- class: date
+- source: A. Einstein, "Kinetische Theorie des Wärmegleichgewichtes und des zweiten Hauptsatzes der Thermodynamik", Ann. d. Phys. (4) 9, 1902, pp. 417, 433; first printing.
+- type: D
+- quote: "(Eingegangen 26. Juni 1902.)"; cover: "(Ausgegeben am 18. September 1902.)"
+- translation: "(Received 26 June 1902.)"; "(Issued 18 September 1902.)"
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1902_9_2 , n188 and n0, IMG
+- limits: none
+
+### L35-E02
+- claim: The 1902 paper assumes that the energy, or a function of it, is the only quantity of the single system that does not change with time.
+- class: content of a paper
+- source: as L35-E01, p. 418.
+- type: D
+- quote: "Wir machen die Voraussetzung, dass ausser der Energie E = L + V_a + V_i oder einer Function dieser Grösse, für das einzelne System keine Function der Zustandsvariabeln p und q allein vorhanden sei, welche mit der Zeit sich nicht ändert"
+- translation: "We make the assumption that, apart from the energy or a function of it, there is for the single system no function of the state variables p and q alone that does not change with time."
+- edition opened: same, n173, IMG
+- limits: the paper shows only one direction of the equivalence that it states (gap G1)
+
+### L35-E03
+- claim: The 1903 paper states that it derives the foundations of the theory of heat without the kinetic theory.
+- class: content of a paper
+- source: A. Einstein, "Eine Theorie der Grundlagen der Thermodynamik", Ann. d. Phys. (4) 11, 1903, p. 170; first printing.
+- type: D
+- quote: "Es drängt sich nun naturgemäß die Frage auf, ob die kinetische Theorie auch wirklich notwendig ist, um jene Fundamente der Wärmetheorie herleiten zu können, oder ob vielleicht bereits Voraussetzungen allgemeinerer Art dazu genügen können."
+- translation: "The question now naturally arises whether the kinetic theory is really necessary to derive those foundations of the theory of heat, or whether assumptions of a more general kind may already suffice."
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1903_11_1 , n177, IMG
+- limits: none
+
+### L35-E04
+- claim: The 1903 paper was received on 26 January 1903 and issued on 16 April 1903.
+- class: date
+- source: as L35-E03, p. 187 and cover.
+- type: D
+- quote: "Bern, Januar 1903." "(Eingegangen 26. Januar 1903.)"; cover: "(Ausgegeben am 16. April 1903.)"
+- translation: "Bern, January 1903. (Received 26 January 1903.)"; "(Issued 16 April 1903.)"
+- edition opened: same, n194 and n0, IMG
+- limits: none
+
+### L35-E05
+- claim: The irreversibility result of 1903 rests on the assumption that more probable distributions always follow less probable ones.
+- class: content of a paper
+- source: as L35-E03, p. 184.
+- type: D
+- quote: "wir werden anzunehmen haben, daß immer wahrscheinlichere Zustandsverteilungen auf unwahrscheinliche folgen werden, d. h. daß W stets zunimmt, bis die Zustandsverteilung konstant und W ein Maximum geworden ist."
+- translation: "we shall have to assume that more probable state distributions will always follow improbable ones, that is, that W always increases until the distribution has become constant and W a maximum."
+- edition opened: same, n191, IMG
+- limits: the exact (fine-grained) integral is constant in time; the paper does not say this (agent's inference)
+
+### L35-E06
+- claim: The 1904 paper is signed 27 March 1904, was received on 29 March and issued on 2 June 1904.
+- class: date
+- source: A. Einstein, "Zur allgemeinen molekularen Theorie der Wärme", Ann. d. Phys. (4) 14, 1904, p. 362 and cover; first printing.
+- type: D
+- quote: "Bern, den 27. März 1904." "(Eingegangen 29. März 1904.)"; cover: "(Ausgegeben am 2. Juni 1904.)"
+- translation: "Bern, 27 March 1904. (Received 29 March 1904.)"; "(Issued 2 June 1904.)"
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1904_14_2 , n157 and n0, IMG
+- limits: none
+
+### L35-E07
+- claim: Einstein names the deviation of the energy from its mean the "Energieschwankung" and shows that its mean square is 2 kappa T^2 dE-bar/dT.
+- class: content of a paper
+- source: as L35-E06, p. 360.
+- type: D
+- quote: "Im allgemeinen unterscheidet sich der Momentanwert E der Energie von Ē um eine gewisse Größe, welche wir „Energieschwankung" nennen"
+- translation: "In general the instantaneous value E of the energy differs from its mean by a certain quantity, which we call 'energy fluctuation'."
+- edition opened: same, n155, IMG
+- limits: none
+
+### L35-E08
+- claim: Einstein sets 2 kappa equal to R divided by the number of molecules in a gram-equivalent and obtains kappa = 6.5e-17 with O. E. Meyer's number 6.4e23.
+- class: content of a paper
+- source: as L35-E06, p. 359.
+- type: D
+- quote: "Setzt man mit O. E. Meyer N = 6,4.10^23, so erhält man κ = 6,5.10^-17."
+- translation: "Setting with O. E. Meyer N = 6.4e23, one obtains kappa = 6.5e-17."
+- edition opened: same, n154, IMG
+- limits: Meyer's work was not opened by this task and is not cited by title. REPORT ch34-constants opened the English edition of 1899, p. 335: 640 x 10^18 hydrogen molecules in 1 milligram, which is 6.4 x 10^23 for each gram of hydrogen and 1.29 x 10^24 for each gram-molecule of H2. The paper of 1904 uses 6,4.10^23 with R = 8,31.10^7, the value for a gram-molecule
+
+### L35-E09
+- claim: Einstein obtains the size 0.42/T for a radiation space whose energy fluctuation equals its energy, and sets it beside the measured 0.293/T.
+- class: content of a paper
+- source: as L35-E06, pp. 361-362.
+- type: D
+- quote: "Man sieht, daß sowohl die Art der Abhängigkeit von der Temperatur als auch die Größenordnung von λ_m mittels der allgemeinen molekularen Theorie der Wärme richtig bestimmt werden kann"
+- translation: "One sees that both the kind of dependence on temperature and the order of magnitude of lambda_m can be correctly determined by the general molecular theory of heat."
+- edition opened: same, n156-n157, IMG
+- limits: the author doubts that a radiation space is a system of the assumed kind (p. 361)
+
+### L35-E10
+- claim: Paul Hertz wrote in 1910 that Einstein's assumption about the succession of probable distributions has no evidence and needs proof.
+- class: judgement in print
+- source: P. Hertz, "Über die mechanischen Grundlagen der Thermodynamik", Ann. d. Phys. (4) 33, 1910, p. 552; first printing.
+- type: D
+- quote: "Wenn man wie Einstein annimmt, daß wahrscheinlichere Verteilungen auf unwahrscheinlichere folgen, führt man damit eine besondere Annahme ein, die keinerlei Evidenz besitzt und durchaus des Beweises bedarf."
+- translation: "If one assumes, as Einstein does, that more probable distributions follow less probable ones, one introduces a special assumption that has no evidence at all and certainly needs proof."
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1910_33_13 , n115, IMG
+- limits: Hertz holds that Gibbs has given the proof; the Ehrenfests dispute that proof
+
+### L35-E11
+- claim: Einstein stated in print that the two points of Hertz had been settled in an oral discussion between them.
+- class: tie
+- source: A. Einstein, "Bemerkungen zu den P. Hertzschen Arbeiten", Ann. d. Phys. (4) 34, 1911, p. 175; first printing.
+- type: D
+- quote: "daß das hier Gesagte das Resultat einer mündlichen Besprechung mit Hrn. Hertz ist, in welcher wir uns über die beiden in Betracht kommenden Punkte vollkommen geeinigt haben."
+- translation: "that what is said here is the result of an oral discussion with Mr Hertz, in which we came to complete agreement on the two points concerned."
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1911_34_1 , n186, IMG
+- limits: one side's statement; place and date of the discussion not given
+
+### L35-E12
+- claim: Einstein wrote in October 1910 that knowledge of Gibbs's book would have kept them from publishing the papers of 1902 and 1903, apart from a few points.
+- class: judgement in print
+- source: as L35-E11, p. 176.
+- type: R
+- quote: "Wenn mir das Gibbssche Buch damals bekannt gewesen wäre, hätte ich jene Arbeiten überhaupt nicht publiziert, sondern mich auf die Behandlung einiger weniger Punkte beschränkt."
+- translation: "If Gibbs's book had been known to me at that time, I would not have published those papers at all, but would have confined myself to the treatment of some few points."
+- edition opened: same, n187, IMG
+- limits: a statement about eight years (8.3 and 7.8) after the papers of 1902 and 1903, which are the only ones in the footnote on p. 175; signed "Zürich, Oktober 1910", received 30 November 1910
+
+### L35-E13
+- claim: The Ehrenfests describe Einstein's papers of 1902 and 1903 as using the ergodic hypothesis and microcanonical and canonical ensembles.
+- class: use of work
+- source: P. and T. Ehrenfest, Encykl. math. Wiss. IV 2, ii, art. 32, p. 72; first printing.
+- type: D
+- quote: "Das ist nun auch die Art, in der Einstein in zwei Arbeiten über die „kinetische Theorie des Wärmegleichgewichtes und des II. H. S. der Thermodynamik" (1902, 1903) [1, 2] von der Ergodenhypothese, von mikrokanonischen und kanonischen Scharen Gebrauch macht."
+- translation: "This is also the way in which Einstein, in two papers on the 'kinetic theory of thermal equilibrium and of the second law of thermodynamics' (1902, 1903), makes use of the ergodic hypothesis and of microcanonical and canonical ensembles."
+- edition opened: https://archive.org/details/p4encyklopdieder04akaduoft , n861, IMG
+- limits: the title given belongs to the 1902 paper only; Einstein does not use the word "ergodic"
+
+### L35-E14
+- claim: The Ehrenfests object that Gibbs's analysis of the approach to equilibrium uses the word "density" now for the fine and now for the coarse density.
+- class: judgement in print
+- source: as L35-E13, pp. 61-62.
+- type: D
+- quote: "sie benützt die Bezeichnung „Dichte" schwankend im Sinne von ρ und P"
+- translation: "it uses the term 'density' waveringly in the sense of rho and of P."
+- edition opened: same, n850-n851, IMG
+- limits: Hertz (1910, p. 552) holds Gibbs's proof correct
+
+# Chapter 34, "Planck 1900: the energy element and the count of atoms"
+
+The reports with each claim's access level are in EVIDENCE.md Part 40.
+
+## Rayleigh, Lummer and Pringsheim, Planck in October, Rubens and Kurlbaum
+
+### L34-F01
+- claim: At the session of 19 October 1900, Planck spoke on an improvement of Wien's equation in the discussion after Kurlbaum's report.
+- class: act
+- source: Verhandlungen der Deutschen Physikalischen Gesellschaft 2 (1900), Nr. 13, p. 181; first printing.
+- type: D
+- quote: "Bei der sich an diesen Vortrag anschliessenden lebhaften Discussion spricht Hr. M. Planck über eine Verbesserung der Wien'schen Spectralgleichung."
+- translation: "In the lively discussion after this talk, Mr M. Planck speaks about an improvement of Wien's spectral equation."
+- edition opened: V, n191, IMG
+- limits: none
+
+### L34-F02
+- claim: Planck states that he constructed entropy expressions quite arbitrarily.
+- class: content of a paper
+- source: M. Planck, Ueber eine Verbesserung der Wien'schen Spectralgleichung, Verh. DPG 2, p. 203; first printing.
+- type: D
+- quote: "Im Verfolg dieses Gedankens bin ich schliesslich dahin gekommen, ganz willkürlich Ausdrücke für die Entropie zu construiren"
+- translation: "Following this idea I finally came to construct quite arbitrary expressions for the entropy"
+- edition opened: V, n213, IMG
+- limits: none
+
+### L34-F03
+- claim: Planck claims that his formula represents the published numbers as well as the best formulas, as far as he can see at the moment.
+- class: content of a paper
+- source: Planck, same paper, p. 204; first printing.
+- type: D
+- quote: "welche, soweit ich augenblicklich sehen kann, den Gang der seither publicirten Beobachtungszahlen ebenso befriedigend wiedergiebt, wie die besten bisher aufgestellten Spectralgleichungen"
+- translation: "which, as far as I can see at the moment, renders the observed numbers published so far as satisfactorily as the best spectral equations set up until now"
+- edition opened: V, n214, IMG
+- limits: The numerical comparison is not printed.
+
+### L34-F04
+- claim: Planck states that he had himself defended the necessity of Wien's law.
+- class: quote
+- source: Planck, same paper, p. 202; first printing.
+- type: D
+- quote: "Da ich selber die Ansicht von der Notwendigkeit des Wien'schen Gesetzes auch an dieser Stelle vertreten habe"
+- translation: "Since I myself have defended, also in this place, the view that Wien's law is necessary"
+- edition opened: V, n212, IMG
+- limits: none
+
+### L34-F05
+- claim: Paschen told Planck by letter of clear deviations from Wien's law.
+- class: act
+- source: Planck, same paper, p. 202, footnote 1; first printing.
+- type: D
+- quote: "Auch Hr. Paschen hat, wie er mir brieflich mitteilte, neuerdings merkliche Abweichungen vom Wien'schen Gesetz festgestellt."
+- translation: "Mr Paschen too, as he told me by letter, has recently found noticeable deviations from Wien's law."
+- edition opened: V, n212, IMG
+- limits: The letter was not seen; no date is given.
+
+### L34-F06
+- claim: Planck names the Rubens-Kurlbaum results as confirmation of the assertion of Lummer and Pringsheim.
+- class: use of work
+- source: Planck, same paper, p. 202; first printing.
+- type: D
+- quote: "haben die zuerst von den Herren Lummer und Pringsheim auf Grund ihrer Beobachtungen aufgestellte Behauptung nachdrücklich bestätigt"
+- translation: "have emphatically confirmed the assertion first made by Messrs Lummer and Pringsheim on the basis of their observations"
+- edition opened: V, n212, IMG
+- limits: Does not say that the formula was fitted to the results.
+
+### L34-F07
+- claim: Rayleigh suggests the form lambda^-4 in place of lambda^-5 when lambda times theta is great.
+- class: content of a paper
+- source: Lord Rayleigh, Remarks upon the Law of Complete Radiation, Phil. Mag. (5) 49, 1900, p. 540; first printing.
+- type: D
+- quote: "The suggestion is that (4) rather than, as according to (2), (5)"
+- translation: "(original in English)"
+- edition opened: PM, n555, IMG
+- limits: The words continue with the formula (5) and 'may be the proper form when λθ is great'.
+
+### L34-F08
+- claim: Rayleigh judges Wien's law a conjecture that Planck supported on thermodynamic grounds.
+- class: judgement in print
+- source: Rayleigh, same paper, p. 539; first printing.
+- type: D
+- quote: "It is, however, supported upon general thermodynamic grounds by Planck"
+- translation: "(original in English)"
+- edition opened: PM, n554, IMG
+- limits: One-way citation; not a tie.
+
+### L34-F09
+- claim: In 1902 Rayleigh wrote that Rubens and Kurlbaum confirmed his anticipation and that Planck's formula seems best to meet the observations.
+- class: use of work
+- source: Rayleigh, Scientific Papers vol. 4 (1903), art. 260, p. 485; reprint with an added note of 1902.
+- type: R
+- quote: "Very shortly afterwards the anticipation above expressed was confirmed by the important researches of Rubens and Kurlbaum"
+- translation: "(original in English)"
+- edition opened: SP4, n504, IMG
+- limits: Later note by the author.
+
+### L34-F10
+- claim: Rayleigh calls the specific-heat problem of equipartition a fundamental difficulty.
+- class: content of a paper
+- source: Lord Rayleigh, The Law of Partition of Kinetic Energy, Phil. Mag. (5) 49, 1900, p. 117; first printing.
+- type: D
+- quote: "We are here brought face to face with a fundamental difficulty, relating not to the theory of gases merely, but rather to general dynamics."
+- translation: "(original in English)"
+- edition opened: PM, n132, IMG
+- limits: Radiation is not named in the paper.
+
+### L34-F11
+- claim: Lummer and Pringsheim's long-wave paper was read on 2 February 1900 and its content was communicated at Aachen on 18 September 1900.
+- class: date
+- source: O. Lummer and E. Pringsheim, Ueber die Strahlung des schwarzen Körpers für lange Wellen, Verh. DPG 2, Nr. 12a, p. 163, footnote 1; first printing.
+- type: D
+- quote: "(Vorgetragen in der Sitzung vom 2. Februar 1900.)" (p. 163) and "Der Inhalt dieser Arbeit ist im Wesentlichen in der Sitzung vom 18. September 1900 der Abteilung für Physik der Naturforscherversammlung in Aachen mitgeteilt worden."
+- translation: "The content of this work was in essence communicated in the session of 18 September 1900 of the physics section of the Naturforscher meeting in Aachen."
+- edition opened: V, n173, IMG
+- limits: Issue date of the print not shown.
+
+### L34-F12
+- claim: Lummer and Pringsheim state that the Wien-Planck equation fails completely at high temperatures for long waves.
+- class: content of a paper
+- source: Lummer and Pringsheim, same paper, p. 179; first printing.
+- type: D
+- quote: "während sie, wie schon erwähnt, bei den hohen Temperaturen vollständig versagt"
+- translation: "whereas, as already mentioned, it fails completely at the high temperatures"
+- edition opened: V, n189, IMG
+- limits: none
+
+### L34-F13
+- claim: Rubens lent Lummer and Pringsheim a sylvite prism.
+- class: tie
+- source: Lummer and Pringsheim, same paper, p. 167; first printing.
+- type: D
+- quote: "ein vorzügliches, Hrn. Prof. Rubens gehöriges Sylvinprisma"
+- translation: "an excellent sylvite prism belonging to Prof. Rubens"
+- edition opened: V, n177, IMG
+- limits: The words state ownership; the loan is the agent's inference.
+
+### L34-F14
+- claim: Lummer and Pringsheim judge the precision claimed by Paschen and Wanner for c illusory.
+- class: judgement in print
+- source: Lummer and Pringsheim, same paper, p. 172; first printing.
+- type: D
+- quote: "Das Bestreben der Herren Paschen und Wanner, den Wert von c so genau als nur irgend möglich zu bestimmen, war daher verfrüht und die von ihnen angegebene Genauigkeit ist illusorisch."
+- translation: "The effort of Messrs Paschen and Wanner to determine c as exactly as possible was therefore premature, and the precision they state is illusory."
+- edition opened: V, n182, IMG
+- limits: No reply read.
+
+### L34-F15
+- claim: Pringsheim presented the fluorite results of Rubens and Kurlbaum on 18 September 1900.
+- class: act
+- source: H. Rubens and F. Kurlbaum, Anwendung der Methode der Reststrahlen zur Prüfung des Strahlungsgesetzes, Ann. d. Phys. (4) 4, 1901, p. 649, footnote 2; first printing.
+- type: D
+- quote: "Die Resultate, welche sich auf Flussspat beziehen, sind auf der Versammlung Deutscher Naturforscher und Aerzte am 18. September 1900 durch Hrn. Pringsheim vorgetragen."
+- translation: "The results on fluorite were presented by Mr Pringsheim at the meeting of German naturalists and physicians on 18 September 1900."
+- edition opened: AdP, n2, IMG
+- limits: none
+
+### L34-F16
+- claim: Kohlrausch presented the Rubens-Kurlbaum paper to the Berlin Academy on 25 October 1900; the issue appeared on 1 November.
+- class: date
+- source: Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin, 1900, XLI, pp. 927 and 961; first printing.
+- type: D
+- quote: "Hr. Kohlrausch legte eine Arbeit der HH. Prof. Dr. H. Rubens und Prof. Dr. F. Kurlbaum vor" (p. 927) and "Ausgegeben am 1. November." (p. 961)
+- translation: "Issued on 1 November."
+- edition opened: SB, pn=226 and pn=260, IMG
+- limits: none
+
+### L34-F17
+- claim: Rubens and Kurlbaum state that their experiments were already finished when Planck gave his formula.
+- class: quote
+- source: Rubens and Kurlbaum, Sitzungsber. 1900, p. 931; first printing.
+- type: D
+- quote: "Endlich hat Hr. M. Planck, nachdem unsere Versuche bereits abgeschlossen waren, eine 5. Formel gegeben"
+- translation: "Finally Mr M. Planck, after our experiments were already concluded, has given a fifth formula"
+- edition opened: SB, pn=230, IMG
+- limits: The 1901 text says 'im wesentlichen bereits abgeschlossen'.
+
+### L34-F18
+- claim: On 25 October 1900 the authors preferred Planck's formula for its simplicity, on a condition.
+- class: judgement in print
+- source: Rubens and Kurlbaum, Sitzungsber. 1900, p. 941; first printing.
+- type: D
+- quote: "doch verdient die Planck'sche, falls sie dasselbe leistet, ihrer grösseren Einfachheit wegen den Vorzug"
+- translation: "yet Planck's deserves preference for its greater simplicity, if it achieves the same"
+- edition opened: SB, pn=240, IMG
+- limits: none
+
+### L34-F19
+- claim: The authors state that the Rayleigh formula fails at short waves and deviates from their data.
+- class: judgement in print
+- source: Rubens and Kurlbaum, Ann. d. Phys. 4, p. 666; first printing.
+- type: D
+- quote: "da die Rayleigh'sche Formel, wie die Herren Lummer und Pringsheim gezeigt haben, in dem Gebiet kurzer Wellenlängen versagt"
+- translation: "since Rayleigh's formula, as Messrs Lummer and Pringsheim have shown, fails in the region of short wavelengths"
+- edition opened: AdP, n19, IMG
+- limits: none
+
+### L34-F20
+- claim: The Annalen paper was received on 10 February 1901.
+- class: date
+- source: Rubens and Kurlbaum, Ann. d. Phys. 4, p. 666; first printing.
+- type: D
+- quote: "(Eingegangen 10. Februar 1901.)"
+- translation: "(Received 10 February 1901.)"
+- edition opened: AdP, n19, IMG
+- limits: none
+
+### L34-F21
+- claim: Beckmann measured fluorite residual rays at the instance of one of the two authors.
+- class: tie
+- source: Rubens and Kurlbaum, Sitzungsber. 1900, p. 932; first printing.
+- type: D
+- quote: "Derartige Messungen sind auch vor einiger Zeit auf Veranlassung des Einen von uns durch Hrn. Beckmann ausgeführt worden."
+- translation: "Such measurements were also carried out some time ago by Mr Beckmann at the instance of one of us."
+- edition opened: SB, pn=231, IMG
+- limits: none
+
+### L34-F22
+- claim: Rubens visited Planck on Sunday 7 October 1900 and reported that Rayleigh's law held at the longest waves.
+- class: act
+- source: G. Hettner, Die Bedeutung von Rubens Arbeiten für die Plancksche Strahlungsformel, Die Naturwissenschaften 10, 1922, p. 1036; first printing.
+- type: R
+- quote: "Als am Sonntag, dem 7. Oktober 1900, Rubens mit seiner Frau bei Planck einen Besuch machte, kam das Gespräch auch auf die Messungen, mit denen Rubens beschäftigt war. Er erzählte, daß bei seinen längsten Wellen das kürzlich von Lord Rayleigh aufgestellte Gesetz" [formula] "gelte."
+- translation: "When on Sunday 7 October 1900 Rubens and Rubens's wife visited Planck, the talk also turned to the measurements that occupied Rubens. Rubens said that at the longest waves the law recently set up by Lord Rayleigh held."
+- edition opened: NW, n21, IMG
+- limits: The article (pp. 1033-1038) states no source and does not claim that Hettner was present; 22 years later.
+
+### L34-F23
+- claim: Planck sent Rubens the formula on a postcard the same evening.
+- class: act
+- source: Hettner, same article, p. 1036.
+- type: R
+- quote: "Noch an demselben Abend teilte er Rubens diese Formel auf einer Postkarte mit, die dieser am nächsten Morgen erhielt."
+- translation: "The same evening he sent Rubens this formula on a postcard, which Rubens received the next morning."
+- edition opened: NW, n21, IMG
+- limits: Postcard not seen.
+
+### L34-F24
+- claim: Kurlbaum reported on 19 October 1900 on experiments made with Rubens on the emission of long waves.
+- class: act
+- source: Verhandlungen der Deutschen Physikalischen Gesellschaft 2 (1900), p. 181; first printing.
+- type: D
+- quote: "Hr. F. Kurlbaum berichtet nach gemeinsam mit Hrn. H. Rubens angestellten Versuchen über die Emission langer Wellen durch den schwarzen Körper."
+- translation: "Mr F. Kurlbaum reports, from experiments made together with Mr H. Rubens, on the emission of long waves by the black body."
+- edition opened: V, n191, IMG
+- limits: The text of the report is not printed.
+
+### L34-F25
+- claim: Rubens went to Planck again one or two days after the postcard and reported very good agreement.
+- class: act
+- source: G. Hettner, Die Naturwissenschaften 10, 1922, p. 1036; first printing.
+- type: R
+- quote: "Ein oder zwei Tage darauf ging Rubens wieder zu Planck und konnte ihm die Nachricht bringen, daß die neue Formel vorzüglich mit seinen Beobachtungen stimme."
+- translation: "One or two days later Rubens went to Planck again and could bring the news that the new formula agreed excellently with the observations."
+- edition opened: NW, n21, IMG
+- limits: Recollection. Planck's recollection of 1943 differs (L34-V05): Rubens compared in the night after the session of 19 October.
+
+### L34-F26
+- claim: Hettner states that the prism of Lummer and Pringsheim was lent by Rubens.
+- class: tie
+- source: Hettner, same article, p. 1035.
+- type: R
+- quote: "mit Hilfe eines von Rubens geliehenen Sylvinprismas"
+- translation: "with the help of a sylvite prism lent by Rubens"
+- edition opened: NW, n20, IMG
+- limits: Recollection; agrees with L34-F13.
+
+### L34-F27
+- claim: Hettner states that Beckmann's thesis was made at the instance and under the direction of Rubens.
+- class: tie
+- source: Hettner, same article, p. 1035.
+- type: R
+- quote: "die auf Veranlassung und unter Leitung von Rubens"
+- translation: "which at the instance and under the direction of Rubens"
+- edition opened: NW, n20, IMG
+- limits: Recollection; agrees with L34-F21.
+
+### L34-F28
+- claim: On 14 December 1900 Planck cites the Academy paper of Rubens and Kurlbaum as a direct confirmation for very long waves.
+- class: use of work
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. DPG 2, p. 237, footnote 2; first printing.
+- type: D
+- quote: "Inzwischen haben die Herren H. Rubens und F. Kurlbaum (Sitzungsber. d. k. Akad. d. Wissensch. zu Berlin vom 25. October 1900, p. 929) für sehr lange Wellen eine directe Bestätigung gegeben."
+- translation: "Meanwhile Messrs H. Rubens and F. Kurlbaum have given a direct confirmation for very long waves."
+- edition opened: V, n247, IMG
+- limits: none
+
+### L34-F29
+- claim: Planck states on 14 December that on 19 October he could give only a few numbers.
+- class: quote
+- source: Planck, same paper, p. 237; first printing.
+- type: D
+- quote: "die anscheinend gute Uebereinstimmung der wenigen Zahlen, die ich Ihnen damals mitteilen konnte"
+- translation: "the apparently good agreement of the few numbers that I could communicate to you then"
+- edition opened: V, n247, IMG
+- limits: The numbers are not printed.
+
+## Planck's energy element and count
+
+### L34-E01
+- claim: Planck spoke on the energy distribution in the normal spectrum at the meeting of 14 December 1900.
+- class: act
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. DPG 2 (1900), p. 237, first printing
+- type: D
+- quote: "(Vorgetragen in der Sitzung vom 14. December 1900.)"
+- translation: (Presented at the meeting of 14 December 1900.) (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog n247, IMG
+- limits: Date of issue of the number not seen.
+
+### L34-E02
+- claim: Planck took the resonator energy E as composed of a definite number of finite equal parts and set the part equal to h nu with h = 6,55.10^-27.
+- class: content of a paper
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. DPG 2 (1900), p. 239-240, first printing
+- type: D
+- quote: "Wir betrachten aber — und dies ist der wesentlichste Punkt der ganzen Berechnung — E als zusammengesetzt aus einer ganz bestimmten Anzahl endlicher gleicher Teile"
+- translation: But we regard E, and this is the most essential point of the whole calculation, as composed of a quite definite number of finite equal parts. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog n249, IMG
+- limits: h nu is prescribed here, not derived.
+
+### L34-E03
+- claim: Planck counted the complexions as (N+P-1)!/((N-1)! P!) and gave no proof.
+- class: content of a paper
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. DPG 2 (1900), p. 240, first printing
+- type: D
+- quote: "Aus der Combinationslehre ergiebt sich die Anzahl aller möglichen Complexionen zu"
+- translation: From the theory of combinations the number of all possible complexions follows as. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog n250, IMG
+- limits: -
+
+### L34-E04
+- claim: Planck took the split of the energy between frequencies with the largest number of complexions, and k log of that number as the entropy of the system.
+- class: content of a paper
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. DPG 2 (1900), p. 241, first printing
+- type: D
+- quote: "Das Product k log ℜ_0 ist die Entropie des Systems der Resonatoren"
+- translation: The product k log R_0 is the entropy of the system of resonators. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog n251, IMG
+- limits: ℜ is a Fraktur R.
+
+### L34-E05
+- claim: Planck printed the radiation law and said that the calculation was quite easy, without printing it.
+- class: content of a paper
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. DPG 2 (1900), p. 242, first printing
+- type: D
+- quote: "Viel directer zeigt eine allgemeinere, genau an der Hand der gegebenen Vorschriften ausgeführte durchaus mühelose Rechnung"
+- translation: Much more directly a more general calculation, carried out exactly by the rules given and quite without effort, shows. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog n252, IMG
+- limits: Exponents on this page: see section A.
+
+### L34-E06
+- claim: Planck called the proportionality of entropy and log probability a definition for radiation, and the equal probability of complexions the core that only experience can prove.
+- class: content of a paper
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. DPG 2 (1900), p. 243, first printing
+- type: D
+- quote: "Der 2. Satz bildet den Kernpunkt der ganzen vorliegenden Theorie; sein Beweis kann in letzter Linie nur durch die Erfahrung geliefert werden."
+- translation: The second proposition is the core of the whole theory; its proof can in the last resort be given only by experience. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog n253, IMG
+- limits: -
+
+### L34-E07
+- claim: Planck credited Boltzmann with first showing what probability means for the second law, and took the word Complexion from him.
+- class: use of work
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. DPG 2 (1900), p. 238, 240, first printing
+- type: D
+- quote: "deren Bedeutung für den zweiten Hauptsatz der Thermodynamik Hr. L. Boltzmann zuerst aufgedeckt hat"
+- translation: whose meaning for the second law of thermodynamics Mr L. Boltzmann first uncovered. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog n248, IMG
+- limits: No tie: a citation.
+
+### L34-E08
+- claim: Planck answered W. Wien's objection from the Paris report by name in a footnote.
+- class: judgement in print
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. DPG 2 (1900), p. 243, first printing
+- type: D
+- quote: "Denn wenn man die Hypothese beweisen könnte, so wäre es eben keine Hypothese mehr"
+- translation: For if the hypothesis could be proved, it would be no hypothesis any more. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog n253, IMG
+- limits: A dispute in one direction on these pages.
+
+### L34-E09
+- claim: Planck used the name Boltzmann-Drude constant for alpha = 3/2 k.
+- class: content of a paper
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. DPG 2 (1900), p. 245, first printing
+- type: D
+- quote: "Die Boltzmann-Drude'sche Constante α, d. h. die mittlere lebendige Kraft eines Atomes bei der absoluten Temperatur 1"
+- translation: The Boltzmann-Drude constant alpha, that is the mean kinetic energy of an atom at absolute temperature 1. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog n255, IMG
+- limits: The name is not given to k.
+
+### L34-E10
+- claim: The Annalen received Planck's paper on 7 January 1901.
+- class: act
+- source: M. Planck, Ueber das Gesetz der Energieverteilung im Normalspectrum, Ann. d. Phys. (4) 4 (1901), p. 563, first printing
+- type: D
+- quote: "(Eingegangen 7. Januar 1901.)"
+- translation: (Received 7 January 1901.) (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1901_4_3 n140, IMG
+- limits: Date of issue not seen.
+
+### L34-E11
+- claim: Planck withdrew, as not generally right, his theorem that the entropy increase of N equal resonators depends only on their total energy and its change.
+- class: content of a paper
+- source: M. Planck, Ueber das Gesetz der Energieverteilung im Normalspectrum, Ann. d. Phys. (4) 4 (1901), p. 554-555, first printing
+- type: D
+- quote: "dass auch jener Satz in seiner Allgemeinheit nicht richtig sein kann und daher aus der Theorie zu entfernen ist"
+- translation: that that theorem too cannot be right in its generality and is therefore to be removed from the theory. (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1901_4_3 n132, IMG
+- limits: Footnote names W. Wien and O. Lummer as critics.
+
+### L34-E12
+- claim: Planck set S_N = k log W + const and called this a definition of the probability W.
+- class: content of a paper
+- source: M. Planck, Ueber das Gesetz der Energieverteilung im Normalspectrum, Ann. d. Phys. (4) 4 (1901), p. 556, first printing
+- type: D
+- quote: "Diese Festsetzung kommt nach meiner Meinung im Grunde auf eine Definition der genannten Wahrscheinlichkeit W hinaus"
+- translation: In my opinion this stipulation amounts at bottom to a definition of the probability W. (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1901_4_3 n133, IMG
+- limits: -
+
+### L34-E13
+- claim: Planck stated as a hypothesis that each complexion is as probable as each other one.
+- class: content of a paper
+- source: M. Planck, Ueber das Gesetz der Energieverteilung im Normalspectrum, Ann. d. Phys. (4) 4 (1901), p. 557-558, first printing
+- type: D
+- quote: "irgend eine bestimmte Complexion ist ebenso wahrscheinlich, wie irgend eine andere bestimmte Complexion"
+- translation: any definite complexion is as probable as any other definite complexion. (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1901_4_3 n134, IMG
+- limits: -
+
+### L34-E14
+- claim: Planck derived epsilon = h nu from the displacement law in the form S = f(U/nu).
+- class: content of a paper
+- source: M. Planck, Ueber das Gesetz der Energieverteilung im Normalspectrum, Ann. d. Phys. (4) 4 (1901), p. 561, first printing
+- type: D
+- quote: "dass das Energieelement ε proportional der Schwingungszahl ν sein muss"
+- translation: that the energy element must be proportional to the frequency. (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1901_4_3 n138, IMG
+- limits: -
+
+### L34-E15
+- claim: In 1906 Planck wrote that the probability W is the sum of the complexion numbers of all distribution laws.
+- class: content of a paper
+- source: M. Planck, Vorlesungen über die Theorie der Wärmestrahlung, Leipzig 1906, p. 152, first edition
+- type: D
+- quote: "so erhalten wir durch Addition sämtlicher so erhaltener Komplexionszahlen die gesuchte Wahrscheinlichkeit W"
+- translation: by adding all the complexion numbers so obtained we get the probability W sought. (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenberd00plangoog n163, IMG
+- limits: -
+
+### L34-E16
+- claim: In 1906 Planck credited the essentials of the gas entropy calculation to Boltzmann.
+- class: use of work
+- source: M. Planck, Vorlesungen über die Theorie der Wärmestrahlung, Leipzig 1906, p. 140, first edition
+- type: D
+- quote: "Alles Wesentliche dieser Berechnung findet sich zwar schon in den zum Teil noch weiter ausgreifenden Untersuchungen von L. Boltzmann"
+- translation: All that is essential in this calculation is found already in the investigations of L. Boltzmann, which partly reach further. (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenberd00plangoog n151, IMG
+- limits: About the gas, not the resonators.
+
+### L34-E17
+- claim: In 1906 Planck proposed the name elementary quantum of action or element of action for h.
+- class: content of a paper
+- source: M. Planck, Vorlesungen über die Theorie der Wärmestrahlung, Leipzig 1906, p. 153-154, first edition
+- type: D
+- quote: "Ich möchte dieselbe als „elementares Wirkungsquantum“ oder als „Wirkungselement“ bezeichnen"
+- translation: I would like to call it elementary quantum of action or element of action. (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenberd00plangoog n165, IMG
+- limits: First use in print not searched beyond the papers of 1900, 1901.
+
+### L34-E18
+- claim: In 1906 Planck gave as reason that the elementary regions of the state plane must not be taken arbitrarily small.
+- class: content of a paper
+- source: M. Planck, Vorlesungen über die Theorie der Wärmestrahlung, Leipzig 1906, p. 178, first edition
+- type: D
+- quote: "die Elementargebiete dürfen nicht beliebig klein genommen werden, sondern ihre Größe ist eine endliche"
+- translation: the elementary regions must not be taken arbitrarily small; their size is finite. (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenberd00plangoog n189, IMG
+- limits: -
+
+### L34-E19
+- claim: Planck wrote to R. W. Wood on 7 October 1931 that he could call the whole deed an act of desperation.
+- class: act
+- source: Letter, Planck to R. W. Wood, 7 October 1931 (AHQP reel 66), quoted by R. Vaas, wissenschaft.de, 2012; printed in A. Hermann, Frühgeschichte der Quantentheorie, 1969, not opened
+- type: R
+- quote: "Kurz zusammengefasst kann ich die ganze Tat als einen Akt der Verzweiflung bezeichnen"
+- translation: Briefly summed up, I can call the whole deed an act of desperation. (translation by the agent)
+- edition opened: https://wissenschaft.de/artikel/ein-akt-der-verzweiflung, SEC
+- limits: Recollection about 31 years later; letter not seen. The secondary quotations differ in words ("als einen Akt" against "als Akt"; one adds "Aber" and "des Strahlungsgesetzes").
+
+### L34-E20
+- claim: Boltzmann wrote the number of all complexions for n molecules and lambda energy units as the binomial coefficient binom(lambda+n-1, lambda).
+- class: content of a paper
+- source: L. Boltzmann, Über die Beziehung zwischen dem zweiten Hauptsatze der mechanischen Wärmetheorie und der Wahrscheinlichkeitsrechnung, respective den Sätzen über das Wärmegleichgewicht, Sitzungsber. Wien (II) 76 (1877), p. 391, first printing
+- type: D
+- quote: "Man findet zunächst leicht, dass J den Werth des folgenden Binomialcoefficienten hat"
+- translation: One first finds easily that J has the value of the following binomial coefficient. (translation by the agent)
+- edition opened: https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/395/, IMG
+- limits: Chapter 28 owns the paper; title taken from chapter 28; the head page was not reread.
+
+## The constants h and k and the atomic numbers
+
+### L34-N01
+- claim: On 14 December 1900 Planck printed h = 6,55.10^-27 erg sec and k = 1,346.10^-16 erg/grad and said he computed them from Kurlbaum's and Lummer and Pringsheim's measurements.
+- class: content of a paper
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. D. Phys. Ges. 2, 1900, p. 242; first printing.
+- type: D
+- quote: "Die mitgeteilten Zahlenwerte von h und k habe ich aus dieser Formel nach den Messungen von F. Kurlbaum und von O. Lummer und E. Pringsheim berechnet."
+- translation: I have computed the stated values of h and k from this formula according to the measurements of F. Kurlbaum and of O. Lummer and E. Pringsheim. (agent)
+- edition opened: https://archive.org/details/verhandlungende01goog, n252, IMG
+- limits: none.
+
+### L34-N02
+- claim: The same paper states 6,175.10^23 real molecules in one g-molecule.
+- class: cross-over
+- source: as N01, p. 244; first printing.
+- type: D
+- quote: "auf ein g-Molecül eines jeden Stoffes gehen 1/omega = 6,175 . 10^23 wirkliche Molecüle."
+- translation: one g-molecule of any substance holds 1/omega = 6.175 x 10^23 real molecules. (agent)
+- edition opened: same, n254, IMG
+- limits: rests on the universality of the factor in S = f log W.
+
+### L34-N03
+- claim: Planck gave the charge of a positive univalent ion or electron as 4,69.10^-10 electrostatic units.
+- class: cross-over
+- source: as N01, p. 245.
+- type: D
+- quote: "e = epsilon omega = 4,69 . 10^-10 elektrostatisch."
+- translation: e = epsilon omega = 4.69 x 10^-10 electrostatic. (agent)
+- edition opened: same, n255, IMG
+- limits: no value of epsilon printed.
+
+### L34-N04
+- claim: Planck claimed that his numbers exceed all earlier determinations in accuracy.
+- class: quote
+- source: as N01, p. 245; repeated Ann. Phys. (4) 4, p. 566.
+- type: D
+- quote: "Daher fällt die Genauigkeit der berechneten Zahlen wesentlich mit derjenigen der relativ unsichersten, der Strahlungsconstanten k, zusammen, und übertrifft somit bei weitem alle bisherigen Bestimmungen dieser Grössen."
+- translation: in section 4.5.
+- edition opened: same, n255; sim_annalen-der-physik_1901_4_3 n143; IMG
+- limits: no number for the uncertainty.
+
+### L34-N05
+- claim: Planck's paper on the elementary quanta was received on 9 January 1901.
+- class: date
+- source: M. Planck, Ueber die Elementarquanta der Materie und der Elektricität, Ann. Phys. (4) 4, 1901, pp. 564-566.
+- type: D
+- quote: "(Eingegangen 9. Januar 1901.)"
+- translation: received 9 January 1901. (agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1901_4_3, n143, IMG
+- limits: none.
+
+### L34-N06
+- claim: Planck used Kurlbaum's value S100 - S0 = 0,0731 Watt/cm^2.
+- class: use of work
+- source: M. Planck, Ann. Phys. (4) 4, 1901, p. 562.
+- type: D
+- quote: "S_100 - S_0 = 0,0731 Watt/cm^2 = 7,31 . 10^5 erg/(cm^2 sec)."
+- translation: (formula)
+- edition opened: same, n139, IMG
+- limits: see N07.
+
+### L34-N07
+- claim: Kurlbaum printed 0,0731 Watt/cm^2 although his sigma 5,32.10^-12 Watt and his 0,01763 g-cal give 0,0734.
+- class: content of a paper
+- source: F. Kurlbaum, Wied. Ann. 65, 1898, p. 759; first printing.
+- type: D
+- quote: "sigma = 5,32 . 10^-12 Watt und S_100 - S_0 = 0,0731 Watt/cm^2."
+- translation: (formula)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1898_65_4, n90, IMG
+- limits: "slip or misprint" is our inference from the recomputation; no erratum found.
+
+### L34-N08
+- claim: Kurlbaum wrote in 1898 that his platinum-black bolometer could differ from a black body by some per cent.
+- class: quote
+- source: as N07, p. 754.
+- type: D
+- quote: "so kann doch in dem Gebiet der hier in Betracht kommenden langen Wellen leicht eine Abweichung von einigen Procenten vorhanden sein."
+- translation: in the region of long waves concerned here there can easily be a departure of some per cent. (agent)
+- edition opened: same, n85, IMG
+- limits: none.
+
+### L34-N09
+- claim: In 1912 Kurlbaum held 5,45.10^-12 Watt to be the probable value from his measurements.
+- class: judgement in print
+- source: F. Kurlbaum, Verh. D. Phys. Ges. 14, 1912, p. 580; first printing.
+- type: D
+- quote: "Deshalb halte ich nach meinen Messungen den Wert von 5,32.10^-12 Watt + 2,5 Proz. = 5,45.10^-12 Watt für wahrscheinlich."
+- translation: I therefore hold the value 5.32 x 10^-12 watt + 2.5 per cent = 5.45 x 10^-12 watt to be probable from my measurements. (agent)
+- edition opened: https://archive.org/details/verhandlungen-der-deutschen-physikalischen-gesellschaft-vol-14, n601, IMG
+- limits: written in a dispute with Paschen about strip thickness.
+
+### L34-N10
+- claim: Lummer and Pringsheim's paper printed lambda_m T = 2940, the page Planck cites.
+- class: content of a paper
+- source: O. Lummer and E. Pringsheim, Ueber die Strahlung des schwarzen Körpers für lange Wellen, Verh. D. Phys. Ges. 2, 1900, p. 176 (session of 2 February 1900; text later than 18 September 1900, see ch33-wien.md).
+- type: D
+- quote: "Dieses Maximum liegt nach Gleichung: lambda_m T = 2940 bei der Wellenlänge lambda = 10,25 mu."
+- translation: by the equation lambda_m T = 2940 this maximum lies at wavelength 10.25 mu. (agent)
+- edition opened: https://archive.org/details/verhandlungende01goog, n186, IMG
+- limits: the number is from their November 1899 table; no uncertainty.
+
+### L34-N11
+- claim: Meyer's book gives about 640 trillion hydrogen molecules in one milligram, not in one g-molecule.
+- class: content of a paper
+- source: O. E. Meyer, The Kinetic Theory of Gases, tr. R. E. Baynes from the second revised edition, 1899, p. 335.
+- type: D
+- quote: "there are therefore about 640 trillions of hydrogen molecules in 1 milligram"
+- translation: original of the edition opened is English.
+- edition opened: https://archive.org/details/kinetictheoryofg00meyeuoft, n356, IMG
+- limits: translation; German p. 337 not opened. Kangro 1972, note 45, states the same misreading (H, SEC).
+
+### L34-N12
+- claim: J. J. Thomson measured 6·5 x 10^-10 electrostatic units for the ion charge in air.
+- class: content of a paper
+- source: J. J. Thomson, On the Charge of Electricity carried by the Ions produced by Röntgen Rays, Phil. Mag. (5) 46, 1898, p. 543.
+- type: D
+- quote: "8/9 x 7·3 x 10^-10 = 6·5 x 10^-10."
+- translation: (formula)
+- edition opened: https://archive.org/details/londonedinburgh5461898lon, n580, IMG
+- limits: no uncertainty printed.
+
+### L34-N13
+- claim: Richarz's 129.10^-12 rests on an assumed N of about 10^20.
+- class: content of a paper
+- source: F. Richarz, Wied. Ann. 52, 1894, p. 397.
+- type: D
+- quote: "Für N ~ 10^20 wird das Helmholtz'sche Elementarquantum epsilon = E/N ~ 129.10^-12 cm^(3/2) g^(1/2) sec^-1."
+- translation: for N about 10^20 the Helmholtz elementary quantum is about 129 x 10^-12 (cgs). (agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1894_52_6, n192, IMG
+- limits: none.
+
+### L34-N14
+- claim: Drude's alpha = 2,65.10^-16 and N = 2,1.10^19 use J. J. Thomson's charge as input.
+- class: use of work
+- source: P. Drude, Ann. Phys. (4) 1, 1900, pp. 577-578.
+- type: D
+- quote: "Nimmt man nun für das Elementarquantum e der Elektricität die von J. J. Thomson gefundene Zahlen, e = 6.10^-10, welche auch mit den aus der Elektrolyse erhaltenen Daten nahezu übereinstimmt, so würde folgen für alpha der Wert alpha = 26,5.10^-17."
+- translation: if one takes J. J. Thomson's figure e = 6 x 10^-10, which also nearly agrees with the data from electrolysis, alpha = 26.5 x 10^-17 would follow. (agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1900_1_3, n138-n139, IMG
+- limits: none.
+
+## People, ties and images
+
+### L34-V01
+- claim: Planck wrote that Boltzmann, in the letter answering the sending of Planck's paper, showed interest and agreement in principle.
+- class: tie
+- source: M. Planck, "Die Entstehung und bisherige Entwicklung der Quantentheorie", in Physikalische Rundblicke (Leipzig: Hirzel, 1922), pp. 155-156; reprint of the lecture of 2 June 1920 (first separate print Barth 1920, not opened).
+- type: R
+- quote: "daß Ludwig Boltzmann in dem Briefe, mit dem er die Zusendung meines Aufsatzes beantwortete, sein Interesse und sein grundsätzliches Einverständnis mit dem von mir eingeschlagenen Gedankengang zu erkennen gab."
+- translation: "that Ludwig Boltzmann, in the letter with which he answered the sending of my paper, showed his interest and his agreement in principle with the line of thought I had taken" (by the agent)
+- edition opened: https://archive.org/details/bub_gb_NsnPAAAAMAAJ, images n162-n163, IMG; also Les Prix Nobel (lesprixnobelnob00clevgoog, image n225, IMG for the first half).
+- limits: the letter is not found; no date; the "Aufsatz" is not named.
+
+### L34-V02
+- claim: On 19 October 1900 Kurlbaum reported experiments made jointly with Rubens, and Planck gave his spectral equation in the discussion.
+- class: act
+- source: Verh. d. Deutschen Physikal. Gesellsch. 2 (1900), p. 181; first printing.
+- type: D
+- quote: "Hr. F. Kurlbaum berichtet nach gemeinsam mit Hrn. H. Rubens angestellten Versuchen über die Emission langer Wellen durch den schwarzen Körper." / "Bei der sich an diesen Vortrag anschliessenden lebhaften Discussion spricht Hr. M. Planck über eine Verbesserung der Wien'schen Spectralgleichung."
+- translation: "Mr F. Kurlbaum reports, from experiments made jointly with Mr H. Rubens, on the emission of long waves by the black body." / "In the lively discussion following this talk Mr M. Planck speaks on an improvement of Wien's spectral equation."
+- edition opened: https://archive.org/details/verhandlungende01goog, image n191, IMG
+- limits: none.
+
+### L34-V03
+- claim: On 14 December 1900 Planck gave two talks to the Society; Warburg and then Lummer were in the chair.
+- class: act
+- source: Verh. 2 (1900), p. 235.
+- type: D
+- quote: "Hr. M. Planck spricht zuerst über das sogenannte Wien'sche Paradoxon und darauf zur Theorie des Gesetzes der Energieverteilung im Normalspectrum."
+- translation: "Mr M. Planck speaks first on the so-called Wien paradox and then on the theory of the law of energy distribution in the normal spectrum."
+- edition opened: same item, image n245, IMG
+- limits: no discussion is printed.
+
+### L34-V04
+- claim: Hettner wrote in 1922 that Rubens visited Planck on 7 October 1900 and that Planck sent him the formula on a postcard the same evening.
+- class: tie
+- source: G. Hettner, Die Naturwissenschaften 10 (1922), p. 1036.
+- type: R
+- quote: "Als am Sonntag, dem 7. Oktober 1900, Rubens mit seiner Frau bei Planck einen Besuch machte, kam das Gespräch auch auf die Messungen, mit denen Rubens beschäftigt war." / "Noch an demselben Abend teilte er Rubens diese Formel auf einer Postkarte mit, die dieser am nächsten Morgen erhielt."
+- translation: "When on Sunday, 7 October 1900, Rubens with his wife paid Planck a visit, the talk came also to the measurements Rubens was occupied with." / "That same evening he told Rubens this formula on a postcard, which Rubens received next morning."
+- edition opened: https://zenodo.org/records/2441107 (also archive.org sim_naturwissenschaften_1922-12-01_10_48, OCR), IMG
+- limits: Hettner names no source; the postcard is not found.
+
+### L34-V05
+- claim: Planck recalled that Rubens called the morning after the session and reported agreement found in the night.
+- class: tie
+- source: M. Planck, Naturwissenschaften 31 (1943), reprint in Vorträge Reden Erinnerungen (Springer 2001), p. 20.
+- type: R
+- quote: "Am Morgen des nächsten Tages suchte mich der Kollege Rubens auf und erzählte, daß er nach dem Schluß der Sitzung noch in der nämlichen Nacht meine Formel mit seinen Messungsdaten genau verglichen und überall eine befriedigende Übereinstimmung gefunden habe."
+- translation: "On the morning of the next day my colleague Rubens called on me and told me that after the close of the session, that same night, he had compared my formula closely with his data and found satisfactory agreement everywhere."
+- edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, OCR
+- limits: differs from V04 (agreement reported before the session).
+
+### L34-V06
+- claim: Rubens and Kurlbaum printed that Planck gave his formula after their experiments were essentially concluded.
+- class: judgement in print
+- source: H. Rubens and F. Kurlbaum, Ann. Phys. (4) 4 (1901), p. 652; first printing.
+- type: D
+- quote: "Endlich hat Hr. M. Planck, nachdem unsere Versuche im wesentlichen bereits abgeschlossen waren, eine fünfte Formel gegeben"
+- translation: "Finally Mr M. Planck, after our experiments were already essentially concluded, gave a fifth formula"
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1901_4_4, image n5, IMG
+- limits: none.
+
+### L34-V07
+- claim: Lummer and Pringsheim said in March 1901 that Planck replaced Wien's equation on the ground of their experiments and in connection with his theory.
+- class: use of work
+- source: O. Lummer and E. Pringsheim, Verh. 3 (1901), p. 39; first printing.
+- type: D
+- quote: "Auf Grund unserer Versuche und in Anlehnung an seine Theorie hat neuerdings M. Planck die Spectralgleichung Wien's durch die folgende ersetzt"
+- translation: "On the ground of our experiments and in connection with his theory, M. Planck has lately replaced Wien's spectral equation by the following"
+- edition opened: https://archive.org/details/verhandlungende02goog, image n38, IMG
+- limits: compare V06 (another group's claim); do not decide priority.
+
+### L34-V08
+- claim: On 3 May 1901 the Society elected Boltzmann chairman and Planck treasurer.
+- class: act
+- source: Verh. 3 (1901), p. 76.
+- type: D
+- quote: "Hr. L. Boltzmann, Vorsitzender." / "Hr. M. Planck, Rechnungsführer."
+- translation: "Mr L. Boltzmann, chairman." / "Mr M. Planck, treasurer."
+- edition opened: same item, image n75, IMG
+- limits: no act of one on the other is printed; not a tie on this document alone.
+
+### L34-V09
+- claim: In a note added in 1902 Rayleigh wrote that Planck's formula seemed best to meet the observations.
+- class: judgement in print
+- source: Lord Rayleigh, Scientific Papers vol. IV (Cambridge 1903), note dated [1902] to the paper of 1900, p. 485.
+- type: D
+- quote: "The formula of Planck, given about the same time, seems best to meet the observations."
+- translation: (English original)
+- edition opened: https://archive.org/details/cu31924073426888, OCR (image index not recorded)
+- limits: later addition, not part of the print of 1900. No tie of Planck and Rayleigh found.
+
+### L34-V10
+- claim: A letter of Planck dated 13 November 1900 announced a theory to be given at the Society in four weeks.
+- class: quote
+- source: A. Hermann, "Max Plancks wissenschaftliche Leistung", in Vorträge Reden Erinnerungen (2001), pp. 214-215.
+- type: D (quoted by H)
+- quote: "Ich habe jetzt auch eine Theorie dazu, die ich in vier Wochen hier in der Physikalischen Gesellschaft vortragen werde."
+- translation: "I now also have a theory for it, which I shall present here in the Physical Society in four weeks."
+- edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, OCR
+- limits: the addressee is not printed there; the letter not opened; do not name an addressee.
+
+### L34-V11
+- claim: Planck wrote that a warm friendship joined him with Rubens until the early death of Rubens.
+- class: tie
+- source: M. Planck, Wissenschaftliche Selbstbiographie (reprint 2001), p. 60 (a near copy of the sentence stands at p. 49 in another essay of the volume).
+- type: R
+- quote: "und mit einem derselben, Heinrich Rubens, hat mich später durch viele Jahre hindurch bis zu seinem frühzeitigen Tode herzliche Freundschaft verbunden."
+- translation: "and with one of them, Heinrich Rubens, a cordial friendship later joined me through many years until his early death."
+- edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, OCR
+- limits: speaks of the years after 1889, not of 1900 in particular.

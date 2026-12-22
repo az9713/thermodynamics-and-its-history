@@ -7663,3 +7663,610 @@ No letter of 1896 to 1899 between Planck and Boltzmann, or between Paschen and P
 - translation: Planck gave a lecture then in the mathematical section.
 - edition opened: as V09, REC
 - limits: the lecture was on Maxwell's theory, not on radiation; 46 years later.
+
+# Chapter 35 persons
+
+Dated acts and figure candidates. The report is in EVIDENCE.md REPORT 39.1.
+
+## Summary and flags
+- Gibbs and Einstein: no tie. Einstein's print of 1911 (p. 176) says that if Gibbs's book had been known to him "damals", he would not have published "jene Arbeiten" but would have treated a few points; footnote 1 on p. 175 names the papers of 1902 (p. 425) and 1903 (p. 176), not that of 1904. The two footnotes on p. 175 are printed in exchanged order (footnote 1 gives Einstein, footnote 2 gives Hertz, against the order of the text). This is the independence statement, one direction.
+- Ties with documents: Einstein-Grossmann (notes, post, dedication, letters), Einstein-Besso (letter 1903, thanks 1905), Einstein-Ehrenfest (1912), Ehrenfest-Boltzmann (1904). Einstein-Boltzmann is not a tie.
+- Lieserl: birth only, from secondary chronologies; no document of her fate.
+- Closed or not opened: Collected Papers volumes 1 and 5 (old free-reader URLs now lead to a subscription database page); Bundesblatt 1901 IV 1264 and the 1902 election notice (the Fedlex issue pages did not open to the tools: NO); Autobiographisches (1949: NO); Matrikel_Mileva_Maric.pdf and Protokolle-der-Abteilungskonferenz.pdf of ETH (downloaded, not read: NO); Staatsarchiv Aargau 1896 file; Seelig 1954; Speziali's Besso letters in German.
+- Weak rows: most facts after 1900 about Einstein's life rest on a private website timeline (TL, H) and institution pages; the late life is SEC.
+- Images pending a holder-record check: Grossmann portrait, Polytechnic view. None usable for Ehrenfest.
+- Gibbs search: OCR of the full page ranges of the three papers (leaves n172-188, n177-194, n149-157; archive.org djvu.xml) gives 0 hits for "Gibbs" (OCR).
+- Search scope for ties: CHAPTER-LIST entry, LIVES.md, EVIDENCE.md (grep), the pages above. Gibbs's papers, Yale and ETH archives beyond the files named: NO.
+
+## Gibbs, addendum 1901 to 1903 (the life is in chapter 27 and LIVES.md:5483)
+
+| id | date | event | source | type | label | note |
+|---|---|---|---|---|---|---|
+| V35-G1 | 1901 | Copley Medal of the Royal Society of London | Bumstead, "Josiah Willard Gibbs", p. xxv (PDF sheet 27) of *Scientific Papers* I (1906), "Reprinted with some additions from the American Journal of Science, ser. 4, vol. xvi., September, 1903" | R/H | IMG | |
+| V35-G2 | 1902 | *Elementary Principles in Statistical Mechanics* listed in his bibliography under 1902 | same, bibliography (PDF sheet 30) | R/H | OCR | the Gibbs agent reads the book |
+| V35-G3 | 28 April 1903 | dies in New Haven, "after an illness of only a few days" (p. xxv); "died in the same city, April 28, 1903" (first page, PDF sheet 15) | same | R/H | IMG | the brief's date is confirmed |
+
+Item: archive.org `bub_gb_-neYVEbAm4oC` (Google scan, PDM per LIVES.md). No separate obituary of 1903 was opened.
+
+Bumstead is a close colleague's later memoir; LIVES.md:5483 types it R/H, and these rows follow that.
+
+## Documents of the time read on the page image (Einstein, 1902 to 1911)
+
+Annalen scans: archive.org `sim_annalen-der-physik_<year>_<vol>_<issue>`, image `page/nK_w1000.jpg` (public domain by age; leaf K given). All first printings.
+
+| id | print | leaf, page | what is on the page |
+|---|---|---|---|
+| V35-D1 | "Kinetische Theorie des Wärmegleichgewichtes und des zweiten Hauptsatzes der Thermodynamik", Ann. Phys. (4) 9 (1902) | n172 p. 417; n188 p. 433 | title "von A. Einstein"; end "Bern, Juni 1902. (Eingegangen 26. Juni 1902.)" |
+| V35-D2 | "Eine Theorie der Grundlagen der Thermodynamik", Ann. (4) 11 (1903) | n177 p. 170; n194 p. 187 | first words "In einer neulich erschienenen Arbeit habe ich gezeigt"; end "Bern, Januar 1903. (Eingegangen 26. Januar 1903.)" |
+| V35-D3 | "Zur allgemeinen molekularen Theorie der Wärme", Ann. (4) 14 (1904) | n157 p. 362 | end "Bern, den 27. März 1904. (Eingegangen 29. März 1904.)" |
+| V35-D4 | *Eine neue Bestimmung der Moleküldimensionen*, Inaugural-Dissertation Zürich; Bern, K. J. Wyss, 1905 | ETH research-collection PDF sheet 6 (dedication), sheet 1 (title) | "Meinem Freunde Herrn Dr. Marcel Grossmann gewidmet"; title page "Albert Einstein aus Zürich", referees "Prof. Dr. A. Kleiner und Prof. Dr. H. Burkhardt". PDF text of sheet 24 ends "Bern, den 30. April 1905." (OCR) |
+| V35-D5 | "Zur Elektrodynamik bewegter Körper", Ann. (4) 17 (1905), issue item `_1905_17_5` | n144 p. 921 | "Zum Schlusse bemerke ich, daß mir beim Arbeiten an dem hier behandelten Probleme mein Freund und Kollege M. Besso treu zur Seite stand und daß ich demselben manche wertvolle Anregung verdanke." End "Bern, Juni 1905. (Eingegangen 30. Juni 1905.)" |
+| V35-D6 | "Bemerkungen zu den P. Hertzschen Arbeiten", Ann. (4) 34 (1911) | n186 p. 175; n187 p. 176 | p. 175: an oral talk with P. Hertz ("das Resultat einer mündlichen Besprechung mit Hrn. Hertz"); p. 176: the Gibbs sentence, quoted in the ties part; "Zürich, Oktober 1910. (Eingegangen 30. November 1910.)" |
+
+Note: the 1902 to 1904 papers are dated at Bern. The brief's receipt dates (26 June 1902, 26 January 1903, 29 March 1904) are confirmed. Titles of the physics are for the Einstein agent.
+
+## Ties (a citation is not a tie)
+
+### Gibbs with Einstein: no tie found; a judgement in print (one direction)
+
+Einstein, Ann. Phys. 34 (1911), p. 176 (leaf n187, IMG, D):
+"Ich bemerke nur noch, daß der von Gibbs in seinem Buche eingeschlagene Weg, der darin besteht, daß man gleich von einer kanonischen Gesamtheit ausgeht, nach meiner Meinung, dem von mir eingeschlagenen vorzuziehen ist. Wenn mir das Gibbssche Buch damals bekannt gewesen wäre, hätte ich jene Arbeiten überhaupt nicht publiziert, sondern mich auf die Behandlung einiger weniger Punkte beschränkt."
+Translation by the agent: "I add only that the way Gibbs took in his book, which consists in starting at once from a canonical ensemble, is in my opinion to be preferred to the way I took. If Gibbs's book had been known to me at that time, I would not have published those papers at all, but would have confined myself to the treatment of a few points."
+This is the statement of independence in print that the brief asks for. It is Einstein's later account (about eight years (8.3 and 7.8) after the papers of 1902 and 1903), a document of the time of its own date, and it is a judgement in print. It goes one way only: Gibbs died in 1903. "damals" refers to the 1902 and 1903 papers (footnote 1, p. 175: Ann. 9, p. 425, 1902 and Ann. 11, p. 176, 1903).
+
+Search done: chapter entry of CHAPTER-LIST.md ("No tie between Gibbs and Einstein was found"); LIVES.md grep "Einstein" (no rows); this run found no letter, visit or meeting; OCR of the full page ranges of the three papers gives 0 hits for "Gibbs". Gibbs's papers and the Yale archives were not opened.
+
+### Einstein with Besso: tie (colleague, joint talk on a problem)
+D5 above (1905 print, IMG): "mein Freund und Kollege M. Besso treu zur Seite stand" (one-way thanks in print; "Kollege" = both at the Patent Office is an inference from the words and the Bern dating).
+
+### Einstein with Grossmann: tie (friendship, dedication)
+D4 above (1905 thesis, IMG): "Meinem Freunde Herrn Dr. Marcel Grossmann gewidmet". The Bern post: see the lives part.
+
+### Einstein with P. Hertz (not a person of this chapter)
+D6: oral talk, 1910 (Zürich, Oktober 1910): "das Resultat einer mündlichen Besprechung mit Hrn. Hertz".
+
+## Life sheet: Albert Einstein (1879 to 1955), core
+
+Labels: IMG page image; SEC secondary page or search extract; OCR; NO not opened. Types D document of the time, R later recollection, H historian or institution statement.
+Sources used: E55 = Einstein, "Erinnerungen - Souvenirs", pp. 145 to 152 of the ETH centenary volume of 1955 (Schweizerische Hochschulzeitung; R), read on the ETH-Bibliothek PDF, page images (p. 145 to 152); M = ETH Matrikel (D); H27 = letter of Prof. A. Hurwitz to the Schulratspräsident, 27 July 1900 (D), ETH-Bibliothek PDF `Diplom_Einstein_ETHZ.pdf`; TL = einstein-website.de timeline (H, private site citing Fölsing and the Collected Papers; SEC); IGE = Swiss Institute of Intellectual Property FAQ and history pages (H); N = Nobel biography (H, from *Nobel Lectures* 1967).
+
+| id | date | event | source | type | label | mark |
+|---|---|---|---|---|---|---|
+| V35-E1 | 14 March 1879 | born in Ulm | M ("geb. 14. März 1879", "von Ulm") | D | IMG | whole life: early |
+| V35-E2 | 1880; 1888 | family to Munich; Luitpold-Gymnasium from 1 October 1888 | TL | H | SEC | early |
+| V35-E3 | Dec 1894; 1895 | leaves the Gymnasium without a degree, follows the family to Milan | TL | H | SEC | |
+| V35-E4 | Oct 1895 | fails the entrance examination for the Zurich Polytechnic (Ingenieur-Abteilung); Weber lets him hear his lectures, Herzog recommends Aarau | E55 pp. 145 to 146: "Daß ich durchfiel empfand ich als voll berechtigt." | R | IMG | setback, outcome: Aarau, Matura 1896 |
+| V35-E5 | 1896 | Matura in Aarau (Kantonsschule; "Gewerbeschule" Maturität file 1896 in Staatsarchiv Aargau, NO); at Aarau the thought of running after a light wave. The ETH Matrikel, sheet 1, lists the deposited "Maturitätszeugnis der Gewerbeschule Aarau" and admission without entrance examination | E55 p. 146 (R); Matrikel sheet 1 (D) | R, D | IMG | change |
+| V35-E6 | Oct 1896 to Aug 1900 | student, Abteilung VI A (Fachlehrer), Polytechnic; father's address Via Foscolo 11, Pavia | M: "Aufnahme: Oktober 1896. Austritt: August 1900" | D | IMG | working life begins |
+| V35-E7 | 1896 to 1900 | calls himself a mediocre student; skipped lectures and studied the masters at home | E55 pp. 146 to 147 | R | IMG | |
+| V35-E7a | March 1899 | reprimand by the director for lack of diligence in the physics practical; mark 1 in "Physikal. Praktikum f. Anfänger" (scale: "6 ist die beste, 1 die geringste Note") | Matrikel, p. 5: "März 1899: Verweis durch den Direktor wegen Unfleiss im physikal. Prakt."; sheet 1 footnote | D | IMG | setback; outcome: promoted to the fourth year, diploma 1900 |
+| V35-E8 | 27/28 July 1900 | diploma: examiners propose diploma for Ehrat, Grossmann, Kollros, Einstein, not for Marić. Einstein: theoretical physics 10, practical physics 10, function theory 11, astronomy 5, diploma thesis 18; sum 54; mean 4.91 (Grossmann 5.23, Kollros 5.45, Ehrat 5.14, Marić 4.00) | H27 (approved "28. Juli 1900"); table and sentence read at 160 dpi. Leaving certificate (Abgangs-Zeugnis, 2 August 1900): diploma as "Fachlehrer in mathem. Richtung", decision dated 28 July 1900 | D | IMG | |
+| V35-E9 | 1900 to 1901 | no assistant post (the other three graduates had one); Einstein writes of applications (Ostwald 19 March and 3 April 1901; Hermann Einstein to Ostwald 13 April 1901: titles in the Collected Papers vol. 1 contents, NO) | TL; ETH Library page | H | SEC | setback; outcome: private jobs, then the Patent Office |
+| V35-E10 | Feb 1901 | Swiss citizenship | TL | H | SEC | change |
+| V35-E11 | May to July 1901 | temporary teacher at the Winterthur Technikum | TL; MacTutor | H | SEC | |
+| V35-E12 | from Sept 1901 | private school in Schaffhausen | TL; IGE/swissinfo | H | SEC | |
+| V35-E13 | Nov 1901 | hands in a dissertation at Zurich; withdraws it (receipt for return of fees 1 February 1902, Collected Papers 1, Doc. 132, contents line only) | TL | H | SEC | setback, outcome: doctorate 1905/06 |
+| V35-E14 | 11 Dec 1901; 18 Dec 1901 | post advertised in the Bundesblatt (BBl 1901 IV 1264, NO); Einstein's application | einstein-website.de/en/patent-office (quotes both) | H | SEC | stakes |
+| V35-E15 | Jan 1902 | daughter Lieserl born to Einstein and Marić (in Hungary/Novi Sad). Her later fate is not established by any document read | TL; AIP chronology; Wikipedia | H | SEC | |
+| V35-E16 | Feb 1902 | moves to Bern; advertises private lessons (5 February 1902) | swissinfo; einstein-website; Coll. Papers 1 Doc. 135 (title) | H | SEC | |
+| V35-E17 | 16 June 1902; 23 June 1902 | Federal Council elects him, provisionally, technical expert III. class, 3500 francs a year; first day 23 June | IGE FAQ (23 June; 3500); swissinfo (Bundesrat 16 June); einstein-website quotes the letter of 19 June | H | SEC | change; stakes: living |
+| V35-E18 | 26 June 1902 | first paper of the three received (V35-D1) | Annalen | D | IMG | |
+| V35-E19 | Oct 1902 | father Hermann Einstein dies in Milan | TL | H | SEC | |
+| V35-E20 | 6 January 1903 | marries Mileva Marić (place not read in a source) | TL; Besso letter of January 1903 (V35-T5) | H | SEC | |
+| V35-E21 | 1903 | "Olympia Academy" with Solovine and Habicht (spring 1903); member of the Naturforschende Gesellschaft Bern 2 May 1903 | TL | H | SEC | |
+| V35-E22 | 14 May 1904 | son Hans Albert born in Bern | TL; IGE; Christie's | H | SEC | |
+| V35-E23 | Sept 1904 | post made permanent | Christie's lot essay (Chavan photograph) | H | SEC | |
+| V35-E24 | 30 April 1905; 30 June 1905 | thesis dated; relativity paper received | V35-D4, D5 | D | IMG, OCR | |
+| V35-E25 | 15 January 1906; 1 April 1906 (IGE FAQ: 10 March 1906) | doctorate formally awarded; promoted expert II. class, 4500 francs | Wikipedia; IGE. The two dates of promotion conflict (flag F1) | H | SEC | |
+| V35-E26 | 1908 | Privatdozent in Bern | N | H | SEC | |
+| V35-E27 | 6 July 1909; 15 October 1909 | resigns (leave from 15 October); associate professor at Zurich | einstein-website; swissinfo; ETH Library; E55 p. 148 ("1909-1912") | H | SEC | change |
+| V35-E28 | 28 July 1910 | son Eduard born in Zurich | TL | H | SEC | |
+| V35-E29 | 1911 | professor, German University (Karl-Ferdinand) in Prague | ETH Library; E55 | H/R | SEC | |
+
+Late life (ten rows)
+
+| id | date | event | source | type | label |
+|---|---|---|---|---|---|
+| V35-E30 | Feb 1912 | Ehrenfest visits him in Prague (first meeting) | van Delft, Physics Today 59 (April 2006), p. 57 ff. (H) | H | SEC |
+| V35-E31 | 1912 to 1914 | professor at ETH Zurich; works with Grossmann on gravitation | ETH Library; E55 p. 151 | R, H | IMG (E55) |
+| V35-E32 | April 1914 | arrives in Berlin; he and Mileva separate, she returns to Zurich with the sons | TL | H | SEC |
+| V35-E33 | 1915; 1916 | general theory completed; E55: final form 1916 | ETH Library; E55 p. 152 | R, H | SEC, IMG |
+| V35-E34 | 14 Feb 1919; 2 June 1919 | divorce; marries his cousin Elsa Löwenthal | TL | H | SEC |
+| V35-E35 | 1921 | Nobel Prize (ETH Library: for the photoelectric effect) | ETH Library; N | H | SEC |
+| V35-E36 | 28 March 1933 | declares that he leaves the Prussian Academy | TL | H | SEC |
+| V35-E37 | 17 October 1933 | arrives in New York, Institute for Advanced Study, Princeton | TL | H | SEC |
+| V35-E38 | 1936; 1940 | Elsa dies (1936); US citizen (1940) | N | H | SEC |
+| V35-E39 | 18 April 1955 | dies in Princeton after a short illness | ETH Library; TL; N | H | SEC |
+
+Flags: F1 promotion date (above). F2 N says "In 1901, the year he gained his diploma"; H27 shows the diploma in July 1900 and E55 says 1896 to 1900; N is wrong on that point. F4 Resignation date: einstein-website and swissinfo give 6 July 1909 (leave from 15 October), the IGE FAQ gives 16 July 1909. F3 N calls the 1901 period a move to "the Swiss Patent Office"; the post began in June 1902.
+
+### The four marks (Einstein)
+- whole life: early (E1 to E5), working (E6 to E29), late (E30 to E39).
+- setback with outcome: failed entrance exam, then Aarau and Matura (E4, E5); no assistant post, then Patent Office (E9, E17); withdrawn dissertation 1901/02, then 1905 thesis (E13, E24); the reprimand of March 1899, then the diploma (E7a, E8).
+- change: unsettled tutor (early 1902) to salaried expert (June 1902) (E16, E17); post at Patent Office to professorships (E27).
+- stakes: the post was his living; E55 pp. 147 to 148 on 1902 to 1909: the post freed him "von Existenz-Sorgen" (quote below); a letter of 1901 calls himself the "old luckless friend" (MacTutor's translation, SEC). Christie's note on the Besso letter of January 1903 reports the plan to become a Privatdozent and not to work for a doctorate (SEC; German not read).
+
+E55 p. 147 (IMG, R, on Grossmann and the post): "Das Größte, was Marcel Großmann als Freund für mich getan hat, war dies. Etwa ein Jahr nach Beendigung des Studiums empfahl er mich mit Hilfe seines Vaters an den Direktor (Haller) des Schweizerischen Patentamtes (das damals «Amt für Geistiges Eigentum» hieß). Nach eingehender mündlicher Prüfung hat Herr Haller mich dort angestellt. Dadurch wurde ich 1902-1909 in den Jahren besten produktiven Schaffens von Existenz-Sorgen befreit." (p. 147 to 148)
+Translation by the agent: "The greatest thing that Marcel Grossmann did for me as a friend was this. About a year after the end of the studies he recommended me, with the help of his father, to the director (Haller) of the Swiss Patent Office (then called 'Office for Intellectual Property'). After a thorough oral examination Mr Haller employed me there. Thus I was freed in 1902 to 1909, in the years of my best productive work, from the worry of making a living."
+
+## Ties (continued)
+
+| id | pair | event | class | source | label |
+|---|---|---|---|---|---|
+| V35-T1 | Einstein - Grossmann | friends from the studies; Grossmann lent his lecture notes; weekly coffee at the Café Metropol | tie | E55 p. 147 (R): "Zur Vorbereitung für die Examina lieh er mir diese Hefte, die für mich einen Rettungsanker bedeuteten" | IMG |
+| V35-T2 | Einstein - Grossmann | 14 April 1901 letter thanking for his father's recommendation | tie | arXiv 1412.6981 (CPAE 1, Doc. 100) and MacTutor (English translation) | SEC |
+| V35-T3 | Einstein - Grossmann (through the father Jules Grossmann) | the Bern post | tie | E55 pp. 147 to 148 (quoted in the life sheet) | IMG |
+| V35-T4 | Einstein - Grossmann | 6 April 1904 letter: "Es waltet eine merkwürdige Ähnlichkeit zwischen uns. ... Du behandelst die Geometrie ohne das Parallelenaxiom, ich die atomistische Wärmelehre ohne die kinetische Hypothese." (CPAE 5, Doc. 17) | tie; and on the thermodynamics papers | J. Renn, Ann. Phys. (Leipzig) 14, Suppl. (2005), pp. 23 to 37, note 31 | SEC |
+| V35-T5 | Einstein - Besso | letter, Bern, Thursday [January 1903], on his marriage and the paper he had sent off (V35-D2) | tie | Christie's lot, "Einstein as a newly married man" (English quotes from Speziali No. 1): "I sent off my work on Monday in the end, after many modifications and corrections. But it is now all completely clear and straightforward, so that I am completely happy with it."; also French translation on Cairn (Speziali 1979). German original not read | SEC |
+| V35-T6 | Einstein - Besso | colleagues at the Patent Office from 1904; talks on the way to and from the office; 1905 thanks (V35-D5) | tie | einstein-website (H); BnF authority record via search extract: collaborator 1904 to 1908 | SEC, IMG (D5) |
+| V35-T7 | Einstein - Sauter (not a book person) | discussed one of the thermodynamics papers; Besso to Einstein 1952, quoted by Gearhart | recollection | C. Gearhart, "The Education of Albert Einstein" (1992) | SEC |
+| V35-T8 | Einstein - Boltzmann | Einstein read Boltzmann (letters of Sept 1900 and 30 April 1901) and sent him a copy of his first paper (Marić to Helene Savić, December 1900); no reply found | NOT a tie: one direction | Gearhart (SEC); Renn note 19: "Ich studiere gegenwärtig wieder Boltzmanns Gastheorie. Alles ist sehr schön, aber zu wenig Wert gelegt auf den Vergleich mit der Wirklichkeit." (CPAE 1, Doc. 102) | SEC |
+| V35-T9 | Einstein - Ehrenfest | first meeting, Prague, February 1912; a week in the house; Einstein, memorial of 1934: "Within a few hours we were true friends" | tie (after 1911) | D. van Delft, Physics Today, April 2006 (SEC); MacTutor, BWN agree on Prague 1912. The German eulogy not opened | SEC |
+| V35-T10 | Ehrenfest - Boltzmann | doctorate at Vienna under Boltzmann, 23 June 1904 | tie (teacher) | MacTutor; BWN (H.B.G. Casimir) | SEC |
+
+No tie between Gibbs and Ehrenfest or between Gibbs and Einstein was found. Mach, Ostwald and Planck are read by Einstein, or receive applications from him, with no answer seen: not ties.
+
+Letters of 1900 to 1904 about the thermodynamics papers, found: T4 (Grossmann, 1904), T5 (Besso, 1903), T8 (on Boltzmann's theory). The Collected Papers free reader: the old einsteinpapers URLs now redirect to a subscription database page (De Gruyter Brill); read as SEC only. Not reached: a letter to Marić on the 1902 paper.
+
+## Paul Ehrenfest (supporting)
+
+| id | date | event | source | type | label |
+|---|---|---|---|---|---|
+| V35-P1 | 18 January 1880 | born in Vienna, son of Sigmund Ehrenfest, shopkeeper | BWN (H.B.G. Casimir); KNAW record | H | SEC |
+| V35-P2 | 1899; Oct 1899 | school leaving examination; Technische Hochschule Vienna; hears Boltzmann on the mechanical theory of heat | BWN; MacTutor | H | SEC |
+| V35-P3 | 1901 to 1903 | Göttingen; meets Tatiana Afanassjewa | BWN; MacTutor | H | SEC |
+| V35-P4 | 23 June 1904 | doctorate, Vienna, under Boltzmann (rigid bodies in fluids and Hertz's mechanics) | BWN; MacTutor | H | SEC |
+| V35-P5 | 21 December 1904 | marries Tatiana Afanassjewa | BWN | H | SEC |
+| V35-P6 | 1907 to 1912 | St Petersburg, no paid post | BWN; MacTutor; Casimir (MacTutor Extras) | H | SEC |
+| V35-P7 | early 1912 | tour of German-speaking universities, hoping for a post; Prague, Einstein | BWN; MacTutor | H | SEC |
+| V35-P8 | 29 Sept 1912 (telegram); Oct 1912; 4 Dec 1912 | named Lorentz's successor at Leiden; inaugural address 4 December | MacTutor; BWN | H | SEC |
+| V35-P9 | 24 March 1922 | naturalised Dutch | BWN | H | SEC |
+| V35-P10 | 25 September 1933 | takes his own life at Amsterdam | BWN; van Delft. No motive stated here | H | SEC |
+
+Marks: whole life yes (P1 to P4; P6 to P8; P9, P10). Setback with outcome: 1907 to 1912 without a paid post, then Leiden 1912. Change: St Petersburg to Leiden professor. Stakes: a post (MacTutor: the tour was made "in the hope of a position"). The 1911 article of the Ehrenfests is not a life event of 1902 to 1904. Conflict: MacTutor gives Leiden as place of death; BWN and KNAW give Amsterdam.
+
+## Michele Besso (brief)
+
+| id | date | event | source | type | label |
+|---|---|---|---|---|---|
+| V35-B1 | 25 May 1873 | born | BnF authority record (search extract); Wikipedia | H | REC |
+| V35-B2 | 1904 to 1908 | Patent Office, Bern; friend of Einstein | BnF record; einstein-website | H | SEC |
+| V35-B3 | January 1903 | Einstein's letter to him (V35-T5) | Christie's | H | SEC |
+| V35-B4 | 1916 to 1938 | professor at ETH Zurich per BnF record; not verified elsewhere | BnF record | H | REC |
+| V35-B5 | 15 March 1955 | dies | BnF record; Wikipedia | H | REC |
+
+## Marcel Grossmann (brief)
+
+| id | date | event | source | type | label |
+|---|---|---|---|---|---|
+| V35-M1 | 9 April 1878 | born in Budapest | NDB (J. J. Burckhardt, vol. 7, p. 159); MacTutor | H | SEC |
+| V35-M2 | 1896; 1900 | studies at the Polytechnic; diploma July 1900 (V35-E8); assistant to Fiedler 1900 | NDB; H27 | D (H27), H | IMG (H27), SEC |
+| V35-M3 | 1901; 24 June 1902 | teacher at the Frauenfeld Kantonsschule; doctor, University of Zurich | NDB; ETH manuscript catalogue Hs 421a ("Doktorurkunde ... Univ. Zürich, 24.Juni 1902", list line) | H | SEC |
+| V35-M4 | 1905; 1907 | Basel; professor of descriptive geometry at ETH | NDB; MacTutor | H | SEC |
+| V35-M5 | 7 September 1936 | dies in Zurich | NDB; MacTutor | H | SEC |
+
+## Chapter timeline 1900 to 1904
+
+| date | event | source |
+|---|---|---|
+| 27/28 July 1900 | Einstein, Grossmann receive the ETH diploma; Marić does not | H27 (IMG) |
+| Sept 1900 | Einstein reads Boltzmann (letter to Marić) | SEC |
+| Dec 1900 | first paper to the Annalen; copy to Boltzmann | TL, Gearhart (SEC) |
+| Feb 1901 | Einstein Swiss citizen | TL (SEC) |
+| 14 April 1901 | letter to Grossmann about the Bern recommendation | SEC |
+| May to Sept 1901 | Winterthur, then Schaffhausen | SEC |
+| 1901 | Gibbs: Copley Medal | Bumstead p. xxv (IMG) |
+| Dec 1901 | Gibbs's preface dated New Haven (Gibbs agent reads it); Einstein applies to the Patent Office (18 Dec) | brief; SEC |
+| 1902 | Gibbs's *Elementary Principles* (title page 1902, IMG; published March 1902, copyright leaf, REPORT 39.2) | archive.org `elementaryprinci00gibbrich` |
+| Jan 1902 | Lieserl born | SEC |
+| Feb 1902 | Einstein to Bern | SEC |
+| 16, 23 June 1902 | elected; starts at the Patent Office | SEC |
+| 26 June 1902 | paper 1 received (Ann. 9) | IMG |
+| 24 June 1902 | Grossmann doctorate | SEC |
+| Oct 1902 | Hermann Einstein dies | SEC |
+| 6 Jan 1903 | Einstein marries Marić | SEC |
+| 26 Jan 1903 | paper 2 received (Ann. 11) | IMG |
+| Jan 1903 | letter to Besso on paper 2 | SEC |
+| spring 1903 | Olympia Academy | SEC |
+| 28 April 1903 | Gibbs dies | Bumstead (IMG) |
+| 29 March 1904 | paper 3 received (Ann. 14), dated Bern 27 March | IMG |
+| 6 April 1904 | letter to Grossmann | SEC |
+| 14 May 1904 | Hans Albert born | SEC |
+| 23 June 1904 | Ehrenfest doctorate | SEC |
+| 1904 (Christie's: c. 1904; ETH: 1905) | Chavan's photograph of Einstein | see images |
+
+The brief's note "the Ehrenfest article is of 1911" holds: it is no input of 1902 to 1904.
+
+## Images (public domain only)
+
+Commons is not the holder; "holder record" says what was seen at the holder.
+
+| id | identity | date | maker (died) | holder, URL | licence and basis | use / caveat |
+|---|---|---|---|---|---|---|
+| I1 | Einstein at the Patent Office | c. 1904 (Christie's); 1905 (ETH) | Lucien Chavan (1868 to 1942: Christie's, Hentschel 2005, Seelig) | ETH-Bibliothek Portr_05937; Commons `File:Albert Einstein ETH-Bib Portr 05937.jpg`, 8206 px wide | Public domain by age (maker died 1942). Commons text gives ETH "Public Domain Mark"; holder record not opened | USE, with a flag. The task warns that the well-known Patent Office photograph is often not free: the basis here is Chavan's death in 1942. The holder caption quoted on Commons says "Fotograf: Unbekannt"; if the attribution to Chavan fails, the anonymous rule of I2 applies. The Author field says Chavan. Commons `Einstein patentoffice.jpg` is a crop from alberteinstein.info: prefer the ETH file |
+| I2 | Einstein at the time of the Polytechnic, 1898 | 1898 | unknown | ETH-Bibliothek Portr_03142, on the ETH Library page "Studium am Polytechnikum in Zürich (1896-1900)" | caption there: "Public Domain Mark" (holder's page, search extract) | FLAG: anonymous with no documented year of publication. The task allows an explicit public domain mark (seen in the saved ETH page: "Portr_03142 / Public Domain Mark"); the lead's rule asks a year for anonymous pictures. The main session decides |
+| I3 | "Eidg. Telegraphengebäude" Bern, Speichergasse (Patent Office until 1907) | Lichtdruck 1895 | Hermann Völlger (1855 to 1930), printer Brunner & Hauser | ZB Zürich, e-rara doi 10.3931/e-rara-78482 | Public Domain Mark on the e-rara record; maker died 1930 | USE. The building predates Einstein's arrival (1902) |
+| I4 | title page, Gibbs, *Elementary Principles*, 1902 | 1902 | Gibbs (1903) | archive.org `elementaryprinci00gibbrich`, leaf n10 | NOT_IN_COPYRIGHT in item metadata; PD by age | USE; University of California copy (library stamp) |
+| I5 | Ann. 9, p. 417 (paper 1) | 1902 | Einstein (1955) | archive.org `sim_annalen-der-physik_1902_9_2`, n172 | PD by age (author died 1955, more than 70 years) | USE; end page n188 |
+| I6 | Ann. 11, p. 170 (paper 2) | 1903 | same | `sim_annalen-der-physik_1903_11_1`, n177 | same | USE; end page n194 |
+| I7 | Ann. 14, p. 354 (paper 3) | 1904 | same | `sim_annalen-der-physik_1904_14_2`, n149 | same | USE; end page n157 (p. 362) |
+| I8 | Ann. 34, p. 176 (the Gibbs sentence) | 1911 | same | `sim_annalen-der-physik_1911_34_1`, n187 | same | USE |
+| I9 | Ann. 17, p. 921 (thanks to Besso) | 1905 | same | `sim_annalen-der-physik_1905_17_5`, n144 | same | USE |
+| I10 | thesis dedication to Grossmann | 1905 | Einstein | ETH research-collection PDF | record: "In Copyright - Non-Commercial Use Permitted": NOT usable as a plate although the text is old | read only |
+| I11 | ETH Matrikel, diploma letter | 1896 to 1900 | ETH | ETH-Bibliothek PDFs | stamped "(c) ETH-Bibliothek": read only | not a plate |
+| I12 | Grossmann portrait, 1909 | 1909 | unknown | ETH Portr_01239 (Commons; 1564 px) | Commons: PD-old-70; holder record (E-Pics) did not show the record in the viewer | PENDING: use only after the ETH mark is seen; else reject (anonymous, no publication year) |
+| I13 | Zurich Polytechnic, 1897 to 1900 | 1897 to 1900 | Photoglob AG | ETH-BIB Ans_03131 (Commons, 5669 px) | Commons "Public domain"; holder record not opened | PENDING, same rule |
+| I14 | Gibbs portrait | undated | not stated | ch27 `gibbs-portrait.jpg` (Science History Institute) | reuse ch27 decision | flag: ch35 rule on anonymous pictures; no year of publication supplied |
+
+Rejected: `ETH-BIB ... Grossmann Portr 00121` (Schmelhaus, CC BY-SA 4.0); `Besso Portr 09894` (c. 1940, unknown photographer, no publication year); `Michele Besso and his wife` and `Photo Michele Besso` (CC BY-SA); `JWGibbs.jpg` (unknown author, frontispiece of a later book); `Paul Ehrenfest.jpg` (c. 1910, unknown, undated publication). Ehrenfest and Bern city views: no usable candidate found.
+
+## Ledger entries
+
+### L35-V01
+- claim: Einstein's first paper of the three is dated Bern, June 1902, and was received 26 June 1902.
+- class: date
+- source: A. Einstein, Kinetische Theorie des Wärmegleichgewichtes und des zweiten Hauptsatzes der Thermodynamik, Ann. Phys. (4) 9, 1902, p. 433; first printing
+- type: D
+- quote: "Bern, Juni 1902. (Eingegangen 26. Juni 1902.)"
+- translation: "Bern, June 1902. (Received 26 June 1902.)"
+- edition opened: https://archive.org/download/sim_annalen-der-physik_1902_9_2 n188, IMG
+- limits: none
+
+### L35-V02
+- claim: The second paper was received 26 January 1903.
+- class: date
+- source: A. Einstein, Eine Theorie der Grundlagen der Thermodynamik, Ann. (4) 11, 1903, p. 187; first printing
+- type: D
+- quote: "Bern, Januar 1903. (Eingegangen 26. Januar 1903.)"
+- translation: "Bern, January 1903. (Received 26 January 1903.)"
+- edition opened: https://archive.org/download/sim_annalen-der-physik_1903_11_1 n194, IMG
+- limits: the Cairn note says the article reached the Annalen on 28 January; the print says 26
+
+### L35-V03
+- claim: The third paper was signed Bern 27 March 1904 and received 29 March 1904.
+- class: date
+- source: A. Einstein, Zur allgemeinen molekularen Theorie der Wärme, Ann. (4) 14, 1904, p. 362; first printing
+- type: D
+- quote: "Bern, den 27. März 1904. (Eingegangen 29. März 1904.)"
+- translation: "Bern, 27 March 1904. (Received 29 March 1904.)"
+- edition opened: https://archive.org/download/sim_annalen-der-physik_1904_14_2 n157, IMG
+- limits: none
+
+### L35-V04
+- claim: Einstein wrote in 1910 (printed 1911) that he would not have published the papers of 1902 and 1903 if he had known Gibbs's book.
+- class: judgement in print
+- source: A. Einstein, Bemerkungen zu den P. Hertzschen Arbeiten, Ann. (4) 34, 1911, p. 176; first printing
+- type: R (written in October 1910 about 1902 and 1903)
+- quote: "Wenn mir das Gibbssche Buch damals bekannt gewesen wäre, hätte ich jene Arbeiten überhaupt nicht publiziert, sondern mich auf die Behandlung einiger weniger Punkte beschränkt."
+- translation: "If Gibbs's book had been known to me at that time, I would not have published those papers at all, but would have confined myself to the treatment of a few points."
+- edition opened: https://archive.org/download/sim_annalen-der-physik_1911_34_1 n187, IMG
+- limits: a statement about eight years (8.3 and 7.8) after the papers of 1902 and 1903, which are the only ones in the footnote on p. 175; one direction; not a tie
+
+### L35-V05
+- claim: Einstein thanked Besso for help and suggestions on the relativity paper.
+- class: tie
+- source: A. Einstein, Zur Elektrodynamik bewegter Körper, Ann. (4) 17, 1905, p. 921; first printing
+- type: D
+- quote: "mein Freund und Kollege M. Besso treu zur Seite stand"
+- translation: "my friend and colleague M. Besso stood loyally by me"
+- edition opened: https://archive.org/download/sim_annalen-der-physik_1905_17_5 n144, IMG
+- limits: outside the chapter's physics; dates the tie
+
+### L35-V06
+- claim: Einstein dedicated his 1905 thesis to Marcel Grossmann.
+- class: tie
+- source: A. Einstein, Eine neue Bestimmung der Moleküldimensionen, Inaugural-Dissertation Zürich, Bern, K. J. Wyss, 1905; first printing
+- type: D
+- quote: "Meinem Freunde Herrn Dr. Marcel Grossmann gewidmet"
+- translation: "Dedicated to my friend Dr Marcel Grossmann"
+- edition opened: https://www.research-collection.ethz.ch/entities/publication/c056a53d-2c2e-4034-8786-444320513126 PDF sheet 6, IMG
+- limits: none
+
+### L35-V07
+- claim: Grossmann, through his father, recommended Einstein to the Patent Office director.
+- class: tie
+- source: A. Einstein, Erinnerungen - Souvenirs, ETH centenary volume 1955, p. 147; first printing
+- type: R
+- quote: "Etwa ein Jahr nach Beendigung des Studiums empfahl er mich mit Hilfe seines Vaters an den Direktor (Haller) des Schweizerischen Patentamtes"
+- translation: "About a year after the end of the studies he recommended me, with his father's help, to the director (Haller) of the Swiss Patent Office"
+- edition opened: ETH-Bibliothek PDF Erinnerungen_1955_100JahreETHZ.pdf, image of p. 147, IMG
+- limits: a recollection printed in 1955, 53 years after the appointment
+
+### L35-V08
+- claim: The ETH examiners proposed diplomas for Einstein and Grossmann and not for Marić in July 1900.
+- class: act
+- source: Prof. A. Hurwitz to the Schulratspräsident, 27 July 1900, ETH archive
+- type: D
+- quote: "dagegen Frl. Maric nicht zu diplomiren"
+- translation: "but not to grant Miss Marić a diploma"
+- edition opened: ETH-Bibliothek Diplom_Einstein_ETHZ.pdf, IMG
+- limits: handwriting, read on the image at 160 dpi; Kurrent spelling "diplomiren"
+
+### L35-V09
+- claim: Einstein told Grossmann in April 1904 that he treats the atomistic theory of heat without the kinetic hypothesis.
+- class: quote
+- source: Einstein to M. Grossmann, 6 April 1904, CPAE vol. 5, Doc. 17, as quoted by J. Renn, Ann. Phys. (Leipzig) 14 Suppl., 2005
+- type: D
+- quote: "ich die atomistische Wärmelehre ohne die kinetische Hypothese"
+- translation: "I, the atomistic theory of heat without the kinetic hypothesis"
+- edition opened: https://www.physik.uni-augsburg.de/theo1/hanggi/History/Renn.pdf, SEC
+- limits: original letter not opened; the volume is closed
+
+### L35-V10
+- claim: Einstein wrote to Besso in January 1903 that he had sent off his paper on Monday.
+- class: tie
+- source: Einstein to M. Besso, Bern, Thursday [January 1903], Speziali No. 1
+- type: D
+- quote: quote not obtained (German not read)
+- translation: "I sent off my work on Monday in the end, after many modifications and corrections." (Christie's English)
+- edition opened: https://onlineonly.christies.com.cn/s/einstein-letters-friend-part-i/einstein-newly-married-man-1/42201, SEC
+- limits: translation, not the original; date of the letter is an editorial estimate
+
+### L35-V11
+- claim: Ehrenfest and Einstein first met in Prague in February 1912.
+- class: tie
+- source: D. van Delft, Albert Einstein in Leiden, Physics Today, April 2006, p. 57 ff.
+- type: H
+- quote: "They first met in February 1912 in Prague"
+- translation: -
+- edition opened: https://www.lorentz.leidenuniv.nl/history/einstein/vol59no4p57_62.pdf, SEC
+- limits: after the book's end; the diary was not read
+
+### L35-V12
+- claim: Ehrenfest took his doctorate under Boltzmann in Vienna on 23 June 1904.
+- class: tie
+- source: MacTutor, biography of Ehrenfest (O'Connor, Robertson); BWN (Casimir)
+- type: H
+- quote: "under Boltzmann's supervision"
+- translation: -
+- edition opened: https://mathshistory.st-andrews.ac.uk/Biographies/Ehrenfest/, SEC
+- limits: no document of the time read
+
+### L35-V13
+- claim: Gibbs died in New Haven on 28 April 1903.
+- class: date
+- source: H. A. Bumstead, Josiah Willard Gibbs, reprinted in Scientific Papers I, 1906, first page of the memoir
+- type: D
+- quote: "died in the same city, April 28, 1903"
+- translation: -
+- edition opened: https://archive.org/details/bub_gb_-neYVEbAm4oC PDF sheet 15, IMG
+- limits: reprint of 1906 of a 1903 text
+
+### L35-V14
+- claim: Einstein was technical expert III. class from 23 June 1902 at 3500 francs a year.
+- class: act
+- source: Eidgenössisches Institut für Geistiges Eigentum, FAQ
+- type: H
+- quote: "Einstein trat seine Anstellung als technischer Experte III. Klasse am 23. Juni 1902 an."
+- translation: "Einstein took up his post as technical expert III. class on 23 June 1902."
+- edition opened: https://www.ige.ch/de/ueber-uns/die-geschichte-des-ige/einstein/faq, SEC
+- limits: institution page; the Federal Council minute not opened
+
+# Chapter 34 persons
+
+Dated acts and figure candidates. The report is in EVIDENCE.md REPORT 40.4; its ledger rows are in LEDGER.md.
+
+## Main findings
+1. **Boltzmann letter:** Planck's word only (lecture of 1920). Read in two later prints (Les Prix Nobel; Rundblicke 1922), IMG. The Barth 1920 separate print was not opened. No date, no title of the "Aufsatz"; the letter not found.
+2. **Rubens - Planck:** two recollections. Hettner 1922: visit on Sunday 7 October 1900, formula by postcard that evening. Planck 1943: Rubens called the morning after 19 October.
+3. **Rubens and Kurlbaum in print (1901):** their experiments were essentially concluded before Planck's formula. **Lummer and Pringsheim (1901):** Planck replaced Wien's equation "on the ground of our experiments". Both are documents.
+4. **The sessions:** 19 October, Planck spoke in the discussion of Kurlbaum's report; 14 December, two talks. No discussion of 14 December is printed.
+5. **Boltzmann was elected chairman of the German Physical Society on 3 May 1901**, with Planck as treasurer.
+6. **Planck - Rayleigh:** no tie found.
+
+## Flags and doubts
+- "Letter of about 1900 to 1901" (chapter entry): the date is an inference.
+- The English translation of 1922 drops the letter; do not quote it.
+- Image L33-I3 (Solvay 1911, Couprie, died 1962) does not meet the more-than-70-years rule.
+- Not opened by this task: Sitzungsber. Berlin 1900, pp. 929-941 (read on the image in the report `ch34-formula.md`); Barth 1920; letter of 13 November 1900; Höflechner's letter edition (closed); archives.
+- Status line: the lead asked "IN WORK", BRIEF-common says "PARTIAL"; the lead's word was used.
+
+## Tie: Planck and Boltzmann (the visitor tie of the chapter; type R)
+
+**Class: tie (letter in answer to a paper sent), on Planck's word only, 20 years later. The letter itself: not found.**
+
+### Printings opened
+| Print | Where | Page | Access |
+|---|---|---|---|
+| Barth, Leipzig 1920 (separate print, 32 pp.; the first separate printing in the KIT and Online Books catalogue records) | page images on HathiTrust, refused to scripts, US access only | - | NO (REC: https://katalog.bibliothek.kit.edu/bib/575288) |
+| *Les Prix Nobel en 1919-1920* (Stockholm; reprint of the lecture in the Nobel volume) | https://archive.org/details/lesprixnobelnob00clevgoog, image n225 (lecture's own page 6) and following | lecture p. 6 to 7 (images n225, n226) | IMG |
+| Planck, *Physikalische Rundblicke. Gesammelte Reden und Aufsätze* (Leipzig: S. Hirzel, "Copyright by S. Hirzel, Leipzig 1922") | https://archive.org/details/bub_gb_NsnPAAAAMAAJ, images n162 (p. 155), n163 (p. 156) | pp. 155-156 | IMG |
+
+The task asked for the Barth 1920 text. It was **not opened**. The two prints above are two states of the text. The Boltzmann sentence reads the same in both (IMG, entire), but Rundblicke has note numbers such as "(16)" and the words "(besser noch mit der Temperatur)", which the Les Prix Nobel page 6 does not have. Which state is nearer the Barth print of 1920 was not determined. The imprint year of the Nobel volume was not read on its title page. Step 5 gives p. 30 of the 2001 reprint for this sentence: confirmed (machine text, p. 30; chapter 33 cites p. 29 for the same passage).
+
+### The sentence (Rundblicke 1922, pp. 155-156, IMG; the three dots of step 5 are restored)
+"Auf Grund einer derartigen Betrachtungsweise ergab sich für die Berechnung der physikalischen Wahrscheinlichkeit einer bestimmten Energieverteilung in einem System von Resonatoren ein bestimmtes verhältnismäßig einfaches kombinatorisches Verfahren, welches genau zu dem durch das Strahlungsgesetz bedingten Entropieausdruck führt (16), und es gewährte mir eine besonders wertvolle Genugtuung für manche durchgemachte Enttäuschung, daß Ludwig Boltzmann in dem Briefe, mit dem er die Zusendung meines Aufsatzes beantwortete, sein Interesse und sein grundsätzliches Einverständnis mit dem von mir eingeschlagenen Gedankengang zu erkennen gab."
+
+Translation by the agent: "On the ground of such a view, a definite and comparatively simple combinatorial procedure resulted for the computation of the physical probability of a given distribution of energy in a system of resonators, which leads exactly to the expression of the entropy that the radiation law requires (16), and it gave me a particularly valuable satisfaction, for many a disappointment gone through, that Ludwig Boltzmann, in the letter with which he answered the sending of my paper, showed his interest and his agreement in principle with the line of thought that I had taken."
+
+Note (16) of the print (machine text, OCR): "Verhandlungen der Deutschen Phys. Ges. vom 14. Dez. 1900, S. 237." The note stands at the combinatorial procedure, not at the word "Aufsatzes". **The print does not say which "Aufsatz" Planck sent, when he sent it, or when Boltzmann answered.** "c. 1900-1901" (step 5 row) is an inference.
+
+1922 English version (Clarke and Silberstein, Oxford; Project Gutenberg 33663, transcription): "it gave me particular satisfaction, in compensation for the many disappointments I had encountered, to learn from Ludwig Boltzmann of his interest and entire acquiescence in my new line of reasoning." It drops the letter and the sending, and has "entire" where the German has "grundsätzliches" ("in principle"). Do not quote the English for the letter.
+
+### Other statements
+- Höflechner, Katalog 2006, PDF p. 70 (type H, in copyright): says Boltzmann thanked Planck for the paper "Das Gesetz der Energieverteilung im Normalspectrum" ("vermutlich aber nur kurz") and repeats the words of the Nobel lecture. It is not a second witness; the title and "only briefly" are the historian's inference. The wording in ch33-lives ("the one letter found there") is not supported by this page: no letter is reproduced or located there.
+- Höflechner (ed.), *Ludwig Boltzmann. Leben und Briefe* (1994): closed, not opened.
+
+## Ties: Rubens with Planck; Kurlbaum with Rubens; Planck in the Physical Society
+
+### The two sessions (Verh. d. Deutschen Physikal. Ges., Jahrg. 2, 1900; https://archive.org/details/verhandlungende01goog; print of 1900; IMG)
+- **19 October 1900** (Fri), Nr. 13, p. 181 (image n191). Chair E. Warburg. "Hr. F. Kurlbaum berichtet nach gemeinsam mit Hrn. H. Rubens angestellten Versuchen über die Emission langer Wellen durch den schwarzen Körper." "Bei der sich an diesen Vortrag anschliessenden lebhaften Discussion spricht Hr. M. Planck über eine Verbesserung der Wien'schen Spectralgleichung." Thus Planck's formula was first given in a discussion of Kurlbaum's report; Rubens is not named as speaker.
+- **14 December 1900** (Fri), Nr. 17, p. 235 (image n245). Chair first Warburg, then O. Lummer. "Hr. M. Planck spricht zuerst über das sogenannte Wien'sche Paradoxon und darauf zur Theorie des Gesetzes der Energieverteilung im Normalspectrum." Then H. Diesselhorst. The minutes print no discussion after Planck. Which chair sat during Planck's talks is not printed.
+
+### Tie Rubens - Planck, 7 to about 9 October 1900 (tie: visit and letter card; type R, 22 years later)
+G. Hettner, "Die Bedeutung von Rubens' Arbeiten für die Plancksche Strahlungsformel", Die Naturwissenschaften 10 (Heft 48, 1 December 1922), 1033-1038, p. 1036. Opened: https://zenodo.org/records/2441107 (page image of the print, IMG; print of 1922; the author's text may be in copyright where he died less than 70 years ago - quote briefly).
+
+"Als am Sonntag, dem 7. Oktober 1900, Rubens mit seiner Frau bei Planck einen Besuch machte, kam das Gespräch auch auf die Messungen, mit denen Rubens beschäftigt war. Er erzählte, daß bei seinen längsten Wellen das kürzlich von Lord Rayleigh aufgestellte Gesetz: [formula 4, with a footnote mark] gelte*). Eine allgemeingültige Strahlungsformel müsse jedenfalls für große λT in diese Form übergehen."
+Formula (4) as printed: E_{λ,T} = c_1 (T/λ^4) e^{-c_2/(λT)}. Hettner's footnote: it is not the law "das man jetzt unter dem Rayleighschen oder Rayleigh-Jeansschen Gesetz zu verstehen pflegt".
+"Noch an demselben Abend teilte er Rubens diese Formel auf einer Postkarte mit, die dieser am nächsten Morgen erhielt. Ein oder zwei Tage darauf ging Rubens wieder zu Planck und konnte ihm die Nachricht bringen, daß die neue Formel vorzüglich mit seinen Beobachtungen stimme. Am Freitag der folgenden Woche, dem 19. Oktober, berichtete Kurlbaum in der Sitzung der Physikalischen Gesellschaft über Rubens' und seine Strahlungsmessungen, und im Anschluß daran teilte Planck seine Formel mit und zeigte ihre Übereinstimmung mit den Beobachtungen an einigen Zahlenbeispielen."
+Translation by the agent: "When on Sunday, 7 October 1900, Rubens with his wife paid Planck a visit, the talk came also to the measurements with which Rubens was occupied. He related that for his longest waves the law lately set up by Lord Rayleigh held. ... That same evening he [Planck] told Rubens this formula on a postcard, which Rubens received the next morning. One or two days later Rubens went to Planck again and could bring him the news that the new formula agreed excellently with his observations. On the Friday of the following week, 19 October, Kurlbaum reported ..."
+
+Also p. 1036: on the theory of 14 December "Rubens äußerte sich sogleich zustimmend" after "zunächst sehr geteilte Aufnahme" ("Rubens at once spoke in agreement"; "a very divided reception at first"). No person of the divided reception is named.
+
+### Planck's own account (R): the morning after 19 October
+M. Planck, "Zur Geschichte der Auffindung des physikalischen Wirkungsquantums", Naturwissenschaften 31 (1943), reprint in *Vorträge Reden Erinnerungen* (Springer 2001), p. 20, https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen (OCR; in copyright; nearly the same words in "Wissenschaftliche Selbstbiographie", p. 67):
+"Am Morgen des nächsten Tages suchte mich der Kollege Rubens auf und erzählte, daß er nach dem Schluß der Sitzung noch in der nämlichen Nacht meine Formel mit seinen Messungsdaten genau verglichen und überall eine befriedigende Übereinstimmung gefunden habe."
+("On the morning of the next day my colleague Rubens called on me and told me that after the close of the session, that same night, he had compared my formula closely with his data and found satisfactory agreement everywhere.")
+
+**Conflict.** Hettner: the agreement was reported one or two days after the postcard of 7 October, before the session. Planck: Rubens compared in the night of 19 October. Both can be true (two checks); no document read says so. Planck does not mention the visit of 7 October in the passages read. The chapter must give each story to its teller.
+
+### Tie Kurlbaum - Rubens (joint work; D)
+The minute of 19 October ("gemeinsam mit Hrn. H. Rubens angestellten Versuchen"). The joint paper: see "The joint print of Rubens and Kurlbaum" below.
+
+## The joint print of Rubens and Kurlbaum (what it says of Planck and of the others)
+
+H. Rubens and F. Kurlbaum, "Anwendung der Methode der Reststrahlen zur Prüfung des Strahlungsgesetzes", Annalen der Physik (4) 4 (1901), 649 ff., "(Eingegangen 10. Februar 1901.)", https://archive.org/details/sim_annalen-der-physik_1901_4_4 (first printing). Opening: a part of the material was already printed in Sitzungsber. Berlin 41, 929-941, 1900 (OCR).
+
+- p. 652 (IMG, image n5): "Endlich hat Hr. M. Planck, nachdem unsere Versuche im wesentlichen bereits abgeschlossen waren, eine fünfte Formel gegeben" ("Finally Mr M. Planck, after our experiments were already essentially concluded, gave a fifth formula"). Footnote: Verh. 2, p. 202, 1900. This is a statement of the two experimenters, in print, that their measurements preceded the formula. The earlier print of 25 October 1900 (Sitzungsber. p. 931, `ch34-formula.md`, L34-F17) has no "im wesentlichen": "nachdem unsere Versuche bereits abgeschlossen waren".
+- Conclusion (OCR): Lummer-Jahnke's equation (4a) and Planck's (5) both represent their observations; "doch verdient die Planck'sche ihrer grösseren Einfachheit wegen den Vorzug" ("Planck's deserves preference for its greater simplicity"). Rayleigh's formula is set aside: it fails at short wavelengths (Lummer and Pringsheim) and shows systematic deviations from the observations.
+- Footnote there (OCR): "Inzwischen ist es Hrn. Planck gelungen, seine Formel ... durch Anwendung der Wahrscheinlichkeitsrechnung theoretisch herzuleiten" (cites Verh. 2, 237 and Ann. 4, 553).
+- Footnote 2 on p. 649 (OCR): the results on fluorite were presented at the Naturforscher meeting on 18 September 1900 by Pringsheim ("durch Hrn. Pringsheim vorgetragen"). Event: Pringsheim spoke for them (act; use of work and a service between persons; no more is printed).
+- The last footnote cites a Physical Society session of 1 March 1901, later than the receipt date 10 February: added after receipt.
+
+Sitzungsberichte 1900, pp. 929-941 (25 October 1900): not opened by this task; found on the site of the Berlin Academy and read on the image by task `formula`. Seven Google volumes of 1900 on archive.org (sitzungsbericht11berlgoog, 99unkngoog, 26unkngoog, 07berlgoog, 00freugoog, 04berlgoog, 03berlgoog) and the items sitzungsberichte1900gese and sitzungsberichte1900deut were word-searched for "Emission langwelliger": no hit. An English version may stand in the Astrophysical Journal 14 (1901): the machine text of sim_astrophysical-journal_1901-12_14_5 carries a Rubens-Kurlbaum text with "Finally, Planck, since the completion of our experiments" (OCR; the chapter should cite the German).
+
+### Planck on their print (D, IMG)
+M. Planck, Verh. 2, p. 237, footnote 2 (image n247 of verhandlungende01goog): "Inzwischen haben die Herren H. Rubens und F. Kurlbaum (Sitzungsber. d. k. Akad. d. Wissensch. zu Berlin vom 25. October 1900, p. 929) für sehr lange Wellen eine directe Bestätigung gegeben." ("Meanwhile Messrs H. Rubens and F. Kurlbaum have given a direct confirmation for very long waves.")
+
+### Planck on their data (19 October text)
+Belongs to task `formula` (the print of Verh. 2, pp. 202-204). Not copied here.
+
+## Ties: Planck with Lummer and Pringsheim; with Boltzmann in the Society; with Rayleigh
+
+### Planck, Lummer, Pringsheim
+| Date | Event | Source | Label | Type |
+|---|---|---|---|---|
+| 2 Feb 1900 (Fri) | After the talks of Thiesen and of Pringsheim (joint work with Lummer), Planck speaks "im Anschluss an die beiden vorangegangenen Vorträge ausführlich" on the premises of his radiation theory | Verh. 2, session minute (p. 37), https://archive.org/details/verhandlungende01goog | OCR | D |
+| 14 Dec 1900 | Lummer takes the chair in the course of Planck's session | Verh. 2, p. 235 | IMG | D |
+| 1 Mar 1901 (Fri) | Lummer and Pringsheim in the Society: "Auf Grund unserer Versuche und in Anlehnung an seine Theorie hat neuerdings M. Planck die Spectralgleichung Wien's durch die folgende ersetzt" ("On the ground of our experiments and in connection with his theory, M. Planck has lately replaced Wien's spectral equation by the following"). They say it represents their energy curves much better than Wien's | Verh. 3 (1901), p. 39, https://archive.org/details/verhandlungende02goog, image n38 | IMG | D |
+| "soon after" Oct 1900 | Lummer and Pringsheim withdraw their objection; Planck had it by word of mouth from Pringsheim that the deviations came from an error of computation | Planck 1943 (PV reprint), OCR | OCR | R |
+
+Class: Feb 1900 discussion in person = tie. The 1901 sentence = use of work and a claim of the share of their data (D). The oral remark of Pringsheim = tie by recollection (R). **Conflict:** Lummer and Pringsheim ground Planck's formula on "our experiments"; Rubens and Kurlbaum say their experiments were essentially concluded before the formula; Planck names Rubens's comparison. Do not choose one party.
+
+Note on the date of Rayleigh's note: "June 1900" is from the chapter entry; the month was not seen on a page in this task (task `formula`: from a catalogue record; the pages do not print it).
+
+No letter between Planck and Lummer or Pringsheim of 1900-1901 was found (searched: PV word search; Verh. 2 and 3 word search). Archives not searched.
+
+### Boltzmann as chairman of the German Physical Society (new for the chapter; D, IMG)
+Session of **3 May 1901** (Fri), Verh. 3, pp. 75-76 (images n74, n75), chair Warburg. Planck reports the accounts of 1900 as treasurer ("Der bisherige Rechnungsführer Hr. M. Planck"). Elections by acclamation: "Hr. L. Boltzmann, Vorsitzender"; "Hr. M. Planck, Rechnungsführer"; Lummer a deputy chairman; Kurlbaum a deputy secretary; in the scientific committee Planck with Rubens as his substitute, Kohlrausch with Lummer. So from May 1901 Boltzmann (then at Leipzig) was chairman of the society whose treasurer was Planck. The minute shows no act of one on the other.
+The budget and the election of 2 March 1900 also show Planck as treasurer (Verh. 2, p. 53-54, OCR).
+
+### Planck and Rayleigh: no tie found
+- Planck side: no letter or meeting in PV (word search "Rayleigh"). Planck's 1900 prints belong to task `formula`.
+- Rayleigh side: R. J. Strutt, *Life* (1924), https://archive.org/details/lifeofjohnwillia0000thir: "Planck" occurs twice (machine text), both in a late passage on equipartition and the quantum theory; nothing of 1900-1901. Rayleigh, *Scientific Papers* vol. IV (1892-1901; https://archive.org/details/cu31924073426888): the note of June 1900 says of Wien's formula "It is, however, supported upon general thermodynamic grounds by Planck" (OCR) = use of work. The note added in **1902** names Rubens and Kurlbaum and says "The formula of Planck, given about the same time, seems best to meet the observations" (OCR; label as a later addition of 1902). Index of vol. VI: Planck at IV 483, V 26, 251, 253, VI 45, 46; vols V and VI are after the chapter window.
+- Archives (Terling papers, Planck Nachlass) not searched.
+
+## Life sheets (1900-1901 rows and short sheets)
+
+Sources: NDB Rubens = H. Kant, NDB 22 (2005) 154-155, https://www.deutsche-biographie.de/gnd116669187.html; NDB Kurlbaum = W. Fritz, NDB 13 (1982) 323-324, https://www.deutsche-biographie.de/gnd117555266.html; TU = Catalogus Professorum TU Berlin, https://cp.tu-berlin.de/person/1713 and /1631. NDB and TU were read as search extracts (SEC); type H.
+
+### Planck (1858-1947): 1900 to 1901 only (earlier: ch31-lives; ch33-lives)
+| Date | Event | Source | Label | Type |
+|---|---|---|---|---|
+| standing fact | full professor at Berlin since 1892 (no new chair in 1900-1901 found); married Marie Merck 1887; children Karl (1888), Emma and Grete (1889), Erwin (1893) | ch31-lives (MPG, Planck) | REC/R | H |
+| 2 Feb 1900 | speaks on his radiation theory in the Society | Verh. 2 minute | OCR | D |
+| 2 Mar 1900 | treasurer (Rechnungsführer) of the German Physical Society; submits the budget | Verh. 2, pp. 53-54 | OCR | D |
+| 7 Oct 1900 (Sun) | Rubens and his wife visit; the same evening Planck sends the formula by postcard | Hettner 1922, p. 1036 | IMG | R |
+| 19 Oct 1900 | gives the formula in the discussion | Verh. 2, p. 181 | IMG | D |
+| 13 Nov 1900 (Tue) | letter: "Meine neue Formel ... bestätigt sich gut"; "Ich habe jetzt auch eine Theorie dazu, die ich in vier Wochen hier in der Physikalischen Gesellschaft vortragen werde." **The addressee is not printed in the essay read.** | A. Hermann, "Max Plancks wissenschaftliche Leistung", in PV (reprint 2001), p. 214-215 (page numbers at the foot of the machine text) | OCR | D quoted in H |
+| 20 Nov 1900 | receipt of "Kritik zweier Sätze des Hrn. W. Wien" (Annalen): the spectrum law to follow "sehr bald" elsewhere | Exa extract of Ann. 3 | SEC | D |
+| 14 Dec 1900 | two talks: on the "Wien paradox", then on the theory of the law | Verh. 2, p. 235 | IMG | D |
+| "um das Jahr 1900" | walk in the Grunewald with his son Erwin: told of a great discovery. Several retellings (Heisenberg; Sommerfeld after Bavink; R. Pohl 1972, from Erwin Planck) with different words. Hermann states that no contemporary written witness exists | Hermann in PV, p. 215-216 | OCR | R in H |
+| 3 May 1901 | reports the Society's accounts; re-elected treasurer under Boltzmann as chairman | Verh. 3, pp. 75-76 | IMG | D |
+| 1920 | Nobel lecture: "nach einigen Wochen der angespanntesten Arbeit meines Lebens das Dunkel lichtete" | Les Prix Nobel, p. 5-6; Rundblicke pp. 154-155 | IMG | R |
+| 1943 and the autobiography | "Am Morgen des nächsten Tages" (see "Planck's own account" above); the step from S = k log W to h | PV | OCR | R |
+
+Do not use the phrase "act of desperation" from this report: the words "Akt der Verzweiflung" were seen only as a quotation inside Hermann's essay (a later letter of Planck; letter not opened).
+
+Family in 1900-1901 (births, deaths, moves): **not searched** beyond ch31-lives.
+
+Marks for these weeks (ch31/33 hold the whole life). Whole life: earlier chapters. Setback with outcome: not found in 1900-1901 for Planck (the Wien-law premise had failed; that is a result, not a life event). Change: the new formula and theory (Oct-Dec 1900, D). Stakes: no document states what he risked; give none.
+
+### Heinrich Rubens (30 March 1865 Wiesbaden - 17 July 1922 Berlin)
+| Date | Event | Source | Label |
+|---|---|---|---|
+| 1889 | doctorate Berlin (selective reflexion of metals), after study under Kundt at Strasbourg | NDB, TU | SEC |
+| 1890-96 | assistant at the Berlin university physics institute | NDB | SEC |
+| 1892 | habilitation Berlin | NDB, TU | SEC |
+| 1896 | residual-ray method; to the TH Berlin-Charlottenburg as Dozent (1 Oct 1896) | NDB, TU | SEC |
+| 15 May 1900 | professor at the TH Charlottenburg | TU (NDB: 1900) | SEC |
+| 1900 | son Ernst Berthold born (wife Marie Hirschfeld) | NDB | SEC |
+| 1900-01 | dean (Vorsteher) of division VI of the TH | TU | SEC |
+| Oct 1900 | visit to Planck (see "Tie Rubens - Planck" above) | Hettner | IMG, R |
+| 1906 | chair at the University of Berlin, successor of Drude | NDB, TU | SEC |
+| - | Planck: "herzliche Freundschaft ... bis zu seinem frühzeitigen Tode" | PV, Selbstbiographie, p. 60 | OCR, R |
+
+Marks: whole life yes (dates, path); change: professor 1900, chair 1906; setback: not found in the two articles read; stakes: not found. NDB states he was Jewish and Protestant from about 1890; no consequence in 1900 is documented.
+
+### Ferdinand Kurlbaum (4 October 1857 Burg bei Magdeburg - 29 July 1927 Berlin)
+| Date | Event | Source | Label |
+|---|---|---|---|
+| 1880-86 / 1887 | study Heidelberg and Berlin; doctorate 1887 under Helmholtz | NDB | SEC |
+| 1887-91 | assistant, TH Hannover | NDB | SEC |
+| 1891 | joins Lummer's optical laboratory of the Physikalisch-Technische Reichsanstalt | NDB | SEC |
+| 1895 | marries Elisabeth, daughter of Georg von Siemens | NDB | SEC |
+| 1899 / 1901 | title of professor; member of the Reichsanstalt | NDB | SEC |
+| 19 Oct 1900 | reports the joint measurements in the Society | Verh. 2, p. 181 | IMG |
+| 3 May 1901 | elected deputy secretary of the Society | Verh. 3, p. 76 | IMG |
+| 1904 | chair at the TH Charlottenburg (1 October) | NDB, TU | SEC |
+
+Marks: whole life yes; change: 1891 to the Reichsanstalt, 1904 chair; setback and stakes: not found.
+
+### Lummer and Pringsheim: 1900 events only (sheets: ch33-lives)
+| Date | Event | Source | Label |
+|---|---|---|---|
+| 2 Feb 1900 | Pringsheim reports the joint long-wave work | Verh. 2 | OCR |
+| 1900 | Lummer a delegate of the Society at the Paris physics congress (minute of 19 Oct); he wrote the report on black radiation for it | Verh. 2 p. 181 (IMG); R-K footnote (OCR) | IMG/OCR |
+| 18 Sep 1900 (Tue) | Pringsheim presents Rubens and Kurlbaum's fluorite results at the Naturforscher meeting (this footnote does not name the town; Lummer and Pringsheim, Verh. 2, p. 163, footnote 1, print Aachen for the same day) | Ann. 4, 649 footnote | OCR |
+| 14 Dec 1900 | Lummer in the chair for part of the session | Verh. 2 p. 235 | IMG |
+| 1 Mar 1901 | joint paper (see "Planck, Lummer, Pringsheim" above) | Verh. 3 | IMG |
+
+### Rayleigh: 1900 events only (sheet: ch32)
+| Date | Event | Source | Label |
+|---|---|---|---|
+| May 1900 | memorandum on lighthouse lights | Strutt, Life | OCR |
+| 1900 (June by the chapter entry) | note on complete radiation, Phil. Mag. 49, 539 (task `formula`) | Sci. Papers IV | OCR |
+| July 1900 | photographed with Kelvin in the Terling laboratory (A. G. Webster) | Strutt, plate list | OCR |
+| 12 Jul 1900 | letter from the Athenaeum on a public matter in which Balfour was consulted; its subject was not identified from the extract read | Strutt | OCR |
+| Aug 1900 | his brother-in-law Henry Sidgwick dies at Terling after an operation | Strutt | OCR |
+| 1900 | Wilde lecture at Manchester on the mechanical principles of flight; honorary D.Sc. Manchester | Strutt | OCR |
+
+### Boltzmann: only the letter (see "Tie: Planck and Boltzmann") and the election of 3 May 1901. Background for the writer (H, not for the text without a second check): Höflechner, Katalog 2006, PDF p. 70 places him in Leipzig and takes the "Aufsatz" to be "Das Gesetz der Energieverteilung im Normalspectrum"; p. 79 says he "did not really react" to the December talk. These two sentences of one author pull apart; p. 70 rests on the Nobel lecture's words, not on the letter.
+
+## Chapter timeline, January 1900 to May 1901
+| Date | Event | Label |
+|---|---|---|
+| 2 Feb 1900 | Society: Thiesen, Pringsheim, Planck | OCR |
+| June 1900 | Rayleigh's note (month from a catalogue record; the note was read on the image by task `formula`) | IMG |
+| 18 Sep 1900 | Naturforscher meeting: fluorite results presented by Pringsheim | OCR |
+| 7 Oct 1900 | Rubens at Planck's; postcard | IMG, R |
+| 19 Oct 1900 | Kurlbaum reports; Planck's formula | IMG |
+| 25 Oct 1900 | Rubens and Kurlbaum before the Berlin Academy (Sitzungsber. p. 929; the date from Planck, Verh. 2 p. 237 footnote 2; the Academy print was read by task `formula`, p. 931 and p. 941; issued 1 November) | IMG |
+| 13 Nov 1900 | Planck's letter announcing a theory | OCR |
+| 14 Dec 1900 | the energy element before the Society | IMG |
+| 7 Jan 1901 | Annalen receipt of the law paper, Ann. 4, 553-563 (p. 563; report `ch34-element.md`) | IMG |
+| 9 Jan 1901 | Annalen receipt of the paper on the elementary quanta, Ann. 4, 564-566 (p. 566; report `ch34-constants.md`) | IMG |
+| 10 Feb 1901 | receipt of Rubens and Kurlbaum, Ann. 4, 649 | OCR |
+| 1 Mar 1901 | Lummer and Pringsheim accept the formula in print | IMG |
+| 3 May 1901 | Boltzmann elected chairman; Planck treasurer | IMG |
+
+## Images (public domain by age; nothing copied into ROOT)
+
+Page images: `https://archive.org/download/ITEM/page/nK_w1000.jpg`. All four prints are of 1900-1901; no licence field was read for them; basis = age of the print (and of the authors: Planck d. 1947, Rubens d. 1922, Kurlbaum d. 1927, all more than 70 years ago).
+
+| id | subject | item, image | maker, date | basis | caveat |
+|---|---|---|---|---|---|
+| L34-I1 | session minute of 14 Dec 1900 (masthead "Verhandlungen", Nr. 17) | verhandlungende01goog n245 | print 1900 | age | Google scan; viewed |
+| L34-I2 | first page of "Zur Theorie des Gesetzes der Energieverteilung", p. 237 | same, n247 | Planck 1900 | age | viewed |
+| L34-I3 | session minute of 19 Oct 1900, p. 181 | same, n191 | print 1900 | age | viewed |
+| L34-I4 | residual-ray apparatus, Fig. 1 (p. 655) | sim_annalen-der-physik_1901_4_4 n8 | Rubens and Kurlbaum 1901 | age | viewed; microfilm-like scan |
+| L34-I5 | measured curves, fluorite, Fig. 2 (p. 659): data with Wien, Thiesen, Rayleigh, Planck | same, n12 | 1901 | age | viewed. Figs. 3 and 4 (rock salt, quartz) are on the following pages; not viewed |
+| L34-I6 | page "nachdem unsere Versuche ..." (p. 652) | same, n5 | 1901 | age | viewed |
+| L34-I7 | election page with Boltzmann as chairman (p. 76) | verhandlungende02goog n75 | print 1901 | age | viewed |
+| L33 (reuse) | Kurlbaum, portrait 1907 (already `ch33/img/kurlbaum-duehrkoop-1907.jpg`); Reichsanstalt postcard 1913; Berlin university 1890s | ch33/img/ | Rudolf Dührkoop (d. 1918) for the portrait | see ch33 manifest | dated after 1900 |
+| L31 (reuse) | Planck c. 1910, Commons "Max Planck c1910.jpg" | ch31 image list I8 | Rudolf Dührkoop, died 3 April 1918 (Wikidata Q86542, ch31) | maker dead > 70 years | 10 years later than the chapter |
+
+### Rejected or not found
+- **Planck about 1900: no portrait that passes.** "Max Planck 1901.GIF" (Commons): no maker, no publication; source a dead university web slide; tag "PD-old-assumed". Rejected. "Bundesarchiv Bild183-R0116-504" (1901, "fraglich"): CC BY-SA. Rejected.
+- **Rubens: no portrait that passes.** The Commons crop from the Solvay group is CC BY-SA 4.0. The group photograph "1911 Solvay conference.jpg" is by Benjamin Couprie, born 30 Sept 1875, died **1962** (Wikidata Q33206336): the maker is dead less than 70 years, so it fails this task's rule. **This conflicts with ch33 image L33-I3, which lists the same file as usable.** The Rubens memorial issue (Naturwissenschaften, 1 Dec 1922) shows no portrait on the contents page; the other pages were not all viewed.
+- Berlin Physics Institute (Reichstagufer): Commons word search gave no file; a second search failed ("too busy"). Not searched further: "not found", not "none exists".

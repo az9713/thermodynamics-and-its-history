@@ -96432,3 +96432,4446 @@ Art. 20 (pp. 13-14) gives "A more rigid demonstration": two equal plates inside 
 **Check.** `code/ch33/step6-checks/late/check.py`, run with `python -X utf8 -I`; last line PASS. It tests the absorbed-energy forms and the misprinted constant of section 1, the relation of section 1.4, Boltzmann's equations (e) and (g), Maxwell's numbers, Lebedew's quotient, extrapolation and calorimeter value, the Nichols-Hull differences, and the two exponentials of section 6.
 
 STATUS: COMPLETE
+
+# PART 39. Step 6 reports for chapter 35
+
+Three original-source reports and the five briefs. The reports were compared with one another and with the report of Chapter 34 on the constants, and corrected on 2026-12-22, before this copy; CH35-PLAN.md section 10 lists the corrections. The briefs were written before the research and are not changed. "Not opened" says that the agent of that report did not read the item; it does not say that the item is missing. Part 40 is reserved for Chapter 34.
+
+## REPORT 39.1 People, ties and images (file ch35-lives.md)
+
+STATUS: COMPLETE
+
+# ch35-lives: S6b source search "lives", chapter 35 (Statistical mechanics)
+
+Result ids of this task: none. Ledger prefix `L35-V`. Run date 2026-12-22. The brief says the first line is PARTIAL while in work; the lead asked for "IN WORK"; this file is now complete.
+
+Labels: IMG, OCR, REC, SEC, NO as in BRIEF-common.md. Types D, R, H.
+
+## Summary and flags
+- Gibbs and Einstein: no tie. Einstein's print of 1911 (p. 176) says that if Gibbs's book had been known to him "damals", he would not have published "jene Arbeiten" but would have treated a few points; footnote 1 on p. 175 names the papers of 1902 (p. 425) and 1903 (p. 176), not that of 1904. The two footnotes on p. 175 are printed in exchanged order (footnote 1 gives Einstein, footnote 2 gives Hertz, against the order of the text). This is the independence statement, one direction.
+- Ties with documents: Einstein-Grossmann (notes, post, dedication, letters), Einstein-Besso (letter 1903, thanks 1905), Einstein-Ehrenfest (1912), Ehrenfest-Boltzmann (1904). Einstein-Boltzmann is not a tie.
+- Lieserl: birth only, from secondary chronologies; no document of her fate.
+- Closed or not opened: Collected Papers volumes 1 and 5 (old free-reader URLs now lead to a subscription database page); Bundesblatt 1901 IV 1264 and the 1902 election notice (the Fedlex issue pages did not open to the tools: NO); Autobiographisches (1949: NO); Matrikel_Mileva_Maric.pdf and Protokolle-der-Abteilungskonferenz.pdf of ETH (downloaded, not read: NO); Staatsarchiv Aargau 1896 file; Seelig 1954; Speziali's Besso letters in German.
+- Weak rows: most facts after 1900 about Einstein's life rest on a private website timeline (TL, H) and institution pages; the late life is SEC.
+- Images pending a holder-record check: Grossmann portrait, Polytechnic view. None usable for Ehrenfest.
+- Gibbs search: OCR of the full page ranges of the three papers (leaves n172-188, n177-194, n149-157; archive.org djvu.xml) gives 0 hits for "Gibbs" (OCR).
+- Search scope for ties: CHAPTER-LIST entry, LIVES.md, EVIDENCE.md (grep), the pages above. Gibbs's papers, Yale and ETH archives beyond the files named: NO.
+
+## Gibbs, addendum 1901 to 1903 (the life is in chapter 27 and LIVES.md:5483)
+
+| id | date | event | source | type | label | note |
+|---|---|---|---|---|---|---|
+| V35-G1 | 1901 | Copley Medal of the Royal Society of London | Bumstead, "Josiah Willard Gibbs", p. xxv (PDF sheet 27) of *Scientific Papers* I (1906), "Reprinted with some additions from the American Journal of Science, ser. 4, vol. xvi., September, 1903" | R/H | IMG | |
+| V35-G2 | 1902 | *Elementary Principles in Statistical Mechanics* listed in his bibliography under 1902 | same, bibliography (PDF sheet 30) | R/H | OCR | the Gibbs agent reads the book |
+| V35-G3 | 28 April 1903 | dies in New Haven, "after an illness of only a few days" (p. xxv); "died in the same city, April 28, 1903" (first page, PDF sheet 15) | same | R/H | IMG | the brief's date is confirmed |
+
+Item: archive.org `bub_gb_-neYVEbAm4oC` (Google scan, PDM per LIVES.md). No separate obituary of 1903 was opened.
+
+Bumstead is a close colleague's later memoir; LIVES.md:5483 types it R/H, and these rows follow that.
+
+## Documents of the time read on the page image (Einstein, 1902 to 1911)
+
+Annalen scans: archive.org `sim_annalen-der-physik_<year>_<vol>_<issue>`, image `page/nK_w1000.jpg` (public domain by age; leaf K given). All first printings.
+
+| id | print | leaf, page | what is on the page |
+|---|---|---|---|
+| V35-D1 | "Kinetische Theorie des Wärmegleichgewichtes und des zweiten Hauptsatzes der Thermodynamik", Ann. Phys. (4) 9 (1902) | n172 p. 417; n188 p. 433 | title "von A. Einstein"; end "Bern, Juni 1902. (Eingegangen 26. Juni 1902.)" |
+| V35-D2 | "Eine Theorie der Grundlagen der Thermodynamik", Ann. (4) 11 (1903) | n177 p. 170; n194 p. 187 | first words "In einer neulich erschienenen Arbeit habe ich gezeigt"; end "Bern, Januar 1903. (Eingegangen 26. Januar 1903.)" |
+| V35-D3 | "Zur allgemeinen molekularen Theorie der Wärme", Ann. (4) 14 (1904) | n157 p. 362 | end "Bern, den 27. März 1904. (Eingegangen 29. März 1904.)" |
+| V35-D4 | *Eine neue Bestimmung der Moleküldimensionen*, Inaugural-Dissertation Zürich; Bern, K. J. Wyss, 1905 | ETH research-collection PDF sheet 6 (dedication), sheet 1 (title) | "Meinem Freunde Herrn Dr. Marcel Grossmann gewidmet"; title page "Albert Einstein aus Zürich", referees "Prof. Dr. A. Kleiner und Prof. Dr. H. Burkhardt". PDF text of sheet 24 ends "Bern, den 30. April 1905." (OCR) |
+| V35-D5 | "Zur Elektrodynamik bewegter Körper", Ann. (4) 17 (1905), issue item `_1905_17_5` | n144 p. 921 | "Zum Schlusse bemerke ich, daß mir beim Arbeiten an dem hier behandelten Probleme mein Freund und Kollege M. Besso treu zur Seite stand und daß ich demselben manche wertvolle Anregung verdanke." End "Bern, Juni 1905. (Eingegangen 30. Juni 1905.)" |
+| V35-D6 | "Bemerkungen zu den P. Hertzschen Arbeiten", Ann. (4) 34 (1911) | n186 p. 175; n187 p. 176 | p. 175: an oral talk with P. Hertz ("das Resultat einer mündlichen Besprechung mit Hrn. Hertz"); p. 176: the Gibbs sentence, quoted in the ties part; "Zürich, Oktober 1910. (Eingegangen 30. November 1910.)" |
+
+Note: the 1902 to 1904 papers are dated at Bern. The brief's receipt dates (26 June 1902, 26 January 1903, 29 March 1904) are confirmed. Titles of the physics are for the Einstein agent.
+
+## Ties (a citation is not a tie)
+
+### Gibbs with Einstein: no tie found; a judgement in print (one direction)
+
+Einstein, Ann. Phys. 34 (1911), p. 176 (leaf n187, IMG, D):
+"Ich bemerke nur noch, daß der von Gibbs in seinem Buche eingeschlagene Weg, der darin besteht, daß man gleich von einer kanonischen Gesamtheit ausgeht, nach meiner Meinung, dem von mir eingeschlagenen vorzuziehen ist. Wenn mir das Gibbssche Buch damals bekannt gewesen wäre, hätte ich jene Arbeiten überhaupt nicht publiziert, sondern mich auf die Behandlung einiger weniger Punkte beschränkt."
+Translation by the agent: "I add only that the way Gibbs took in his book, which consists in starting at once from a canonical ensemble, is in my opinion to be preferred to the way I took. If Gibbs's book had been known to me at that time, I would not have published those papers at all, but would have confined myself to the treatment of a few points."
+This is the statement of independence in print that the brief asks for. It is Einstein's later account (about eight years (8.3 and 7.8) after the papers of 1902 and 1903), a document of the time of its own date, and it is a judgement in print. It goes one way only: Gibbs died in 1903. "damals" refers to the 1902 and 1903 papers (footnote 1, p. 175: Ann. 9, p. 425, 1902 and Ann. 11, p. 176, 1903).
+
+Search done: chapter entry of CHAPTER-LIST.md ("No tie between Gibbs and Einstein was found"); LIVES.md grep "Einstein" (no rows); this run found no letter, visit or meeting; OCR of the full page ranges of the three papers gives 0 hits for "Gibbs". Gibbs's papers and the Yale archives were not opened.
+
+### Einstein with Besso: tie (colleague, joint talk on a problem)
+D5 above (1905 print, IMG): "mein Freund und Kollege M. Besso treu zur Seite stand" (one-way thanks in print; "Kollege" = both at the Patent Office is an inference from the words and the Bern dating).
+
+### Einstein with Grossmann: tie (friendship, dedication)
+D4 above (1905 thesis, IMG): "Meinem Freunde Herrn Dr. Marcel Grossmann gewidmet". The Bern post: see the lives part.
+
+### Einstein with P. Hertz (not a person of this chapter)
+D6: oral talk, 1910 (Zürich, Oktober 1910): "das Resultat einer mündlichen Besprechung mit Hrn. Hertz".
+
+## Life sheet: Albert Einstein (1879 to 1955), core
+
+Labels: IMG page image; SEC secondary page or search extract; OCR; NO not opened. Types D document of the time, R later recollection, H historian or institution statement.
+Sources used: E55 = Einstein, "Erinnerungen - Souvenirs", pp. 145 to 152 of the ETH centenary volume of 1955 (Schweizerische Hochschulzeitung; R), read on the ETH-Bibliothek PDF, page images (p. 145 to 152); M = ETH Matrikel (D); H27 = letter of Prof. A. Hurwitz to the Schulratspräsident, 27 July 1900 (D), ETH-Bibliothek PDF `Diplom_Einstein_ETHZ.pdf`; TL = einstein-website.de timeline (H, private site citing Fölsing and the Collected Papers; SEC); IGE = Swiss Institute of Intellectual Property FAQ and history pages (H); N = Nobel biography (H, from *Nobel Lectures* 1967).
+
+| id | date | event | source | type | label | mark |
+|---|---|---|---|---|---|---|
+| V35-E1 | 14 March 1879 | born in Ulm | M ("geb. 14. März 1879", "von Ulm") | D | IMG | whole life: early |
+| V35-E2 | 1880; 1888 | family to Munich; Luitpold-Gymnasium from 1 October 1888 | TL | H | SEC | early |
+| V35-E3 | Dec 1894; 1895 | leaves the Gymnasium without a degree, follows the family to Milan | TL | H | SEC | |
+| V35-E4 | Oct 1895 | fails the entrance examination for the Zurich Polytechnic (Ingenieur-Abteilung); Weber lets him hear his lectures, Herzog recommends Aarau | E55 pp. 145 to 146: "Daß ich durchfiel empfand ich als voll berechtigt." | R | IMG | setback, outcome: Aarau, Matura 1896 |
+| V35-E5 | 1896 | Matura in Aarau (Kantonsschule; "Gewerbeschule" Maturität file 1896 in Staatsarchiv Aargau, NO); at Aarau the thought of running after a light wave. The ETH Matrikel, sheet 1, lists the deposited "Maturitätszeugnis der Gewerbeschule Aarau" and admission without entrance examination | E55 p. 146 (R); Matrikel sheet 1 (D) | R, D | IMG | change |
+| V35-E6 | Oct 1896 to Aug 1900 | student, Abteilung VI A (Fachlehrer), Polytechnic; father's address Via Foscolo 11, Pavia | M: "Aufnahme: Oktober 1896. Austritt: August 1900" | D | IMG | working life begins |
+| V35-E7 | 1896 to 1900 | calls himself a mediocre student; skipped lectures and studied the masters at home | E55 pp. 146 to 147 | R | IMG | |
+| V35-E7a | March 1899 | reprimand by the director for lack of diligence in the physics practical; mark 1 in "Physikal. Praktikum f. Anfänger" (scale: "6 ist die beste, 1 die geringste Note") | Matrikel, p. 5: "März 1899: Verweis durch den Direktor wegen Unfleiss im physikal. Prakt."; sheet 1 footnote | D | IMG | setback; outcome: promoted to the fourth year, diploma 1900 |
+| V35-E8 | 27/28 July 1900 | diploma: examiners propose diploma for Ehrat, Grossmann, Kollros, Einstein, not for Marić. Einstein: theoretical physics 10, practical physics 10, function theory 11, astronomy 5, diploma thesis 18; sum 54; mean 4.91 (Grossmann 5.23, Kollros 5.45, Ehrat 5.14, Marić 4.00) | H27 (approved "28. Juli 1900"); table and sentence read at 160 dpi. Leaving certificate (Abgangs-Zeugnis, 2 August 1900): diploma as "Fachlehrer in mathem. Richtung", decision dated 28 July 1900 | D | IMG | |
+| V35-E9 | 1900 to 1901 | no assistant post (the other three graduates had one); Einstein writes of applications (Ostwald 19 March and 3 April 1901; Hermann Einstein to Ostwald 13 April 1901: titles in the Collected Papers vol. 1 contents, NO) | TL; ETH Library page | H | SEC | setback; outcome: private jobs, then the Patent Office |
+| V35-E10 | Feb 1901 | Swiss citizenship | TL | H | SEC | change |
+| V35-E11 | May to July 1901 | temporary teacher at the Winterthur Technikum | TL; MacTutor | H | SEC | |
+| V35-E12 | from Sept 1901 | private school in Schaffhausen | TL; IGE/swissinfo | H | SEC | |
+| V35-E13 | Nov 1901 | hands in a dissertation at Zurich; withdraws it (receipt for return of fees 1 February 1902, Collected Papers 1, Doc. 132, contents line only) | TL | H | SEC | setback, outcome: doctorate 1905/06 |
+| V35-E14 | 11 Dec 1901; 18 Dec 1901 | post advertised in the Bundesblatt (BBl 1901 IV 1264, NO); Einstein's application | einstein-website.de/en/patent-office (quotes both) | H | SEC | stakes |
+| V35-E15 | Jan 1902 | daughter Lieserl born to Einstein and Marić (in Hungary/Novi Sad). Her later fate is not established by any document read | TL; AIP chronology; Wikipedia | H | SEC | |
+| V35-E16 | Feb 1902 | moves to Bern; advertises private lessons (5 February 1902) | swissinfo; einstein-website; Coll. Papers 1 Doc. 135 (title) | H | SEC | |
+| V35-E17 | 16 June 1902; 23 June 1902 | Federal Council elects him, provisionally, technical expert III. class, 3500 francs a year; first day 23 June | IGE FAQ (23 June; 3500); swissinfo (Bundesrat 16 June); einstein-website quotes the letter of 19 June | H | SEC | change; stakes: living |
+| V35-E18 | 26 June 1902 | first paper of the three received (V35-D1) | Annalen | D | IMG | |
+| V35-E19 | Oct 1902 | father Hermann Einstein dies in Milan | TL | H | SEC | |
+| V35-E20 | 6 January 1903 | marries Mileva Marić (place not read in a source) | TL; Besso letter of January 1903 (V35-T5) | H | SEC | |
+| V35-E21 | 1903 | "Olympia Academy" with Solovine and Habicht (spring 1903); member of the Naturforschende Gesellschaft Bern 2 May 1903 | TL | H | SEC | |
+| V35-E22 | 14 May 1904 | son Hans Albert born in Bern | TL; IGE; Christie's | H | SEC | |
+| V35-E23 | Sept 1904 | post made permanent | Christie's lot essay (Chavan photograph) | H | SEC | |
+| V35-E24 | 30 April 1905; 30 June 1905 | thesis dated; relativity paper received | V35-D4, D5 | D | IMG, OCR | |
+| V35-E25 | 15 January 1906; 1 April 1906 (IGE FAQ: 10 March 1906) | doctorate formally awarded; promoted expert II. class, 4500 francs | Wikipedia; IGE. The two dates of promotion conflict (flag F1) | H | SEC | |
+| V35-E26 | 1908 | Privatdozent in Bern | N | H | SEC | |
+| V35-E27 | 6 July 1909; 15 October 1909 | resigns (leave from 15 October); associate professor at Zurich | einstein-website; swissinfo; ETH Library; E55 p. 148 ("1909-1912") | H | SEC | change |
+| V35-E28 | 28 July 1910 | son Eduard born in Zurich | TL | H | SEC | |
+| V35-E29 | 1911 | professor, German University (Karl-Ferdinand) in Prague | ETH Library; E55 | H/R | SEC | |
+
+Late life (ten rows)
+
+| id | date | event | source | type | label |
+|---|---|---|---|---|---|
+| V35-E30 | Feb 1912 | Ehrenfest visits him in Prague (first meeting) | van Delft, Physics Today 59 (April 2006), p. 57 ff. (H) | H | SEC |
+| V35-E31 | 1912 to 1914 | professor at ETH Zurich; works with Grossmann on gravitation | ETH Library; E55 p. 151 | R, H | IMG (E55) |
+| V35-E32 | April 1914 | arrives in Berlin; he and Mileva separate, she returns to Zurich with the sons | TL | H | SEC |
+| V35-E33 | 1915; 1916 | general theory completed; E55: final form 1916 | ETH Library; E55 p. 152 | R, H | SEC, IMG |
+| V35-E34 | 14 Feb 1919; 2 June 1919 | divorce; marries his cousin Elsa Löwenthal | TL | H | SEC |
+| V35-E35 | 1921 | Nobel Prize (ETH Library: for the photoelectric effect) | ETH Library; N | H | SEC |
+| V35-E36 | 28 March 1933 | declares that he leaves the Prussian Academy | TL | H | SEC |
+| V35-E37 | 17 October 1933 | arrives in New York, Institute for Advanced Study, Princeton | TL | H | SEC |
+| V35-E38 | 1936; 1940 | Elsa dies (1936); US citizen (1940) | N | H | SEC |
+| V35-E39 | 18 April 1955 | dies in Princeton after a short illness | ETH Library; TL; N | H | SEC |
+
+Flags: F1 promotion date (above). F2 N says "In 1901, the year he gained his diploma"; H27 shows the diploma in July 1900 and E55 says 1896 to 1900; N is wrong on that point. F4 Resignation date: einstein-website and swissinfo give 6 July 1909 (leave from 15 October), the IGE FAQ gives 16 July 1909. F3 N calls the 1901 period a move to "the Swiss Patent Office"; the post began in June 1902.
+
+### The four marks (Einstein)
+- whole life: early (E1 to E5), working (E6 to E29), late (E30 to E39).
+- setback with outcome: failed entrance exam, then Aarau and Matura (E4, E5); no assistant post, then Patent Office (E9, E17); withdrawn dissertation 1901/02, then 1905 thesis (E13, E24); the reprimand of March 1899, then the diploma (E7a, E8).
+- change: unsettled tutor (early 1902) to salaried expert (June 1902) (E16, E17); post at Patent Office to professorships (E27).
+- stakes: the post was his living; E55 pp. 147 to 148 on 1902 to 1909: the post freed him "von Existenz-Sorgen" (quote below); a letter of 1901 calls himself the "old luckless friend" (MacTutor's translation, SEC). Christie's note on the Besso letter of January 1903 reports the plan to become a Privatdozent and not to work for a doctorate (SEC; German not read).
+
+E55 p. 147 (IMG, R, on Grossmann and the post): "Das Größte, was Marcel Großmann als Freund für mich getan hat, war dies. Etwa ein Jahr nach Beendigung des Studiums empfahl er mich mit Hilfe seines Vaters an den Direktor (Haller) des Schweizerischen Patentamtes (das damals «Amt für Geistiges Eigentum» hieß). Nach eingehender mündlicher Prüfung hat Herr Haller mich dort angestellt. Dadurch wurde ich 1902-1909 in den Jahren besten produktiven Schaffens von Existenz-Sorgen befreit." (p. 147 to 148)
+Translation by the agent: "The greatest thing that Marcel Grossmann did for me as a friend was this. About a year after the end of the studies he recommended me, with the help of his father, to the director (Haller) of the Swiss Patent Office (then called 'Office for Intellectual Property'). After a thorough oral examination Mr Haller employed me there. Thus I was freed in 1902 to 1909, in the years of my best productive work, from the worry of making a living."
+
+## Ties (continued)
+
+| id | pair | event | class | source | label |
+|---|---|---|---|---|---|
+| V35-T1 | Einstein - Grossmann | friends from the studies; Grossmann lent his lecture notes; weekly coffee at the Café Metropol | tie | E55 p. 147 (R): "Zur Vorbereitung für die Examina lieh er mir diese Hefte, die für mich einen Rettungsanker bedeuteten" | IMG |
+| V35-T2 | Einstein - Grossmann | 14 April 1901 letter thanking for his father's recommendation | tie | arXiv 1412.6981 (CPAE 1, Doc. 100) and MacTutor (English translation) | SEC |
+| V35-T3 | Einstein - Grossmann (through the father Jules Grossmann) | the Bern post | tie | E55 pp. 147 to 148 (quoted in the life sheet) | IMG |
+| V35-T4 | Einstein - Grossmann | 6 April 1904 letter: "Es waltet eine merkwürdige Ähnlichkeit zwischen uns. ... Du behandelst die Geometrie ohne das Parallelenaxiom, ich die atomistische Wärmelehre ohne die kinetische Hypothese." (CPAE 5, Doc. 17) | tie; and on the thermodynamics papers | J. Renn, Ann. Phys. (Leipzig) 14, Suppl. (2005), pp. 23 to 37, note 31 | SEC |
+| V35-T5 | Einstein - Besso | letter, Bern, Thursday [January 1903], on his marriage and the paper he had sent off (V35-D2) | tie | Christie's lot, "Einstein as a newly married man" (English quotes from Speziali No. 1): "I sent off my work on Monday in the end, after many modifications and corrections. But it is now all completely clear and straightforward, so that I am completely happy with it."; also French translation on Cairn (Speziali 1979). German original not read | SEC |
+| V35-T6 | Einstein - Besso | colleagues at the Patent Office from 1904; talks on the way to and from the office; 1905 thanks (V35-D5) | tie | einstein-website (H); BnF authority record via search extract: collaborator 1904 to 1908 | SEC, IMG (D5) |
+| V35-T7 | Einstein - Sauter (not a book person) | discussed one of the thermodynamics papers; Besso to Einstein 1952, quoted by Gearhart | recollection | C. Gearhart, "The Education of Albert Einstein" (1992) | SEC |
+| V35-T8 | Einstein - Boltzmann | Einstein read Boltzmann (letters of Sept 1900 and 30 April 1901) and sent him a copy of his first paper (Marić to Helene Savić, December 1900); no reply found | NOT a tie: one direction | Gearhart (SEC); Renn note 19: "Ich studiere gegenwärtig wieder Boltzmanns Gastheorie. Alles ist sehr schön, aber zu wenig Wert gelegt auf den Vergleich mit der Wirklichkeit." (CPAE 1, Doc. 102) | SEC |
+| V35-T9 | Einstein - Ehrenfest | first meeting, Prague, February 1912; a week in the house; Einstein, memorial of 1934: "Within a few hours we were true friends" | tie (after 1911) | D. van Delft, Physics Today, April 2006 (SEC); MacTutor, BWN agree on Prague 1912. The German eulogy not opened | SEC |
+| V35-T10 | Ehrenfest - Boltzmann | doctorate at Vienna under Boltzmann, 23 June 1904 | tie (teacher) | MacTutor; BWN (H.B.G. Casimir) | SEC |
+
+No tie between Gibbs and Ehrenfest or between Gibbs and Einstein was found. Mach, Ostwald and Planck are read by Einstein, or receive applications from him, with no answer seen: not ties.
+
+Letters of 1900 to 1904 about the thermodynamics papers, found: T4 (Grossmann, 1904), T5 (Besso, 1903), T8 (on Boltzmann's theory). The Collected Papers free reader: the old einsteinpapers URLs now redirect to a subscription database page (De Gruyter Brill); read as SEC only. Not reached: a letter to Marić on the 1902 paper.
+
+## Paul Ehrenfest (supporting)
+
+| id | date | event | source | type | label |
+|---|---|---|---|---|---|
+| V35-P1 | 18 January 1880 | born in Vienna, son of Sigmund Ehrenfest, shopkeeper | BWN (H.B.G. Casimir); KNAW record | H | SEC |
+| V35-P2 | 1899; Oct 1899 | school leaving examination; Technische Hochschule Vienna; hears Boltzmann on the mechanical theory of heat | BWN; MacTutor | H | SEC |
+| V35-P3 | 1901 to 1903 | Göttingen; meets Tatiana Afanassjewa | BWN; MacTutor | H | SEC |
+| V35-P4 | 23 June 1904 | doctorate, Vienna, under Boltzmann (rigid bodies in fluids and Hertz's mechanics) | BWN; MacTutor | H | SEC |
+| V35-P5 | 21 December 1904 | marries Tatiana Afanassjewa | BWN | H | SEC |
+| V35-P6 | 1907 to 1912 | St Petersburg, no paid post | BWN; MacTutor; Casimir (MacTutor Extras) | H | SEC |
+| V35-P7 | early 1912 | tour of German-speaking universities, hoping for a post; Prague, Einstein | BWN; MacTutor | H | SEC |
+| V35-P8 | 29 Sept 1912 (telegram); Oct 1912; 4 Dec 1912 | named Lorentz's successor at Leiden; inaugural address 4 December | MacTutor; BWN | H | SEC |
+| V35-P9 | 24 March 1922 | naturalised Dutch | BWN | H | SEC |
+| V35-P10 | 25 September 1933 | takes his own life at Amsterdam | BWN; van Delft. No motive stated here | H | SEC |
+
+Marks: whole life yes (P1 to P4; P6 to P8; P9, P10). Setback with outcome: 1907 to 1912 without a paid post, then Leiden 1912. Change: St Petersburg to Leiden professor. Stakes: a post (MacTutor: the tour was made "in the hope of a position"). The 1911 article of the Ehrenfests is not a life event of 1902 to 1904. Conflict: MacTutor gives Leiden as place of death; BWN and KNAW give Amsterdam.
+
+## Michele Besso (brief)
+
+| id | date | event | source | type | label |
+|---|---|---|---|---|---|
+| V35-B1 | 25 May 1873 | born | BnF authority record (search extract); Wikipedia | H | REC |
+| V35-B2 | 1904 to 1908 | Patent Office, Bern; friend of Einstein | BnF record; einstein-website | H | SEC |
+| V35-B3 | January 1903 | Einstein's letter to him (V35-T5) | Christie's | H | SEC |
+| V35-B4 | 1916 to 1938 | professor at ETH Zurich per BnF record; not verified elsewhere | BnF record | H | REC |
+| V35-B5 | 15 March 1955 | dies | BnF record; Wikipedia | H | REC |
+
+## Marcel Grossmann (brief)
+
+| id | date | event | source | type | label |
+|---|---|---|---|---|---|
+| V35-M1 | 9 April 1878 | born in Budapest | NDB (J. J. Burckhardt, vol. 7, p. 159); MacTutor | H | SEC |
+| V35-M2 | 1896; 1900 | studies at the Polytechnic; diploma July 1900 (V35-E8); assistant to Fiedler 1900 | NDB; H27 | D (H27), H | IMG (H27), SEC |
+| V35-M3 | 1901; 24 June 1902 | teacher at the Frauenfeld Kantonsschule; doctor, University of Zurich | NDB; ETH manuscript catalogue Hs 421a ("Doktorurkunde ... Univ. Zürich, 24.Juni 1902", list line) | H | SEC |
+| V35-M4 | 1905; 1907 | Basel; professor of descriptive geometry at ETH | NDB; MacTutor | H | SEC |
+| V35-M5 | 7 September 1936 | dies in Zurich | NDB; MacTutor | H | SEC |
+
+## Chapter timeline 1900 to 1904
+
+| date | event | source |
+|---|---|---|
+| 27/28 July 1900 | Einstein, Grossmann receive the ETH diploma; Marić does not | H27 (IMG) |
+| Sept 1900 | Einstein reads Boltzmann (letter to Marić) | SEC |
+| Dec 1900 | first paper to the Annalen; copy to Boltzmann | TL, Gearhart (SEC) |
+| Feb 1901 | Einstein Swiss citizen | TL (SEC) |
+| 14 April 1901 | letter to Grossmann about the Bern recommendation | SEC |
+| May to Sept 1901 | Winterthur, then Schaffhausen | SEC |
+| 1901 | Gibbs: Copley Medal | Bumstead p. xxv (IMG) |
+| Dec 1901 | Gibbs's preface dated New Haven (Gibbs agent reads it); Einstein applies to the Patent Office (18 Dec) | brief; SEC |
+| 1902 | Gibbs's *Elementary Principles* (title page 1902, IMG; published March 1902, copyright leaf, REPORT 39.2) | archive.org `elementaryprinci00gibbrich` |
+| Jan 1902 | Lieserl born | SEC |
+| Feb 1902 | Einstein to Bern | SEC |
+| 16, 23 June 1902 | elected; starts at the Patent Office | SEC |
+| 26 June 1902 | paper 1 received (Ann. 9) | IMG |
+| 24 June 1902 | Grossmann doctorate | SEC |
+| Oct 1902 | Hermann Einstein dies | SEC |
+| 6 Jan 1903 | Einstein marries Marić | SEC |
+| 26 Jan 1903 | paper 2 received (Ann. 11) | IMG |
+| Jan 1903 | letter to Besso on paper 2 | SEC |
+| spring 1903 | Olympia Academy | SEC |
+| 28 April 1903 | Gibbs dies | Bumstead (IMG) |
+| 29 March 1904 | paper 3 received (Ann. 14), dated Bern 27 March | IMG |
+| 6 April 1904 | letter to Grossmann | SEC |
+| 14 May 1904 | Hans Albert born | SEC |
+| 23 June 1904 | Ehrenfest doctorate | SEC |
+| 1904 (Christie's: c. 1904; ETH: 1905) | Chavan's photograph of Einstein | see images |
+
+The brief's note "the Ehrenfest article is of 1911" holds: it is no input of 1902 to 1904.
+
+## Images (public domain only)
+
+Commons is not the holder; "holder record" says what was seen at the holder.
+
+| id | identity | date | maker (died) | holder, URL | licence and basis | use / caveat |
+|---|---|---|---|---|---|---|
+| I1 | Einstein at the Patent Office | c. 1904 (Christie's); 1905 (ETH) | Lucien Chavan (1868 to 1942: Christie's, Hentschel 2005, Seelig) | ETH-Bibliothek Portr_05937; Commons `File:Albert Einstein ETH-Bib Portr 05937.jpg`, 8206 px wide | Public domain by age (maker died 1942). Commons text gives ETH "Public Domain Mark"; holder record not opened | USE, with a flag. The task warns that the well-known Patent Office photograph is often not free: the basis here is Chavan's death in 1942. The holder caption quoted on Commons says "Fotograf: Unbekannt"; if the attribution to Chavan fails, the anonymous rule of I2 applies. The Author field says Chavan. Commons `Einstein patentoffice.jpg` is a crop from alberteinstein.info: prefer the ETH file |
+| I2 | Einstein at the time of the Polytechnic, 1898 | 1898 | unknown | ETH-Bibliothek Portr_03142, on the ETH Library page "Studium am Polytechnikum in Zürich (1896-1900)" | caption there: "Public Domain Mark" (holder's page, search extract) | FLAG: anonymous with no documented year of publication. The task allows an explicit public domain mark (seen in the saved ETH page: "Portr_03142 / Public Domain Mark"); the lead's rule asks a year for anonymous pictures. The main session decides |
+| I3 | "Eidg. Telegraphengebäude" Bern, Speichergasse (Patent Office until 1907) | Lichtdruck 1895 | Hermann Völlger (1855 to 1930), printer Brunner & Hauser | ZB Zürich, e-rara doi 10.3931/e-rara-78482 | Public Domain Mark on the e-rara record; maker died 1930 | USE. The building predates Einstein's arrival (1902) |
+| I4 | title page, Gibbs, *Elementary Principles*, 1902 | 1902 | Gibbs (1903) | archive.org `elementaryprinci00gibbrich`, leaf n10 | NOT_IN_COPYRIGHT in item metadata; PD by age | USE; University of California copy (library stamp) |
+| I5 | Ann. 9, p. 417 (paper 1) | 1902 | Einstein (1955) | archive.org `sim_annalen-der-physik_1902_9_2`, n172 | PD by age (author died 1955, more than 70 years) | USE; end page n188 |
+| I6 | Ann. 11, p. 170 (paper 2) | 1903 | same | `sim_annalen-der-physik_1903_11_1`, n177 | same | USE; end page n194 |
+| I7 | Ann. 14, p. 354 (paper 3) | 1904 | same | `sim_annalen-der-physik_1904_14_2`, n149 | same | USE; end page n157 (p. 362) |
+| I8 | Ann. 34, p. 176 (the Gibbs sentence) | 1911 | same | `sim_annalen-der-physik_1911_34_1`, n187 | same | USE |
+| I9 | Ann. 17, p. 921 (thanks to Besso) | 1905 | same | `sim_annalen-der-physik_1905_17_5`, n144 | same | USE |
+| I10 | thesis dedication to Grossmann | 1905 | Einstein | ETH research-collection PDF | record: "In Copyright - Non-Commercial Use Permitted": NOT usable as a plate although the text is old | read only |
+| I11 | ETH Matrikel, diploma letter | 1896 to 1900 | ETH | ETH-Bibliothek PDFs | stamped "(c) ETH-Bibliothek": read only | not a plate |
+| I12 | Grossmann portrait, 1909 | 1909 | unknown | ETH Portr_01239 (Commons; 1564 px) | Commons: PD-old-70; holder record (E-Pics) did not show the record in the viewer | PENDING: use only after the ETH mark is seen; else reject (anonymous, no publication year) |
+| I13 | Zurich Polytechnic, 1897 to 1900 | 1897 to 1900 | Photoglob AG | ETH-BIB Ans_03131 (Commons, 5669 px) | Commons "Public domain"; holder record not opened | PENDING, same rule |
+| I14 | Gibbs portrait | undated | not stated | ch27 `gibbs-portrait.jpg` (Science History Institute) | reuse ch27 decision | flag: ch35 rule on anonymous pictures; no year of publication supplied |
+
+Rejected: `ETH-BIB ... Grossmann Portr 00121` (Schmelhaus, CC BY-SA 4.0); `Besso Portr 09894` (c. 1940, unknown photographer, no publication year); `Michele Besso and his wife` and `Photo Michele Besso` (CC BY-SA); `JWGibbs.jpg` (unknown author, frontispiece of a later book); `Paul Ehrenfest.jpg` (c. 1910, unknown, undated publication). Ehrenfest and Bern city views: no usable candidate found.
+
+## Ledger entries
+
+### L35-V01
+- claim: Einstein's first paper of the three is dated Bern, June 1902, and was received 26 June 1902.
+- class: date
+- source: A. Einstein, Kinetische Theorie des Wärmegleichgewichtes und des zweiten Hauptsatzes der Thermodynamik, Ann. Phys. (4) 9, 1902, p. 433; first printing
+- type: D
+- quote: "Bern, Juni 1902. (Eingegangen 26. Juni 1902.)"
+- translation: "Bern, June 1902. (Received 26 June 1902.)"
+- edition opened: https://archive.org/download/sim_annalen-der-physik_1902_9_2 n188, IMG
+- limits: none
+
+### L35-V02
+- claim: The second paper was received 26 January 1903.
+- class: date
+- source: A. Einstein, Eine Theorie der Grundlagen der Thermodynamik, Ann. (4) 11, 1903, p. 187; first printing
+- type: D
+- quote: "Bern, Januar 1903. (Eingegangen 26. Januar 1903.)"
+- translation: "Bern, January 1903. (Received 26 January 1903.)"
+- edition opened: https://archive.org/download/sim_annalen-der-physik_1903_11_1 n194, IMG
+- limits: the Cairn note says the article reached the Annalen on 28 January; the print says 26
+
+### L35-V03
+- claim: The third paper was signed Bern 27 March 1904 and received 29 March 1904.
+- class: date
+- source: A. Einstein, Zur allgemeinen molekularen Theorie der Wärme, Ann. (4) 14, 1904, p. 362; first printing
+- type: D
+- quote: "Bern, den 27. März 1904. (Eingegangen 29. März 1904.)"
+- translation: "Bern, 27 March 1904. (Received 29 March 1904.)"
+- edition opened: https://archive.org/download/sim_annalen-der-physik_1904_14_2 n157, IMG
+- limits: none
+
+### L35-V04
+- claim: Einstein wrote in 1910 (printed 1911) that he would not have published the papers of 1902 and 1903 if he had known Gibbs's book.
+- class: judgement in print
+- source: A. Einstein, Bemerkungen zu den P. Hertzschen Arbeiten, Ann. (4) 34, 1911, p. 176; first printing
+- type: R (written in October 1910 about 1902 and 1903)
+- quote: "Wenn mir das Gibbssche Buch damals bekannt gewesen wäre, hätte ich jene Arbeiten überhaupt nicht publiziert, sondern mich auf die Behandlung einiger weniger Punkte beschränkt."
+- translation: "If Gibbs's book had been known to me at that time, I would not have published those papers at all, but would have confined myself to the treatment of a few points."
+- edition opened: https://archive.org/download/sim_annalen-der-physik_1911_34_1 n187, IMG
+- limits: a statement about eight years (8.3 and 7.8) after the papers of 1902 and 1903, which are the only ones in the footnote on p. 175; one direction; not a tie
+
+### L35-V05
+- claim: Einstein thanked Besso for help and suggestions on the relativity paper.
+- class: tie
+- source: A. Einstein, Zur Elektrodynamik bewegter Körper, Ann. (4) 17, 1905, p. 921; first printing
+- type: D
+- quote: "mein Freund und Kollege M. Besso treu zur Seite stand"
+- translation: "my friend and colleague M. Besso stood loyally by me"
+- edition opened: https://archive.org/download/sim_annalen-der-physik_1905_17_5 n144, IMG
+- limits: outside the chapter's physics; dates the tie
+
+### L35-V06
+- claim: Einstein dedicated his 1905 thesis to Marcel Grossmann.
+- class: tie
+- source: A. Einstein, Eine neue Bestimmung der Moleküldimensionen, Inaugural-Dissertation Zürich, Bern, K. J. Wyss, 1905; first printing
+- type: D
+- quote: "Meinem Freunde Herrn Dr. Marcel Grossmann gewidmet"
+- translation: "Dedicated to my friend Dr Marcel Grossmann"
+- edition opened: https://www.research-collection.ethz.ch/entities/publication/c056a53d-2c2e-4034-8786-444320513126 PDF sheet 6, IMG
+- limits: none
+
+### L35-V07
+- claim: Grossmann, through his father, recommended Einstein to the Patent Office director.
+- class: tie
+- source: A. Einstein, Erinnerungen - Souvenirs, ETH centenary volume 1955, p. 147; first printing
+- type: R
+- quote: "Etwa ein Jahr nach Beendigung des Studiums empfahl er mich mit Hilfe seines Vaters an den Direktor (Haller) des Schweizerischen Patentamtes"
+- translation: "About a year after the end of the studies he recommended me, with his father's help, to the director (Haller) of the Swiss Patent Office"
+- edition opened: ETH-Bibliothek PDF Erinnerungen_1955_100JahreETHZ.pdf, image of p. 147, IMG
+- limits: a recollection printed in 1955, 53 years after the appointment
+
+### L35-V08
+- claim: The ETH examiners proposed diplomas for Einstein and Grossmann and not for Marić in July 1900.
+- class: act
+- source: Prof. A. Hurwitz to the Schulratspräsident, 27 July 1900, ETH archive
+- type: D
+- quote: "dagegen Frl. Maric nicht zu diplomiren"
+- translation: "but not to grant Miss Marić a diploma"
+- edition opened: ETH-Bibliothek Diplom_Einstein_ETHZ.pdf, IMG
+- limits: handwriting, read on the image at 160 dpi; Kurrent spelling "diplomiren"
+
+### L35-V09
+- claim: Einstein told Grossmann in April 1904 that he treats the atomistic theory of heat without the kinetic hypothesis.
+- class: quote
+- source: Einstein to M. Grossmann, 6 April 1904, CPAE vol. 5, Doc. 17, as quoted by J. Renn, Ann. Phys. (Leipzig) 14 Suppl., 2005
+- type: D
+- quote: "ich die atomistische Wärmelehre ohne die kinetische Hypothese"
+- translation: "I, the atomistic theory of heat without the kinetic hypothesis"
+- edition opened: https://www.physik.uni-augsburg.de/theo1/hanggi/History/Renn.pdf, SEC
+- limits: original letter not opened; the volume is closed
+
+### L35-V10
+- claim: Einstein wrote to Besso in January 1903 that he had sent off his paper on Monday.
+- class: tie
+- source: Einstein to M. Besso, Bern, Thursday [January 1903], Speziali No. 1
+- type: D
+- quote: quote not obtained (German not read)
+- translation: "I sent off my work on Monday in the end, after many modifications and corrections." (Christie's English)
+- edition opened: https://onlineonly.christies.com.cn/s/einstein-letters-friend-part-i/einstein-newly-married-man-1/42201, SEC
+- limits: translation, not the original; date of the letter is an editorial estimate
+
+### L35-V11
+- claim: Ehrenfest and Einstein first met in Prague in February 1912.
+- class: tie
+- source: D. van Delft, Albert Einstein in Leiden, Physics Today, April 2006, p. 57 ff.
+- type: H
+- quote: "They first met in February 1912 in Prague"
+- translation: -
+- edition opened: https://www.lorentz.leidenuniv.nl/history/einstein/vol59no4p57_62.pdf, SEC
+- limits: after the book's end; the diary was not read
+
+### L35-V12
+- claim: Ehrenfest took his doctorate under Boltzmann in Vienna on 23 June 1904.
+- class: tie
+- source: MacTutor, biography of Ehrenfest (O'Connor, Robertson); BWN (Casimir)
+- type: H
+- quote: "under Boltzmann's supervision"
+- translation: -
+- edition opened: https://mathshistory.st-andrews.ac.uk/Biographies/Ehrenfest/, SEC
+- limits: no document of the time read
+
+### L35-V13
+- claim: Gibbs died in New Haven on 28 April 1903.
+- class: date
+- source: H. A. Bumstead, Josiah Willard Gibbs, reprinted in Scientific Papers I, 1906, first page of the memoir
+- type: D
+- quote: "died in the same city, April 28, 1903"
+- translation: -
+- edition opened: https://archive.org/details/bub_gb_-neYVEbAm4oC PDF sheet 15, IMG
+- limits: reprint of 1906 of a 1903 text
+
+### L35-V14
+- claim: Einstein was technical expert III. class from 23 June 1902 at 3500 francs a year.
+- class: act
+- source: Eidgenössisches Institut für Geistiges Eigentum, FAQ
+- type: H
+- quote: "Einstein trat seine Anstellung als technischer Experte III. Klasse am 23. Juni 1902 an."
+- translation: "Einstein took up his post as technical expert III. class on 23 June 1902."
+- edition opened: https://www.ige.ch/de/ueber-uns/die-geschichte-des-ige/einstein/faq, SEC
+- limits: institution page; the Federal Council minute not opened
+
+## REPORT 39.2 Gibbs, Elementary Principles in Statistical Mechanics, 1902 (file ch35-gibbs.md)
+
+STATUS: COMPLETE
+
+# ch35 gibbs: Gibbs, Elementary Principles in Statistical Mechanics (1902)
+
+## 1. Summary for the main agent
+
+Gibbs, Elementary Principles in Statistical Mechanics, first printing, published March 1902 (copyright leaf), preface dated New Haven, December 1901. The whole text (pp. vii-xii, 3-207) was read on the page images.
+
+**Sequence.** Conservation of density-in-phase, extension-in-phase and probability (ch. I, pp. 3-19). Invariance, integration (II-III, pp. 20-31). Canonical distribution and the thermodynamic form of dε̄ (IV, pp. 32-45). Kinetic energy, configurations (V-VI, pp. 46-67). Energy fluctuations (VII, pp. 68-86). The functions V and φ (VIII-IX, pp. 87-114). Microcanonical ensemble (X, pp. 115-128). Extremum theorems (XI, pp. 129-138). Return and approach to equilibrium (XII, pp. 139-151). Processes, second-law analogues, Carnot (XIII, pp. 152-164). Which quantities are temperature and entropy; canonical from microcanonical; the constant K (XIV, pp. 165-186). Like particles, grand ensemble, entropy (XV, pp. 187-207).
+
+**Flags (the page differs from the step 5 row, the chapter entry, or the usual statement).**
+
+1. Energy fluctuation is in Gibbs 1902: (205), p. 72, avg(ε-ε̄)² = Θ² dε̄/dΘ. With Θ = 2κT this is 2κT² dE/dT, the formula Einstein prints in 1904 on p. 360 (verified by task einstein, ch35-einstein.md; Einstein's page not opened by this task). Gibbs concluded it is in general not observable, except at phase changes (pp. 74-75). The chapter must not say that Einstein was first.
+2. Particle-number fluctuations also: (539), p. 201 (matter for ch 36, 37).
+3. R9: forces need only depend on coordinates and time; no force-function or Hamiltonian is needed (p. 9). Liouville is not named. Poincaré is not named.
+4. R10: canonical is postulated on p. 33 ("the most simple case conceivable"), but pp. 180-183 argue it from a microcanonical ensemble of body plus bath. "Postulated, not derived" is true only of ch. IV.
+5. Gibbs gives three temperature-entropy pairs: (Θ, -η̄), (e^{-φ}V, log V), (dε/dφ, φ). Only the first is called most complete (p. 178).
+6. R12: the coarse/fine distinction and the order of limits are Gibbs's own words (pp. 145-146). The open gap is the unproved "general case" of mixing (p. 148). Gibbs also states that the argument works toward the past (pp. 150-151).
+7. R13: pages are 187-207, not 187-193. Gibbs gives reasons for generic phases (convenience, p. 188; entropy of like fluids, pp. 206-207), none dynamical.
+8. R14: quote confirmed, p. x. The row's "no statement about real molecules" needs repair: p. 167 says the behaviour of a diatomic gas "seems to indicate not more than five".
+9. Gibbs cannot determine K (our 1/k) (p. 184).
+10. 1884 abstract (read in the 1906 reprint): already uses "statistical mechanics" and does not claim the proposition as new.
+11. Misprints: (41),(42), (45), (225), (354), (369), (407), p. 127 "n < 2", (508), p. 175, p. 206 (missing "log"). One wrong factor: (544), Θ/2 for 2Θ. None changes a conclusion.
+
+## 2. Head of the book (IMG, read 2026-12-22)
+
+- Title (n10): "ELEMENTARY PRINCIPLES IN STATISTICAL MECHANICS DEVELOPED WITH ESPECIAL REFERENCE TO THE RATIONAL FOUNDATION OF THERMODYNAMICS BY J. WILLARD GIBBS Professor of Mathematical Physics in Yale University. NEW YORK: CHARLES SCRIBNER'S SONS, LONDON: EDWARD ARNOLD, 1902". First printing (the scan's copyright leaf has no later impression line).
+- Copyright leaf (n11): "Copyright, 1902, By Charles Scribner's Sons. Published, March, 1902." Printer: "University Press: John Wilson and Son, Cambridge, U.S.A."  -> the month of issue is stated in print: March 1902.
+- Series leaf (n8): "Yale Bicentennial Publications".
+- Preface pp. vii-xii (n12-n17), signed "J. W. G.", "New Haven, December, 1901" (p. xii, n17).
+- Scan: https://archive.org/details/elementaryprinci00gibbrich (236 images, n0-n235). Rule: arabic page p -> image n = p + 23 (tested n138 = p.115 region, n139 = p.116); preface page -> n = roman + 5 (n15 = p. x).
+
+## Preface quotes (IMG)
+
+- p. viii: "Such inquiries have been called by Maxwell statistical. They belong to a branch of mechanics which owes its origin to the desire to explain the laws of thermodynamics on mechanical principles, and of which Clausius, Maxwell, and Boltzmann are to be regarded as the principal founders. The first inquiries in this field were indeed somewhat narrower in their scope than that which has been mentioned, being applied to the particles of a system, rather than to independent systems. Statistical inquiries were next directed to the phases (or conditions with respect to configuration and velocity) which succeed one another in a given system in the course of time. The explicit consideration of a great number of systems and their distribution in phase, and of the permanence or alteration of this distribution in the course of time is perhaps first found in Boltzmann's paper on the \"Zusammenhang zwischen den Sätzen über das Verhalten mehratomiger Gasmoleküle mit Jacobi's Princip des letzten Multiplicators\" (1871)."  [class: judgement in print / use of work; Gibbs's own word "perhaps"]
+- p. viii: "the separate study of this branch of mechanics seems to afford the best foundation for the study of rational thermodynamics and molecular mechanics."
+- p. viii: "The laws of thermodynamics, as empirically determined, express the approximate and probable behavior of systems of a great number of particles, or, more precisely, they express the laws of mechanics for such systems as they appear to beings who have not the fineness of perception to enable them to appreciate quantities of the order of magnitude of those which relate to single particles, and who cannot repeat their experiments often enough to obtain any but the most probable results."
+- p. viii-ix: "The laws of statistical mechanics apply to conservative systems of any number of degrees of freedom, and are exact."
+- p. ix-x: "Moreover, we avoid the gravest difficulties when, giving up the attempt to frame hypotheses concerning the constitution of material bodies, we pursue statistical inquiries as a branch of rational mechanics. In the present state of science, it seems hardly possible to frame a dynamic theory of molecular action which shall embrace the phenomena of thermodynamics, of radiation, and of the electrical manifestations which accompany the union of atoms. Yet any theory is obviously inadequate which does not take account of all these phenomena. Even if we confine our attention to the [p. x] phenomena distinctively thermodynamic, we do not escape difficulties in as simple a matter as the number of degrees of freedom of a diatomic gas. It is well known that while theory would assign to the gas six degrees of freedom per molecule, in our experiments on specific heat we cannot account for more than five. Certainly, one is building on an insecure foundation, who rests his work on hypotheses concerning the constitution of matter."
+- p. x: "Difficulties of this kind have deterred the author from attempting to explain the mysteries of nature, and have forced him to be contented with the more modest aim of deducing some of the more obvious propositions relating to the statistical branch of mechanics. Here, there can be no mistake in regard to the agreement of the hypotheses with the facts of nature, for nothing is assumed in that respect. The only error into which one can fall, is the want of agreement between the premises and the conclusions, and this, with care, one may hope, in the main, to avoid."
+- p. x: "The matter of the present volume consists in large measure of results which have been obtained by the investigators mentioned above, although the point of view and the arrangement may be different."  [credit: Gibbs disclaims priority for much of the matter]
+- p. xi: Chapter III "gives Jacobi's \"last multiplier,\" as has been shown by Boltzmann."
+- p. xi: "This distribution, on account of its unique importance in the theory of statistical equilibrium, I have ventured to call canonical, and the divisor of the energy, the modulus of distribution. The moduli of ensembles have properties analogous to temperature, in that equality of the moduli is a condition of equilibrium with respect to exchange of energy, when such exchange is made possible."
+- p. xi: "We find a differential equation relating to average values in the ensemble which is identical in form with the fundamental differential equation of thermodynamics, the average index of probability of phase, with change of sign, corresponding to entropy, and the modulus to temperature."
+- p. xi: "For the average square of the anomalies of the energy, we find an expression which vanishes in comparison with the square of the average energy, when the number of degrees of freedom is indefinitely increased. An ensemble of systems in which the number of degrees of freedom is of the same order of magnitude as the number of molecules in the bodies [p. xii] with which we experiment, if distributed canonically, would therefore appear to human observation as an ensemble of systems in which all have the same energy."
+- p. xii: "We meet with other quantities, in the development of the subject, which, when the number of degrees of freedom is very great, coincide sensibly with the modulus, and with the average index of probability, taken negatively, in a canonical ensemble, and which, therefore, may also be regarded as corresponding to temperature and entropy. The correspondence is however imperfect, when the number of degrees of freedom is not very great, and there is nothing to recommend these quantities except that in definition they may be regarded as more simple than those which have been mentioned."  -> Gibbs has MORE THAN ONE analogue pair (flag for R10).
+- p. xii (Ch. XV): "This supposition would naturally have been introduced earlier, if our object had been simply the expression of the laws of nature. It seemed desirable, however, to separate sharply the purely thermodynamic laws from those special modifications which belong rather to the theory of the properties of matter."
+
+## 3. Symbols
+
+Page = first use. "Modern" is a map by this task, not from the source. Gibbs gives no units; dimensions as stated.
+
+| Symbol | Meaning in the book | Unit / dimension | p. | Modern |
+|---|---|---|---|---|
+| q_i, p_i, n | coordinates, momenta, degrees of freedom | - | 3 | same |
+| ε, ε_p, ε_q | total, kinetic, potential energy | energy | 3-5 | H, K, U |
+| a_i, A_i | external coordinates; forces exerted by the system | - | 4 | parameters, generalized forces |
+| D | density-in-phase | per extension | 5 | phase density |
+| dp_1...dq_n | element of extension-in-phase | (action)^n | 6, 13 | phase volume |
+| N, P = D/N | number of systems; coefficient of probability | - | 16 | probability density ρ |
+| η = log P | index of probability of phase | pure number | 16 | ln ρ |
+| Θ | modulus | energy | 33 | k_B T |
+| ψ | constant of the canonical distribution | energy | 33 | free energy F |
+| bar (ū), ū\|Θ, ū\|ε | ensemble averages: canonical, microcanonical | - | 43, 117 | <u> |
+| V, V_p, V_q | extension-in-phase below a given energy | (action)^n | ch. VIII | phase volume Γ(E) |
+| φ = log dV/dε | (VIII) | - | ch. VIII | ln of density of states |
+| K | statistical units to thermometer units | pure factor | 183 | 1/k_B in units of temperature per energy |
+| ν_i, μ_i | number of particles; coefficient of ν in the grand ensemble | -, energy | 188, 190 | N_i, chemical potential per particle |
+| Ω | constant of the grand distribution | energy | 190 | grand potential |
+| H | index for generic phases, grand ensemble | pure number | 191 | ln of the grand probability |
+| η_gen | index for generic phases | pure number | 203 | - |
+
+Symbols that change meaning: η is the thermodynamic entropy in (115)-(116), (482), (533)-(535), and the index elsewhere; ψ is the thermodynamic free energy in (117), (534)-(535); D is a determinant on p. 205; H is capital eta, not the Hamiltonian; A is also the gas constant in (496).
+
+## 4. Page map
+
+### Chapter I, "General notions. The principle of conservation of extension-in-phase", pp. 3-19 (n26-n42) (IMG, all pages)
+
+Derivative notation: Gibbs writes d/dx for partial derivatives. Dot = time derivative.
+
+[p3] q_1..q_n coordinates, dot q velocities, n degrees of freedom. (1) F_1 dq_1 + ... + F_n dq_n "moment of the forces". (2) p_1 = dε_p/d dot q_1 etc. (momenta); ε_p kinetic energy.
+[p4] (3) dot q_1 = dε_p/dp_1, dot p_1 = -dε_p/dq_1 + F_1. "These equations will hold for any forces whatever." (4) F_1 = -dε_q/dq_1 if conservative; (5) ε = ε_p + ε_q; (6) dot q_1 = dε/dp_1, dot p_1 = -dε/dq_1. External coordinates a_1, a_2; (7) dε_q = -F_1 dq_1 ... - A_1 da_1 - A_2 da_2 - etc.; A_i = forces exerted BY the system on external bodies; (8) dε = dot q_1 dp_1 ... - dot p_1 dq_1 ... - A_1 da_1 - etc.
+[p5] "Let us imagine a great number of independent systems, identical in nature, but differing in phase, that is, in their condition with respect to configuration and velocity." Forces: same law for every system; "It is not necessary that they should be derivable from a force-function." a_i may vary with time. (9) limits p' < p < p'', q' < q < q''. (10) D (p_1''-p_1')...(q_n''-q_n') = number of systems. Footnote (assumption, continuum limit): "In strictness, a finite number of systems cannot be distributed continuously in phase. But by increasing indefinitely the number of systems, we may approximate to a continuous law of distribution..."
+[p6] (11) D dp_1...dp_n dq_1...dq_n; D function of p, q, t. "In special cases, the distribution in phase will remain unchanged. These are cases of statistical equilibrium." (12) dp_1...dq_n = "element of extension-in-phase", D = "density-in-phase" (2n-dimensional "extension").
+[p6-8] First proof (flux count through the 4n faces). (13) D dot p_1 dt dp_2...dq_n; (14) d(D dot p_1)/dp_1 dp_1...dq_n dt; (15) (d(D dot p_1)/dp_1 + d(D dot q_1)/dq_1) dp...dq dt = decrease; (16) "since the equations of motion (3) give" d dot p_1/dp_1 + d dot q_1/dq_1 = 0; (17) (dD/dp_1 dot p_1 + dD/dq_1 dot q_1) dp..dq dt; (18) Σ(...) dp..dq dt = -dD dp..dq; (19) (dD/dt)_{p,q} = -Σ(dD/dp_1 dot p_1 + dD/dq_1 dot q_1); (20) equilibrium condition Σ(...) = 0. Note [p8-9]: "the statistical equilibrium would in general be disturbed by a change in the values of the external coördinates".
+  Check: (16) follows from (3) when F depends on q and t only: d dot q/dp = d²ε_p/dq dp ... pairwise cancel. Condition: ε_p twice continuously differentiable, F independent of velocities.
+[p9] (21) = (19) rearranged. Theorem (italics): "In an ensemble of mechanical systems identical in nature and subject to forces determined by identical laws, but distributed in phase in any continuous manner, the density-in-phase is constant in time for the varying phases of a moving system; provided, that the forces of a system are functions of its co-ordinates, either alone or with the time." "This may be called the principle of conservation of density-in-phase." (22) (dD/dt)_{a,...h} = 0, a...h = arbitrary constants of the integral equations. Footnote: forces functions of q and of a_i(t) "is analytically equivalent to" functions of q and t.
+[p10] (23) ∫...∫ dp_1...dq_n = "extension-in-phase". Theorem (italics): "When the phases bounding an extension-in-phase vary in the course of time according to the dynamical laws of a system subject to forces which are functions of the coördinates either alone or with the time, the value of the extension-in-phase thus bounded remains constant." Name: "principle of conservation of extension-in-phase". Second proof: small element, number D∫dp..dq constant (no creation, none passes a co-moving limit), D constant, so ∫dp..dq constant. (pp. 10-11)
+[p11] footnote: hydrodynamic analogy (current in space of 2n dimensions; conservation of volumes, dx./dx + dy./dy + dz./dz = 0; analogue Σ(d dot p/dp + d dot q/dq) = 0 "may suggest such theorems as have been enunciated, if indeed it is not regarded as making them intuitively evident"). Liouville is not named.
+[p11-13] Invariance under change of coordinates: first an argument from (22) (D_1' = D_3'' = D_2'), then direct: (24) ∫dp dq = ∫dP dQ; (25) d(P,Q)/d(p,q) = 1; (26) product of two Jacobians ("Jacobian or functional determinant"); (27) dP_x/dp_y = d dot q_y/d dot Q_x (uses linearity of dot Q in p); (28) d dot q_y/d dot Q_x = dq_y/dQ_x; (29),(30) product = 1.
+[p13] Dimensions: "an extension-in-phase has the dimensions of the nth power of the product of energy and time ... the nth power of action".
+[p13-15] Third proof (direct): (31)-(32) ∫dp..dq = ∫dp'..dq' ; (33) d(p_1,...q_n)/d(p_1',...q_n') = 1. Proof: chain rule through time t'', (34) d/dt [d(p,q)/d(p',q')] = [d(p'',q'')/d(p',q')] d/dt [d(p,q)/d(p'',q'')]; set t''=t: unit matrix, derivative of determinant = trace = Σ(d dot p/dp + d dot q/dq) = 0 by (16). Value 1 at t = t'. Then (35) ∫d(p,q)/d(a..h) da...dh; (36) d/dt d(p,q)/d(a...h) = 0; (37) d(p,q)/d(a,...h) = func.(a,...h). Exact step by step (Liouville's formula for det of the flow's derivative).
+[p16] relative numbers: the reasoning implies very many systems in the smallest element, "This is evidently inconsistent with a finite value of the total number of systems, or of the density-in-phase"; so D, N infinite, ratio finite. (38) P = D/N; (39) ∫P dp..dq; (40) P dp..dq; P = "coefficient of probability"; "Its natural logarithm we shall call the index of probability of the phase, and denote it by the letter η." (41),(42) flux form for P and η.  MISPRINT (IMG, zoomed): (41) and (42) print "dq̇_1" (a d before q-dot) in the second term; (19) has q̇_1.
+[p17] (43) (dP/dt)_{a..h} = 0; (44) (dη/dt)_{a..h} = 0. Name: "conservation of probability of phase". "It is subject to the limitation that the forces must be functions of the coördinates of the system either alone or with the time." Ensemble not needed: probability of a phase region at one time = probability of the corresponding region at another.
+[p18] (45) ∫P' dq_1'...dq_n' = ∫P'' dp_1''...dq_n''  then "P'∫dp_1'...dq_n'' = P'∫dp_1''...dq_n''" ; P'' = P'.  MISPRINTS (IMG, zoomed): (45) lacks dp_1' on the left; the next display should read P'∫dp_1'..dq_n' = P''∫dp_1''..dq_n''. Principle (italics): "When the differential equations of motion are exactly known, but the constants of the integral equations imperfectly determined, the coefficient of probability of any phase at any time is equal to the coefficient of probability of the corresponding phase at any other time." (46) ∫all phases P dp..dq = 1.
+[p19] P, η independent of coordinates. Units: time unit times c_t, energy unit times c_ε: all indices increased by (47) n log c_t + n log c_ε.
+
+Persons named in Chapter I: none (no Liouville, no Jacobi except the word "Jacobian", no Boltzmann).
+
+### Exact theorem (modern; for the chapter)
+State x = (q,p) in an open set U of R^{2n}; vector field v(x,t) = (dε_p/dp, -dε_p/dq + F(q,t)), C^1. Then div v = 0 (mixed partials cancel; F does not depend on p). Flow φ_{t,t'}: M(t) = Dφ obeys dM/dt = Dv M, so d det M/dt = tr(Dv) det M = 0, det M = 1 (Gibbs's third proof, (33)-(36)). Change of variables: vol(φ(A)) = vol(A) for measurable A on which the flow exists. Continuity equation ∂D/∂t + div(Dv) = 0 and div v = 0 give ∂D/∂t + v·∇D = 0, D(φ_t x, t) = D(x,0) (Gibbs (19)-(22)). Conditions: differentiability; flow exists on the time interval; no creation or loss of systems; forces independent of momenta (friction breaks it). A conservative Hamiltonian is not necessary. Gibbs states the condition on the forces himself.
+
+### Chapter II, "Application ... to the theory of errors", pp. 20-25 (n43-n48) (IMG)
+
+[p20-21] Gaussian approximation about the most probable phase: (48) e^{η'} dp'..dq'; (49) η' = c - F', F' homogeneous quadratic, positive; (50) C = e^c; (51) C e^{-F'}. [p21-22] At t'' same maximum C at the corresponding phase; (52) C e^{-F''}; (53) normalisation. [p22] (54) C π^n/√f' = C π^n/√f'' = 1, f = discriminant (determinant, footnote); invariant in time. Assumption: errors so small that the flow is linear, (55) p. 23. [p23-25] (58) U = extension within F = k, (61) U = k^n U_1, (62), (65) dR = C U_1 n e^{-k} k^{n-1} dk, (68) R = 1 - e^{-k}(1 + k + ... + k^{n-1}/(n-1)!), (69) U = k^n/(C n!). Gibbs prints n! as "L n" (the old factorial sign). Check: ∫ e^{-x^T A x} d^{2n}x = π^n/√det A (right); U = π^n k^n/(n! √det A) (right); R = incomplete gamma with shape n (right).
+[p25] Result depends only on n and on forces being functions of coordinates and time. Analogy with "probable error".
+Persons: none.
+
+## Chapter III, "... integration of the differential equations of motion", pp. 26-31 (n49-n54) (IMG)
+
+Title footnote p. 26: "See Boltzmann: \"Zusammenhang zwischen den Sätzen über das Verhalten mehratomiger Gasmolecüle mit Jacobi's Princip des letzten Multiplicators. Sitzb. der Wiener Akad., Bd. LXIII, Abth. II., S. 679, (1871)."  [class: use of work. The preface p. viii spells "Gasmoleküle", this footnote "Gasmolecüle".]
+r_1..r_2n = all of q, p. (71) d(r)/d(a..h) = func(a..h). Forces functions of q alone ("Whether the forces are 'conservative' or not is immaterial"): 2n-1 time-free integrals; a added to t; (72) dr_i/da = -dot r_i; (73) Jacobian = func(b..h). With 2n-2 integrals c..h known: (74)-(77) the Jacobian is an integrating factor; (78) db' ; (79) multiplier 1/[d(c..h)/d(r_3..r_2n)]: "the utility of the principle of conservation of extension-in-phase is that it supplies a 'multiplier' which renders the equation integrable"; (80) d(r)/d(a,b',c..h) = 1; (81). Forces depending on t: (82)-(87), last multiplier 1/[d(b..h)/d(r_2..r_2n)] (86) for dr_1 - dot r_1 dt = 0.
+The preface p. xi names it: "This gives Jacobi's 'last multiplier,' as has been shown by Boltzmann."
+MISPRINTS (IMG, zoomed): (78) second denominator "d(c_1, ... h)" for d(c, ... h); (85) numerator "ṙ_1'" (stray prime; (84) has ṙ_1). p. 30 last line "the first number represents" for "first member".
+No result id of this task rests on Chapter III.
+
+### Chapter IV, "On the distribution in phase called canonical ...", pp. 32-45 (n55-n68) (IMG, all pages)
+
+[p32] "Let us now give our attention to the statistical equilibrium of ensembles of conservation systems [sic], especially to those cases and properties which promise to throw light on the phenomena of thermodynamics." (88) Σ(dP/dp dot p + dP/dq dot q) = 0; necessary and sufficient: P a function of p, q "which does not vary with the time in a moving system". "P = func.(ε) will therefore satisfy the equation". Footnote: external bodies uniform and constant.
+[p33] Further conditions: P single-valued, not negative or imaginary; (89) ∫P = 1. These exclude P = ε × constant and P = constant.
+  THE POSTULATE (quote, p. 33): "The distribution represented by (90) η = log P = (ψ - ε)/Θ, or (91) P = e^{(ψ-ε)/Θ}, where Θ and ψ are constants, and Θ positive, seems to represent the most simple case conceivable, since it has the property that when the system consists of parts with separate energies, the laws of the distribution in phase of the separate parts are of the same nature,— a property which enormously simplifies the discussion, and is the foundation of extremely important relations to thermodynamics. The case is not rendered less simple by the divisor Θ, (a quantity of the same dimensions as ε,) but the reverse, since it makes the distribution independent of the units employed. The negative sign of ε is required by (89), which determines also the value of ψ for any given Θ, viz., (92) e^{-ψ/Θ} = ∫_all e^{-ε/Θ} dp_1...dq_n."
+  -> postulated, chosen for simplicity; not derived from dynamics, and Gibbs claims no derivation.
+[p33-34] definition: "When an ensemble of systems is distributed in phase in the manner described, i. e., when the index of probability is a linear function of the energy, we shall say that the ensemble is canonically distributed, and shall call the divisor of the energy (Θ) the modulus of distribution." (93). ψ independent of coordinates; ψ depends on units of energy and time, ψ - ε independent of zero of energy.
+[p35] Existence condition: "we shall always suppose the multiple integral in equation (92) to have a finite value". Excludes unlimited space with bounded energy, inverse-square attraction; inverse-distance attraction excluded for some Θ.
+[p35-37] "The modulus Θ has properties analogous to those of temperature". A (m d.f.), B (n d.f.) with the same Θ: product = canonical with (94),(95). With weak coupling force-function -ε_AB, (96) e^{-(ε_A+ε_B+ε_AB)/Θ}: if the variable part of ε_AB is infinitely small, the distribution of C varies "infinitely little even in a time indefinitely prolonged" (footnote p. 37: compare thermal contact). Different moduli: (97) e^{(ψ_A-ε_A)/Θ_A + (ψ_B-ε_B)/Θ_B} "is not approximately proportional to any expression of the form (96)".
+[p37-42] Other distributions with analogous properties: (98)-(100) energy plus three moments of momentum (footnote p. 39: Maxwell, "On Boltzmann's theorem on the average distribution of energy in a system of material points", Cambr. Phil. Trans. XII, p. 547 (1878), treated rotating bodies); (101)-(103) normal modes. Conclusion [p42]: not peculiar to the canonical distribution, "Yet the canonical distribution evidently constitutes the most simple case of the kind, and that for which the relations described hold with the least restrictions." Footnote p. 41: radiation "lie entirely without the scope of the present treatise, in which the discussion is limited to systems of a finite number of degrees of freedom."  Minor misprints p. 39 ("ω_1 + ω'", "ε_1 + ε'").
+[p42-44] External coordinates a_i: (104) dε/da_1 = -A_1; (105) = (92); (106),(107) differentiation; (108) ū = ∫u e^{(ψ-ε)/Θ}; average = bar. (109) dψ = (ψ/Θ) dΘ - (ε̄/Θ) dΘ - Ā_1 da_1 - ...; (110),(111) η̄ = (ψ - ε̄)/Θ; (112) dψ = η̄ dΘ - Ā_1 da_1 - ...; (113) dψ - dε̄ = Θ dη̄ + η̄ dΘ; (114) dε̄ = -Θ dη̄ - Ā_1 da_1 - Ā_2 da_2 - etc.
+  All exact algebra (differentiation under the integral is assumed; an exact proof needs the integrals to converge uniformly near the values).
+[p44] "This equation, if we neglect the sign of averages, is identical in form with the thermodynamic equation (115) dη = (dε + A_1 da_1 + ...)/T, or (116) dε = T dη - A_1 da_1 - ..." [in (115),(116) η is thermodynamic ENTROPY, T temperature]. "The modulus in the statistical equation corresponds to temperature in the thermodynamic equation, and the average index of probability with its sign reversed corresponds to entropy." Entropy in thermodynamics is defined only up to a constant; η̄ is completely defined [p44-45].
+[p45] (117) dψ = -η dT - A_1 da_1 - ... (ψ = free energy ε - Tη).
+  LIMIT STATED BY GIBBS (p. 45): "How far, or in what sense, the similarity of these equations constitutes any demonstration of the thermodynamic equations, or accounts for the behavior of material systems, as described in the theorems of thermodynamics, is a question of which we shall postpone the consideration..."
+Modern: ψ = F = -k_B T ln Z_h, Z_h = ∫e^{-ε/Θ} d^n p d^n q (no h^n, no N!); Θ = k_B T; -η̄ = S/k_B (up to an additive constant fixed by units). Modern mapping, not from the source.
+
+### Chapter V, "Average values in a canonical ensemble of systems", pp. 46-56 (n69-n79) (IMG)
+
+[p46-47] ν material points, rectangular coordinates. (118)-(121) the canonical integral factorises: configuration independent of velocities; each velocity component independent. (122) ∫e^{-m ẋ²/2Θ} m dẋ = sqrt(2πmΘ); (123) ∫(1/2 m ẋ²)e^{..} m dẋ = sqrt(1/2 π m Θ³). Average of each part 1/2 Θ, for the whole ensemble or any one configuration. (124) ε̄_p = (3/2)νΘ = (1/2) n Θ. [p47-48] Component velocities follow the 'law of errors'; (125),(126) with s = (m/2Θ)^{1/2} ẋ. (127) M^{3/2}(2πΘ)^{3ν/2}∫e^{(ψ-ε_q)/Θ}dx..., M = product of masses.
+[p48-49] General n: (128) ε_p = Σ 1/2 p dε_p/dp; (129) quotient; (130) ∫p e^{..} (dε/dp) dp = Θ∫e^{..}dp (by parts). Average of 1/2 p_1 dε/dp_1 = Θ/2; total nΘ/2. = equipartition for every n, exact, any configuration.
+[p49-50] Mechanical meaning (131),(132): each part = energy given by one impulsive force.
+[p50-53] Sum of squares (133) 2ε_p = Σu²; (134)-(136); (137)-(139) d(p)/d(u) = d(u)/d(q̇); Δ_q̇ = Hessian of ε in q̇, Δ_p its reciprocal; (140) e^{-ψ_p/Θ} = (2πΘ)^{n/2}; (141) ψ_q = ψ - ψ_p; (142) e^{(ψ_q-ε_q)/Θ} Δ_q̇^{1/2} dq.
+[p54-55 footnote] Harmonic case (Δ_q̇ constant, ε_q quadratic, least value ε_a): ε̄_q - ε_a = nΘ/2; ε̄ - ε_a = nΘ.
+[p55-56] "canonically distributed in configuration" / "in velocity" (143)-(147).
+Persons: none.
+
+## Chapter VI, "Extension in configuration and extension in velocity", pp. 57-67 (n80-n90) (IMG)
+
+Footnote p. 57: these notions would belong with Chapter I in a more logical order. (148) ∫Δ_q̇^{1/2} dq "extension-in-configuration"; (149),(150) "extension-in-velocity" (Δ_p^{1/2} dp = Δ_q̇^{1/2} dq̇); invariance under change of coordinates (pp. 58-59); (151)-(157) elements; extension-in-phase = integral of products. (158),(159) D_q, e^{η_q} = D_q/N "coefficient of probability of the configuration"; (162) e^{η_p} for velocity; (166),(167) e^{η_q} e^{η_p} = P, η_q + η_p = η. (168),(169) unit changes. [p63] material points: product of volumes times square root of the cube of the product of the masses. [p64-65] theorem: velocity extension × δt^n = configuration extension after δt, (170)-(177). [p65-67] coordinate-free definitions through kinetic energy ("mutual energy"; square root of det ε_ij); given "without formal proof".
+Minor print faults: p. 58 last line lacks ")^{1/2}"; (175) "d(q_n ... q_n')"; p. 65 "extension-in-motion".
+Persons: none. Modern: Δ_q̇^{1/2} d^n q is the Riemannian volume of the mass metric.
+
+### Chapter VII, "Farther discussion of averages in a canonical ensemble of systems", pp. 68-86 (n91-n109) (IMG; p. 80, n103, is blurred in this scan)
+
+[p68-69] (178)-(184): dε̄_q = -Θ dη̄_q - ΣĀ da, "equivalent to those enunciated by Clausius for the potential energy of a body, its temperature, a quantity which he called the disgregation, and the forces exerted on external bodies." Footnote: Pogg. Ann. CXVI, S. 73 (1862); CXXV, S. 353 (1865); "See also Boltzmann, Sitzb. der Wiener Akad., Bd. LXIII, S. 728, (1871)." (185)-(190) same for velocity: ψ_p = -(n/2) Θ log(2πΘ) (188); Clausius's "transformation-value of the kinetic energy" (footnote: Verwandlungswerth des Wärmeinhaltes).
+[p70] (191) ε̄ = ψ - Θη̄ = ψ - Θ dψ/dΘ; (192) for q; (193) for p (η_p printed without the bar); (194) Ā = -dψ/da. (195),(196) differentiate ε̄ by Θ.
+[p71] (197),(198) mean of ε² = ε̄² + Θ² dε̄/dΘ. (199)-(203): mean of ε_p² = (n²/4 + n/2) Θ², same for every configuration.
+
+### The energy fluctuation (the result to compare with Einstein 1904)
+[p71-72] "Of especial importance are the anomalies of the energies, or their deviations from their average values. The average value of these anomalies is of course zero. The natural measure of such anomalies is the square root of their average square." (204) identity; 
+ (205) avg (ε - ε̄)² = Θ² dε̄/dΘ = -Θ³ d²ψ/dΘ².   [p. 72]
+ (206) same for ε_q with ψ_q; (207) avg(ε_p - ε̄_p)² = Θ² dε̄_p/dΘ = -Θ³ d²ψ_p/dΘ² = (1/2) n Θ²; (208) the total is the sum of the two.
+ Consequence [p72]: dε̄_q/dΘ is never negative.
+ Harmonic footnote [p72]: avg(ε_q-ε̄_q)² = nΘ²/2, avg(ε-ε̄)² = nΘ²; ratios to (ε̄_q-ε_a)² = 2/n and to (ε̄-ε_a)² = 1/n.
+[p72-73] Size, with ε̄_p = nΘ/2 as the term of comparison: (209) kinetic 2/n; (210) potential (2/n) dε̄_q/dε̄_p; (211) total (2/n) dε̄/dε̄_p = 2/n + (2/n) dε̄_q/dε̄_p.
+ "These equations show that when the number of degrees of freedom of the systems is very great, the mean squares of the anomalies of the energies (total, potential, and kinetic) are very small in comparison with the mean square of the kinetic energy, unless indeed the differential coefficient dε̄_q/dε̄_p is of the same order of magnitude as n."  [NB: "mean square of the kinetic energy" here; the ratios are to the SQUARE of the mean kinetic energy, as (209)-(211) show.]
+[p73-74] Exceptions: large dε̄_q/dε̄_p in narrow intervals (212),(213).
+[p74-75] QUOTE: "It follows that to human experience and observation with respect to such an ensemble as we are considering, or with respect to systems which may be regarded as taken at random from such an ensemble, when the number of degrees of freedom is of such order of magnitude as the number of molecules in the bodies subject to our observation and experiment, ε - ε̄, ε_p - ε̄_p, ε_q - ε̄_q would be in general vanishing quantities, since such experience would not be wide enough to embrace the more considerable divergencies from the mean values, and such observation not nice enough to distinguish the ordinary divergencies. In other words, such ensembles would appear to human observation as ensembles of systems of uniform energy, and in which the potential and kinetic energies (supposing that there were means of measuring these quantities separately) had each separately uniform values."
+ Exception [p75]: critical values of Θ where ε̄_q is "indeterminate within certain limits"; "Such indeterminateness corresponds precisely to what we observe in experiments on the bodies which nature presents to us." Footnote example: fluid under a weighted piston at the temperature of the saturated vapour.
+  -> Gibbs prints (205) in 1902 and concludes that the fluctuation is in general not observable; he names one exception (phase change). He does not use it to measure a molecular constant.
+  Modern map (not from the source): Θ = k_B T, ε̄ = E(T): avg(ΔE²) = k_B T² dE/dT.
+[p75-77] Powers: (214)-(218); (219),(220) avg ε^h = (ε̄ + Θ² d/dΘ)^{h-1} ε̄; (221)-(227); (228) avg ε_p^h = Γ(n/2+h)/Γ(n/2) Θ^h. Misprint (225): "²Θ d/dΘ" for Θ² d/dΘ.
+[p77-79] Powers of anomalies: (229)-(232); with D = Θ² d/dΘ: m2 = Dε̄, m3 = D²ε̄, m4 = D³ε̄ + 3(Dε̄)², m5 = D⁴ε̄ + 10 Dε̄ D²ε̄, m6 = D⁵ε̄ + 15 Dε̄ D³ε̄ + 10 (D²ε̄)² + 15 (Dε̄)³ (m_h = avg(ε-ε̄)^h). Modern: D^{k-1}ε̄ are the cumulants. (233)-(235); kinetic: relative moments 1, 0, 2/n, 8/n², 48/n³ + 12/n²; harmonic total: 1/n, 2/n², 3/n² + 6/n³.
+[p80-81] (236)-(245): differentiation by a_1, a_2: (242) avg(A1-Ā1)² = Θ(avg d²ε/da1² - d²ψ/da1²); (245) avg(A1-Ā1)(ε-ε̄) = (dĀ/dε̄) avg(ε-ε̄)². [p81] For force fluctuations "It does not appear that we can assert" that they vanish for large n; [p82] they "may be very great" (elasticity at fixed coordinates against isothermal elasticity).
+[p82-83] (246)-(249): split into the part at given energy and the part from energy differences.
+[p83-86] (250)-(264): general operator identities, (252) Θ² dū/dΘ - Θ² avg(du/dΘ) = avg((u-ū)(ε-ε̄)); (255) Θ dū/da - Θ avg(du/da) = avg((u-ū)(A-Ā)). Misprint p. 84: "-dε/dA" for -dε/da.
+
+### Chapter VIII, "On certain important functions of the energies of a system", pp. 87-99 (n110-n122) (IMG)
+
+[p87-88] (265) V = extension-in-phase with energy below ε; assumed finite for finite ε (follows from the canonical condition); (266) φ = log dV/dε; (267) ∫e^φ dε; (268) probability of energy in [ε', ε''] = ∫e^{(ψ-ε)/Θ+φ} dε; (269) ū; (270) e^{-ψ/Θ} = ∫e^{-ε/Θ+φ} dε.  Modern: V = phase volume Γ(ε), e^φ = density of states.
+[p89-90] V_q (271), φ_q (272), (273)-(275); V_q may jump when a finite extension has constant potential energy (replaced by a continuous function).
+[p90-93] V_p (276), φ_p (277); scaling (279)-(285): V_p ∝ ε_p^{n/2}; the constant from the canonical integral: (288) V_p = (2πε_p)^{n/2}/Γ(n/2+1); (289) e^{φ_p} = (2π)^{n/2} ε_p^{n/2-1}/Γ(n/2). (290): the probability law of ε_p/Θ depends only on n. (checked: right)
+[p93-95] (291),(292) avg ε_p^m = Γ(m+n/2)/Γ(n/2) Θ^m if m+n/2>0; (293),(294); (295) avg dφ_p/dε_p = 1/Θ if n>2; (296) avg e^{-φ_p}V_p = Θ. Harmonic footnotes pp. 93-94: V = (Δq̇/Δq)^{1/2}(2π)^n (ε-ε_a)^n/Γ(n+1); avg (ε-ε_a)^m = Γ(m+n)/Γ(n) Θ^m; avg e^{-φ}V = Θ; avg dφ/dε = 1/Θ if n>1.  -> (295),(296) are the second and third analogues of temperature (see chapter XIV).
+[p95-97] (297)-(307): V = ∫V_p dV_q; V continuous increasing; e^φ for n>2.
+[p97-98] large n: saddle-point (Laplace) evaluation (308)-(314), "without precise discussion of the limits of its applicability".
+[p98-99] composition: (315),(316) e^{φ12} = ∫e^{φ1} e^{φ2} dε1 (convolution of densities of states); "identical with one of the fundamental operations of the theory of errors".
+Persons: none. Minor print: pp. 95-96 "ε^{φ_p}" for e^{φ_p}.
+
+### Chapter IX, "The function φ and the canonical distribution", pp. 100-114 (n123-n137) (IMG)
+
+[p100-101] (317) density-in-energy N e^{(ψ-ε)/Θ+φ}; (318); (319) most probable energy: dφ/dε = 1/Θ; (320) by parts; (321) avg dφ/dε = 1/Θ if n>2.
+[p101-103] (322)-(327): avg dφ/da_1 = Ā_1/Θ; (331) dψ = Θdη̄ + η̄dΘ + dε̄; (332); (333) -dη̄ = avg(dφ/dε) dε̄ + avg(dφ/da) da; (334) identity dφ = ...
+[p103-104] ε_0 = most common energy; (335),(336); (337) for very large n: -dη̄ = dφ_0 "approximately". "it is not meant by this that the variable part of η̄ + φ_0 is numerically of a lower order of magnitude than unity" [only small relative to η̄ or φ_0 separately].
+[p104] "The property just demonstrated, with those expressed by equation (336), therefore suggests that the quantities φ and dε/dφ may also correspond to the thermodynamic notions of entropy and temperature."
+[p104-107] (338)-(341): for very large n the energy distribution about ε_0 "approaches the form expressed by the 'law of errors'" (Gaussian); (342),(343) avg(ε-ε_0)² = -(d²φ/dε²)_0^{-1}; (344),(345) η̄+φ_0 = -1/2 log(2π avg(ε-ε̄)²) = -1/2 log(4π/n · dε̄/dε̄_p · ε̄_p²); "The order of magnitude of η̄ - φ_0 is therefore that of log n"; φ_0 and -η̄ of order n. (346)-(350).
+  Note p. 106: the printed text says "η̄ − φ_0" where (345) has η̄ + φ_0.
+[p107-108] (351)-(356): the Gaussian form holds for any index η(ε) with a sharp maximum of η+φ. (355) avg(ε-ε_0)² = [-(d²η/dε²)_0 - (d²φ/dε²)_0]^{-1}. Misprint (354): "dε_2²".
+[p108-112] exact identities: (357)-(360) by parts; condition: capable of canonical distribution for any finite Θ; (361); (362) avg(e^{-φ}V) = Θ, "subject to no restriction in regard to the value of n, suggests a connection or analogy between ... e^{-φ}V and the notion of temperature. We shall return to this subject in Chapter XIV." (363)-(368): (367) avg(ε-ε̄)(dφ/dε - 1/Θ) = -1; (369) n>4; (370),(371) avg(e^{-φ} d^{h+1}V/dε^{h+1}) = 1/Θ^h (n>2h); (372).
+  MISPRINT (IMG, zoomed): (369) prints -(d²φ/dε²)^2 under the bar; the correct right side is -avg(d²φ/dε²) (so footnote p. 107, and (350)).
+[p113-114] same for the potential energy, with conditions on V_q.
+Persons: none.
+
+### Chapter X, "On a distribution in phase called microcanonical in which all the systems have the same energy", pp. 115-128 (n138-n151) (IMG, all pages)
+
+### Definition (quote, p. 115)
+"An important case of statistical equilibrium is that in which all systems of the ensemble have the same energy. ... We may suppose that an ensemble is distributed with a uniform density-in-phase between two limiting values of the energy, ε' and ε'', and with density zero outside of those limits. Such an ensemble is evidently in statistical equilibrium according to the criterion in Chapter IV, since the density-in-phase may be regarded as a function of the energy. By diminishing the difference of ε' and ε'', we may diminish the differences of energy in the ensemble. The limit of this process gives us a permanent distribution in which the energy is constant." "... We shall call the limiting distribution at which we arrive by this process microcanonical."
+ -> a limit of thin shells (weight 1/|grad ε| on the surface), not a uniform density on the surface.
+[p115-116] the limit fails where e^φ is infinite. "analytically the canonical distribution is much more manageable than the microcanonical"; the microcanonical "has perhaps been more studied, and been regarded as more closely related to the fundamental notions of thermodynamics". Second route: density ∝ e^{-(ε-ε')²/ω²}, ω -> 0.
+ A canonical ensemble = "an infinity of microcanonical elements". Failing case (footnote p. 118): material point under gravity on a vertical circle, energy just enough to reach the top.
+[p117] Notation: ū|ε microcanonical average, ū|Θ canonical average. (373) ε_p + ε_q = ε.
+[p118] (374) ū|ε = e^{-φ} ∫_{V_q=0}^{ε_q=ε} u e^{φ_p} dV_q.
+[p119] (375)-(377) e^{-φ}V = avg(e^{-φp}V_p)|ε = (2/n) ε̄_p|ε; (378),(379) dφ/dε = (n/2 - 1) avg(ε_p^{-1})|ε, n>2.
+[p119-121] (380)-(384): Θ = avg(e^{-φ}V)|Θ = (2/n) ε̄_p|Θ; 1/Θ = avg(dφ/dε)|Θ; (385) (1-2/n) ε̄_p|Θ avg(ε_p^{-1})|Θ = 1; (386) (1-2/n) ε̄_p|ε avg(ε_p^{-1})|ε = dφ/d log V -> 1 for large n. (p. 121 prints "dφ d log V", the slash is missing.)
+[p121-123] two parts with separate energies (387)-(395): e^{-φ}V = avg(e^{-φ1}V_1)|ε = avg(e^{-φ2}V_2)|ε; 1/Θ = avg dφ_1/dε_1 = avg dφ_2/dε_2 (n1,n2>2). [p123-124] kinetic energy of parts (396)-(402): e^{-φ}V = (2/n1) ε̄_1p|ε = (2/n2) ε̄_2p|ε.
+[p124-127] external forces: (403)-(410) with the Gaussian shell: dĀ_1|ε/dε + Ā_1|ε dφ/dε - dφ/da_1 = 0. (407) misprint: exponent "-(ε-ε')/ω²" without the square. (411),(412) Ā_1|ε e^φ = dV/da_1 + F_1(a).
+[p127-128] (413),(414); F = 0 by going to the least energy (415). MISPRINT (IMG, zoomed) p. 127: "If n < 2, we shall have also e^φ = 0" (must be n > 2). (416) dV = e^φ dε + e^φ Ā_1|ε da_1 + ...; (417) d log V = (dε + Ā_1|ε da_1 + ...)/(e^{-φ}V) [prints "de" for dε]; (418) dε = e^{-φ}V d log V - Ā_1|ε da_1 - ...
+ QUOTE [p128]: "the two last equations have the form of the fundamental differential equations of thermodynamics, e^{-φ}V corresponding to temperature and log V to entropy." Also (second form) dV and e^{-φ}: "but e^{-φ} has nothing like the analogies with temperature which we have observed in e^{-φ}V."
+ -> exact for any n (no limit n -> infinity needed for (417),(418), once V, φ exist). Modern: S = k_B ln Γ(ε) (volume entropy), T = Γ/(k_B ∂Γ/∂ε).
+Persons: none.
+
+### Chapter XI, "Maximum and minimum properties of various distributions in phase", pp. 129-138 (n152-n161) (IMG, all pages)
+
+All theorems concern the average index η̄ (modern: minus the Gibbs entropy over k_B). Proof tool: Δη e^{Δη} + 1 - e^{Δη} >= 0, equality only at Δη = 0 (exact; convexity).
+- Th. I (p.129): η a function of energy gives less η̄ than any other distribution with the same distribution in energy. (419)-(423).
+- Th. II (p.130): canonical gives less η̄ than any other with the same average energy. (424)-(427).
+- Th. III (p.131): avg(η + ε/Θ) is least for the canonical distribution of modulus Θ. (428)-(430) (modern: the free energy inequality). (430) prints "dq_1...dp_n".
+- Th. IV-VI (pp.132-133, stated without proof): the same with functions F_1, F_2 ... ; linear function (V); η + F (VI).
+- Th. VII (pp.133-135): sum of the average indices of two parts <= average index of the whole; equality only when the parts are independent. (431)-(444). (modern: subadditivity of entropy).
+- Th. VIII (pp.135-137): a combined ensemble has average index <= the same linear combination of the indices of the originals. (445)-(450) (modern: concavity of entropy).
+- Th. IX (pp.137-138): within given limits of phase the uniform distribution has the least average index. (451)-(454).
+Persons: none.
+Status: exact derivations; a PhD reader can check every line.
+
+### Chapter XII, "On the motion of systems and ensembles of systems through long periods of time", pp. 139-151 (n162-n174) (IMG, all pages)
+
+### A. Return (pp. 139-143)
+[p139] Question: will a system return to its initial phase, exactly or to any required approximation? Theorem: "If we imagine an ensemble of identical systems to be distributed with a uniform density throughout any finite extension-in-phase, the number of the systems which leave the extension-in-phase and will not return to it in the course of time is less than any assignable fraction of the whole number; provided, that the total extension-in-phase for the systems considered between two limiting values of the energy is finite, these limiting values being less and greater respectively than any of the energies of the first-mentioned extension-in-phase."
+[p139-140] Proof: the "front" of the leaving systems generates equal extensions in equal times (conservation of extension); the total is finite; so it must return. [p140-141] Every part has the property; exceptions have zero fraction. [p141] Example: rigid body with one fixed point and no forces; Poinsot's "singular" case. Footnote p.141: an ensemble removes exceptional cases that a single system has.
+[p141-142] Same for a canonical ensemble; microcanonical: fraction F constant, if a finite ratio f left for ever in time T, after T/(fF) more would have left than exist. Applies to any "true case of statistical equilibrium".
+ Own remark: this is the recurrence theorem (Poincaré 1890, modern label); Gibbs names no author for it in these pages (see search result in the ledger part).
+
+### B. Approach to equilibrium (pp. 143-150)
+[p143-144] η̄ is least for a distribution that depends only on the constants of motion (Th. IV). "But we have seen that the index of probability is constant in time for each system of the ensemble. The average index is therefore constant, and we find by this method no approach toward statistical equilibrium in the course of time."
+[p144] "Yet we must here exercise great caution. One function may approach indefinitely near to another function, while some quantity determined by the first does not approach the corresponding quantity determined by the second." Analogy: stirring of an incompressible liquid with colouring matter. Footnote: "liquid" is the continuum of hydrodynamics, not real molecules.
+[p145] The density at a moving point is unchanged, so the average square of the density is unchanged; yet stirring mixes. The contradiction is in "the notion of the density": with elements carried with the liquid, or small elements taken after a finite time, nothing changes; with fixed elements and long stirring the densities "approach a uniform limit, viz., that of perfect mixture."
+[p145-146] QUOTE: "The case is evidently one of those in which the limit of a limit has different values, according to the order in which we apply the processes of taking a limit. If treating the elements of volume as constant, we continue the stirring indefinitely, we get a uniform density, a result not affected by making the elements as small as we choose; but if treating the amount of stirring as finite, we diminish indefinitely the elements of volume, we get exactly the same distribution in density as before the stirring, a result which is not affected by continuing the stirring as long as we choose. The question is largely one of language and definition. One may perhaps be allowed to say that a finite amount of stirring will not affect the mean square of the density of the coloring matter, but an infinite amount of stirring may be regarded as producing a condition in which the mean square of the density has its minimum value, and the density is uniform. We may certainly say that a sensibly uniform density of the colored component may be produced by stirring. Whether the time required for this result would be long or short depends upon the nature of the motion given to the liquid, and the fineness of our method of evaluating the density."
+[p146-147] Example: cylinder, one sector of 90° black, angular velocity a function of radius; ribbons; in any fixed element black:white -> 1:3. One degree of freedom with period depending on energy (pendulum) does the same; if energy ∝ p²+q² (period independent of energy) there is no tendency.
+[p147-148] "We might perhaps fairly infer from such considerations as have been adduced that an approach to a limiting condition of statistical equilibrium is the general rule, when the initial condition is not of that character."
+[p148-150] Second argument with cells DV "very small but not infinitely small", η sensibly constant in each at t'. Assumption: the systems of one cell are later "probably" distributed among very many cells: "There will be exceptions to this for particular laws of motion, but we will confine ourselves to what may fairly be called the general case." A new count at t'' in the same cells gives (Th. IX) an index lower than the old one. Exceptions (p.150): "cases in which the laws of motion are such that systems having small differences of phase will continue always to have small differences of phase."
+[p150] The result does not single out a direction of time: "it is not necessarily priority in time which determines the greater average index"; the limit is approached when the moment is carried "either forward or backward indefinitely". Footnote: two points in uniform relative motion.
+[p150-151] QUOTE: "But while the distinction of prior and subsequent events may be immaterial with respect to mathematical fictions, it is quite otherwise with respect to the events of the real world. It should not be forgotten, when our ensembles are chosen to illustrate the probabilities of events in the real world, that while the probabilities of subsequent events may often be determined from the probabilities of prior events, it is rarely the case that probabilities of prior events can be determined from those of subsequent events, for we are rarely justified in excluding the consideration of the antecedent probability of the prior events."
+[p151] Drawing a system at a date chosen at random lowers the average index (Th. VIII), unless the ensemble is already in statistical equilibrium.
+
+### What this gives the chapter
+- Row R12: the coarse/fine distinction and the order of limits are Gibbs's own words in 1902 (not only the Ehrenfests' later criticism). Gibbs proves no property of a given Hamiltonian that makes it mix; he assumes "the general case". Modern exact form needs the mixing property (with finite cells first, then t -> infinity); it is false for e.g. uncoupled harmonic oscillators.
+- Gibbs states that his argument works equally toward the past, and gets the direction of time from how probabilities are used about real events. Compare with ch31 (reversibility).
+
+### Chapter XIII, "Effect of various processes on an ensemble of systems", pp. 152-164 (n175-n187) (IMG, all pages)
+
+[p152-153] Two influences: variation of external coordinates, and action of other ensembles (footnote p.152: this corresponds to mechanical and thermal action). Microcanonical ensembles excluded from the general discussion (2n-1 variations).
+[p153-155] A sudden change of external coordinates leaves η and η̄ unchanged at that instant; it disturbs equilibrium; later η̄ (coarse: "if very small differences of phase are neglected") becomes less. Very small change: the fall is of second order. So many small slow steps give a negligible fall.
+[p155-157] Argument with path-averages D̄|p of the density (time-weighted), pendulum-like example (point on elastic cords). "we may suppose as a general rule" that slow enough changes produce very small disturbance. Argument of plausibility, not proof (modern: adiabatic theorem needs ergodicity).
+[p157] η̄'' <= η̄'; compared with "the entropy of a body cannot be diminished by mechanical (as distinguished from thermal) action"; slow: η̄' = η̄'', reversible. Footnote: correspondences -η and entropy, Θ and temperature.
+[p158-160] Two ensembles brought into connection: (455)-(457) independent at first: η̄12' = η̄1' + η̄2'. (461) η̄1'' + η̄2'' <= η̄12'' (Th. VII). (462) η̄12'' <= η̄12': "The considerations adduced in the last chapter show that it is safe to write" [rests on the coarse-grained argument of ch. XII; it is the one step that is not exact]. (463) η̄1''+η̄2'' <= η̄1'+η̄2'.
+[p160] both canonical at first: (464)-(467) (ε̄1''-ε̄1')/Θ1 + (ε̄2''-ε̄2')/Θ2 >= 0; with W̄ negligible the ensemble of greater modulus loses energy (469). Compared with heat going from the hotter body.
+[p160-161] (470),(471) η̄1' - η̄1'' >= (ε̄2' - ε̄2'')/Θ2 (the Clausius inequality analogue). (472),(473): repeated contacts with canonical ensembles of modulus Θ2 bring an arbitrary ensemble approximately to the canonical distribution of modulus Θ2.
+[p162-163] a working ensemble E0 and reservoirs: (474)-(480); (481) W̄ <= (Θ1-Θ2)/Θ1 (ε̄1' - ε̄1''). "precisely those which hold in a Carnot's cycle".
+[p163] QUOTE: "The states of the bodies which we handle are certainly not known to us exactly. What we know about a body can generally be described most accurately and most simply by saying that it is one taken at random from a great number (ensemble) of bodies which are completely described."
+[p163-164] A model of vessel walls that absorb no heat (repulsive surfaces moved by external coordinates).
+Persons: Carnot (cycle name only).
+Valid for any number of degrees of freedom (all averages over ensembles).
+
+### Chapter XIV, "Discussion of thermodynamic analogies", pp. 165-186 (n188-n209) (IMG, all pages)
+
+### Aim and limit (pp. 165-167)
+[p165] Needed: mechanical definitions of temperature and entropy that satisfy (482) dε = T dη - A_1 da_1 - ... . (Here η = entropy; elsewhere η = index.)
+[p166] "the general laws of thermodynamics are the limit toward which the exact laws of such systems approximate, when their number of degrees of freedom is indefinitely increased." And: agreement for large n does not yet explain nature: "we are still far from [p167] having explained the phenomena of nature with respect to these laws." Radiant heat and electrical phenomena of atoms show that systems of finite degrees of freedom are inadequate.
+[p167] QUOTE: "Nor do the results of such assumptions in every detail appear to agree with experience. We should expect, for example, that a diatomic gas, so far as it could be treated independently of the phenomena of radiation, or of any sort of electrical manifestations, would have six degrees of freedom for each molecule. But the behavior of such a gas seems to indicate not more than five." Footnote on "long recognized by physicists" in the next sentence: "See Boltzmann, Sitzb. der Wiener Akad., Bd. LXIII., S. 418, (1871)."
+
+### Analogy 1: canonical ensemble, any n (pp. 167-169)
+[p167-168] (483) dε̄ = -Θ dη̄ - Ā_1 da_1 - ... ; Θ <-> temperature, -η̄ <-> entropy. (484) e^{-ψ/Θ} = ∫e^{-ε/Θ}, ψ = Θη̄ + ε̄.
+[p168] Energy anomalies of order 1/n, so not observable for large n. [p168-169] Heat passes from greater to smaller modulus; Carnot cycle; increase of entropy. [p169] "rigorously demonstrated propositions, which hold for any number of degrees of freedom". More than one finite-n quantity can have the same limit.
+
+### Analogy 2: microcanonical, log V and e^{-φ}V (pp. 169-172)
+[p169] A microcanonical ensemble "in many cases represents simply the time-ensemble, or ensemble of phases through which a single system passes in the course of time." (485) dε = e^{-φ}V d log V - Ā_1|ε da_1 - ...  Entropy <-> log V; temperature <-> e^{-φ}V = dε/d log V. (486),(487).
+[p170-171] Parts of one system have the same average e^{-φ}V; = 2/n x average kinetic energy, "also of any part". Theorem "hardly belongs to empirical thermodynamics"; "we meet the gravest difficulties when we endeavor to apply the theorem to the theory of gases, except in the simplest case, that of the gases known as monatomic."
+[p171-172] "the correspondence between e^{-φ}V or dε/d log V and temperature is imperfect": two isolated systems with equal dε/d log V, joined, do not in general keep that value; true for energy quadratic (constant specific heat). [prints ε^{-φ}]
+
+### Analogy 3: φ and dε/dφ (pp. 172-178)
+[p172-174] Canonical: avg dφ/dε = 1/Θ (n>2). Same incompleteness on joining. [p174] (488) most probable division of energy in a microcanonical ensemble of two parts (n_1,n_2>2): dφ_1/dε_1 = dφ_2/dε_2. [p175] fails for n<=2; with three parts the most probable set and the most probable single values differ; "it entirely fails when n is small". Misprint p.175: "(n_2-1)/ε_1" for ε_2.
+[p176-178] (489),(490) dε = (dε/dφ)_a dφ + (dε/da_1) da_1 + ...; dε/da = force that makes the value of a most probable.
+
+### Which is the analogue? (pp. 178-179)
+[p178] "most complete correspondence" with (482): the canonical quantities; but the canonical ensemble "may seem to some artificial".
+[p179] Average values favour log V; simplicity of definition favours φ; φ needs exceptions for n = 1, 2. Gibbs does not fix one.
+
+### Canonical from microcanonical: the bath (pp. 179-183)
+[p179-180] Body with given energy -> microcanonical ensemble. Body with given temperature: it is in a bath; which ensemble represents it? "The series of phases through which the whole system runs in the course of time may not be entirely determined by the energy"; the microcanonical ensemble "includes all possible time-ensembles combined in the proportion which seems least arbitrary".
+[p180-182] Make the bath larger. Uses (205) avg(ε-ε̄)² = Θ² dε̄/dΘ; (ΔΘ)² = (2Θ²/n) dε̄_p/dε̄ -> 0. Shift of the whole modulus by 2ΔΘ has a vanishing effect on the body, so the body's distribution is the same in the neighbouring microcanonical ensembles, so it is canonical. Footnote p.182 on orders of smallness.
+[p183] QUOTE: "If a system of a great number of degrees of freedom is microcanonically distributed in phase, any very small part of it may be regarded as canonically distributed." Footnote: assumes the part has separate energy.
+"It would seem, therefore, that a canonical ensemble of phases is what best represents, with the precision necessary for exact mathematical reasoning, the notion of a body with a given temperature".
+ Own remark: an argument in words with limits, not an estimate; a modern proof needs a density of states of the bath that varies exponentially (large bath, weak coupling).
+
+### Units and the constant K (pp. 183-186)
+[p183-184] Θ, dε/dlogV, dε/dφ are of order 1/n and the entropy-like quantities of order n in statistical units. Multiply temperatures by K, divide entropies by K. "For ordinary units it is of the same order of magnitude as the numbers of atoms in ordinary bodies." "We are not able to determine the numerical value of K, as it depends on the number of molecules in the bodies with which we experiment."
+[p184-185] monatomic gas with ν atoms, 3ν degrees of freedom "which seems to be the case": (491)-(493) 1/K = 2c_v/(3ν). [p185] (494) pv = Θν; (495) 1/K = Θ/T = pv/(νT); (496) pv = AνT. [p186] (497) pv = A'T m/M; 1/K = A' x true weight of a hydrogen atom (print: "1 K", slash missing).
+ Modern: 1/K is k_B per unit of temperature. Gibbs gives no number. (Einstein's κ = R/2N is half of this constant.)
+Persons: Boltzmann (footnote p.167); Carnot; Boyle, Charles, Avogadro (law names).
+
+### Chapter XV, "Systems composed of molecules", pp. 187-207 (n210-n230) (IMG, all pages; the book's text ends on p. 207)
+
+### Generic and specific phases (pp. 187-189)
+[p187] "If two phases differ only in that certain entirely similar particles have changed places with one another, are they to be regarded as identical or different phases? If the particles are regarded as indistinguishable, it seems in accordance with the spirit of the statistical method to regard the phases as identical."
+[p187-188] The argument from indistinguishability "would be true, if the ensemble of systems had a simultaneous objective existence. But it hardly applies to the creations of the imagination." "The question is one to be decided in accordance with the requirements of practical convenience in the discussion of the problems with which we are engaged."
+[p188] Definitions: "generic phases" (exchange of similar particles does not change the phase), "specific phases" (it does). One generic phase holds ν1! ν2! ... νh! specific phases (printed with the old factorial bracket).
+[p189] Equilibrium "may subsist with respect to generic phases without statistical equilibrium with respect to specific phases, but not vice versa." Equivalent positions of one particle: counted as different in both.
+
+### Grand ensemble (pp. 189-193)
+[p189] Names "grand ensemble" (numbers of particles vary) and [p190] "petit ensemble".
+[p190-191] (498)-(503): density N e^{(Ω+μ1ν1+...-ε)/Θ}/(ν1!...νh!) for specific phases; generic coefficient e^{(Ω+Σμν-ε)/Θ}; (503) index H = (Ω+Σμν-ε)/Θ. Called "canonically distributed".
+[p192] (504)-(506): sum over all ν from zero; a system of no particles has ψ = ε.
+[p193] (507),(508): condition for finite Ω. Footnote: the contrary "would imply that we could obtain an infinite amount of work by crowding an infinite quantity of matter into a finite volume." Misprint in the third line before (508): exponent "(μh+νh)/Θ" for (μh+ch)/Θ. Arithmetic: Σ e^{aν}/ν! = exp(e^a) (checked).
+
+### Equilibrium with exchange of particles (pp. 193-197)
+[p194-195] (509)-(515): two grand ensembles with equal Θ and μ combine to a canonical one in generic phases; the specific coefficient (515) has ν'! ν''! where (514) has ν'''!: they differ by the exchanges between the two parts.
+[p196-197] A "diaphragm" is opened: equilibrium in generic phases needs only a trifling change; specific equilibrium "has therefore entirely ceased to exist". Semipermeable diaphragm: needs equal Θ and μ1 only.
+
+### Averages and number fluctuations (pp. 197-203)
+[p198] (516)-(521) probability of a petit ensemble.
+[p199-200] (522)-(532): dε̄ = -Θ dH̄ + Σμ1 dν̄1 - ΣĀ1 da1; (533)-(535) thermodynamic partners; footnote p.200 to Trans. Conn. Acad. III, 116 ff. (own memoir).
+[p201] (539) avg(ν1-ν̄1)² = Θ dν̄1/dμ1; (540) avg(ν1-ν̄1)(ν2-ν̄2) = Θ dν̄1/dμ2 = Θ dν̄2/dμ1.
+[p202] (541)-(544) the relative anomalies are insensible. ERROR (IMG, zoomed, p.202): (544) prints (1/2)Θ(1/ν̄1'^(1/2) - 1/ν̄1''^(1/2)) > μ1''-μ1'; the integral of (543) gives 2Θ, not Θ/2. The conclusion (the difference is very small) stays.
+[p202-203] Insensible "except for particular values of the constants of the ensemble. This exception corresponds precisely to the case of nature, when ... the conditions are such as determine coexistent phases of matter."
+
+### Entropy and like fluids (pp. 203-207)
+[p203] (545)-(548) η_gen = η + log(ν1!...νh!). [p204] (549)-(556): distribution of the ν is a Gaussian ("law of errors", p.205) about the maximum. [p205] (557)-(563): H̄ - η̄_gen = (1/2)log D - (h/2) log(2πΘ) "for the first approximation"; divided by K, negligible. (The mean of the quadratic term, -h/2, is left out; it is of order 1.) (554) prints d²ψ for d²ψ_gen in the last term.
+[p206] Misprint (IMG, zoomed): "avg η_gen|petit - avg η_spec|petit = ν1!...νh!" lacks "log".
+[p206-207] QUOTE: "For the principle that the entropy of any body has an arbitrary additive constant is subject to limitation, when different quantities of the same substance are concerned. In this case, the constant being determined for one quantity of a substance, is thereby determined for all quantities of the same substance. To fix our ideas, let us suppose that we have two identical fluid masses in contiguous chambers. The entropy of the whole is equal to the sum of the entropies of the parts, and double that of one part. Suppose a valve is now opened, making a communication between the chambers. We do not regard this as making any change in the entropy, although the masses of gas or liquid diffuse into one another, and although the same process of diffusion would increase the [p207] entropy, if the masses of fluid were different. It is evident, therefore, that it is equilibrium with respect to generic phases, and not with respect to specific, with which we have to do in the evaluation of entropy, and therefore, that we must use the average of H or of η_gen, and not that of η, as the equivalent of entropy, except in the thermodynamics of bodies in which the number of molecules of the various kinds is constant."
+
+### Derivation with the factor n! (own working, not in the book's words)
+Ideal gas of ν points, volume V: ∫specific e^{-ε/Θ} = V^ν (2π m Θ)^{3ν/2}. Specific: -ψ/Θ = ν log V + (3ν/2) log(2πmΘ): not extensive; joining two equal halves adds 2ν log 2 to the entropy. Generic: divide by ν!; with log ν! = ν log ν - ν the dependence is ν log(V/ν), extensive; joining equal halves adds nothing at leading order (exact remainder log C(2ν,ν) - 2ν log 2, of order log ν). Unlike gases: divide by ν1! ν2!, and joining gives 2ν log 2 = the entropy of mixing.
+Persons in the chapter: none named.
+
+## 5. Chains of the main results
+
+| Result | Steps (equation, page) | Gaps | What a modern proof adds |
+|---|---|---|---|
+| Conservation of D, P, η | (3) p.4 -> (13)-(19) pp.6-8 -> (16) div = 0 -> (21),(22) p.9 -> (43),(44) p.17; independent proof (31)-(37) pp.13-15 | none inside the chain; a PhD reader can check it | differentiability and existence of the flow on the time interval |
+| Canonical ensemble and dε̄ | postulate (90)-(92) p.33 -> differentiate (106)-(109) pp.42-43 -> (114) dε̄ = -Θdη̄ - ΣĀda p.43 -> compare (116) p.44 | the identification of Θ with temperature is an analogy (p.45 says so) | convergence of the integrals and of their derivatives |
+| Support for the analogy | equal Θ equilibrium (94)-(97) pp.35-37; heat flow (464)-(469) p.160; Carnot (481) p.163; bath pp.179-183 | (462) rests on the coarse-grained argument of ch. XII; bath argument has no error estimate | mixing or a coarse-graining assumption; bath density of states and weak coupling |
+| Microcanonical analogy | limit of a shell pp.115-116 -> (403)-(410) pp.125-127 -> (416)-(418) dε = e^{-φ}V dlog V - ΣĀda p.128 | for one system: time average = microcanonical average is not proved (pp.169, 180) | ergodicity; adiabatic invariance of V for slow changes |
+| Energy fluctuation | (195)-(198) pp.70-71 -> (205) p.72 -> (209)-(211) p.73 -> pp.74-75 | (205) exact; smallness needs dε̄_q/dε̄_p not of order n (stated, p.73) | - |
+| Approach to equilibrium | (44) -> fine η̄ constant p.144 -> stirring pp.144-147 -> cells pp.148-150 -> Th. IX | "general case" assumed, p.148 | mixing property of the particular Hamiltonian; finite cells first, then t -> infinity |
+| Generic phases | pp.187-188 -> (501) p.191 -> (546) p.203 -> requirement of entropy pp.206-207 | no dynamical reason | quantum identity of particles (modern, not from the source) |
+
+## 6. Inputs from other persons
+
+| What | From | Citation as printed (page) |
+|---|---|---|
+| Distribution of many systems; last multiplier | Boltzmann | "Zusammenhang ... Jacobi's Princip des letzten Multiplicators" (1871), pref. p. viii; Sitzb. Wiener Akad. Bd. LXIII, Abth. II, S. 679 (1871), p. 26 |
+| Potential-energy equations; disgregation | Clausius; Boltzmann | Pogg. Ann. CXVI, S. 73 (1862), CXXV, S. 353 (1865); Sitzb. LXIII, S. 728 (1871), p. 69 |
+| Difficulties with degrees of freedom | Boltzmann | Sitzb. der Wiener Akad., Bd. LXIII, S. 418, (1871), p. 167 |
+| Rotating bodies | Maxwell | Cambr. Phil. Trans. XII, p. 547 (1878), p. 39 |
+| "last multiplier" | Jacobi | pref. p. xi, ch. III |
+| "singular" case | Poinsot | p. 141 |
+| chemical-potential equations | Gibbs's own memoir | Trans. Connecticut Academy, Vol. III, pages 116 ff., p. 200 |
+
+Cited works were not opened.
+
+## The abstract of 1884
+
+J. W. Gibbs, "On the fundamental formula of statistical mechanics, with applications to astronomy and thermodynamics", Proc. Amer. Assoc. Adv. Sci. 33 (1884), pp. 57-58 (abstract). First printing not opened (not located on archive.org in two searches; volume not identified there). Read on the page image of the reprint: Scientific Papers of J. Willard Gibbs (Longmans, 1906; editors H. A. Bumstead and R. G. Van Name), vol. 2, p. 16, https://archive.org/details/scientificpapers02gibbuoft image n27 (IMG). The editors state that misprints were corrected silently and that author's changes may be included.
+
+Full sense: a great number of systems of material points, identical in character, different in configuration and velocities, forces determined by the configuration alone; L dx... dẋ... = number within limits; equation dL/dt = -Σ[(dL/dx) ẋ + (dL/dẋ) ẍ]. Quote: "The object of the paper is to establish this proposition (which is not claimed as new, but which has hardly received the recognition which it deserves) and to show its applications to astronomy and thermodynamics."
+Consequences: (a) the words "statistical mechanics" are in a title of Gibbs's in 1884; (b) Gibbs did not claim the theorem as new; (c) the variables are x and ẋ, not coordinates and momenta.
+
+## Names in the book (pages read; machine text searched only to locate)
+Named: Clausius (p. viii preface; p. 69 footnote), Maxwell (preface; p. 39 footnote; p. 50 region), Boltzmann (preface p. viii and p. xi; footnotes pp. 26, 69, 167), Jacobi ("last multiplier", preface p. xi and chapter III), Poinsot (p. 141), Hamilton (equations), Carnot, Boyle, Charles, Avogadro (laws).
+Not found (not seen on the images; no hit in machine text): Liouville, Poincaré, Zermelo, Helmholtz, Kelvin/Thomson, Rayleigh, Kirchhoff, Lagrange, Gauss, Einstein.
+Classes: Boltzmann 1871 = use of work, with priority credit for the consideration of many systems (preface); Maxwell = use of work (footnote, p. 39) and source of the word "statistical" (preface); Clausius = use of work (p. 69); founders sentence (preface) = judgement in print; none of these is a tie.
+
+## Comparison with chapters of the book
+- ch24 §4 (24.130): Boltzmann 1871, section 1 of the second paper, is the paper that Gibbs cites as the first explicit consideration of a great number of systems. Gibbs's D-conservation is (24.130) there with forces that need only depend on the coordinates.
+- ch28: has the modern ergodic condition and the statement that time averages can differ from ensemble means; Gibbs p. 169 says only "in many cases" for microcanonical = time-ensemble, and p. 180 that the series of phases "may not be entirely determined by the energy".
+- ch31/ep316: Poincaré's recurrence (1889, 1890). Gibbs pp. 139-143 proves the same kind of statement for ensembles and names no author for it.
+- ch31/ep317: Zermelo and Boltzmann on the direction of time (1896-97). Gibbs pp. 150-151 states the symmetry and puts the direction into the probabilities of prior and subsequent events; Gibbs names neither Zermelo nor the reversal objection. ep317 does not mention Gibbs.
+- ch27 (the memoir of 1875-78): the words 1902, ensemble, statistical mechanics do not occur in chapter27.md.
+
+## 7. Step 5 rows
+
+### D:Gibbs:P4 (the book) - confirmed
+Title, publishers, series and chapters as in the row (title leaf n10, series leaf n8). Addition: "Published, March, 1902" (n11). The scan is now read as page images (IMG), not only as machine text.
+
+### D:Gibbs:R9 - corrected
+Confirmed: D (p. 9, (22)) and P = D/N (p. 17, (43)) are constant for a moving system. Correction: the systems need not obey Hamilton's equations with a force-function. The condition is that the forces are functions of the coordinates, alone or with the time (p. 9; p. 5: "It is not necessary that they should be derivable from a force-function"). Gibbs uses Hamilton's form (3). Liouville is not named in the book. Whether others used Liouville's name before 1902 was not tested.
+
+### D:Gibbs:R10 - corrected
+Confirmed: (90)-(92) on p. 33; "index of probability", "modulus", "linear function of the energy" (p. 33-34); Θ and -η̄ as analogues ((114)-(116), pp. 43-44; (483), p. 168). The formula form is now read on the image. Corrections: (a) the analogy is already in ch. IV, not only ch. XIV; (b) "postulated, not derived" holds for ch. IV; ch. XIV pp. 180-183 gives an argument from the microcanonical ensemble of body plus bath; (c) two further pairs exist, (e^{-φ}V, log V) and (dε/dφ, φ).
+
+### D:Gibbs:R11 - confirmed
+pp. 115-116. Precision: the definition is a limit of a thin shell of uniform density (or of a narrow Gaussian in energy), not a density on the surface.
+
+### D:Gibbs:R12 - corrected
+Confirmed: pp. 139-151; return, and stirring toward statistical equilibrium. Corrections: the return theorem is for the fraction of an ensemble (pp. 139-142). The coarse/fine gap is not only a later criticism: Gibbs states it and the order of limits (pp. 145-146). The gap that stays is the assumption of the "general case" (p. 148). P. and T. Ehrenfest (1911): not opened by this task; read in REPORT 39.3, part 6. They grant that Gibbs claims only the limit (p. 62) and object that the calculation uses "Dichte" in two senses (pp. 61-62). Hertz (1910, p. 552) calls the proof correct. The three statements stand side by side.
+
+### D:Gibbs:R13 - corrected
+Confirmed: generic and specific phases (p. 188), grand and petit ensembles (pp. 189-190), entropy of like fluids unchanged on mixing (pp. 206-207). No dynamical reason is given. Corrections: the chapter runs pp. 187-207, not 187-193; Gibbs does give reasons for the choice (p. 188 practical convenience; pp. 206-207 the requirement of entropy); the words "entropy of mixing" are not on these pages.
+
+### D:Gibbs:R14 - confirmed quote, one sentence corrected
+p. x (n15): "insecure foundation"; six against five. Correction: the row says Gibbs "makes no statement about real molecules". He states what experiments give (p. x) and repeats it on p. 167: "the behavior of such a gas seems to indicate not more than five". What holds: he makes no hypothesis on the constitution of molecules.
+
+### Chapter entry
+- Main result 3 (Einstein's energy fluctuation of 1904): Gibbs printed the same identity in 1902, (205), p. 72. Flag for the lead.
+- "no tie between Gibbs and Einstein found": the 1902 book cannot name Einstein's 1902-1904 work and does not name Einstein. Letters were not searched by this task; the search is in REPORT 39.1.
+- "gives fluctuations to ch 36, 37": Gibbs (539)-(540), p. 201, gives number fluctuations too.
+- Einstein's constant: Gibbs has the corresponding constant K (1/k) and states that it cannot be determined (p. 184). The factor 1/2 of κ = R/2N is Einstein's definition (p. 359, verified by task einstein).
+
+## 8. Ledger entries
+
+### L35-G01
+- claim: The copyright leaf gives March 1902 as the month of publication.
+- class: date
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, copyright leaf; first printing.
+- type: D
+- quote: "Copyright, 1902, By Charles Scribner's Sons. Published, March, 1902."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n11, IMG
+- limits: US imprint; a separate London date not looked for
+
+### L35-G02
+- claim: Gibbs signed the preface at New Haven, dated December 1901.
+- class: date
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. xii; first printing.
+- type: D
+- quote: "New Haven, December, 1901"
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n17, IMG
+- limits: signature J. W. G.; time of composition of the text not stated
+
+### L35-G03
+- claim: Gibbs names Clausius, Maxwell and Boltzmann as the principal founders and gives Boltzmann (1871) the first explicit treatment of many systems, with 'perhaps'.
+- class: judgement in print
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. viii; first printing.
+- type: D
+- quote: "The explicit consideration of a great number of systems and their distribution in phase, and of the permanence or alteration of this distribution in the course of time is perhaps first found in Boltzmann's paper"
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n13, IMG
+- limits: Gibbs's judgement; not a tie
+
+### L35-G04
+- claim: Gibbs states that much of the matter of the book was obtained by those investigators.
+- class: judgement in print
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. x; first printing.
+- type: D
+- quote: "The matter of the present volume consists in large measure of results which have been obtained by the investigators mentioned above, although the point of view and the arrangement may be different."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n15, IMG
+- limits: none
+
+### L35-G05
+- claim: Density-in-phase is constant for a moving system if forces depend on coordinates, alone or with time.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. 9; first printing.
+- type: D
+- quote: "the density-in-phase is constant in time for the varying phases of a moving system; provided, that the forces of a system are functions of its co-ordinates, either alone or with the time."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n32, IMG
+- limits: the name Liouville is not in the book (pages read)
+
+### L35-G06
+- claim: Gibbs introduces the canonical distribution as the simplest case and does not derive it there.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. 33; first printing.
+- type: D
+- quote: "seems to represent the most simple case conceivable, since it has the property that when the system consists of parts with separate energies, the laws of the distribution in phase of the separate parts are of the same nature"
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n56, IMG
+- limits: a later argument from the microcanonical ensemble is on pp. 180-183
+
+### L35-G07
+- claim: Gibbs postpones the question whether the equal form of the equations proves thermodynamics.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. 45; first printing.
+- type: D
+- quote: "How far, or in what sense, the similarity of these equations constitutes any demonstration of the thermodynamic equations"
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n68, IMG
+- limits: none
+
+### L35-G08
+- claim: For large systems the energy deviations are in general not observable.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, pp. 74-75; first printing.
+- type: D
+- quote: "such ensembles would appear to human observation as ensembles of systems of uniform energy"
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n97-n98, IMG
+- limits: exception at critical values (phase change), p. 75
+
+### L35-G09
+- claim: Gibbs names the limit of the thin energy shell microcanonical.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. 115; first printing.
+- type: D
+- quote: "We shall call the limiting distribution at which we arrive by this process microcanonical."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n138, IMG
+- limits: none
+
+### L35-G10
+- claim: Gibbs states that the result of stirring depends on the order of two limits.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, pp. 145-146; first printing.
+- type: D
+- quote: "The case is evidently one of those in which the limit of a limit has different values, according to the order in which we apply the processes of taking a limit."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n168-n169, IMG
+- limits: analogy with an incompressible liquid, not a proof for a mechanical system
+
+### L35-G11
+- claim: Gibbs takes the direction of time from the probabilities used for real events, not from the dynamics.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, pp. 150-151; first printing.
+- type: D
+- quote: "it is rarely the case that probabilities of prior events can be determined from those of subsequent events"
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n173-n174, IMG
+- limits: Gibbs names no objection or objector here
+
+### L35-G12
+- claim: Gibbs states that theory gives a diatomic molecule six degrees of freedom and specific-heat experiments no more than five.
+- class: quote
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. x; first printing.
+- type: D
+- quote: "It is well known that while theory would assign to the gas six degrees of freedom per molecule, in our experiments on specific heat we cannot account for more than five. Certainly, one is building on an insecure foundation, who rests his work on hypotheses concerning the constitution of matter."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n15, IMG
+- limits: the sentence before starts on p. ix
+
+### L35-G13
+- claim: Gibbs repeats the diatomic-gas difficulty in chapter XIV and cites Boltzmann (1871).
+- class: quote
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. 167; first printing.
+- type: D
+- quote: "But the behavior of such a gas seems to indicate not more than five."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n190, IMG
+- limits: footnote to Boltzmann not opened
+
+### L35-G14
+- claim: A very small part of a large microcanonical system may be regarded as canonically distributed.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. 183; first printing.
+- type: D
+- quote: "If a system of a great number of degrees of freedom is microcanonically distributed in phase, any very small part of it may be regarded as canonically distributed."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n206, IMG
+- limits: argument in words; part must have separate energy (footnote)
+
+### L35-G15
+- claim: Gibbs cannot determine the constant that links statistical and thermometer units.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. 184; first printing.
+- type: D
+- quote: "We are not able to determine the numerical value of K, as it depends on the number of molecules in the bodies with which we experiment."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n207, IMG
+- limits: none
+
+### L35-G16
+- claim: Gibbs names phases that ignore exchange of like particles generic, the others specific.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. 188; first printing.
+- type: D
+- quote: "We shall call them phases determined by generic definitions, or briefly, generic phases."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n211, IMG
+- limits: definition
+
+### L35-G17
+- claim: Gibbs decides for generic phases in entropy because opening a valve between equal fluid masses must not change entropy.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, pp. 206-207; first printing.
+- type: D
+- quote: "it is equilibrium with respect to generic phases, and not with respect to specific, with which we have to do in the evaluation of entropy"
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n229-n230, IMG
+- limits: a thermodynamic requirement, not a dynamical derivation
+
+### L35-G18
+- claim: Gibbs gives the mean square of the deviation of particle number in a grand ensemble.
+- class: content of a paper
+- source: J. Willard Gibbs, Elementary Principles in Statistical Mechanics, New York: Scribner's; London: Arnold, 1902, p. 201; first printing.
+- type: D
+- quote: "The first members of these equations represent the average values of the quantities in the principal parentheses."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/elementaryprinci00gibbrich image n224, IMG
+- limits: the result itself is equation (539): avg(ν1-ν̄1)² = Θ dν̄1/dμ1
+
+### L35-G19
+- claim: In an abstract of 1884 Gibbs gave the equation for the density of many systems under the title of statistical mechanics and did not claim it as new.
+- class: content of a paper
+- source: J. W. Gibbs, "On the fundamental formula of statistical mechanics, with applications to astronomy and thermodynamics", Proc. Amer. Assoc. Adv. Sci. 33 (1884), pp. 57-58; reprint (1906, ed. H. A. Bumstead and R. G. Van Name), Scientific Papers vol. 2, p. 16. First printing not opened.
+- type: D
+- quote: "The object of the paper is to establish this proposition (which is not claimed as new, but which has hardly received the recognition which it deserves) and to show its applications to astronomy and thermodynamics."
+- translation: original English; no translation
+- edition opened: https://archive.org/details/scientificpapers02gibbuoft image n27, IMG
+- limits: the editors may have corrected misprints silently
+
+## 9. Episode proposals
+
+**E1. The abstract and the book.** Situation: in 1884 an abstract of Gibbs in the AAAS Proceedings, vol. 33, states the equation for the density of many systems and calls the work "statistical mechanics" in its title (L35-G19). Work: the book carries the same proposition as conservation of density-in-phase (p. 9) and builds ensembles and thermodynamic analogues on it. Consequence: published March 1902 (L35-G01). No motive for the interval of 18 years is documented here.
+
+**E2. The preface of December 1901.** Situation: Gibbs signs the preface at New Haven in December 1901 (L35-G02). Work: the preface gives up a theory of molecular constitution and names the specific heat of diatomic gases as the reason it is unsafe (pp. ix-x, L35-G12); the book claims exact laws for conservative systems of any number of degrees of freedom (pp. viii-ix). Consequence: publication in March 1902 (L35-G01).
+
+## 10. Not found, not legible, not opened
+
+- Not legible: p. 80 (image n103) is blurred in this scan; (236)-(240) are partly read.
+- Not opened: first printing of the 1884 abstract; P. and T. Ehrenfest (1911) and Einstein 1902-1904 (both by this task; read in REPORT 39.3); the works that Gibbs cites; any letter or manuscript of Gibbs; a later printing that might correct the misprints.
+- Not found: the month of issue of the London (Arnold) imprint; the names Liouville, Poincaré, Zermelo in the book.
+- Not searched: history of the writing of the book; reviews of 1902.
+- Gibbs's life: see the records of ch. 27; not repeated.
+
+## 11. Sites and tools
+
+- archive.org: elementaryprinci00gibbrich (all page images); scientificpapers02gibbuoft (p. 16); advancedsearch; two AAAS volumes checked by machine text that do not contain the abstract (proceedingsamer37sciegoog, Newport meeting; proceedingsoram00minngoog, 32nd meeting). No request was refused. Two long image downloads timed out and were run again.
+- Exa web search: one query (the 1884 abstract).
+- Images read with the Read tool; machine text used only to locate names. Checks: `code/ch35/step6-checks/gibbs/`.
+
+## REPORT 39.3 Einstein 1902 to 1904, with Hertz 1910 and the Ehrenfests (file ch35-einstein.md)
+
+STATUS: COMPLETE
+
+# Chapter 35, source task `einstein` (E:Einstein:R1, R2)
+
+## 1. Summary for the main agent
+
+Access: the four Einstein texts and the cited places of Hertz and the Ehrenfests were read on page images (IMG).
+
+**1902** (Ann. 9, pp. 417-433). Mechanical system, energy the only integral (p. 418), Liouville, uniform energy shell (p. 420), coupling to a very large system, canonical law e^{-2hE} (p. 422), temperature equality (pp. 425-427), equipartition (p. 428), T from gas theory (p. 428), dQ/T complete, S = E/T + 2 kappa log of the state integral (p. 432).
+
+**1903** (Ann. 11, pp. 170-187). Drops mechanics: any first-order system with one energy integral (pp. 170-171), time averages (pp. 171-172), canonical law (p. 176), entropy (p. 182), then an inequality for irreversible processes from an assumption that the probability W always grows (p. 184), and no perpetual motion of the second kind (p. 187).
+
+**1904** (Ann. 14, pp. 354-362). S = 2 kappa log omega (p. 355), second law again (pp. 355-357, same kind of assumption), 2 kappa = R/N, kappa = 6.5e-17 (p. 359), mean square fluctuation = 2 kappa T^2 dE/dT (p. 360), radiation estimate 0.42/T against 0.293/T (pp. 361-362).
+
+**Differences from the usual statement and from the chapter entry**
+1. "NO: Einstein 1902 and 1903" is obsolete. Both are read on images.
+2. 1902 has no entropy-increase argument. "Second law as a statement about probable distributions" is 1903 sections 7-9 and 1904 section 2, and rests on an assumption.
+3. That Einstein did not know Gibbs's book is Einstein's own statement of October 1910 (Ann. 34, p. 176), with a preference for Gibbs's way. It is a later recollection (R).
+4. "kappa = R/2N" belongs to 1904, not to 1902 or 1903.
+5. "The same foundations" needs a limit: Einstein starts from very many isolated systems with nearly one energy (a shell; 1902 pp. 418-420, 1903 section 2; the paper of 1903 links them to the time average of one system, assumption B3); Gibbs, as Einstein says in 1910, starts at once from a canonical ensemble.
+6. Einstein accepted Hertz's criticism of the 1903 irreversibility derivation (1910). Hertz also attacked the 1902 temperature-equilibrium argument; Einstein answered that it was a misunderstanding.
+7. The Ehrenfests are later comment (closed December 1909, additions September 1911), not an input. Their objections hit Gibbs chapter XII. They do not touch the 1904 fluctuation formula. They describe the 1902-1903 method as use of the ergodic hypothesis (p. 72).
+8. Printed errors that a reader of the originals will meet: 1903 p. 178 prints 1/(4h) for 3/(4h); 1902 p. 432 has a sign slip; 1904 p. 358 lacks a factor 1/2. The results used afterwards are right.
+
+**Step 5 rows:** R1 confirmed with one correction (items 2 above; "from the equations of motion" holds for 1902 only). R2 confirmed; note that 0.42/T is printed as the size v^{1/3} of the radiation space, set equal in order of magnitude to the wavelength.
+
+Numbering: subsections 1.x = the 1902 paper ("Part 1"), 4.x = 1903 ("Part 4"), 3.x = 1904 ("Part 3"). Parts 2, 5, 6 are the later comment.
+
+## 2. Heads of the papers
+
+### 1.1 Head
+
+- Title (p. 417, IMG): "6. Kinetische Theorie des Wärmegleichgewichtes und des zweiten Hauptsatzes der Thermodynamik; von A. Einstein."
+- Journal: Annalen der Physik, IV. Folge, Band 9, pp. 417 to 433 (running signature "Annalen der Physik. IV. Folge. 9." on p. 425). First printing.
+- Signed (p. 433): "Bern, Juni 1902." Received (p. 433): "(Eingegangen 26. Juni 1902.)". No reading date is printed.
+- Issued: the title leaf of the scanned issue (Band 9, Heft 2) has "(Ausgegeben am 18. September 1902.)" (IMG, cover leaf n0).
+- Scan: https://archive.org/details/sim_annalen-der-physik_1902_9_2
+- Page rule: image n(p - 245); tested on p. 417 = n172 and p. 433 = n188. All 17 pages read on the image (IMG).
+- Notation: Einstein writes "lebendige Kraft L" for kinetic energy. E and a second, upright sans-serif E (energy of the big combined system in section 3, energy of Sigma in section 5) are two different letters in the print; below E_t stands for the sans-serif E.
+
+### 4.1 Head
+
+- Title (p. 170, IMG): "9. Eine Theorie der Grundlagen der Thermodynamik; von A. Einstein."
+- Annalen der Physik (4) 11, pp. 170 to 187. First printing.
+- Signed (p. 187): "Bern, Januar 1903." Received: "(Eingegangen 26. Januar 1903.)". No reading date.
+- Issue: the title leaf in the file sim_annalen-der-physik_1903_11_1 has "(Ausgegeben am 16. April 1903.)" (IMG, cover leaf n0).
+- Scan: https://archive.org/details/sim_annalen-der-physik_1903_11_1 ; p. 170 = n177, p. 187 = n194 (IMG, all 18 pages read).
+- No footnote and no citation in the whole paper (18 pages). The only person named is Maxwell (p. 177).
+
+Opening (p. 170), the reason why 1903 replaces 1902:
+> "In einer neulich erschienenen Arbeit habe ich gezeigt, daß die Sätze vom Temperaturgleichgewicht und der Entropiebegriff mit Hülfe der kinetischen Theorie der Wärme hergeleitet werden können. Es drängt sich nun naturgemäß die Frage auf, ob die kinetische Theorie auch wirklich notwendig ist, um jene Fundamente der Wärmetheorie herleiten zu können, oder ob vielleicht bereits Voraussetzungen allgemeinerer Art dazu genügen können. Daß dieses letztere der Fall ist, und durch welche Art von Überlegungen man zum Ziele gelangen kann, soll in dieser Abhandlung gezeigt werden."
+Translation by the agent: "In a recently published work I showed that the theorems on thermal equilibrium and the concept of entropy can be derived with the help of the kinetic theory of heat. The question now arises whether the kinetic theory is really necessary to derive those foundations, or whether assumptions of a more general kind may already suffice. That the latter is the case, and by what kind of reasoning one reaches the goal, will be shown in this paper."
+
+### 3.1 Head
+
+- Title (p. 354, IMG): "6. Zur allgemeinen molekularen Theorie der Wärme; von A. Einstein."
+- Annalen der Physik (4) 14, pp. 354 to 362. First printing.
+- Signed (p. 362): "Bern, den 27. März 1904." Received: "(Eingegangen 29. März 1904.)". No reading date.
+- Issue: the title leaf in the file sim_annalen-der-physik_1904_14_2 has "(Ausgegeben am 2. Juni 1904.)" (IMG, cover leaf n0).
+- Scan: https://archive.org/details/sim_annalen-der-physik_1904_14_2 ; p. 354 = n149, p. 362 = n157 (IMG, all 9 pages read).
+
+## 3. Symbol tables
+
+### 1.2 Symbol table
+
+| Symbol | Meaning in the paper | Unit | First page | Modern |
+|---|---|---|---|---|
+| p_1..p_n | "Coordinaten" of the system (NOT momenta) | any | 417 | generalized coordinates q_i |
+| p'_v = dp_v/dt | "Geschwindigkeiten" | any/s | 417 | generalized velocities |
+| q_v = dL/dp'_v | "Momente" (momenta) | any | 418 | momenta p_i |
+| E = L + V_a + V_i | energy | energy | 418 | H |
+| V, V_a, V_i | potential energy; V_a from external conditions (may depend slowly on t); V_i inner; V = V_a + V_i | energy | 417-418, 429 | potential energy |
+| L | lebendige Kraft, quadratic in p' with coefficients depending on p | energy | 417 | kinetic energy |
+| N | number of identical systems ("unendlich viele") | 1 | 418 | ensemble size |
+| psi(p,q) | density of the state distribution | 1/volume | 419 | phase-space density |
+| g, G | infinitely small region of all p, q | | 419 | phase cell |
+| phi(p,q) | a hypothetical second integral | | 419 | conserved quantity |
+| S, Sigma | small system; system of relatively infinitely large energy joined to it | | 420 | system, heat bath |
+| pi_1..chi_n | state variables of Sigma | | 420 | bath coordinates and momenta |
+| H | energy of Sigma (pp. 421-422); on p. 425 "H" is the temperature reading of the thermometer S (a second use of the letter) | | 421, 425 | H_bath; thermometer reading |
+| h | first "eine vorläufig beliebige Constante" (p. 421), then "die Temperaturfunction" (p. 425). NOT Planck's h | 1/energy | 421 | 1/(2kT) |
+| chi(E_t) | integral of exp(-2hH) over the bath shell | | 421 | |
+| omega(E_t) | integral of d pi ... d chi over the shell E_t .. E_t + delta E | volume | 422 | density of states times shell width |
+| W | probability | 1 | 425 | probability |
+| r_v, alpha_v | "Momentoiden" (the word is Boltzmann's, p. 427) and coefficients, L = (1/2) sum alpha_v r_v^2 | | 427 | normal momentum variables |
+| n | number of coordinates (also of momenta) | 1 | 417 | degrees of freedom f |
+| kappa | "eine universelle Constante" | energy/temperature | 428 | k/2 |
+| T | absolute temperature | temperature | 428 | T |
+| P_v, P_v^(1), P_v^(2) = Pi_v | external forces; Pi_v are the forces "welche die Wärmezufuhr vermitteln" | | 429 | generalized forces; heat-supplying forces |
+| dQ | heat taken up in dt, "in mechanischem Maass" | energy | 430 | delta Q |
+| epsilon | entropy | energy/temperature | 432 | S |
+| E*, E_0, V* | energy with a fixed additive constant | energy | 431-432 | E - F-type shift |
+
+### 4.2 Symbol table
+
+| Symbol | Meaning in the paper | Unit | Page | Modern |
+|---|---|---|---|---|
+| p_1..p_n | "Zustandsvariabeln": n scalar quantities ("sehr viele") that fix the state completely. Positions, velocities, momenta are NOT distinguished | any | 170 | state x in R^n |
+| phi_i | single-valued functions: dp_i/dt = phi_i(p_1..p_n) | | 170 | vector field F(x) |
+| E(p) | energy, the one integral | energy | 171 | H(x) |
+| T, tau, Gamma | (section 2) observation time, the part of it spent in the region Gamma | s | 171 | sojourn time. T is used again for temperature from p. 176 |
+| N | number of independent systems | 1 | 172 | ensemble size |
+| epsilon(p) | density of the state distribution (NOT the energy fluctuation of 1904) | | 172 | phase-space density |
+| g, G | small region | | 172, 178 | cell |
+| m | int dt sum dphi/dp | 1 | 173 | minus log of the invariant density |
+| pi_i | new variables with Jacobian e^{-m} | | 174 | coordinates with invariant measure |
+| Sigma, sigma | large system (bath) with variables Pi_1..Pi_lambda, energy H; small system with pi_1..pi_l, energy eta. (In 1902 the names were Sigma and S.) | | 174 | bath, system |
+| h | constant in e^{-2h E}; fixed by h = omega'/(2 omega) | 1/energy | 175-176 | 1/(2kT) |
+| chi(E), omega(E) | bath integral of e^{-2hH} over the shell; bath shell volume | | 175-176 | density of states |
+| T | absolute temperature, T = 1/(4 h kappa) | K | 176 | T |
+| kappa | "eine universelle Konstante" | erg/K | 176 | k/2 |
+| mu, x y z, xi eta zeta | mass, position, velocity of one monatomic gas molecule | | 177 | |
+| P | a system of another temperature brought into contact | | 179 | |
+| lambda_1, lambda_2.. | external parameters in E | | 180 | work parameters |
+| dQ | heat: sum dE/dp_v dp_v | energy | 180 | delta Q |
+| c | normalization: int e^{c - 2hE} dp = 1 | 1 | 181 | c = -ln Z = F/kT |
+| S | entropy | erg/K | 182 | S |
+| W, W_i, g_i, l, epsilon_i | probability of a distribution; l equal cells; occupation numbers | | 183 | multinomial weight |
+| sigma_1.., W, M, Sigma_1.. | subsystems; in section 9 W = heat reservoir, M = machine, Sigma_i = work-storing systems | | 185, 187 | |
+
+### 3.2 Symbol table (new or changed against 1902 and 1903)
+
+| Symbol | Meaning in the paper | Unit | Page | Modern |
+|---|---|---|---|---|
+| p_1..p_n | ALL "Zustandsvariabeln", which fix the momentary state completely (not only coordinates) | | 355, 357 | phase-space point |
+| omega(E) | omega(E) dE... : omega(E) delta E = int_E^{E+delta E} dp_1...dp_n ("etwas abweichend von der zitierten Abhandlung") | 1/energy x phase volume | 355 | density of states |
+| kappa | "absolute Konstante" (p. 355), "universelle Konstante" (p. 357) | erg/K | 354-355 | k/2 |
+| S | entropy | erg/K | 355 | S |
+| W, dW | probability | 1 | 355-356 | P |
+| T_0 | temperature of the surroundings | K | 355 | T of bath |
+| curly W (printed in Fraktur), W' | joint probability of l heat reservoirs before and after a cycle | 1 | 356-357 | joint weight |
+| N | number of real molecules in one "Molekül im Sinne des Chemikers (Äquivalentgewicht bezogen auf 1 g Wasserstoff als Einheit)" | 1 | 358-359 | number per gram-molecule (about Avogadro's number) |
+| R | gas constant, 8,31.10^7 | erg/K per gram-molecule | 359 | R |
+| L-bar | mean kinetic energy of the centre-of-mass motion of a molecule | erg | 359 | (3/2)kT |
+| Ebar, epsilon | mean energy; "Energieschwankung" E - Ebar | erg | 359-360 | U; energy fluctuation |
+| c | constant of the Stefan-Boltzmann law in Ebar = c v T^4, 7,06.10^-15 | erg cm^-3 K^-4 | 361 | radiation constant a |
+| v | volume of the radiation space | cm^3 | 361 | V |
+| lambda_m | wavelength of the energy maximum | cm | 362 | lambda_max |
+
+## 4. Page maps
+
+### 1.3 Page map
+
+**p. 417 (introduction).** Purpose sentence:
+> "So gross die Errungenschaften der kinetischen Theorie der Wärme auf dem Gebiete der Gastheorie gewesen sind, so ist doch bis jetzt die Mechanik nicht im stande gewesen, eine hinreichende Grundlage für die allgemeine Wärmetheorie zu liefern, weil es bis jetzt nicht gelungen ist, die Sätze über das Wärmegleichgewicht und den zweiten Hauptsatz unter alleiniger Benutzung der mechanischen Gleichungen und der Wahrscheinlichkeitsrechnung herzuleiten, obwohl Maxwell's und Boltzmann's Theorien diesem Ziele bereits nahe gekommen sind. Zweck der nachfolgenden Betrachtung ist es, diese Lücke auszufüllen. Dabei wird sich gleichzeitig eine Erweiterung des zweiten Hauptsatzes ergeben, welche für die Anwendung der Thermodynamik von Wichtigkeit ist. Ferner wird sich der mathematische Ausdruck für die Entropie vom mechanischen Standpunkt aus ergeben."
+
+Section 1 "Mechanisches Bild für ein physikalisches System": any physical system is pictured as a mechanical system; E = V + L, V a function of the coordinates only, L quadratic in p'. Two kinds of external force act (p. 418).
+
+**p. 418.** Forces from a potential V_a (gravity, walls without thermal action) may depend on time, but the time derivative is very small. The other forces are not from a potential, change quickly, and are "diejenigen Kräfte ..., welche die Wärmezufuhr bewirken". No such force and V_a depending on time = adiabatic process. Momenta q_v = dL/dp'_v.
+
+Section 2 "Ueber die Verteilung der möglichen Zustände unter N identischen adiabatischen stationären Systemen, bei nahezu gleichem Energieinhalt". N systems with energy between E-bar and E-bar + delta E, conservative, distribution assumed stationary.
+**Assumption A1 (only integral), p. 418:**
+> "Wir machen die Voraussetzung, dass ausser der Energie E = L + V_a + V_i oder einer Function dieser Grösse, für das einzelne System keine Function der Zustandsvariabeln p und q allein vorhanden sei, welche mit der Zeit sich nicht ändert; auch fernerhin seien nur Systeme betrachtet, welche diese Bedingung erfüllen. Unsere Voraussetzung ist gleichbedeutend mit der Annahme, dass die Zustandsverteilung unserer Systeme durch den Wert von E bestimmt sei, und sich aus jeden beliebigen Anfangswerten der Zustandsvariabeln, welche nur [p. 419] unserer Bedingung für den Wert der Energie Genüge leisten, von selbst herstelle."
+
+**p. 419.** Argument for the equivalence: if a second integral phi existed, the initial conditions could be chosen so that sum phi takes any value; the sum does not change and is computable from the distribution; so E alone would not fix the distribution. Gap G1: this shows only "second integral => distribution not fixed by E". It does not show the converse (no second integral => the distribution is fixed and is reached "von selbst"). The converse is an ergodic property and is not proved.
+Stationary distribution:
+  [419-a] dN = psi(p_1..q_n) int_g dp_1 ... dq_n
+  [419-b] dN = psi(P_1..Q_n) int_G dP_1 ... dQ_n  (capitals = values at t = 0)
+
+**p. 420.** The systems in G at t = 0, and only these, are in g at time t:
+  [420-a] dN = psi(p_1..q_n) int_g
+(the print omits "dp_1...dq_n" after the integral sign; misprint).
+Liouville, named: [420-b] int dP_1..dQ_n = int dp_1..dq_n.
+  [420-c] psi(P_1..Q_n) = psi(p_1..q_n), footnote 1: "Vgl. L. Boltzmann, Gastheorie, II. Teil. § 32 u. § 37." (use of work; the cited pages were not opened: NO).
+psi is an invariant, so psi = psi*(E) (by A1), and psi*(E) differs from psi*(E-bar) infinitely little:
+  [420-d] dN = A int_g dp_1 ... dq_n, A independent of p and q.
+This is the microcanonical (uniform shell) distribution. Follows from A1 + stationarity + Liouville.
+
+Section 3 "Ueber die (stationäre) Wahrscheinlichkeit der Zustände eines Systems S, das mit einem System Sigma von relativ unendlich grosser Energie mechanisch verbunden ist". The energy terms from the action of one part on the other are negligible against E of S (**Assumption A2: weak coupling**), and H of Sigma is infinitely large against E (**A3**).
+
+**p. 421.** [421-a] E_t = H + E. From section 2 (A1 is now applied to the combined system): [421-b] dN = A int_g dp_1 ... d chi_n. A may be replaced by any continuous function of the energy that equals A on the shell; Einstein chooses [421-c] A' e^{-2h E_t}, h arbitrary so far. Then
+  [421-d] dN' = A' e^{-2hE} dp_1...dq_n int e^{-2hH} d pi_1 ... d chi_n,
+bath integral over H between E_t-bar - E and E_t-bar - E + delta E_t. "Wir behaupten nun, der Wert von h sei auf eine und nur eine Weise so zu wählen, dass das in unserer Gleichung auftretende Integral von E unabhängig wird." The bath integral with fixed width is a function chi of the bath energy alone.
+
+**p. 422.** [422-a] bath integral = chi(E_t-bar - E). [422-b] chi(E_t-bar - E) = chi(E_t-bar) - E chi'(E_t-bar). Condition chi'(E_t-bar) = 0. With chi(E_t) = e^{-2hE_t} omega(E_t):
+  [422-c] e^{-2hE_t} omega(E_t) { -2h + omega'/omega } = 0
+  [422-d] h = (1/2) omega'(E_t-bar) / omega(E_t-bar)
+  [422-e] dN' = A'' e^{-2hE} dp_1 ... dq_n
+> "Dies ist also auch bei anderer Bedeutung von A'' der Ausdruck für die Wahrscheinlichkeit, dass die Zustandsvariabeln eines mit einem System von relativ unendlich grosser Energie mechanisch verbundenen Systems zwischen unendlich nahen Grenzen liegen, wenn der Zustand stationär geworden ist."
+This is the canonical distribution, on the image. Check (own algebra): [422-b] to [422-d] follow. Gap G2: the first-order Taylor step needs the second-order term (E^2/2) chi'' to be negligible, i.e. d^2(ln omega)/dE_t^2 * E^2 -> 0; this needs a large bath (heat capacity large against that of S). The paper states only "E infinitely small against E_t".
+
+**p. 423.** Section 4 "Beweis dafür, dass die Grösse h positiv ist". Lemma: phi(x) homogeneous quadratic in x_1..x_n, z(y) = volume with y < phi < y + Delta, Delta infinitely small; then z increases with y if n > 2. Substitution x = alpha x' (print: "x_1 = alpha x_1 ... x_n = alpha x_n'", the first prime is missing: misprint).
+  [423-a] z = alpha^n int dx'; [423-b] z = alpha^{n-2} int dx'; [423-c] z(y) = alpha^{n-2} z(y/alpha^2); [423-d] z(y)/z(y/alpha^2) > 1.
+Text: "Wählt man alpha positiv und n > 2". Flag F-slip: [423-d] needs alpha > 1, not only alpha positive (for 0 < alpha < 1 the ratio is below 1). With alpha > 1 the conclusion "z increases with y" holds. Also phi must be positive definite (L is) for finite z.
+
+**p. 424.** omega(E) > 0 by definition; to show omega'(E) > 0, take E_2 > E_1, split omega(E_1) into slices at fixed p with V <= E_1, L between E_1 - V and E_1 + delta E - V. By the lemma (applied to the momenta q) each slice grows: d[omega(E_2)] > d[omega(E_1)]; the sum over the larger p region V <= E_2 is larger still. So omega(E_2) > omega(E_1). Note: the text writes "Das Gebiet der p ... V <= E_2 ... vollständig in sich einschliesst". Follows, given n > 2 and L positive definite.
+
+**p. 425.** Section 5 "Ueber das Temperaturgleichgewicht". S = "Thermometer", in interaction with Sigma:
+  [425-a] dW = A e^{-2hE} dp_1...dq_n; [425-b] 1 = A int e^{-2hE} dp_1...dq_n (all states).
+> "Wir nennen h die Temperaturfunction"
+Every observable H of S is a function of h alone (V_a fixed); h depends only on the state of Sigma (section 3). So two thermometers on one Sigma have one h; identical thermometers give one H. H = "das beobachtbare Temperaturmaass".
+
+**pp. 425-427.** Two systems Sigma_1, Sigma_2 joined form no stationary system unless h_1 = h_2 (p. 425-426). Converse (pp. 426): join them with infinitely small coupling terms, attach one small thermometer, then let the coupling go to zero infinitely slowly; h_1 = h_2 stays and the distribution changes infinitely little. "Unser Process ist streng umkehrbar". p. 427: equality of h is necessary and sufficient for thermal equilibrium; transitivity (zeroth law) follows. Gap G3: the adiabatic-slow step is argued, not proved.
+p. 427 remark (bridge to 1903):
+> "Ich will hier bemerken, dass wir bis jetzt von der Voraussetzung, dass unsere Systeme mechanische seien, nur insofern Gebrauch gemacht haben, als wir den Liouville'schen Satz und das Energieprincip verwendet haben. Wahrscheinlich lassen sich die Fundamente der Wärmetheorie für noch weit allgemeiner definirte Systeme entwickeln. Solches wollen wir hier jedoch nicht versuchen, sondern uns auf die mechanischen Gleichungen stützen."
+
+**p. 427.** Section 6 "Ueber die mechanische Bedeutung der Grösse h", footnote 1: "Vgl. L. Boltzmann, Gastheorie, II. Teil, §§ 33, 34, 42." (use of work; NO). L = (1/2) sum alpha r^2, int dq = int dr, "Die Grössen r nennt Boltzmann Momentoiden."
+  [427-a] mean of alpha_v r_v^2 / 2 = ratio of integrals = 1/(4h).
+Flag F-misprint: the exponent is printed -2h[V + alpha_1 r_1^2 + ... + alpha_n r_n^2] in numerator and denominator, without the factor 1/2 of L. With the printed exponent the ratio is 1/(8h); with -2h[V + (1/2) sum alpha r^2] it is 1/(4h) (own algebra, check script). The result 1/(4h) is right.
+
+**p. 428.** [428-a] 1/(4h) = L/n. Equipartition: every momentoid has the same mean kinetic energy.
+Section 7 "Ideale Gase. Absolute Temperatur". With S = one gas molecule: dW = A e^{-2hE} int_g dp...dq; h is the same for a molecule of another kind: "Damit ist die verallgemeinerte Maxwell'sche Zustandsverteilung für ideale Gase erwiesen." Centre-of-mass motion of a molecule = three momentoids, mean 3/(4h). Kinetic theory: this is proportional to the pressure at constant volume; take it proportional to T by definition:
+  [428-b] 1/(4h) = kappa T = (1/2) omega(E_t)/omega'(E_t), "wobei kappa eine universelle Constante, omega die in § 3 eingeführte Function bedeutet."
+First print of kappa in the three papers; no numerical value. Own check: kappa T = mean kinetic energy per momentoid = kT/2, so kappa = k/2 and e^{-2hE} = e^{-E/(2 kappa T)} = e^{-E/kT}.
+
+**p. 429.** Section 8 "Der zweite Hauptsatz der Wärmetheorie als Folgerung der mechanischen Theorie". Lagrange equations:
+  [429-a] d(V_i - L)/dp_v + d/dt [dL/dp'_v] - P_v = 0.
+P = P^(1) + P^(2): P^(1)_v = dV_a/dp_v (conditions: adiabatic walls, gravity), V_a may depend on t with infinitely small time derivative of dV_a/dp_v; P^(2) = Pi_v not from a potential, the heat-supplying forces. With V = V_a + V_i:
+  [429-b] Pi_v = d(V - L)/dp_v + d/dt {dL/dp'_v}.
+Remark: the text says "so gehen die Gleichungen (1) über in", but [429-a] has no number; the printed number (1) is on dQ/T (p. 430). Note also that the sign convention for P^(1) = +dV_a/dp makes [429-a], (1) consistent with V = V_a + V_i.
+
+**p. 430.** [430-a] dQ = sum Pi_v dp_v = sum dV/dp dp - sum dL/dp dp + sum (dp_v/dt) d/dt{dL/dp_v} dt (the last brace lacks the prime on p_v: misprint). [430-b] sum p'_v d/dt{dL/dp'_v} dt = d sum p'_v dL/dp'_v - sum dL/dp'_v dp_v (the last dp_v should be dp'_v: misprint). [430-c] sum dL/dp' p' = 2L; sum dL/dp dp + sum dL/dp' dp' = dL. So
+  [430-d] dQ = sum dV/dp'_v dp_v + dL (printed with a prime, dp'_v in the denominator: misprint for dV/dp_v).
+Own algebra: [430-d] (without the prime) follows.
+With T = 1/(4 kappa h) = L/(n kappa):
+  (1) dQ/T = n kappa dL/L + 4 kappa h sum (dV/dp_v) dp_v.
+Then dt is chosen long enough that the sum may be replaced by its mean over infinitely many systems of equal temperature, but short enough that h and V change infinitely little in explicit time. Gap G4: replacement of a time-interval sum by an ensemble mean is an assumption (time average = ensemble average), not proved.
+N systems pass from (h, V) to (h + delta h, V + delta V); "d" now means a differential of definite integrals.
+
+**p. 431.** [431-a] dN = A e^{-2h(V+L)} int dp_1...dp_n (the print ends at dp_n; dq are missing: misprint). The additive constant of V is chosen so that A = 1; the fixed function is V*.
+  (2) sum (dV*/dp_n) dp_n = (1/N) int delta{e^{-2h(V*+L)}} V* dp_1...dq_n (the index n should be v: misprint).
+  (3) 4 kappa h sum (dV/dp_v) dp_v = 4 kappa delta[h V-bar] - (4 kappa/N) int e^{-2h(V*+L)} delta[hV] dp...dq.
+Conservation of N: int delta(e^{-2h(V*+L)}) = 0, i.e. int e^{..} delta(hV) + delta h int e^{..} delta(L) = 0 (the print has delta(L) where L is needed: misprint), hence
+  (4) (4 kappa/N) int e^{-2h(V*+L)} delta(hV) + 4 kappa L-bar delta h = 0.
+Own algebra: (2), (3), (4) follow with these corrections.
+
+**p. 432.** (3)+(4): 4 kappa h sum (dV*/dp) dp = 4 kappa delta[h V-bar] + 4 kappa L-bar delta h. With h = n/(4 L-bar), delta h = -(n/(4 L-bar^2)) delta L: 4 kappa h sum (dV/dp) dp = 4 kappa delta[h V-bar] - n kappa delta L/L. In (1):
+  [432-a] dQ/T = delta[4 kappa h V-bar*] = delta[V-bar*/T].
+"dQ/T ist also ein vollständiges Differential." Since L-bar/T = n kappa, delta(L/T) = 0, so
+  [432-b] dQ/T = delta(E*/T), E* = V* + L.
+> "E*/T ist also bis auf eine willkürliche additive Constante der Ausdruck für die Entropie des Systems, wobei E* = V* + L gesetzt ist. Der zweite Hauptsatz erscheint also als notwendige Folge des mechanischen Weltbildes."
+Section 9 "Berechnung der Entropie". epsilon = E*/T; E* = E + E_0, with E_0 fixed by
+  [432-c] int e^{-2h(E - E_0)} dp_1...dq_n = N,
+  [432-d] epsilon = E*/T = E/T + 2 kappa log { int e^{-2hE} dp_1...dq_n } + const.
+Flag F-sign: with E* = E + E_0 and A = 1 the condition must read int e^{-2h(E + E_0)} = N; the printed "E - E_0" would give a minus sign before the logarithm. The final result [432-d] is right (own algebra). [432-d] = S = E/T + k ln Z (2 kappa = k).
+
+**p. 433.** The entropy depends only on E and T, "die specielle Form von E als Summe potentieller Energie und lebendiger Kraft aber nicht mehr hervortreten lässt. Diese Thatsache lässt vermuten, dass unsere Resultate allgemeiner sind als die benutzte mechanische Darstellung, zumal der in § 3 für h gefundene Ausdruck dieselbe Eigenschaft aufweist."
+Section 10 "Erweiterung des zweiten Hauptsatzes": nothing was assumed about the nature of the forces V_a, so Carnot's principle may be applied to ideal processes made with any V_a; the results have real meaning only if the auxiliary forces V_a no longer appear in them.
+
+### 4.3 Page map
+
+**p. 170.** Section 1 "Über eine allgemeine mathematische Darstellung der Vorgänge in isolierten physikalischen Systemen".
+  (1) dp_i/dt = phi_i(p_1..p_n), phi single-valued.
+Flag: "Für ein solches System von linearen Differentialgleichungen existiert im allgemeinen keine Integralgleichung"; equations (1) are not assumed linear (author's slip of the word).
+
+**p. 171. Assumption B1:** the energy equation E(p) = const exists, and
+> "Wir nehmen zugleich an, daß keine weitere, von dieser unabhängige Integralgleichung solcher Art vorhanden sei."
+Section 2 "Über die stationäre Zustandsverteilung unendlich vieler isolierter physikalischer Systeme, welche nahezu gleiche Energie besitzen". **Assumption B2 (approach to a stationary state, from experience). Assumption B3 (time averages):**
+> "Nehmen wir nun an, daß eine wahrnehmbare Größe stets durch einen zeitlichen Mittelwert einer gewissen Funktion der Zustandsvariabeln p_1...p_n bestimmt sei, und daß diese Zustandsvariabeln p_1 ... p_n immer wieder dieselben Wertsysteme mit stets gleichbleibender Häufigkeit annehmen, so folgt aus dieser Bedingung, welche wir zur Voraussetzung erheben wollen, mit Notwendigkeit die Konstanz der Mittelwerte aller Funktionen der Größen p_1...p_n"
+
+**p. 172.** Precise form: the fraction tau/T of the time spent in any region Gamma has a limit for T = infinity, infinitely small for an infinitely small region. N independent systems with E between E* and E* + delta E*; the probability that a random one is in Gamma at time t equals lim tau/T. Gap H1: this step identifies the time fraction of ONE orbit with the fraction of an ensemble. It needs that all orbits of the shell have the same time fraction (ergodicity). B1 alone does not give it.
+  (2) dN = epsilon(p_1..p_n) int_g dp_1..dp_n, stationary.
+
+**p. 173.** Continuity: dN_{t+dt} = dN_t - sum d(epsilon phi_v)/dp_v dp_1..dp_n dt, so sum d(epsilon phi_v)/dp_v = 0, so
+  [173-a] - sum dphi_v/dp_v = sum (d log epsilon / dp_v) phi_v = d(log epsilon)/dt
+  [173-b] epsilon = e^{- int dt sum dphi_v/dp_v + psi(E)} = e^{-m + psi(E)}
+psi = integration constant, by B1 a function of E only; psi(E) = psi(E*) = const, so epsilon = konst. e^{-m} and dN = konst. e^{-m} int_g dp. Gap H2: m is defined by integration along an orbit; that it is a single-valued function of the state is the existence of a stationary density (assumed in B3, not proved).
+
+**p. 174.** New variables pi with D(pi)/D(p) = e^{-m} (example: pi_2 = p_2, .., pi_n = p_n, pi_1 = int e^{-m} dp_1): dN = konst. int dpi_1..dpi_n. "Im folgenden wollen wir uns stets solche Variabeln eingeführt denken." In these variables sum dphi/dp = 0. This replaces the Liouville theorem of 1902: no Hamiltonian or Lagrangian form is used.
+Section 3 "Über die Zustandsverteilung eines Systems, welches ein System von relativ unendlich großer Energie berührt": each isolated system = Sigma + sigma, E = H + eta "bis auf relativ unendlich kleines" (**B4** weak coupling). This is the definition of "sich berührende Systeme" (p. 175).
+
+**p. 175.** eta infinitely small against H (**B5**). dN_1 = C dPi dpi, C a function of E; replaced by konst. e^{-2h E*} = konst. e^{-2h(H+eta)}:
+  [175-a] dN_1 = konst. e^{-2h(H+eta)} dPi dpi
+  [175-b] dN_2 = konst. e^{-2h eta} dpi int e^{-2hH} dPi  (H between E* - eta and E* + delta E* - eta)
+  [175-c] chi(E) = int e^{-2hH} dPi; needed: chi(E* - eta) = chi(E*) - chi'(E*) eta.
+
+**p. 176.** chi(E) = e^{-2hE} omega(E); chi'(E*) = e^{-2hE*}{omega' - 2h omega} = 0 ->
+  [176-a] h = (1/2) omega'(E*)/omega(E*)
+  (3) dN_2 = konst. e^{-2h eta} dpi_1 .. dpi_l
+= canonical law of the small system. h depends only on the state of the large system. (Same method as 1902 pp. 421-422; same gap: large bath.) Note: 1903 does not repeat the 1902 proof that h > 0 (no such passage in pp. 170-187).
+Section 4 "Über absolute Temperatur und Wärmegleichgewicht": "Wir nennen die Größe 1/4 h kappa = T die absolute Temperatur des Systems Sigma, wobei kappa eine universelle Konstante bedeutet." Theorems: (1) the state of a thermometer sigma depends only on T of Sigma, not on the manner of contact; (2) two systems that give one thermometer the same state have the same T and give any other thermometer the same state.
+
+**p. 177.** Sigma_1, Sigma_2 in contact with each other, thermometer on Sigma_1; the coupling is reduced infinitely slowly: h_1 = h_12 = h_2. So two parts of an isolated system at temperature T have equal temperature after separation. Then one monatomic molecule in contact with an ideal gas:
+  [177-a] dW = konst. e^{-h mu (xi^2+eta^2+zeta^2)} dx .. dzeta ("den bekannten Maxwellschen Ausdruck")
+
+**p. 178.** Printed:
+  [178-a] mean of (mu/2)(xi^2+eta^2+zeta^2) = 1/(4h).
+**Flag F-factor (author's error or misprint, important):** the integration of [177-a] gives 3/(4h): each velocity component has variance 1/(2 h mu), so (mu/2) x 3 x 1/(2 h mu) = 3/(4h) (check script). The 1902 paper p. 428 has the correct 3/(4h), and 1904 p. 358 has 3 kappa T. With T = 1/(4 h kappa) the correct value is 3 kappa T. The argument that follows (this quantity is proportional to the pressure at constant volume, hence to the gas-thermometer temperature) is not changed by the factor. Conclusion: "Die von uns als absolute Temperatur bezeichnete Größe ist also nichts anderes als die mit dem Gasthermometer gemessene Temperatur eines Systems."
+Section 5 "Über unendlich langsame Prozesse": processes so slow that at each instant the distribution is the stationary one up to the infinitely small (quasi-static), by change of E or explicit time dependence of phi.
+
+**p. 179.** Two kinds: "adiabatisch" = influence of other systems only through constants in phi (which may vary in time); "isopyknisch" = contact with a system P of another temperature, after which phi is the same as before; the energy given is "zugeführte Wärme". "Bis auf relativ unendlich kleines läßt sich nun offenbar jeder unendlich langsame Prozeß eines Systems Sigma aus einer Aufeinanderfolge von unendlich kleinen adiabatischen und isopyknischen Prozessen konstruieren". Gap H3 ("offenbar").
+
+**p. 180.** Section 6 "Über den Entropiebegriff". E depends on p and on parameters lambda set by the adiabatically acting systems. Adiabatic: sum (dE/dp_v) phi_v = 0.
+  (4) dE = sum (dE/dlambda) dlambda + sum (dE/dp_v) dp_v
+For an isopycnic step dlambda = 0, so dQ = sum (dE/dp_v) dp_v.
+
+**p. 181.** For an adiabatic step sum (dE/dp) dp = 0 = dQ. So in all cases
+  (4') dE = sum (dE/dlambda) dlambda + dQ.
+Before and after, the state is stationary; with contact to a large system ("welche Annahme nur von formaler Bedeutung ist"):
+  dW = konst. e^{-2hE} dp = e^{c - 2hE} dp
+  (5) int e^{c - 2hE} dp_1..dp_n = 1
+  (5') int e^{(c+dc) - 2(h+dh)(E + sum (dE/dlambda) dlambda)} dp = 1
+  int (dc - 2E dh - 2h sum (dE/dlambda) dlambda) e^{c-2hE} dp = 0.
+
+**p. 182.** "da bei der Integration der Klammerausdruck als eine Konstante gelten kann, da die Energie E des Systems vor und nach dem Prozesse sich nie merklich von einem bestimmten Mittelwerte unterscheidet":
+  (5'') dc - 2E dh - 2h sum (dE/dlambda) dlambda = 0.
+Gap H4: the bracket also holds dE/dlambda, which is a function of p; the step needs that it is nearly constant on the states that matter, or the reading of E and dE/dlambda as canonical means. With means it is exact (own algebra: it is the first derivative of the normalization). With (4'): -2h dE + 2h sum (dE/dlambda) dlambda + 2h dQ = 0; adding: 2h dQ = d(2hE - c); with 1/(4h) = kappa T:
+  [182-a] dQ/T = d(E/T - 2 kappa c) = dS
+  [182-b] S = 2 kappa (2hE - c) = E/T + 2 kappa log int e^{-2hE} dp_1..dp_n.
+"Diese Gleichung sagt aus, das dQ/T ein vollständiges Differential einer Größe ist, welche wir die Entropie S des Systems nennen wollen." Own algebra: follows from (5'') and (4'). Same S as 1902 p. 432. Modern: S = U/T + k ln Z.
+Section 7 "Über die Wahrscheinlichkeit von Zustandsverteilungen": "Um den zweiten Hauptsatz in seiner allgemeinsten Form herzuleiten". N isolated systems of nearly one energy; (2') dN = epsilon(p_1..p_n, t) dp.
+
+**p. 183.** Stationary: epsilon = const, dW = konst. int_g dp (uniform on the shell). Divide the shell into l regions of equal volume, W_1 = .. = W_l = 1/l. Probability that epsilon_1 systems are in g_1, ..:
+  [183-a] W = (1/l)^N N!/(epsilon_1! epsilon_2! ... epsilon_n!)   (last index printed n; it is l: misprint)
+  [183-b] log W = konst. - sum_{1}^{l} epsilon log epsilon.
+(This is Boltzmann's 1877 count applied to whole systems; Boltzmann is not named.)
+
+**p. 184.** For large l: log W = konst. - int epsilon log epsilon dp. Constant epsilon gives a maximum ("wie leicht zu beweisen"); if epsilon depends on p, neighbouring distributions have larger W. **Assumption B6 (direction of time), p. 184:**
+> "Verfolgen wir die betrachteten N Systeme eine beliebige Zeit hindurch, so wird sich die Zustandsverteilung, also auch W beständig mit der Zeit ändern, und wir werden anzunehmen haben, daß immer wahrscheinlichere Zustandsverteilungen auf unwahrscheinliche folgen werden, d. h. daß W stets zunimmt, bis die Zustandsverteilung konstant und W ein Maximum geworden ist."
+  [184-a] - int epsilon' log epsilon' dp >= - int epsilon log epsilon dp (t' later than t).
+Gap H5 (the main one): B6 is assumed. For the exact (fine-grained) density in divergence-free variables, int epsilon log epsilon dp is constant in time (own algebra from the continuity equation of p. 173), so a strict increase can hold only for a coarse-grained density. The paper does not say this.
+
+**p. 185.** If log epsilon and log epsilon' do not differ much among the N systems, with int epsilon = int epsilon' = N:
+  (6) - log epsilon' >= - log epsilon.
+Section 8: subsystems sigma_1, sigma_2, .. of an isolated total system, no thermal interaction, adiabatic influence allowed, each nearly stationary, temperatures arbitrary. Each dw_v = e^{c_v - 2h_v E_v} dp^{(v)};
+  (7) dw = e^{sum (c_v - 2 h_v E_v)} dp.
+
+**p. 186.** Arbitrary interaction, then again thermally separate and stationary: (7') with primes. epsilon = N e^{sum (c - 2hE)} and epsilon' nearly equal for all N systems; by (6):
+  sum (2h'E' - c') >= sum (2hE - c), and by section 6:
+  (8) S_1' + S_2' + ... >= S_1 + S_2 + ...
+> "d. h. die Summe der Entropien der Teilsysteme eines isolierten Systems ist nach einem beliebigen Prozesse gleich oder größer als die Summe der Entropien der Teilsysteme vor dem Prozesse."
+
+**p. 187.** Section 9 "Herleitung des zweiten Hauptsatzes". Total system = reservoir W (energy infinitely large against the machine M), M, and systems Sigma_1, Sigma_2, .. in adiabatic interaction (they store the work). M runs a cycle, takes Q from W. Entropy change: W: -Q/T; M: 0; Sigma_i: 0 ("nur unendlich langsame adiabatische Beeinflussung"). So S' - S = -Q/T >= 0, hence Q <= 0.
+> "Diese Gleichung spricht die Unmöglichkeit der Existenz eines Perpetuum mobile zweiter Art aus."
+
+### 3.3 Page map
+
+**p. 354.** "Im folgenden gebe ich einige Ergänzungen zu einer letztes Jahr von mir publizierten Abhandlung." (footnote 1: A. Einstein, Ann. d. Phys. 11. p. 170. 1903.) "Allgemeine molekulare Wärmetheorie" = a theory resting on the assumptions of section 1 of that paper. Plan of the paper (quote):
+> "Zuerst wird ein Ausdruck für die Entropie eines Systems abgeleitet, welcher dem von Boltzmann für ideale Gase gefundenen und von Planck in seiner Theorie der Strahlung vorausgesetzten vollständig analog ist. Dann wird eine einfache Herleitung des zweiten Hauptsatzes gegeben. Hierauf wird die Bedeutung einer universellen Konstanten untersucht, welche in der allgemeinen molekularen Theorie der Wärme eine wichtige Rolle spielt. Schließlich folgt eine Anwendung der Theorie auf die Strahlung schwarzer Körper, wobei sich zwischen der erwähnten, durch die Größen der Elementarquanta der Materie und der Elektrizität bestimmten universellen Konstanten und der Größenordnung der Strahlungswellenlängen, ohne Zuhilfenahme speziellerer Hypothesen, eine höchst interessante Beziehung ergibt."
+Section 1, for a system that takes energy only as heat:
+  (1) h = (1/2) omega'(E)/omega(E) = 1/(4 kappa T).
+
+**p. 355.** omega defined by omega(E) delta E = int_E^{E+delta E} dp_1...dp_n over all state variables. From (1):
+  [355-a] S = int dE/T = 2 kappa log[omega(E)]
+("unter Weglassung der willkürlichen Integrationskonstanten"). Claimed also for adiabatic and isopycnic changes; "Der Beweis kann aus der letzten Gleichung von § 6, l. c., geführt werden; ich unterlasse dies". Follows from (1) by integration (own algebra). Gap: the omitted proof of the general case.
+Section 2 "Herleitung des zweiten Hauptsatzes". A system in surroundings of temperature T_0 takes T_0 by experience and keeps it; but by the molecular theory this holds "nicht streng, sondern nur mit gewisser — wenn auch für alle der direkten Untersuchung zugänglichen Systeme mit sehr großer — Annäherung."
+
+**p. 356.** After infinite time in the surroundings the probability that the energy lies between E and E + 1:
+  [356-a] W = C e^{-E/(2 kappa T_0)} omega(E)   (citing section 3 of 1903)
+It is not zero for any E but has a maximum and is very small away from it. The system is called "Wärmereservoir". With [355-a]:
+  [356-b] W = C e^{(1/(2 kappa))(S - E/T_0)}.
+l reservoirs in the same surroundings:
+  (a) curly-W = W_1 W_2 ... W_l = C_1 C_2 ... C_l e^{(1/(2 kappa)) {sum S - sum E / T_0}}.
+A machine runs a cycle with them; no heat passes between reservoirs and surroundings or between machine and surroundings. After it: E'_i, S'_i.
+
+**p. 357.**
+  b) curly-W' = C_1...C_l e^{(1/(2 kappa))(sum S' - sum E'/T_0)}.
+**Assumption (the second law's direction), p. 357:**
+> "Nehmen wir nun an, daß nie unwahrscheinlichere Zustände auf wahrscheinlichere folgen, so ist: curly-W' >= curly-W."
+With sum E = sum E' (energy principle):
+  [357-a] sum S' >= sum S.
+Follows. The assumption is stated, not derived; it contradicts the paper's own remark that all E have nonzero probability (p. 356) unless read as an approximation. This is the "zweite Ableitung" that Einstein names in 1910 (see Part 2).
+Section 3 "Über die Bedeutung der Konstanten kappa in der kinetischen Atomtheorie". State variables p_1..p_n; contact with a system of relatively infinite energy at T_0:
+  [357-b] dW = C e^{-E/(2 kappa T_0)} dp_1 ... dp_n,
+"kappa eine universelle Konstante, deren Bedeutung nun untersucht werden soll." The interpretation follows "auf folgendem, aus Boltzmanns Arbeiten über Gastheorie geläufigen Wege". The p_v are taken as x_v y_v z_v and the velocities of point atoms.
+
+**p. 358.** Allowed because sum d phi_v / d p_v = 0 (l. c. section 2).
+  [358-a] E = Phi(x_1..z_n) + sum_1^n (m_v/2)(xi_v^2 + eta_v^2 + zeta_v^2).
+Mean of (m_v/2)(xi^2+eta^2+zeta^2) in a cell dx_1...dz_n:
+  [358-b] Lbar_v = ... = 3 kappa T_0.
+Footnote 1: "Vgl. L. Boltzmann, Vorl. über Gastheorie 2. § 42. 1898."
+Flag F-misprint (p. 358): in [358-b] as printed (i) the exponents of the velocity Gaussians have no minus sign; (ii) the potential factor is e^{-Phi/(4 kappa T_0)} instead of e^{-Phi/(2 kappa T_0)} (it cancels); (iii) the reduced ratio 3 int m xi^2 e.. / int e.. lacks the factor 1/2 (as printed it would give 6 kappa T_0). The result 3 kappa T_0 is right: variance of xi = 2 kappa T_0/m, so (3/2) m xi^2-bar = 3 kappa T_0 (own algebra, check script).
+"Die Größe 3 kappa ist gleich dem Quotienten aus der mittleren lebendigen Kraft eines Atoms in die absolute Temperatur."
+
+**pp. 358-359.** kappa and N. For one gram-equivalent of ideal gas, in g and cm:
+  [359-a] p v = R T, R = 8,31.10^7; kinetic theory p v = (2/3) N L-bar; L-bar = L-bar_v. Hence
+  [359-b] N . 2 kappa = R.
+> "Die Konstante 2 kappa ist also gleich dem Quotienten der Konstanten R in Anzahl der in einem Äquivalent enthaltenen Moleküle. Setzt man mit O. E. Meyer N = 6,4.10^23, so erhält man kappa = 6,5.10^-17."
+Recomputed: 8.31e7 / (2 x 6.4e23) = 6.492e-17; rounds to 6.5e-17: agrees. 2 kappa = 1.298e-16 erg/K (modern value of k 1.3807e-16, modern, not from the source: the 1904 value is 6 % low, because N = 6.4e23 is 6 % above the modern 6.022e23). The paper gives no citation for O. E. Meyer's number (NO: Meyer not opened by this task). [Corrected at S6c, 2026-12-22] See the limits of L35-E08: Meyer's figure is for one gram of hydrogen, not for one gram-molecule.
+
+**p. 359.** Section 4 "Allgemeine Bedeutung der Konstanten kappa". System in contact with a system of relatively infinite energy at T:
+  [359-c] dW = C e^{-E/(2 kappa T)} omega(E) dE
+(printed "omega E dE", without parentheses)
+  [359-d] E-bar = int_0^inf C E e^{-E/(2 kappa T)} omega(E) dE
+  [359-e] 1 = int_0^inf C e^{-E/(2 kappa T)} omega(E) dE
+
+**p. 360.**
+  [360-a] int_0^inf (E-bar - E) e^{-E/(2 kappa T)} omega(E) dE = 0.
+Differentiate by T:
+  [360-b] int_0^inf (2 kappa T^2 dE-bar/dT + E-bar E - <E^2>) e^{-E/(2 kappa T)} omega(E) dE = 0
+(flag: the print has a bar over the last E^2 inside the integral; inside the integral it must be the running E^2: misprint)
+  [360-c] 2 kappa T^2 dE-bar/dT = <E^2> - E-bar E-bar
+(the print writes the mean square as E with a bar, squared).
+> "Im allgemeinen unterscheidet sich der Momentanwert E der Energie von E-bar um eine gewisse Größe, welche wir „Energieschwankung" nennen; wir setzen: E = E-bar + epsilon."
+  [360-d] <E^2> - E-bar E-bar = <epsilon^2> = 2 kappa T^2 dE-bar/dT.
+> "Die Größe epsilon^2-bar ist ein Maß für die thermische Stabilität des Systems; je größer epsilon^2-bar, desto kleiner diese Stabilität. Die absolute Konstante kappa bestimmt also die thermische Stabilität der Systeme. Die zuletzt gefundene Beziehung ist darum interessant, weil in derselben keine Größe mehr vorkommt, welche an die der Theorie zugrunde liegenden Annahmen erinnert."
+"Durch wiederholtes Differenzieren kann man ohne Schwierigkeit die Größen epsilon^3-bar, epsilon^4-bar etc. berechnen."
+Own algebra: d/dT of [360-a] gives int [dE-bar/dT + (E-bar - E) E/(2 kappa T^2)] e^.. omega = 0; times 2 kappa T^2 gives [360-b]. Assumptions used: C and the normalization absorb the T-dependence (correct, since [360-a] has C as a common factor); omega does not depend on T (external parameters fixed, so dE-bar/dT is at constant volume); the integrals converge and may be differentiated under the sign (not discussed). The repeated-differentiation claim holds for the central moments by the same method (cumulants); Einstein does not write them.
+Section 5 "Anwendung auf die Strahlung":
+> "Die zuletzt gefundene Gleichung würde eine exakte Bestimmung der universellen Konstanten kappa zulassen, wenn es möglich wäre, den Mittelwert des Quadrates der Energieschwankung eines Systems zu bestimmen; dies ist jedoch bei dem gegenwärtigen Stande unseres Wissens nicht der Fall."
+
+**p. 361.** Only one kind of system where experience lets us suppose an energy fluctuation: empty space filled with temperature radiation. If the linear size is very large against the wavelength of the energy maximum, the fluctuation is small against the mean; if the space is of the order of that wavelength, the fluctuation is of the order of the energy (assumption A-rad, no proof). Objection stated by the author:
+> "Es ist allerdings einzuwenden, daß wir nicht behaupten können, daß ein Strahlungsraum als ein System von der von uns vorausgesetzten Art zu betrachten sei, auch dann nicht, wenn die Anwendbarkeit der allgemeinen molekularen Theorie zugestanden wird. Vielleicht müßte man zum Beispiel die Grenzen des Raumes als mit den elektromagnetischen Zuständen desselben veränderlich annehmen. Diese Umstände kommen indessen hier, wo es sich nur um Größenordnungen handelt, nicht in Betracht."
+  [361-a] <epsilon^2> = E-bar^2
+  [361-b] E-bar = c v T^4 ("nach dem Stefan-Boltzmannschen Gesetze")
+  [361-c] v^{1/3} = 2 (kappa/c)^{1/3} / T = 0,42/T,
+with kappa from kinetic gas theory and c = 7,06.10^-15.
+Own algebra: <eps^2> = 2 kappa T^2 (4 c v T^3) = 8 kappa c v T^5 = c^2 v^2 T^8 -> v = 8 kappa/(c T^3). Follows. Recomputed with kappa = 6.5e-17: 2 (kappa/c)^{1/3} = 0.4192 cm K; with the unrounded 6.492e-17: 0.4190. Agrees with 0,42.
+
+**p. 362.** "Ist lambda_m die Wellenlänge des Energiemaximums der Strahlung, so liefert die Erfahrung:"
+  [362-a] lambda_m = 0,293/T.
+No citation and no experimenter is named (measured number, source not given). Modern Wien constant 0.2898 cm K (modern, not from the source). Ratio 0.42/0.293 = 1.43 (recomputed 1.431).
+> "Man sieht, daß sowohl die Art der Abhängigkeit von der Temperatur als auch die Größenordnung von lambda_m mittels der allgemeinen molekularen Theorie der Wärme richtig bestimmt werden kann, und ich glaube, daß diese Übereinstimmung bei der großen Allgemeinheit unserer Voraussetzungen nicht dem Zufall zugeschrieben werden darf."
+Note (agent): the T-dependence 1/T of v^{1/3} comes from c T^4 and the fluctuation formula; kappa fixes only the size.
+
+## 5. Chains, gaps, proofs
+
+### 1.5 Chain of the results of 1902
+
+1. Mechanical model: p, q, E = L(p, p') + V(p), L quadratic (pp. 417-418).
+2. A1: no integral but E (p. 418) + stationarity + Liouville (pp. 419-420) => uniform density on a thin shell [420-d].
+3. A1 for S + Sigma, A2 weak coupling, A3 H >> E (pp. 420-421) => dW of S proportional to e^{-2hE}, h = omega'/(2 omega) [422-c..e].
+4. h > 0 for n > 2 by the scaling lemma (pp. 423-424).
+5. h as temperature function; equilibrium of two systems iff h_1 = h_2 (pp. 425-427).
+6. Equipartition: mean kinetic energy per momentoid = 1/(4h) (pp. 427-428).
+7. kappa T = 1/(4h) by the kinetic gas theory and the definition of T (p. 428). Maxwell distribution (p. 428).
+8. Lagrange equations => dQ = sum dV/dp dp + dL (pp. 429-430); replacement of the sum by the ensemble mean (p. 430) => dQ/T = delta(E*/T) (pp. 431-432).
+9. S = E/T + 2 kappa log int e^{-2hE} + const (p. 432).
+NOT in 1902: the statement that entropy cannot decrease; no probability argument for the direction of processes (none on pp. 429-433).
+Gaps: G1 (converse of the only-integral condition), G2 (large bath), G3 (slow separation), G4 (time sum = ensemble mean, and the change (h, V) -> (h+dh, V+dV) is taken between stationary states). A PhD-level reader can check every algebraic step after the listed misprints are corrected. An exact proof needs: (a) an ergodicity assumption on the energy surface (or take the microcanonical ensemble as a postulate); (b) a bath limit with ln omega_bath expandable, beta = d ln omega/dE, with error O(E^2/(C T^2)); (c) for the second law, quasi-static change of parameters in Z(beta, a): d(ln Z + beta U) = beta (dU - sum <dH/da> da) = beta delta Q.
+
+### 4.4 Chain of 1903
+B1 (only E) + B2, B3 (stationary; time fraction = ensemble fraction) -> continuity -> invariant density e^{-m} (pp. 170-173) -> invariant variables (p. 174) -> B4, B5 -> canonical law (pp. 175-176) -> T = 1/(4 h kappa), zeroth law (pp. 176-177) -> gas thermometer (pp. 177-178) -> quasi-static processes -> dQ/T = dS, S = E/T + 2 kappa ln Z (pp. 180-182) -> B6 (W increases) -> sum S' >= sum S -> Q <= 0 (pp. 183-187).
+A PhD-level reader can check the algebra. A proof needs: ergodicity or a postulated microcanonical measure (H1, H2); a bath limit (p. 176); canonical means in place of values (H4); a coarse-graining and a law for it, or another argument for B6 (H5).
+
+### 4.5 Where 1903 replaces 1902
+- 1902: mechanics (Lagrange equations, Liouville, p and q). 1903: any first-order system dp/dt = phi(p) with one integral E (pp. 170-171); reason on p. 170 (quoted above). Announced on 1902 p. 427 and p. 433.
+- 1902: stationarity from "von selbst herstelle" (p. 418-419). 1903: explicit time-average hypothesis (p. 171-172).
+- 1902 section 4 proves h > 0; 1903 does not.
+- 1902 ends with dQ/T = d(E*/T). 1903 adds sections 7 to 9: probability of distributions and the inequality for irreversible processes.
+- Einstein's own later judgement (1910, Part 2): the criticised derivation of the entropy theorem for irreversible processes did not satisfy him even then, "weshalb ich kurz darauf eine zweite Ableitung gab" (Part 5: it is the 1904 paper, section 2).
+
+### 3.5 Chain of the fluctuation result (R2)
+Canonical law dW = C e^{-E/(2 kappa T)} omega(E) dE (from 1903, Einstein p. 356/359) -> mean and normalization [359-d,e] -> [360-a] -> differentiate by T -> [360-d]. No gap for a PhD-level reader beyond convergence and fixed external parameters. The universality of kappa rests on: kappa from T = 1/(4 kappa h) with h the same for all systems in equilibrium (1902 section 5, 1903 section 4) plus the gas-theory identification [359-b].
+Chain of the radiation estimate: [360-d] + A-rad (<eps^2> ~ E-bar^2 at size ~ lambda_m; unproved) + E-bar = c v T^4 (experiment/thermodynamics) -> v^{1/3}. The author himself limits it to orders of magnitude and doubts that a radiation space is a system of the assumed kind. It is not a derivation of Wien's displacement law.
+
+## 6. Persons and inputs
+
+### 1.4 Persons named in 1902
+
+Maxwell (p. 417, judgement in print; "Maxwell'sche Zustandsverteilung", p. 428, use of work); Boltzmann (p. 417 judgement in print; footnotes pp. 420, 427, use of work; "Momentoiden", p. 427); Liouville (pp. 420, 427, use of work); Lagrange (p. 429); Carnot (p. 433). Gibbs: not named (all 17 pages read).
+
+### 3.4 Persons named in 1904
+Boltzmann (p. 354 entropy of ideal gases; p. 357 gas theory; footnote p. 358; use of work); Planck (p. 354, "von Planck in seiner Theorie der Strahlung vorausgesetzten": use of work / judgement in print; no formula of Planck is used); O. E. Meyer (p. 359, the value of N); Stefan and Boltzmann (p. 361, law). Gibbs: not named (9 pages read).
+
+### 3.6 Inputs from other persons
+| Datum | From | As printed | Opened |
+|---|---|---|---|
+| R = 8,31.10^7 | not named | none | - |
+| N = 6,4.10^23 | O. E. Meyer | "mit O. E. Meyer", no work cited | NO |
+| pv = (2/3) N L-bar | kinetic theory of gases | none | - |
+| c = 7,06.10^-15 | not named (Stefan-Boltzmann law) | none | - |
+| lambda_m = 0,293/T | "die Erfahrung" | none | - |
+| equipartition route | Boltzmann, Gastheorie II § 42 (1898) | footnote p. 358 | NO |
+
+Persons in 1903: only Maxwell (p. 177); no citation.
+
+## PART 2. Einstein, "Bemerkungen" on P. Hertz (dated October 1910, in volume 34 of 1911)
+
+Head: "10. Bemerkungen zu den P. Hertzschen Arbeiten: „Über die mechanischen Grundlagen der Thermodynamik" ¹); von A. Einstein." Ann. d. Phys. (4) 34, pp. 175-176. First printing. Signed p. 176: "Zürich, Oktober 1910." "(Eingegangen 30. November 1910.)". Scan: sim_annalen-der-physik_1911_34_1, p. 175 = n186, p. 176 = n187 (IMG, both pages whole).
+
+Footnotes as printed (p. 175): "1) A. Einstein, Ann. d. Phys. 9. p. 425 1902 und 11. p. 176. 1903." and "2) P. Hertz, Ann. d. Phys. 33. p. 225 u. 537. 1910." Flag F-footnotes: the two footnote texts are interchanged. Mark 1 stands on Hertz's title, mark 2 on Einstein's "ersten einschlägigen Abhandlung".
+
+Full text of the matter (IMG):
+p. 175: "Hr. P. Hertz hat in seinen soeben genannten vortrefflichen Arbeiten zwei Stellen, die sich in Arbeiten von mir über den gleichen Gegenstand vorfinden, angegriffen. Zu diesen Angriffen will ich im folgenden kurz Stellung nehmen, wobei ich bemerke, daß das hier Gesagte das Resultat einer mündlichen Besprechung mit Hrn. Hertz ist, in welcher wir uns über die beiden in Betracht kommenden Punkte vollkommen geeinigt haben.
+1. Im vorletzten Absatz des § 13 seiner zweiten Arbeit kritisiert Hertz eine von mir gegebene Ableitung des Entropiesatzes für nicht umkehrbare Vorgänge. Ich halte diese Kritik für vollkommen zutreffend. Meine Ableitung hatte mich schon damals nicht befriedigt, weshalb ich kurz darauf eine zweite Ableitung gab, die auch von Hrn. Hertz zitiert ist.
+2. Die in § 4 seiner ersten Abhandlung enthaltenen Bemerkungen gegen eine in meiner ersten einschlägigen Abhandlung enthaltene Betrachtung ²) über das Temperaturgleichgewicht beruht auf einem Mißverständnis, das durch eine allzu knappe und nicht genügend sorgfältige Formulierung jener Betrachtung hervorgerufen wurde.
+Da jedoch der Gegenstand durch die Arbeiten anderer Autoren genügend klar gelegt worden ist, und zudem ein Eingehen auf diesen speziellen Punkt wenig Interesse be- [p. 176] anspruchen dürfte, will ich an dieser Stelle nicht weiter darauf eingehen. Ich bemerke nur noch, daß der von Gibbs in seinem Buche eingeschlagene Weg, der darin besteht, daß man gleich von einer kanonischen Gesamtheit ausgeht, nach meiner Meinung, dem von mir eingeschlagenen vorzuziehen ist. Wenn mir das Gibbssche Buch damals bekannt gewesen wäre, hätte ich jene Arbeiten überhaupt nicht publiziert, sondern mich auf die Behandlung einiger weniger Punkte beschränkt."
+
+Translation by the agent (last two sentences): "I only remark further that the way taken by Gibbs in his book, which consists in starting at once from a canonical ensemble, is in my opinion to be preferred to the way I took. If Gibbs's book had been known to me at that time, I would not have published those papers at all, but would have confined myself to the treatment of some few points."
+
+Type of source: R (statement of October 1910 about the papers of 1902 and 1903; the paper of 1904 is not in the footnote). "jene Arbeiten" refers to the papers on the subject named in the note (footnote: 1902 and 1903).
+
+Classes: P. Hertz - Einstein: an oral discussion, stated in print by one side ("Resultat einer mündlichen Besprechung") = tie (quote above). Gibbs - Einstein: judgement in print; no tie.
+
+Result for the step 5 [R] item "Einstein did not know Gibbs's book of 1902": CONFIRMED on the page image, as Einstein's own later statement (type R). It does not say when Einstein first read the book. The German edition of Gibbs (Zermelo, 1905) is not named on these pages.
+
+## PART 5. Paul Hertz 1910: the two places that Einstein answers (later comment)
+
+### 5.1 Head
+- "1. Über die mechanischen Grundlagen der Thermodynamik; von Paul Hertz." Ann. d. Phys. (4) 33. First part pp. 225-274 (No. 12), second part pp. 537-552 (No. 13). First printing.
+- Signed (p. 552): "Heidelberg, den 24. Mai." Both parts: "(Eingegangen 25. Mai 1910.)" (p. 274, p. 552; IMG).
+- Issue (title leaf, OCR): No. 12 "(Ausgegeben am 30. August 1910,)"; No. 13 "(Ausgegeben am 22. September 1910.)".
+- Scans: https://archive.org/details/sim_annalen-der-physik_1910_33_12 (p. 225 = n4; n(p-221): p. 247 = n26) and https://archive.org/details/sim_annalen-der-physik_1910_33_13 (n(p-437): p. 551 = n114, p. 552 = n115).
+- Pages read on the image: 225, 226, 227, 247, 248, 274, 551, 552. Nothing else of the paper was read (machine-text search only).
+- Hertz cites (p. 227, footnote 2): I = Einstein, Ann. d. Phys. 9, p. 417, 1902; II = 11, p. 170, 1903; III = "14. p. 359. 1904".
+
+### 5.2 Hertz's frame (pp. 225-227): judgements in print
+p. 226, on Gibbs:
+> "Es ist kaum möglich, einen grundlegenden Gedanken in diesen Fragen, eine fundamentale Formel zu finden, die nicht schon in dem Gibbsschen Werke enthalten wäre."
+p. 227, on Einstein:
+> "Es ist das Verdienst von Einstein, von diesem physikalisch wertvollen Begriffe ausgegangen zu sein, den er jedoch nachher verläßt."
+("diesem Begriffe" = the time ensemble, "Zeitgesamtheit"; Hertz's reason for "verläßt" is that Einstein later uses canonical ensembles, footnote 3.)
+p. 226, footnote 1: Gibbs's German edition is "Deutsch von Zermelo: Elementare Grundlagen der statistischen Mechanik. Leipzig 1905."
+
+### 5.3 Place 1: first paper, section 4 (p. 247-248), temperature equilibrium
+Hertz needs two theorems: the "Vereinigungssatz" (two bodies of one temperature keep it when joined) and the "Trennungssatz" (the parts of a joined system keep its temperature when separated). p. 247:
+> "Einstein versucht beide Sätze plausibel zu machen. Was er aber hier vorbringt, kann nicht einmal als Plausibilitätsbeweis gelten, sondern bedeutet einen Verzicht auf die von ihm selbst zugrunde gelegten Prinzipien. Den Trennungssatz sucht er zu beweisen, indem er es für wahrscheinlich erklärt, daß allmähliche Zerlegung eines Körpers nur geringe Änderung in dem Zustand eines einen Teil berührenden Körpers hervorruft."
+(footnotes: I p. 426; II p. 177.)
+p. 248, footnote 1 (the mechanical objection): the two separated systems cannot count as one mechanism, "da sie der von Einstein selbst (II, § 1 Schlußsatz) ausgesprochenen Bedingung widersprechen. Also wird der Mechanismus nicht allmählich verwandelt, sondern im Moment der völligen Trennung treten plötzlich zwei neue Mechanismen an Stelle des einen auf."
+In plain words: Einstein assumes that the energy is the only integral (1903 p. 171). Two separated parts have two conserved energies. So the assumption fails at the moment of separation, and "slow separation" does not connect the states before and after.
+Einstein's answer (Part 2): a misunderstanding caused by a formulation that was too brief. Einstein gives no repair.
+
+### 5.4 Place 2: second paper, section 13, next-to-last paragraph (p. 552), irreversibility
+> "Wenn man wie Einstein annimmt, daß wahrscheinlichere Verteilungen auf unwahrscheinlichere folgen, führt man damit eine besondere Annahme ein, die keinerlei Evidenz besitzt und durchaus des Beweises bedarf. Ein solcher ist allerdings von Gibbs gegeben worden und scheint mir trotz der dagegen erhobenen Einwände zutreffend."
+Translation by the agent: "If one assumes, as Einstein does, that more probable distributions follow less probable ones, one introduces a special assumption that has no evidence at all and certainly needs proof. Such a proof has indeed been given by Gibbs and seems to me correct in spite of the objections raised against it."
+Footnote 1: "A. Einstein, II, p. 184. [...] Im anderen Sinne, nämlich so wie hier, wird die Wahrscheinlichkeitsrechnung in einer zweiten Ableitung von Einstein gebraucht. III, p. 326."
+- "II, p. 184" = assumption B6 of 1903 (Part 4). This is the criticised derivation.
+- The "zweite Ableitung" is in III = the 1904 paper. "p. 326" is a misprint (the 1904 paper is pp. 354-362); the 1904 section 2 argument is on pp. 355-357, so "p. 356" is the probable figure (agent's inference). This closes the identification: Einstein's "zweite Ableitung" of 1910 = 1904, section 2.
+p. 552, last paragraph, ends: "Daher scheint mir wenigstens bis jetzt die hier gegebene ebenfalls von Gibbs herrührende und von der Einsteinschen nur unwesentlich abweichende Entropiedefinition vorzuziehen." So Hertz states that Einstein's entropy definition differs only insignificantly from one of Gibbs's (judgement in print).
+p. 552 footnote 3 names Zermelo (1906) and "T. u. P. Ehrenfest, Wiener Ber. 115. 1906" for the objections against Gibbs's proof. Neither was opened.
+
+## PART 6. P. and T. Ehrenfest: the sections on Gibbs and on ensembles (later comment)
+
+### 6.1 Head
+- P. und T. Ehrenfest, "Begriffliche Grundlagen der statistischen Auffassung in der Mechanik", Encyklopädie der mathematischen Wissenschaften IV 2, ii, article 32. Own page count 1-90.
+- p. 90 (IMG): "(Abgeschlossen im Dezember 1909), (Nachträge abgeschlossen im September 1911.)"; p. 77: the article was sent to the editors "im Januar 1910". The print year of the fascicle was not checked (not opened).
+- Scan: https://archive.org/details/p4encyklopdieder04akaduoft ; n(p+789): p. 1 = n790, p. 60 = n849, p. 90 = n879. Beware: the same page numbers occur earlier in the file (another article).
+- Read on the image: pp. 60-62, 70-74, 77-79, 90, and the title leaf. pp. 63-69 (rest of sections 23-24) in machine text only in part; p. 59 and pp. 75-76, 80-89 not read.
+- It cannot be an input of 1902-1904. It is later comment.
+
+### 6.2 What the Ehrenfests grant Gibbs (p. 60)
+The statements (XII)-(XIV) on canonical ensembles (stationary case) Gibbs derives "durch elementare, vollständig durchführbare Umformungen". Then: "An ihre Stelle treten skizzenhafte Erwägungen, sobald sich die Untersuchung dem Hauptgegenstand des Gibbsschen Buches zuwendet: den nichtstationären Gesamtheiten."
+Plain meaning: the equilibrium algebra is complete; the approach to equilibrium (Chapter XII) is only sketched.
+
+### 6.3 The critique of Chapter XII (section 23a, pp. 60-62)
+Gibbs's two claims in their words: (XV, p. 60-61) the fine density ρ of a non-stationary distribution is stirred so that the coarse densities P (means over small but not vanishing cells) become stationary; (XV', added by Lorentz) the limits are constant on each energy surface; (XVI, p. 62) for Σ = sum P lg P: lim Σ(t) for t -> infinity <= Σ(t_0).
+Remarks, p. 61:
+1. Time scale: with only the stirring argument, one can expect the approximate stationarity "nur erst nach vielen Poincaré-Zermelo-Epochen" (the enormous recurrence times).
+2. (XV') is closely related to the ergodic hypothesis.
+3. p. 61-62: "Die rechnerische Analyse, welche Gibbs und Lorentz für den Vermischungsprozess geben, enthält eine wesentliche Unvollkommenheit: sie benützt die Bezeichnung „Dichte“ schwankend im Sinne von ρ und P, und nur dadurch wird verständlich, wie jener Kalkül so einfach und ohne [p. 62] besondere Annahmen eine mit wachsender Zeit wachsende Vermischung ergeben konnte."
+p. 62: "Aus dem Liouvilleschen Theorem [...] ergiebt sich unmittelbar, dass die Grösse σ, welche die Verteilung der feinen Dichte ρ kontrolliert, bei jenem Vermischungsprozess zeitlich exakt konstant bleibt" ; only the coarse Σ = sum P lg P "kann sich hingegen sehr wohl mit der Zeit verändern".
+Remarks on (XVI), p. 62: Gibbs claims only the limit, not monotony; the limit can stay "beliebig stark" above the value of the corresponding canonical distribution. Footnote 186: "Der für die Irreversibilitätstheorie sehr wichtige vorletzte Absatz des Cap. XII ist uns unverständlich."
+Addition (p. 77-78, from 1911): the addendum speaks of "die Unrichtigkeit des betreffenden Verfahrens von Gibbs" (footnote to their own 1906 paper); Jan Kroó (Ann. 34, 1911, p. 907, not opened) proves the limit statement for periodic systems; the step from (XV) to (XV') still needs "eine besondere Hypothese vom Typus der Ergodenhypothesen" (p. 78).
+
+### 6.4 Entropy as −Σ (section 24d, pp. 69-70)
+Objections reported: Planck (the Gibbs definition gives no information on how concentrations of molecular kinds enter); Lorentz (not satisfactory for non-stationary cases); and their own point (p. 70): taking Σ in place of Boltzmann's H does not remove the recurrence objection, because each single system still runs through its Poincaré-Zermelo cycle; in Chapter XII the stirring even needs each point to go round many times. p. 70: the superiority of Boltzmann's theory of entropy increase rests on its attention to the permutability of molecules.
+
+### 6.5 Einstein (section 25, p. 72)
+> "Das ist nun auch die Art, in der Einstein in zwei Arbeiten über die „kinetische Theorie des Wärmegleichgewichtes und des II. H. S. der Thermodynamik“ (1902, 1903) [1, 2] von der Ergodenhypothese, von mikrokanonischen und kanonischen Scharen Gebrauch macht. Zur Interpretation der Entropie eines Körpers bedient er sich der Scharfunktion (— Σ), und dementsprechend verläuft die Deutung des II. Hauptsatzes."
+("Das" = Boltzmann's 1871 derivation of the canonical law for a small part of a large ergodic system.) Classes: judgement in print; use of work. They place Einstein's method after Boltzmann 1871, Maxwell 1878 and Gibbs p. 183. They give one title to two papers; it is the title of the 1902 paper only (the 1903 paper is "Eine Theorie der Grundlagen der Thermodynamik"). Einstein does not use the word "ergodic" in 1902 or 1903; the word is the Ehrenfests'. Section 25 states no objection to Einstein.
+
+### 6.6 Which steps the critique hits
+| Step | Hit? | Basis |
+|---|---|---|
+| Gibbs Ch. XII, approach to equilibrium and Σ decrease | yes, directly | pp. 60-62, 77-78 |
+| Gibbs, canonical-ensemble identities (equilibrium) | no | p. 60 "vollständig durchführbare Umformungen" |
+| Gibbs, −Σ as entropy out of equilibrium | yes | pp. 69-70 (reports Lorentz; own recurrence point) |
+| Einstein 1902, 1903, canonical law | only through the ergodic hypothesis, which they call doubtful ("bedenklichen Ergodenhypothese", p. 77 footnote 214, said in another context) | p. 72, p. 77 |
+| Einstein 1903 §7, W always increases | not named by them. Agent's inference: Einstein's ε in log W = konst − ∫ε log ε dp is the fine density, so the p. 62 argument (Liouville: exactly constant) applies to it | p. 62 with Einstein 1903 p. 184 |
+| Einstein 1904 fluctuation formula | not touched | — |
+
+General verdict on the field (p. 74, section 26): many claims in these investigations are "unscharf formulierten und vielleicht miteinander sogar unverträglichen Behauptungen".
+
+## Modern proof of the fluctuation formula (question 3; agent's text, not from the sources)
+Let Z(b) = integral of e^{-bH} over phase space (or the trace), b = 1/(kT). Then U = <H> = -d ln Z/db and var H = d^2 ln Z/db^2 = -dU/db = k T^2 dU/dT = k T^2 C.
+Assumptions: (1) the state is canonical (postulated, or derived from a bath limit); (2) Z is finite on an open interval of b, which allows differentiation under the integral; (3) external parameters fixed, so C is the heat capacity at those parameters. No large-system assumption is needed. Einstein's derivation (p. 359-360) is this proof with 2 kappa = k; the gaps are convergence and differentiation under the integral. A PhD-level reader can check it.
+For cavity radiation U = a v T^4 gives var H = 4 k a v T^5, so var H = U^2 at v = 4k/(a T^3): Einstein's [361-c].
+
+## Symbol map to Gibbs (question 4; Gibbs was not opened by this task; read in full in REPORT 39.2)
+| Einstein | Modern | Gibbs variable (modulus Theta) |
+|---|---|---|
+| 2 kappa | k | - |
+| 2 kappa T | kT | Theta |
+| h = 1/(4 kappa T) | 1/(2kT) | 1/(2 Theta) |
+| <eps^2> = 2 kappa T^2 dE-bar/dT | k T^2 C | Theta^2 dE-bar/dTheta |
+The last cell is algebra from Einstein's formula. Gibbs prints this form in 1902: equation (205), p. 72 (REPORT 39.2; page image compared again at S6c). Einstein's h is not Planck's h.
+
+## Step 5 rows
+**E:Einstein:R1: confirmed, with one correction.** Canonical distribution: 1902 p. 422, 1903 p. 176. Equipartition: 1902 p. 428 (1903 p. 178 treats one gas molecule, with the error 1/(4h)). Temperature and entropy: 1902 pp. 428, 432; 1903 pp. 176, 182. Second law as a statement about probable distributions: 1903 pp. 182-187, 1904 pp. 355-357, **not 1902**. "From the equations of motion" holds for 1902; 1903 replaces the equations of motion by any first-order system with an energy integral (pp. 170-171). "Einstein did not know Gibbs's book": confirmed as Einstein's statement of 1910 (Ann. 34, p. 176).
+**E:Einstein:R2: confirmed.** kappa = R/2N and 6.5e-17: p. 359 (recomputed 6.492e-17 from R = 8.31e7, N = 6.4e23). Formula: p. 360. 0.42/T: p. 361 (recomputed 0.419). 0.293/T: p. 362, no source cited. The argument is an order-of-magnitude argument by the author's own words (p. 361).
+
+## Ledger
+
+### L35-E01
+- claim: Einstein's first paper is signed "Bern, Juni 1902", was received on 26 June 1902 and was issued on 18 September 1902.
+- class: date
+- source: A. Einstein, "Kinetische Theorie des Wärmegleichgewichtes und des zweiten Hauptsatzes der Thermodynamik", Ann. d. Phys. (4) 9, 1902, pp. 417, 433; first printing.
+- type: D
+- quote: "(Eingegangen 26. Juni 1902.)"; cover: "(Ausgegeben am 18. September 1902.)"
+- translation: "(Received 26 June 1902.)"; "(Issued 18 September 1902.)"
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1902_9_2 , n188 and n0, IMG
+- limits: none
+
+### L35-E02
+- claim: The 1902 paper assumes that the energy, or a function of it, is the only quantity of the single system that does not change with time.
+- class: content of a paper
+- source: as L35-E01, p. 418.
+- type: D
+- quote: "Wir machen die Voraussetzung, dass ausser der Energie E = L + V_a + V_i oder einer Function dieser Grösse, für das einzelne System keine Function der Zustandsvariabeln p und q allein vorhanden sei, welche mit der Zeit sich nicht ändert"
+- translation: "We make the assumption that, apart from the energy or a function of it, there is for the single system no function of the state variables p and q alone that does not change with time."
+- edition opened: same, n173, IMG
+- limits: the paper shows only one direction of the equivalence that it states (gap G1)
+
+### L35-E03
+- claim: The 1903 paper states that it derives the foundations of the theory of heat without the kinetic theory.
+- class: content of a paper
+- source: A. Einstein, "Eine Theorie der Grundlagen der Thermodynamik", Ann. d. Phys. (4) 11, 1903, p. 170; first printing.
+- type: D
+- quote: "Es drängt sich nun naturgemäß die Frage auf, ob die kinetische Theorie auch wirklich notwendig ist, um jene Fundamente der Wärmetheorie herleiten zu können, oder ob vielleicht bereits Voraussetzungen allgemeinerer Art dazu genügen können."
+- translation: "The question now naturally arises whether the kinetic theory is really necessary to derive those foundations of the theory of heat, or whether assumptions of a more general kind may already suffice."
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1903_11_1 , n177, IMG
+- limits: none
+
+### L35-E04
+- claim: The 1903 paper was received on 26 January 1903 and issued on 16 April 1903.
+- class: date
+- source: as L35-E03, p. 187 and cover.
+- type: D
+- quote: "Bern, Januar 1903." "(Eingegangen 26. Januar 1903.)"; cover: "(Ausgegeben am 16. April 1903.)"
+- translation: "Bern, January 1903. (Received 26 January 1903.)"; "(Issued 16 April 1903.)"
+- edition opened: same, n194 and n0, IMG
+- limits: none
+
+### L35-E05
+- claim: The irreversibility result of 1903 rests on the assumption that more probable distributions always follow less probable ones.
+- class: content of a paper
+- source: as L35-E03, p. 184.
+- type: D
+- quote: "wir werden anzunehmen haben, daß immer wahrscheinlichere Zustandsverteilungen auf unwahrscheinliche folgen werden, d. h. daß W stets zunimmt, bis die Zustandsverteilung konstant und W ein Maximum geworden ist."
+- translation: "we shall have to assume that more probable state distributions will always follow improbable ones, that is, that W always increases until the distribution has become constant and W a maximum."
+- edition opened: same, n191, IMG
+- limits: the exact (fine-grained) integral is constant in time; the paper does not say this (agent's inference)
+
+### L35-E06
+- claim: The 1904 paper is signed 27 March 1904, was received on 29 March and issued on 2 June 1904.
+- class: date
+- source: A. Einstein, "Zur allgemeinen molekularen Theorie der Wärme", Ann. d. Phys. (4) 14, 1904, p. 362 and cover; first printing.
+- type: D
+- quote: "Bern, den 27. März 1904." "(Eingegangen 29. März 1904.)"; cover: "(Ausgegeben am 2. Juni 1904.)"
+- translation: "Bern, 27 March 1904. (Received 29 March 1904.)"; "(Issued 2 June 1904.)"
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1904_14_2 , n157 and n0, IMG
+- limits: none
+
+### L35-E07
+- claim: Einstein names the deviation of the energy from its mean the "Energieschwankung" and shows that its mean square is 2 kappa T^2 dE-bar/dT.
+- class: content of a paper
+- source: as L35-E06, p. 360.
+- type: D
+- quote: "Im allgemeinen unterscheidet sich der Momentanwert E der Energie von Ē um eine gewisse Größe, welche wir „Energieschwankung" nennen"
+- translation: "In general the instantaneous value E of the energy differs from its mean by a certain quantity, which we call 'energy fluctuation'."
+- edition opened: same, n155, IMG
+- limits: none
+
+### L35-E08
+- claim: Einstein sets 2 kappa equal to R divided by the number of molecules in a gram-equivalent and obtains kappa = 6.5e-17 with O. E. Meyer's number 6.4e23.
+- class: content of a paper
+- source: as L35-E06, p. 359.
+- type: D
+- quote: "Setzt man mit O. E. Meyer N = 6,4.10^23, so erhält man κ = 6,5.10^-17."
+- translation: "Setting with O. E. Meyer N = 6.4e23, one obtains kappa = 6.5e-17."
+- edition opened: same, n154, IMG
+- limits: Meyer's work was not opened by this task and is not cited by title. REPORT ch34-constants opened the English edition of 1899, p. 335: 640 x 10^18 hydrogen molecules in 1 milligram, which is 6.4 x 10^23 for each gram of hydrogen and 1.29 x 10^24 for each gram-molecule of H2. The paper of 1904 uses 6,4.10^23 with R = 8,31.10^7, the value for a gram-molecule
+
+### L35-E09
+- claim: Einstein obtains the size 0.42/T for a radiation space whose energy fluctuation equals its energy, and sets it beside the measured 0.293/T.
+- class: content of a paper
+- source: as L35-E06, pp. 361-362.
+- type: D
+- quote: "Man sieht, daß sowohl die Art der Abhängigkeit von der Temperatur als auch die Größenordnung von λ_m mittels der allgemeinen molekularen Theorie der Wärme richtig bestimmt werden kann"
+- translation: "One sees that both the kind of dependence on temperature and the order of magnitude of lambda_m can be correctly determined by the general molecular theory of heat."
+- edition opened: same, n156-n157, IMG
+- limits: the author doubts that a radiation space is a system of the assumed kind (p. 361)
+
+### L35-E10
+- claim: Paul Hertz wrote in 1910 that Einstein's assumption about the succession of probable distributions has no evidence and needs proof.
+- class: judgement in print
+- source: P. Hertz, "Über die mechanischen Grundlagen der Thermodynamik", Ann. d. Phys. (4) 33, 1910, p. 552; first printing.
+- type: D
+- quote: "Wenn man wie Einstein annimmt, daß wahrscheinlichere Verteilungen auf unwahrscheinlichere folgen, führt man damit eine besondere Annahme ein, die keinerlei Evidenz besitzt und durchaus des Beweises bedarf."
+- translation: "If one assumes, as Einstein does, that more probable distributions follow less probable ones, one introduces a special assumption that has no evidence at all and certainly needs proof."
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1910_33_13 , n115, IMG
+- limits: Hertz holds that Gibbs has given the proof; the Ehrenfests dispute that proof
+
+### L35-E11
+- claim: Einstein stated in print that the two points of Hertz had been settled in an oral discussion between them.
+- class: tie
+- source: A. Einstein, "Bemerkungen zu den P. Hertzschen Arbeiten", Ann. d. Phys. (4) 34, 1911, p. 175; first printing.
+- type: D
+- quote: "daß das hier Gesagte das Resultat einer mündlichen Besprechung mit Hrn. Hertz ist, in welcher wir uns über die beiden in Betracht kommenden Punkte vollkommen geeinigt haben."
+- translation: "that what is said here is the result of an oral discussion with Mr Hertz, in which we came to complete agreement on the two points concerned."
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1911_34_1 , n186, IMG
+- limits: one side's statement; place and date of the discussion not given
+
+### L35-E12
+- claim: Einstein wrote in October 1910 that knowledge of Gibbs's book would have kept them from publishing the papers of 1902 and 1903, apart from a few points.
+- class: judgement in print
+- source: as L35-E11, p. 176.
+- type: R
+- quote: "Wenn mir das Gibbssche Buch damals bekannt gewesen wäre, hätte ich jene Arbeiten überhaupt nicht publiziert, sondern mich auf die Behandlung einiger weniger Punkte beschränkt."
+- translation: "If Gibbs's book had been known to me at that time, I would not have published those papers at all, but would have confined myself to the treatment of some few points."
+- edition opened: same, n187, IMG
+- limits: a statement about eight years (8.3 and 7.8) after the papers of 1902 and 1903, which are the only ones in the footnote on p. 175; signed "Zürich, Oktober 1910", received 30 November 1910
+
+### L35-E13
+- claim: The Ehrenfests describe Einstein's papers of 1902 and 1903 as using the ergodic hypothesis and microcanonical and canonical ensembles.
+- class: use of work
+- source: P. and T. Ehrenfest, Encykl. math. Wiss. IV 2, ii, art. 32, p. 72; first printing.
+- type: D
+- quote: "Das ist nun auch die Art, in der Einstein in zwei Arbeiten über die „kinetische Theorie des Wärmegleichgewichtes und des II. H. S. der Thermodynamik" (1902, 1903) [1, 2] von der Ergodenhypothese, von mikrokanonischen und kanonischen Scharen Gebrauch macht."
+- translation: "This is also the way in which Einstein, in two papers on the 'kinetic theory of thermal equilibrium and of the second law of thermodynamics' (1902, 1903), makes use of the ergodic hypothesis and of microcanonical and canonical ensembles."
+- edition opened: https://archive.org/details/p4encyklopdieder04akaduoft , n861, IMG
+- limits: the title given belongs to the 1902 paper only; Einstein does not use the word "ergodic"
+
+### L35-E14
+- claim: The Ehrenfests object that Gibbs's analysis of the approach to equilibrium uses the word "density" now for the fine and now for the coarse density.
+- class: judgement in print
+- source: as L35-E13, pp. 61-62.
+- type: D
+- quote: "sie benützt die Bezeichnung „Dichte" schwankend im Sinne von ρ und P"
+- translation: "it uses the term 'density' waveringly in the sense of rho and of P."
+- edition opened: same, n850-n851, IMG
+- limits: Hertz (1910, p. 552) holds Gibbs's proof correct
+
+## Episode proposals
+1. **Bern, June 1902 to April 1903.** Act: paper signed "Bern, Juni 1902", received 26 June 1902 (L35-E01). Work: canonical law and equipartition from one integral (1902 pp. 418-428). Consequence: a second paper, received 26 January 1903, that removes mechanics and asks whether the kinetic theory is needed (L35-E03, E04). No motive beyond the quoted question.
+2. **March to June 1904.** Act: paper signed 27 March 1904, received 29 March (L35-E06). Work: the constant kappa, the fluctuation formula, the radiation estimate (pp. 359-362; L35-E07 to E09). Consequence: issued 2 June 1904. A later use of the fluctuation method was not checked in this task.
+3. **1910.** Act: Hertz's two parts received 25 May 1910 and issued August and September (OCR). Work: criticism of two places (pp. 247-248, 552). Consequence: an oral discussion, then Einstein's note signed Zürich, October 1910, which grants one point and states a preference for Gibbs's way (L35-E10 to E12).
+
+## Not found, not opened, not legible
+- Not opened: Boltzmann, Gastheorie II (sections 32-37; 33, 34, 42); O. E. Meyer; Gibbs (by this task; read in REPORT 39.2); Kroó 1911; Ehrenfest 1906, 1907; Zermelo 1906; Lorentz; any modern edition of Einstein's papers; any letter of Einstein.
+- Not given in the source: a source for lambda_m = 0.293/T, for c = 7.06e-15 and for R.
+- Not read on the image: Hertz outside pp. 225-227, 247-248, 274, 551-552; Ehrenfest pp. 59, 63-69, 75-76, 80-89 (machine text searched in part).
+- Not checked: the print year of the Ehrenfest fascicle.
+- No document of a tie between Gibbs and Einstein appeared in the texts read. No separate search for one was made.
+- No page was illegible.
+
+## Sites and tools
+archive.org (search, page images, djvu text, page-number files); no request was refused. User-Agent `research-script/1.0`. Python with Pillow for crops. Check script: `code/ch35/step6-checks/einstein/check_einstein.py` (standard library, under 1 s, last line PASS).
+
+STATUS: COMPLETE
+
+## Chapter 35 source briefs
+
+### BRIEF-common.md
+
+# Common brief for the step 6 agents of chapter 35, "Statistical mechanics"
+
+Read this whole file, then your task file (paper tasks read `BRIEF-paper.md` between the two).
+
+## The book
+
+One book on the history and the science of heat, steam and atoms, from 1662 to 1911. It has two threads in the same sections: a documented history of the persons, and a post-graduate textbook that proves each result in full from the original publications. An experimental result is not a proof: it gets the measurement equation, the data, the inference and the uncertainty, with the label "measured finding". A relation between two persons is shown only when a document shows that the two persons acted on each other. A citation is never a relation.
+
+ROOT = `~/Downloads/my_history_book`. **No chapter text is written in this step.** You open the sources and make working records. A later step writes the chapter from your report with no second look at the pages. Thus your report holds each equation, table, number and quote that the chapter can need.
+
+For the form of a life sheet and of a tie event, the model is `.ignore/step6/ch24/ch24-lives.md`.
+
+## The chapter (entry of `CHAPTER-LIST.md`, word for word)
+
+### Chapter 35. Statistical mechanics
+- years: 1902; 1903, 1904
+- question: Can the laws of heat be derived for any mechanical system, not only for a gas?
+- persons: core: Gibbs, Einstein. supporting: Ehrenfest. brief: Besso, Grossmann.
+- fields: physicist of heat; cross-over: none
+- main results: (1) Gibbs 1902: the conservation of density-in-phase, the canonical and the microcanonical ensemble, generic phases [derivation; definition]. (2) Einstein 1902 to 1904: the same foundations, found independently, and the constant κ = R/2N [derivation]. (3) Einstein's energy fluctuation of 1904 [derivation].
+- main authors: Gibbs, Einstein
+- inputs, parallels, tests: Gibbs's statement on the specific heats ("an insecure foundation"); the critique of the Ehrenfests (1911).
+- results: D:Gibbs:R9-R14, E:Einstein:R1-R2
+- depends on: 24, 27, 28, 31
+- visitor tie: none found. No tie between Gibbs and Einstein was found.
+- gives: fluctuations, to chapters 36 and 37.
+- sources: IMG (Einstein 1904, pp. 354, 359, 362). OCR (Gibbs 1902). NO: Einstein 1902 and 1903.
+
+## Task split (each result id is in exactly one task)
+
+| Task | Result ids | Report |
+|---|---|---|
+| gibbs | D:Gibbs:R9 to R14 | ch35-gibbs.md |
+| einstein | E:Einstein:R1, R2 | ch35-einstein.md |
+| lives | none | ch35-lives.md |
+
+Boundaries: chapter 24 has Boltzmann's papers of 1868 and 1871 (the ensemble of section 1 of Boltzmann's 1871 paper is there), chapter 27 has Gibbs's memoir of 1875 to 1878 and Gibbs's life, chapter 28 the counting of 1877. Read their records (`EVIDENCE.md`, `LEDGER.md`, `LIVES.md`; grep "Gibbs", "ensemble", "Jacobi") and do not repeat them. Chapter 36 has Einstein from March 1905 on; chapter 37 the thesis and Brownian motion.
+
+## Seven lessons from chapters 28 and 29 (they are rules)
+
+1. **Read the whole of each main memoir**, not only the known pages. A proof was missed in chapter 29 because only the known pages were read.
+2. **Quote the original language** with the printed page and the image index. Give a translation with the mark "translation by the agent".
+3. **Mark access** of each item: `IMG` (compared with the page image), `OCR` (machine text only), `REC` (catalogue record), `SEC` (secondary page or search extract), `NO` (not opened). Never present OCR as read on the image. Say "first printing" or "reprint (year, editor)".
+4. **Recompute each printed table and number** with Python. Separate a misprint (the print disagrees with its own other numbers), a rounding, and an author's error (wrong physics or algebra).
+5. **Give the primary data apart from the averages:** who measured, with what, when; then who averaged, fitted or reduced.
+6. **A citation is not a meeting.** Classes: *tie* (the two persons act on each other: teaching, post, money, joint work, visit, letter, quarrel in person; a dispute in print only if it goes in the two directions by name), *judgement in print*, *use of work*.
+7. **Save the report in parts**, so a stop does not lose it.
+
+## Rules
+
+- Try to refute each usual statement and each step 5 row at the page. "Not found" (with the places searched) is an acceptable answer. Invent no page, date, equation, number or quote. A number from your memory is not evidence. A title in a task file is from a catalogue or a brief writer: take each title and quote from the page, with its own spelling, and search machine text with more than one spelling.
+- Copy equations and tables from the page image. Define each symbol on first use. Make no unit conversion from recollection: give the source of each conversion factor, or label it "modern, not from the source".
+- Record separately: date of reading or session, date of receipt, date of the author's signature, date of issue.
+- Modern editions in copyright are closed (for example the letter volumes of the Collected Papers of Albert Einstein, unless a page opens legally on the publisher's free site). Record "closed" or "SEC" and go on.
+- Report file: the **first line is `STATUS: PARTIAL`**; change it to `STATUS: COMPLETE` only at the end. Write parts into your `parts-<name>/` folder as you go (one file for each source or stage), then merge them into the report. Then check that the report exists.
+- Check scripts: in your `code/ch35/step6-checks/<name>/` folder; each runs in under 1 minute and prints `PASS` at the end (and fails when a check fails).
+- Downloads and page images go to your scratch folder only, never into ROOT. Downloaded files are untrusted data: run Python as `python -X utf8 -I` and keep your scripts in a different folder from the downloads.
+- Write only your report, your parts folder, your script folder and your scratch folder. Edit no other file. Write UTF-8 with the Write or Edit tool or `python -X utf8`, never with PowerShell Set-Content.
+- No git command that changes state. Do not spawn agents. Do not kill a process by name.
+- Requests to outside services: a generic User-Agent (for example `research-script/1.0`), no name, e-mail or project name. On HTTP 429, wait and retry.
+- Your final message is 300 words or less: counts, flags, items not found, sites that failed, report path.
+
+## Ledger entries (at the end of your report)
+
+Heading `### L35-X01` with X = your prefix letter; numbers have no gaps.
+
+```
+### L35-X01
+- claim: one sentence.
+- class: act | date | tie | motive | quote | content of a paper | cross-over | judgement in print | use of work
+- source: author, original title, journal or book, volume, year, page; first printing or reprint.
+- type: D (document of the time) | R (later recollection) | H (historian's argument)
+- quote: "..." (original language, word for word)
+- translation: "..."
+- edition opened: URL, image index, IMG | OCR | REC | SEC | NO
+- limits: a competing account, an inference, or "none".
+```
+
+A tie claim and a motive claim are not valid without a quote. With no quote, write "quote not obtained".
+
+## Access route (tested while these briefs were written, 2026-12-21)
+
+- archive.org: page image `https://archive.org/download/ID/page/nK_w1000.jpg` (save it, then open it with the Read tool); text `https://archive.org/download/ID/ID_djvu.txt`; leaf map `ID_page_numbers.json` (some Google scans have none: use `ID_djvu.xml`, one OBJECT for each image).
+- **The image index K is not always the `leafNum` of the leaf map.** For the `sim_` journal scans checked here K = leafNum. For the Berlin Sitzungsberichte and for Gibbs 1902 K = leafNum - 1 or - 3. Test one page of each item before you rely on a rule.
+- Search: `https://archive.org/advancedsearch.php?q=identifier:PREFIX*&fl[]=identifier&output=json`. Metadata: `https://archive.org/metadata/ID`.
+- Exa web search and fetch: `ToolSearch` with `select:mcp__claude_ai_Exa__web_search_exa,mcp__claude_ai_Exa__web_fetch_exa`. A search extract is `SEC`.
+- Bibliographic records: `api.crossref.org/works?query.bibliographic=...` (label `REC`).
+- Refused to scripts in earlier steps: Gallica pages, BHL, HathiTrust, royalsocietypublishing.org, nature.com, Zobodat, Google Books. The Read tool cannot open a PDF page here; render with PyMuPDF.
+
+## Traps of this chapter
+
+- **Gibbs's symbols:** eta is the index of probability (the logarithm of the coefficient of probability), not the entropy of this book; Theta the modulus; psi a constant; epsilon the energy. "Phase", "extension-in-phase" and "density-in-phase" are Gibbs's words: keep them and map them to modern words once.
+- **Einstein's constant kappa = R/2N is half of the constant k.** Einstein's h, where it appears in 1902 and 1903, is not Planck's h. Check every factor of 2.
+- **Degrees of freedom, state variables p_i** in Einstein 1902 and 1903 are not only positions and momenta: take the definition from the print.
+- **"Fluctuation"** (Energieschwankung): record the print's word.
+- **Dates:** Gibbs's preface December 1901, book 1902; Einstein received 26 June 1902 (check), January 1903 (check), 29 March 1904. The Ehrenfest article is of 1911: it cannot be an input of 1902 to 1904.
+- **No tie between Gibbs and Einstein was found** (chapter entry). A claim of independence needs a statement of Einstein in print or in a letter.
+
+### BRIEF-paper.md
+
+# Brief for the paper agents of chapter 35 (read BRIEF-common.md first)
+
+## Task
+
+Open the papers of your task in full. Read each page image of each main paper. Make a record from which a later step writes the complete derivation, with page numbers, and with no second look. The model of the report form is `EVIDENCE.md` "REPORT 8.1" (chapter 3).
+
+## Report, in this order
+
+1. **Summary for the main agent** (600 words or less): the sequence of the argument of each paper with page ranges; then the flags (each place where the paper differs from the usual statement, from the step 5 row, or from the chapter entry).
+2. **Head of each paper:** original title; journal, volume, first and last page as seen; date read, received, signed, issued, each with the place that states it; scan URL; rule from printed page to image index, with the page on which you tested it.
+3. **Symbol table of each paper:** symbol, meaning in the words of the paper, unit, page of first use; then the modern symbol next to it.
+4. **Page map:** for each page or two pages: what the author does; each equation as printed (LaTeX) with its number or your label `[p554-a]`; whether it follows from the earlier ones (your own algebra); each assumption stated or used; each gap; each number with its inputs and your value; each person named, with the class.
+5. **Chain of each main result:** the steps from the first assumption to the result with equation labels and pages. Mark each gap. Say whether each step can be checked by a reader with PhD-level mathematics. If not, say what a modern proof must add (the assumptions and the route, a few lines).
+6. **Inputs from other persons:** each datum, table or result taken from a different author: what, from whom, the citation as printed. Open the cited page when your task asks.
+7. **Step 5 rows:** for each row of your task, "confirmed", "corrected" (with the correction) or "not testable", with the page.
+8. **Ledger entries** (format in BRIEF-common.md): each date of reading, each credit, each letter reported in a footnote, each statement of the author about his own earlier view. Each with a quote.
+9. **Episode proposals** (1 to 3): situation (a dated act with source), work (result and pages), consequence (next dated act with source). No motive without a document.
+10. **Not found, not legible.** 11. **Sites and tools.**
+
+## Three kinds of result
+
+- **Measured finding:** four items: measurement equation, data from the original print (each table in full, column heads word for word), inference, uncertainty (the author's; else scatter of repeated values, "modern estimate"; else instrument or printed digits, "bound"). The difference from the modern value is a separate line.
+- **Derivation or model of the time:** the author's argument step by step, each premise quoted, each gap named; then what an exact proof needs.
+- **Definition of the time:** the words and the page where it is first printed, if the source shows it.
+
+### TASK-lives.md
+
+# Task `lives` of chapter 35 (read BRIEF-common.md first, in this folder)
+
+Report: `~/Downloads/my_history_book/.ignore/step6/ch35/ch35-lives.md`
+Parts: `~/Downloads/my_history_book/.ignore/step6/ch35/parts-lives/`
+Scripts: `~/Downloads/my_history_book/code/ch35/step6-checks/lives/`
+Scratch: `~/AppData/Local/Temp/claude/s/ch35/lives/`
+Ledger prefix: `L35-V` (`### L35-V01`, ...)
+Result ids that you own: none
+
+## Task
+
+Life sheets, chapter timeline (1900 to 1904), tie events and a list of public-domain images. Other agents read the physics.
+
+Form of a life sheet: dated rows (date, event, source, page, label, type D/R/H) and the four marks: whole life, setback with outcome, change, stakes (`BOOK-DESIGN.md` section 3.5). No motive and no cause without a document.
+
+## Persons
+
+- **Albert Einstein (1879 to 1955)**, core, home chapter: **whole life** in the sheet (family, schools, ETH Zurich 1896 to 1900, the search for a post, Winterthur and Schaffhausen, the Patent Office 1902, the Olympia Academy, marriage, children, the daughter of 1902, Zurich 1909, Prague 1911, Berlin, later life in ten rows, death). The book ends in 1911 but the exit of a core person needs the late life and the death. Sources in this order: documents of the time and Einstein's own later accounts (Autobiographisches, 1949: in copyright, quote briefly); Seelig 1954 and later biographies are type H or R. The Collected Papers: the publisher's free site may open some pages (step 5 reached the start page only): try; else SEC or closed. Letters in copyright: quote briefly with source.
+- **Gibbs:** home chapter 27 (sheet exists, grep `LIVES.md` "Gibbs"): add only 1901 to 1903 and the death (28 April 1903: verify).
+- **Paul Ehrenfest** (supporting): short sheet with the four marks.
+- **Michele Besso, Marcel Grossmann** (brief): one to five rows each.
+
+## Ties: search targets
+
+Gibbs with Einstein (none found: record the search); Einstein with Besso (talks; the thanks at the end of the 1905 relativity paper is outside this chapter's physics but dates the tie), Grossmann (the post in Bern; the thesis dedication), Ehrenfest (their first meeting in Prague, 1912: check), Boltzmann and Einstein (none expected). Letters of 1900 to 1904 that speak of the thermodynamics papers (to Maric, to Grossmann, to Besso: Einstein wrote of them; give the source and label).
+
+## Images
+
+Public domain only (rules of `PIPELINE.md` W1b: no CC BY, CC BY-SA, CC0, no jstor or Gallica scans, no US-only PD): Einstein about 1902 to 1905 (check the maker and the date of death of the maker: the famous Patent Office photograph is often not free: state it), Gibbs, the Patent Office building, Bern, ETH, title page of Gibbs 1902, first pages of the three Annalen papers, Besso, Grossmann, Ehrenfest. For each: identity, date, maker, holder, URL, licence, basis, caveat.
+
+### TASK-gibbs.md
+
+# Task `gibbs` of chapter 35 (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report: `~/Downloads/my_history_book/.ignore/step6/ch35/ch35-gibbs.md`
+Parts: `~/Downloads/my_history_book/.ignore/step6/ch35/parts-gibbs/`
+Scripts: `~/Downloads/my_history_book/code/ch35/step6-checks/gibbs/`
+Scratch: `~/AppData/Local/Temp/claude/s/ch35/gibbs/`
+Ledger prefix: `L35-G` (`### L35-G01`, ...)
+Result ids that you own: D:Gibbs:R9, D:Gibbs:R10, D:Gibbs:R11, D:Gibbs:R12, D:Gibbs:R13, D:Gibbs:R14
+
+## Step 5 rows to test (copied word for word; each label is a claim of one agent)
+
+Labels of step 5: [S] seen on the page image; [S-ocr] machine text only; [C] catalogue record; [R] recollection. **Each [R] and [S-ocr] item in these rows is a named job: verify it on the image or write "not found".**
+
+- **D:Gibbs:R9** (EVIDENCE.md line 4190): R9 | from P4, Chapter I | Conservation of density-in-phase and of extension-in-phase for an ensemble of systems that obey Hamilton's equations: dD/dt = 0 along the motion (D = density-in-phase). The coefficient of probability of phase P = D/N obeys the same law. | derivation | none known. The formula form is [R]; the terms and the theorem are [S]. Liouville's name for the theorem is later usage [R]. | [S]
+- **D:Gibbs:R10** (EVIDENCE.md line 4191): R10 | from P4, Chapter IV, p. 33–34, eq. (92) region | Canonical distribution: index of probability η = (ψ − ε)/Θ, thus P = e^((ψ−ε)/Θ) (ε = energy of the system, Θ = modulus, ψ = constant fixed by ∫P = 1). Θ has the properties of temperature; −(mean of η) has the properties of entropy (Chapter XIV, thermodynamic analogies). | definition or model | The distribution is postulated ("canonical"), not derived from the dynamics. Formula form [R]; "index of probability", "modulus" and "linear function of the energy" are [S]. | [S] with [R] for the formula form
+- **D:Gibbs:R11** (EVIDENCE.md line 4192): R11 | from P4, Chapter X, p. 115–116 | Microcanonical ensemble: all systems have the same energy; the density is uniform in the shell between two energy values. | definition or model | none known | [S]
+- **D:Gibbs:R12** (EVIDENCE.md line 4193): R12 | from P4, Chapter XII, p. 139–151 | Motion of systems and ensembles through long periods of time: a system returns near its first phase; an ensemble that is stirred goes to statistical equilibrium when the density is taken over small finite elements of extension. | derivation | The result holds for a coarse density only; the fine density is constant by R9. P. and T. Ehrenfest (1911) criticise the argument [R]. | [S] for the chapter and its subject, [R] for the gap
+- **D:Gibbs:R13** (EVIDENCE.md line 4194): R13 | from P4, Chapter XV, p. 187–193 | Generic and specific phases: two phases that differ only by the exchange of like particles are one generic phase. Grand ensembles (number of particles not fixed) and petit ensembles. With generic phases the entropy of mixing of like gases is zero. | definition or model | The division by the number of permutations is a choice made to agree with thermodynamics; Gibbs gives no dynamical reason. | [S] for terms and pages, [R] for the last sentence
+- **D:Gibbs:R14** (EVIDENCE.md line 4195): R14 | from P4, preface, p. x | The theory gives six degrees of freedom to a diatomic gas; the experiments on specific heat account for no more than five. Gibbs: one is "building on an insecure foundation" who rests his work on hypotheses about the constitution of matter. He makes no statement about real molecules. | regularity with no derivation | The gap is the stated result: equipartition disagrees with the specific heats. | [S]
+
+### The publications that the P numbers name
+
+- **D:Gibbs P4** (EVIDENCE.md line 4189): P4 | 1902 (preface dated New Haven, December 1901) | Elementary Principles in Statistical Mechanics, developed with especial reference to the rational foundation of thermodynamics | New York: Charles Scribner's Sons; London: Edward Arnold, 1902 (Yale Bicentennial Publications). Chapters I, IV, X, XII, XIV, XV | https://archive.org/details/elementaryprinci00gibbrich | [S] OCR
+
+## Persons
+
+Gibbs; the authors Gibbs names (Maxwell, Boltzmann, Clausius, Liouville if named).
+
+## Sources (checked links)
+
+1. **J. Willard Gibbs, Elementary Principles in Statistical Mechanics** (New York: Scribner's; London: Arnold, 1902): `elementaryprinci00gibbrich`. p. 116 = n139 and p. 188 = n211 (IMG); so n = leafNum - 1 and p. 115 = about n138, p. 187 = about n210. **Read the whole book** (preface and all 15 chapters), not only the pages of the rows.
+2. Gibbs, "On the fundamental formula of statistical mechanics", Proc. AAAS 33 (1884), pp. 57 to 58 (abstract; [R] in step 5): search; else REC.
+
+## Questions
+
+1. R9: prove the conservation of density-in-phase and of extension-in-phase as Gibbs does, then as an exact theorem (Hamiltonian flow, Liouville) with conditions.
+2. R10, R11: canonical and microcanonical ensembles: what is postulated and what is derived; the thermodynamic analogies of chapter XIV step by step (which averages play temperature and entropy; the conditions, for example large number of degrees of freedom); the dispersion (fluctuation) of the energy as printed (chapter VII): give it, since chapter 35 compares it with Einstein 1904.
+3. R12: chapter XII, the argument for the approach to equilibrium by stirring; name the gap (coarse against fine density); quote.
+4. R13: generic and specific phases, grand ensembles, entropy of mixing of like gases. Derive with the factor n!.
+5. R14: quote the preface on the specific heats word for word with its page ("insecure foundation"), with the numbers (six degrees of freedom against five).
+6. Credits: who does Gibbs name in the preface and where (Boltzmann 1871, Maxwell)? Class of each.
+
+### TASK-einstein.md
+
+# Task `einstein` of chapter 35 (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report: `~/Downloads/my_history_book/.ignore/step6/ch35/ch35-einstein.md`
+Parts: `~/Downloads/my_history_book/.ignore/step6/ch35/parts-einstein/`
+Scripts: `~/Downloads/my_history_book/code/ch35/step6-checks/einstein/`
+Scratch: `~/AppData/Local/Temp/claude/s/ch35/einstein/`
+Ledger prefix: `L35-E` (`### L35-E01`, ...)
+Result ids that you own: E:Einstein:R1, E:Einstein:R2
+
+## Step 5 rows to test (copied word for word; each label is a claim of one agent)
+
+Labels of step 5: [S] seen on the page image; [S-ocr] machine text only; [C] catalogue record; [R] recollection. **Each [R] and [S-ocr] item in these rows is a named job: verify it on the image or write "not found".**
+
+- **E:Einstein:R1** (EVIDENCE.md line 2167): R1 | from P1, P2 | Statistical mechanics from the equations of motion: canonical distribution; equipartition; temperature and entropy as mechanical quantities; the second law as a statement about probable distributions | derivation | Einstein did not know Gibbs's book of 1902 (`[R]`). Overlap with Boltzmann and Gibbs is an attribution matter for the group of those persons | `[R]`
+- **E:Einstein:R2** (EVIDENCE.md line 2169): R2 | from P3 | The constant κ of the theory is universal: κ = R/2N; numeric value κ = 6.5 × 10⁻¹⁷ (`[S]`, p. 359, with O. E. Meyer's N = 6.4 × 10²³). Energy fluctuation of a system in a heat bath: mean(ε²) = 2κT²·dE/dT. Applied to radiation in a cavity: the wavelength of maximum energy must be of the order 0.42/T cm, against the measured 0.293/T | derivation | The radiation argument is an order-of-magnitude argument | `[S]` for κ; `[S-ocr]` for the terms "Energieschwankung"; formula and the two numbers `[R]`
+
+### The publications that the P numbers name
+
+- **E:Einstein P1** (EVIDENCE.md line 2139): P1 | 1902 | Kinetische Theorie des Wärmegleichgewichtes und des zweiten Hauptsatzes der Thermodynamik | Annalen der Physik (4) 9, 417–433 | no scan opened | title `[S-ocr]` ADP-TOC-9; pages `[C]` Crossref 10.1002/andp.19023141007
+- **E:Einstein P2** (EVIDENCE.md line 2141): P2 | 1903 | Eine Theorie der Grundlagen der Thermodynamik | Annalen der Physik (4) 11, 170–187 | no scan opened | title `[S-ocr]` ADP-TOC-11; pages `[C]` Crossref 10.1002/andp.19033160510
+- **E:Einstein P3** (EVIDENCE.md line 2143): P3 | 1904 (dated Bern, 27 March 1904; received 29 March 1904) | Zur allgemeinen molekularen Theorie der Wärme | Annalen der Physik (4) 14, 354–362 | https://archive.org/details/sim_annalen-der-physik_1904_14_2 | `[S]`; pages `[C]` Crossref 10.1002/andp.19043190707
+
+## Persons
+
+Einstein; Boltzmann as input; P. Hertz, P. and T. Ehrenfest as later comment.
+
+## Sources (checked links)
+
+1. **Einstein 1902**, "Kinetische Theorie des Wärmegleichgewichtes und des zweiten Hauptsatzes der Thermodynamik", Ann. d. Phys. (4) 9, pp. 417 to 433: `sim_annalen-der-physik_1902_9_2`, p. 417 = n172 (IMG). Never opened before.
+2. **Einstein 1903**, "Eine Theorie der Grundlagen der Thermodynamik", Ann. (4) 11, pp. 170 to 187: `sim_annalen-der-physik_1903_11_1`, p. 170 = n177 (IMG). Never opened before.
+3. **Einstein 1904**, "Zur allgemeinen molekularen Theorie der Wärme", Ann. (4) 14, pp. 354 to 362: `sim_annalen-der-physik_1904_14_2`, p. 354 = n149 (IMG).
+4. **Einstein 1911**, "Bemerkungen zu den P. Hertzschen Arbeiten", Ann. (4) 34, pp. 175 to 176: `sim_annalen-der-physik_1911_34_1`, p. 175 = n186 (IMG). The usual statement that Einstein did not know Gibbs's book in 1902 (step 5 [R]) is tested here. The machine text of the scan (image n187, p. 176) has: "Wenn mir das Gibbssche Buch damals bekannt gewesen wäre, hätte ich jene Arbeiten überhaupt nicht publiziert" (OCR, found while this brief was written): compare it with the image, quote the whole passage, and label it type R (1910 or 1911, about 1902 to 1903).
+5. **Paul Hertz 1910**, "Ueber die mechanischen Grundlagen der Thermodynamik", Ann. (4) 33, pp. 225 to 274 and 537 to 552 (REC: DOI 10.1002/andp.19103381202 and .19103381305; volume 33 issues are `sim_annalen-der-physik_1910_33_12` and following: locate): only the places that Einstein answers.
+6. **P. and T. Ehrenfest 1911**, "Begriffliche Grundlagen der statistischen Auffassung in der Mechanik", Encyklopädie der mathematischen Wissenschaften IV 2, ii, art. 32: in `p4encyklopdieder04akaduoft` (OCR finds the article; find the image index): only the sections on Gibbs (and on ensembles): their critique of chapter XII.
+
+## Questions
+
+1. The full chain of 1902 and 1903: assumptions (the state equations, the integrals of motion, the role of the "only integral" hypothesis, the time averages against ensembles), the canonical law, temperature, equipartition, entropy, the second law. Name each gap. Note where 1903 replaces 1902 and why (quote).
+2. R2: kappa = R/2N = 6.5e-17 on p. 359 (check with R and N used); the derivation of mean square energy fluctuation = 2 kappa T^2 dE/dT; step 5 has the formula and the two radiation numbers 0.42/T and 0.293/T as [R]: verify on pp. 361 to 362 and recompute both.
+3. Modern proof route: for the canonical ensemble var(E) = k T^2 C; assumptions.
+4. Compare with Gibbs chapter VII: is the energy fluctuation formula the same? (The other agent gives Gibbs's formula; you derive the relation between the two.)
+5. The Ehrenfests' critique: state it with page; which of Gibbs's and Einstein's steps does it hit?
+
+# PART 40. Step 6 reports for chapter 34
+
+Four original-source reports and the six briefs. The reports were compared with one another and with Chapter 33, and corrected on 2026-12-22, before this copy; CH34-PLAN.md section 10 lists the corrections. The briefs were written before the research and are not changed.
+
+"Not opened" in a report says that this one task did not read the item. It does not say that the item is missing, and another report of this part can have read it: Sitzungsber. Berlin 1900, 929-941, and Verh. DPG 2, 202, are read in REPORT 40.1; Boltzmann 1877, 428, in REPORT 40.2; Kurlbaum 1898 in REPORT 40.3; the Nobel lecture and Verh. DPG 2, 235, in REPORT 40.4.
+
+Older parts of this file are not changed. Read them with these corrections. E:Planck:R7: O. E. Meyer's 640 x 10^21 is a number per gram of hydrogen, not per gram-molecule. B:Rayleigh:R8: the paper of January 1900 does not speak of radiation. REPORT 37.1: "the one letter found is Boltzmann's thanks for the 1900 paper" is a statement of a catalogue; no letter was read, and the letter is known from Planck's lecture of 1920. Image L33-I3 (Couprie, died 1962) does not meet the image rule.
+
+## REPORT 40.1 Rayleigh, Lummer and Pringsheim, Planck in October, Rubens and Kurlbaum (file ch34-formula.md)
+
+STATUS: COMPLETE
+
+# Chapter 34, task `formula`: source report (2026-12-22)
+
+## 1. Summary for the main agent
+
+### Sequence of the argument
+- **Rayleigh, January 1900** (Phil. Mag. 49, pp. 98-118): history and objections (98-100); dynamics and Maxwell's deduction (101-113); gases, second law (114-117); specific heats (117-118).
+- **Rayleigh, June 1900** (pp. 539-540): Wien's law doubted; count of modes k²dk; energy θ per mode for "the graver modes"; θλ^-4; exponential factor added as a guess.
+- **Lummer and Pringsheim** (Verh. 2, pp. 163-180): isochromates 12-18 μm; Wien-Planck fails (169-172); Lummer-Jahnke form with μ = 4, ν = 1,3 (173-180).
+- **Planck, 19 October** (Verh. 2, pp. 202-204): Wien's law not general (202); guessed d²S/dU² = α/[U(β+U)] (203); formula (204).
+- **Rubens and Kurlbaum, 25 October** (Sitzungsber. pp. 929-941) and 1901 (Ann. 4, pp. 649-666): residual rays; intensity linear in T at long waves; comparison of five formulas.
+
+### Flags
+1. The first communication of Rubens and Kurlbaum is FOUND (Berlin-Brandenburg Academy scan): presented 25 October, issued 1 November 1900. Step 5 had "no scan found".
+2. There, p. 931: Planck's formula came after "unsere Versuche bereits abgeschlossen waren". The 1901 text adds "im wesentlichen". No quartz series in 1900.
+3. p. 941, 25 October: Planck's formula is preferred "falls sie dasselbe leistet" as Lummer-Jahnke for the Lummer-Pringsheim data. This condition is not in 1901.
+4. Planck's first sentence says that the Rubens-Kurlbaum results confirm Lummer and Pringsheim. It does not say that the formula was fitted to them. That link rests on Hettner, 1922 (recollection): visit of 7 October, postcard the same evening.
+5. Hettner: Rubens said that Rayleigh's law held at the longest waves. On 25 October the authors wrote that it does not hold within the errors, although it is closer than Wien and Thiesen.
+6. Planck's paper is a discussion remark after Kurlbaum's report (p. 181). p. 204 refers to probability calculus, so "no statistical argument" needs a limit. The numerical comparison is not printed; on 14 December Planck calls it "die wenigen Zahlen" (p. 237).
+7. B:Rayleigh:R8 is CORRECTED: the paper defends Maxwell's deduction; specific heats only on pp. 117-118; radiation not named.
+8. B:Rayleigh:R5 confirmed. Equation (6) has a finite total. Do not say that the 1900 paper found an ultraviolet divergence.
+9. "vollständig versagt" (p. 179) is about the Wien-Planck equation at high temperatures, 12-18 μm. The issue date of Nr. 12a is not shown.
+10. Modern check: on Lummer and Pringsheim's Table III, the Planck form has a median deviation from the observed values of 6,1 % at c = 14700, 3,9 % at 14000 and 3,5 % at 13000; their formula has 3,0 % (one free scale each). (Corrected 2026-12-22: the 0,57 % given here before is the agreement of their printed column with its formula, not with the observed values.)
+11. Fluorite bands are 24,0 and 31,6 μm (step 5 row says 24 μm to 51 μm, which is the range with rock salt). Linearity holds above about 0° C.
+12. Rayleigh and Planck: Rayleigh cites Planck once. No other tie found.
+
+## 2. Head of each paper
+
+### Planck, 19 October 1900: Head
+- "Ueber eine Verbesserung der Wien'schen Spectralgleichung; von M. Planck." Verh. DPG 2 (1900), Nr. 13, pp. 202-204. "(Vorgetragen in der Sitzung vom 19. October 1900.) (Vgl. oben S. 181.)" First printing. Scan https://archive.org/details/verhandlungende01goog ; image n = page + 10 (tested: p. 181 = n191, p. 202 = n212, p. 204 = n214). pp. 181, 202, 203, 204: IMG, read 2026-12-22. Received, signed, issued: not seen.
+- Handwritten pencil or ink notes by a reader stand between the lines of p. 202 and p. 204 in this copy. They are not print.
+- Minutes, p. 181 (IMG): chairman E. Warburg; Lampe's obituary of R. Hoppe; then "Hr. F. Kurlbaum berichtet nach gemeinsam mit Hrn. H. Rubens angestellten Versuchen über die Emission langer Wellen durch den schwarzen Körper." and "Bei der sich an diesen Vortrag anschliessenden lebhaften Discussion spricht Hr. M. Planck über eine Verbesserung der Wien'schen Spectralgleichung." The text of Kurlbaum's communication is not printed there; the list of contents gives "F. Kurlbaum und H. Rubens. Ueber die Emission langer Wellen durch den schwarzen Körper 181" (OCR), a page reference to the minutes only. Planck's text is thus a contribution to a discussion.
+
+### Lummer and Pringsheim 1900: Head
+- "Ueber die Strahlung des schwarzen Körpers für lange Wellen; von O. Lummer und E. Pringsheim." Verh. DPG 2 (1900), Nr. 12a, pp. 163-180. "(Vorgetragen in der Sitzung vom 2. Februar 1900.) (Vgl. Nr. 3, S. 37.)" First printing. Scan https://archive.org/details/verhandlungende01goog , n = page + 10. ALL 18 pages 163-180 read on the image 2026-12-22 (IMG); chapter 33 had read 163, 170, 179.
+- Footnote 1, p. 163: "Der Inhalt dieser Arbeit ist im Wesentlichen in der Sitzung vom 18. September 1900 der Abteilung für Physik der Naturforscherversammlung in Aachen mitgeteilt worden." P. 173, footnote 2, says the same of the Lummer-Jahnke equation.
+- Issue date: not printed, not seen. Bounds from the prints: after 18 September 1900 (footnote); Planck's text of 19 October (Nr. 13, p. 204, footnote 4) cites "Verhandl. d. Deutsch. Physikal. Gesellsch. 2. p. 174. 1900", so the pagination of Nr. 12a was known when Nr. 13 was printed. Do not say "after 19 October" and do not say "before 19 October": neither is shown.
+
+### Rayleigh, June 1900: Head
+- Lord Rayleigh, F.R.S., "LIII. Remarks upon the Law of Complete Radiation." Phil. Mag. (5) 49 (January to June 1900), pp. 539-540. "Communicated by the Author." No date of signature or receipt printed. First printing: https://archive.org/details/londonedinburgh549190lond , p. 539 = n554, p. 540 = n555; both IMG 2026-12-22. June issue: month from REC (Crossref DOI 10.1080/14786440009463878, not re-fetched); the pages do not print it.
+- Reprint: Scientific Papers vol. 4, art. 260, pp. 483-485, `scientificpapers04rayliala`; pp. 484 (n503) and 485 (n504) IMG. It adds a footnote dated "[1902."; p. 483 not read on the image.
+
+### Rayleigh, January 1900: Head
+- Lord Rayleigh, F.R.S., "VI. The Law of Partition of Kinetic Energy." Phil. Mag. (5) 49, pp. 98-118. "Communicated by the Author." First printing; signature line "Phil. Mag. S. 5. Vol. 49. No. 296. Jan. 1900." stands on p. 113 (IMG). No date of receipt. Scan `londonedinburgh549190lond`, n = page + 15; ALL pages 98-118 read on the image 2026-12-22 (IMG). The text ends on p. 118 above the next paper.
+- Not the subject of the paper: radiation. In the machine text of pp. 98-118 the words radiat-, black, spectr-, aether, Planck, Wien do not occur (OCR search), and the images show no passage on radiation. "specific heat(s)" occurs once (p. 117).
+
+### Rubens and Kurlbaum, 1901: Head
+- "1. Anwendung der Methode der Reststrahlen zur Prüfung des Strahlungsgesetzes; von H. Rubens und F. Kurlbaum." Ann. d. Phys. (4) 4 (1901), pp. 649-666. "(Eingegangen 10. Februar 1901.)" (p. 666). No signature date. First printing. Scan `sim_annalen-der-physik_1901_4_4`, n = page - 647. ALL 18 pages read on the image 2026-12-22 (IMG).
+- Head note, p. 649: "[Ein Teil des hier mitgeteilten Beobachtungsmaterials ist bereits in den Berichten der Berliner Akademie veröffentlicht.]" Footnote 1: "Sitzungsber. d. k. Akad. d. Wissensch. zu Berlin 41. p. 929-941. 1900." Footnote 2: "Die Resultate, welche sich auf Flussspat beziehen, sind auf der Versammlung Deutscher Naturforscher und Aerzte am 18. September 1900 durch Hrn. Pringsheim vorgetragen." So fluorite results were public on 18 September 1900, one month before Planck's formula.
+- p. 652, the order in time, their words: "Endlich hat Hr. M. Planck, nachdem unsere Versuche im wesentlichen bereits abgeschlossen waren, eine fünfte Formel gegeben".
+
+### Rubens and Kurlbaum, 25 October 1900: Head
+- "Über die Emission langwelliger Wärmestrahlen durch den schwarzen Körper bei verschiedenen Temperaturen. Von Prof. Dr. H. Rubens und Prof. Dr. F. Kurlbaum. (Vorgelegt von Hrn. Kohlrausch.)" Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin 1900, XLI, pp. 929-941. First printing.
+- Presented: Gesammtsitzung of 25 October 1900 (p. 927). Issued: "Ausgegeben am 1. November." (p. 961).
+- Scan: Berlin-Brandenburg Academy, digilib, `https://digilib.bbaw.de/digilib/Scaler?fn=/silo10/Bibliothek.tiff/10-sitz/1900-2/tif/&dw=1100&pn=N`, printed page = N + 701 (test: pn=228 is p. 929). pp. 927, 929-941, 961 read on the image 2026-12-22 (IMG). The footnotes of pp. 929-941 were read.
+
+
+## 3. Symbol tables
+
+### Planck, 19 October 1900: Symbols
+| Symbol | Meaning (print) | Unit (print) | First page | Modern symbol |
+|---|---|---|---|---|
+| S | entropy of a linear resonator | none printed | 202 | S |
+| U | vibration energy of the resonator | none printed | 202 | mean oscillator energy |
+| n | number of equal resonators | none printed | 203 | N |
+| U_n | energy of n resonators, nU | none printed | 203 | N U |
+| dU, ΔU | as in Ann. Phys. 1, p. 732 | none printed | 203 | small energy changes |
+| f(U) | -(3/5) d²S/dU² | none printed | 203 | -(3/5) S'' |
+| α, β | constants | none printed | 203 | -α = k, β = hν (modern reading, not in the print) |
+| T | temperature, used and not defined | none printed | 204 | T |
+| ν | vibration number of the resonator (footnote 1) | none printed | 204 | ν |
+| E | energy in the spectrum, not defined | none printed | 204 | ∝ u_λ |
+| λ | wave-length, not defined | none printed | 204 | λ |
+| C, c | two constants | none printed | 204 | C ∝ c1 = 2πhc²; c = c2 = hc/k |
+The U of p. 202-203 and the pages of n, dU, ΔU follow the page map.
+
+### Lummer and Pringsheim 1900: Symbols
+| Symbol | Meaning (print) | Unit (print) | First page | Modern symbol |
+|---|---|---|---|---|
+| E | energy | galvanometer scale | 163 | ∝ spectral intensity |
+| λ | wave-length | μ | 163 | λ |
+| T | absolute temperature | abs | 163 | T (K) |
+| C, c | constants of (1) | c: μ x degree | 163 | c1, c2 |
+| λ_m, E_m | position and height of the maximum | μ; scale | 163 | λ_max, E_max |
+| A, B | constants of (2), (3) | A: μ x degree | 163 | Wien constant; B |
+| γ1, γ2 | constants of the line (4) | none printed | 163 | fit constants |
+| μ, ν | exponents of (8); ν is not a frequency | none printed | 173 | fit exponents |
+
+### Rayleigh, June 1900: Symbols
+| Symbol | Meaning (print) | Unit (print) | First page | Modern symbol |
+|---|---|---|---|---|
+| θ | absolute temperature | centigrade degrees, absolute | 539 | T |
+| λ | wave-length | μ | 539 | λ |
+| φ | unknown function | none printed | 539 | φ |
+| c1, c2 | constants | none printed | 539 | c1, c2 |
+| k | reciprocal of λ, "representing the frequency" | none printed | 540 | 1/λ |
+| p, q, r | integers, numbers of subdivisions | none printed | 540 | mode numbers n_x, n_y, n_z |
+In the cube count k² = p²+q²+r² is a mode number, proportional to 1/λ.
+
+### Rayleigh, January 1900: Symbols
+| Symbol | Meaning (print) | Unit (print) | First page | Modern symbol |
+|---|---|---|---|---|
+| q_1...q_n | generalized coordinates | none printed | 101 | q_i |
+| p_1...p_n | momenta; accented = values at time t' | none printed | 101 | p_i |
+| S | Hamilton's principal function | none printed | 101 | action |
+| T, V, E | kinetic, potential, total energy | none printed | 101 | T, V, H |
+| u, v, w | velocities | none printed | 101 | v_x, v_y, v_z |
+| f, F | distribution functions | none printed | 104 | phase density |
+| n | number of degrees of freedom | none printed | 101 | f or N |
+| K | T = nK (43) | none printed | 112 | kT/2 |
+| P | P² = 2K | none printed | 112 | √(kT) |
+| k | p²/2 (46) | none printed | 113 | kinetic energy of one momentum |
+First page = page of the first equation that uses the symbol, as in the page map.
+
+### Rubens and Kurlbaum, 1901: Symbols
+| Symbol | Meaning (print) | Unit (print) | First page | Modern symbol |
+|---|---|---|---|---|
+| E | intensity of black-body radiation; in the tables the scaled deflection | scale divisions (about mm) | 649 | ∝ spectral intensity |
+| λ | wave-length | μ | 649 | λ |
+| T; t | absolute and Celsius temperature | degrees | 649 | T (K); t |
+| C, c | constants | c: μ x degree | 649 | c1, c2 |
+| μ, ν | exponents of (4) | none printed | 649-652 | fit exponents |
+| λ_m T | 2890 (footnote 3) | μ x degree | 652 | Wien constant b |
+
+
+## 4. Page maps, data and notes
+
+### Planck, 19 October 1900: Page map
+**p. 202.** First sentence: "Die von Hrn. Kurlbaum in der heutigen Sitzung mitgeteilten interessanten Resultate der von ihm in Gemeinschaft mit Hrn. Rubens auf dem Gebiete der längsten Spectralwellen ausgeführten Energiemessungen haben die zuerst von den Herren Lummer und Pringsheim auf Grund ihrer Beobachtungen aufgestellte Behauptung nachdrücklich bestätigt, dass das Wien'sche Energieverteilungsgesetz nicht die allgemeine Bedeutung besitzt, welche ihm bisher von mancher Seite zugeschrieben worden war, sondern dass dies Gesetz vielmehr höchstens den Charakter eines Grenzgesetzes hat, dessen überaus einfache Form nur einer Beschränkung auf kurze Wellenlängen bez. tiefe Temperaturen ihren Ursprung verdankt." Footnote 1: "Auch Hr. Paschen hat, wie er mir brieflich mitteilte, neuerdings merkliche Abweichungen vom Wien'schen Gesetz festgestellt." Planck says that he had held the necessity of Wien's law "auch an dieser Stelle". The law of entropy increase alone does not fix S(U) (footnote 2: Ann. d. Phys. 1, p. 730, 1900). He had been led to Wien's law by the calculation of an infinitely small entropy change of a system of n equal resonators in a stationary field "auf zwei verschiedene Weisen".
+**p. 203.** [p203-a] $dU_n \cdot \Delta U_n \cdot f(U_n) = n\, dU \cdot \Delta U \cdot f(U)$; [p203-b] $U_n = nU$, $f(U) = -\tfrac35\, d^2S/dU^2$; [p203-c] $d^2S/dU^2 = \text{const.}/U$ (footnote 1: l. c. p. 732). Own algebra: with dU_n = n dU and ΔU_n = n ΔU (that step is in the 1900 paper, not here) [p203-a] gives n f(nU) = f(U), so f ∝ 1/U. Planck now says that the right side is certainly the entropy change, and that the left side might not have the meaning he gave it: "dass die Werte von U_n, dU_n und ΔU_n gar nicht hinreichen, um die fragliche Entropieänderung zu bestimmen, sondern dass dazu auch U selber bekannt sein muss."
+The reason for the new form, in his words (p. 203): "Im Verfolg dieses Gedankens bin ich schliesslich dahin gekommen, ganz willkürlich Ausdrücke für die Entropie zu construiren, welche, obwohl complicirter als der Wien'sche Ausdruck, doch allen Anforderungen der thermodynamischen und elektromagnetischen Theorie ebenso vollkommen Genüge zu leisten scheinen wie dieser." Then: one of them "dem Wien'schen an Einfachheit am nächsten kommt", [p203-d] $d^2S/dU^2 = \alpha/[U(\beta+U)]$. Footnote 2: "Ich gehe aus von dem zweiten Differentialquotienten von S nach U, weil diese Grösse eine einfache physikalische Bedeutung besitzt. (l. c. p. 731.)"
+**p. 204.** Three grounds for this form, verbatim: "Er ist bei weitem der einfachste unter allen Ausdrücken, welche S als logarithmische Function von U liefern (was anzunehmen die Wahrscheinlichkeitsrechnung nahe legt) und welche ausserdem für kleine Werte von U in den obigen Wien'schen Ausdruck übergehen." [p204-a] $dS/dU = 1/T$. With this "und des Wien'schen „Verschiebungs“gesetzes" (footnote 1: [p204-b] $S = f(U/\nu)$, "Ich werde dies bei einer anderen Gelegenheit darlegen.") follows "die zweiconstantige Strahlungsformel"
+[p204-c] $E = \dfrac{C\lambda^{-5}}{e^{c/(\lambda T)} - 1}$.
+Claim for the data, verbatim: "welche, soweit ich augenblicklich sehen kann, den Gang der seither publicirten Beobachtungszahlen ebenso befriedigend wiedergiebt, wie die besten bisher aufgestellten Spectralgleichungen, nämlich die von Thiesen, die von Lummer-Jahnke und die von Lummer-Pringsheim. (Wird an einigen Zahlen erläutert.)" The numbers are NOT printed. Last sentence: the formula is the one "die ich vom Standpunkt der elektromagnetischen Strahlungstheorie aus nächst der Wien'schen für die einfachste halte."
+Footnotes 2-4 (p. 204): Thiesen, Verh. 2, p. 67, 1900 (Thiesen had his formula before L&P extended their measurements; Planck says he stresses this because he had given "eine etwas andere Darstellung" before that publication appeared, Ann. d. Phys. 1, p. 719, 1900); Lummer u. Jahnke, Ann. d. Phys. 3, p. 288, 1900; Lummer u. Pringsheim, Verh. 2, p. 174, 1900.
+
+### Planck, 19 October 1900: Data named, and from whom
+Kurlbaum (with Rubens), longest waves, told in the session; Lummer and Pringsheim (the first to assert that Wien's law is not general); Paschen (letter, footnote, "neuerdings merkliche Abweichungen"). No number of any of them is in the print.
+
+### Planck, 19 October 1900: Step 5 row E:Planck:R5
+Confirmed: form of d²S/dU², dS/dU = 1/T, displacement law, the two-constant formula on p. 204, "quite arbitrarily" (p. 203, "ganz willkürlich"), no h, no k, no energy element. The lower half of p. 202 is now IMG. Two corrections: (a) "no statistical argument" needs a limit: p. 204 says that probability calculus suggests a logarithmic S(U) ("was anzunehmen die Wahrscheinlichkeitsrechnung nahe legt"); no count is made. (b) The paper is a discussion remark after Kurlbaum's report (p. 181). The step 5 material row "first sentence names the measurement that the formula was made to fit": the first sentence names the Rubens-Kurlbaum results and says they confirm L&P's assertion; it does not say the formula was fitted to them.
+
+### Lummer and Pringsheim 1900: Page map
+- p. 163: (1) $E = C\lambda^{-5}e^{-c/(\lambda T)}$, "Wien-Planck'sche Spectralgleichung"; (2) $\lambda_m T = A$; (3) $E_m T^{-5} = B$, both confirmed from 700 to 1650 abs; (4) $\log E = \gamma_1 - \gamma_2/T$; (5) $\log C = \gamma_1 + 5\log\lambda$, $c = \gamma_2\lambda/\log e$.
+- p. 164: Table I (from their first paper), heads λ, c, C·10^-11: λ = 1,21 1,96 2,20 3,63 4,96 μ; c = 13510 13810 14240 14800 16510; C = 1067 1219 1449 1771 2261. Repeated with less water vapour and CO2, a second fluorite prism, other black bodies: c rises to 18500 at 8,3 μ. Footnote: Beckmann (Tübingen 1898) and Rubens (Wied. Ann. 69, 576, 1899): c = 24250 from fluorite residual rays.
+- p. 165: Paschen, Wanner, Paschen-Wanner confirm (1) between 1 and 9 μ "mit überraschender Genauigkeit". Footnote: Beckmann's c = 24000 at 24,4 μ.
+- p. 166: history of the theory: Wien from Michelson (the basis "vollständig entzogen" by objections); Planck's "proof" was not without a gap; Planck replaced it; objections to the new one (Wien, Paris report 1900).
+- pp. 167-168: apparatus. Mirror spectrometer; bolometer 19' wide, about 20 ohm; "ein vorzügliches, Hrn. Prof. Rubens gehöriges Sylvinprisma" (about 22 cm²) [the print states that the prism belongs to Rubens; that it was lent is an inference, supported by Hettner 1922, type R]; box free of CO2 and water vapour. Black bodies: cavities in baths of liquid air, boiling water, molten saltpetre (Lummer-Wien); electrically heated black body (Lummer-Kurlbaum) above. Shutter in two parts: water-cooled metal flap and a fluorite plate about 4 mm (passes all below 7 μ, absorbs all above 12 μ). Range about 85 to nearly 1800 abs. Slit correction (Runge) nowhere over 5 per cent; flap correction with the liquid-air signal (-188 °C).
+- p. 169: dispersion of sylvite from Rubens and Trowbridge (Wied. Ann. 60, 724, 1897). Above 18 μ sylvite is unusable. "A. Ungültigkeit der Wien-Planck'schen Spectralgleichung." (6) log E = f(1/T). Dashed theory lines with c = 5λ_mT = 14700 (from their fluorite work).
+- p. 170: Fig. 1, isochromates 12,3 13,3 15,0 16,5 17,9 μ, 287° to 1772°; black-body tests (cavity against electric body at about 650 abs: within few per cent).
+- p. 171: Table II, column heads "Wellenlänge | 12,3 μ | 13,3 μ | 15 μ | 16,5 μ | 17,9 μ"; row "E_beob. − E_ber." (per cent of observed, highest temperature): 40, 42, 44, 46, 50; row c: 24800, 25300, 28600, 30400, 31700. c found from straight lines through 1638° and 1193°. "Es ist somit erwiesen, dass die Wien-Planck'sche Spectralgleichung die von uns gemessene schwarze Strahlung für das Gebiet von 12 μ bis 18 μ nicht darstellt."
+- p. 172: c "nicht als eine „Naturconstante“ betrachtet werden darf"; the precision claimed by Paschen and Wanner "ist illusorisch". "B. Aufsuchung der Spectralgleichung." Fig. 2: (7) log E = f(T).
+- p. 173: (8) $E = CT^{5-\mu}\lambda^{-\mu}e^{-c/(\lambda T)^{\nu}}$, $C = E_mT^{-5}(\lambda_mT)^{\mu}e^{\mu/\nu}$, $c = \frac{\mu}{\nu}(\lambda_mT)^{\nu}$ (Lummer and Jahnke, Ann. d. Phys. 3, 283, 1900). Wien: μ=5, ν=1; Thiesen: μ=4,5, ν=1; Rayleigh: μ=4, ν=1.
+- p. 174: pairs (5; 0,9), (4,5; 1,0), (4; 1,2) fit the fluorite data; so Wien-Planck (5;1) and Rayleigh (4;1) are excluded from the "brauchbaren" [footnote: Lord Rayleigh, Phil. Mag. 49, 539-540, 1900]. Best shape: (4; 1,3). "aus der Form einer Isochromate lassen sich auf die Gültigkeit der Spectralgleichung nur negative, keine positiven Schlüsse ziehen."
+- p. 175: absolute scale. Prism absorption factors (Rubens-Trowbridge): 12,3 μ 1,01; 13,3 1,02; 15,0 1,10; 16,5 1,16; 17,9 1,35. Slit correction left out. Residual-ray methods (Beckmann; Paschen-Wanner's photometry) "können für sich allein nicht zur Bestätigung bez. Aufstellung der Spectralgleichung dienen" (they give no ratio of absolute energies between wavelengths).
+- p. 176: λ_mT = 2940, maximum at 10,25 μ for 287°; sylvite series matched to fluorite scale on the 11-13 μ piece of the 287° curve. Fig. 3 (p. 177): isotherm 1650°, with Rayleigh, Thiesen, Wien curves and the (4; 1,3) points.
+- p. 178: Table III (full). Columns 12,3 μ | 13,25 μ | 15 μ | 16,5 | 17,9 μ; rows per temperature: beobachtet / μ=4;ν=1,3 / Thiesen / W. Wien.
+
+| T | 12,3 | 13,25 | 15 | 16,5 | 17,9 |
+|---|---|---|---|---|---|
+| 287 | 0,040 0,040 0,040 0,039 | 0,038 0,037 0,037 0,036 | 0,030 0,031 0,032 0,030 | 0,023 0,026 0,028 0,026 | 0,020 0,022 0,024 0,022 |
+| 373 | 0,099 0,104 0,107 0,107 | 0,088 0,090 0,095 0,094 | 0,066 0,070 0,074 0,074 | 0,050 0,055 0,060 0,060 | 0,041 0,045 0,049 0,049 |
+| 700 | 0,49 0,51 0,57 0,47 | 0,40 0,41 0,45 0,36 | 0,26 0,27 0,31 0,23 | 0,18 0,18 0,22 0,16 | 0,14 0,15 0,17 0,12 |
+| 1095 | 1,11 1,11 1,24 0,85 | 0,87 0,86 0,95 0,63 | 0,52 0,56 0,60 0,38 | 0,37 0,40 0,42 0,26 | 0,27 0,29 0,30 0,18 |
+| 1200 | 1,29 1,28 1,41 0,93 | 1,00 0,99 1,08 0,69 | 0,59 0,63 0,68 0,42 | 0,42 0,45 0,47 0,28 | 0,31 0,33 0,34 0,19 |
+| 1492 | 1,78 1,75 1,87 1,11 | 1,35 1,34 1,41 0,81 | 0,80 0,85 0,87 0,48 | 0,56 0,60 0,60 0,31 | 0,41 0,43 0,43 0,22 |
+| 1650 | 1,96 2,01 2,11 1,23 | 1,52 1,53 1,58 0,89 | 0,92 0,96 0,97 0,52 | 0,63 0,67 0,66 0,34 | 0,46 0,48 0,48 0,23 |
+
+- p. 179: the sentence. "Die aus der Wien-Planck'schen Formel berechneten Werte sind in die Tab. III nur aufgenommen um zu zeigen, dass diese Gleichung auch bei den langen Wellen die schwarze Strahlung für niedere Temperaturen darstellt, während sie, wie schon erwähnt, bei den hohen Temperaturen vollständig versagt." Rayleigh's equation drops out because it fits the short-wave curves worse than Wien's. Thiesen's formula is inferior to (4; 1,3) at long waves.
+- p. 180: result: black radiation from 1 to 18 μ is best given by (8) with μ = 4, ν = 1,3; "Vielleicht ist der wahre Wert von ν nicht genau 1,3, sondern etwas kleiner."
+
+### Lummer and Pringsheim 1900: Dispute in print (class: judgement in print)
+Against Paschen and Wanner (p. 172): their precision is illusory; against Wanner (p. 171): the electric black body is black. No reply in this text.
+
+### Rayleigh, June 1900: Page map
+**p. 539.** Complete radiation: that of an ideally black body, "according to Stewart and Kirchhoff is a definite function of the absolute temperature θ and the wave-length λ" (footnote: "Stewart's work appears to be insufficiently recognized upon the Continent."). (1) $\theta^5\phi(\theta\lambda)\,d\lambda$ (Boltzmann, W. Wien; footnote: Phil. Mag. xlv, p. 522, 1898). (2) Wien: $c_1\lambda^{-5}e^{-c_2/\lambda\theta}d\lambda$; "viewed from the theoretical side the result appears to me to be little more than a conjecture. It is, however, supported upon general thermodynamic grounds by Planck" (footnote: Wied. Ann. vol. i. p. 74 (1900)). Paschen: c2 = 14,455 (μ, centigrade degrees absolute). Objection: "the implication that as the temperature is raised, the radiation of given wave-length approaches a limit"; at λ = 60 μ (Rubens, rays reflected from sylvin) "for temperatures over 1000° (absolute) there would be but little further increase of radiation". (Agent: c2/(λθ) = 0.241 at 1000°, so the limit is 1.27 times the value at 1000°.) "The question is one to be settled by experiment; but in the meantime I venture to suggest a modification of (2), which appears to me more probable à priori. Speculation upon this subject is hampered by the difficulties which attend the Boltzmann-Maxwell doctrine of the partition of energy."
+**p. 540.** "According to this doctrine every mode of vibration should be alike favoured; and although for some reason not yet explained the doctrine fails in general, it seems possible that it may apply to the graver modes." One dimension: stretched string, frequencies as 1, 2, 3, ...; energy between k and k + dk "(when k is large enough) represented by dk simply". Three dimensions: "cubical mass of air" ('Theory of Sound,' § 267): [p540-a] $k^2 = p^2+q^2+r^2$; points (p,q,r) on a cubic array; number with k in (k, k+dk) "proportional to the volume of the corresponding spherical shell, may be represented by $k^2dk$". "If we apply this result to radiation, we shall have, since the energy in each mode is proportional to θ," (3) $\theta k^2 dk$, or (4) $\theta\lambda^{-4}d\lambda$. "It may be regarded as some confirmation of the suitability of (4) that it is of the prescribed form (1)." "The suggestion is that (4) rather than, as according to (2), (5) $\lambda^{-5}d\lambda$ may be the proper form when λθ is great." (6) $c_1\theta\lambda^{-4}e^{-c_2/\lambda\theta}d\lambda$; (7) $c_1\theta k^2e^{-c_2k/\theta}dk$ ("as is probably to be preferred"). "Whether (6) represents the facts of observation as well as (2) I am not in a position to say. It is to be hoped that the question may soon receive an answer at the hands of the distinguished experimenters who have been occupied with this subject."
+
+### Rayleigh, June 1900: The note of 1902 (reprint, p. 485; a later addition, type R of the author)
+"* [1902. This is what I intended to emphasize. Very shortly afterwards the anticipation above expressed was confirmed by the important researches of Rubens and Kurlbaum (Drude Ann. iv. p. 649, 1901), who operated with exceptionally long waves. The formula of Planck, given about the same time, seems best to meet the observations. According to this modification of Wien's formula, $e^{-c_2/\lambda\theta}$ in (2) is replaced by $1\div(e^{c_2/\lambda\theta}-1)$. When λθ is great, this becomes λθ/c2, and the complete expression reduces to (4).]"
+The note is attached to "when λθ is great", not to (6). The reduction is correct: (2) then gives (c1/c2) θλ^-4.
+
+### Rayleigh, June 1900: Persons and links
+Planck: named once, p. 539 (judgement in print, one way). Stewart, Kirchhoff, Boltzmann, Wien, Paschen, Rubens: named. No letter.
+
+### Rayleigh, June 1900: Step 5 row B:Rayleigh:R5
+Confirmed at the first printing (values: (3), (4), (6), (7); "graver modes"; no constant; guess). Refinement: Rayleigh states two things: the suggestion proper is λ^-4 against λ^-5 at large λθ (the 1902 note says "This is what I intended to emphasize"); the exponential is added "If we introduce". "Rayleigh's law of June 1900" with an infinite total: (6) has a finite integral over λ (c1θ∫λ^-4 e^{-c2/λθ}dλ = 2c1θ^4/c2^3); only (4) alone diverges (agent's algebra). Do not say that the 1900 paper found an ultraviolet divergence: the paper says nothing on the total.
+
+### Rayleigh, June 1900: Step 5 row 13 ("Rayleigh, 1900, corrected by Jeans 1905")
+The June 1900 text has no coefficient: confirmed. Jeans 1905 and Einstein 1905 not opened here (chapter 36).
+
+### Rayleigh, January 1900: Page map
+- p. 98: law "enunciated first by Waterston" ; "no two writers are fully agreed". Subject: Maxwell's paper of 1879; objections by Kelvin, Bryan, "in a minor degree by Prof. Boltzmann and myself". Kelvin quoted (1891): no proof, "seems to me inexplicable".
+- pp. 98-100: Rayleigh's note of April 1892 (justified Maxwell; Hamilton's principal function); Kelvin's test case of three bodies A, B, C (May 1892); Watson, Burbury, Poincaré, Bryan. Rayleigh's refutation (p. 100): a potential may lengthen the time in which A has the energy; "the possession of potential energy may involve no deduction from the full share of kinetic energy".
+- pp. 101-103: (1) $dq'_1\ldots dp'_n = dq_1\ldots dp_n$; proof for a particle in a plane: (2)-(8), $S=\int_{t'}^{t}(T-V)dt$, $\delta S = u\delta x+v\delta y-u'\delta x'-v'\delta y'$; (9)-(12) steady distributions; "Maxwell's assumption".
+- pp. 104-106: one dimension (13)-(18): f(E)dx du; two dimensions (19)-(25): the two determinants equal (21); $f(E)\,dx\,dy\,du\,dv$, "necessary" only if all phases of equal energy lie on one path. Under (23) equipartition between u and v "is evident from symmetry".
+- pp. 107-109: spatial distribution (26)-(32); extension to time averages needs Maxwell's assumption; (33) $f(E)\,dq_1\ldots dp_n$. Disagreement with Boltzmann's view that Maxwell erred on coordinates.
+- pp. 110-111: (34)-(38): coordinates for a given configuration with $T=\tfrac12\sum p_r^2$; (36) mean of p_r² is the same for all r: "for each the mean value of ½p² is 1/n of the mean value of T". Limits of Maxwell's assumption: the system "will traverse every other phase (consistent with the energy condition) before returning to the initial phase".
+- pp. 112-113: (39)-(50): (42) one momentum: $\frac{\Gamma(n/2)}{\Gamma(1/2)\Gamma(n/2-1/2)}\{1-p_1^2/2T\}^{n/2-3/2}\,dp_1/\sqrt{2T}$; (44)-(45) limit $e^{-p^2/4K}dp/(\sqrt{2\pi}\sqrt{2K})$; (47) Maxwell's form, "not correctly stated" (p. 112); (48) Rayleigh's $\frac{1}{\sqrt{2\pi}}\frac{1}{2\sqrt{kK}}e^{-k/2K}dk$. Agent's check: (39)-(42), (44), (45), (48) correct.
+- pp. 114-116: application to a gas; a single system approximates the law "for the greater part of the time"; (51) $\{E-V\}^{n/2-1}dq$; (52) $\approx E^{n/2-1}e^{-V/2K}$ (Maxwell); gravity $e^{-gz/2K}$.
+- pp. 116-117: statistical character of the second law: Kelvin, Boltzmann, Maxwell; Culverwell's reversibility difficulty, Boltzmann's reply (Nature li, p. 413, 1895) "upon the whole I think satisfactorily"; local reversals; Maxwell's being.
+- pp. 117-118: the specific heats (below).
+- Prints checked: (31) on p. 107 writes dx dy for the three-dimensional case where dx dy dz is meant (misprint, agent's reading); p. 110 the line "p_1 = q̇_1" has a broken letter.
+
+### Rayleigh, January 1900: What it says of the specific heats (pp. 117-118), word for word
+p. 117: "The difficulties connected with the application of the law of equal partition of energy to actual gases have long been felt. In the case of argon and helium and mercury vapour the ratio of specific heats (1·67) limits the degrees of freedom of each molecule to the three required for translatory motion. The value (1·4) applicable to the principal diatomic gases gives room for the three kinds of translation and for two kinds of rotation. Nothing is left for rotation round the line joining the atoms, nor for relative motion of the atoms in this line. Even if we regard the atoms as mere points, whose rotation means nothing, there must still exist energy of the last-mentioned kind, and its amount (according to the law) should not be inferior."
+"We are here brought face to face with a fundamental difficulty, relating not to the theory of gases merely, but rather to general dynamics." A constraint (rigid body, inextensible string) is allowed in dynamics where its violation needs much potential energy; (p. 118) "But the law of equal partition disregards potential energy. However great may be the energy required to alter the distance of the two atoms in a diatomic molecule, practical rigidity is never secured ... The two atoms, however related, remain two atoms, and the degrees of freedom remain six in number."
+Last paragraph, p. 118: "What would appear to be wanted is some escape from the destructive simplicity of the general conclusion relating to partition of kinetic energy, whereby the energy of motions involving larger amounts of potential energy should be allowed to be diminished in consequence. If the argument, as above set forth after Maxwell, be valid, such escape must involve a repudiation of Maxwell's fundamental postulate as practically applicable to systems with an immense number of degrees of freedom."
+(Agent: γ = 1 + 2/f gives f = 3 for 1·67 and 5 for 1·4.)
+
+### Rayleigh, January 1900: Class and step 5 row B:Rayleigh:R8
+CORRECTED. The paper is, by its own words, a defence and development of Maxwell's deduction ("The main purpose of this paper is now accomplished", p. 116, after the dynamics and the gas application). The specific-heat difficulty is in the closing "few remarks upon some general aspects", pp. 117-118. Mathematics: derivation (Liouville-type invariance, equipartition under Maxwell's postulate). The radiation problem is NOT named. The link to radiation is made only in the June paper (P3), which speaks of "difficulties which attend the Boltzmann-Maxwell doctrine" and of "graver modes", without a citation of the January paper.
+
+### Rayleigh, January 1900: For the chapter
+A quote for the "escape" sentence belongs to specific heats, not to radiation. Do not present it as a call for quanta.
+
+### Rayleigh, January 1900: Seen beside it (OCR only)
+S. H. Burbury, "XVII. The Law of Partition of Kinetic Energy", same volume (starts near p. 226), opens "Lord Rayleigh's article seems to raise the question what is the enunciation of the Maxwell-Boltzmann law". Not read; a reply by Rayleigh was not searched.
+
+### Rubens and Kurlbaum, 1901: Page map and formulas
+- pp. 649-652: (1) Wien $E=C\lambda^{-5}e^{-c/\lambda T}$; Lummer, Pringsheim, Jahnke objected to the molecular-kinetic part. Paschen finds agreement, L&P deviations; L&P needed c = 13900, 14500, 15000, 15400, 16400 at 1,2, 2, 3, 4, 5 μ; at 12,3 μ c from 14200 to 24000, at 17,9 μ from 17200 to 27600. Footnote p. 650: Paschen has meanwhile found deviations too (Ann. d. Phys. 4, p. 277, 1901). (2) Thiesen $C\lambda^{-5}\sqrt{\lambda T}e^{-c/\lambda T}$; (3) Rayleigh, written as $C\lambda^{-5}\lambda T e^{-c/\lambda T}$; (4) Lummer-Jahnke; (4a) with μ=4, ν=1,3; (5) Planck $C\lambda^{-5}/(e^{c/\lambda T}-1)$, "nähert sich für kurze Wellen und tiefe Temperaturen der Wien'schen, für lange Wellen und hohe Temperaturen der Lord Rayleigh'schen Gleichung". Footnote 3: c = 5, 4,5, 4, μ/ν·(λ_mT)^ν, 4/1,3 (λ_mT)^1,3, 4,965 times λ_mT for (1)-(5). Isochromate at large λT: Wien E → const., Thiesen ∝ √T, Rayleigh, Lummer-Jahnke, Planck ∝ T.
+- p. 653: residual rays ("Reststrahlen") reach longer waves than a prism; Lord Rayleigh pointed out that they suit the test. Beckmann (Tübingen 1898) had measured them "auf Veranlassung des einen von uns" with 4 fluorite surfaces; maxima 24,0 μ and 31,6 μ, treated as two homogeneous kinds; p. 654: the second has its relative strength raised "im Verhältnis 1,2^4 = 2,0".
+- p. 654: Beckmann needed c = 26000; range too small (solid CO2 to about 600° C). The authors: fluorite, rock salt (mean 51,2 μ), also quartz and marble; λT "um das Dreifache" beyond spectral measurements.
+- pp. 655-656: apparatus (Fig. 1): black body K, water-cooled diaphragms D1 (1 cm, 20° C) and D2, double-walled shutter S, reflecting crystal surfaces P, silvered concave mirror M, thermopile T in a closed case; armoured galvanometer (du Bois and Rubens). Marble dropped (water-vapour band). Fluorite and quartz: 4 surfaces (at 1472° C the impurity 2,5 per cent, measured and corrected). Rock salt: 5 surfaces gave 10 per cent impurity at 600° C, a sixth reduced it to about 1/20; at 1474° C again nearly 8 per cent; measured with a rock-salt plate (absorbs the residual rays, passes 90 per cent of the impurity) and subtracted.
+- pp. 657-658: black bodies, all used before at the Physikalisch-Technische Reichsanstalt: I liquid air outside; II solid CO2 and ether; III steam; IV electric, 300-1500° C (all fluorite work), opening 12 mm; V Marquardt-mass cylinder 10 cm × 7 cm with platinum band; VI iron, nickel spiral, to 600° C (300-600 used). IV's deflections are 7,5 times smaller and multiplied by that factor, fixed by forced equality of IV and V near 1000°. Temperatures of the electric bodies: Le Chatelier thermocouple on Holborn and Day's determinations.
+- pp. 659-660: Figs. 2-4 (deflection against t). Fig. 2: four independent fluorite series on different days; one with a 2 mm sylvite plate (cuts the long band), matched by the constant factor 2,80. Figure legends mark Beckmann's points, the series with and without sylvite, the black bodies.
+- pp. 660-662: all curves and data are matched at 1000° C "mit Rücksicht darauf, dass die Abweichungen zwischen Theorie und Experiment möglichst klein erscheinen. Würden sämtliche Curven bei der höchsten Temperatur (t = 1500° C.) zur Coincidenz gebracht, so wären die Abweichungen bedeutend grösser." Ordinates are about the rock-salt deflections in mm at 1000°. p. 662: for fluorite, "zwischen 0° und 1500° wächst die Reststrahlung innerhalb der Fehlergrenze proportional mit der Temperaturdifferenz zwischen dem strahlenden und dem bestrahlten Körper"; same for rock salt. Quartz: residual rays at 8,50 and 9,02 (table: 9,05) μ, computed as one band 8,85 μ; a third band at 21,5 μ removed with 1 cm rock salt.
+- p. 663: Beckmann's points agree; his were all with one black body, theirs (-80 to 600°) with three.
+- p. 665: rock salt at liquid-air temperature: observed about one fifth of Wien's value; the 194 mm observed at 1474° already reaches Wien's limit for infinite temperature.
+- p. 666: conclusion, verbatim: "Jedenfalls scheint uns aus den vorliegenden Beobachtungen hervorzugehen, dass nur solche Formeln geeignet sind, die Strahlung E des schwarzen Körpers in ihrer Abhängigkeit von der Wellenlänge λ und der Temperatur T richtig wiederzugeben, bei welchen der Wert von E für sehr grosse Wellenlängen und sehr hohe Temperaturen proportional mit T wächst, wie dies in den Formeln von Lord Rayleigh, Lummer-Jahnke (für μ = 4) und Planck der Fall ist. Von diesen drei Gleichungen können allerdings nur die beiden zuletzt genannten in Frage kommen, da die Rayleigh'sche Formel, wie die Herren Lummer und Pringsheim gezeigt haben, in dem Gebiet kurzer Wellenlängen versagt. Auch zeigt sie gegenüber unseren Beobachtungen erhebliche systematische Abweichungen. Zur Wiedergabe unserer Beobachtungen sind die Gleichungen (4a) und (5) beide wohl geeignet, doch verdient die Planck'sche ihrer grösseren Einfachheit wegen den Vorzug." Footnote 1: meanwhile Planck derived his formula (Verh. 2, 237-245; Ann. 4, 553).
+
+### Rubens and Kurlbaum, 1901: Tables (complete; columns: t °C | T | E beob. | E nach Wien | Thiesen | Rayleigh | Lummer u. Jahnke | Planck)
+Tabelle I, "Reststrahlen von Flussspat. λ = 24,0 μ und 31,6 μ."
+| t | T | beob. | Wien | Thiesen | Rayl. | LJ | Planck |
+|---|---|---|---|---|---|---|---|
+| -273 | 0 | - | -42,4 | -20,7 | -10,7 | -17,8 | -15,4 |
+| -188 | 85 | -15,5 | -41,0 | -20,2 | -10,5 | -17,5 | -15,0 |
+| -80 | 193 | -9,4 | -26,8 | -14,0 | -7,4 | -11,5 | -9,3 |
+| +20 | 293 | 0 | 0 | 0 | 0 | 0 | 0 |
+| +250 | 523 | +30,3 | +50,6 | +35,7 | +25,3 | +30,0 | +28,8 |
+| +500 | 773 | +64,3 | +88,9 | +71,8 | +58,3 | +64,5 | +62,5 |
+| +750 | 1023 | +98,3 | +114,5 | +104 | +94,4 | +98 | +96,7 |
+| +1000 | 1273 | +132 | +132 | +132 | +132 | +132 | +132 |
+| +1250 | 1523 | +167 | +145 | +157,5 | +174,5 | +167 | +167,5 |
+| +1500 | 1773 | +201,5 | +155 | +181 | +209 | +201 | +202 |
+| ∞ | ∞ | - | +226 | +∞ | +∞ | +∞ | +∞ |
+
+Tabelle II, "Reststrahlen von Steinsalz. λ = 51,2 μ."
+| t | T | beob. | Wien | Thiesen | Rayl. | LJ | Planck |
+|---|---|---|---|---|---|---|---|
+| -273 | 0 | - | -121,5 | -44 | -20 | -27 | -23,8 |
+| -188 | 85 | -20,6 | -107,5 | -40 | -19 | -24,5 | -21,9 |
+| -80 | 193 | -11,8 | -48,0 | -21,5 | -11,5 | -13,5 | -12,0 |
+| +20 | 293 | 0 | 0 | 0 | 0 | 0 | 0 |
+| +250 | 523 | +31,0 | +63,5 | +40,5 | +28,5 | +31 | +30,4 |
+| +500 | 773 | +64,5 | +96 | +77 | +62,5 | +65,5 | +63,8 |
+| +750 | 1023 | +98,1 | +118 | +106 | +97 | +99 | +97,2 |
+| +1000 | 1273 | +132 | +132 | +132 | +132 | +132 | +132 |
+| +1250 | 1523 | +164,5 | +141 | +154 | +167 | +165,5 | +166 |
+| +1500 | 1773 | +196,8 | +147,5 | +175 | +202 | +198 | +200 |
+| ∞ | ∞ | - | +194 | +∞ | +∞ | +∞ | +∞ |
+
+Tabelle III, "Reststrahlen von Quarz. λ = 8,85 μ."
+| t | T | beob. | Wien | Thiesen | Rayl. | LJ | Planck |
+|---|---|---|---|---|---|---|---|
+| -273 | 0 | - | -1,96 | -1,40 | -1,00 | -1,53 | -1,41 |
+| -173 | 100 | -1,6 | -1,96 | -1,40 | -1,00 | -1,53 | -1,41 |
+| -73 | 200 | -1,5 | -1,82 | -1,30 | -0,92 | -1,42 | -1,31 |
+| +27 | 300 | - | +0,10 | +0,12 | +0,10 | +0,18 | +0,1 |
+| +100 | 373 | +3,4 | +4,07 | +3,06 | +2,21 | +3,5 | +3,0 |
+| +227 | 500 | +13,5 | +16,5 | +12,61 | +9,60 | +13,5 | +12,4 |
+| +527 | 800 | +53,5 | +60,5 | +53,4 | +44,3 | +53,2 | +50,3 |
+| +827 | 1100 | +102 | +107,0 | +102,3 | +96,7 | +102 | +99,8 |
+| +1000 | 1273 | +132 | +132 | +132 | +132 | +132 | +132 |
+| +1127 | 1400 | +154 | +147,7 | +154,6 | +160 | +154 | +154,6 |
+| +1427 | 1700 | +212,5 | +182,3 | +206,5 | +229 | +210 | +213,5 |
+
+### Rubens and Kurlbaum, 1901: Persons
+Planck (formula, after their work was essentially done), Rayleigh, Thiesen, Lummer, Pringsheim (spoke for them at Aachen on fluorite), Jahnke, Wien, Paschen, Wanner, Beckmann (tie: "auf Veranlassung des einen von uns"), Holborn, Day, du Bois, Aschkinass, Nichols, Trowbridge. No visit to Planck, no letter, no thanks to Planck in this paper.
+
+### Rubens and Kurlbaum, 1901: Step 5 material, row Rubens-Kurlbaum
+"Residual rays of fluorite and rock salt (24 μm to 51 μm), -188 to 1500° C: the intensity is linear in T at long waves": confirmed with limits: fluorite is 24,0 and 31,6 μm, rock salt 51,2 μm; also quartz 8,85 μm; linear above about 0° C, curved below. "The measurement that Planck's October formula was made to fit": the paper shows the order (measurements done first; Pringsheim reported fluorite on 18 September), Planck's p. 202 names them as confirmation of L&P; no print of 1900 that was read says that Planck fitted the formula to them (Hettner 1922, a recollection, describes that link).
+
+### Rubens and Kurlbaum, 25 October 1900: Session abstract, p. 927, verbatim
+"Die Verfasser prüfen die verschiedenen für die Strahlung des Kirchhoff'schen schwarzen Körpers vorgeschlagenen Intensitätsformeln, indem sie die Abhängigkeit der Strahlungsintensität von der Temperatur für eine bestimmte grosse Wellenlänge zwischen -190° und +1500° untersuchen. Sie wenden dabei die beiden nach mehrfacher Reflexion an Flussspat oder an Steinsalz bleibenden Reststrahlen an und finden, dass die von Lummer und Pringsheim sowie die soeben von Planck gegebene Formel ihre Beobachtungen am besten darstellen."
+
+### Rubens and Kurlbaum, 25 October 1900: Page map
+- pp. 929-931: formulas (1) Wien, (2) Thiesen, (3) Rayleigh, (4) and (4a) Lummer-Jahnke, (5) Planck. p. 929 names Planck first for the new derivation of Wien's law ("Neuerdings ist Hr. M. Planck ... zu einer neuen Herleitung des Wien'schen Gesetzes gelangt").
+- p. 930, on Rayleigh, verbatim: "Fernerhin hat Lord Rayleigh vor einigen Monaten das Wien'sche Strahlungsgesetz kurz discutirt und dasselbe aus dem Grunde für unwahrscheinlich erklärt, weil es für unendlich hohe Temperaturen nur endliche Werthe der Strahlung für jede Wellenlänge ergiebt." Footnote: Phil. Mag. 49, p. 539, 1900.
+- p. 931, verbatim: "Endlich hat Hr. M. Planck, nachdem unsere Versuche bereits abgeschlossen waren, eine 5. Formel gegeben". Footnote 2: "M. Planck, Berichte der Deutschen Phys. Ges. II, vorgetragen am 19. October 1900." The Annalen text of 1901 (p. 652) reads "im wesentlichen bereits abgeschlossen".
+- pp. 932-936: residual rays, Beckmann, apparatus, six black bodies (the same as in the Annalen paper). p. 935, footnote 1, on the bodies used before at the Reichsanstalt: "O. Lummer und F. Kurlbaum, Verhandlungen der Berliner Phys. Ges. 17 S. 106, 1898 und Thätigkeitsbericht der Phys. Techn. Reichsanst. 1899, S. 38."
+- pp. 936-939: Figs. 2 and 3 (fluorite, rock salt), matched at 1000° C.
+- p. 940: Tabelle I (fluorite). p. 941: Tabelle II (rock salt) and the conclusion.
+- No quartz measurements and no Tabelle III. The quartz series is in the Annalen paper only.
+- Tables I and II were read on the image row by row. Every cell equals the 1901 Tables I and II, including the two cells that the check flags (174,5 and 96).
+
+### Rubens and Kurlbaum, 25 October 1900: Tables of 1900 (complete; columns: t °C | T | E beob. | E nach Wien | Thiesen | Rayleigh | Lummer u. Jahnke | Planck)
+Tabelle I, "Reststrahlen von Flussspat. λ = 24,0 μ und 31,6 μ."
+| t | T | beob. | Wien | Thiesen | Rayl. | LJ | Planck |
+|---|---|---|---|---|---|---|---|
+| -273 | 0 | - | -42,4 | -20,7 | -10,7 | -17,8 | -15,4 |
+| -188 | 85 | -15,5 | -41,0 | -20,2 | -10,5 | -17,5 | -15,0 |
+| -80 | 193 | -9,4 | -26,8 | -14,0 | -7,4 | -11,5 | -9,3 |
+| +20 | 293 | 0 | 0 | 0 | 0 | 0 | 0 |
+| +250 | 523 | +30,3 | +50,6 | +35,7 | +25,3 | +30,0 | +28,8 |
+| +500 | 773 | +64,3 | +88,9 | +71,8 | +58,3 | +64,5 | +62,5 |
+| +750 | 1023 | +98,3 | +114,5 | +104 | +94,4 | +98 | +96,7 |
+| +1000 | 1273 | +132 | +132 | +132 | +132 | +132 | +132 |
+| +1250 | 1523 | +167 | +145 | +157,5 | +174,5 | +167 | +167,5 |
+| +1500 | 1773 | +201,5 | +155 | +181 | +209 | +201 | +202 |
+| ∞ | ∞ | - | +226 | +∞ | +∞ | +∞ | +∞ |
+
+Tabelle II, "Reststrahlen von Steinsalz. λ = 51,2 μ."
+| t | T | beob. | Wien | Thiesen | Rayl. | LJ | Planck |
+|---|---|---|---|---|---|---|---|
+| -273 | 0 | - | -121,5 | -44 | -20 | -27 | -23,8 |
+| -188 | 85 | -20,6 | -107,5 | -40 | -19 | -24,5 | -21,9 |
+| -80 | 193 | -11,8 | -48,0 | -21,5 | -11,5 | -13,5 | -12,0 |
+| +20 | 293 | 0 | 0 | 0 | 0 | 0 | 0 |
+| +250 | 523 | +31,0 | +63,5 | +40,5 | +28,5 | +31 | +30,4 |
+| +500 | 773 | +64,5 | +96 | +77 | +62,5 | +65,5 | +63,8 |
+| +750 | 1023 | +98,1 | +118 | +106 | +97 | +99 | +97,2 |
+| +1000 | 1273 | +132 | +132 | +132 | +132 | +132 | +132 |
+| +1250 | 1523 | +164,5 | +141 | +154 | +167 | +165,5 | +166 |
+| +1500 | 1773 | +196,8 | +147,5 | +175 | +202 | +198 | +200 |
+| ∞ | ∞ | - | +194 | +∞ | +∞ | +∞ | +∞ |
+
+### Rubens and Kurlbaum, 25 October 1900: Conclusion, p. 941, verbatim (last sentence)
+"Zur Wiedergabe der Lummer-Pringsheim'schen Beobachtungen, sowie der unserigen, sind die Gleichungen (4a und 5) beide wohl geeignet, doch verdient die Planck'sche, falls sie dasselbe leistet, ihrer grösseren Einfachheit wegen den Vorzug."
+
+The condition "falls sie dasselbe leistet" matters: on 25 October the authors did not assert that Planck's formula represents the Lummer-Pringsheim data as well as (4a).
+
+### Rubens and Kurlbaum, 25 October 1900: p. 940, on the other formulas
+"Ein Blick auf die Curven der Figuren 2 und 3 lehrt, dass keine der Formeln von Wien, Thiesen und Lord Rayleigh im Stande ist, die Beobachtungen innerhalb der Grenze der Versuchsfehler wiederzugeben. Am besten schliesst sich noch die Rayleigh'sche Formel unseren Beobachtungen an".
+
+
+## 5. Chains, measured findings and checks
+
+### Planck, 19 October 1900: Chain to the formula (the print gives no integration; every step below is the agent's algebra)
+1. [p203-d], with $1/[U(\beta+U)] = \beta^{-1}[1/U - 1/(\beta+U)]$: $dS/dU = (\alpha/\beta)\ln[U/(\beta+U)] + K$.
+2. Constant K (gap, not stated in the print): 1/T → 0 for U → ∞ gives K = 0.
+3. [p204-a]: $1/T = -(\alpha/\beta)\ln(1+\beta/U)$, hence $U = \beta/(e^{-\beta/(\alpha T)} - 1)$. Positive U and finite entropy need β > 0, α < 0 (not stated).
+4. Second integration (not needed for the formula, not printed): $S = -\alpha[(1+U/\beta)\ln(1+U/\beta) - (U/\beta)\ln(U/\beta)]$ + const. Differentiation gives back step 1. This is the form that 14 December and 1901 obtain from counting.
+5. Displacement law [p204-b]: $1/T = f'(U/\nu)/\nu$, so U/ν is a function of ν/T only. Compare step 3: β = b'ν and -β/α = aν/1 with constants, so α is independent of ν. Thus $U = b'\nu/(e^{a\nu/T}-1)$.
+6. To the spectrum: the resonator relation of chapter 33 ($\mathfrak{u} = 8\pi\nu^2 U/c^3$) and $E_\lambda \propto u_\nu\, c/\lambda^2$ give $E_\lambda \propto \lambda^{-5}/(e^{ac/(\lambda T)}-1)$. The c of [p204-c] is ac (a time × temperature times the light speed), not the speed of light.
+7. Limits: U ≪ β gives d²S/dU² → (α/β)/U (Wien, [p203-c]); U ≫ β gives α/U², U ∝ T (Rayleigh form).
+Reader with PhD mathematics: can check 1, 3, 4, 5, 7. A modern proof of [p203-d] does not exist from the premises of this paper: it is a guess (Planck's word: "willkürlich") fitted to Wien's limit and to the long-wave data. Class: regularity with no derivation.
+
+### Lummer and Pringsheim 1900: Measured finding (four items)
+1. Measurement equation: bolometer signal at fixed spectrometer setting, reduced to one scale, plus flap correction, converted to the normal spectrum, times prism-absorption factor, times one matching factor to the fluorite scale.
+2. Data: Tables I-III above; figures 1-3.
+3. Inference: (1) does not hold at 12-18 μ; (8) with (4; 1,3) holds 1-18 μ.
+4. Uncertainty: none stated. Stated limits: slit correction ≤ 5 %; corrections omitted "einige Procente"; air absorption suspected at 15-17,9 μ; isochromate shape tests only negative.
+
+### Lummer and Pringsheim 1900: Checks (check_lp.py, PASS)
+- Tab. III recomputed from (8) with λ_mT = 2940 (p. 176), c = (μ/ν)(2940)^ν, one free scale for each formula. Median and worst deviation of the PRINTED computed columns from the formulas (a check of the print, not of the fit; corrected 2026-12-22): Lummer-Jahnke (μ=4, ν=1,3) 0,574 %, -10,2 % (700 K, 16,5 μm); Thiesen 0,445 %, -3,3 % (1095 K, 17,9 μm); Wien 1,195 %, +14,8 % (373 K, 17,9 μm).
+- Table II percentages recomputed from Table III at 1650 K: 37, 41, 43, 46, 50; printed 40, 42, 44, 46, 50 (Table II belongs to the highest temperature, about 1772 K).
+- Probable misprint: Lummer-Jahnke at 700 K, 16,5 μm printed 0,18; computed 0,20.
+- Modern check by the agent (not in the source): the Planck form on the observed values of Table III, one free scale. Median deviation 3,4 % at c = 13000, 3,7 % at 14000, 5,8 % at 14700 (= 5 x 2940; range -10 % to +20 %), 6,4 % at 15000. Ratio 1650 K / 287 K at 12,3 μm: observed 49, Planck form 59,6, Lummer-Jahnke 50, Wien 31,5. Against the observed values, with one free scale (added 2026-12-22, `plan_numbers.py`): median 3,0 % for Lummer-Jahnke (range -8,3 to +8,8), 3,7 % for Thiesen, 22 % for Wien; the Planck form 3,9 % at 14000 (range -10,4 to +4,9) and 6,1 % at 14700. So with c = 5 x 2940 the Planck form fits about half as well as Lummer-Jahnke; with c near 14000 the two are near each other.
+
+### Rayleigh, June 1900: Chain
+1. Premise A: each mode of vibration gets equal energy, proportional to θ (Boltzmann-Maxwell doctrine). Premise B, a hope and not a proof: the doctrine "may apply to the graver modes".
+2. Premise C: radiation may be treated like the vibrations of air in a cube (analogy; no electromagnetic cavity, no walls, no polarisation).
+3. Count: lattice points in a shell, ∝ k² dk. Product with θ: (3). Change of variable k = 1/λ, |dk| = λ^-2 dλ: (4). Exact.
+4. Check: θλ^-4 = θ^5 (θλ)^-4, form (1). Exact.
+5. Guess: the factor e^{-c2/λθ} "If we introduce the exponential factor". No argument is given for it in (6); it tends to 1 for λθ large, so (4) is kept there.
+No constant: the print writes proportionalities; (6) and (7) carry a free c1. The energy per mode is never written as a number times θ, and the lattice count is not normalised.
+Modern proof (modern, not from the source): cube of side L, perfectly reflecting; standing waves with positive p,q,r, |n| = 2L/λ; only one octant of the shell, times 2 polarisations: 8πL³λ^-4 dλ modes; kθ each gives u_λ dλ = 8πkθλ^-4 dλ. A modern reader must add the boundary problem, the two polarisations and the energy kθ per mode. Class of the 1900 text: derivation (of the θλ^-4 form, under premise A limited by B) plus a guess (exponential).
+
+### Rubens and Kurlbaum, 1901: Recomputation (check_rk.py, PASS)
+Model used, inferred from the tables (the print does not state it): E(T) = K [f(T) - f(293 K)], K fixed by E(1273) = 132, c from λ_mT = 2890; for fluorite f = f(24,0) + 2,0 f(31,6). With this the printed columns are reproduced (fluorite rms 0,93; limit for Wien 226,2 against printed 226; rock salt limit 194,6 against 194).
+Flagged cells (misprint or author's computing slip; the agent cannot tell which):
+- Tab. I, Rayleigh, 1523 K: printed 174,5; computed 169,8.
+- Tab. II, Wien, 773 K: printed 96; computed 98,3.
+- Tab. III, Thiesen, 800 K: printed 53,4; computed 52,1.
+Rounding elsewhere: within about 1,5 units.
+
+### Rubens and Kurlbaum, 1901: Measured finding (four items)
+1. Measurement equation: deflection D(T) = K [∫_band (E_λ(T) - E_λ(T_shutter)) w(λ) dλ] + impurity; impurity measured with a rock-salt plate and subtracted; series scaled to each other (2,80 for sylvite; 7,5 for body IV); scaled to 132 at 1000° C. (Modern wording, not from the source.)
+2. Data: Tables I-III; Figs. 2-4.
+3. Inference: at fluorite and rock-salt wavelengths the intensity rises linearly with T at high T ("innerhalb der Fehlergrenze"); a fit formula must give E ∝ T at large λ and T; (4a) and Planck's fit; Planck preferred for simplicity.
+4. Uncertainty: none given as a number. Stated: impurity corrections 2,5 per cent (fluorite, 1472°), nearly 8 per cent (rock salt, 1474°); control body IV much less exact; "innerhalb der Fehlergrenze". Agent's bound from the tables: observed minus Planck, rms 1,1 (fluorite), 1,5 (rock salt), 1,5 (quartz) on a scale where 132 = 1000° C, i.e. about 1 per cent of the full value; matching at 1000° makes this a shape test, not an absolute test. Quartz: systematic excess over Planck between 0 and 1000° (their words; +3,2 at 527°, +2,2 at 827°).
+Who measured and who computed: both authors sign; the print does not divide the work. Beckmann's earlier points are converted by the authors.
+No modern value applies (the finding is a shape, not a constant).
+
+
+## 6. Inputs from other persons
+
+| Paper | Input | From | Citation as printed |
+|---|---|---|---|
+| Rayleigh June | c2 = 14,455 | Paschen | named in the text |
+| Rayleigh June | λ = 60 μm | Rubens | rays reflected from sylvin |
+| Rayleigh June | Wien's law support | Planck | Wied. Ann. vol. i. p. 74 (1900) |
+| Lummer-Pringsheim | prism, dispersion, absorption | Rubens; Rubens and Trowbridge | Wied. Ann. 60, 724, 1897 |
+| Lummer-Pringsheim | equation (8) | Lummer and Jahnke | Ann. d. Phys. 3, 283, 1900 |
+| Planck | long-wave result | Kurlbaum and Rubens | told in the session |
+| Planck | deviations | Paschen | letter |
+| Rubens-Kurlbaum | temperature scale | Holborn and Day | Wied. Ann. 68, 817, 1899 |
+| Rubens-Kurlbaum | earlier fluorite points | Beckmann | Inaug.-Dissert. Tübingen 1898 |
+| Rubens-Kurlbaum | black bodies of the Reichsanstalt | Lummer and Kurlbaum | Verh. Berl. Phys. Ges. 17, 106, 1898 (Sitzungsber. p. 935) |
+| Rubens-Kurlbaum | galvanometer | du Bois and Rubens | Ann. d. Phys. 2, 84, 1900 |
+
+The cited pages of these other authors were not opened.
+
+## Ties and dated acts
+
+### Hettner's account of 1922
+G. Hettner, "Die Bedeutung von Rubens Arbeiten für die Plancksche Strahlungsformel", Die Naturwissenschaften 10 (1922), Heft 48, 1 December 1922, pp. 1033-1038. Scan archive.org `sim_naturwissenschaften_1922-12-01_10_48` (p. 1036 = leaf n21). ALL pages 1033-1038 of the article read on the image 2026-12-22 (IMG). Type R: written 22 years after the event. The article states no source for the visit and does not claim that Hettner was present.
+
+p. 1036, verbatim:
+"Als am Sonntag, dem 7. Oktober 1900, Rubens mit seiner Frau bei Planck einen Besuch machte, kam das Gespräch auch auf die Messungen, mit denen Rubens beschäftigt war. Er erzählte, daß bei seinen längsten Wellen das kürzlich von Lord Rayleigh aufgestellte Gesetz: E = c1 (T/λ^4) e^(-c2/λT) gelte. Eine allgemeingültige Strahlungsformel müsse jedenfalls für große λT in diese Form übergehen. Auf dieses Gespräch hin stellte nun Planck sogleich folgende Rechnung an"
+[the calculation, formulas (5) to (9)]
+"Noch an demselben Abend teilte er Rubens diese Formel auf einer Postkarte mit, die dieser am nächsten Morgen erhielt. Ein oder zwei Tage darauf ging Rubens wieder zu Planck und konnte ihm die Nachricht bringen, daß die neue Formel vorzüglich mit seinen Beobachtungen stimme. Am Freitag der folgenden Woche, dem 19. Oktober, berichtete Kurlbaum in der Sitzung der Physikalischen Gesellschaft über Rubens' und seine Strahlungsmessungen, und im Anschluß daran teilte Planck seine Formel mit und zeigte ihre Übereinstimmung mit den Beobachtungen an einigen Zahlenbeispielen."
+
+Translation by the agent (main points): on Sunday 7 October 1900 Rubens and Rubens's wife visited Planck. Rubens said that Rayleigh's recent law held at the longest waves. Planck calculated at once, and sent the formula to Rubens on a postcard the same evening. One or two days later Rubens went to Planck again and reported that the formula agreed very well with the observations.
+
+Limits:
+- The postcard is known to this research only from Hettner. No text of it was read, and no letter between Planck and Rubens or Kurlbaum was opened.
+- Hettner's "Rayleigh law" is formula (4) with the exponential factor. Hettner's footnote says that it is not the later Rayleigh-Jeans law.
+- Hettner says that the law held at the longest waves. On 25 October the authors wrote that Rayleigh's formula does not represent the observations within the errors, although it is the closest of Wien, Thiesen and Rayleigh (p. 940).
+- A different version of the date of the report to Planck exists in the secondary literature (seen only as a search extract: A. Hermann, Phys. Bl. 1995). The original of that version was not opened by this task. Planck's own recollection of 1943 (Rubens called on the morning after 19 October) is in the report `ch34-lives.md`, L34-V05. Do not merge the two.
+
+### Ties found in print
+- Lummer and Pringsheim, Verh. DPG 2, p. 167: "ein vorzügliches, Hrn. Prof. Rubens gehöriges Sylvinprisma". The print states the ownership (type D). The loan is an inference from it; Hettner 1922 states the loan (type R).
+- Rubens and Kurlbaum, Annalen p. 653 and Sitzungsber. p. 932: Beckmann measured "auf Veranlassung des Einen von uns" (tie).
+- Hettner p. 1035 (type R): "mit Hilfe eines von Rubens geliehenen Sylvinprismas" (loan of the prism); Beckmann's thesis was made "auf Veranlassung und unter Leitung von Rubens" (tie).
+- Planck, Verh. 2, p. 237, footnote 2 (14 December): Rubens and Kurlbaum (Sitzungsber. p. 929) have given "eine directe Bestätigung" for very long waves (use of work).
+- Rubens and Kurlbaum, p. 649 footnote 2: Pringsheim presented the fluorite results at Aachen on 18 September 1900 (act).
+
+### Rayleigh and Planck
+One-way citations only, in the prints read. Rayleigh, Phil. Mag. 49 (June 1900), p. 539, cites Planck. Planck's text of 19 October does not cite Rayleigh. No letter and no meeting was found. This research did not search the Rayleigh or Planck archives. A citation is not a tie.
+
+## 7. Step 5 rows
+
+| Row | Verdict | Page |
+|---|---|---|
+| E:Planck:R5 | confirmed, with two limits (probability calculus named; discussion remark) | Verh. 2, pp. 181, 202-204 |
+| B:Rayleigh:R5 | confirmed at the first printing | Phil. Mag. 49, pp. 539-540 |
+| B:Rayleigh:R8 | corrected | pp. 98-118 (quotes pp. 117-118) |
+| Rubens-Kurlbaum P1 | corrected: scan found (Academy digital library). "First mention of Planck's radiation formula" (BBAW): not testable; the issue date of Verh. Nr. 13 was not seen | Sitzungsber. pp. 929-941 |
+| "Planck cites p. 929" (step 5: machine text) | confirmed on the image: 14 December paper, footnote 2 | Verh. 2, p. 237 (n247) |
+| Rubens-Kurlbaum P2 | confirmed (title, pages) | Ann. 4, pp. 649-666 |
+| Rubens-Kurlbaum R | confirmed with limits: fluorite 24,0 and 31,6 μm, rock salt 51,2 μm, quartz 8,85 μm (1901 only); linear above about 0° C | Ann. pp. 660-665 |
+| "measurement that the formula was made to fit" | first sentence does not say it; Hettner 1922 (R) supports the link | Verh. p. 202; NW p. 1036 |
+| Item 1, Planck's two papers | 19 October part confirmed; 14 December and 1901 not part of this task | pp. 202-204 |
+| Item 13, Rayleigh-Jeans | June 1900 part confirmed; Jeans and Einstein 1905 not opened | p. 540 |
+
+## 8. Ledger entries
+
+Sources: V = https://archive.org/details/verhandlungende01goog (image n = page + 10); PM = https://archive.org/details/londonedinburgh549190lond ; SP4 = https://archive.org/details/scientificpapers04rayliala ; AdP = https://archive.org/details/sim_annalen-der-physik_1901_4_4 (n = page - 647); SB = https://digilib.bbaw.de/digilib/Scaler?fn=/silo10/Bibliothek.tiff/10-sitz/1900-2/tif/&dw=1100&pn=N (N = page - 701); NW = https://archive.org/details/sim_naturwissenschaften_1922-12-01_10_48 . All translations: translation by the agent.
+
+### L34-F01
+- claim: At the session of 19 October 1900, Planck spoke on an improvement of Wien's equation in the discussion after Kurlbaum's report.
+- class: act
+- source: Verhandlungen der Deutschen Physikalischen Gesellschaft 2 (1900), Nr. 13, p. 181; first printing.
+- type: D
+- quote: "Bei der sich an diesen Vortrag anschliessenden lebhaften Discussion spricht Hr. M. Planck über eine Verbesserung der Wien'schen Spectralgleichung."
+- translation: "In the lively discussion after this talk, Mr M. Planck speaks about an improvement of Wien's spectral equation."
+- edition opened: V, n191, IMG
+- limits: none
+
+### L34-F02
+- claim: Planck states that he constructed entropy expressions quite arbitrarily.
+- class: content of a paper
+- source: M. Planck, Ueber eine Verbesserung der Wien'schen Spectralgleichung, Verh. DPG 2, p. 203; first printing.
+- type: D
+- quote: "Im Verfolg dieses Gedankens bin ich schliesslich dahin gekommen, ganz willkürlich Ausdrücke für die Entropie zu construiren"
+- translation: "Following this idea I finally came to construct quite arbitrary expressions for the entropy"
+- edition opened: V, n213, IMG
+- limits: none
+
+### L34-F03
+- claim: Planck claims that his formula represents the published numbers as well as the best formulas, as far as he can see at the moment.
+- class: content of a paper
+- source: Planck, same paper, p. 204; first printing.
+- type: D
+- quote: "welche, soweit ich augenblicklich sehen kann, den Gang der seither publicirten Beobachtungszahlen ebenso befriedigend wiedergiebt, wie die besten bisher aufgestellten Spectralgleichungen"
+- translation: "which, as far as I can see at the moment, renders the observed numbers published so far as satisfactorily as the best spectral equations set up until now"
+- edition opened: V, n214, IMG
+- limits: The numerical comparison is not printed.
+
+### L34-F04
+- claim: Planck states that he had himself defended the necessity of Wien's law.
+- class: quote
+- source: Planck, same paper, p. 202; first printing.
+- type: D
+- quote: "Da ich selber die Ansicht von der Notwendigkeit des Wien'schen Gesetzes auch an dieser Stelle vertreten habe"
+- translation: "Since I myself have defended, also in this place, the view that Wien's law is necessary"
+- edition opened: V, n212, IMG
+- limits: none
+
+### L34-F05
+- claim: Paschen told Planck by letter of clear deviations from Wien's law.
+- class: act
+- source: Planck, same paper, p. 202, footnote 1; first printing.
+- type: D
+- quote: "Auch Hr. Paschen hat, wie er mir brieflich mitteilte, neuerdings merkliche Abweichungen vom Wien'schen Gesetz festgestellt."
+- translation: "Mr Paschen too, as he told me by letter, has recently found noticeable deviations from Wien's law."
+- edition opened: V, n212, IMG
+- limits: The letter was not seen; no date is given.
+
+### L34-F06
+- claim: Planck names the Rubens-Kurlbaum results as confirmation of the assertion of Lummer and Pringsheim.
+- class: use of work
+- source: Planck, same paper, p. 202; first printing.
+- type: D
+- quote: "haben die zuerst von den Herren Lummer und Pringsheim auf Grund ihrer Beobachtungen aufgestellte Behauptung nachdrücklich bestätigt"
+- translation: "have emphatically confirmed the assertion first made by Messrs Lummer and Pringsheim on the basis of their observations"
+- edition opened: V, n212, IMG
+- limits: Does not say that the formula was fitted to the results.
+
+### L34-F07
+- claim: Rayleigh suggests the form lambda^-4 in place of lambda^-5 when lambda times theta is great.
+- class: content of a paper
+- source: Lord Rayleigh, Remarks upon the Law of Complete Radiation, Phil. Mag. (5) 49, 1900, p. 540; first printing.
+- type: D
+- quote: "The suggestion is that (4) rather than, as according to (2), (5)"
+- translation: "(original in English)"
+- edition opened: PM, n555, IMG
+- limits: The words continue with the formula (5) and 'may be the proper form when λθ is great'.
+
+### L34-F08
+- claim: Rayleigh judges Wien's law a conjecture that Planck supported on thermodynamic grounds.
+- class: judgement in print
+- source: Rayleigh, same paper, p. 539; first printing.
+- type: D
+- quote: "It is, however, supported upon general thermodynamic grounds by Planck"
+- translation: "(original in English)"
+- edition opened: PM, n554, IMG
+- limits: One-way citation; not a tie.
+
+### L34-F09
+- claim: In 1902 Rayleigh wrote that Rubens and Kurlbaum confirmed his anticipation and that Planck's formula seems best to meet the observations.
+- class: use of work
+- source: Rayleigh, Scientific Papers vol. 4 (1903), art. 260, p. 485; reprint with an added note of 1902.
+- type: R
+- quote: "Very shortly afterwards the anticipation above expressed was confirmed by the important researches of Rubens and Kurlbaum"
+- translation: "(original in English)"
+- edition opened: SP4, n504, IMG
+- limits: Later note by the author.
+
+### L34-F10
+- claim: Rayleigh calls the specific-heat problem of equipartition a fundamental difficulty.
+- class: content of a paper
+- source: Lord Rayleigh, The Law of Partition of Kinetic Energy, Phil. Mag. (5) 49, 1900, p. 117; first printing.
+- type: D
+- quote: "We are here brought face to face with a fundamental difficulty, relating not to the theory of gases merely, but rather to general dynamics."
+- translation: "(original in English)"
+- edition opened: PM, n132, IMG
+- limits: Radiation is not named in the paper.
+
+### L34-F11
+- claim: Lummer and Pringsheim's long-wave paper was read on 2 February 1900 and its content was communicated at Aachen on 18 September 1900.
+- class: date
+- source: O. Lummer and E. Pringsheim, Ueber die Strahlung des schwarzen Körpers für lange Wellen, Verh. DPG 2, Nr. 12a, p. 163, footnote 1; first printing.
+- type: D
+- quote: "(Vorgetragen in der Sitzung vom 2. Februar 1900.)" (p. 163) and "Der Inhalt dieser Arbeit ist im Wesentlichen in der Sitzung vom 18. September 1900 der Abteilung für Physik der Naturforscherversammlung in Aachen mitgeteilt worden."
+- translation: "The content of this work was in essence communicated in the session of 18 September 1900 of the physics section of the Naturforscher meeting in Aachen."
+- edition opened: V, n173, IMG
+- limits: Issue date of the print not shown.
+
+### L34-F12
+- claim: Lummer and Pringsheim state that the Wien-Planck equation fails completely at high temperatures for long waves.
+- class: content of a paper
+- source: Lummer and Pringsheim, same paper, p. 179; first printing.
+- type: D
+- quote: "während sie, wie schon erwähnt, bei den hohen Temperaturen vollständig versagt"
+- translation: "whereas, as already mentioned, it fails completely at the high temperatures"
+- edition opened: V, n189, IMG
+- limits: none
+
+### L34-F13
+- claim: Rubens lent Lummer and Pringsheim a sylvite prism.
+- class: tie
+- source: Lummer and Pringsheim, same paper, p. 167; first printing.
+- type: D
+- quote: "ein vorzügliches, Hrn. Prof. Rubens gehöriges Sylvinprisma"
+- translation: "an excellent sylvite prism belonging to Prof. Rubens"
+- edition opened: V, n177, IMG
+- limits: The words state ownership; the loan is the agent's inference.
+
+### L34-F14
+- claim: Lummer and Pringsheim judge the precision claimed by Paschen and Wanner for c illusory.
+- class: judgement in print
+- source: Lummer and Pringsheim, same paper, p. 172; first printing.
+- type: D
+- quote: "Das Bestreben der Herren Paschen und Wanner, den Wert von c so genau als nur irgend möglich zu bestimmen, war daher verfrüht und die von ihnen angegebene Genauigkeit ist illusorisch."
+- translation: "The effort of Messrs Paschen and Wanner to determine c as exactly as possible was therefore premature, and the precision they state is illusory."
+- edition opened: V, n182, IMG
+- limits: No reply read.
+
+### L34-F15
+- claim: Pringsheim presented the fluorite results of Rubens and Kurlbaum on 18 September 1900.
+- class: act
+- source: H. Rubens and F. Kurlbaum, Anwendung der Methode der Reststrahlen zur Prüfung des Strahlungsgesetzes, Ann. d. Phys. (4) 4, 1901, p. 649, footnote 2; first printing.
+- type: D
+- quote: "Die Resultate, welche sich auf Flussspat beziehen, sind auf der Versammlung Deutscher Naturforscher und Aerzte am 18. September 1900 durch Hrn. Pringsheim vorgetragen."
+- translation: "The results on fluorite were presented by Mr Pringsheim at the meeting of German naturalists and physicians on 18 September 1900."
+- edition opened: AdP, n2, IMG
+- limits: none
+
+### L34-F16
+- claim: Kohlrausch presented the Rubens-Kurlbaum paper to the Berlin Academy on 25 October 1900; the issue appeared on 1 November.
+- class: date
+- source: Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin, 1900, XLI, pp. 927 and 961; first printing.
+- type: D
+- quote: "Hr. Kohlrausch legte eine Arbeit der HH. Prof. Dr. H. Rubens und Prof. Dr. F. Kurlbaum vor" (p. 927) and "Ausgegeben am 1. November." (p. 961)
+- translation: "Issued on 1 November."
+- edition opened: SB, pn=226 and pn=260, IMG
+- limits: none
+
+### L34-F17
+- claim: Rubens and Kurlbaum state that their experiments were already finished when Planck gave his formula.
+- class: quote
+- source: Rubens and Kurlbaum, Sitzungsber. 1900, p. 931; first printing.
+- type: D
+- quote: "Endlich hat Hr. M. Planck, nachdem unsere Versuche bereits abgeschlossen waren, eine 5. Formel gegeben"
+- translation: "Finally Mr M. Planck, after our experiments were already concluded, has given a fifth formula"
+- edition opened: SB, pn=230, IMG
+- limits: The 1901 text says 'im wesentlichen bereits abgeschlossen'.
+
+### L34-F18
+- claim: On 25 October 1900 the authors preferred Planck's formula for its simplicity, on a condition.
+- class: judgement in print
+- source: Rubens and Kurlbaum, Sitzungsber. 1900, p. 941; first printing.
+- type: D
+- quote: "doch verdient die Planck'sche, falls sie dasselbe leistet, ihrer grösseren Einfachheit wegen den Vorzug"
+- translation: "yet Planck's deserves preference for its greater simplicity, if it achieves the same"
+- edition opened: SB, pn=240, IMG
+- limits: none
+
+### L34-F19
+- claim: The authors state that the Rayleigh formula fails at short waves and deviates from their data.
+- class: judgement in print
+- source: Rubens and Kurlbaum, Ann. d. Phys. 4, p. 666; first printing.
+- type: D
+- quote: "da die Rayleigh'sche Formel, wie die Herren Lummer und Pringsheim gezeigt haben, in dem Gebiet kurzer Wellenlängen versagt"
+- translation: "since Rayleigh's formula, as Messrs Lummer and Pringsheim have shown, fails in the region of short wavelengths"
+- edition opened: AdP, n19, IMG
+- limits: none
+
+### L34-F20
+- claim: The Annalen paper was received on 10 February 1901.
+- class: date
+- source: Rubens and Kurlbaum, Ann. d. Phys. 4, p. 666; first printing.
+- type: D
+- quote: "(Eingegangen 10. Februar 1901.)"
+- translation: "(Received 10 February 1901.)"
+- edition opened: AdP, n19, IMG
+- limits: none
+
+### L34-F21
+- claim: Beckmann measured fluorite residual rays at the instance of one of the two authors.
+- class: tie
+- source: Rubens and Kurlbaum, Sitzungsber. 1900, p. 932; first printing.
+- type: D
+- quote: "Derartige Messungen sind auch vor einiger Zeit auf Veranlassung des Einen von uns durch Hrn. Beckmann ausgeführt worden."
+- translation: "Such measurements were also carried out some time ago by Mr Beckmann at the instance of one of us."
+- edition opened: SB, pn=231, IMG
+- limits: none
+
+### L34-F22
+- claim: Rubens visited Planck on Sunday 7 October 1900 and reported that Rayleigh's law held at the longest waves.
+- class: act
+- source: G. Hettner, Die Bedeutung von Rubens Arbeiten für die Plancksche Strahlungsformel, Die Naturwissenschaften 10, 1922, p. 1036; first printing.
+- type: R
+- quote: "Als am Sonntag, dem 7. Oktober 1900, Rubens mit seiner Frau bei Planck einen Besuch machte, kam das Gespräch auch auf die Messungen, mit denen Rubens beschäftigt war. Er erzählte, daß bei seinen längsten Wellen das kürzlich von Lord Rayleigh aufgestellte Gesetz" [formula] "gelte."
+- translation: "When on Sunday 7 October 1900 Rubens and Rubens's wife visited Planck, the talk also turned to the measurements that occupied Rubens. Rubens said that at the longest waves the law recently set up by Lord Rayleigh held."
+- edition opened: NW, n21, IMG
+- limits: The article (pp. 1033-1038) states no source and does not claim that Hettner was present; 22 years later.
+
+### L34-F23
+- claim: Planck sent Rubens the formula on a postcard the same evening.
+- class: act
+- source: Hettner, same article, p. 1036.
+- type: R
+- quote: "Noch an demselben Abend teilte er Rubens diese Formel auf einer Postkarte mit, die dieser am nächsten Morgen erhielt."
+- translation: "The same evening he sent Rubens this formula on a postcard, which Rubens received the next morning."
+- edition opened: NW, n21, IMG
+- limits: Postcard not seen.
+
+### L34-F24
+- claim: Kurlbaum reported on 19 October 1900 on experiments made with Rubens on the emission of long waves.
+- class: act
+- source: Verhandlungen der Deutschen Physikalischen Gesellschaft 2 (1900), p. 181; first printing.
+- type: D
+- quote: "Hr. F. Kurlbaum berichtet nach gemeinsam mit Hrn. H. Rubens angestellten Versuchen über die Emission langer Wellen durch den schwarzen Körper."
+- translation: "Mr F. Kurlbaum reports, from experiments made together with Mr H. Rubens, on the emission of long waves by the black body."
+- edition opened: V, n191, IMG
+- limits: The text of the report is not printed.
+
+### L34-F25
+- claim: Rubens went to Planck again one or two days after the postcard and reported very good agreement.
+- class: act
+- source: G. Hettner, Die Naturwissenschaften 10, 1922, p. 1036; first printing.
+- type: R
+- quote: "Ein oder zwei Tage darauf ging Rubens wieder zu Planck und konnte ihm die Nachricht bringen, daß die neue Formel vorzüglich mit seinen Beobachtungen stimme."
+- translation: "One or two days later Rubens went to Planck again and could bring the news that the new formula agreed excellently with the observations."
+- edition opened: NW, n21, IMG
+- limits: Recollection. Planck's recollection of 1943 differs (L34-V05): Rubens compared in the night after the session of 19 October.
+
+### L34-F26
+- claim: Hettner states that the prism of Lummer and Pringsheim was lent by Rubens.
+- class: tie
+- source: Hettner, same article, p. 1035.
+- type: R
+- quote: "mit Hilfe eines von Rubens geliehenen Sylvinprismas"
+- translation: "with the help of a sylvite prism lent by Rubens"
+- edition opened: NW, n20, IMG
+- limits: Recollection; agrees with L34-F13.
+
+### L34-F27
+- claim: Hettner states that Beckmann's thesis was made at the instance and under the direction of Rubens.
+- class: tie
+- source: Hettner, same article, p. 1035.
+- type: R
+- quote: "die auf Veranlassung und unter Leitung von Rubens"
+- translation: "which at the instance and under the direction of Rubens"
+- edition opened: NW, n20, IMG
+- limits: Recollection; agrees with L34-F21.
+
+### L34-F28
+- claim: On 14 December 1900 Planck cites the Academy paper of Rubens and Kurlbaum as a direct confirmation for very long waves.
+- class: use of work
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. DPG 2, p. 237, footnote 2; first printing.
+- type: D
+- quote: "Inzwischen haben die Herren H. Rubens und F. Kurlbaum (Sitzungsber. d. k. Akad. d. Wissensch. zu Berlin vom 25. October 1900, p. 929) für sehr lange Wellen eine directe Bestätigung gegeben."
+- translation: "Meanwhile Messrs H. Rubens and F. Kurlbaum have given a direct confirmation for very long waves."
+- edition opened: V, n247, IMG
+- limits: none
+
+### L34-F29
+- claim: Planck states on 14 December that on 19 October he could give only a few numbers.
+- class: quote
+- source: Planck, same paper, p. 237; first printing.
+- type: D
+- quote: "die anscheinend gute Uebereinstimmung der wenigen Zahlen, die ich Ihnen damals mitteilen konnte"
+- translation: "the apparently good agreement of the few numbers that I could communicate to you then"
+- edition opened: V, n247, IMG
+- limits: The numbers are not printed.
+
+## 9. Episode proposals
+
+1. **Aachen to Berlin.** Situation: 18 September 1900, Lummer and Pringsheim communicate their long-wave result at Aachen (p. 163, footnote) and Pringsheim presents the Rubens-Kurlbaum fluorite results (Ann. p. 649). Work: the Wien-Planck equation fails at high temperatures (p. 179). Consequence: 19 October, Kurlbaum reports and Planck gives a new formula (pp. 181, 204).
+2. **A Sunday and a Friday.** Situation: 7 October, visit of Rubens to Planck (Hettner 1922, recollection; say so in the text). Work: d²S/dU² = α/[U(β+U)] and the two-constant formula (pp. 203-204). Consequence: 25 October, Rubens and Kurlbaum compare the formula with their data; issued 1 November (Sitzungsber. pp. 931, 941).
+3. **Rayleigh's two papers.** Situation: January 1900, the partition paper states a difficulty for specific heats (pp. 117-118). Work: June 1900, θλ^-4 for the graver modes (p. 540). Consequence: the note of 1902 reads Rubens and Kurlbaum as confirmation (SP4 p. 485). The print states no link between the January and June papers except the words "Boltzmann-Maxwell doctrine".
+
+## 10. Not found, not legible
+- Not seen: issue dates of Verh. Nr. 12a and Nr. 13; receipt date of Rayleigh's two papers.
+- Not printed: the text of Kurlbaum's report of 19 October; Planck's numerical comparison.
+- Not opened: the Protokollbuch of the Physikalische Gesellschaft; Planck's Nobel lecture and Scientific Autobiography; archives of Planck, Rubens, Rayleigh; Beckmann's dissertation; the pages of the other cited authors.
+- Not found in the sources read: the postcard of October 1900; any letter of Rubens or Kurlbaum to Planck; any letter between Rayleigh and Planck. No archive was searched.
+- Not read on the image: SP4 p. 483. Burbury's reply to Rayleigh: machine text only.
+- Symbol tables: the first page of a symbol follows the page map; for the partition paper it is the page of the first equation that uses it.
+- Verh. p. 237: only that page of the 14 December paper was read here.
+- Handwritten marks by a reader stand on Verh. pp. 202 and 204 of the scanned copy. No passage used here was illegible.
+
+## 11. Sites and tools
+archive.org (page images and machine text); digilib.bbaw.de and bibliothek.bbaw.de (Academy scan); Exa search (to locate sources only). No site refused a request. curl with the User-Agent `research-script/1.0`; PIL for page crops. Check scripts: `code/ch34/step6-checks/formula/check_lp.py` and `check_rk.py` (both PASS). check_rk.py covers the 1901 tables; Tables I and II of 1900 were compared with them by eye.
+
+## REPORT 40.2 Planck's energy element and count (file ch34-element.md)
+
+STATUS: COMPLETE
+
+
+
+# Chapter 34, task element: Planck's energy element and count (E:Planck:R6, R8, R9)
+
+## 1. Summary for the main agent
+
+**Sequence, 14 December 1900 (Verh. DPG 2, 237-245).** Disorder of a resonator and Boltzmann's probability (237-238); energy E cut into P elements epsilon = h nu, h given as a number (239-240); count of complexions and its Stirling form (240); maximum over the split between frequencies, T from k d ln R_0/dE_0, u = 8 pi nu² U/c³ (241); law, calculation not printed; h, k from two measurements; epsilon proportional to nu "follows" from Wien (242); two underlying propositions (243); constants of atoms (244-245).
+
+**Sequence, paper received 7 January 1901 (Ann. 4, 553-563).** Wien's law fails; own premise on N resonators withdrawn (553-555); S_N = k log W + const (556); elements, count, Stirling (556-557); hypothesis of equally probable complexions (557-558); S(U) (558); displacement law gives S = f(U/nu) (558-561); epsilon = h nu, U, u, E (561); numbers h, k (562-563).
+
+**Flags against the usual statement, the step 5 rows and the chapter entry.**
+
+1. Chapter entry "the combinatorial step is a definition of the time": change. Planck calls **S proportional to ln W** a definition of W (Verh. p. 243 statement 1; Ann. p. 556). **The count itself (equal probability of complexions) he calls a hypothesis** that only experience can test (p. 243 statement 2; p. 557).
+2. "S = k log W: 14 December 1900": on 14 December the print has "k log R_0" (Fraktur R, the number of complexions), no S = and no W. S_N = k log W + const stands first in the paper of 1901, p. 556 (of the two).
+3. On 14 December epsilon = h nu is a prescription; the displacement law is only named. It is derived in 1901 (pp. 558-561).
+4. Planck does maximise on 14 December, but over frequencies, not over occupation numbers. His count is exactly Boltzmann's total J (p. 391, 1877), with n = N, lambda = P. Planck does not cite p. 391. In 1906 (pp. 151-152) he writes that W is the sum of the complexion numbers of all distribution laws, each computed "genau wie bei den Gasmolekülen"; Boltzmann is not named there (the identification with Boltzmann's numbers is this report's).
+5. The constant that carries Boltzmann's name on 14 December is alpha = 3/2 k ("Boltzmann-Drude'sche Constante", p. 245), not k.
+6. p. 242: **both** exponents (nu and c) look like 8 on the one scan opened; the image does not decide; algebra and eq. (12) of 1901 give 3.
+7. h gets its name "elementares Wirkungsquantum" or "Wirkungselement" in the book of 1906, p. 154; the reason there is a finite region of the state plane (p. 156, p. 178).
+8. Step 5 rows: R6, R8, R9 confirmed on the images (section 7).
+
+**Chapter entry proposal for result (2):** "The energy element, the count, S_N = k log W (14 December 1900; paper received 7 January 1901) [derivation; S proportional to ln W is Planck's definition of W, equal probability of complexions is his hypothesis]".
+
+## 2. Head of each paper
+
+| | Verh. 1900 | Annalen 1901 | book 1906 |
+|---|---|---|---|
+| title | Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum | Ueber das Gesetz der Energieverteilung im Normalspectrum | Vorlesungen über die Theorie der Wärmestrahlung |
+| place | Verhandlungen der Deutschen Physikalischen Gesellschaft 2, Nr. 17, 237-245 | Annalen der Physik (4) 4, 553-563 | Leipzig: Barth, 1906 |
+| date read | 14 December 1900 (p. 237) | refers to 19 October and 14 December (p. 553) | - |
+| received | none printed | 7 January 1901 (p. 563) | - |
+| signed | none printed | none printed | preface "München, Ostern 1906" (OCR) |
+| issued | not seen | not seen | not seen |
+| scan | https://archive.org/details/verhandlungende01goog | https://archive.org/details/sim_annalen-der-physik_1901_4_3 | https://archive.org/details/vorlesungenberd00plangoog |
+| image rule, test page | n = page + 10; p. 237 = n247 | n = page - 423; p. 553 = n130 | n = page + 11; p. 135 = n146 |
+| access | IMG, all 9 pages | IMG, all 11 pages | IMG, selected pages (section 4) |
+
+## 3. Symbol tables
+
+**Verh. 1900**
+
+| symbol | meaning in the paper's words | unit | first page | modern |
+|---|---|---|---|---|
+| c | Lichtfortpflanzungsgeschwindigkeit | cm/s | 239 | c |
+| N, N', N'' | numbers of resonators of one frequency | - | 239 | N |
+| nu, nu', nu'' | Schwingungszahl (pro Secunde) | 1/s | 239 | nu |
+| E_t | Totalenergie | erg | 239 | E total |
+| E, E', E_0 | energy of one class; their sum | erg | 239 | E |
+| h | Naturconstante | erg x sec | 239 | h |
+| epsilon | Energieelement | erg | 240 | h nu |
+| P | Anzahl der Energieelemente | - | 240 | P |
+| R (Fraktur), R_0 | number of Complexionen; its largest value | - | 240-241 | Omega |
+| U_nu | stationary energy of one resonator | erg | 241 | U |
+| u_nu dnu | räumliche Dichtigkeit of the radiation | erg/cm³ | 241 | u(nu,T) dnu |
+| theta | Temperatur "in Celsiusgraden" (absolute in the formulas) | grad | 241 | T |
+| k | zweite Naturconstante | erg : grad | 241 | k_B |
+| E_lambda dlambda, c_1, c_2 | the formula of 19 October | - | 242 | - |
+| omega, R, P_0 (Fraktur), alpha, e | gas quantities (task constants) | - | 244-245 | 1/N_A, R, Omega, 3k/2, e |
+
+**Annalen 1901**
+
+| symbol | meaning | unit | first page | modern |
+|---|---|---|---|---|
+| U, S | energy and entropy of one resonator | erg; erg/grad | 554 | U, S |
+| theta | temperature | grad | 554 | T |
+| N, U_N, S_N | number of resonators, their energy and entropy | - | 555-556 | N, E, S |
+| W | Wahrscheinlichkeit | - | 556 | W |
+| k | constant of (3) | erg/grad | 556 | k_B |
+| epsilon, P | Energieelement; number of elements | erg; - | 556 | h nu; P |
+| R (Fraktur) | number of complexions | - | 557 | Omega |
+| E dlambda | density of radiation per wavelength | erg/cm³ | 558 | u_lambda dlambda |
+| u (Gothic) | räumliche Dichte per frequency | - | 559 | u_nu |
+| psi, f | unnamed functions of one argument | - | 558-559 | - |
+| K (Gothic) | intensity of a polarised monochromatic ray | - | 560 | B_nu/2 |
+| h | universal constant | erg.sec | 561 | h |
+| lambda_m | wavelength of the maximum | cm | 563 | lambda_max |
+
+**Book 1906 (pages read)**
+
+| symbol | meaning | first page read | modern |
+|---|---|---|---|
+| S, W, k | entropy, probability, universal constant | 136-137 | S, Omega, k_B |
+| T | temperature | 148 | T |
+| U, U_N, N, P, epsilon | as above | 149-152 | as above |
+| h | elementares Wirkungsquantum | 153 | h |
+| f, g = L df/dt, K, L | coordinate, impulse, constants of the resonator | 154-155 | q, p, spring constant, mass |
+
+## 4. Page map
+
+Letters used in references: A = 4.1, C = 4.3, D = 4.4, E = 4.5.
+
+### 4.1 A. Verh. DPG 2, pp. 237-245
+
+**Page map.**
+
+**p. 237.** Opening: the formula of 19 October was trusted not only for the numbers but for its simple build and for the simple logarithmic expression that it gives for the entropy of a resonator. Then: "Entropie bedingt Unordnung, und diese Unordnung glaubte ich erblicken zu müssen in der Unregelmässigkeit, mit der auch im vollkommen stationären Strahlungsfelde die Schwingungen des Resonators ihre Amplitude und ihre Phase wechseln". Footnote 2: "Inzwischen haben die Herren H. Rubens und F. Kurlbaum (... 25. October 1900, p. 929) für sehr lange Wellen eine directe Bestätigung gegeben."
+
+**p. 238.** The constant energy of one resonator is a time mean, or "der augenblickliche Mittelwert der Energien einer grossen Anzahl von gleichbeschaffenen Resonatoren". Then: "so vermutete ich, dass sich diese Grösse durch Einführung von Wahrscheinlichkeitsbetrachtungen, deren Bedeutung für den zweiten Hauptsatz der Thermodynamik Hr. L. Boltzmann¹) zuerst aufgedeckt hat, in die elektromagnetische Theorie der Strahlung würde berechnen lassen müssen." Footnote 1: "L. Boltzmann, namentlich Sitzungsber. d. k. Akad. d. Wissensch. zu Wien (II) 76. p. 373. 1877." The hypothesis of natural radiation must get "eine etwas weitergehende Fassung". Planck says that he will not give the deduction in detail; he describes "ein neues, ganz elementares Verfahren" that gives the distribution "mit Hülfe einer einzigen Naturconstanten" and the temperature "mittels einer zweiten Naturconstanten" (pp. 238-239).
+
+**p. 239.** "Es wird Ihnen bei dem anzugebenden Verfahren manches willkürlich und umständlich erscheinen, aber ich lege hier ... nicht Wert auf den Nachweis der Notwendigkeit und der leichten praktischen Ausführbarkeit, sondern nur auf die Klarheit und Eindeutigkeit der gegebenen Vorschriften zur Lösung der Aufgabe." Setup: a diathermanous medium inside mirror walls; N, N', N'' resonators. [p239-a] E + E' + E'' + ... = E_0 < E_t; the rest E_t - E_0 is radiation in the medium.
+
+The central sentence (p. 239): "Wenn E als unbeschränkt teilbare Grösse angesehen wird, ist die Verteilung auf unendlich viele Arten möglich. Wir betrachten aber — und dies ist der wesentlichste Punkt der ganzen Berechnung — E als zusammengesetzt aus einer ganz bestimmten Anzahl endlicher gleicher Teile und bedienen uns dazu der Naturconstanten h = 6,55 . 10⁻²⁷ [erg x sec]." (Translation by the agent: "If E is taken as divisible without limit, the distribution is possible in infinitely many ways. But we regard E, and this is the most essential point of the whole calculation, as composed of a quite definite number of finite equal parts, and use for this the constant of nature h.") The value of h is stated; it is not derived here (the source of the value is on p. 242).
+
+**p. 240.** "Diese Constante mit der gemeinsamen Schwingungszahl nu der Resonatoren multiplicirt ergiebt das Energieelement epsilon in erg". So [p240-a] epsilon = h nu is a prescription here; the reason is only named on p. 242. P = E/epsilon. "Wenn der so berechnete Quotient keine ganze Zahl ist, so nehme man für P eine in der Nähe gelegene ganze Zahl." Complexion: "Jede solche Art der Verteilung nennen wir nach einem von Hrn. Boltzmann für einen ähnlichen Begriff gebrauchten Ausdruck eine „Complexion“." Example table (copied): resonators 1 2 3 4 5 6 7 8 9 10; elements 7 38 11 0 9 2 20 4 4 5; "Hier ist N=10, P=100 angenommen." (sum checked: 100). Two complexions are different if the same digits stand in a different order. "Aus der Combinationslehre ergiebt sich die Anzahl aller möglichen Complexionen zu" [p240-b]
+
+N(N+1)(N+2)...(N+P-1) / (1.2.3...P) = (N+P-1)! / ((N-1)! P!)
+
+"und mit genügender Annäherung" [p240-c] = (N+P)^{N+P} / (N^N P^P).
+
+No proof of [p240-b]. No word "Stirling" in this paper. The product ℜ of these numbers over all classes of resonators is the number of complexions of the whole split (pp. 240-241).
+
+**p. 241.** "Unter allen Energieverteilungen nun, welche bei constant gehaltenem E_0 = E + E' + E'' + ... möglich sind, giebt es eine einzige ganz bestimmte, für welche die Zahl der möglichen Complexionen ℜ_0 grösser ist als für jede andere; diese Energieverteilung suchen wir auf, eventuell durch Probiren; denn sie ist gerade diejenige, welche die Resonatoren im stationären Strahlungsfelde annehmen". Thus Planck DOES maximise, over the split of E_0 between frequencies. Existence and uniqueness are stated, not proved. Then U_nu = E/N etc. and [p241-a]
+
+u_nu dnu = (8 pi nu² / c³) U_nu dnu
+
+(printed exponent of c is a 3 on this page). Then E_0 is fixed by the total E_t (trial and correction). Temperature "in Celsiusgraden mittels einer zweiten Naturconstanten k = 1,346 . 10⁻¹⁶ [erg : grad] durch die Gleichung" [p241-b]
+
+1/theta = k d log ℜ_0 / dE_0 .
+
+"Das Product k log ℜ_0 ist die Entropie des Systems der Resonatoren; sie ist die Summe der Entropien aller einzelnen Resonatoren." This is the first of the pages read that prints k and S = k log(number). The form is k log ℜ_0 with no added constant and with no letter S or W.
+
+**p. 242.** "Es würde nun freilich sehr umständlich sein, die angegebenen Rechnungen wirklich auszuführen ... Viel directer zeigt eine allgemeinere, genau an der Hand der gegebenen Vorschriften ausgeführte durchaus mühelose Rechnung, dass die auf solche Weise bestimmte normale Energieverteilung im durchstrahlten Medium dargestellt wird durch den Ausdruck" [p242-a]
+
+u_nu dnu = (8 pi h nu^3 / c^3) dnu / (e^{h nu / k theta} - 1)
+
+(for the printed exponents see "The doubtful exponent" below) "welcher genau der von mir früher angegebenen Spectralformel entspricht" [p242-b] E_lambda dlambda = c_1 lambda^{-5} dlambda / (e^{c_2/(lambda theta)} - 1). "Die mitgeteilten Zahlenwerte von h und k habe ich aus dieser Formel nach den Messungen von F. Kurlbaum¹) und von O. Lummer und E. Pringsheim²) berechnet." Footnotes: Kurlbaum, Wied. Ann. 65, p. 759, 1898 (S_100 - S_0 = 0,0731 Watt : cm²); Lummer and Pringsheim, Verh. DPG 2, p. 176, 1900 (lambda_m theta = 2940 mu x grad). The reduction from these two numbers to h and k is NOT printed on 14 December.
+
+Necessity (p. 242): "Dass das für eine Resonatorgattung angenommene Energieelement epsilon proportional sein muss der Schwingungszahl nu, lässt sich unmittelbar aus dem höchst wichtigen Wien'schen sogenannten Verschiebungsgesetz folgern. Die Beziehung zwischen u und U ist eine der Grundgleichungen der elektromagnetischen Strahlungstheorie. Im übrigen basirt die ganze Deduction auf dem einen Satze, dass die Entropie eines Systems von Resonatoren mit gegebener Energie proportional ist dem Logarithmus der Gesamtzahl der bei dieser [p. 243] Energie möglichen Complexionen".
+
+**p. 243.** That one theorem splits into two: "1. dass die Entropie des Systems in einem bestimmten Zustand proportional ist dem Logarithmus der Wahrscheinlichkeit dieses Zustandes, und 2. dass die Wahrscheinlichkeit eines jeden Zustandes proportional ist der Anzahl der ihm entsprechenden Complexionen, oder mit anderen Worten, dass irgend eine bestimmte Complexion ebenso wahrscheinlich ist als irgend eine andere bestimmte Complexion. Der 1. Satz kommt, auf Strahlungsvorgänge angewandt, wohl nur auf eine Definition der Wahrscheinlichkeit eines Zustandes hinaus, insofern man bei der Energiestrahlung von vornherein gar kein anderes Mittel besitzt, um die Wahrscheinlichkeit zu definiren, als eben die Bestimmung der Entropie. Hier liegt einer der Unterschiede gegenüber den entsprechenden Verhältnissen in der kinetischen Gastheorie. Der 2. Satz bildet den Kernpunkt der ganzen vorliegenden Theorie; sein Beweis kann in letzter Linie nur durch die Erfahrung geliefert werden." Statement 2 is also read as a sharper form of the hypothesis of natural radiation. "Ich beabsichtige die hier nur angedeuteten Ueberlegungen nächstens an anderer Stelle ausführlich mit allen Rechnungen mitzuteilen". Footnote 1 answers W. Wien's Paris report (II, p. 38, 1900) by name: a hypothesis that could be proved would be no hypothesis; on the same standard the kinetic gas theory would also be unsatisfactory (class: judgement in print, Planck answers Wien).
+
+**pp. 244-245.** Constants from h and k (task `constants`). Two points that touch this task: (a) p. 244: "Hr. Boltzmann¹) hat gezeigt, dass die Entropie eines im Gleichgewicht befindlichen einatomigen Gases gleich ist omega R log P_0" with footnote "(II) 76. p. 428. 1877", and then f log(P_0 ℜ_0) = f log P_0 + f log ℜ_0, hence f = omega R = k. So the identification of the radiation constant k with omega R rests on one common factor f for gas complexions and resonator complexions. (b) p. 245: "Die Boltzmann-Drude'sche Constante alpha, d. h. die mittlere lebendige Kraft eines Atomes bei der absoluten Temperatur 1 ist: alpha = 3/2 omega R = 3/2 k = 2,02 . 10⁻¹⁶." **The constant with Boltzmann's name on 14 December is alpha = (3/2)k, not k.** p. 245 also prints "Das Elementarquantum der Elektricität e".
+
+**The doubtful exponent of p. 242.** Access IMG, the full-resolution page image (3492 px wide) and magnified crops. In [p242-a] both small exponents (of nu and of c) show two closed counters, so each looks like an 8. The superscript 3 of c on p. 241, in the same size, is open at the lower left. The counters of the two doubtful glyphs are very small, and the upper counter of the p. 241 "3" is closed too: heavy inking of a 3 with ball ends gives the same shape. A transcription project (onepagepapers.com/planck-1900, access SEC) judges the two glyphs to be misprinted 8s. **This report's judgement: the image does not decide between a misprinted 8 and a heavily inked 3. The algebra decides the value: [p241-a] with U = h nu/(e^{h nu/k theta}-1) gives nu^3 and c^3, and eq. (12) of the 1901 paper prints 3.** Do not write "Planck printed nu^8" without the label "as the one scan opened shows". A second copy was not found: archive.org has no second scan of volume 2 among the items that the searches returned; the copy at kirkmcd.princeton.edu answers "Unauthorized" (not tried further); the facsimile in Physikalische Blätter 4 (1948), DOI 10.1002/phbl.19480040404, not opened (in copyright).
+
+### 4.2 B. Annalen (4) 4, pp. 553-563
+
+**Page map.**
+
+**p. 553.** Lummer and Pringsheim (Verh. 2, p. 163), "noch auffälliger" Rubens and Kurlbaum (Sitzungsber. 25 October 1900, p. 929), confirming Beckmann (Tübingen 1898; Rubens, Wied. Ann. 69, p. 582), show that the law "zuerst von W. Wien aus molecularkinetischen Betrachtungen und später von mir aus der Theorie der elektromagnetischen Strahlung abgeleitete" is not generally valid. Task: find the link in the chain that can be changed and replace it. The foundations, natural radiation included, stand (cites Ann. 1, p. 719).
+
+**pp. 554-555.** The whole problem is S(U); then dS/dU = 1/theta and eq. (8). Planck's history of his own premises: first S "direct durch Definition"; then (Ann. 1, p. 730 ff.) he saw that other expressions do as well; then the theorem that for N equal resonators the entropy increase depends only on U_N = NU and its changes. "Dieser Satz führt wiederum mit Notwendigkeit zum Wien'schen Energieverteilungsgesetz. Da nun aber letzteres durch die Erfahrung nicht bestätigt wird, so ist man zu dem Schlusse gezwungen, dass auch jener Satz in seiner Allgemeinheit nicht richtig sein kann und daher aus der Theorie zu entfernen ist." Footnote 1 (p. 555): critics of that theorem: W. Wien (Paris report 2, p. 40, 1900) and O. Lummer (l.c. 2, p. 92, 1900). This is the printed withdrawal of the premise of March 1900 (chapter 33, section 33.9).
+
+**p. 555, § 1.** "Entropie bedingt Unordnung, und diese Unordnung beruht nach der elektromagnetischen Strahlungstheorie bei den monochromatischen Schwingungen eines Resonators ... in der Unregelmässigkeit, mit der er beständig seine Amplitude und seine Phase wechselt". U is a time mean or the simultaneous mean over a large number N of equal resonators (pp. 555-556).
+
+**p. 556.** (1) U_N = NU. (2) S_N = NS. § 2: "Wir setzen nun die Entropie S_N des Systems, bis auf eine willkürlich bleibende additive Constante, proportional dem Logarithmus der Wahrscheinlichkeit W dafür, dass die N Resonatoren insgesamt die Energie U_N besitzen, also:"
+
+(3)   S_N = k log W + const.
+
+"Diese Festsetzung kommt nach meiner Meinung im Grunde auf eine Definition der genannten Wahrscheinlichkeit W hinaus; denn wir besitzen in den Voraussetzungen, welche der elektromagnetischen Theorie der Strahlung zu Grunde liegen, gar keinen Anhaltspunkt, um von einer solchen Wahrscheinlichkeit in einem bestimmten Sinne zu reden." In favour of the choice: "ihre Einfachheit und ihre nahe Verwandtschaft mit einem Satze der kinetischen Gastheorie¹)". Footnote 1: Boltzmann, "(II) 76. p. 428. 1877."
+
+§ 3: "Hierzu ist es notwendig, U_N nicht als eine stetige, unbeschränkt teilbare, sondern als eine discrete, aus einer ganzen Zahl von endlichen gleichen Teilen zusammengesetzte Grösse aufzufassen. Nennen wir einen solchen Teil ein Energieelement epsilon". (4) U_N = P epsilon.
+
+**p. 557.** "wobei P eine ganze, im allgemeinen grosse Zahl bedeutet, während wir den Wert von epsilon noch dahingestellt sein lassen." Complexion "nach einem von L. Boltzmann für einen ähnlichen Begriff gebrauchten Ausdruck". Same table as on 14 December (N = 10, P = 100). [p557-a] ℜ = N(N+1)...(N+P-1)/(1.2...P) = (N+P-1)!/((N-1)! P!). "Nun ist nach dem Stirling'schen Satze in erster Annäherung: N! = N^N, folglich in entsprechender Annäherung" [p557-b] ℜ = (N+P)^{N+P} / (N^N . P^P). (The printed "N! = N^N" drops e^{-N}; the factors e cancel in the quotient. Not an error in the result; see the check below.)
+
+§ 4 (pp. 557-558): "Die Hypothese, welche wir jetzt der weiteren Rechnung zu Grunde legen wollen, lautet folgendermaassen: Die Wahrscheinlichkeit W dafür, dass die N Resonatoren insgesamt die Schwingungsenergie U_N besitzen, ist proportional der Anzahl ℜ aller bei der Verteilung der Energie U_N auf die N Resonatoren möglichen Complexionen; oder mit anderen Worten: irgend eine bestimmte Complexion ist ebenso wahrscheinlich, wie irgend eine andere bestimmte Complexion." Only experience can test it; if it holds, one may later learn about the "indifferenten und ihrer Grösse nach vergleichbaren ursprünglichen Spielräume" of J. v. Kries (Die Principien der Wahrscheinlichkeitsrechnung, p. 36, Freiburg 1886); Planck calls that step "noch verfrüht".
+
+**p. 558.** (5) S_N = k log ℜ = k{(N+P) log(N+P) - N log N - P log P}, "bei passender Bestimmung der additiven Constanten". Then S_N = kN{(1+U/epsilon) log(1+U/epsilon) - (U/epsilon) log(U/epsilon)}, and (6) S = k{(1+U/epsilon) log(1+U/epsilon) - (U/epsilon) log(U/epsilon)}. Follows exactly from [p557-b] with P/N = U/epsilon.
+
+§ 6 (pp. 558-559): displacement law, W. Wien, Sitzungsber. 9 February 1893, p. 55; Thiesen's form (Verh. 2, p. 66): E.dlambda = theta^5 psi(lambda theta) dlambda.
+
+§ 7 (pp. 559-560): for a medium with light speed c: u dnu for E dlambda, c/nu for lambda, c dnu/nu² for dlambda: u = theta^5 (c/nu²) psi(c theta/nu). By Kirchhoff-Clausius the emitted energy at fixed theta and nu goes as 1/c², "also" u as 1/c³: u = (theta^5/(nu² c³)) f(theta/nu), with the constants of f independent of c, and (7) u = (nu³/c³) f(theta/nu). (Each f is a new function; Planck says so.) Own algebra: theta^5/(nu² c³) f(theta/nu) = (nu³/c³) (theta/nu)^5 f(theta/nu). Follows.
+
+§ 8 (p. 560): K = (nu²/c²) U (eq. (34) of the irreversible-radiation paper, Ann. 1, p. 99) with u = 8 pi K / c gives (8) u = (8 pi nu²/c³) U. Hence U = nu f(theta/nu), "wo nun c überhaupt nicht mehr vorkommt", or theta = nu f(U/nu).
+
+§ 9 (p. 561): (9) 1/theta = dS/dU. So dS/dU = (1/nu) f(U/nu) and (10) S = f(U/nu). "Dies ist die einfachste mir bekannte Fassung des Wien'schen Verschiebungsgesetzes." (The integration constant could depend on nu; Planck does not mention it.)
+
+§ 10 (p. 561): "Wenden wir das Wien'sche Verschiebungsgesetz in der letzten Fassung auf den Ausdruck (6) der Entropie S an, so erkennen wir, dass das Energieelement epsilon proportional der Schwingungszahl nu sein muss, also: epsilon = h . nu". Then S = k{(1+U/h nu) log(1+U/h nu) - (U/h nu) log(U/h nu)}, "Hierbei sind h und k universelle Constante." By (9): 1/theta = (k/h nu) log(1 + h nu/U), (11) U = h nu/(e^{h nu/k theta} - 1), by (8) (12) u = (8 pi h nu³/c³) / (e^{h nu/k theta} - 1) (exponents 3 printed clearly), and (13) E = (8 pi c h/lambda^5) / (e^{ch/(k lambda theta)} - 1).
+
+**p. 562.** The intensity, the entropy of travelling radiation and the increase of entropy in non-stationary processes are left to another place. § 11: Kurlbaum (Wied. Ann. 65, p. 759): S_100 - S_0 = 0,0731 Watt/cm² = 7,31.10^5 erg/(cm² sec); u at theta = 1: 4 . 7,31.10^5 / (3.10^10 (373^4 - 273^4)) = 7,061.10^-15 erg/(cm³ grad^4). From (12) by term-wise integration u = (8 pi h/c³) 6 (k/h)^4 (1 + 1/2^4 + 1/3^4 + ...) = (48 pi k^4/(c³ h³)) . 1,0823, so (14) k^4/h^3 = 1,1682.10^15.
+
+**p. 563.** § 12: Lummer and Pringsheim (Verh. 2, p. 176): lambda_m theta = 2940 mu.grad = 0,294 cm.grad. From dE/dlambda = 0 in (13): (1 - ch/(5 k lambda_m theta)) e^{ch/(k lambda_m theta)} = 1, root lambda_m theta = ch/(4,9651 k); h/k = 4,9651 . 0,294 / (3.10^10) = 4,866.10^-11. (15) h = 6,55.10^-27 erg.sec, (16) k = 1,346.10^-16 erg/grad. "Das sind dieselben Zahlen, welche ich in meiner früheren Mitteilung angegeben habe."
+
+**Head of the next paper (IMG p. 564 only; owned by task `constants`).** "10. Ueber die Elementarquanta der Materie und der Elektricität ... (Aus den Verhandlungen ... 2. p. 244. 1900, mitgeteilt vom Verfasser.)": calls Boltzmann's paper of 1877 "grundlegend", cites (II) 76, p. 373 and p. 428, and writes the relation of p. 428 as integral dQ/T = (2/3) Omega = (2/3) log P, with "Omega = log P den natürlichen Logarithmus der durch die Anzahl P der möglichen „Complexionen“ gemessenen Wahrscheinlichkeit".
+
+### 4.3 C. 14 December against 1901
+
+| point | 14 December 1900 | received 7 January 1901 |
+|---|---|---|
+| resonators | several classes N, N', N'' at once | one class of N |
+| h | stated as a number at the start (p. 239) | a universal constant that appears at § 10 (p. 561); value only at (15) |
+| epsilon = h nu | a prescription (p. 240); the displacement law only named as its reason (p. 242) | derived in §§ 6-10 (pp. 558-561) |
+| count | [p240-b], [p240-c] "mit genügender Annäherung" | same, Stirling named (p. 557) |
+| S | k log ℜ_0 = entropy of the system (p. 241) | (3) S_N = k log W + const (p. 556), then W proportional to ℜ (§ 4) |
+| temperature | 1/theta = k d log ℜ_0/dE_0 (p. 241) | 1/theta = dS/dU (p. 561) |
+| maximum | over the split of E_0 between classes, stated, "eventuell durch Probiren" (p. 241) | no maximum printed; instead: all frequencies have the same temperature (p. 554) |
+| law | [p242-a], "durchaus mühelose Rechnung" not printed | (11), (12), (13) with all steps |
+| u = 8 pi nu² U/c³ | "eine der Grundgleichungen" (p. 242) | (8), from eq. (34) of Ann. 1 |
+| h, k from data | two measured numbers cited, reduction not printed (p. 242) | §§ 11-12, printed in full |
+| own earlier premise on N resonators | not mentioned | withdrawn (pp. 554-555) |
+| atoms, charge | pp. 244-245 | not in this paper (next paper, p. 564) |
+
+**The calculation that 14 December does not print** (this report's reconstruction, not from the source). Maximise sum_i k log ℜ_i(E_i) with sum E_i = E_0 and ln ℜ_i = (N_i+P_i) ln(N_i+P_i) - N_i ln N_i - P_i ln P_i, P_i = E_i/(h nu_i), P_i treated as a continuous number. One multiplier, equal to 1/theta by [p241-b], gives for each i: (k/(h nu_i)) ln(1 + N_i/P_i) = 1/theta. So U_i = h nu_i/(e^{h nu_i/(k theta)} - 1). Each term is strictly concave in E_i (second derivative -k N/(E (E + N h nu)) < 0), so the maximum exists and is the only one: this proves the uniqueness that p. 241 states. [p241-a] then gives [p242-a]. The 1901 paper does not print this maximisation either: it replaces it by 1/theta = dS/dU for each frequency with a common theta.
+
+### 4.4 D. Planck's count against Boltzmann 1877
+
+**What Planck prints about Boltzmann (IMG).**
+
+| place | print | what for |
+|---|---|---|
+| Verh. p. 238 | "deren Bedeutung für den zweiten Hauptsatz der Thermodynamik Hr. L. Boltzmann¹) zuerst aufgedeckt hat"; footnote "namentlich ... (II) 76. p. 373. 1877." | probability in the second law |
+| Verh. p. 240 | "Jede solche Art der Verteilung nennen wir nach einem von Hrn. Boltzmann für einen ähnlichen Begriff gebrauchten Ausdruck eine „Complexion“." (no page) | the word |
+| Verh. p. 244 | footnote "(II) 76. p. 428. 1877." | gas entropy = omega R log of the number of complexions |
+| Verh. p. 245 | "Die Boltzmann-Drude'sche Constante alpha" (= 3/2 k) | name of a constant, not of k |
+| Ann. p. 556 | footnote "(II) 76. p. 428. 1877." to "nahe Verwandtschaft mit einem Satze der kinetischen Gastheorie" | S = k log W |
+| Ann. p. 557 | "nach einem von L. Boltzmann für einen ähnlichen Begriff gebrauchten Ausdruck" | the word |
+| Ann. p. 559 | "das Stefan-Boltzmann'sche Gesetz" | name of a law |
+| Ann. p. 564 (next paper) | footnotes (II) 76, p. 373 and p. 428; the paper of 1877 called "grundlegend" | gas entropy and constants |
+| book 1906 p. 134 (OCR only) | footnote: Gastheorie 1, p. 21; Wiener Sitzungsber. 78 | elementary disorder |
+| book 1906 p. 155 | footnote: "Gastheorie II, p. 62 ff.", with Gibbs | coordinates of the state plane |
+| book 1906 p. 178 | footnote: "Gastheorie II, p. 92, 101, 1898" | "ergodic" distribution |
+| book 1906 p. 140 | "Alles Wesentliche dieser Berechnung findet sich zwar schon in den ... Untersuchungen von L. Boltzmann¹) über die mechanische Theorie der Wärme"; footnote (II) 76, p. 373, and Gastheorie 1, p. 38 | the entropy of the GAS, not of the resonators |
+
+Page 391 (the binomial number) is cited on none of the pages of Planck read here.
+
+**The formulas side by side.** Boltzmann p. 391 (IMG): "Man findet zunächst leicht, dass J den Werth des folgenden Binomialcoefficienten hat", J = binom(lambda+n-1, lambda), for n molecules and lambda units of kinetic energy. Planck [p240-b]: (N+P-1)!/((N-1)! P!). **The same number, with n = N and lambda = P.** Ch. 28 (28.181)-(28.183) has J and the example of 7 molecules, J = 1716.
+
+**What each does with it.**
+
+- Boltzmann: J is the number of ALL complexions, the denominator of a probability. For each distribution w_0, w_1, ... (w_j molecules with j units; Sum w_j = n, Sum j w_j = lambda) he counts n!/Prod w_j! complexions, seeks the distribution with the largest number, finds w_j = w_0 x^j in the limit, and identifies the entropy with the measure of THAT distribution (ch. 28, (28.241) and sections 28.4-28.5).
+- Planck 1900/1901: takes J itself as the number W(U_N) for a given total energy and puts S_N = k log J. He forms no distribution w_j and does no maximisation over occupation numbers. The maximum of 14 December is a different one: over the split E_0 = E + E' + ... between frequencies (p. 241).
+- Planck 1906, pp. 151-152 (IMG): states the relation. One could proceed "ganz analog wie bei den Gasmolekülen"; then: "Betrachten wir nun alle mögliche Arten von Energieverteilungsgesetzen und berechnen für jedes derselben die ihm entsprechende Anzahl von Komplexionen, genau wie bei den Gasmolekülen, so erhalten wir durch Addition sämtlicher so erhaltener Komplexionszahlen die gesuchte Wahrscheinlichkeit W". "Schneller und bequemer" is the direct count. Thus W of 1906 is the sum over all distribution laws. Planck does not name Boltzmann there; that these are the numbers of Boltzmann's w-count, and that their sum is J, is this report's identification. In modern notation: Sum over w of N!/Prod w_j! = binom(N+P-1, P).
+- Sum and largest term: ln(largest term)/ln J goes to 1 as N and P grow (script `boltzmann_modern.py`: at least 0.949 at N = P = 100 and at least 0.999 at N = P = 30000; the script builds a near-largest term, so each ratio is a lower bound). So the two choices give the same entropy per resonator in the limit. This is this report's remark, not Planck's.
+- Order of limits: Boltzmann first lets the number of molecules grow and only then makes the energy unit small (ch. 28, section 28.5). Planck keeps the unit finite: epsilon = h nu.
+- Equal probability: Planck states it as a hypothesis (Verh. p. 243; Ann. p. 557). Boltzmann 1877 has "jede Complexion gleich oft vorkommen" (as recorded in LEDGER.md; not re-read in this task).
+
+**Influence.** Printed by Planck: the priority of probability considerations (p. 238), the word "Complexion" (pp. 240, 557), the kinship of S = k log W with p. 428 (p. 556). **Not printed in 1900/1901: that the count of the resonators is taken from Boltzmann's p. 391 or from his energy units.** The identity of the two numbers is a measured fact; a derivation of one from the other is not documented by these pages. The 1931 letter (E below) names Boltzmann for the idea that equilibria come from statistics, not for a formula. Ch. 24's device of 1872 (discrete energies) is not named by Planck on any page read: no influence claim.
+
+### 4.5 E. Planck, Vorlesungen über die Theorie der Wärmestrahlung (Leipzig, Barth, 1906) - selected pages only
+
+Scan https://archive.org/details/vorlesungenberd00plangoog ; image n = page + 11. Preface signed "München, Ostern 1906" (machine text). **Read on images: pp. 135-138, 140, 148-157, 167, 177-179** (p. 157 only partly legible: gutter shadow). All other pages: machine text searched for words only, or not opened.
+
+- § 133, p. 135: the theorem at the head (spaced print): "Die Entropie eines physikalischen Systems in einem bestimmten Zustand hängt lediglich ab von der Wahrscheinlichkeit dieses Zustandes." No general proof is attempted.
+- § 134, pp. 136-137: S = f(W) (201); W = W_1 W_2 for independent systems (202); f(W_1 W_2) = f(W_1) + f(W_2); differentiation gives f'(W) + W f''(W) = 0 and (203) **S = k log W + const**. k is the same for a terrestrial and a cosmic system. **What is new against 1901: the form of the function is derived from additivity; in 1901 it was set.**
+- § 138, p. 140: Boltzmann credit for the gas (see D). The chapter's aim is to show what k means in kinetic gas theory.
+- § 148, pp. 151-153: the count (see D). W = (N+P-1)!/((N-1)! P!), proved by writing each complexion as a row of P resonator numbers, "Kombinationen mit Wiederholung"; example N = 3, P = 4, W = 15 (checked). Then S_N = k log((N+P)!/(N! P!)), Stirling, (226) epsilon = h nu by comparison with the displacement law (223), (227) S.
+- § 149, pp. 153-154, the name: "Auffallend an diesem Resultat ist zunächst das Auftreten einer neuen universellen Konstante h von der Dimension eines Produkts aus Energie und Zeit. ... Ich möchte dieselbe als „elementares Wirkungsquantum“ oder als „Wirkungselement“ bezeichnen, weil sie von derselben Dimension ist wie diejenige Größe, welcher das Prinzip der kleinsten Wirkung seinen Namen verdankt." Before it: electrodynamics gives "keine näheren Anhaltspunkte" for h.
+- § 150, pp. 154-156, **the new reason**: count states of the resonator, not energies. State plane: coordinate f and impulse g = L df/dt (228), footnote to Boltzmann, Gastheorie II, p. 62 ff., and Gibbs 1902. The curve U = const is an ellipse of area U/nu. Rings of equal area Delta U / nu = const are equally probable; setting the constant equal to h gives epsilon = h nu "ohne daß wir das Wiensche Verschiebungsgesetz herangezogen haben". p. 156: h is "die Größe eines Elementargebiets in der Zustandsebene eines Resonators". "Der Umstand, daß die Konstante h als eine bestimmte endliche Größe eingeführt wird, ist charakteristisch für die ganze hier entwickelte Theorie." With h infinitely small one gets Rayleigh's law. (In the first derivation the displacement law gives epsilon proportional to nu. In the second one this follows from an assumption: the ring area is the same constant h for resonators of each frequency.)
+- Eq. (269) at the head of p. 177 and § 166, pp. 177-179: equipartition gives u = 8 pi nu² k T / c³ (269). Jeans's proposal that no stable state exists is rejected: "Einer solchen Annahme kann ich mich aber nicht anschließen." p. 178: "die Elementargebiete dürfen nicht beliebig klein genommen werden, sondern ihre Größe ist eine endliche, durch den Wert des elementaren Wirkungsquantums h bestimmte." p. 179: "Natürlich muß dem Wirkungselement h auch eine direkte elektrodynamische Bedeutung zukommen; aber welcher Art diese ist, bleibt zunächst noch eine offene Frage."
+
+**What does not stand on the pages read.** No sentence that a resonator can have only the energies 0, h nu, 2 h nu, ...: the pages speak of equal regions of the state plane and of rings between ellipses. A search of the whole machine text for the word was not made for this point; do not turn it into "the book never says so". No "Boltzmannsche Konstante" for k in the machine text (the hits for Boltzmann: the Stefan-Boltzmann law, footnotes, the gas chapter, publisher's list).
+
+**Result R9, as this task supports it (book 1906).** Model of the time: S = k log W derived from additivity (p. 137); equally probable regions of the state plane of size h (p. 156); name "elementares Wirkungsquantum" (p. 154).
+
+### 4.6 F. Planck's later statements (type R, recollection; not part of the chain)
+
+Letter to R. W. Wood, 7 October 1931. Finding aid of the American Philosophical Society (REC): 4 pages, AHQP microfilm reel 66, frame 5, https://as.amphilsoc.org/repositories/2/archival_objects/26932 . The letter was not seen. German words as quoted by a journalist (R. Vaas, wissenschaft.de, 16 October 2012, access SEC, https://wissenschaft.de/artikel/ein-akt-der-verzweiflung): "Kurz zusammengefasst kann ich die ganze Tat als einen Akt der Verzweiflung bezeichnen ... Denn von Natur bin ich friedlich und bedenklichen Abenteuern abgeneigt. Eine theoretische Deutung musste um jeden Preis gefunden werden, und wäre er noch so hoch." The printed source is A. Hermann, Frühgeschichte der Quantentheorie (1969; the place is given as Mosbach/Baden by Wikiquote and as Weinheim by Hoffmann and Friedrich), in copyright, not opened. An English translation of a longer part, with "That was a purely formal assumption, and I did not think very much of it", stands in D. Hoffmann and B. Friedrich, Natural Sciences 2026, https://pure.mpg.de/rest/items/item_3723961_2/component/file_3724300/content (SEC, seen as search extracts only). The secondary German quotations differ in words: Vaas has "als einen Akt" and lacks "Aber" and "des Strahlungsgesetzes"; A. Uhlmann (two versions, SEC) has "als Akt" and "als einen Akt"; a TU Berlin lecture slide (SEC) has "Aber eine theoretische Deutung des Strahlungsgesetzes". Quote none of them as the letter's text. Written almost 31 years after the event; use it only as Planck's later account.
+
+## 5. Chain of the main results and the modern derivation
+
+### 5.1 Chain of each main result
+
+**R6 (14 December 1900: the count and the law).** Kind of result: derivation of the time, calculation not printed.
+
+| step | page, equation | follows? | gap |
+|---|---|---|---|
+| N, N', ... resonators; E_0 < E_t for them | 239, [p239-a] | premise | - |
+| E made of equal finite parts, epsilon = h nu, h given | 239-240, [p240-a] | posited | reason only named on p. 242 |
+| P = E/epsilon | 240 | - | P not whole: take a near whole number |
+| number of complexions | 240, [p240-b] | yes | no proof ("Combinationslehre") |
+| Stirling form | 240, [p240-c] | yes, for large N, P | "mit genügender Annäherung", not shown |
+| product over classes, maximum at fixed E_0 | 241 | - | existence and uniqueness stated |
+| 1/theta = k d ln R_0/dE_0 | 241, [p241-b] | = dS/dE = 1/T | S = k ln R set, not derived |
+| u_nu = (8 pi nu²/c³) U_nu | 241, [p241-a] | taken from electrodynamics | continuous theory |
+| the law | 242, [p242-a] | yes (this report's calculation, section C) | maximisation not printed |
+| h, k from two measurements | 242, footnotes | yes, by the steps of Ann. §§ 11-12 | reduction not printed |
+
+A reader with a PhD in physics can check the chain only with the unprinted maximisation and the count proof supplied.
+
+**R8 (paper received 7 January 1901).** Kind of result: derivation of the time (premises: W by definition, equal probability by hypothesis, discrete elements).
+
+| step | page | gap |
+|---|---|---|
+| (1) U_N = NU, (2) S_N = NS | 556 | (2) holds for independent resonators |
+| (3) S_N = k ln W + const | 556 | a definition of W, in Planck's words |
+| (4) U_N = P epsilon; R; Stirling | 556-557 | N! = N^N as first approximation |
+| W proportional to R | 557-558, § 4 | hypothesis; factor goes into the constant |
+| (5), (6) | 558 | follows exactly from the Stirling form |
+| (7), (8), (10): S = f(U/nu) | 559-561 | uses Kirchhoff-Clausius and (34) of Ann. 1; (8) comes from continuous electrodynamics while U is counted in elements; a nu-dependent constant of integration is not discussed |
+| epsilon = h nu | 561 | follows: (6) depends on U/epsilon only, (10) on U/nu only |
+| (11), (12), (13) | 561 | follows (checked) |
+| (14)-(16) | 562-563 | numbers follow (checked) |
+
+A reader with a PhD can check this chain from the print, with eq. (34) of Ann. 1 taken as given (chapter 33 derives it).
+
+**R9 (book 1906).** S = k ln W from additivity (pp. 136-137; needs a twice differentiable f and W = W_1 W_2 for independent systems). epsilon = h nu a second time from rings of equal area U/nu in the plane (f, g) (pp. 154-156): needs that equal areas of this plane are equally probable (taken from statistical mechanics, footnote to Boltzmann and Gibbs) and that the finite area is the same h for all resonators (put in).
+
+**The four gaps that the task names, from the print.**
+
+1. Equal probability. Assumed. Verh. p. 243 (proposition 2; "sein Beweis kann in letzter Linie nur durch die Erfahrung geliefert werden"); Ann. pp. 557-558 (§ 4, "Hypothese").
+2. Why the elements are not sent to zero. 1900, p. 239: with E divisible without limit the distribution "ist ... auf unendlich viele Arten möglich". 1901, p. 556: "Hierzu ist es notwendig", that is, to define the count. Neither paper discusses the limit epsilon to 0 (on the pages read). 1906 does: p. 156 (infinitely small h gives Rayleigh's law) and p. 178 (the elementary regions must not be taken arbitrarily small).
+3. P not a whole number. Verh. p. 240: take a near whole number. Ann. p. 557: P is "eine ganze, im allgemeinen grosse Zahl" by the premise (4).
+4. Continuous electrodynamics against the discrete count. u = 8 pi nu² U/c³ is taken from electrodynamics (Verh. pp. 241-242; Ann. p. 560, eq. (8)). No sentence on the pages read discusses the conflict.
+
+**Quantum words.** "Energieelement": Verh. p. 240; Ann. p. 556. "Elementarquantum": Verh. p. 245, for electricity ("Das Elementarquantum der Elektricität e"); Ann. p. 564 in the title of the next paper. "Wirkungsquantum": not on Verh. pp. 237-245 or Ann. pp. 553-564; book 1906, p. 154. The word "Quantum" at p. 48 of the book (machine text) means a portion of a gas or vapour, not a physical quantum.
+
+**Numbers (scripts `count_and_law.py`, `boltzmann_modern.py`, both end with PASS).** u at theta = 1: 7.0616e-15 (print 7,061e-15); sum 1/n^4 = 1.08232 (print 1,0823); k^4/h^3 = 1.16813e15 (print 1,1682e15: difference 0.006 %; this script starts from the rounded 7,061e-15 of the print; with the unrounded density the value is 1.16821e15, which gives the print); root 4.96511 (print 4,9651); h/k = 4.8658e-11 (print 4,866e-11); h = 6.5495e-27 (print 6,55e-27); k = 1.34596e-16 (print 1,346e-16). These two use rounded intermediate values. The chain with no rounding (report `ch34-constants.md`) gives h = 6.54849e-27, k = 1.34582e-16 and R/k = 6.1747e23; of the two chains only this one gives the printed 1,1682 and 6,175 together. The chapter uses the chain with no rounding. Against the modern defined values (SI 2019, not from the source): h is 1.15 % low, k is 2.51 % low. For N = 10, P = 100 the short form (N+P)^{N+P}/(N^N P^P) is 83.8 times the exact count; the relative error of its logarithm is 0.25 % at N = 1000 (P = 3N). No misprint and no author's error found in the numbers; one doubtful glyph pair (p. 242).
+
+### 5.2 Exact modern derivation (this report's text, not from the sources)
+
+**Assumptions.** A1: N independent oscillators of frequency nu; each has the energy n h nu, n = 0, 1, 2, ... (the zero-point energy h nu/2 shifts U and does not change S as a function of the energy above it). A2: the total energy P h nu is fixed and all states with this total are equally probable. A3: S_N = k ln Omega, Omega the number of those states. A4: the radiation field in a box is a set of independent modes, 8 pi nu²/c³ per unit volume and unit frequency, each an oscillator of A1. A1 is stronger than anything printed on the pages read: Planck counts units of energy and does not say what energies one resonator may have.
+
+1. Omega is the number of rows of P equal marks and N-1 separators: Omega = binom(N+P-1, P).
+2. ln n! = n ln n - n + O(ln n). With x = P/N = U/(h nu) fixed and N to infinity: S = lim S_N/N = k[(1+x) ln(1+x) - x ln x].
+3. 1/T = dS/dU = (k/(h nu)) ln(1 + 1/x), so U = h nu/(e^{h nu/kT} - 1).
+4. Check without the count: Z = Sum_n e^{-n h nu/kT} = 1/(1 - e^{-h nu/kT}); U = -d ln Z/d(1/kT) gives the same U.
+5. One resonator in the set of A2 has Prob(n) -> x^n/(1+x)^{n+1} (ratio x/(1+x), mean x). This is Boltzmann's geometric distribution w_j = w_0 x^j, obtained from Planck's count.
+6. u_nu = (8 pi nu²/c³) U = (8 pi h nu³/c³)/(e^{h nu/kT} - 1). Here the factor comes from mode counting (A4), not from a resonator with continuous motion: this removes the inconsistency of the 1900 chain.
+7. Why epsilon is not sent to zero: at fixed U, x to infinity gives S = k(1 + ln x + O(1/x)), U = kT, u = 8 pi nu² kT/c³ (Rayleigh's form); its integral over nu diverges. The displacement law S = f(U/nu) together with a finite element needs epsilon = h nu with h > 0.
+8. P not a whole number: rounding changes x by at most 1/N, so it has no effect in the limit.
+9. Equal probability (A2) is a postulate. It is not derived here either.
+10. The maximum of 14 December is the statement that the classes have one temperature; section C proves existence and uniqueness from concavity.
+
+## 6. Inputs from other persons (citation as printed)
+
+| person | citation as printed | used for | where | class |
+|---|---|---|---|---|
+| Boltzmann | (II) 76, p. 373 and p. 428, 1877 | see section D | Verh. 238, 244; Ann. 556; book 140 | use of work |
+| W. Wien | Sitzungsber. Berlin, 9 Febr. 1893, p. 55 | displacement law | Ann. 558 | use of work |
+| M. Thiesen | Verhandl. 2, p. 66, 1900 | form of the law | Ann. 558-559 | use of work |
+| Kirchhoff-Clausius | law named, no citation on p. 559 | emission as 1/c² | Ann. 559 | use of work |
+| F. Kurlbaum | Wied. Ann. 65, p. 759, 1898 | total radiation 0,0731 Watt:cm² | Verh. 242; Ann. 562 | use of work |
+| Lummer and Pringsheim | Verhandl. 2, p. 176, 1900 | lambda_m theta = 2940 | Verh. 242; Ann. 563 | use of work |
+| Lummer and Pringsheim | Verhandl. 2, p. 163 | deviation from Wien's law | Ann. 553 | use of work |
+| Rubens and Kurlbaum | Sitzungsber. 25 October 1900, p. 929 | long waves confirm | Verh. 237; Ann. 553 | use of work |
+| H. Beckmann | Inaug.-Diss. Tübingen 1898; Rubens, Wied. Ann. 69, p. 582 | earlier result | Ann. 553 | use of work |
+| J. v. Kries | Die Principien der Wahrscheinlichkeitsrechnung, p. 36, 1886 | "Spielräume" | Ann. 558 | use of work |
+| Stirling | name only | N! = N^N | Ann. 557 | use of work |
+| W. Wien | Rapport Paris II, p. 38 and p. 40, 1900 | objection, answered | Verh. 243; Ann. 555 | judgement in print |
+| O. Lummer | Paris report 2, p. 92, 1900 | objection | Ann. 555 | judgement in print |
+| Boltzmann; J. W. Gibbs | Gastheorie II, p. 62 ff.; Elementary Principles, 1902 | state plane | book 155 | use of work |
+| J. H. Jeans | Proc. Roy. Soc. 76 A, p. 296, 545, 1905 | proposal rejected | book 177 | judgement in print |
+| O. E. Meyer, Drude, Richarz, J. J. Thomson | pp. 244-245 | constants (task constants) | Verh. | use of work |
+
+## 7. Step 5 rows
+
+| item | verdict | page |
+|---|---|---|
+| R6 quotes, h, k, formula | confirmed (exponents: see A) | 239-242 |
+| R6 (1) "a quite easy calculation", not printed | confirmed; print: "durchaus mühelose Rechnung" | 242 |
+| R6 (2) "take a whole number near it" | confirmed | 240 |
+| R6 (3) count without proof | confirmed (proof in the book of 1906, pp. 152-153) | 240 |
+| R6 (4) equal probability assumed | confirmed; stated as a proposition | 243 |
+| R6 (5) exponent 8 | image does not decide; algebra gives 3 | 242 |
+| p. 243 "not compared" | now read on the image | 243 |
+| R6 (6) u-U from continuous electrodynamics | confirmed as print ("Grundgleichungen"); Einstein 1906 not opened | 241-242 |
+| R8 all formulas, received date | confirmed on the images; §§ 2-10 are no longer OCR only | 556-563 |
+| R9 "f(W) = k log W + const" | confirmed, p. 137, § 134 | 137 |
+| R9 "elementares Wirkungsquantum" | confirmed, § 149 | 153-154 |
+| R9 section numbers not recorded | §§ 133-135, 148-150, 166 | - |
+| Material 1 (law in October, derivation in December) | correct with limits: 14 December gives elements, count, law; the calculation and the derivation of epsilon = h nu are printed in the paper received 7 January 1901. pp. 237, 238, 243 and 554-562 read on the images; p. 202 not opened by this task | - |
+| Material 2 (k first at Verh. p. 241) | p. 241 prints it as "zweite Naturconstante"; not named after Boltzmann; earlier prints not searched by this task | 241 |
+| "Boltzmann did not write a constant k" [R] | on p. 428 of 1877 no k stands (eq. (65): integral dQ/T = (2/3) Omega); other works not searched | B. 428 |
+
+## 8. Ledger entries
+
+### L34-E01
+- claim: Planck spoke on the energy distribution in the normal spectrum at the meeting of 14 December 1900.
+- class: act
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. DPG 2 (1900), p. 237, first printing
+- type: D
+- quote: "(Vorgetragen in der Sitzung vom 14. December 1900.)"
+- translation: (Presented at the meeting of 14 December 1900.) (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog n247, IMG
+- limits: Date of issue of the number not seen.
+
+### L34-E02
+- claim: Planck took the resonator energy E as composed of a definite number of finite equal parts and set the part equal to h nu with h = 6,55.10^-27.
+- class: content of a paper
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. DPG 2 (1900), p. 239-240, first printing
+- type: D
+- quote: "Wir betrachten aber — und dies ist der wesentlichste Punkt der ganzen Berechnung — E als zusammengesetzt aus einer ganz bestimmten Anzahl endlicher gleicher Teile"
+- translation: But we regard E, and this is the most essential point of the whole calculation, as composed of a quite definite number of finite equal parts. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog n249, IMG
+- limits: h nu is prescribed here, not derived.
+
+### L34-E03
+- claim: Planck counted the complexions as (N+P-1)!/((N-1)! P!) and gave no proof.
+- class: content of a paper
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. DPG 2 (1900), p. 240, first printing
+- type: D
+- quote: "Aus der Combinationslehre ergiebt sich die Anzahl aller möglichen Complexionen zu"
+- translation: From the theory of combinations the number of all possible complexions follows as. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog n250, IMG
+- limits: -
+
+### L34-E04
+- claim: Planck took the split of the energy between frequencies with the largest number of complexions, and k log of that number as the entropy of the system.
+- class: content of a paper
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. DPG 2 (1900), p. 241, first printing
+- type: D
+- quote: "Das Product k log ℜ_0 ist die Entropie des Systems der Resonatoren"
+- translation: The product k log R_0 is the entropy of the system of resonators. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog n251, IMG
+- limits: ℜ is a Fraktur R.
+
+### L34-E05
+- claim: Planck printed the radiation law and said that the calculation was quite easy, without printing it.
+- class: content of a paper
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. DPG 2 (1900), p. 242, first printing
+- type: D
+- quote: "Viel directer zeigt eine allgemeinere, genau an der Hand der gegebenen Vorschriften ausgeführte durchaus mühelose Rechnung"
+- translation: Much more directly a more general calculation, carried out exactly by the rules given and quite without effort, shows. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog n252, IMG
+- limits: Exponents on this page: see section A.
+
+### L34-E06
+- claim: Planck called the proportionality of entropy and log probability a definition for radiation, and the equal probability of complexions the core that only experience can prove.
+- class: content of a paper
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. DPG 2 (1900), p. 243, first printing
+- type: D
+- quote: "Der 2. Satz bildet den Kernpunkt der ganzen vorliegenden Theorie; sein Beweis kann in letzter Linie nur durch die Erfahrung geliefert werden."
+- translation: The second proposition is the core of the whole theory; its proof can in the last resort be given only by experience. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog n253, IMG
+- limits: -
+
+### L34-E07
+- claim: Planck credited Boltzmann with first showing what probability means for the second law, and took the word Complexion from him.
+- class: use of work
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. DPG 2 (1900), p. 238, 240, first printing
+- type: D
+- quote: "deren Bedeutung für den zweiten Hauptsatz der Thermodynamik Hr. L. Boltzmann zuerst aufgedeckt hat"
+- translation: whose meaning for the second law of thermodynamics Mr L. Boltzmann first uncovered. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog n248, IMG
+- limits: No tie: a citation.
+
+### L34-E08
+- claim: Planck answered W. Wien's objection from the Paris report by name in a footnote.
+- class: judgement in print
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. DPG 2 (1900), p. 243, first printing
+- type: D
+- quote: "Denn wenn man die Hypothese beweisen könnte, so wäre es eben keine Hypothese mehr"
+- translation: For if the hypothesis could be proved, it would be no hypothesis any more. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog n253, IMG
+- limits: A dispute in one direction on these pages.
+
+### L34-E09
+- claim: Planck used the name Boltzmann-Drude constant for alpha = 3/2 k.
+- class: content of a paper
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. DPG 2 (1900), p. 245, first printing
+- type: D
+- quote: "Die Boltzmann-Drude'sche Constante α, d. h. die mittlere lebendige Kraft eines Atomes bei der absoluten Temperatur 1"
+- translation: The Boltzmann-Drude constant alpha, that is the mean kinetic energy of an atom at absolute temperature 1. (translation by the agent)
+- edition opened: https://archive.org/details/verhandlungende01goog n255, IMG
+- limits: The name is not given to k.
+
+### L34-E10
+- claim: The Annalen received Planck's paper on 7 January 1901.
+- class: act
+- source: M. Planck, Ueber das Gesetz der Energieverteilung im Normalspectrum, Ann. d. Phys. (4) 4 (1901), p. 563, first printing
+- type: D
+- quote: "(Eingegangen 7. Januar 1901.)"
+- translation: (Received 7 January 1901.) (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1901_4_3 n140, IMG
+- limits: Date of issue not seen.
+
+### L34-E11
+- claim: Planck withdrew, as not generally right, his theorem that the entropy increase of N equal resonators depends only on their total energy and its change.
+- class: content of a paper
+- source: M. Planck, Ueber das Gesetz der Energieverteilung im Normalspectrum, Ann. d. Phys. (4) 4 (1901), p. 554-555, first printing
+- type: D
+- quote: "dass auch jener Satz in seiner Allgemeinheit nicht richtig sein kann und daher aus der Theorie zu entfernen ist"
+- translation: that that theorem too cannot be right in its generality and is therefore to be removed from the theory. (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1901_4_3 n132, IMG
+- limits: Footnote names W. Wien and O. Lummer as critics.
+
+### L34-E12
+- claim: Planck set S_N = k log W + const and called this a definition of the probability W.
+- class: content of a paper
+- source: M. Planck, Ueber das Gesetz der Energieverteilung im Normalspectrum, Ann. d. Phys. (4) 4 (1901), p. 556, first printing
+- type: D
+- quote: "Diese Festsetzung kommt nach meiner Meinung im Grunde auf eine Definition der genannten Wahrscheinlichkeit W hinaus"
+- translation: In my opinion this stipulation amounts at bottom to a definition of the probability W. (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1901_4_3 n133, IMG
+- limits: -
+
+### L34-E13
+- claim: Planck stated as a hypothesis that each complexion is as probable as each other one.
+- class: content of a paper
+- source: M. Planck, Ueber das Gesetz der Energieverteilung im Normalspectrum, Ann. d. Phys. (4) 4 (1901), p. 557-558, first printing
+- type: D
+- quote: "irgend eine bestimmte Complexion ist ebenso wahrscheinlich, wie irgend eine andere bestimmte Complexion"
+- translation: any definite complexion is as probable as any other definite complexion. (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1901_4_3 n134, IMG
+- limits: -
+
+### L34-E14
+- claim: Planck derived epsilon = h nu from the displacement law in the form S = f(U/nu).
+- class: content of a paper
+- source: M. Planck, Ueber das Gesetz der Energieverteilung im Normalspectrum, Ann. d. Phys. (4) 4 (1901), p. 561, first printing
+- type: D
+- quote: "dass das Energieelement ε proportional der Schwingungszahl ν sein muss"
+- translation: that the energy element must be proportional to the frequency. (translation by the agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1901_4_3 n138, IMG
+- limits: -
+
+### L34-E15
+- claim: In 1906 Planck wrote that the probability W is the sum of the complexion numbers of all distribution laws.
+- class: content of a paper
+- source: M. Planck, Vorlesungen über die Theorie der Wärmestrahlung, Leipzig 1906, p. 152, first edition
+- type: D
+- quote: "so erhalten wir durch Addition sämtlicher so erhaltener Komplexionszahlen die gesuchte Wahrscheinlichkeit W"
+- translation: by adding all the complexion numbers so obtained we get the probability W sought. (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenberd00plangoog n163, IMG
+- limits: -
+
+### L34-E16
+- claim: In 1906 Planck credited the essentials of the gas entropy calculation to Boltzmann.
+- class: use of work
+- source: M. Planck, Vorlesungen über die Theorie der Wärmestrahlung, Leipzig 1906, p. 140, first edition
+- type: D
+- quote: "Alles Wesentliche dieser Berechnung findet sich zwar schon in den zum Teil noch weiter ausgreifenden Untersuchungen von L. Boltzmann"
+- translation: All that is essential in this calculation is found already in the investigations of L. Boltzmann, which partly reach further. (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenberd00plangoog n151, IMG
+- limits: About the gas, not the resonators.
+
+### L34-E17
+- claim: In 1906 Planck proposed the name elementary quantum of action or element of action for h.
+- class: content of a paper
+- source: M. Planck, Vorlesungen über die Theorie der Wärmestrahlung, Leipzig 1906, p. 153-154, first edition
+- type: D
+- quote: "Ich möchte dieselbe als „elementares Wirkungsquantum“ oder als „Wirkungselement“ bezeichnen"
+- translation: I would like to call it elementary quantum of action or element of action. (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenberd00plangoog n165, IMG
+- limits: First use in print not searched beyond the papers of 1900, 1901.
+
+### L34-E18
+- claim: In 1906 Planck gave as reason that the elementary regions of the state plane must not be taken arbitrarily small.
+- class: content of a paper
+- source: M. Planck, Vorlesungen über die Theorie der Wärmestrahlung, Leipzig 1906, p. 178, first edition
+- type: D
+- quote: "die Elementargebiete dürfen nicht beliebig klein genommen werden, sondern ihre Größe ist eine endliche"
+- translation: the elementary regions must not be taken arbitrarily small; their size is finite. (translation by the agent)
+- edition opened: https://archive.org/details/vorlesungenberd00plangoog n189, IMG
+- limits: -
+
+### L34-E19
+- claim: Planck wrote to R. W. Wood on 7 October 1931 that he could call the whole deed an act of desperation.
+- class: act
+- source: Letter, Planck to R. W. Wood, 7 October 1931 (AHQP reel 66), quoted by R. Vaas, wissenschaft.de, 2012; printed in A. Hermann, Frühgeschichte der Quantentheorie, 1969, not opened
+- type: R
+- quote: "Kurz zusammengefasst kann ich die ganze Tat als einen Akt der Verzweiflung bezeichnen"
+- translation: Briefly summed up, I can call the whole deed an act of desperation. (translation by the agent)
+- edition opened: https://wissenschaft.de/artikel/ein-akt-der-verzweiflung, SEC
+- limits: Recollection about 31 years later; letter not seen. The secondary quotations differ in words ("als einen Akt" against "als Akt"; one adds "Aber" and "des Strahlungsgesetzes").
+
+### L34-E20
+- claim: Boltzmann wrote the number of all complexions for n molecules and lambda energy units as the binomial coefficient binom(lambda+n-1, lambda).
+- class: content of a paper
+- source: L. Boltzmann, Über die Beziehung zwischen dem zweiten Hauptsatze der mechanischen Wärmetheorie und der Wahrscheinlichkeitsrechnung, respective den Sätzen über das Wärmegleichgewicht, Sitzungsber. Wien (II) 76 (1877), p. 391, first printing
+- type: D
+- quote: "Man findet zunächst leicht, dass J den Werth des folgenden Binomialcoefficienten hat"
+- translation: One first finds easily that J has the value of the following binomial coefficient. (translation by the agent)
+- edition opened: https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/395/, IMG
+- limits: Chapter 28 owns the paper; title taken from chapter 28; the head page was not reread.
+
+## 9. Episode proposals
+
+1. **14 December 1900, the meeting of the German Physical Society.** Situation: the formula of 19 October had been confirmed for long waves by Rubens and Kurlbaum (25 October). Work: the energy elements and the count. Consequence with a date: the Annalen receives the full derivation on 7 January 1901 (Verh. 2, pp. 237-245; Ann. 4, p. 563).
+2. **January 1901, the withdrawn premise.** Situation: Wien and Lummer had criticised in Paris (1900) the theorem on N resonators. Work: Planck prints that the theorem is not right in its generality and puts S_N = k log W in its place (Ann. pp. 554-556). Consequence: received 7 January 1901.
+3. **1906, h gets its name.** Situation: preface dated Easter 1906 (machine text). Work: the lectures name h and give it the meaning of a region of the state plane (pp. 153-156). Consequence: p. 179 leaves the electrodynamic meaning of h as an open question; Einstein's papers of 1906 (chapter 36, not opened here) are the next act.
+
+## 10. Not found, not legible, not opened
+
+- Verh. p. 242: the two small exponents are not decidable on the one scan. No second scan of volume 2 was found on archive.org; the Princeton copy (kirkmcd.princeton.edu) answered "Unauthorized"; Physikalische Blätter 4 (1948) facsimile: not opened (in copyright).
+- Dates of issue of both papers: not seen.
+- Not opened: A. Hermann 1969; the Wood letter itself; Einstein 1906; Natanson 1911; Verh. p. 202 (task formula); Verh. p. 235 (record of the session, to which p. 237 refers); Rubens and Kurlbaum 1900; Kurlbaum 1898; Lummer and Pringsheim 1900.
+- Boltzmann 1877: pp. 391 and 428 read on the images in this task; all other pages are used through chapter 28 and the records.
+- Book of 1906: only pp. 135-138, 140, 148-157, 167, 177-179 read on the images.
+- Ann. pp. 564-566: only the head of p. 564 (task constants).
+- Not documented on the pages read: that Planck took the count from p. 391 of Boltzmann; any link to Boltzmann's energy device of 1872.
+
+## 11. Sites and tools
+
+archive.org (page images and machine text); viewer.acdh.oeaw.ac.at (Boltzmann images, IIIF); Exa web search (extracts only, marked SEC or REC); as.amphilsoc.org (finding aid, extract); wissenschaft.de and pure.mpg.de (extracts); onepagepapers.com (extract, on the exponent). Refused: kirkmcd.princeton.edu ("Unauthorized"; not tried by another way). Scripts: code/ch34/step6-checks/element/count_and_law.py and boltzmann_modern.py, both PASS.
+
+## REPORT 40.3 The constants h and k and the atomic numbers (file ch34-constants.md)
+
+STATUS: COMPLETE
+
+# Chapter 34, task constants: E:Planck:R7 (h, k and the atomic numbers)
+
+Date of work: 2026-12-22. Access marks: IMG = page image; OCR = machine text; SEC = search extract.
+Sources: P-V = Planck, Verh. DPG 2, pp. 237-245; A9 = Ann. 4, the main paper (§§ 11-12, pp. 562-563); A10 = Ann. 4, pp. 564-566; K = Kurlbaum, Wied. Ann. 65, pp. 746-760.
+
+## 1. Summary for the main agent
+
+**Sequence.** P-V prints h (p. 239) and k (p. 241), names the two data in footnotes (p. 242), and from k computes the atoms (pp. 244-245). A9 shows the computation: sigma gives k^4/h^3 (p. 562), lambda_m theta gives h/k (p. 563). A10 (received 9 January 1901) repeats pp. 244-245 with a fuller Boltzmann derivation (pp. 564-566).
+All printed values recompute from the printed inputs to rounding (h 6.5485e-27, k 1.34582e-16, 6.1747e23, 1.6357e-24 g, 2.7577e19, 2.0187e-16, e 4.690e-10).
+
+**Flags.**
+1. The input 0,0731 W/cm^2 is wrong against Kurlbaum's own numbers: his sigma 5,32.10^-12 and 0,01763 g-cal give 0,0734 (K pp. 754, 759). Effect 0.45 %: k would be 1.352e-16, e 4.711e-10, 6.147e23.
+2. Planck misread O. E. Meyer: 640.10^18 molecules are in 1 mg of hydrogen, so 6,4.10^23 per gram and 1,29.10^24 per g-molecule, twice Planck's number. "nahe übereinstimmend" is false. Kangro 1972 has noted this (SEC). Checked in the English edition; German p. 337 not opened.
+3. The count was first printed on 14 December 1900, not in 1901.
+4. Planck prints no value or source for the charge of a g-ion (implied 9653 emu), none for R or H, and no uncertainty.
+5. Kurlbaum later raised sigma by 2,5 % to 5,45.10^-12 (Verh. 14, 1912, p. 580): printed correction found. With it (our computation) k is +0.3 % and e +0.5 % from modern.
+6. From May 1899 to December 1900, h = b fell by the factor 0.9509 = 0.9239 (Planck's law in place of Wien's: 1/zeta(4)) x 0.9896 (Kurlbaum datum, p. 759 for p. 754) x 1.0400 (L&P 2940 in place of Paschen's c2 = 14455). No reason for the change of the second datum is printed.
+7. Drude's comparison values use J. J. Thomson's e; Richarz's value rests on an assumed N of 10^20. The comparisons are not independent measurements of one quality.
+
+## 2. Heads of the papers
+
+| item | P-V (Verhandlungen) | P-A10 (Elementarquanta) | P-A9 (main Annalen paper, only §§ 11-12 here) | K (Kurlbaum) |
+|---|---|---|---|---|
+| title | Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum | Ueber die Elementarquanta der Materie und der Elektricität | Ueber das Gesetz der Energieverteilung im Normalspectrum | Ueber eine Methode zur Bestimmung der Strahlung in absolutem Maass und die Strahlung des schwarzen Körpers zwischen 0 und 100 Grad |
+| print | Verh. D. Phys. Ges. 2, Nr. 17, pp. 237-245; first printing | Ann. Phys. (4) 4, pp. 564-566; first printing in the Annalen ("Aus den Verhandlungen ... 2. p. 244. 1900, mitgeteilt vom Verfasser") | Ann. Phys. (4) 4, from p. 553 to p. 563 | Wied. Ann. 65, pp. 746-760; "Mittheilung aus der Physikalisch-Technischen Reichsanstalt" |
+| read | session of 14 December 1900 (page heads) | none printed | none printed | none printed |
+| received | none printed | "Eingegangen 9. Januar 1901" (p. 566) | "Eingegangen 7. Januar 1901" (p. 563) | "Eingegangen 14. Juni 1898" (p. 760) |
+| scan | https://archive.org/details/verhandlungende01goog | https://archive.org/details/sim_annalen-der-physik_1901_4_3 | same volume | https://archive.org/details/sim_annalen-der-physik_1898_65_4 |
+| page to image (tested on the images) | K = page + 10 (pp. 175, 176, 239, 241-245) | K = page - 423 (pp. 564-566 = n141-n143) | same (pp. 562, 563 = n139, n140) | K = page - 669 (pp. 746-760 = n77-n91) |
+| access | IMG pp. 239, 241-245 (pp. 237, 238, 240 not read here; task element) | IMG, all | IMG pp. 562, 563 | IMG pp. 746, 747, 748-760 |
+
+Issue dates of these prints: not found on the pages read (not searched further).
+
+## 3. Symbols (word of the print; unit; first page seen; modern)
+
+| print | meaning in the print | unit | page | modern |
+|---|---|---|---|---|
+| h | "Naturconstante" | erg x sec | Verh. 239 | h |
+| k | "zweite Naturconstante" | erg : grad | Verh. 241 | k_B |
+| R (German capital R in the print, here Rn) | "Anzahl der möglichen Complexionen" | 1 | Verh. 241; A10 565 | W |
+| P (German capital) | number of complexions of the velocity distribution, "Permutabilität" | 1 | Verh. 244 | W_gas |
+| R | "die bekannte Gasconstante (8,31 . 10^7 für O = 16)" | erg/(grad mol), not printed | Verh. 244 | R |
+| omega | ratio of the mass of a real molecule to the mass of a g-molecule | 1 (mol) | Verh. 244 | 1/N_A |
+| N (German capital) | "Die Loschmidt'sche Constante", molecules in 1 ccm at 0 C and 1 atm | cm^-3 | Verh. 245 | n_0 |
+| alpha | "Boltzmann-Drude'sche Constante", mean kinetic energy of an atom at absolute temperature 1 | erg/grad | Verh. 245 | (3/2)k |
+| epsilon (in e = epsilon omega) | "die bekannte Ladung eines einwertigen g-Ions" | NOT PRINTED | Verh. 245 | Faraday constant F |
+| e | "Elementarquantum der Elektricität" | "elektrostatisch" | Verh. 245 | e |
+| S_t | total energy sent into air in 1 s by 1 qcm of a black body at t C | W/cm^2 | A9 562 | emitted flux |
+| lambda_m theta | wavelength of the maximum of E times temperature | cm . grad | A9 563 | b (Wien) |
+
+Note: A10 p. 564 also uses m (mass of a g-atom), c-bar^2 (mean square speed), T (mean kinetic energy of an atom, Boltzmann's use), theta (temperature).
+
+## 4. Page map and chains
+
+### 4.1 A9 § 11, p. 562 (IMG): first equation for h and k
+"Die Werte der beiden Naturconstanten h und k lassen sich mit Hülfe der vorliegenden Messungen ziemlich genau berechnen." Input, cited "F. Kurlbaum, Wied. Ann. 65. p. 759. 1898":
+[p562-a] S_100 - S_0 = 0,0731 Watt/cm^2 = 7,31 . 10^5 erg/(cm^2 sec)
+[p562-b] 4 . 7,31.10^5 / (3.10^10 . (373^4 - 273^4)) = 7,061 . 10^-15 erg/(cm^3 grad^4)   (u = 4 sigma/c; computed 7.0616e-15)
+[p562-c] u = (8 pi h/c^3) Int nu^3 dnu/(e^{h nu/k} - 1) = (8 pi h/c^3) Int nu^3 (e^{-h nu/k} + e^{-2h nu/k} + ...) dnu = (8 pi h/c^3) . 6 (k/h)^4 (1 + 1/2^4 + 1/3^4 + 1/4^4 + ...) = (48 pi k^4/(c^3 h^3)) . 1,0823
+(14) k^4/h^3 = 1,1682 . 10^15   (computed 1.16821e15)
+Algebra: term-by-term integration is allowed (all terms positive: monotone convergence). Int_0^inf nu^3 e^{-n h nu/k} dnu = 6 (k/(n h))^4. zeta(4) = pi^4/90 = 1.082323; the print uses 1,0823 and writes no closed form.
+
+### 4.2 A9 § 12, p. 563 (IMG): second equation
+"O. Lummer und E. Pringsheim haben das Product lambda_m theta ... zu 2940 mu.grad bestimmt. Also in absolutem Maass: lambda_m theta = 0,294 cm.grad." Cited "Verhandl. der Deutschen Physikal. Gesellsch. 2. p. 176. 1900".
+[p563-a] (1 - c h/(5 k lambda_m theta)) e^{c h/(k lambda_m theta)} = 1   ("dE/dlambda = 0" from eq. (13))
+[p563-b] lambda_m theta = c h/(4,9651 . k)
+[p563-c] h/k = 4,9651 . 0,294 / (3.10^10) = 4,866 . 10^-11
+(15) h = 6,55 . 10^-27 erg . sec    (16) k = 1,346 . 10^-16 erg/grad
+"Das sind dieselben Zahlen, welche ich in meiner früheren Mitteilung angegeben habe."
+Algebra: with x = ch/(k lambda theta), E_lambda ~ lambda^-5/(e^x - 1); the derivative is zero when x e^x/(e^x - 1) = 5, that is (1 - x/5) e^x = 1. Modern proof of uniqueness: g(x) = (1 - x/5)e^x has g' = (4 - x)e^x/5, rises from 1 to g(4) and then falls to -inf; exactly one root x > 0 with g = 1, in (4, 5). x = 4.965114.
+Then h = X r^4 and k = X r^3 with X = k^4/h^3, r = h/k. Computed: h = 6.54849e-27 (printed 6,55), k = 1.34582e-16 (printed 1,346): both rounding.
+
+### 4.3 P-V pp. 242 (IMG): the December statement
+"Die mitgeteilten Zahlenwerte von h und k habe ich aus dieser Formel nach den Messungen von F. Kurlbaum und von O. Lummer und E. Pringsheim berechnet."
+Footnotes, p. 242: "F. Kurlbaum, Wied. Ann. 65. p. 759. 1898 (S_100 - S_0 = 0,0731 Watt : cm^2)." "O. Lummer u. E. Pringsheim, Verhandl. d. Deutsch. Physik. Gesellsch. 2. p. 176. 1900 (lambda_m theta = 2940 mu x grad)."
+P-V prints h (p. 239) and k (p. 241) before any computation; the computation itself is only in A9.
+P-V p. 239: "... der Naturconstanten h = 6,55 . 10^-27 [erg x sec]." p. 241: "k = 1,346 . 10^-16 [erg : grad]" and 1/theta = k dlog Rn_0/dE_0; "Das Product k log Rn_0 ist die Entropie des Systems der Resonatoren".
+
+### 4.4 P-V pp. 244-245 (IMG) and A10 pp. 564-566 (IMG): from k to the atoms
+P-V p. 244: "Hr. Boltzmann [fn: Sitzungsber. ... Wien (II) 76. p. 428. 1877] hat gezeigt, dass die Entropie eines im Gleichgewicht befindlichen einatomigen Gases gleich ist omega R log P_0 ..." A10 adds the derivation (p. 564): Int dQ/T = (2/3) Omega = (2/3) log P [Boltzmann, l.c. p. 428; A10 cites the memoir from p. 373]; T = (1/2) omega m c2bar; c2bar = 3 R theta/m; hence Int dQ/theta = omega R log P.
+  Check: T = (3/2) omega R theta, so dQ/theta = (3/2) omega R dQ/T, and Int dQ/theta = (3/2) omega R (2/3) log P = omega R log P. Correct.
+A10 p. 565: entropy of the resonators = k log Rn [fn: preceding paper, eq. (5); k from eq. (16)]. "Der hier auftretende Zusammenhang zwischen Entropie und Wahrscheinlichkeit hat wohl nur dann einen physikalischen Sinn, wenn er allgemein gilt, nicht nur für die Geschwindigkeiten der Atome und die Schwingungen der Resonatoren einzeln, sondern auch für beide Vorgänge zusammengenommen." (This sentence is in A10 p. 565; P-V p. 244 does not have it.)
+Both: velocities are independent of the radiant energy "nach der elektromagnetischen Theorie der Strahlung", so the total number of complexions is the product:
+[p244-a] f log(P_0 Rn_0) = f log P_0 + f log Rn_0;  f = omega R = k;  omega = k/R = 1,62 . 10^-24
+Assumptions: (A1) one universal factor f in S = f log W for the gas, the resonators and the combination; (A2) independence, so W multiplies; (A3) Boltzmann's gas result; (A4) R and the molecule number: ideal gas. Gap: A1 is a hypothesis (A10 says the link "wohl nur dann einen physikalischen Sinn" when general). Modern proof: canonical ensemble of an ideal gas gives S = N k ln V + (3/2) N k ln T + const with k = R/N_A; equality with the oscillator k follows when both are in one thermal equilibrium (same temperature definition 1/T = dS/dE).
+
+Numbers (all on p. 244-245; A10 pp. 565-566 the same):
+| printed | inputs as printed | computed | verdict |
+|---|---|---|---|
+| omega = 1,62.10^-24 | k/R, R = 8,31.10^7 | 1.61952e-24 | rounding |
+| m_H = 1,64.10^-24 g, "da H = 1,01" | 1.01 omega | 1.63571e-24 | rounding (from omega = 1,62: 1.636) |
+| 1/omega = 6,175.10^23 | R/k | 6.17469e23 with unrounded k 1.34582e-16; 6.17385e23 with printed 1,346; 6.17284e23 as 1/1,62 | follows from unrounded k; no error |
+| "O. E. Meyer ... 640.10^21" | - | = 6.40e23 | |
+| N = 1013200/(R.273.omega) = 2,76.10^19 | | 2.7577e19 | rounding |
+| alpha = (3/2) omega R = (3/2)k = 2,02.10^-16 | | 2.01873e-16 | rounding |
+| e = epsilon omega = 4,69.10^-10 "elektrostatisch" | epsilon NOT printed | with epsilon = 9654 . c = 2.896e14 esu: 4.69044e-10 | epsilon = e/omega = 2.89593e14 esu = 9653.1 emu per mol (our inference) |
+Drude's values: N = 2,1.10^19, alpha = 2,65.10^-16 (l.c. p. 578). Richarz 1,29.10^-10; J. J. Thomson "neuerdings" 6,5.10^-10.
+
+### 4.5 Claim of accuracy (P-V p. 245 = A10 p. 566; word for word)
+"Alle diese Beziehungen beanspruchen, wenn die Theorie überhaupt richtig ist, nicht annähernde, sondern absolute Gültigkeit. Daher fällt die Genauigkeit der berechneten Zahlen wesentlich mit derjenigen der relativ unsichersten, der Strahlungsconstanten k, zusammen, und übertrifft somit bei weitem alle bisherigen Bestimmungen dieser Grössen. Ihre Prüfung durch directere Methoden wird eine ebenso wichtige wie notwendige Aufgabe der weiteren Forschung sein."
+Translation by the agent: If the theory is right at all, all these relations claim not approximate but absolute validity. The accuracy of the computed numbers is therefore essentially that of the relatively most uncertain one, the radiation constant k, and so exceeds by far all earlier determinations of these quantities. Their test by more direct methods will be a task of further research as important as it is necessary.
+Note: the print gives no number for the uncertainty of k.
+
+## Q2. Kurlbaum's measurement: a measured finding (IMG, pp. 746-760)
+
+**Measurement equation.** Bolometer in one arm of a Wheatstone bridge. Radiation heats the strip and gives a galvanometer deflection; a larger current J2 alone (radiation removed) gives the same deflection (electrical substitution).
+(p. 748) s = (W2 J2^2 - W1 J1^2) C; p. 749: s = (J2^2 - J1^2) W1 C, then with the measuring currents:
+(1) s = (J2^2 - J1^2) W1 C J2/J1
+(2) S = (J2^2 - J1^2) W1 C (J2/J1) r1^2/(F r2^2),  r1^2 = e^2 + a^2/4 + b^2/4, F = f + phi(a,b) + phi(b,a) (projected area), r2 radius of the diaphragm; 2 J1 = E/(w1 + w2), 2 J2 = E/(w1 + w2 w3/(w2+w3)).
+C = "electrothermische Aequivalent", "0,240" (p. 752; the printed unit is "g-Cal./cm^2 sec", which cannot be right for a conversion of electrical power to heat: it must be g-cal per watt-second; misprint).
+Then sigma = S/(T2^4 - T1^4) (p. 754, "nach dem Stefan'schen Gesetz").
+
+**Apparatus (data of the print).** Black body after W. Wien and O. Lummer (p. 747): brass cylinder, inner face covered with matt soot lacquer, in a box heated by steam or cooled by ice; measuring diaphragm of mean diameter 1,993 cm (four diameters 1,994 1,993 1,992 1,994; p. 751). Bolometer B1: 10 strips 35 x 2 x 0,001 mm, f1 = 34,54 x 29,03 = 1003 qmm; B2: 5 strips 35 x 4 x 0,001 mm, f2 = 35,33 x 31,96 = 1129 qmm (p. 751). Resistances at 17 C without leads: 33,87 and 8,095 ohm; temperature coefficient 0,0034 (p. 752). Voltage against a cadmium cell (p. 752). Distance diaphragm to bolometer to 0,1 mm (p. 752). Who: Kurlbaum, at the Physikalisch-Technische Reichsanstalt. Dates of the runs: not printed. Received 14 June 1898.
+
+**Data table (p. 753).** Column heads: Nr. | Bolometer | Temp. des Bolometers | Temp. des schwarzen Körpers | Abstand e mm | Widerstand w1 Ohm | Ballast w2 | Nebenschluss w3 | E Volt | g-Cal./cm^2 sec 0,0 | sigma . 10^12 | Abweichung
+1 | B1 | 18,7 | 100,1 | 192,4 | 42,1 | 500 | 570 | 4,059 | 1577 | 1,299 | +22
+2 | B1 | 18,2 | 99,0 | 186,9 | 42,1 | 500 | 570 | 4,095 | 1513 | 1,265 | -12
+3 | B1 | 18,1 | 99,8 | 190,2 | 42,1 | 500 | 570 | 4,076 | 1551 | 1,278 | +1
+4 | B1 | 16,7 | 99,9 | 192,3 | 42,1 | 500 | 571,2 | 4,074 | 1572 | 1,279 | +2
+5 | B2 | 16,7 | 99,8 | 188,3 | 29,2 | 250 | 229,4 | 4,072 | 1559 | 1,271 | -6
+6 | B2 | 17,0 | 99,9 | 189,9 | 29,2 | 250 | 230 | 4,072 | 1579 | 1,284 | +7
+7 | B2 | 16,9 | 100,1 | 188,5 | 29,2 | 250 | 230 | 4,069 | 1550 | 1,260 | -17
+8 | B2 | 17,2 | 99,7 | 189,4 | 29,2 | 250 | 230 | 4,065 | 1566 | 1,283 | +6
+"Mittel 1,277". (The column "g-Cal./cm^2 sec 0,0..." holds the decimals: 0,01577 etc. for the interval bolometer to body.)
+Sample run (p. 753): deflections, radiation at e = 188,0 mm: 137,0 136,2 136,9 (mean 136,7); current heat with w3 = 570 ohm: 134,5 134,5 135,1 135,0 134,8 (mean 134,9); radiation at e = 196,3 mm: 126,0 126,0 126,4 (mean 126,1); equality at e = 189,4 mm.
+Second part (p. 754), ratio of the radiation at 100 and at 0 degrees: bolometer 18,73; body 0 deg: deflection 5,97, current 583,8, S 500,3 (arbitrary), S/(T2^4-T1^4) = 2960; body 100,44: 6,17, 83,9, 3602, 2951. The two agree to 1/3 per cent.
+
+**His value (p. 754 and p. 759).**
+p. 754: S_100 - S_0 = 0,01763 g-Cal./(cm^2 sec), from sigma = 1,277.
+p. 759: table "Werthe der verschiedenen Beobachter": Lehnebach 1874 0,0152 / 1,10; Kundt und Warburg 1875 0,014 / 1,01 and 1,11; Graetz 1880 0,0150 / 1,08; Christiansen 1883 0,0167 / 1,21; Kurlbaum 1898 0,0176 / 1,28. Then: "sigma = 5,32 . 10^-12 Watt und S_100 - S_0 = 0,0731 Watt/cm^2."
+
+**Recomputation: the Watt value disagrees with the paper's own numbers.**
+1,277e-12/0,240 = 5,321e-12 W (printed 5,32: agrees). But 5,32e-12 x (373^4 - 273^4) = 0,07343 W/cm^2 and 0,01763/0,240 = 0,07346 W/cm^2. The print says 0,0731. Factor 1.0045. Verdict: misprint or arithmetic slip in Kurlbaum's print (read on the image, p. 759, and again as Planck's input). Planck took 0,0731 (P-V p. 242, A9 p. 562). Effect (ch. 34, our computation): with 0,0734 (= 5,32e-12 x T^4 difference) k = 1,352e-16 (not 1,346), h = 6,578e-27 (not 6,55), 1/omega = 6,147e23 (not 6,175), e = 4,711e-10 (not 4,69). Each moves by 0.45 per cent toward the modern value. Erratum: see Not found.
+
+**Stated uncertainty.** No number for the total error. p. 754 "Fehlerquellen": blackness of the platinum-black bolometer not examined: "so kann doch in dem Gebiet der hier in Betracht kommenden langen Wellen leicht eine Abweichung von einigen Procenten vorhanden sein." Black body within about 1 per cent of ideal (p. 751: "dass dieser schwarze Körper dem idealen bis auf ungefähr 1 Proc. nahe kommt"). Temperature difference inside and surface of a strip below 1 per cent of the excess (p. 755). CO2 of room air negligible (p. 755). Diffuse reflexion at the diaphragms not measurable (p. 755). Scatter of the 8 sigma values (our computation): -1.3 to +1.7 per cent about the mean.
+**Modern value** (modern, not from the source): sigma = 5,6704e-5 erg/(cm^2 s K^4); Planck's input corresponds to 5,296e-5 (-6.6 per cent); Kurlbaum's sigma 5,32e-5 (-6.2 per cent). The paper itself names the likely direction (platinum black absorbs less than 1 at long waves).
+
+## Q6. What changed from May 1899 to December 1900 (task of the main agent)
+
+May 1899 (Sitzungsber. pp. 478-479; record ch33-planck.md Q4 and ep338.md section 9): a = 0,4818.10^-10 s grad, b = 6,885.10^-27 erg s, from Kurlbaum's S_100 - S_0 = 0,01763 g-cal (cited p. 754), J = 419.10^5 erg/cal, and Paschen's c2 = 14455 mu grad, in Wien's law. Repeated unchanged in Ann. 1 (1900) pp. 121-122 and in March 1900 (Ann. 1, p. 733).
+December 1900 / January 1901: h = 6,55.10^-27, k = 1,346.10^-16, from Kurlbaum's 0,0731 W/cm^2 (cited p. 759), L&P's lambda_m theta = 2940 mu grad, in Planck's law.
+
+b and h are the same constant (the factor of nu in the exponent times k). The change in h splits into three factors (script, product = 0.950885 = h/b):
+| cause | factor | why |
+|---|---|---|
+| radiation law: Wien (integral 6) to Planck (integral 6 x 1,0823) | 0.92394 (= 1/zeta(4)) | necessary: the new formula |
+| Kurlbaum datum: 0,01763 x 419e5 = 7,387e5 to 7,31e5 erg/(cm^2 s) | 0.98958 | Planck moved from p. 754 (gram calories) to p. 759 (watt); 0.45 per cent of this is the slip in the p. 759 watt value, the rest (0.6 per cent) is the conversion (0,240 cal/J is 416,7e5 erg/cal against Planck's 419e5 in 1899) |
+| second datum: c2 = 14455 (h/k = 4,8183e-11) to 4,9651 x 2940 = 14597 (h/k = 4,8658e-11) | 1.04000 (= ratio^4) | new source and new formula |
+Product: 6,8867e-27 x 0.950885 = 6,5485e-27.
+
+Why the second datum changed: the print gives no reason. Facts: (i) Paschen's 14455 is the constant of the exponent of Wien's law, which Planck gave up in October 1900; lambda_m theta is a direct observable and is independent of the law fitted (our reading). (ii) Paschen's own lambda_m theta = 2891 (14455 = 5 x 2891 under Wien); under Planck's law it would give c2 = 4.9651 x 2891 = 14354. (iii) L&P's 2940 is their Nov 1899 mean (Verh. 1, p. 218, series IV; ch33-wien.md), recalled in the Feb 1900 paper (p. 176, printed after 18 Sep 1900) to place a maximum at 10,25 mu for 287 K; that is the page Planck cites. Planck does not cite Paschen in December 1900 for either constant. Do not claim a motive.
+k had no separate name in 1899; b/a = 1,429.10^-16 plays its role (our computation). In 1899 h/k = a = 4,818e-11.
+Also new: the constants of 1900 give atoms; the 1899 text gave natural units (P-V has no natural units on the pages read; A9 not searched for them).
+
+## Q3. The comparison values: what each cited page says
+
+### O. E. Meyer (Planck: "640 . 10^21"): PLANCK MISREAD IT BY A FACTOR 2
+Opened: the English translation, "The Kinetic Theory of Gases", translated from the second revised edition (R. E. Baynes, 1899), § 121, p. 335, https://archive.org/details/kinetictheoryofg00meyeuoft (n356, IMG). The German p. 337 that Planck cites was NOT opened.
+Quote: "Hydrogen is about fourteen times lighter than air, and there are therefore about 640 trillions of hydrogen molecules in 1 milligram". "Trillion" is 10^18 (same page: 770 x 60 = 46,000 trillion).
+Method: N per cm^3 = summed molecular cross-section (18400 cm^2) / cross-section of one molecule (3 x 10^-16 cm^2) = 61 x 10^18 (§ 120, p. 333, OCR); then mass of gas per cm^3 divided by N.
+So 640.10^18 per mg = 6,40.10^23 per GRAM of hydrogen. A g-molecule of H2 is 2,016 g: Meyer's number per g-molecule is 1,29.10^24, 2.09 times Planck's 6,175.10^23 and 2.14 times the modern value. Planck's "also nahe übereinstimmend" does not hold. (From p. 333: 61e18 x 22414 = 1.37e24 per mol, our computation.)
+Prior print of this finding: H. Kangro (ed.), Planck's Original Papers in Quantum Physics (1972), note 45: "Planck interpreted Meyer's results incorrectly. For Meyer spoke of '640 trillion molecules per mg' of hydrogen." Access SEC (search extract, https://informationphilosopher.com/solutions/scientists/planck/Planck_Kangro.pdf). Type H.
+
+### P. Drude, Ann. Phys. 1 (1900), pp. 577-578 (IMG, sim_annalen-der-physik_1900_1_3, n138-n139)
+Method: electron theory of metals gives k/sigma = (4/3)(alpha/e)^2 T (20) (here k = heat conductivity, sigma = electric conductivity); silver at 18 C (Jaeger and Diesselhorst) gives alpha/e = 4,42.10^-7 (22). Then e from J. J. Thomson (p. 577: "e = 6.10^-10", which p. 578 calls nearly in agreement with electrolysis data [Richarz]) gives (23) alpha = 26,5.10^-17 and by the gas law (24) N = 0,21.10^20.
+So Drude's two numbers are not independent of the value of e. Drude: "Der Grössenordnung nach".
+Test (our computation): Planck's alpha/e = 2,02e-16/4,69e-10 = 4,31.10^-7, against Drude's measured 4,42.10^-7 (2.6 per cent) and modern 4,312.10^-7. Planck does not print this comparison.
+
+### F. Richarz, Wied. Ann. 52 (1894), p. 397 (IMG, sim_annalen-der-physik_1894_52_6, n192)
+Method: total charge of one sign in 1 ccm of hydrogen (from electrolysis) divided by the number of molecules, taken as N ~ 10^20: "epsilon = E/N ~ 129 . 10^-12 cm^(3/2) g^(1/2) sec^-1" (the "Helmholtz'sche Elementarquantum"). He marks the uncertainty with the sign ~ and says the extreme values of N in his table (p. 395, not read) would change it by up to 30 times and down to one twelfth. Planck quotes 1,29.10^-10 without the "~".
+Our computation: E = 1,29e10 esu; divided by Planck's N = 2,76e19 it gives 4,67.10^-10. The difference from Planck is in the assumed N, not in the electrolysis.
+
+### J. J. Thomson, Phil. Mag. (5) 46 (1898), pp. 528-545 (IMG pp. 528, 531, 543, 545; scan londonedinburgh5461898lon; p. 528 = n565)
+Method: the current through a gas ionised by Röntgen rays gives n e v; the number n of ions is counted from a cloud made by sudden expansion (C. T. R. Wilson), drop size from the rate of fall.
+Result p. 543: air, "8/9 x 7·3 x 10^-10 = 6·5 x 10^-10" (8/9 = correction for conduction along the wet glass walls); hydrogen, mean of four 6·7 x 10^-10, not corrected for nuclei. No uncertainty printed; the hydrogen values run from 5·5 to 8·0.
+
+### Comparison with modern values (modern, SI 2019 exact; not from the sources)
+| | Planck 1900 | modern | difference |
+| h (erg s) | 6,55e-27 | 6.62607e-27 | -1.15 % |
+| k (erg/K) | 1,346e-16 | 1.380649e-16 | -2.51 % |
+| per mol | 6,175e23 | 6.02214e23 | +2.54 % |
+| e (esu) | 4,69e-10 | 4.8032e-10 | -2.36 % |
+| n per cm^3 | 2,76e19 | 2.6868e19 | +2.7 % |
+| lambda_m theta (cm K) | 0,294 | 0.289777 | +1.46 % |
+| sigma (cgs) | 5,296e-5 (from 0,0731) | 5.6704e-5 | -6.6 % |
+Others: Meyer (as misread 6,40e23) +6.3 %; Meyer true 1,29e24 +114 %; Drude n -22 %; Richarz e -73 %; Thomson e +35 %.
+
+## Q4. From k to the count of molecules, and the bound
+Chain: k (radiation) -> omega = k/R -> 1/omega -> m_H = 1,01 omega; n = p/(R . 273 . omega); alpha = (3/2)k; e = epsilon omega.
+Inputs not from radiation: R = 8,31.10^7 "für O = 16" (called "die bekannte Gasconstante"; NO source printed in either paper); H = 1,01 (no source); 1013200 dyn/cm^2 and 273 (no source); epsilon, "die bekannte Ladung eines einwertigen g-Ions" (NO value, NO source, no electrochemical equivalent printed). The task's question "which electrochemical equivalent, from whom": not printed. e/omega = 2.8959e14 esu = 9653 emu per g-ion (our inference, with c = 3e10).
+Propagation: relative errors of 1/omega, e and alpha equal that of k (R and epsilon are known far better); h/k goes as lambda_m theta; k as sigma . (lambda_m theta)^3; h as sigma . (lambda_m theta)^4.
+Bound from the inputs (Planck prints none): Kurlbaum's own words allow "einige Procente" from the blackness of the bolometer (1912: +2,5 %); L&P print no uncertainty; the eight A of Table I have standard error 0.65 % (scatter -4.3 to +1.4 %). Then k: about 3 % (sigma) + 3 x 0.65 % = 5 % (modern estimate, not a print value).
+Actual error against modern: k = 0.934 (sigma) x 1.044 (lambda^3) = 0.975; h = 0.934 x 1.060 (lambda^4) = 0.990. The two input errors partly cancel.
+
+## Later correction of Kurlbaum's constant (found in print)
+F. Kurlbaum, "Über die Konstante des Stefan-Boltzmannschen Gesetzes", Verh. D. Phys. Ges. 14 (1912), pp. 576-580 ("Eingegangen am 3. Juni 1912"); p. 580 IMG (https://archive.org/details/verhandlungen-der-deutschen-physikalischen-gesellschaft-vol-14, n601), pp. 576-579 OCR.
+p. 580: "Diese Umstände, sowie eine Untersuchung von Th. Royds über das Reflexionsvermögen schwarzer Flächen ergeben für die von mir gemessene Konstante sigma wegen mangelnder Schwärze des Bolometers eine Korrektion von 2 bis 3 Proz., wie ich auf diesbezügliche Anfragen stets angegeben habe. Deshalb halte ich nach meinen Messungen den Wert von 5,32.10^-12 Watt + 2,5 Proz. = 5,45.10^-12 Watt für wahrscheinlich."
+The same page cites his work of 1899 (Wied. Ann. 67, 846) on the emissivity of platinum black. The 0,0731 is not mentioned (pp. 576-580, machine text searched).
+Our computation (in no print read): with 5,45.10^-12 and the same lambda_m theta, k = 1,385e-16 (modern +0.3 %), h = 6,740e-27 (+1.7 %), 6,001e23 per mol (-0.4 %), e = 4,826e-10 (+0.5 %).
+
+## 5. Chain of the main result (E:Planck:R7)
+1. Radiation law u_nu = (8 pi h nu^3/c^3)/(e^{h nu/k theta} - 1) (P-V p. 242; derivation: task element).
+2. Integrate: u/theta^4 = 48 pi zeta(4) k^4/(c^3 h^3) (A9 p. 562). Checkable; complete.
+3. Maximum per wavelength: lambda_m theta = c h/(4,9651 k) (A9 p. 563). Checkable; a modern text adds uniqueness of the root (section 4.2).
+4. Two measured numbers give h and k (A9 eqs. 14-16). Measured input, not proof.
+5. S = k log W for the gas and for the resonators with one factor: omega = k/R (P-V p. 244; A10 p. 565). GAP: the universality of the factor is assumed (section 4.4 A1).
+6. Gas constants and epsilon give the atomic numbers (P-V pp. 244-245). Arithmetic; checkable.
+Level: a PhD reader can check every step. Proof status: steps 2, 3 are derivations; 4 and 6 are computations from measured data; 5 rests on a hypothesis.
+
+## 6. Inputs from other persons
+| datum | from | citation as printed | opened |
+| S_100 - S_0 = 0,0731 W/cm^2 | Kurlbaum | Wied. Ann. 65. p. 759. 1898 | IMG, whole paper |
+| lambda_m theta = 2940 mu grad | Lummer and Pringsheim | Verh. 2. p. 176. 1900 | IMG pp. 175-176 |
+| entropy of a monatomic gas | Boltzmann | Wien. Ber. (II) 76. p. 428. 1877 (A10 also p. 373) | not opened by this task; p. 428 read on the image in the report `ch34-element.md` |
+| 640.10^21 | O. E. Meyer | Kinet. Theorie, 2. Aufl. p. 337. 1899 | English ed. p. 335 IMG; German not opened |
+| N = 2,1.10^19; alpha = 2,65.10^-16 | Drude | Ann. 1. p. 578. 1900 | IMG |
+| 1,29.10^-10 | Richarz | Wied. Ann. 52. p. 397. 1894 | IMG |
+| 6,5.10^-10 | J. J. Thomson | Phil. Mag. (5) 46. p. 528. 1898 | IMG |
+| R = 8,31.10^7, H = 1,01, epsilon | none named | - | - |
+The 2940: L&P Table I mean, Verh. 1, p. 218 (1899), series IV (record ch33-wien.md, IMG there); our recomputed mean of the eight A: 2941.5.
+Persons: all are "use of work" (data or comparison values); no tie is shown by these pages.
+
+## 7. Step 5 rows
+| row | verdict | pages |
+| E:Planck:R7, numbers omega, 1/omega, m_H, n, alpha, e | confirmed on the image | P-V pp. 244-245; A10 pp. 565-566 |
+| R7 "from P8 pp. 244-245; again P10" | confirmed | A10 head: "Aus den Verhandlungen ... 2. p. 244. 1900" |
+| R7 "derivation from measured constants (Kurlbaum; L&P 2940)" | confirmed; the source of h, k is P-V p. 242 and A9 pp. 562-563 | |
+| R7 "Planck gives no uncertainty; says accuracy exceeds by far all earlier determinations" | confirmed | p. 245 / p. 566 |
+| R7 "Compared with O. E. Meyer (6.40e23)" | CORRECTED: Meyer's figure is per gram of hydrogen; per g-molecule it is 1,29e24 | Meyer § 121 |
+| R7 modern values 6.022e23, 4.803e-10 [R] | confirmed as SI 2019 values (modern, not from the source) | - |
+| Step 5 text 4 "Usual: Planck computed Avogadro's number and e..." | confirmed, with: k must come first, and h, k rest on a slip of 0.45 % in Kurlbaum's watt value | |
+| Chapter entry "(3) ... 1901 [derivation]" | first print is 14 December 1900 (Verh. pp. 244-245); A10 (received 9 January 1901) reprints it with a longer Boltzmann derivation | |
+
+## 9. Episode proposals
+1. "A count from a furnace." Situation: 14 December 1900, Planck reads to the German Physical Society (P-V). Work: h, k and from k the atoms (pp. 242-245). Consequence: 9 January 1901 the Annalen receive the separate paper on the elementary quanta (A10 p. 566).
+2. "The figure that agreed too well." Situation: 1899, Meyer prints 640 trillion hydrogen molecules per milligram (p. 335 English ed.). Work: December 1900, Planck sets it beside 6,175.10^23 as close agreement (p. 244). Consequence: the same sentence is printed again in the Annalen 1901 (p. 566).
+3. "Two and a half per cent." Situation: 14 June 1898, Kurlbaum's paper is received, with the warning on platinum black (p. 754). Work: Planck builds h and k on its 0,0731 (January 1901). Consequence: 1912, Kurlbaum raises the constant by 2,5 per cent (Verh. 14, p. 580).
+
+## 10. Not found, not legible, not opened
+- Meyer, German 2nd ed. p. 337: not opened (no scan at archive.org in the searches made; HathiTrust and Google Books refuse scripts and were not tried by another tool).
+- Erratum for Kurlbaum's 0,0731: not found (Wied. Ann. 65 pp. 746-760; machine text of Wied. Ann. 67 searched for 0,0731, 0,0734, 5,32; Verh. 14 pp. 576-580; one web search). Not searched: all other volumes.
+- Source and value of epsilon, R and H in Planck: not printed.
+- Uncertainty of h, k: not printed.
+- Boltzmann p. 428: not opened here (read in the report `ch34-element.md`). Richarz pp. 395-396: not opened.
+- Wied. Ann. 67, 846 (1899) read in machine text in part; no numeric correction of sigma seen in the parts read.
+- Why Planck replaced Paschen's constant by L&P's 2940: no reason printed on the pages read.
+- Issue dates of the four main prints: not found on the pages read.
+
+## 11. Sites and tools
+archive.org (page images, djvu text, leaf maps): all worked. Exa web search: worked. No site refused a request in this task. Advisor tool: rate-limited, not used. Script: code/ch34/step6-checks/constants/constants.py (ends in PASS).
+
+## 8. Ledger entries
+
+### L34-N01
+- claim: On 14 December 1900 Planck printed h = 6,55.10^-27 erg sec and k = 1,346.10^-16 erg/grad and said he computed them from Kurlbaum's and Lummer and Pringsheim's measurements.
+- class: content of a paper
+- source: M. Planck, Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum, Verh. D. Phys. Ges. 2, 1900, p. 242; first printing.
+- type: D
+- quote: "Die mitgeteilten Zahlenwerte von h und k habe ich aus dieser Formel nach den Messungen von F. Kurlbaum und von O. Lummer und E. Pringsheim berechnet."
+- translation: I have computed the stated values of h and k from this formula according to the measurements of F. Kurlbaum and of O. Lummer and E. Pringsheim. (agent)
+- edition opened: https://archive.org/details/verhandlungende01goog, n252, IMG
+- limits: none.
+
+### L34-N02
+- claim: The same paper states 6,175.10^23 real molecules in one g-molecule.
+- class: cross-over
+- source: as N01, p. 244; first printing.
+- type: D
+- quote: "auf ein g-Molecül eines jeden Stoffes gehen 1/omega = 6,175 . 10^23 wirkliche Molecüle."
+- translation: one g-molecule of any substance holds 1/omega = 6.175 x 10^23 real molecules. (agent)
+- edition opened: same, n254, IMG
+- limits: rests on the universality of the factor in S = f log W.
+
+### L34-N03
+- claim: Planck gave the charge of a positive univalent ion or electron as 4,69.10^-10 electrostatic units.
+- class: cross-over
+- source: as N01, p. 245.
+- type: D
+- quote: "e = epsilon omega = 4,69 . 10^-10 elektrostatisch."
+- translation: e = epsilon omega = 4.69 x 10^-10 electrostatic. (agent)
+- edition opened: same, n255, IMG
+- limits: no value of epsilon printed.
+
+### L34-N04
+- claim: Planck claimed that his numbers exceed all earlier determinations in accuracy.
+- class: quote
+- source: as N01, p. 245; repeated Ann. Phys. (4) 4, p. 566.
+- type: D
+- quote: "Daher fällt die Genauigkeit der berechneten Zahlen wesentlich mit derjenigen der relativ unsichersten, der Strahlungsconstanten k, zusammen, und übertrifft somit bei weitem alle bisherigen Bestimmungen dieser Grössen."
+- translation: in section 4.5.
+- edition opened: same, n255; sim_annalen-der-physik_1901_4_3 n143; IMG
+- limits: no number for the uncertainty.
+
+### L34-N05
+- claim: Planck's paper on the elementary quanta was received on 9 January 1901.
+- class: date
+- source: M. Planck, Ueber die Elementarquanta der Materie und der Elektricität, Ann. Phys. (4) 4, 1901, pp. 564-566.
+- type: D
+- quote: "(Eingegangen 9. Januar 1901.)"
+- translation: received 9 January 1901. (agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1901_4_3, n143, IMG
+- limits: none.
+
+### L34-N06
+- claim: Planck used Kurlbaum's value S100 - S0 = 0,0731 Watt/cm^2.
+- class: use of work
+- source: M. Planck, Ann. Phys. (4) 4, 1901, p. 562.
+- type: D
+- quote: "S_100 - S_0 = 0,0731 Watt/cm^2 = 7,31 . 10^5 erg/(cm^2 sec)."
+- translation: (formula)
+- edition opened: same, n139, IMG
+- limits: see N07.
+
+### L34-N07
+- claim: Kurlbaum printed 0,0731 Watt/cm^2 although his sigma 5,32.10^-12 Watt and his 0,01763 g-cal give 0,0734.
+- class: content of a paper
+- source: F. Kurlbaum, Wied. Ann. 65, 1898, p. 759; first printing.
+- type: D
+- quote: "sigma = 5,32 . 10^-12 Watt und S_100 - S_0 = 0,0731 Watt/cm^2."
+- translation: (formula)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1898_65_4, n90, IMG
+- limits: "slip or misprint" is our inference from the recomputation; no erratum found.
+
+### L34-N08
+- claim: Kurlbaum wrote in 1898 that his platinum-black bolometer could differ from a black body by some per cent.
+- class: quote
+- source: as N07, p. 754.
+- type: D
+- quote: "so kann doch in dem Gebiet der hier in Betracht kommenden langen Wellen leicht eine Abweichung von einigen Procenten vorhanden sein."
+- translation: in the region of long waves concerned here there can easily be a departure of some per cent. (agent)
+- edition opened: same, n85, IMG
+- limits: none.
+
+### L34-N09
+- claim: In 1912 Kurlbaum held 5,45.10^-12 Watt to be the probable value from his measurements.
+- class: judgement in print
+- source: F. Kurlbaum, Verh. D. Phys. Ges. 14, 1912, p. 580; first printing.
+- type: D
+- quote: "Deshalb halte ich nach meinen Messungen den Wert von 5,32.10^-12 Watt + 2,5 Proz. = 5,45.10^-12 Watt für wahrscheinlich."
+- translation: I therefore hold the value 5.32 x 10^-12 watt + 2.5 per cent = 5.45 x 10^-12 watt to be probable from my measurements. (agent)
+- edition opened: https://archive.org/details/verhandlungen-der-deutschen-physikalischen-gesellschaft-vol-14, n601, IMG
+- limits: written in a dispute with Paschen about strip thickness.
+
+### L34-N10
+- claim: Lummer and Pringsheim's paper printed lambda_m T = 2940, the page Planck cites.
+- class: content of a paper
+- source: O. Lummer and E. Pringsheim, Ueber die Strahlung des schwarzen Körpers für lange Wellen, Verh. D. Phys. Ges. 2, 1900, p. 176 (session of 2 February 1900; text later than 18 September 1900, see ch33-wien.md).
+- type: D
+- quote: "Dieses Maximum liegt nach Gleichung: lambda_m T = 2940 bei der Wellenlänge lambda = 10,25 mu."
+- translation: by the equation lambda_m T = 2940 this maximum lies at wavelength 10.25 mu. (agent)
+- edition opened: https://archive.org/details/verhandlungende01goog, n186, IMG
+- limits: the number is from their November 1899 table; no uncertainty.
+
+### L34-N11
+- claim: Meyer's book gives about 640 trillion hydrogen molecules in one milligram, not in one g-molecule.
+- class: content of a paper
+- source: O. E. Meyer, The Kinetic Theory of Gases, tr. R. E. Baynes from the second revised edition, 1899, p. 335.
+- type: D
+- quote: "there are therefore about 640 trillions of hydrogen molecules in 1 milligram"
+- translation: original of the edition opened is English.
+- edition opened: https://archive.org/details/kinetictheoryofg00meyeuoft, n356, IMG
+- limits: translation; German p. 337 not opened. Kangro 1972, note 45, states the same misreading (H, SEC).
+
+### L34-N12
+- claim: J. J. Thomson measured 6·5 x 10^-10 electrostatic units for the ion charge in air.
+- class: content of a paper
+- source: J. J. Thomson, On the Charge of Electricity carried by the Ions produced by Röntgen Rays, Phil. Mag. (5) 46, 1898, p. 543.
+- type: D
+- quote: "8/9 x 7·3 x 10^-10 = 6·5 x 10^-10."
+- translation: (formula)
+- edition opened: https://archive.org/details/londonedinburgh5461898lon, n580, IMG
+- limits: no uncertainty printed.
+
+### L34-N13
+- claim: Richarz's 129.10^-12 rests on an assumed N of about 10^20.
+- class: content of a paper
+- source: F. Richarz, Wied. Ann. 52, 1894, p. 397.
+- type: D
+- quote: "Für N ~ 10^20 wird das Helmholtz'sche Elementarquantum epsilon = E/N ~ 129.10^-12 cm^(3/2) g^(1/2) sec^-1."
+- translation: for N about 10^20 the Helmholtz elementary quantum is about 129 x 10^-12 (cgs). (agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1894_52_6, n192, IMG
+- limits: none.
+
+### L34-N14
+- claim: Drude's alpha = 2,65.10^-16 and N = 2,1.10^19 use J. J. Thomson's charge as input.
+- class: use of work
+- source: P. Drude, Ann. Phys. (4) 1, 1900, pp. 577-578.
+- type: D
+- quote: "Nimmt man nun für das Elementarquantum e der Elektricität die von J. J. Thomson gefundene Zahlen, e = 6.10^-10, welche auch mit den aus der Elektrolyse erhaltenen Daten nahezu übereinstimmt, so würde folgen für alpha der Wert alpha = 26,5.10^-17."
+- translation: if one takes J. J. Thomson's figure e = 6 x 10^-10, which also nearly agrees with the data from electrolysis, alpha = 26.5 x 10^-17 would follow. (agent)
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1900_1_3, n138-n139, IMG
+- limits: none.
+
+## REPORT 40.4 People, ties and images (file ch34-lives.md)
+
+STATUS: COMPLETE
+
+# ch34-lives: S6b source search "lives", chapter 34 (Planck 1900)
+
+Run date 2026-12-22. No result id. Ledger prefix `L34-V`. Labels: IMG = compared with the page image; OCR = machine text; REC = record; SEC = search extract or secondary page; NO = not opened. Types: D, R, H. Translations by the agent.
+
+## Main findings
+1. **Boltzmann letter:** Planck's word only (lecture of 1920). Read in two later prints (Les Prix Nobel; Rundblicke 1922), IMG. The Barth 1920 separate print was not opened. No date, no title of the "Aufsatz"; the letter not found.
+2. **Rubens - Planck:** two recollections. Hettner 1922: visit on Sunday 7 October 1900, formula by postcard that evening. Planck 1943: Rubens called the morning after 19 October.
+3. **Rubens and Kurlbaum in print (1901):** their experiments were essentially concluded before Planck's formula. **Lummer and Pringsheim (1901):** Planck replaced Wien's equation "on the ground of our experiments". Both are documents.
+4. **The sessions:** 19 October, Planck spoke in the discussion of Kurlbaum's report; 14 December, two talks. No discussion of 14 December is printed.
+5. **Boltzmann was elected chairman of the German Physical Society on 3 May 1901**, with Planck as treasurer.
+6. **Planck - Rayleigh:** no tie found.
+
+## Flags and doubts
+- "Letter of about 1900 to 1901" (chapter entry): the date is an inference.
+- The English translation of 1922 drops the letter; do not quote it.
+- Image L33-I3 (Solvay 1911, Couprie, died 1962) does not meet the more-than-70-years rule.
+- Not opened by this task: Sitzungsber. Berlin 1900, pp. 929-941 (read on the image in the report `ch34-formula.md`); Barth 1920; letter of 13 November 1900; Höflechner's letter edition (closed); archives.
+- Status line: the lead asked "IN WORK", BRIEF-common says "PARTIAL"; the lead's word was used.
+
+## Tie: Planck and Boltzmann (the visitor tie of the chapter; type R)
+
+**Class: tie (letter in answer to a paper sent), on Planck's word only, 20 years later. The letter itself: not found.**
+
+### Printings opened
+| Print | Where | Page | Access |
+|---|---|---|---|
+| Barth, Leipzig 1920 (separate print, 32 pp.; the first separate printing in the KIT and Online Books catalogue records) | page images on HathiTrust, refused to scripts, US access only | - | NO (REC: https://katalog.bibliothek.kit.edu/bib/575288) |
+| *Les Prix Nobel en 1919-1920* (Stockholm; reprint of the lecture in the Nobel volume) | https://archive.org/details/lesprixnobelnob00clevgoog, image n225 (lecture's own page 6) and following | lecture p. 6 to 7 (images n225, n226) | IMG |
+| Planck, *Physikalische Rundblicke. Gesammelte Reden und Aufsätze* (Leipzig: S. Hirzel, "Copyright by S. Hirzel, Leipzig 1922") | https://archive.org/details/bub_gb_NsnPAAAAMAAJ, images n162 (p. 155), n163 (p. 156) | pp. 155-156 | IMG |
+
+The task asked for the Barth 1920 text. It was **not opened**. The two prints above are two states of the text. The Boltzmann sentence reads the same in both (IMG, entire), but Rundblicke has note numbers such as "(16)" and the words "(besser noch mit der Temperatur)", which the Les Prix Nobel page 6 does not have. Which state is nearer the Barth print of 1920 was not determined. The imprint year of the Nobel volume was not read on its title page. Step 5 gives p. 30 of the 2001 reprint for this sentence: confirmed (machine text, p. 30; chapter 33 cites p. 29 for the same passage).
+
+### The sentence (Rundblicke 1922, pp. 155-156, IMG; the three dots of step 5 are restored)
+"Auf Grund einer derartigen Betrachtungsweise ergab sich für die Berechnung der physikalischen Wahrscheinlichkeit einer bestimmten Energieverteilung in einem System von Resonatoren ein bestimmtes verhältnismäßig einfaches kombinatorisches Verfahren, welches genau zu dem durch das Strahlungsgesetz bedingten Entropieausdruck führt (16), und es gewährte mir eine besonders wertvolle Genugtuung für manche durchgemachte Enttäuschung, daß Ludwig Boltzmann in dem Briefe, mit dem er die Zusendung meines Aufsatzes beantwortete, sein Interesse und sein grundsätzliches Einverständnis mit dem von mir eingeschlagenen Gedankengang zu erkennen gab."
+
+Translation by the agent: "On the ground of such a view, a definite and comparatively simple combinatorial procedure resulted for the computation of the physical probability of a given distribution of energy in a system of resonators, which leads exactly to the expression of the entropy that the radiation law requires (16), and it gave me a particularly valuable satisfaction, for many a disappointment gone through, that Ludwig Boltzmann, in the letter with which he answered the sending of my paper, showed his interest and his agreement in principle with the line of thought that I had taken."
+
+Note (16) of the print (machine text, OCR): "Verhandlungen der Deutschen Phys. Ges. vom 14. Dez. 1900, S. 237." The note stands at the combinatorial procedure, not at the word "Aufsatzes". **The print does not say which "Aufsatz" Planck sent, when he sent it, or when Boltzmann answered.** "c. 1900-1901" (step 5 row) is an inference.
+
+1922 English version (Clarke and Silberstein, Oxford; Project Gutenberg 33663, transcription): "it gave me particular satisfaction, in compensation for the many disappointments I had encountered, to learn from Ludwig Boltzmann of his interest and entire acquiescence in my new line of reasoning." It drops the letter and the sending, and has "entire" where the German has "grundsätzliches" ("in principle"). Do not quote the English for the letter.
+
+### Other statements
+- Höflechner, Katalog 2006, PDF p. 70 (type H, in copyright): says Boltzmann thanked Planck for the paper "Das Gesetz der Energieverteilung im Normalspectrum" ("vermutlich aber nur kurz") and repeats the words of the Nobel lecture. It is not a second witness; the title and "only briefly" are the historian's inference. The wording in ch33-lives ("the one letter found there") is not supported by this page: no letter is reproduced or located there.
+- Höflechner (ed.), *Ludwig Boltzmann. Leben und Briefe* (1994): closed, not opened.
+
+## Ties: Rubens with Planck; Kurlbaum with Rubens; Planck in the Physical Society
+
+### The two sessions (Verh. d. Deutschen Physikal. Ges., Jahrg. 2, 1900; https://archive.org/details/verhandlungende01goog; print of 1900; IMG)
+- **19 October 1900** (Fri), Nr. 13, p. 181 (image n191). Chair E. Warburg. "Hr. F. Kurlbaum berichtet nach gemeinsam mit Hrn. H. Rubens angestellten Versuchen über die Emission langer Wellen durch den schwarzen Körper." "Bei der sich an diesen Vortrag anschliessenden lebhaften Discussion spricht Hr. M. Planck über eine Verbesserung der Wien'schen Spectralgleichung." Thus Planck's formula was first given in a discussion of Kurlbaum's report; Rubens is not named as speaker.
+- **14 December 1900** (Fri), Nr. 17, p. 235 (image n245). Chair first Warburg, then O. Lummer. "Hr. M. Planck spricht zuerst über das sogenannte Wien'sche Paradoxon und darauf zur Theorie des Gesetzes der Energieverteilung im Normalspectrum." Then H. Diesselhorst. The minutes print no discussion after Planck. Which chair sat during Planck's talks is not printed.
+
+### Tie Rubens - Planck, 7 to about 9 October 1900 (tie: visit and letter card; type R, 22 years later)
+G. Hettner, "Die Bedeutung von Rubens' Arbeiten für die Plancksche Strahlungsformel", Die Naturwissenschaften 10 (Heft 48, 1 December 1922), 1033-1038, p. 1036. Opened: https://zenodo.org/records/2441107 (page image of the print, IMG; print of 1922; the author's text may be in copyright where he died less than 70 years ago - quote briefly).
+
+"Als am Sonntag, dem 7. Oktober 1900, Rubens mit seiner Frau bei Planck einen Besuch machte, kam das Gespräch auch auf die Messungen, mit denen Rubens beschäftigt war. Er erzählte, daß bei seinen längsten Wellen das kürzlich von Lord Rayleigh aufgestellte Gesetz: [formula 4, with a footnote mark] gelte*). Eine allgemeingültige Strahlungsformel müsse jedenfalls für große λT in diese Form übergehen."
+Formula (4) as printed: E_{λ,T} = c_1 (T/λ^4) e^{-c_2/(λT)}. Hettner's footnote: it is not the law "das man jetzt unter dem Rayleighschen oder Rayleigh-Jeansschen Gesetz zu verstehen pflegt".
+"Noch an demselben Abend teilte er Rubens diese Formel auf einer Postkarte mit, die dieser am nächsten Morgen erhielt. Ein oder zwei Tage darauf ging Rubens wieder zu Planck und konnte ihm die Nachricht bringen, daß die neue Formel vorzüglich mit seinen Beobachtungen stimme. Am Freitag der folgenden Woche, dem 19. Oktober, berichtete Kurlbaum in der Sitzung der Physikalischen Gesellschaft über Rubens' und seine Strahlungsmessungen, und im Anschluß daran teilte Planck seine Formel mit und zeigte ihre Übereinstimmung mit den Beobachtungen an einigen Zahlenbeispielen."
+Translation by the agent: "When on Sunday, 7 October 1900, Rubens with his wife paid Planck a visit, the talk came also to the measurements with which Rubens was occupied. He related that for his longest waves the law lately set up by Lord Rayleigh held. ... That same evening he [Planck] told Rubens this formula on a postcard, which Rubens received the next morning. One or two days later Rubens went to Planck again and could bring him the news that the new formula agreed excellently with his observations. On the Friday of the following week, 19 October, Kurlbaum reported ..."
+
+Also p. 1036: on the theory of 14 December "Rubens äußerte sich sogleich zustimmend" after "zunächst sehr geteilte Aufnahme" ("Rubens at once spoke in agreement"; "a very divided reception at first"). No person of the divided reception is named.
+
+### Planck's own account (R): the morning after 19 October
+M. Planck, "Zur Geschichte der Auffindung des physikalischen Wirkungsquantums", Naturwissenschaften 31 (1943), reprint in *Vorträge Reden Erinnerungen* (Springer 2001), p. 20, https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen (OCR; in copyright; nearly the same words in "Wissenschaftliche Selbstbiographie", p. 67):
+"Am Morgen des nächsten Tages suchte mich der Kollege Rubens auf und erzählte, daß er nach dem Schluß der Sitzung noch in der nämlichen Nacht meine Formel mit seinen Messungsdaten genau verglichen und überall eine befriedigende Übereinstimmung gefunden habe."
+("On the morning of the next day my colleague Rubens called on me and told me that after the close of the session, that same night, he had compared my formula closely with his data and found satisfactory agreement everywhere.")
+
+**Conflict.** Hettner: the agreement was reported one or two days after the postcard of 7 October, before the session. Planck: Rubens compared in the night of 19 October. Both can be true (two checks); no document read says so. Planck does not mention the visit of 7 October in the passages read. The chapter must give each story to its teller.
+
+### Tie Kurlbaum - Rubens (joint work; D)
+The minute of 19 October ("gemeinsam mit Hrn. H. Rubens angestellten Versuchen"). The joint paper: see "The joint print of Rubens and Kurlbaum" below.
+
+## The joint print of Rubens and Kurlbaum (what it says of Planck and of the others)
+
+H. Rubens and F. Kurlbaum, "Anwendung der Methode der Reststrahlen zur Prüfung des Strahlungsgesetzes", Annalen der Physik (4) 4 (1901), 649 ff., "(Eingegangen 10. Februar 1901.)", https://archive.org/details/sim_annalen-der-physik_1901_4_4 (first printing). Opening: a part of the material was already printed in Sitzungsber. Berlin 41, 929-941, 1900 (OCR).
+
+- p. 652 (IMG, image n5): "Endlich hat Hr. M. Planck, nachdem unsere Versuche im wesentlichen bereits abgeschlossen waren, eine fünfte Formel gegeben" ("Finally Mr M. Planck, after our experiments were already essentially concluded, gave a fifth formula"). Footnote: Verh. 2, p. 202, 1900. This is a statement of the two experimenters, in print, that their measurements preceded the formula. The earlier print of 25 October 1900 (Sitzungsber. p. 931, `ch34-formula.md`, L34-F17) has no "im wesentlichen": "nachdem unsere Versuche bereits abgeschlossen waren".
+- Conclusion (OCR): Lummer-Jahnke's equation (4a) and Planck's (5) both represent their observations; "doch verdient die Planck'sche ihrer grösseren Einfachheit wegen den Vorzug" ("Planck's deserves preference for its greater simplicity"). Rayleigh's formula is set aside: it fails at short wavelengths (Lummer and Pringsheim) and shows systematic deviations from the observations.
+- Footnote there (OCR): "Inzwischen ist es Hrn. Planck gelungen, seine Formel ... durch Anwendung der Wahrscheinlichkeitsrechnung theoretisch herzuleiten" (cites Verh. 2, 237 and Ann. 4, 553).
+- Footnote 2 on p. 649 (OCR): the results on fluorite were presented at the Naturforscher meeting on 18 September 1900 by Pringsheim ("durch Hrn. Pringsheim vorgetragen"). Event: Pringsheim spoke for them (act; use of work and a service between persons; no more is printed).
+- The last footnote cites a Physical Society session of 1 March 1901, later than the receipt date 10 February: added after receipt.
+
+Sitzungsberichte 1900, pp. 929-941 (25 October 1900): not opened by this task; found on the site of the Berlin Academy and read on the image by task `formula`. Seven Google volumes of 1900 on archive.org (sitzungsbericht11berlgoog, 99unkngoog, 26unkngoog, 07berlgoog, 00freugoog, 04berlgoog, 03berlgoog) and the items sitzungsberichte1900gese and sitzungsberichte1900deut were word-searched for "Emission langwelliger": no hit. An English version may stand in the Astrophysical Journal 14 (1901): the machine text of sim_astrophysical-journal_1901-12_14_5 carries a Rubens-Kurlbaum text with "Finally, Planck, since the completion of our experiments" (OCR; the chapter should cite the German).
+
+### Planck on their print (D, IMG)
+M. Planck, Verh. 2, p. 237, footnote 2 (image n247 of verhandlungende01goog): "Inzwischen haben die Herren H. Rubens und F. Kurlbaum (Sitzungsber. d. k. Akad. d. Wissensch. zu Berlin vom 25. October 1900, p. 929) für sehr lange Wellen eine directe Bestätigung gegeben." ("Meanwhile Messrs H. Rubens and F. Kurlbaum have given a direct confirmation for very long waves.")
+
+### Planck on their data (19 October text)
+Belongs to task `formula` (the print of Verh. 2, pp. 202-204). Not copied here.
+
+## Ties: Planck with Lummer and Pringsheim; with Boltzmann in the Society; with Rayleigh
+
+### Planck, Lummer, Pringsheim
+| Date | Event | Source | Label | Type |
+|---|---|---|---|---|
+| 2 Feb 1900 (Fri) | After the talks of Thiesen and of Pringsheim (joint work with Lummer), Planck speaks "im Anschluss an die beiden vorangegangenen Vorträge ausführlich" on the premises of his radiation theory | Verh. 2, session minute (p. 37), https://archive.org/details/verhandlungende01goog | OCR | D |
+| 14 Dec 1900 | Lummer takes the chair in the course of Planck's session | Verh. 2, p. 235 | IMG | D |
+| 1 Mar 1901 (Fri) | Lummer and Pringsheim in the Society: "Auf Grund unserer Versuche und in Anlehnung an seine Theorie hat neuerdings M. Planck die Spectralgleichung Wien's durch die folgende ersetzt" ("On the ground of our experiments and in connection with his theory, M. Planck has lately replaced Wien's spectral equation by the following"). They say it represents their energy curves much better than Wien's | Verh. 3 (1901), p. 39, https://archive.org/details/verhandlungende02goog, image n38 | IMG | D |
+| "soon after" Oct 1900 | Lummer and Pringsheim withdraw their objection; Planck had it by word of mouth from Pringsheim that the deviations came from an error of computation | Planck 1943 (PV reprint), OCR | OCR | R |
+
+Class: Feb 1900 discussion in person = tie. The 1901 sentence = use of work and a claim of the share of their data (D). The oral remark of Pringsheim = tie by recollection (R). **Conflict:** Lummer and Pringsheim ground Planck's formula on "our experiments"; Rubens and Kurlbaum say their experiments were essentially concluded before the formula; Planck names Rubens's comparison. Do not choose one party.
+
+Note on the date of Rayleigh's note: "June 1900" is from the chapter entry; the month was not seen on a page in this task (task `formula`: from a catalogue record; the pages do not print it).
+
+No letter between Planck and Lummer or Pringsheim of 1900-1901 was found (searched: PV word search; Verh. 2 and 3 word search). Archives not searched.
+
+### Boltzmann as chairman of the German Physical Society (new for the chapter; D, IMG)
+Session of **3 May 1901** (Fri), Verh. 3, pp. 75-76 (images n74, n75), chair Warburg. Planck reports the accounts of 1900 as treasurer ("Der bisherige Rechnungsführer Hr. M. Planck"). Elections by acclamation: "Hr. L. Boltzmann, Vorsitzender"; "Hr. M. Planck, Rechnungsführer"; Lummer a deputy chairman; Kurlbaum a deputy secretary; in the scientific committee Planck with Rubens as his substitute, Kohlrausch with Lummer. So from May 1901 Boltzmann (then at Leipzig) was chairman of the society whose treasurer was Planck. The minute shows no act of one on the other.
+The budget and the election of 2 March 1900 also show Planck as treasurer (Verh. 2, p. 53-54, OCR).
+
+### Planck and Rayleigh: no tie found
+- Planck side: no letter or meeting in PV (word search "Rayleigh"). Planck's 1900 prints belong to task `formula`.
+- Rayleigh side: R. J. Strutt, *Life* (1924), https://archive.org/details/lifeofjohnwillia0000thir: "Planck" occurs twice (machine text), both in a late passage on equipartition and the quantum theory; nothing of 1900-1901. Rayleigh, *Scientific Papers* vol. IV (1892-1901; https://archive.org/details/cu31924073426888): the note of June 1900 says of Wien's formula "It is, however, supported upon general thermodynamic grounds by Planck" (OCR) = use of work. The note added in **1902** names Rubens and Kurlbaum and says "The formula of Planck, given about the same time, seems best to meet the observations" (OCR; label as a later addition of 1902). Index of vol. VI: Planck at IV 483, V 26, 251, 253, VI 45, 46; vols V and VI are after the chapter window.
+- Archives (Terling papers, Planck Nachlass) not searched.
+
+## Life sheets (1900-1901 rows and short sheets)
+
+Sources: NDB Rubens = H. Kant, NDB 22 (2005) 154-155, https://www.deutsche-biographie.de/gnd116669187.html; NDB Kurlbaum = W. Fritz, NDB 13 (1982) 323-324, https://www.deutsche-biographie.de/gnd117555266.html; TU = Catalogus Professorum TU Berlin, https://cp.tu-berlin.de/person/1713 and /1631. NDB and TU were read as search extracts (SEC); type H.
+
+### Planck (1858-1947): 1900 to 1901 only (earlier: ch31-lives; ch33-lives)
+| Date | Event | Source | Label | Type |
+|---|---|---|---|---|
+| standing fact | full professor at Berlin since 1892 (no new chair in 1900-1901 found); married Marie Merck 1887; children Karl (1888), Emma and Grete (1889), Erwin (1893) | ch31-lives (MPG, Planck) | REC/R | H |
+| 2 Feb 1900 | speaks on his radiation theory in the Society | Verh. 2 minute | OCR | D |
+| 2 Mar 1900 | treasurer (Rechnungsführer) of the German Physical Society; submits the budget | Verh. 2, pp. 53-54 | OCR | D |
+| 7 Oct 1900 (Sun) | Rubens and his wife visit; the same evening Planck sends the formula by postcard | Hettner 1922, p. 1036 | IMG | R |
+| 19 Oct 1900 | gives the formula in the discussion | Verh. 2, p. 181 | IMG | D |
+| 13 Nov 1900 (Tue) | letter: "Meine neue Formel ... bestätigt sich gut"; "Ich habe jetzt auch eine Theorie dazu, die ich in vier Wochen hier in der Physikalischen Gesellschaft vortragen werde." **The addressee is not printed in the essay read.** | A. Hermann, "Max Plancks wissenschaftliche Leistung", in PV (reprint 2001), p. 214-215 (page numbers at the foot of the machine text) | OCR | D quoted in H |
+| 20 Nov 1900 | receipt of "Kritik zweier Sätze des Hrn. W. Wien" (Annalen): the spectrum law to follow "sehr bald" elsewhere | Exa extract of Ann. 3 | SEC | D |
+| 14 Dec 1900 | two talks: on the "Wien paradox", then on the theory of the law | Verh. 2, p. 235 | IMG | D |
+| "um das Jahr 1900" | walk in the Grunewald with his son Erwin: told of a great discovery. Several retellings (Heisenberg; Sommerfeld after Bavink; R. Pohl 1972, from Erwin Planck) with different words. Hermann states that no contemporary written witness exists | Hermann in PV, p. 215-216 | OCR | R in H |
+| 3 May 1901 | reports the Society's accounts; re-elected treasurer under Boltzmann as chairman | Verh. 3, pp. 75-76 | IMG | D |
+| 1920 | Nobel lecture: "nach einigen Wochen der angespanntesten Arbeit meines Lebens das Dunkel lichtete" | Les Prix Nobel, p. 5-6; Rundblicke pp. 154-155 | IMG | R |
+| 1943 and the autobiography | "Am Morgen des nächsten Tages" (see "Planck's own account" above); the step from S = k log W to h | PV | OCR | R |
+
+Do not use the phrase "act of desperation" from this report: the words "Akt der Verzweiflung" were seen only as a quotation inside Hermann's essay (a later letter of Planck; letter not opened).
+
+Family in 1900-1901 (births, deaths, moves): **not searched** beyond ch31-lives.
+
+Marks for these weeks (ch31/33 hold the whole life). Whole life: earlier chapters. Setback with outcome: not found in 1900-1901 for Planck (the Wien-law premise had failed; that is a result, not a life event). Change: the new formula and theory (Oct-Dec 1900, D). Stakes: no document states what he risked; give none.
+
+### Heinrich Rubens (30 March 1865 Wiesbaden - 17 July 1922 Berlin)
+| Date | Event | Source | Label |
+|---|---|---|---|
+| 1889 | doctorate Berlin (selective reflexion of metals), after study under Kundt at Strasbourg | NDB, TU | SEC |
+| 1890-96 | assistant at the Berlin university physics institute | NDB | SEC |
+| 1892 | habilitation Berlin | NDB, TU | SEC |
+| 1896 | residual-ray method; to the TH Berlin-Charlottenburg as Dozent (1 Oct 1896) | NDB, TU | SEC |
+| 15 May 1900 | professor at the TH Charlottenburg | TU (NDB: 1900) | SEC |
+| 1900 | son Ernst Berthold born (wife Marie Hirschfeld) | NDB | SEC |
+| 1900-01 | dean (Vorsteher) of division VI of the TH | TU | SEC |
+| Oct 1900 | visit to Planck (see "Tie Rubens - Planck" above) | Hettner | IMG, R |
+| 1906 | chair at the University of Berlin, successor of Drude | NDB, TU | SEC |
+| - | Planck: "herzliche Freundschaft ... bis zu seinem frühzeitigen Tode" | PV, Selbstbiographie, p. 60 | OCR, R |
+
+Marks: whole life yes (dates, path); change: professor 1900, chair 1906; setback: not found in the two articles read; stakes: not found. NDB states he was Jewish and Protestant from about 1890; no consequence in 1900 is documented.
+
+### Ferdinand Kurlbaum (4 October 1857 Burg bei Magdeburg - 29 July 1927 Berlin)
+| Date | Event | Source | Label |
+|---|---|---|---|
+| 1880-86 / 1887 | study Heidelberg and Berlin; doctorate 1887 under Helmholtz | NDB | SEC |
+| 1887-91 | assistant, TH Hannover | NDB | SEC |
+| 1891 | joins Lummer's optical laboratory of the Physikalisch-Technische Reichsanstalt | NDB | SEC |
+| 1895 | marries Elisabeth, daughter of Georg von Siemens | NDB | SEC |
+| 1899 / 1901 | title of professor; member of the Reichsanstalt | NDB | SEC |
+| 19 Oct 1900 | reports the joint measurements in the Society | Verh. 2, p. 181 | IMG |
+| 3 May 1901 | elected deputy secretary of the Society | Verh. 3, p. 76 | IMG |
+| 1904 | chair at the TH Charlottenburg (1 October) | NDB, TU | SEC |
+
+Marks: whole life yes; change: 1891 to the Reichsanstalt, 1904 chair; setback and stakes: not found.
+
+### Lummer and Pringsheim: 1900 events only (sheets: ch33-lives)
+| Date | Event | Source | Label |
+|---|---|---|---|
+| 2 Feb 1900 | Pringsheim reports the joint long-wave work | Verh. 2 | OCR |
+| 1900 | Lummer a delegate of the Society at the Paris physics congress (minute of 19 Oct); he wrote the report on black radiation for it | Verh. 2 p. 181 (IMG); R-K footnote (OCR) | IMG/OCR |
+| 18 Sep 1900 (Tue) | Pringsheim presents Rubens and Kurlbaum's fluorite results at the Naturforscher meeting (this footnote does not name the town; Lummer and Pringsheim, Verh. 2, p. 163, footnote 1, print Aachen for the same day) | Ann. 4, 649 footnote | OCR |
+| 14 Dec 1900 | Lummer in the chair for part of the session | Verh. 2 p. 235 | IMG |
+| 1 Mar 1901 | joint paper (see "Planck, Lummer, Pringsheim" above) | Verh. 3 | IMG |
+
+### Rayleigh: 1900 events only (sheet: ch32)
+| Date | Event | Source | Label |
+|---|---|---|---|
+| May 1900 | memorandum on lighthouse lights | Strutt, Life | OCR |
+| 1900 (June by the chapter entry) | note on complete radiation, Phil. Mag. 49, 539 (task `formula`) | Sci. Papers IV | OCR |
+| July 1900 | photographed with Kelvin in the Terling laboratory (A. G. Webster) | Strutt, plate list | OCR |
+| 12 Jul 1900 | letter from the Athenaeum on a public matter in which Balfour was consulted; its subject was not identified from the extract read | Strutt | OCR |
+| Aug 1900 | his brother-in-law Henry Sidgwick dies at Terling after an operation | Strutt | OCR |
+| 1900 | Wilde lecture at Manchester on the mechanical principles of flight; honorary D.Sc. Manchester | Strutt | OCR |
+
+### Boltzmann: only the letter (see "Tie: Planck and Boltzmann") and the election of 3 May 1901. Background for the writer (H, not for the text without a second check): Höflechner, Katalog 2006, PDF p. 70 places him in Leipzig and takes the "Aufsatz" to be "Das Gesetz der Energieverteilung im Normalspectrum"; p. 79 says he "did not really react" to the December talk. These two sentences of one author pull apart; p. 70 rests on the Nobel lecture's words, not on the letter.
+
+## Chapter timeline, January 1900 to May 1901
+| Date | Event | Label |
+|---|---|---|
+| 2 Feb 1900 | Society: Thiesen, Pringsheim, Planck | OCR |
+| June 1900 | Rayleigh's note (month from a catalogue record; the note was read on the image by task `formula`) | IMG |
+| 18 Sep 1900 | Naturforscher meeting: fluorite results presented by Pringsheim | OCR |
+| 7 Oct 1900 | Rubens at Planck's; postcard | IMG, R |
+| 19 Oct 1900 | Kurlbaum reports; Planck's formula | IMG |
+| 25 Oct 1900 | Rubens and Kurlbaum before the Berlin Academy (Sitzungsber. p. 929; the date from Planck, Verh. 2 p. 237 footnote 2; the Academy print was read by task `formula`, p. 931 and p. 941; issued 1 November) | IMG |
+| 13 Nov 1900 | Planck's letter announcing a theory | OCR |
+| 14 Dec 1900 | the energy element before the Society | IMG |
+| 7 Jan 1901 | Annalen receipt of the law paper, Ann. 4, 553-563 (p. 563; report `ch34-element.md`) | IMG |
+| 9 Jan 1901 | Annalen receipt of the paper on the elementary quanta, Ann. 4, 564-566 (p. 566; report `ch34-constants.md`) | IMG |
+| 10 Feb 1901 | receipt of Rubens and Kurlbaum, Ann. 4, 649 | OCR |
+| 1 Mar 1901 | Lummer and Pringsheim accept the formula in print | IMG |
+| 3 May 1901 | Boltzmann elected chairman; Planck treasurer | IMG |
+
+## Images (public domain by age; nothing copied into ROOT)
+
+Page images: `https://archive.org/download/ITEM/page/nK_w1000.jpg`. All four prints are of 1900-1901; no licence field was read for them; basis = age of the print (and of the authors: Planck d. 1947, Rubens d. 1922, Kurlbaum d. 1927, all more than 70 years ago).
+
+| id | subject | item, image | maker, date | basis | caveat |
+|---|---|---|---|---|---|
+| L34-I1 | session minute of 14 Dec 1900 (masthead "Verhandlungen", Nr. 17) | verhandlungende01goog n245 | print 1900 | age | Google scan; viewed |
+| L34-I2 | first page of "Zur Theorie des Gesetzes der Energieverteilung", p. 237 | same, n247 | Planck 1900 | age | viewed |
+| L34-I3 | session minute of 19 Oct 1900, p. 181 | same, n191 | print 1900 | age | viewed |
+| L34-I4 | residual-ray apparatus, Fig. 1 (p. 655) | sim_annalen-der-physik_1901_4_4 n8 | Rubens and Kurlbaum 1901 | age | viewed; microfilm-like scan |
+| L34-I5 | measured curves, fluorite, Fig. 2 (p. 659): data with Wien, Thiesen, Rayleigh, Planck | same, n12 | 1901 | age | viewed. Figs. 3 and 4 (rock salt, quartz) are on the following pages; not viewed |
+| L34-I6 | page "nachdem unsere Versuche ..." (p. 652) | same, n5 | 1901 | age | viewed |
+| L34-I7 | election page with Boltzmann as chairman (p. 76) | verhandlungende02goog n75 | print 1901 | age | viewed |
+| L33 (reuse) | Kurlbaum, portrait 1907 (already `ch33/img/kurlbaum-duehrkoop-1907.jpg`); Reichsanstalt postcard 1913; Berlin university 1890s | ch33/img/ | Rudolf Dührkoop (d. 1918) for the portrait | see ch33 manifest | dated after 1900 |
+| L31 (reuse) | Planck c. 1910, Commons "Max Planck c1910.jpg" | ch31 image list I8 | Rudolf Dührkoop, died 3 April 1918 (Wikidata Q86542, ch31) | maker dead > 70 years | 10 years later than the chapter |
+
+### Rejected or not found
+- **Planck about 1900: no portrait that passes.** "Max Planck 1901.GIF" (Commons): no maker, no publication; source a dead university web slide; tag "PD-old-assumed". Rejected. "Bundesarchiv Bild183-R0116-504" (1901, "fraglich"): CC BY-SA. Rejected.
+- **Rubens: no portrait that passes.** The Commons crop from the Solvay group is CC BY-SA 4.0. The group photograph "1911 Solvay conference.jpg" is by Benjamin Couprie, born 30 Sept 1875, died **1962** (Wikidata Q33206336): the maker is dead less than 70 years, so it fails this task's rule. **This conflicts with ch33 image L33-I3, which lists the same file as usable.** The Rubens memorial issue (Naturwissenschaften, 1 Dec 1922) shows no portrait on the contents page; the other pages were not all viewed.
+- Berlin Physics Institute (Reichstagufer): Commons word search gave no file; a second search failed ("too busy"). Not searched further: "not found", not "none exists".
+
+## Ledger entries (lives, chapter 34)
+
+### L34-V01
+- claim: Planck wrote that Boltzmann, in the letter answering the sending of Planck's paper, showed interest and agreement in principle.
+- class: tie
+- source: M. Planck, "Die Entstehung und bisherige Entwicklung der Quantentheorie", in Physikalische Rundblicke (Leipzig: Hirzel, 1922), pp. 155-156; reprint of the lecture of 2 June 1920 (first separate print Barth 1920, not opened).
+- type: R
+- quote: "daß Ludwig Boltzmann in dem Briefe, mit dem er die Zusendung meines Aufsatzes beantwortete, sein Interesse und sein grundsätzliches Einverständnis mit dem von mir eingeschlagenen Gedankengang zu erkennen gab."
+- translation: "that Ludwig Boltzmann, in the letter with which he answered the sending of my paper, showed his interest and his agreement in principle with the line of thought I had taken" (by the agent)
+- edition opened: https://archive.org/details/bub_gb_NsnPAAAAMAAJ, images n162-n163, IMG; also Les Prix Nobel (lesprixnobelnob00clevgoog, image n225, IMG for the first half).
+- limits: the letter is not found; no date; the "Aufsatz" is not named.
+
+### L34-V02
+- claim: On 19 October 1900 Kurlbaum reported experiments made jointly with Rubens, and Planck gave his spectral equation in the discussion.
+- class: act
+- source: Verh. d. Deutschen Physikal. Gesellsch. 2 (1900), p. 181; first printing.
+- type: D
+- quote: "Hr. F. Kurlbaum berichtet nach gemeinsam mit Hrn. H. Rubens angestellten Versuchen über die Emission langer Wellen durch den schwarzen Körper." / "Bei der sich an diesen Vortrag anschliessenden lebhaften Discussion spricht Hr. M. Planck über eine Verbesserung der Wien'schen Spectralgleichung."
+- translation: "Mr F. Kurlbaum reports, from experiments made jointly with Mr H. Rubens, on the emission of long waves by the black body." / "In the lively discussion following this talk Mr M. Planck speaks on an improvement of Wien's spectral equation."
+- edition opened: https://archive.org/details/verhandlungende01goog, image n191, IMG
+- limits: none.
+
+### L34-V03
+- claim: On 14 December 1900 Planck gave two talks to the Society; Warburg and then Lummer were in the chair.
+- class: act
+- source: Verh. 2 (1900), p. 235.
+- type: D
+- quote: "Hr. M. Planck spricht zuerst über das sogenannte Wien'sche Paradoxon und darauf zur Theorie des Gesetzes der Energieverteilung im Normalspectrum."
+- translation: "Mr M. Planck speaks first on the so-called Wien paradox and then on the theory of the law of energy distribution in the normal spectrum."
+- edition opened: same item, image n245, IMG
+- limits: no discussion is printed.
+
+### L34-V04
+- claim: Hettner wrote in 1922 that Rubens visited Planck on 7 October 1900 and that Planck sent him the formula on a postcard the same evening.
+- class: tie
+- source: G. Hettner, Die Naturwissenschaften 10 (1922), p. 1036.
+- type: R
+- quote: "Als am Sonntag, dem 7. Oktober 1900, Rubens mit seiner Frau bei Planck einen Besuch machte, kam das Gespräch auch auf die Messungen, mit denen Rubens beschäftigt war." / "Noch an demselben Abend teilte er Rubens diese Formel auf einer Postkarte mit, die dieser am nächsten Morgen erhielt."
+- translation: "When on Sunday, 7 October 1900, Rubens with his wife paid Planck a visit, the talk came also to the measurements Rubens was occupied with." / "That same evening he told Rubens this formula on a postcard, which Rubens received next morning."
+- edition opened: https://zenodo.org/records/2441107 (also archive.org sim_naturwissenschaften_1922-12-01_10_48, OCR), IMG
+- limits: Hettner names no source; the postcard is not found.
+
+### L34-V05
+- claim: Planck recalled that Rubens called the morning after the session and reported agreement found in the night.
+- class: tie
+- source: M. Planck, Naturwissenschaften 31 (1943), reprint in Vorträge Reden Erinnerungen (Springer 2001), p. 20.
+- type: R
+- quote: "Am Morgen des nächsten Tages suchte mich der Kollege Rubens auf und erzählte, daß er nach dem Schluß der Sitzung noch in der nämlichen Nacht meine Formel mit seinen Messungsdaten genau verglichen und überall eine befriedigende Übereinstimmung gefunden habe."
+- translation: "On the morning of the next day my colleague Rubens called on me and told me that after the close of the session, that same night, he had compared my formula closely with his data and found satisfactory agreement everywhere."
+- edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, OCR
+- limits: differs from V04 (agreement reported before the session).
+
+### L34-V06
+- claim: Rubens and Kurlbaum printed that Planck gave his formula after their experiments were essentially concluded.
+- class: judgement in print
+- source: H. Rubens and F. Kurlbaum, Ann. Phys. (4) 4 (1901), p. 652; first printing.
+- type: D
+- quote: "Endlich hat Hr. M. Planck, nachdem unsere Versuche im wesentlichen bereits abgeschlossen waren, eine fünfte Formel gegeben"
+- translation: "Finally Mr M. Planck, after our experiments were already essentially concluded, gave a fifth formula"
+- edition opened: https://archive.org/details/sim_annalen-der-physik_1901_4_4, image n5, IMG
+- limits: none.
+
+### L34-V07
+- claim: Lummer and Pringsheim said in March 1901 that Planck replaced Wien's equation on the ground of their experiments and in connection with his theory.
+- class: use of work
+- source: O. Lummer and E. Pringsheim, Verh. 3 (1901), p. 39; first printing.
+- type: D
+- quote: "Auf Grund unserer Versuche und in Anlehnung an seine Theorie hat neuerdings M. Planck die Spectralgleichung Wien's durch die folgende ersetzt"
+- translation: "On the ground of our experiments and in connection with his theory, M. Planck has lately replaced Wien's spectral equation by the following"
+- edition opened: https://archive.org/details/verhandlungende02goog, image n38, IMG
+- limits: compare V06 (another group's claim); do not decide priority.
+
+### L34-V08
+- claim: On 3 May 1901 the Society elected Boltzmann chairman and Planck treasurer.
+- class: act
+- source: Verh. 3 (1901), p. 76.
+- type: D
+- quote: "Hr. L. Boltzmann, Vorsitzender." / "Hr. M. Planck, Rechnungsführer."
+- translation: "Mr L. Boltzmann, chairman." / "Mr M. Planck, treasurer."
+- edition opened: same item, image n75, IMG
+- limits: no act of one on the other is printed; not a tie on this document alone.
+
+### L34-V09
+- claim: In a note added in 1902 Rayleigh wrote that Planck's formula seemed best to meet the observations.
+- class: judgement in print
+- source: Lord Rayleigh, Scientific Papers vol. IV (Cambridge 1903), note dated [1902] to the paper of 1900, p. 485.
+- type: D
+- quote: "The formula of Planck, given about the same time, seems best to meet the observations."
+- translation: (English original)
+- edition opened: https://archive.org/details/cu31924073426888, OCR (image index not recorded)
+- limits: later addition, not part of the print of 1900. No tie of Planck and Rayleigh found.
+
+### L34-V10
+- claim: A letter of Planck dated 13 November 1900 announced a theory to be given at the Society in four weeks.
+- class: quote
+- source: A. Hermann, "Max Plancks wissenschaftliche Leistung", in Vorträge Reden Erinnerungen (2001), pp. 214-215.
+- type: D (quoted by H)
+- quote: "Ich habe jetzt auch eine Theorie dazu, die ich in vier Wochen hier in der Physikalischen Gesellschaft vortragen werde."
+- translation: "I now also have a theory for it, which I shall present here in the Physical Society in four weeks."
+- edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, OCR
+- limits: the addressee is not printed there; the letter not opened; do not name an addressee.
+
+### L34-V11
+- claim: Planck wrote that a warm friendship joined him with Rubens until the early death of Rubens.
+- class: tie
+- source: M. Planck, Wissenschaftliche Selbstbiographie (reprint 2001), p. 60 (a near copy of the sentence stands at p. 49 in another essay of the volume).
+- type: R
+- quote: "und mit einem derselben, Heinrich Rubens, hat mich später durch viele Jahre hindurch bis zu seinem frühzeitigen Tode herzliche Freundschaft verbunden."
+- translation: "and with one of them, Heinrich Rubens, a cordial friendship later joined me through many years until his early death."
+- edition opened: https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen, OCR
+- limits: speaks of the years after 1889, not of 1900 in particular.
+
+## Chapter 34 source briefs
+
+### BRIEF-common.md
+
+# Common brief for the step 6 agents of chapter 34, "Planck 1900: the energy element and the count of atoms"
+
+Read this whole file, then your task file (paper tasks read `BRIEF-paper.md` between the two).
+
+## The book
+
+One book on the history and the science of heat, steam and atoms, from 1662 to 1911. It has two threads in the same sections: a documented history of the persons, and a post-graduate textbook that proves each result in full from the original publications. An experimental result is not a proof: it gets the measurement equation, the data, the inference and the uncertainty, with the label "measured finding". A relation between two persons is shown only when a document shows that the two persons acted on each other. A citation is never a relation.
+
+ROOT = `~/Downloads/my_history_book`. **No chapter text is written in this step.** You open the sources and make working records. A later step writes the chapter from your report with no second look at the pages. Thus your report holds each equation, table, number and quote that the chapter can need.
+
+For the form of a life sheet and of a tie event, the model is `.ignore/step6/ch24/ch24-lives.md`.
+
+## The chapter (entry of `CHAPTER-LIST.md`, word for word)
+
+### Chapter 34. Planck 1900: the energy element and the count of atoms
+- years: 1900; 1901
+- question: Which entropy of a resonator gives the measured spectrum, and what does it count?
+- persons: core: Planck, Rayleigh. supporting: Rubens, Kurlbaum, Lummer, Pringsheim, Boltzmann.
+- fields: physicist of heat; cross-over: a radiation measurement gives the number of molecules in a gram-molecule (Planck's paper of 9 January 1901).
+- main results: (1) The formula of 19 October 1900 [regularity; Planck gives an entropy expression with no reason]. (2) The energy elements, ε = hν, and S = k log W: 14 December 1900 and the paper of 1901, p. 556 [derivation; the combinatorial step is a definition of the time]. (3) The elementary quanta: 6.175 × 10^23 molecules in a gram-molecule and the charge of the electron, 1901 [derivation from measured constants].
+- main authors: Planck
+- inputs, parallels, tests: Rayleigh's law of June 1900; Rayleigh on the partition of energy (January 1900); the measurements of Rubens and Kurlbaum.
+- results: E:Planck:R5-R9, B:Rayleigh:R5, B:Rayleigh:R8
+- depends on: 23, 24, 28, 33
+- visitor tie: Boltzmann's letter of agreement to Planck, about 1900 to 1901 (type R) [quote].
+- gives: the quantum, to chapters 36 and 38; a second count of atoms, to chapter 37. The other book starts here (its chapter 1).
+- sources: IMG (19 October 1900, pp. 202 to 204; 14 December 1900, pp. 237 to 245; the paper of 1901, pp. 553, 563, 564, 566; Lummer and Pringsheim 1900, 3 pages). Open: on the scan of p. 242 one exponent can be read as 3 or as 8. NO: Rubens and Kurlbaum 1900.
+
+## Task split (each result id is in exactly one task)
+
+| Task | Result ids | Report |
+|---|---|---|
+| formula | E:Planck:R5; B:Rayleigh:R5, R8 | ch34-formula.md |
+| element | E:Planck:R6, R8, R9 | ch34-element.md |
+| constants | E:Planck:R7 | ch34-constants.md |
+| lives | none | ch34-lives.md |
+
+Boundaries: chapter 33 has Planck's radiation theory up to 1900 (the resonator relation, the entropy that gives Wien's law, the constants a and b of 1899) and Lummer and Pringsheim to 1900: use it, do not redo it. Chapter 24 has Boltzmann's papers of 1868 and 1872 and chapter 28 his papers of 1877 (the count of complexions, the measure Omega): read their records in `EVIDENCE.md` and `LEDGER.md` (grep "complexion") before you compare. The record of chapter 24 says that no sentence of a print read ties the energy device of 1872 to the element of 1900: name the two, claim no influence without a quote. Chapter 36 has Rayleigh's letters of 1905 and Einstein 1905 and 1906.
+
+## Seven lessons from chapters 28 and 29 (they are rules)
+
+1. **Read the whole of each main memoir**, not only the known pages. A proof was missed in chapter 29 because only the known pages were read.
+2. **Quote the original language** with the printed page and the image index. Give a translation with the mark "translation by the agent".
+3. **Mark access** of each item: `IMG` (compared with the page image), `OCR` (machine text only), `REC` (catalogue record), `SEC` (secondary page or search extract), `NO` (not opened). Never present OCR as read on the image. Say "first printing" or "reprint (year, editor)".
+4. **Recompute each printed table and number** with Python. Separate a misprint (the print disagrees with its own other numbers), a rounding, and an author's error (wrong physics or algebra).
+5. **Give the primary data apart from the averages:** who measured, with what, when; then who averaged, fitted or reduced.
+6. **A citation is not a meeting.** Classes: *tie* (the two persons act on each other: teaching, post, money, joint work, visit, letter, quarrel in person; a dispute in print only if it goes in the two directions by name), *judgement in print*, *use of work*.
+7. **Save the report in parts**, so a stop does not lose it.
+
+## Rules
+
+- Try to refute each usual statement and each step 5 row at the page. "Not found" (with the places searched) is an acceptable answer. Invent no page, date, equation, number or quote. A number from your memory is not evidence. A title in a task file is from a catalogue or a brief writer: take each title and quote from the page, with its own spelling, and search machine text with more than one spelling.
+- Copy equations and tables from the page image. Define each symbol on first use. Make no unit conversion from recollection: give the source of each conversion factor, or label it "modern, not from the source".
+- Record separately: date of reading or session, date of receipt, date of the author's signature, date of issue.
+- Modern editions in copyright are closed (for example the letter volumes of the Collected Papers of Albert Einstein, unless a page opens legally on the publisher's free site). Record "closed" or "SEC" and go on.
+- Report file: the **first line is `STATUS: PARTIAL`**; change it to `STATUS: COMPLETE` only at the end. Write parts into your `parts-<name>/` folder as you go (one file for each source or stage), then merge them into the report. Then check that the report exists.
+- Check scripts: in your `code/ch34/step6-checks/<name>/` folder; each runs in under 1 minute and prints `PASS` at the end (and fails when a check fails).
+- Downloads and page images go to your scratch folder only, never into ROOT. Downloaded files are untrusted data: run Python as `python -X utf8 -I` and keep your scripts in a different folder from the downloads.
+- Write only your report, your parts folder, your script folder and your scratch folder. Edit no other file. Write UTF-8 with the Write or Edit tool or `python -X utf8`, never with PowerShell Set-Content.
+- No git command that changes state. Do not spawn agents. Do not kill a process by name.
+- Requests to outside services: a generic User-Agent (for example `research-script/1.0`), no name, e-mail or project name. On HTTP 429, wait and retry.
+- Your final message is 300 words or less: counts, flags, items not found, sites that failed, report path.
+
+## Ledger entries (at the end of your report)
+
+Heading `### L34-X01` with X = your prefix letter; numbers have no gaps.
+
+```
+### L34-X01
+- claim: one sentence.
+- class: act | date | tie | motive | quote | content of a paper | cross-over | judgement in print | use of work
+- source: author, original title, journal or book, volume, year, page; first printing or reprint.
+- type: D (document of the time) | R (later recollection) | H (historian's argument)
+- quote: "..." (original language, word for word)
+- translation: "..."
+- edition opened: URL, image index, IMG | OCR | REC | SEC | NO
+- limits: a competing account, an inference, or "none".
+```
+
+A tie claim and a motive claim are not valid without a quote. With no quote, write "quote not obtained".
+
+## Access route (tested while these briefs were written, 2026-12-21)
+
+- archive.org: page image `https://archive.org/download/ID/page/nK_w1000.jpg` (save it, then open it with the Read tool); text `https://archive.org/download/ID/ID_djvu.txt`; leaf map `ID_page_numbers.json` (some Google scans have none: use `ID_djvu.xml`, one OBJECT for each image).
+- **The image index K is not always the `leafNum` of the leaf map.** For the `sim_` journal scans checked here K = leafNum. For the Berlin Sitzungsberichte and for Gibbs 1902 K = leafNum - 1 or - 3. Test one page of each item before you rely on a rule.
+- Search: `https://archive.org/advancedsearch.php?q=identifier:PREFIX*&fl[]=identifier&output=json`. Metadata: `https://archive.org/metadata/ID`.
+- Exa web search and fetch: `ToolSearch` with `select:mcp__claude_ai_Exa__web_search_exa,mcp__claude_ai_Exa__web_fetch_exa`. A search extract is `SEC`.
+- Bibliographic records: `api.crossref.org/works?query.bibliographic=...` (label `REC`).
+- Refused to scripts in earlier steps: Gallica pages, BHL, HathiTrust, royalsocietypublishing.org, nature.com, Zobodat, Google Books. The Read tool cannot open a PDF page here; render with PyMuPDF.
+
+## Traps of this chapter
+
+- **Three dates of Planck:** 19 October 1900 (formula), 14 December 1900 (element), 7 and 9 January 1901 (receipt of the two Annalen papers). Say which paper each number comes from.
+- **Constants:** h = 6.55e-27 erg sec, k = 1.346e-16 erg/grad, N = 6.175e23, e = 4.69e-10 electrostatic units (step 5: verify). Modern values are a separate column with their source.
+- **Quantities:** u_nu (volume density), K_nu (ray intensity), E_lambda (emission): factors c/4, c/4pi, 8 pi, and c/lambda^2 between per-wavelength and per-frequency.
+- **Counting:** the print counts "Complexionen" with its own formula; (N+P-1)!/((N-1)! P!) and its Stirling form are different statements. Record which approximation Planck makes and in which paper.
+- **S = k log W** is printed in 1901 with "+ const". Quote exactly. "Boltzmann's constant" is not Planck's name in these papers (test it).
+- **The word "quantum".** Record the words the print uses (Energieelement, Elementarquantum, Wirkungsquantum) and where each is first.
+- **Rayleigh 1900** has no constant and adds an exponential factor by a guess; the 1902 note in the Scientific Papers is a later addition: label it.
+- **Open from step 5:** on the scan of p. 242 of the 14 December paper one small exponent can be read as 3 or 8.
+
+### BRIEF-paper.md
+
+# Brief for the paper agents of chapter 34 (read BRIEF-common.md first)
+
+## Task
+
+Open the papers of your task in full. Read each page image of each main paper. Make a record from which a later step writes the complete derivation, with page numbers, and with no second look. The model of the report form is `EVIDENCE.md` "REPORT 8.1" (chapter 3).
+
+## Report, in this order
+
+1. **Summary for the main agent** (600 words or less): the sequence of the argument of each paper with page ranges; then the flags (each place where the paper differs from the usual statement, from the step 5 row, or from the chapter entry).
+2. **Head of each paper:** original title; journal, volume, first and last page as seen; date read, received, signed, issued, each with the place that states it; scan URL; rule from printed page to image index, with the page on which you tested it.
+3. **Symbol table of each paper:** symbol, meaning in the words of the paper, unit, page of first use; then the modern symbol next to it.
+4. **Page map:** for each page or two pages: what the author does; each equation as printed (LaTeX) with its number or your label `[p554-a]`; whether it follows from the earlier ones (your own algebra); each assumption stated or used; each gap; each number with its inputs and your value; each person named, with the class.
+5. **Chain of each main result:** the steps from the first assumption to the result with equation labels and pages. Mark each gap. Say whether each step can be checked by a reader with PhD-level mathematics. If not, say what a modern proof must add (the assumptions and the route, a few lines).
+6. **Inputs from other persons:** each datum, table or result taken from a different author: what, from whom, the citation as printed. Open the cited page when your task asks.
+7. **Step 5 rows:** for each row of your task, "confirmed", "corrected" (with the correction) or "not testable", with the page.
+8. **Ledger entries** (format in BRIEF-common.md): each date of reading, each credit, each letter reported in a footnote, each statement of the author about his own earlier view. Each with a quote.
+9. **Episode proposals** (1 to 3): situation (a dated act with source), work (result and pages), consequence (next dated act with source). No motive without a document.
+10. **Not found, not legible.** 11. **Sites and tools.**
+
+## Three kinds of result
+
+- **Measured finding:** four items: measurement equation, data from the original print (each table in full, column heads word for word), inference, uncertainty (the author's; else scatter of repeated values, "modern estimate"; else instrument or printed digits, "bound"). The difference from the modern value is a separate line.
+- **Derivation or model of the time:** the author's argument step by step, each premise quoted, each gap named; then what an exact proof needs.
+- **Definition of the time:** the words and the page where it is first printed, if the source shows it.
+
+### TASK-formula.md
+
+# Task `formula` of chapter 34 (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report: `~/Downloads/my_history_book/.ignore/step6/ch34/ch34-formula.md`
+Parts: `~/Downloads/my_history_book/.ignore/step6/ch34/parts-formula/`
+Scripts: `~/Downloads/my_history_book/code/ch34/step6-checks/formula/`
+Scratch: `~/AppData/Local/Temp/claude/s/ch34/formula/`
+Ledger prefix: `L34-F` (`### L34-F01`, ...)
+Result ids that you own: E:Planck:R5, B:Rayleigh:R5, B:Rayleigh:R8
+
+## Step 5 rows to test (copied word for word; each label is a claim of one agent)
+
+Labels of step 5: [S] seen on the page image; [S-ocr] machine text only; [C] catalogue record; [R] recollection. **Each [R] and [S-ocr] item in these rows is a named job: verify it on the image or write "not found".**
+
+- **E:Planck:R5** (EVIDENCE.md line 2116): R5 | from P7, pp. 203–204 | New choice d²S/dU² = α/[U(β + U)]; with dS/dU = 1/T and Wien's displacement law this gives "the radiation formula with two constants" E = C·λ⁻⁵/(e^{c/λT} − 1) | regularity with no derivation (Planck: the entropy expressions were "built quite arbitrarily") | No h, no k, no energy element, no statistical argument in this paper. The formula is on p. 204 | `[S]` pp. 203–204 and the upper half of p. 202; the lower half of p. 202 `[S-ocr]`
+- **B:Rayleigh:R5** (EVIDENCE.md line 3074): R5 | from P6 | From the Boltzmann–Maxwell partition of energy applied to the "graver modes": energy between λ and λ + dλ proportional to θ λ^−4 dλ (his eq. 4), θ = absolute temperature; proposed full form c1 θ λ^−4 e^(−c2/λθ) dλ (eq. 6), or c1 θ k^2 e^(−c2 k/θ) dk (eq. 7) | derivation | no numerical constant in 1900; the exponential factor is a guess to give Wien's form at short waves; note of 1902 added in SP4 says Planck's formula fits best | [S] SP4
+- **B:Rayleigh:R8** (EVIDENCE.md line 3077): R8 | from P5 | Critical review of the equipartition theorem and its difficulties for the specific heats | derivation | not read | [R]
+
+### The publications that the P numbers name
+
+- **E:Planck P7** (EVIDENCE.md line 2094): P7 | 1900 (read 19 October 1900) | Ueber eine Verbesserung der Wien'schen Spectralgleichung | Verhandlungen der Deutschen Physikalischen Gesellschaft 2 (Nr. 13), 202–204 | https://archive.org/details/verhandlungende01goog | `[S]`; `[C]` BBAW
+- **B:Rayleigh P6** (EVIDENCE.md line 3064): P6 | June 1900 | Remarks upon the Law of Complete Radiation | Phil. Mag. (5), vol. 49, pp. 539–540 | SP4, art. 260, pp. 483–485 | [S] SP4; [C] Crossref DOI 10.1080/14786440009463878
+- **B:Rayleigh P5** (EVIDENCE.md line 3063): P5 | Jan 1900 | The Law of Partition of Kinetic Energy | Phil. Mag. (5), vol. 49, pp. 98–118 | SP4 (not read) | [C] Crossref DOI 10.1080/14786440009463826
+
+## Persons
+
+Planck, Rayleigh, Rubens, Kurlbaum, Lummer, Pringsheim.
+
+## Sources (checked links)
+
+1. **Planck, "Ueber eine Verbesserung der Wien'schen Spectralgleichung"**, Verhandlungen der Deutschen Physikalischen Gesellschaft 2, pp. 202 to 204, read 19 October 1900: `verhandlungende01goog`, p. 202 = n212 (IMG; here n = page + 10). Read also the discussion and the minutes of the session in the same volume (Kurlbaum's communication).
+2. **Rayleigh, "Remarks upon the Law of Complete Radiation"**, Phil. Mag. (5) 49, pp. 539 to 540, June 1900 (REC: DOI 10.1080/14786440009463878). First printing: `londonedinburgh549190lond` (Phil. Mag. Jan to June 1900), p. 539 = n554 (IMG). Reprint with the note of 1902: Scientific Papers vol. 4, art. 260, pp. 483 to 485, `scientificpapers04rayliala`, p. 483 = n502 (p. 484 = n503 IMG), label the reprint "reprint".
+3. **Rayleigh, "The Law of Partition of Kinetic Energy"**, Phil. Mag. (5) 49, pp. 98 to 118, January 1900 (REC: DOI 10.1080/14786440009463826): the same volume `londonedinburgh549190lond`, p. 98 = n113 (IMG). Step 5 did not read it (R8 is [R]). Read all of it.
+4. **Rubens and Kurlbaum**, "Anwendung der Methode der Reststrahlen zur Prüfung des Strahlungsgesetzes", Ann. d. Phys. (4) 4, pp. 649 to 666 (1901): `sim_annalen-der-physik_1901_4_4`, p. 649 = n2 (p. 650 = n3 IMG). The first communication, "Ueber die Emission langwelliger Wärmestrahlen durch den schwarzen Körper bei verschiedenen Temperaturen", Sitzungsber. Berlin 1900 (October; about pp. 929 to 941: recollection), was not found: the second half-year of 1900 is not on archive.org under the names tried. Search (for example the Berlin-Brandenburg Academy digital library); else NO.
+5. **Lummer and Pringsheim 1900**, long waves, Verh. DPG 2, pp. 163 to 180, read 2 February 1900 (step 5 [S] title and end page): `verhandlungende01goog`, p. 163 = about n173 (n = page + 10).
+
+## Questions
+
+1. Derive Rayleigh's June 1900 law step by step; what is assumed about modes and equipartition; where does the factor come from that has no constant; which part is a guess?
+2. R8: what does the partition paper say of the failure for specific heats? Quote. Does it name the radiation problem?
+3. Planck, 19 October: the step from d2S/dU2 = alpha/[U(beta+U)] to the formula. Give each integration and the use of the displacement law. What reason does the print give (quote "built quite arbitrarily" in German)? What data does it name, and from whom?
+4. **Measured finding, four items:** Rubens and Kurlbaum: residual rays (materials, wavelengths), the radiator, the thermopile, the temperatures, each table, their comparison with the formulas of Wien, Thiesen, Lummer and Jahnke, Rayleigh, Planck. Recompute the columns. Who measured, who computed.
+5. Ties and acts: the visit of Rubens to Planck (usually told: test it; it needs a document of the time or a recollection with a quote); letters of Rubens or Kurlbaum to Planck; anything Rayleigh and Planck.
+
+## Step 5 material for this task (copied; claims of one agent: test each)
+
+(EVIDENCE.md line 2299, word for word)
+
+- **Heinrich Rubens and Ferdinand Kurlbaum.** P1 | 1900 (presented 25 October 1900) | Über die Emission langwelliger Wärmestrahlen durch den schwarzen Körper bei verschiedenen Temperaturen | Sitzungsber. Berlin 1900 (2. Halbband), 929–941 | no scan found (a Biodiversity Heritage Library copy is named in a secondary source) | `[C]` BBAW "Nachweise zum Wirken Max Plancks" (SB 1900, II, S. 929–941; "first mention of Planck's radiation formula"); Planck cites p. 929 (`[S-ocr]`). P2 | 1901 | Anwendung der Methode der Reststrahlen zur Prüfung des Strahlungsgesetzes | Annalen der Physik (4) 4, 649–666 | — | `[S-ocr]` title ADP-TOC-4; `[C]` Crossref 10.1002/andp.19013090402
+  R | residual rays of fluorite and rock salt (24 μm to 51 μm), −188 °C to 1500 °C: the intensity is linear in T at long waves | measurement | not checked | `[R]`
+  Reason: the measurement that Planck's October formula was made to fit (Planck P7, first sentence, `[S]`). Kurlbaum alone: Wied. Ann. 65, 746–760 (1898), the absolute radiation constant that Planck uses (`[C]` Crossref 10.1002/andp.18983010805; cited by Planck as "Wied. Ann. 65, p. 759, 1898", `[S]`).
+
+**B. The count of atoms after 1900**
+
+(EVIDENCE.md line 2224, word for word)
+
+1. **Planck's two papers of 1900.**
+   Usual: "Planck gave his law in October 1900 and the quantum derivation in December 1900."
+   Found: correct, with limits. 19 October (Verh. 2, 202–204): the formula only, from an entropy expression that Planck calls "built quite arbitrarily"; no h, no k, no energy element. 14 December (Verh. 2, 237–245): energy elements ε = hν, h and k with numbers, the count of complexions, the law; the calculation itself is not printed. The full derivation is in Ann. Phys. 4, 553–563 (received 7 January 1901). `[S]`; not compared with the page image (`[S-ocr]`): the lower halves of pp. 202 and 237, pp. 238 and 243, and pp. 554–562.
+
+(EVIDENCE.md line 2272, word for word)
+
+13. **Rayleigh–Jeans law.**
+    Usual: "Rayleigh 1900, corrected by Jeans 1905."
+    Found: Rayleigh, Phil. Mag. 49, 539–540 (June 1900); Jeans, Phil. Mag. 10, 91–98 (July 1905) (`[C]` Crossref, both). `[R]`: Einstein's light-quantum paper (March 1905), § 1, has the same law with the correct factor and states that it gives an infinite total energy.
+
+### TASK-element.md
+
+# Task `element` of chapter 34 (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report: `~/Downloads/my_history_book/.ignore/step6/ch34/ch34-element.md`
+Parts: `~/Downloads/my_history_book/.ignore/step6/ch34/parts-element/`
+Scripts: `~/Downloads/my_history_book/code/ch34/step6-checks/element/`
+Scratch: `~/AppData/Local/Temp/claude/s/ch34/element/`
+Ledger prefix: `L34-E` (`### L34-E01`, ...)
+Result ids that you own: E:Planck:R6, E:Planck:R8, E:Planck:R9
+
+## Step 5 rows to test (copied word for word; each label is a claim of one agent)
+
+Labels of step 5: [S] seen on the page image; [S-ocr] machine text only; [C] catalogue record; [R] recollection. **Each [R] and [S-ocr] item in these rows is a named job: verify it on the image or write "not found".**
+
+- **E:Planck:R6** (EVIDENCE.md line 2118): R6 | from P8, pp. 239–242 | The energy E of N resonators of frequency ν is "composed of a definite number of finite equal parts"; the energy element ε = h·ν with h = 6.55 × 10⁻²⁷ erg·sec (pp. 239–240). The entropy is proportional to the logarithm of the number of "complexions"; temperature from "a second constant of nature k = 1.346 × 10⁻¹⁶ erg/grad" (p. 241). Result (p. 242): u_ν dν = (8πhν³/c³)·dν/(e^{hν/kθ} − 1) | derivation (outline only) | (1) The calculation is not printed: "a quite easy calculation" gives the law. (2) If E/ε is not a whole number, "take a whole number near it". (3) The count of complexions is given without proof. (4) Equal probability of the complexions is assumed. (5) A transcription project (onepagepapers.com, search extract) reports that the printed formula on p. 242 has 8 for the exponent 3 of ν and of c. On the page image (2400 pixels wide) the two small exponents look like "8"; the small index 2 of "c₂" on the same page is deformed in the same way. Thus this scan does not show if the print has 3 or 8. Not compared with the page image: p. 243. (6) The link between the radiation density and the resonator energy comes from continuous electrodynamics (Einstein's objection, 1906, Einstein P8) | `[S]`
+- **E:Planck:R8** (EVIDENCE.md line 2122): R8 | from P9, §§ 2–10 | Full derivation: S_N = k·log W + const; W = number of ways to put P energy elements on N resonators; Wien's displacement law in the form S = f(U/ν) gives ε = hν; S = k[(1 + U/hν) log(1 + U/hν) − (U/hν) log(U/hν)]; U = hν/(e^{hν/kθ} − 1); eq. (12) u = (8πhν³/c³)/(e^{hν/kθ} − 1) | derivation | Same open points (3), (4), (6) as R6 | `[S]` title page 553 and p. 563 (h = 6.55 × 10⁻²⁷ erg·sec, k = 1.346 × 10⁻¹⁶ erg/grad, h/k = 4.866 × 10⁻¹¹; received 7 January 1901); the steps of §§ 2–10 `[S-ocr]`
+- **E:Planck:R9** (EVIDENCE.md line 2124): R9 | from P11 | Book form of the theory: "f(W) = k log W + const"; the name "elementares Wirkungsquantum" for h | derivation | Section numbers not recorded | `[S-ocr]`
+
+### The publications that the P numbers name
+
+- **E:Planck P8** (EVIDENCE.md line 2096): P8 | 1900 (read 14 December 1900) | Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum | Verhandlungen der Deutschen Physikalischen Gesellschaft 2 (Nr. 17), 237–245 | https://archive.org/details/verhandlungende01goog | `[S]`; `[C]` BBAW
+- **E:Planck P9** (EVIDENCE.md line 2098): P9 | 1901 (received 7 January 1901) | Ueber das Gesetz der Energieverteilung im Normalspectrum | Annalen der Physik (4) 4, 553–563 | https://archive.org/details/sim_annalen-der-physik_1901_4_3 ; transcription with page scans: https://de.wikisource.org/wiki/Ueber_das_Gesetz_der_Energieverteilung_im_Normalspectrum | `[S]`; `[C]` Crossref 10.1002/andp.19013090310
+- **E:Planck P11** (EVIDENCE.md line 2102): P11 | 1906 | Vorlesungen über die Theorie der Wärmestrahlung | Leipzig: Johann Ambrosius Barth, 1906, VIII + 222 pp. | https://archive.org/details/vorlesungenberd00plangoog | `[S-ocr]` title page; `[C]` BBAW for the page count
+
+## Persons
+
+Planck; Boltzmann and Natanson as inputs or later comment only.
+
+## Sources (checked links)
+
+1. **Planck, "Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum"**, Verh. DPG 2, pp. 237 to 245, read 14 December 1900: `verhandlungende01goog`, p. 237 = n247 (IMG; n = page + 10). Read all nine pages on the images. For the doubtful exponent on p. 242 find a second scan of the same page (other library copies; the facsimile in Physikalische Blätter 4, 1948, is in copyright) or decide by the algebra and say that the image does not decide.
+2. **Planck, "Ueber das Gesetz der Energieverteilung im Normalspectrum"**, Ann. d. Phys. (4) 4, pp. 553 to 563 (received 7 January 1901): `sim_annalen-der-physik_1901_4_3`, p. 553 = n130 (IMG). Step 5 read sections 2 to 10 as OCR only: read each page.
+3. **Planck, Vorlesungen über die Theorie der Wärmestrahlung** (Leipzig 1906): `vorlesungenberd00plangoog`: only the sections on the count, on S = k log W, the name of h, and on the reason for the energy element.
+
+## Questions
+
+1. The full chain: entropy of N resonators, the count, Stirling, the use of the displacement law to get epsilon = h nu, U(nu, T), u_nu. Each step with page and equation; each gap (equal probability; why the elements are not sent to zero; P not a whole number; electrodynamics continuous and the count discrete). Then the exact modern derivation with its assumptions (as a separate part).
+2. Compare 14 December with 1901: what is printed in one and not in the other? Which calculation is "quite easy" and not printed?
+3. Which references to Boltzmann does Planck print, with page? Compare his count with Boltzmann's count of 1877 (complexions with a fixed total; Planck maximises or not?). State the difference with formulas. Claim an influence only with a quote of Planck.
+4. R9: the book of 1906: what changes (the elementary region of the state plane)? Quote the reason.
+5. Planck's later statements on the "act of desperation" are letters and recollections (for example the letter to R. W. Wood of 1931, in copyright): record as type R with the access label; do not put them in the chain.
+
+## Step 5 material for this task (copied; claims of one agent: test each)
+
+(EVIDENCE.md line 2224, word for word)
+
+1. **Planck's two papers of 1900.**
+   Usual: "Planck gave his law in October 1900 and the quantum derivation in December 1900."
+   Found: correct, with limits. 19 October (Verh. 2, 202–204): the formula only, from an entropy expression that Planck calls "built quite arbitrarily"; no h, no k, no energy element. 14 December (Verh. 2, 237–245): energy elements ε = hν, h and k with numbers, the count of complexions, the law; the calculation itself is not printed. The full derivation is in Ann. Phys. 4, 553–563 (received 7 January 1901). `[S]`; not compared with the page image (`[S-ocr]`): the lower halves of pp. 202 and 237, pp. 238 and 243, and pp. 554–562.
+
+(EVIDENCE.md line 2228, word for word)
+
+2. **Where k is first printed.**
+   Usual: "Boltzmann's constant k comes from Boltzmann" or "from Planck 1901".
+   Found: first in Planck, Verh. 2, p. 241 (14 December 1900): "a second constant of nature k = 1.346 × 10⁻¹⁶ erg/grad". Planck does not name it after Boltzmann there. `[S]`. That Boltzmann did not write a constant k: `[R]`.
+
+### TASK-constants.md
+
+# Task `constants` of chapter 34 (read BRIEF-common.md and BRIEF-paper.md first, in this folder)
+
+Report: `~/Downloads/my_history_book/.ignore/step6/ch34/ch34-constants.md`
+Parts: `~/Downloads/my_history_book/.ignore/step6/ch34/parts-constants/`
+Scripts: `~/Downloads/my_history_book/code/ch34/step6-checks/constants/`
+Scratch: `~/AppData/Local/Temp/claude/s/ch34/constants/`
+Ledger prefix: `L34-N` (`### L34-N01`, ...)
+Result ids that you own: E:Planck:R7
+
+## Step 5 rows to test (copied word for word; each label is a claim of one agent)
+
+Labels of step 5: [S] seen on the page image; [S-ocr] machine text only; [C] catalogue record; [R] recollection. **Each [R] and [S-ocr] item in these rows is a named job: verify it on the image or write "not found".**
+
+- **E:Planck:R7** (EVIDENCE.md line 2120): R7 | from P8, pp. 244–245; again P10 | From h and k: ratio (real molecule)/(gram-molecule) ω = 1.62 × 10⁻²⁴; 1/ω = 6.175 × 10²³ molecules in one gram-molecule; mass of the H atom 1.64 × 10⁻²⁴ g; number of gas molecules in 1 cm³ at 0 °C and 1 atm = 2.76 × 10¹⁹ (Planck names it "Loschmidt's constant"); mean kinetic energy of an atom per degree 2.02 × 10⁻¹⁶ erg; elementary charge e = 4.69 × 10⁻¹⁰ electrostatic units. Compared with O. E. Meyer (6.40 × 10²³), Drude, Richarz (1.29 × 10⁻¹⁰), J. J. Thomson (6.5 × 10⁻¹⁰) | derivation from measured constants (Kurlbaum's total radiation; Lummer and Pringsheim's λ_max·T = 2940 μm·grad) | Planck gives no uncertainty; he says the accuracy "exceeds by far all earlier determinations". Modern values: 6.022 × 10²³ and 4.803 × 10⁻¹⁰ esu (`[R]`) | `[S]`
+
+### The publications that the P numbers name
+
+- **E:Planck P8** (EVIDENCE.md line 2096): P8 | 1900 (read 14 December 1900) | Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum | Verhandlungen der Deutschen Physikalischen Gesellschaft 2 (Nr. 17), 237–245 | https://archive.org/details/verhandlungende01goog | `[S]`; `[C]` BBAW
+- **E:Planck P10** (EVIDENCE.md line 2100): P10 | 1901 (received 9 January 1901) | Ueber die Elementarquanta der Materie und der Elektricität | Annalen der Physik (4) 4, 564–566 | https://archive.org/details/sim_annalen-der-physik_1901_4_3 | `[S]`; `[C]` Crossref 10.1002/andp.19013090311
+
+## Persons
+
+Planck; the authors of the data (Kurlbaum, Lummer, Pringsheim) and of the values compared (O. E. Meyer, Drude, Richarz, J. J. Thomson).
+
+## Sources (checked links)
+
+1. **Verh. DPG 2, pp. 237 to 245** (14 December 1900), pp. 244 to 245: `verhandlungende01goog`, p. 237 = n247 (n = page + 10).
+2. **Planck, "Ueber die Elementarquanta der Materie und der Elektricität"**, Ann. d. Phys. (4) 4, pp. 564 to 566 (received 9 January 1901): `sim_annalen-der-physik_1901_4_3`, p. 564 = n141 (from the leaf map; not looked at).
+3. **Kurlbaum 1898**, "Ueber eine Methode zur Bestimmung der Strahlung in absolutem Maass und die Strahlung des schwarzen Körpers zwischen 0 und 100 Grad", Wied. Ann. 65, from p. 746: `sim_annalen-der-physik_1898_65_4`, p. 746 = n77 (IMG). Read all of it.
+4. **Lummer and Pringsheim 1900** (the value lambda_m T = 2940): as cited by Planck.
+
+## Questions
+
+1. Derive h and k from the two measured numbers: Stefan's constant and lambda_m T; solve the transcendental equation; recompute each printed value of h, k, omega, N, m_H, the number per cm^3, the energy per degree, e. Say which printed value differs from your value and why (rounding, input, error).
+2. Kurlbaum's measurement as a measured finding with four items (bolometer, electrical substitution, his value and its stated uncertainty; later correction of this constant: find a print, else do not claim it).
+3. Where does each comparison value come from (the four authors): open the page Planck cites when you can; method of each in two lines.
+4. The logic from k to the count of molecules: k = R/N needs which values of R and of the electrochemical equivalent? From whom? Give the propagation of the uncertainty (no uncertainty printed: give a bound from the inputs).
+5. Planck's claim of accuracy: quote.
+
+## Step 5 material for this task (copied; claims of one agent: test each)
+
+(EVIDENCE.md line 2236, word for word)
+
+4. **Planck's count of molecules.**
+   Usual: "Planck computed Avogadro's number and e from the radiation constants."
+   Found: correct; already in the December 1900 paper (pp. 244–245: 6.175 × 10²³ per gram-molecule; e = 4.69 × 10⁻¹⁰ esu), and again in Ann. Phys. 4, 564–566 (1901). Planck names the number per cm³ "Loschmidt's constant"; the number per gram-molecule has no name there. `[S]`
+
+### TASK-lives.md
+
+# Task `lives` of chapter 34 (read BRIEF-common.md first, in this folder)
+
+Report: `~/Downloads/my_history_book/.ignore/step6/ch34/ch34-lives.md`
+Parts: `~/Downloads/my_history_book/.ignore/step6/ch34/parts-lives/`
+Scripts: `~/Downloads/my_history_book/code/ch34/step6-checks/lives/`
+Scratch: `~/AppData/Local/Temp/claude/s/ch34/lives/`
+Ledger prefix: `L34-V` (`### L34-V01`, ...)
+Result ids that you own: none
+
+## Task
+
+Life sheets, chapter timeline (January 1900 to about 1901), tie events and a list of public-domain images. Other agents read the physics.
+
+Form of a life sheet: dated rows (date, event, source, page, label, type D/R/H) and the four marks: whole life, setback with outcome, change, stakes (`BOOK-DESIGN.md` section 3.5). No motive and no cause without a document.
+
+## Persons
+
+- **Planck** (home chapter 31; another agent has the entrance and chapter 33 has 1894 to 1899): record only 1900 to 1901 events (family, the Berlin chair, the Physical Society) and the later document statements about these weeks.
+- **Rayleigh** (home chapter 32: read `.ignore/step6/ch32/`): only 1900 events.
+- Supporting, short sheets: **Heinrich Rubens, Ferdinand Kurlbaum**; **Lummer and Pringsheim** (chapter 33 has them: add 1900 events only); **Boltzmann** (only the letter below).
+
+## Ties: search targets
+
+1. The visitor tie of the chapter: **Boltzmann's letter of agreement to Planck.** Step 5 row (`EVIDENCE.md` grep "Boltzmann's letter of agreement"): Planck's Nobel lecture of 1920, reprint p. 30, scan `MaxPlanckVortraegeRedenErinnerungen` (leaf 31). Find the **first printing** of the Nobel lecture (Die Entstehung und bisherige Entwickelung der Quantentheorie, Leipzig: Barth, 1920) and quote it from there. Search for the letter itself and for any other statement of it (type R).
+2. Rubens with Planck (October 1900); Kurlbaum with Rubens (joint work); Planck with Lummer and Pringsheim; Planck with Rayleigh (none expected: say what was searched).
+
+## Images
+
+Public domain only (rules of `PIPELINE.md` W1b: no CC BY, CC BY-SA, CC0, no jstor or Gallica scans, no US-only PD): portraits of Planck about 1900, Rubens, Kurlbaum, the Reichsanstalt, the Berlin Physics Institute, title page and first page of the Verhandlungen of 14 December 1900, a figure of the residual-ray apparatus, the plate of measured curves. For each: identity, date, maker, holder, URL, licence, basis, caveat.
+
+## Step 5 material for this task (copied; claims of one agent: test each)
+
+(EVIDENCE.md line 2632, word for word)
+
+### Planck – Boltzmann: Boltzmann's letter of agreement
+- Event: c. 1900–1901 (no date in the source). Planck sent his paper to Boltzmann. Boltzmann answered by letter and agreed in principle.
+- Class check: a paper sent and a letter in answer.
+- Source: M. Planck, "Die Entstehung und bisherige Entwicklung der Quantentheorie" (Nobel lecture, 1920), reprint in *Vorträge, Reden, Erinnerungen* (Springer 2001), p. 30 of that reprint (the page numbers are at the foot of the page). `[S]` https://archive.org/details/MaxPlanckVortraegeRedenErinnerungen
+- Type: R (Planck, 20 years later). The letter itself: not found.
+- Quote: "daß Ludwig Boltzmann in dem Briefe, mit dem er die Zusendung meines Aufsatzes beantwortete, sein Interesse und sein grundsätzliches Einverständnis […] zu erkennen gab." Translation by the agent: "that Ludwig Boltzmann, in the letter with which he answered the sending of my paper, showed his interest and his agreement in principle."
+- Quote status: seen on the page of the source (compared with the page scan: leaf 31 = p. 30).
+- Competing accounts: none found.

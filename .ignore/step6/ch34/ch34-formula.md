@@ -21,7 +21,7 @@ STATUS: COMPLETE
 7. B:Rayleigh:R8 is CORRECTED: the paper defends Maxwell's deduction; specific heats only on pp. 117-118; radiation not named.
 8. B:Rayleigh:R5 confirmed. Equation (6) has a finite total. Do not say that the 1900 paper found an ultraviolet divergence.
 9. "vollständig versagt" (p. 179) is about the Wien-Planck equation at high temperatures, 12-18 μm. The issue date of Nr. 12a is not shown.
-10. Modern check: on Lummer and Pringsheim's Table III, the Planck form (median deviation 5,8 % at c = 14700; 3,4 % at 13000) fits worse than their formula (0,57 %).
+10. Modern check: on Lummer and Pringsheim's Table III, the Planck form has a median deviation from the observed values of 6,1 % at c = 14700, 3,9 % at 14000 and 3,5 % at 13000; their formula has 3,0 % (one free scale each). (Corrected 2026-12-22: the 0,57 % given here before is the agreement of their printed column with its formula, not with the observed values.)
 11. Fluorite bands are 24,0 and 31,6 μm (step 5 row says 24 μm to 51 μm, which is the range with rock salt). Linearity holds above about 0° C.
 12. Rayleigh and Planck: Rayleigh cites Planck once. No other tie found.
 
@@ -146,7 +146,7 @@ Confirmed: form of d²S/dU², dS/dU = 1/T, displacement law, the two-constant fo
 - p. 164: Table I (from their first paper), heads λ, c, C·10^-11: λ = 1,21 1,96 2,20 3,63 4,96 μ; c = 13510 13810 14240 14800 16510; C = 1067 1219 1449 1771 2261. Repeated with less water vapour and CO2, a second fluorite prism, other black bodies: c rises to 18500 at 8,3 μ. Footnote: Beckmann (Tübingen 1898) and Rubens (Wied. Ann. 69, 576, 1899): c = 24250 from fluorite residual rays.
 - p. 165: Paschen, Wanner, Paschen-Wanner confirm (1) between 1 and 9 μ "mit überraschender Genauigkeit". Footnote: Beckmann's c = 24000 at 24,4 μ.
 - p. 166: history of the theory: Wien from Michelson (the basis "vollständig entzogen" by objections); Planck's "proof" was not without a gap; Planck replaced it; objections to the new one (Wien, Paris report 1900).
-- pp. 167-168: apparatus. Mirror spectrometer; bolometer 19' wide, about 20 ohm; "ein vorzügliches, Hrn. Prof. Rubens gehöriges Sylvinprisma" (about 22 cm²) [a material tie: loan; type D, one sentence]; box free of CO2 and water vapour. Black bodies: cavities in baths of liquid air, boiling water, molten saltpetre (Lummer-Wien); electrically heated black body (Lummer-Kurlbaum) above. Shutter in two parts: water-cooled metal flap and a fluorite plate about 4 mm (passes all below 7 μ, absorbs all above 12 μ). Range about 85 to nearly 1800 abs. Slit correction (Runge) nowhere over 5 per cent; flap correction with the liquid-air signal (-188 °C).
+- pp. 167-168: apparatus. Mirror spectrometer; bolometer 19' wide, about 20 ohm; "ein vorzügliches, Hrn. Prof. Rubens gehöriges Sylvinprisma" (about 22 cm²) [the print states that the prism belongs to Rubens; that it was lent is an inference, supported by Hettner 1922, type R]; box free of CO2 and water vapour. Black bodies: cavities in baths of liquid air, boiling water, molten saltpetre (Lummer-Wien); electrically heated black body (Lummer-Kurlbaum) above. Shutter in two parts: water-cooled metal flap and a fluorite plate about 4 mm (passes all below 7 μ, absorbs all above 12 μ). Range about 85 to nearly 1800 abs. Slit correction (Runge) nowhere over 5 per cent; flap correction with the liquid-air signal (-188 °C).
 - p. 169: dispersion of sylvite from Rubens and Trowbridge (Wied. Ann. 60, 724, 1897). Above 18 μ sylvite is unusable. "A. Ungültigkeit der Wien-Planck'schen Spectralgleichung." (6) log E = f(1/T). Dashed theory lines with c = 5λ_mT = 14700 (from their fluorite work).
 - p. 170: Fig. 1, isochromates 12,3 13,3 15,0 16,5 17,9 μ, 287° to 1772°; black-body tests (cavity against electric body at about 650 abs: within few per cent).
 - p. 171: Table II, column heads "Wellenlänge | 12,3 μ | 13,3 μ | 15 μ | 16,5 μ | 17,9 μ"; row "E_beob. − E_ber." (per cent of observed, highest temperature): 40, 42, 44, 46, 50; row c: 24800, 25300, 28600, 30400, 31700. c found from straight lines through 1638° and 1193°. "Es ist somit erwiesen, dass die Wien-Planck'sche Spectralgleichung die von uns gemessene schwarze Strahlung für das Gebiet von 12 μ bis 18 μ nicht darstellt."
@@ -354,10 +354,10 @@ Reader with PhD mathematics: can check 1, 3, 4, 5, 7. A modern proof of [p203-d]
 4. Uncertainty: none stated. Stated limits: slit correction ≤ 5 %; corrections omitted "einige Procente"; air absorption suspected at 15-17,9 μ; isochromate shape tests only negative.
 
 ### Lummer and Pringsheim 1900: Checks (check_lp.py, PASS)
-- Tab. III recomputed from (8) with λ_mT = 2940 (p. 176), c = (μ/ν)(2940)^ν, one free scale for each formula. Median and worst deviation from the observed values: Lummer-Jahnke (μ=4, ν=1,3) 0,574 %, -10,2 % (700 K, 16,5 μm); Thiesen 0,445 %, -3,3 % (1095 K, 17,9 μm); Wien 1,195 %, +14,8 % (373 K, 17,9 μm).
+- Tab. III recomputed from (8) with λ_mT = 2940 (p. 176), c = (μ/ν)(2940)^ν, one free scale for each formula. Median and worst deviation of the PRINTED computed columns from the formulas (a check of the print, not of the fit; corrected 2026-12-22): Lummer-Jahnke (μ=4, ν=1,3) 0,574 %, -10,2 % (700 K, 16,5 μm); Thiesen 0,445 %, -3,3 % (1095 K, 17,9 μm); Wien 1,195 %, +14,8 % (373 K, 17,9 μm).
 - Table II percentages recomputed from Table III at 1650 K: 37, 41, 43, 46, 50; printed 40, 42, 44, 46, 50 (Table II belongs to the highest temperature, about 1772 K).
 - Probable misprint: Lummer-Jahnke at 700 K, 16,5 μm printed 0,18; computed 0,20.
-- Modern check by the agent (not in the source): the Planck form on the observed values of Table III, one free scale. Median deviation 3,4 % at c = 13000, 3,7 % at 14000, 5,8 % at 14700 (= 5 x 2940; range -10 % to +20 %), 6,4 % at 15000. Ratio 1650 K / 287 K at 12,3 μm: observed 49, Planck form 59,6, Lummer-Jahnke 50, Wien 31,5. Do not say that Planck's formula fits this table as well as the Lummer-Jahnke formula.
+- Modern check by the agent (not in the source): the Planck form on the observed values of Table III, one free scale. Median deviation 3,4 % at c = 13000, 3,7 % at 14000, 5,8 % at 14700 (= 5 x 2940; range -10 % to +20 %), 6,4 % at 15000. Ratio 1650 K / 287 K at 12,3 μm: observed 49, Planck form 59,6, Lummer-Jahnke 50, Wien 31,5. Against the observed values, with one free scale (added 2026-12-22, `plan_numbers.py`): median 3,0 % for Lummer-Jahnke (range -8,3 to +8,8), 3,7 % for Thiesen, 22 % for Wien; the Planck form 3,9 % at 14000 (range -10,4 to +4,9) and 6,1 % at 14700. So with c = 5 x 2940 the Planck form fits about half as well as Lummer-Jahnke; with c near 14000 the two are near each other.
 
 ### Rayleigh, June 1900: Chain
 1. Premise A: each mode of vibration gets equal energy, proportional to θ (Boltzmann-Maxwell doctrine). Premise B, a hope and not a proof: the doctrine "may apply to the graver modes".
@@ -419,10 +419,10 @@ Limits:
 - The postcard is known to this research only from Hettner. No text of it was read, and no letter between Planck and Rubens or Kurlbaum was opened.
 - Hettner's "Rayleigh law" is formula (4) with the exponential factor. Hettner's footnote says that it is not the later Rayleigh-Jeans law.
 - Hettner says that the law held at the longest waves. On 25 October the authors wrote that Rayleigh's formula does not represent the observations within the errors, although it is the closest of Wien, Thiesen and Rayleigh (p. 940).
-- A different version of the date of the report to Planck exists in the secondary literature (seen only as a search extract: A. Hermann, Phys. Bl. 1995). The original of that version was not opened. Do not merge the two.
+- A different version of the date of the report to Planck exists in the secondary literature (seen only as a search extract: A. Hermann, Phys. Bl. 1995). The original of that version was not opened by this task. Planck's own recollection of 1943 (Rubens called on the morning after 19 October) is in the report `ch34-lives.md`, L34-V05. Do not merge the two.
 
 ### Ties found in print
-- Lummer and Pringsheim, Verh. DPG 2, p. 167: "ein vorzügliches, Hrn. Prof. Rubens gehöriges Sylvinprisma". Rubens lent the prism (tie, type D).
+- Lummer and Pringsheim, Verh. DPG 2, p. 167: "ein vorzügliches, Hrn. Prof. Rubens gehöriges Sylvinprisma". The print states the ownership (type D). The loan is an inference from it; Hettner 1922 states the loan (type R).
 - Rubens and Kurlbaum, Annalen p. 653 and Sitzungsber. p. 932: Beckmann measured "auf Veranlassung des Einen von uns" (tie).
 - Hettner p. 1035 (type R): "mit Hilfe eines von Rubens geliehenen Sylvinprismas" (loan of the prism); Beckmann's thesis was made "auf Veranlassung und unter Leitung von Rubens" (tie).
 - Planck, Verh. 2, p. 237, footnote 2 (14 December): Rubens and Kurlbaum (Sitzungsber. p. 929) have given "eine directe Bestätigung" for very long waves (use of work).
@@ -698,7 +698,7 @@ Sources: V = https://archive.org/details/verhandlungende01goog (image n = page +
 - quote: "Ein oder zwei Tage darauf ging Rubens wieder zu Planck und konnte ihm die Nachricht bringen, daß die neue Formel vorzüglich mit seinen Beobachtungen stimme."
 - translation: "One or two days later Rubens went to Planck again and could bring the news that the new formula agreed excellently with the observations."
 - edition opened: NW, n21, IMG
-- limits: Recollection; a different version exists in the secondary literature (not opened).
+- limits: Recollection. Planck's recollection of 1943 differs (L34-V05): Rubens compared in the night after the session of 19 October.
 
 ### L34-F26
 - claim: Hettner states that the prism of Lummer and Pringsheim was lent by Rubens.

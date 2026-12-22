@@ -16,7 +16,7 @@ Run date 2026-12-22. No result id. Ledger prefix `L34-V`. Labels: IMG = compared
 - "Letter of about 1900 to 1901" (chapter entry): the date is an inference.
 - The English translation of 1922 drops the letter; do not quote it.
 - Image L33-I3 (Solvay 1911, Couprie, died 1962) does not meet the more-than-70-years rule.
-- Not opened: Sitzungsber. Berlin 1900, pp. 929-941; Barth 1920; letter of 13 November 1900; Höflechner's letter edition (closed); archives.
+- Not opened by this task: Sitzungsber. Berlin 1900, pp. 929-941 (read on the image in the report `ch34-formula.md`); Barth 1920; letter of 13 November 1900; Höflechner's letter edition (closed); archives.
 - Status line: the lead asked "IN WORK", BRIEF-common says "PARTIAL"; the lead's word was used.
 
 ## Tie: Planck and Boltzmann (the visitor tie of the chapter; type R)
@@ -69,19 +69,19 @@ M. Planck, "Zur Geschichte der Auffindung des physikalischen Wirkungsquantums", 
 **Conflict.** Hettner: the agreement was reported one or two days after the postcard of 7 October, before the session. Planck: Rubens compared in the night of 19 October. Both can be true (two checks); no document read says so. Planck does not mention the visit of 7 October in the passages read. The chapter must give each story to its teller.
 
 ### Tie Kurlbaum - Rubens (joint work; D)
-The minute of 19 October ("gemeinsam mit Hrn. H. Rubens angestellten Versuchen"). The joint paper: see part 25.
+The minute of 19 October ("gemeinsam mit Hrn. H. Rubens angestellten Versuchen"). The joint paper: see "The joint print of Rubens and Kurlbaum" below.
 
 ## The joint print of Rubens and Kurlbaum (what it says of Planck and of the others)
 
 H. Rubens and F. Kurlbaum, "Anwendung der Methode der Reststrahlen zur Prüfung des Strahlungsgesetzes", Annalen der Physik (4) 4 (1901), 649 ff., "(Eingegangen 10. Februar 1901.)", https://archive.org/details/sim_annalen-der-physik_1901_4_4 (first printing). Opening: a part of the material was already printed in Sitzungsber. Berlin 41, 929-941, 1900 (OCR).
 
-- p. 652 (IMG, image n5): "Endlich hat Hr. M. Planck, nachdem unsere Versuche im wesentlichen bereits abgeschlossen waren, eine fünfte Formel gegeben" ("Finally Mr M. Planck, after our experiments were already essentially concluded, gave a fifth formula"). Footnote: Verh. 2, p. 202, 1900. This is a statement of the two experimenters, in print, that their measurements preceded the formula.
+- p. 652 (IMG, image n5): "Endlich hat Hr. M. Planck, nachdem unsere Versuche im wesentlichen bereits abgeschlossen waren, eine fünfte Formel gegeben" ("Finally Mr M. Planck, after our experiments were already essentially concluded, gave a fifth formula"). Footnote: Verh. 2, p. 202, 1900. This is a statement of the two experimenters, in print, that their measurements preceded the formula. The earlier print of 25 October 1900 (Sitzungsber. p. 931, `ch34-formula.md`, L34-F17) has no "im wesentlichen": "nachdem unsere Versuche bereits abgeschlossen waren".
 - Conclusion (OCR): Lummer-Jahnke's equation (4a) and Planck's (5) both represent their observations; "doch verdient die Planck'sche ihrer grösseren Einfachheit wegen den Vorzug" ("Planck's deserves preference for its greater simplicity"). Rayleigh's formula is set aside: it fails at short wavelengths (Lummer and Pringsheim) and shows systematic deviations from the observations.
 - Footnote there (OCR): "Inzwischen ist es Hrn. Planck gelungen, seine Formel ... durch Anwendung der Wahrscheinlichkeitsrechnung theoretisch herzuleiten" (cites Verh. 2, 237 and Ann. 4, 553).
 - Footnote 2 on p. 649 (OCR): the results on fluorite were presented at the Naturforscher meeting on 18 September 1900 by Pringsheim ("durch Hrn. Pringsheim vorgetragen"). Event: Pringsheim spoke for them (act; use of work and a service between persons; no more is printed).
 - The last footnote cites a Physical Society session of 1 March 1901, later than the receipt date 10 February: added after receipt.
 
-Sitzungsberichte 1900, pp. 929-941 (25 October 1900): **not opened**. Seven Google volumes of 1900 on archive.org (sitzungsbericht11berlgoog, 99unkngoog, 26unkngoog, 07berlgoog, 00freugoog, 04berlgoog, 03berlgoog) and the items sitzungsberichte1900gese and sitzungsberichte1900deut were word-searched for "Emission langwelliger": no hit. An English version may stand in the Astrophysical Journal 14 (1901): the machine text of sim_astrophysical-journal_1901-12_14_5 carries a Rubens-Kurlbaum text with "Finally, Planck, since the completion of our experiments" (OCR; the chapter should cite the German).
+Sitzungsberichte 1900, pp. 929-941 (25 October 1900): not opened by this task; found on the site of the Berlin Academy and read on the image by task `formula`. Seven Google volumes of 1900 on archive.org (sitzungsbericht11berlgoog, 99unkngoog, 26unkngoog, 07berlgoog, 00freugoog, 04berlgoog, 03berlgoog) and the items sitzungsberichte1900gese and sitzungsberichte1900deut were word-searched for "Emission langwelliger": no hit. An English version may stand in the Astrophysical Journal 14 (1901): the machine text of sim_astrophysical-journal_1901-12_14_5 carries a Rubens-Kurlbaum text with "Finally, Planck, since the completion of our experiments" (OCR; the chapter should cite the German).
 
 ### Planck on their print (D, IMG)
 M. Planck, Verh. 2, p. 237, footnote 2 (image n247 of verhandlungende01goog): "Inzwischen haben die Herren H. Rubens und F. Kurlbaum (Sitzungsber. d. k. Akad. d. Wissensch. zu Berlin vom 25. October 1900, p. 929) für sehr lange Wellen eine directe Bestätigung gegeben." ("Meanwhile Messrs H. Rubens and F. Kurlbaum have given a direct confirmation for very long waves.")
@@ -101,7 +101,7 @@ Belongs to task `formula` (the print of Verh. 2, pp. 202-204). Not copied here.
 
 Class: Feb 1900 discussion in person = tie. The 1901 sentence = use of work and a claim of the share of their data (D). The oral remark of Pringsheim = tie by recollection (R). **Conflict:** Lummer and Pringsheim ground Planck's formula on "our experiments"; Rubens and Kurlbaum say their experiments were essentially concluded before the formula; Planck names Rubens's comparison. Do not choose one party.
 
-Note on the date of Rayleigh's note: "June 1900" is from the chapter entry; the month was not seen on a page in this task.
+Note on the date of Rayleigh's note: "June 1900" is from the chapter entry; the month was not seen on a page in this task (task `formula`: from a catalogue record; the pages do not print it).
 
 No letter between Planck and Lummer or Pringsheim of 1900-1901 was found (searched: PV word search; Verh. 2 and 3 word search). Archives not searched.
 
@@ -132,7 +132,7 @@ Sources: NDB Rubens = H. Kant, NDB 22 (2005) 154-155, https://www.deutsche-biogr
 | "um das Jahr 1900" | walk in the Grunewald with his son Erwin: told of a great discovery. Several retellings (Heisenberg; Sommerfeld after Bavink; R. Pohl 1972, from Erwin Planck) with different words. Hermann states that no contemporary written witness exists | Hermann in PV, p. 215-216 | OCR | R in H |
 | 3 May 1901 | reports the Society's accounts; re-elected treasurer under Boltzmann as chairman | Verh. 3, pp. 75-76 | IMG | D |
 | 1920 | Nobel lecture: "nach einigen Wochen der angespanntesten Arbeit meines Lebens das Dunkel lichtete" | Les Prix Nobel, p. 5-6; Rundblicke pp. 154-155 | IMG | R |
-| 1943 and the autobiography | "Am Morgen des nächsten Tages" (part 20); the step from S = k log W to h | PV | OCR | R |
+| 1943 and the autobiography | "Am Morgen des nächsten Tages" (see "Planck's own account" above); the step from S = k log W to h | PV | OCR | R |
 
 Do not use the phrase "act of desperation" from this report: the words "Akt der Verzweiflung" were seen only as a quotation inside Hermann's essay (a later letter of Planck; letter not opened).
 
@@ -150,7 +150,7 @@ Marks for these weeks (ch31/33 hold the whole life). Whole life: earlier chapter
 | 15 May 1900 | professor at the TH Charlottenburg | TU (NDB: 1900) | SEC |
 | 1900 | son Ernst Berthold born (wife Marie Hirschfeld) | NDB | SEC |
 | 1900-01 | dean (Vorsteher) of division VI of the TH | TU | SEC |
-| Oct 1900 | visit to Planck (part 20) | Hettner | IMG, R |
+| Oct 1900 | visit to Planck (see "Tie Rubens - Planck" above) | Hettner | IMG, R |
 | 1906 | chair at the University of Berlin, successor of Drude | NDB, TU | SEC |
 | - | Planck: "herzliche Freundschaft ... bis zu seinem frühzeitigen Tode" | PV, Selbstbiographie, p. 60 | OCR, R |
 
@@ -175,9 +175,9 @@ Marks: whole life yes; change: 1891 to the Reichsanstalt, 1904 chair; setback an
 |---|---|---|---|
 | 2 Feb 1900 | Pringsheim reports the joint long-wave work | Verh. 2 | OCR |
 | 1900 | Lummer a delegate of the Society at the Paris physics congress (minute of 19 Oct); he wrote the report on black radiation for it | Verh. 2 p. 181 (IMG); R-K footnote (OCR) | IMG/OCR |
-| 18 Sep 1900 (Tue) | Pringsheim presents Rubens and Kurlbaum's fluorite results at the Naturforscher meeting (the town, Aachen, is from Höflechner p. 70 and ch33, not from the footnote) | Ann. 4, 649 footnote | OCR |
+| 18 Sep 1900 (Tue) | Pringsheim presents Rubens and Kurlbaum's fluorite results at the Naturforscher meeting (this footnote does not name the town; Lummer and Pringsheim, Verh. 2, p. 163, footnote 1, print Aachen for the same day) | Ann. 4, 649 footnote | OCR |
 | 14 Dec 1900 | Lummer in the chair for part of the session | Verh. 2 p. 235 | IMG |
-| 1 Mar 1901 | joint paper (part 30) | Verh. 3 | IMG |
+| 1 Mar 1901 | joint paper (see "Planck, Lummer, Pringsheim" above) | Verh. 3 | IMG |
 
 ### Rayleigh: 1900 events only (sheet: ch32)
 | Date | Event | Source | Label |
@@ -189,20 +189,21 @@ Marks: whole life yes; change: 1891 to the Reichsanstalt, 1904 chair; setback an
 | Aug 1900 | his brother-in-law Henry Sidgwick dies at Terling after an operation | Strutt | OCR |
 | 1900 | Wilde lecture at Manchester on the mechanical principles of flight; honorary D.Sc. Manchester | Strutt | OCR |
 
-### Boltzmann: only the letter (parts 10 and 30). Background for the writer (H, not for the text without a second check): Höflechner, Katalog 2006, PDF p. 70 places him in Leipzig and takes the "Aufsatz" to be "Das Gesetz der Energieverteilung im Normalspectrum"; p. 79 says he "did not really react" to the December talk. These two sentences of one author pull apart; p. 70 rests on the Nobel lecture's words, not on the letter.
+### Boltzmann: only the letter (see "Tie: Planck and Boltzmann") and the election of 3 May 1901. Background for the writer (H, not for the text without a second check): Höflechner, Katalog 2006, PDF p. 70 places him in Leipzig and takes the "Aufsatz" to be "Das Gesetz der Energieverteilung im Normalspectrum"; p. 79 says he "did not really react" to the December talk. These two sentences of one author pull apart; p. 70 rests on the Nobel lecture's words, not on the letter.
 
 ## Chapter timeline, January 1900 to May 1901
 | Date | Event | Label |
 |---|---|---|
 | 2 Feb 1900 | Society: Thiesen, Pringsheim, Planck | OCR |
-| June 1900 | Rayleigh's note (month from the chapter entry; not opened by this task) | NO |
+| June 1900 | Rayleigh's note (month from a catalogue record; the note was read on the image by task `formula`) | IMG |
 | 18 Sep 1900 | Naturforscher meeting: fluorite results presented by Pringsheim | OCR |
 | 7 Oct 1900 | Rubens at Planck's; postcard | IMG, R |
 | 19 Oct 1900 | Kurlbaum reports; Planck's formula | IMG |
-| 25 Oct 1900 | Rubens and Kurlbaum before the Berlin Academy (Sitzungsber. p. 929; the date from Planck, Verh. 2 p. 237 footnote 2; the Academy print itself not opened) | IMG (the footnote) |
+| 25 Oct 1900 | Rubens and Kurlbaum before the Berlin Academy (Sitzungsber. p. 929; the date from Planck, Verh. 2 p. 237 footnote 2; the Academy print was read by task `formula`, p. 931 and p. 941; issued 1 November) | IMG |
 | 13 Nov 1900 | Planck's letter announcing a theory | OCR |
 | 14 Dec 1900 | the energy element before the Society | IMG |
-| 9 Jan 1901 | Annalen receipt of the law paper (chapter entry and task brief; not opened by this task) | NO |
+| 7 Jan 1901 | Annalen receipt of the law paper, Ann. 4, 553-563 (p. 563; report `ch34-element.md`) | IMG |
+| 9 Jan 1901 | Annalen receipt of the paper on the elementary quanta, Ann. 4, 564-566 (p. 566; report `ch34-constants.md`) | IMG |
 | 10 Feb 1901 | receipt of Rubens and Kurlbaum, Ann. 4, 649 | OCR |
 | 1 Mar 1901 | Lummer and Pringsheim accept the formula in print | IMG |
 | 3 May 1901 | Boltzmann elected chairman; Planck treasurer | IMG |
