@@ -21,7 +21,14 @@ _manifest_part = _manifest_part.replace('("loc.gov/", "Library of Congress"))',
                                         '("gdz.p.sub.uni-goettingen.de/", "Göttingen library, GDZ"))')
 
 # The captions of the manifest are used as they stand.
-engine.CAPTIONS = {}
+# Captions in US spelling and with curly quotation marks; the manifest keeps its own wording.
+engine.CAPTIONS = {
+    "haber-1908-p202.jpg": "Haber records a private message from Nernst about lower figures (p. 202, footnote).",
+    "bunsen-1870-taf1.jpg": "Bunsen's ice calorimeter, Fig. 1 of the plate to Bunsen's paper (1870).",
+    "diamond-meyers-plate-c1885.jpg": "Precious stones in an encyclopedia plate of about 1885; number 7 is a diamond in its rock, from the Cape.",
+    "eucken-1909-p586.jpg": "\u201cThe substance is itself the calorimeter\u201d: Eucken's vessel (1909).",
+    "nernst-1911-p435.jpg": "One part of the theorem is now \u201can experimental fact\u201d (Nernst, 1911, p. 435).",
+}
 
 # Where each source image goes, inside the section that the manifest names. "~words": before that paragraph.
 engine.ANCHORS = {
@@ -68,22 +75,22 @@ exec(compile(_anchor_part + _manifest_part, str(_ch33), "exec"), globals())
 engine.DRAWN = {
     "heat-of-diamond.svg": (1, "<#### 4. Diamonds at red and white heat",
         "Two panels against temperature. Above, the heat per gram of diamond counted from 0 degrees rises ever more steeply through nine measured points. Below, nine difference quotients rise from 0.064 to 0.303; the last is marked twice, at the printed temperature 247 and at 257 degrees. A thin line for the formula of 1872 runs from 0 to 200 degrees.",
-        "Modern reconstruction from Weber’s nine groups. Above, the heat per gram of diamond; below, the specific heat as difference quotients, with the last one at the printed and at the right midpoint. The line is the formula of 1872."),
+        "Modern reconstruction from Weber's nine groups. Above, the heat per gram of diamond; below, the specific heat as difference quotients, with the last one at the printed and at the right midpoint. The line is the formula of 1872."),
     "free-constant.svg": (2, "<### Consequence",
         "Against temperature from 0 to 500 K, one rising curve for the heat given out and three curves for the greatest work. All four start at 1.57 calories. Only the work curve with B equal to zero starts level. The three work curves cross zero at 293, 369.5 and 466 K.",
         "Modern reconstruction for sulfur, per gram, with B in calories per gram and degree. Both laws allow all three curves of the greatest work $A$; the hypothesis selects the one with $B=0$, which starts level."),
     "diamond-band.svg": (4, "<#### 7. The diamond",
         "Atomic heat against temperature from 20 to 1300 K. The curves for one frequency and for bands of finite width run together above 300 K. Below 150 K the curve with bands turns upward, to 5.15 calories at 23 K, while the curve for one frequency falls to zero.",
-        "Modern reconstruction. Bands of allowed energy differ from Weber’s twelve values by 0.115 calories (root mean square), the best single sharp frequency by 0.123; that one has θ = 1293 K, not the value plotted here."),
+        "Modern reconstruction. Bands of allowed energy differ from Weber's twelve values by 0.115 calories (root mean square), the best single sharp frequency by 0.123; that one has θ = 1293 K, not the value plotted here."),
     "diamond-curve.svg": (4, "<#### 8. What the paper itself doubts",
         "Atomic heat of diamond against temperature from 0 to 1300 K. One curve rises from zero toward the line at 5.94. Twelve points lie near it, the coldest above it. A diamond mark at 530 K shows the corrected value of one point.",
-        "Modern reconstruction. The formula with one frequency beside the twelve values from Weber’s measurements, and the one value moved to its right temperature."),
+        "Modern reconstruction. The formula with one frequency beside the twelve values from Weber's measurements, and the one value moved to its right temperature."),
     "ammonia-yield.svg": (5, "<### Consequence",
-        "Ammonia at equilibrium at one atmosphere against temperature from 600 to 1050 degrees, on a logarithmic scale. Haber’s formula runs through the measured points. Jost’s fit lies below it. At 1000 degrees the formula with the theorem lies 7 times below the measured point and 4.6 times below Jost. A single mark for the value chosen in 1905 lies above all.",
+        "Ammonia at equilibrium at one atmosphere against temperature from 600 to 1050 degrees, on a logarithmic scale. Haber's formula runs through the measured points. Jost's fit lies below it. At 1000 degrees the formula with the theorem lies 7 times below the measured point and 4.6 times below Jost. A single mark for the value chosen in 1905 lies above all.",
         "Modern reconstruction of the printed formulas and values. The curves are computed; the round points are measured; the open diamond is the value that was chosen in 1905."),
     "two-spheres.svg": (7, "<#### 3. The energy of the swing at the melting point",
         "Two neighbor spheres with a gap between them, drawn at rest and, dotted, after each has swung inward by half the gap, so that they touch.",
-        "Modern reconstruction, a schematic of Lindemann’s picture: at the melting point each sphere swings far enough to close half of the gap. The gap is drawn large."),
+        "Modern reconstruction, a schematic of Lindemann's picture: at the melting point each sphere swings far enough to close half of the gap. The gap is drawn large."),
     "twenty-six.svg": (7, "#### 8. Einstein: a spring to each of 26 neighbors",
         "A block of three by three by three points. Around the middle atom are 6 face neighbors, 12 edge neighbors and 8 corner neighbors, with a dashed sphere that lies between the faces and the corners.",
         "Modern reconstruction. The 26 neighbors of one atom in a simple cubic block, and the sphere of radius $d$ on which the computation of Einstein places all of them."),

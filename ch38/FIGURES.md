@@ -23,9 +23,9 @@ The [plotting program](../code/ch38/figures.py) takes the data from the section 
 - `silver-wavelengths.svg` shows four numbers on one axis. The closing comment of 38.7 asks for it. Delete it if such a drawing is not wanted.
 - 38.9: `slow-share.svg` uses the density 3x^2 of the exercise.
 
-## Provisional
+## Checked after the sections were final
 
-Sections 38.3, 38.5 and 38.9 were still with their writers. Check the anchors, the ammonia drawing, the 38.9 drawing and the tags of these three again when they are final.
+Anchors, the ammonia drawing, the 38.9 drawing and the tags of 38.3, 38.5 and 38.9 were checked on the assembled page. Captions of the Bunsen plate, the diamond plate, Eucken's vessel and Nernst p. 435 differ from the manifest (US spelling, curly quotation marks): see `CAPTIONS` in `code/ch38/add_figures.py`.
 
 ## Open
 
@@ -72,4 +72,4 @@ From the closing comments and the frame.
 
 ## Build state
 
-Tested on a copy of the tree with a stub for the end matter: assembly, figure placement (33 source images, 10 drawn), page build, link check (source addresses not requested), render check at 1400, 768 and 390 px and tag check pass. `chapter_checks.py` passes structure (9 sections, 128 equations, 250 notes) and the working-names test; the symbol test fails until the end matter has the symbol table. No file was assembled in the real folder.
+Assembled with the end matter. 9 sections, 128 equations, 252 notes, 9 solutions, 43 figures. `chapter_checks.py`, `check_links.py` (source addresses not requested), `tag_check.py`, `render_check.py`, `solutions.py` and the nine section scripts pass. At 390 px one display formula, (38.247), scrolls by 2 px.

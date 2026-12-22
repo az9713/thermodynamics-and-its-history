@@ -183,7 +183,7 @@ def ammonia_yield():
     ax.set_xlim(600, 1060)
     ax.set_ylim(3e-4, 3)
     ax.set_xlabel("temperature (°C)")
-    ax.set_ylabel("ammonia at equilibrium, 1 atm (volume %)")
+    ax.set_ylabel("ammonia at equilibrium, 1 atm (volume percent)")
     ax.legend(loc="upper right")
     save(fig, "ammonia-yield.svg")
 

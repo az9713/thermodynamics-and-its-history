@@ -16,7 +16,7 @@ Chapter 37 ended with grains that obey the equal share of energy. Each square in
 
 The chapter follows two questions that began apart. The first is a question of chemistry. Two laws of heat connect the work of a reaction with its heat, and leave one constant free. Nernst fixed the constant by a hypothesis, and then needed the heats of solids at low temperature. The second is a question about radiation. Planck's formula needs an oscillator whose energy is a whole multiple of $h\nu$. In November 1906 Einstein, at Bern, gave the same energies to the atoms of a solid, and compared the result with twelve values that H. F. Weber had measured on diamonds more than thirty years before.
 
-The two questions meet in numbers from one laboratory in Berlin. There a piece of lead or copper hangs in a vacuum, is warmed by a platinum wire, and serves as its own calorimeter. The measurements confirm the fall. They do not confirm the law of the fall: near the temperature of liquid hydrogen, copper holds about ten times the heat that the formula of 1907 allows with the frequency first chosen. By the summer of 1911 there is a better formula, found by trial, and an argument by Einstein that an atom in a solid cannot have one sharp frequency.
+The two questions meet in numbers from one laboratory in Berlin. There a piece of lead or copper hangs in a vacuum, is warmed by a platinum wire, and serves as its own calorimeter. The measurements confirm the fall. They do not confirm the law of the fall: near the temperature of liquid hydrogen, copper holds almost ten times the heat that the formula of 1907 allows with the frequency that a table of April 1911 uses for copper. By the summer of 1911 there is a better formula, found by trial, and an argument by Einstein that an atom in a solid cannot have one sharp frequency.
 
 There is also a dispute. The heat theorem and a measurement of ammonia by Fritz Haber did not agree. Both sides measured again, and argued at Hamburg in May 1907. Haber gave up the old number. The new numbers still differ by a factor of about 1.5, and the prints of 1908 do not settle which is right.
 
@@ -24,7 +24,7 @@ One warning belongs at the start. Heats that go to zero do not prove Nernst's hy
 
 ### Starting quantities
 
-Chapter 12 has the rule of Dulong and Petit. Chapter 27 gives the free energy $F$ and its slope (27.242). Chapter 29 gives the work of a reaction (29.197), (29.241). Chapter 34 gives Planck's constants (34.361). Chapter 35 gives the canonical law (35.61). Section 36.6 gives the mean energy of an oscillator with whole multiples (36.301), and shows that this mean energy at all temperatures fixes the weights (36.309), (36.310).
+Chapter 12 has the rule of Dulong and Petit. Chapter 27 gives the free energy $F$ and its slope (27.242). Chapter 29 gives the condition of a gas equilibrium (29.81), the slope of its constant (29.123) and the work of a reaction (29.241). Chapter 34 gives Planck's constants (34.361). Chapter 35 gives the canonical law (35.61). Section 36.6 gives the mean energy of an oscillator with whole multiples (36.301), and shows that this mean energy at all temperatures fixes the weights (36.309), (36.310).
 
 A letter that a section uses in another sense is listed after the last section.
 
@@ -34,11 +34,12 @@ A letter that a section uses in another sense is listed after the last section.
 | $U$ | Heat that a reaction gives out at constant volume | Nernst: $U$, in 1905 also $Q$. $U=-\Delta E$. In Chapters 27 and 29 the letter $U$ is the internal energy; in this chapter it is not. |
 | $E$, $F$, $S$ | Internal energy, free energy and entropy of a body; $F=E-TS$ | In Einstein's print of 1907 $E$ is the energy of one oscillator. |
 | $\Delta$ | Products minus reactants | |
+| $d$, $\partial$ | Signs of a differential | In some sections $d$ is also a length or a width: see the list after the last section. |
 | $B$ | The constant that the two laws leave free, in $BT$ | Nernst: $B$. |
 | $T$ | Absolute temperature | $T=t+273$ as in the prints, if nothing else is said. |
 | $C$, $C_v$, $C_p$ | Heat capacity of one **gram-atom**; at constant volume; at constant pressure; in cal per degree | Einstein 1907: $c$. Nernst: “Atomwärme”, A.W. For KCl and NaCl: half of the molar heat. |
 | $\gamma$ | Specific heat of one **gram** | Weber: $\gamma$. Nernst: $c$. For carbon $C=12\,\gamma$. |
-| $C_{0-T}$ | Mean specific heat of one gram between 0° and $T$ | Weber's letter. |
+| $C_{0-t}$ | Mean specific heat of one gram between 0° and $t$ | Weber's letter. |
 | $R$ | Gas constant, 1.985 cal per degree and gram-molecule | $3R=5.96$; Einstein prints 5,94. |
 | $k$, $h$, $\nu$ | As in Chapter 34; $\nu$ is the frequency of an atom | |
 | $\beta$ | $h/k$, $4.86\cdot10^{-11}$ s K | Letter of Einstein and Nernst. In Chapter 30 $\beta$ is $1/(k_BT)$ in some displays. In the memoir of 1905 it is a coefficient of a heat capacity; here that coefficient is $\beta_1$. |
@@ -50,12 +51,12 @@ A letter that a section uses in another sense is listed after the last section.
 | $\kappa$ | Compressibility, in cm² per dyne | Einstein: $\kappa$. Nernst 1911: $K$. |
 | $M$, $\rho$, $V$ | Atomic weight in grams, density, volume of one gram-atom; $V=M/\rho$ | Lindemann: $a$ for $V$. Einstein: $v$. |
 | $T_s$ | Melting point, absolute | |
-| $N$ | Number of atoms in one gram-atom | As printed: $7\cdot10^{23}$ or $6{,}3\cdot10^{23}$. |
+| $N$ | Number of atoms in one gram-atom | §38.7 uses $7\cdot10^{23}$, this book's inference, for a page that prints no value. The prints of §38.7 and §38.9 also use $6{,}175\cdot10^{23}$ and $6{,}3\cdot10^{23}$. |
 | $\lambda$ | Wavelength in empty space, $c_0/\nu$ | $c_0$ is the speed of light; Einstein: $L$, later $c$. In the memoir of 1905 $\lambda$ is a heat of evaporation. |
 
 **Units.** One calorie warms 1 g of water by 1 degree. A heat capacity is per gram, per gram-atom or per gram-molecule, and the text says which. Wavelengths in micrometers, printed µ. The prints of the academy give ordinary temperatures, −212° for 61 K; from 1911 also absolute ones.
 
-Six words need care. The **heat theorem** is Nernst's name for the hypothesis; the prints of these years do not call it a third law. A **mean** specific heat belongs to an interval of temperature, a **true** one to one temperature. A **chemical constant** is a number for one substance, found from its vapor pressure or estimated. The **slope** of $A$ is $dA/dT$. A **fit** chooses a number so that a formula comes near to the data. A **stated uncertainty** is one that the print gives.
+Seven words need care. The **heat theorem** is Nernst's name for the hypothesis; the prints of these years do not call it a third law. A **mean** specific heat belongs to an interval of temperature, a **true** one to one temperature. A **chemical constant** is a number for one substance, found from its vapor pressure or estimated. The **slope** of $A$ is $dA/dT$. A **fit** chooses a number so that a formula comes near to the data. A **stated uncertainty** is one that the print gives.
 
 ### Notes of the chapter head
 

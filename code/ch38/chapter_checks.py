@@ -68,5 +68,9 @@ def plain_numbers(text):
 
 BASE["table_numbers"] = lambda text: plain_numbers(_table_numbers(text))
 
+# A line-break length such as \\[4pt] is layout, not the symbols p and t.
+_local_rows = BASE["local_rows"]
+BASE["local_rows"] = lambda text, number: _local_rows(re.sub(r"\\\\\[\d+pt\]", r"\\\\", text), number)
+
 if __name__ == "__main__":
     BASE["main"](38)

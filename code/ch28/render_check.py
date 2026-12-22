@@ -29,6 +29,7 @@ def main():
     html = args.html.resolve()
     total = len(manifest(html.parent)) + len(DRAWN)
     # Port 0 asks the system for a free port; the server ends with this process.
+    ThreadingHTTPServer.request_queue_size = 128  # the default 5 refuses connections: images then look broken
     server = ThreadingHTTPServer(("127.0.0.1", 0), partial(Quiet, directory=str(html.parents[1])))
     Thread(target=server.serve_forever, daemon=True).start()
     url = f"http://127.0.0.1:{server.server_port}/{html.parent.name}/{html.name}"
