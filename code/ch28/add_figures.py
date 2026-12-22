@@ -30,11 +30,28 @@ CAPTIONS = {
     "mercury-table.jpg": "The 16 observations of Kundt and Warburg (1876) and the reported ratio 1.186 of the two heat ratios. Stars mark trials from the earlier communication.",
     "cambridge-1878-minutes.jpg": "The minutes of the Cambridge Philosophical Society for 6 May 1878 record Maxwell’s paper and the deferral of its publication.",
     "maxwell-cambridge-1879.jpg": "The opening of Maxwell’s article, “Read May 6, 1878”, in the Cambridge Transactions, printed in 1879.",
+    "strutt-reid-royal-society.jpg": 'John William Strutt, Lord Rayleigh. Painting by George Reid (died 1913), undated; Royal Society.',
+    "thomson-annan-c1900.jpg": 'William Thomson, Lord Kelvin, beside his marine compass binnacle. Photograph by T. & R. Annan & Sons, about 1900, restored by Adam Cuerden.',
+    "tait-reid-nationalgalleries.jpg": 'Peter Guthrie Tait. Painting by George Reid (died 1913), undated; National Galleries of Scotland.',
+    "maxwell-katherine-1869.jpg": 'Katherine Clerk Maxwell, 1869, cropped from a photograph of her and James Clerk Maxwell. Photographer unknown; the file is very small.',
+    "boltzmann-fenzl-lithograph-1898.jpg": 'Ludwig Boltzmann. Lithograph by Rudolf Fenzl, 1898.',
+    "boltzmann-graz-group-1887.jpg": 'A group in Graz, October 1887. The Wikimedia Commons description names Ludwig Boltzmann among the men, with Nernst, Streintz, Arrhenius and others; the image itself carries no names.',
+    "kundt-album-1885.jpg": 'August Kundt, carte de visite, 1885. The photographer is not named.',
+    "warburg-album-1885.jpg": 'Emil Warburg, carte de visite, 1885. The photographer is not named.',
+    "watson-mactutor-1903.jpg": 'Henry William Watson. Artist unknown, undated, before 1903.',
 }
 
 # Where each source image goes, inside the section that the manifest names.
 # "### Heading": after that heading line. "<### Heading": before it. "@28.86": after that display equation.
 ANCHORS = {
+    "strutt-reid-royal-society.jpg": "### Situation",
+    "tait-reid-nationalgalleries.jpg": "### Consequence",
+    "maxwell-katherine-1869.jpg": "<#### Loschmidt's objection and his vessel",
+    "boltzmann-fenzl-lithograph-1898.jpg": "### Situation",
+    "boltzmann-graz-group-1887.jpg": "### Consequence",
+    "kundt-album-1885.jpg": "#### What Kundt and Warburg set out to decide",
+    "warburg-album-1885.jpg": "#### From node spacing to a ratio of heats",
+    "watson-mactutor-1903.jpg": "<### Work",
     "strutt-1870-letter.jpg": "### Situation",
     "thomson-annan-c1900.jpg": "<### Work",
     "thomson-1874-opening.jpg": "#### Which data have to change",

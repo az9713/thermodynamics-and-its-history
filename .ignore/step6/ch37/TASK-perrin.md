@@ -21,14 +21,14 @@ No step 5 result id (Perrin was not read in step 5: every statement about the co
 ## Sources
 | Paper | Scan | Leaf / view (tested 2026-12-21) |
 |---|---|---|
-| Perrin, "L'agitation moleculaire et le mouvement brownien", Comptes rendus 146, 967 ff. (seance du 11 mai 1908) | archive.org `comptesrendusheb146acad` | p. 967 = leaf 983 (seen) |
+| Perrin, "L'agitation moléculaire et le mouvement brownien", Comptes rendus 146, 967 ff. (séance du 11 mai 1908) | archive.org `comptesrendusheb146acad` | p. 967 = leaf 983 (seen) |
 | Perrin, "La loi de Stokes et le mouvement brownien", CR 147, 475 ff. (7 septembre 1908) | `comptesrendusheb147acad` | p. 475 = leaf 485 (seen) |
 | Perrin, "L'origine du mouvement brownien", CR 147, 530 ff. | same | p. 530 = leaf 540 (seen) |
-| Perrin, "Grandeur des molecules et charge de l'electron", CR 147, 594 ff. | same | p. 594 = leaf 604 (seen) |
-| Perrin, "Mouvement brownien et realite moleculaire", Annales de chimie et de physique, 8e serie, 18, 5-114 (1909) | Gallica `ark:/12148/bpt6k96034900` through the IIIF image API (596 views) | view = page + 6: f11 = p. 5, f120 = p. 114 (both seen); title page f9 |
+| Perrin, "Grandeur des molécules et charge de l'électron", CR 147, 594 ff. | same | p. 594 = leaf 604 (seen) |
+| Perrin, "Mouvement brownien et réalité moléculaire", Annales de chimie et de physique, 8e série, 18, 5-114 (1909) | Gallica `ark:/12148/bpt6k96034900` through the IIIF image API (596 views) | view = page + 6: f11 = p. 5, f120 = p. 114 (both seen); title page f9 |
 | Soddy's English translation, Brownian Movement and Molecular Reality (London 1910) | archive.org `brownianmovement00perr` (112 leaves; p. 93 = leaf 105) | a different witness; use it only to help, quote the French |
 
-Also find: the later notes of 1908 and 1909 on rotation and on new determinations (search CR 149 for "Perrin"; also Perrin and Dabrowski, CR 149, 477, claim) and Perrin's paper in Le Radium 6 (1909), pp. 353-360, "Mouvement brownien et grandeurs moleculaires" (Crossref DOI 10.1051/radium:01909006012035300; the publisher site answered 403; find another copy or record REC). Bancelin, "La viscosite des emulsions", CR 152 (1911), about p. 1382 (claim; find the volume on archive.org under `comptesrendusheb152acad` and test). Svedberg, Studien zur Lehre von den kolloiden Loesungen (Uppsala 1907) or his notes in Zeitschrift fuer Elektrochemie 12 (1906): REC is enough if no scan.
+Also find: the later notes of 1908 and 1909 on rotation and on new determinations (search CR 149 for "Perrin"; also Perrin and Dabrowski, CR 149, 477, claim) and Perrin's paper in Le Radium 6 (1909), pp. 353-360, "Mouvement brownien et grandeurs moléculaires" (Crossref DOI 10.1051/radium:01909006012035300; the publisher site answered 403; find another copy or record REC). Bancelin, "La viscosité des émulsions", CR 152 (1911), about p. 1382 (claim; archive.org `comptesrendusheb152acad` is t. 152 of 1911; its OCR text shows the note of M. Bancelin, "La viscosité des émulsions", at p. 1382 (OCR; the image was not opened)). Svedberg, Studien zur Lehre von den kolloiden Lösungen (Uppsala 1907) or his notes in Zeitschrift für Elektrochemie 12 (1906): REC is enough if no scan.
 
 **Read all 110 pages of the memoir of 1909 on the images.** It is the main memoir of the task.
 

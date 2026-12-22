@@ -21,13 +21,13 @@ You own **E:Einstein:R6, R7, R8**. The step 5 rows are claims of one agent: test
 ## Sources (first printings)
 | Paper | Scan | Leaf rule (tested 2026-12-21) |
 |---|---|---|
-| Einstein, "Ueber die von der molekularkinetischen Theorie der Waerme geforderte Bewegung von in ruhenden Fluessigkeiten suspendierten Teilchen", Ann. Phys. (4) 17, 549-560 (1905); dated Bern, May 1905, received 11 May | archive.org `sim_annalen-der-physik_1905_17_3` | p. 549 = leaf 172 (seen) |
-| Einstein, "Eine neue Bestimmung der Molekueldimensionen", Ann. Phys. (4) 19, 289-306 (1906), with "Nachtrag" pp. 305-306 | `sim_annalen-der-physik_1906_19_2` | p. 289 = leaf 82 (seen); p. 305 = leaf 98 |
+| Einstein, "Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen", Ann. Phys. (4) 17, 549-560 (1905); dated Bern, May 1905, received 11 May | archive.org `sim_annalen-der-physik_1905_17_3` | p. 549 = leaf 172 (seen) |
+| Einstein, "Eine neue Bestimmung der Moleküldimensionen", Ann. Phys. (4) 19, 289-306 (1906), with "Nachtrag" pp. 305-306 | `sim_annalen-der-physik_1906_19_2` | p. 289 = leaf 82 (seen); p. 305 = leaf 98 |
 | Einstein, "Zur Theorie der Brownschen Bewegung", Ann. Phys. (4) 19, 371-381 (1906) | same item | p. 371 = leaf 164 (seen) |
-| Einstein, "Berichtigung zu meiner Arbeit: Eine neue Bestimmung der Molekueldimensionen", Ann. Phys. (4) 34, 591-592 (1911), received 21 January 1911 | `sim_annalen-der-physik_1911_34_3` | p. 591 = leaf 218 (seen) |
+| Einstein, "Berichtigung zu meiner Arbeit: Eine neue Bestimmung der Moleküldimensionen", Ann. Phys. (4) 34, 591-592 (1911), received 21 January 1911 | `sim_annalen-der-physik_1911_34_3` | p. 591 = leaf 218 (seen) |
 | The separate thesis (Bern, K. J. Wyss, 1905) | ETH Research Collection, `https://doi.org/10.3929/ethz-a-000565688` (the DOI answered HTTP 200; the PDF was not opened) | find the PDF; compare its pages and dedication with the Annalen text |
 | Sutherland, "A dynamical theory of diffusion for non-electrolytes and the molecular mass of albumin", Phil. Mag. (6) 9, 781-785 (June 1905); signed "Melbourne, March 1905" | `https://zenodo.org/records/1430774/files/article.pdf?download=1` (HTTP 200, PDF of the publisher's pages); also `https://www.damtp.cam.ac.uk/user/gold/pdfs/teaching/old_literature/Sutherland1905.pdf` | PDF, not yet rendered |
-| Smoluchowski, "Zur kinetischen Theorie der Brownschen Molekularbewegung und der Suspensionen", Ann. Phys. (4) 21, 756-780 (1906), received 7 September 1906 | `sim_annalen-der-physik_1906_21_4` | p. 756 = leaf 151 (seen); p. 772 = leaf 167 |
+| Smoluchowski, "Zur kinetischen Theorie der Brownschen Molekularbewegung und der Suspensionen", Ann. Phys. (4) 21, 756-780 (1906), received 7 September 1906; the print says that it was worked from a paper presented to the Krakow Academy on 9 July 1906 and to appear in the Bulletin international (so the Bull. Int. Crac. is the earlier printing: find it; else REC) | `sim_annalen-der-physik_1906_21_4` | p. 756 = leaf 151 (seen); p. 772 = leaf 167 |
 
 Not found in this search: a free scan of the Dunedin report of 1904 (Sutherland, Report of the Australasian Association for the Advancement of Science, p. 117 ff.); try once, else REC. Online edition of Einstein's papers: `https://einsteinpapers.press.princeton.edu/vol2-doc/` (the site answers; the volume-2 editorial notes are secondary, type H).
 

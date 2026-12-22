@@ -26,4 +26,4 @@ Keep the author's equation numbers; give your own label `[p550-a]` to an unnumbe
 9. **Not found, not legible.**
 10. **Sites and tools:** what opened, what refused.
 
-Final message: 400 words or less (counts, flags, not found, path and size of the report). Verify that the report file exists.
+Final message: under 300 words (counts, flags, not found, path and size of the report). Verify that the report file exists.

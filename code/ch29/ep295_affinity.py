@@ -1,7 +1,7 @@
 """Checks for section 29.5 (work of affinity, Etudes 1884 pp. 146-209)."""
 from math import log, log10, exp, isclose
 
-# water attraction, p. 183: RT/V_w in atm per kelvin, V_w = 18.0 cm3, R = 82.06
+# water attraction, p. 183: RT/V_1* in atm per kelvin, V_1* = 18.0 cm3, R = 82.06
 print("RT/V per T", 82.06 / 18.0)
 print("10.5/4.55 vs ln10", 10.5 / 4.55, log(10))
 K = 4.55 * 10333 * 0.018 / 423

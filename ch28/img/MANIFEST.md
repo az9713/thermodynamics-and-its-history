@@ -24,6 +24,11 @@ These images reproduce period text, letters and technical figures. The engraving
 | warburg-album-1885.jpg | §28.7. Emil Warburg, carte de visite portrait. | [Wikimedia Commons, *Das Fotoalbum für Weierstraß 035 (Emil Warburg)*](https://commons.wikimedia.org/wiki/File:Das_Fotoalbum_f%C3%BCr_Weierstra%C3%9F_035_(Emil_Warburg).jpg) (Kunstbibliothek Berlin) | Photographer not named on the page. 1885 | PD. The Commons page gives the author's death as 1922, which does not match Warburg's death in 1931. The licence holds in both cases, but the author identity is unclear. Caveat for the caption. 812 x 1198 px. |
 | watson-mactutor-1903.jpg | §28.8. Henry William Watson, head and shoulders, grey-scale. | [Wikimedia Commons, *Henry William Watson.jpg*](https://commons.wikimedia.org/wiki/File:Henry_William_Watson.jpg) (source: MacTutor History of Mathematics) | Unknown artist. Before 1903 (undated) | PD by age (Watson d. 1903; anonymous). 268 x 326 px; small. Undated. |
 
+
+Not added: Loschmidt (ch23 already has the 1896 Steininger plate); Cavendish Laboratory, Glenlair, Vienna Academy and Palais du Rhin (Strasbourg) files found on Commons are CC BY-SA; Graz physics institute and a period view of Glenlair not found.
+
 The Austrian Academy's CC BY-SA scans are source links in the notes. The two Boltzmann images here are identified 1909 reprints. A reproduction of Loschmidt’s Fig. 9 from that digitization is excluded. A separate constructed visualization, if used in the chapter, must identify the idealized quantities that are plotted.
 
 Not used: Commons “Boltzmann-Ludwig.jpg” (Universität Wien, dated 1902 there). It shows the same portrait as the Fenzl lithograph of 1898, so the date 1902 is doubtful and the picture is a repeat.
+
+- Not used: Commons *James-Clerk-Maxwell-1831-1879.jpg*. The file has no photographer and no source, and its background and edges look digitally retouched.
