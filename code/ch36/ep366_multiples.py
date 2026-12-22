@@ -73,4 +73,6 @@ slope = R * beta / A * 1e-8       # volt second (1 volt = 1e8 emu)
 show("R beta/A in volt s", slope, 4.2e-15, 3e-3)
 show("frequency for 1 volt", 1 / slope, 2.4e14, 1.5e-2)
 show("excess over the present h/e = 4.1357e-15, per cent", 100 * (slope / 4.135667e-15 - 1))
+# the sign of V_12 = (R/A) beta (nu2 - nu1): V = (R/A) beta nu gives V2 - V1
+assert isclose((slope * 9e14) - (slope * 7e14), slope * (9e14 - 7e14), rel_tol=1e-12)
 print("PASS")

@@ -50,4 +50,17 @@ assert round(c / nu0 * 1e4, 3) == 0.632
 # doubling intensity: electrons per second = alpha L / (h nu)
 assert abs((h * c_m / 0.29e-6) / e - 4.275) < 2e-3
 assert round(1e-3 / (h * c_m / 0.29e-6) / 1e15, 2) == 1.46   # quanta per second in 1 mW
+# comparison with the three figures: zero points near 1 V, "2 Volt", "3 Volt" (aluminum, p. 170)
+assert [round(v / 1), round(v / 2), round(v / 3, 1)] == [4, 2, 1.4]
+# alpha read at -2.5 and +2.5 volts: -U(-2.5) = alpha Y(+2.5) - Y(-2.5), from (36.242), is at most alpha
+for al in (0.00463, 0.00609, 0.3):
+    for y_hi in (0.7, 0.99, 1.0):
+        for y_lo in (0.0, 0.001):
+            u_lo = y_lo - al * y_hi
+            assert -u_lo <= al * (1 + 1e-12)
+            assert abs(-u_lo - al) < 1e-15 or y_hi < 1 or y_lo > 0
+# (36.247): for r tau << 1 the two-quantum rate r (1 - exp(-r tau)) is close to r^2 tau
+from math import expm1
+for rt in (1e-2, 1e-4):
+    assert abs(-expm1(-rt) / rt - 1) < rt
 print("PASS")
