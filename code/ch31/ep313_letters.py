@@ -152,6 +152,7 @@ for n in (10, 100, 1000):
     l2 = math.lgamma(6 * n + 1) - math.lgamma(2 * n + 1) - math.lgamma(4 * n + 1) + 2 * n * math.log(1 / 6) + 4 * n * math.log(5 / 6)
     print(f"     n={n}: ln P(A=0)={l0:.2f}  ln P(A=2n)={l2:.2f}  P(A=2n)={math.exp(l2):.3g}")
 check("rates 1.09 and 0.49", round(r0, 2) == 1.09 and round(r2, 2) == 0.49)
+check("second exponent is -6n[..]", round(-6 * (math.log(2) / 3 + 2 / 3 * math.log(4 / 5)), 2) == -0.49)
 
 # ---- 5. Dates ----
 W = lambda y, m, d: dt.date(y, m, d).strftime("%A")
