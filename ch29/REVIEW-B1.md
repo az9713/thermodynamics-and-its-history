@@ -1,4 +1,4 @@
-# Chapter 29, review B1. Sections covered: chapter head, 29.1, 29.2, 29.3, 29.4, "Not found" (complete). 1 blocking (B1), 11 non-blocking (H1, 1a-1f, 2a, 4a, 4b, N1)
+# Chapter 29, review B1. Sections covered: chapter head, 29.1, 29.2, 29.3, 29.4, "Not found" (complete). 3 blocking (B1 "Not found", B2 29.4, B3 29.1), 11 non-blocking (H1, 1a-1f, 2a, 4a, 4b, N1)
 
 Paths are relative to the book root. "Image" means I opened the page image in this review.
 
@@ -6,7 +6,7 @@ Paths are relative to the book root. "Image" means I opened the page image in th
 
 ### Blocking
 
-None.
+B3. ch29/ep291.md:43, "A titration that counts molecules", "Brandowski and Petri had observed the change before him" (also ch29/chapter29.md:111). The name is a misprint. The *Études*, p. 14 (image), prints "M. Brandowski" and cites "B. B. XII. 344". That article is Bandrowski, “Ueber das Verhalten der Dibrombernsteinsäure gegen Wasser”, *Berichte* 12 (1879), 344–346 (publisher's record, doi 10.1002/cber.18790120197; the article itself was not opened). The book passes a misprint to the reader as a name. Replacement: "Bandrowski (printed “Brandowski” in the *Études*) and Petri had observed the change before him". Add to note [^291-7]: "The page cites *Berichte* 12, 344, which is the article of Bandrowski on the behaviour of dibromosuccinic acid with water, and *Annalen* 195, 62, for Petri. Neither article was opened for this book."
 
 ### Non-blocking
 
@@ -18,7 +18,7 @@ H1. ch29/CH29-FRAME.md:9. "It leaves out the proof of the temperature law" rests
 
 1c. ch29/ep291.md, note [^291-2], Walker citation. No publication is named (BOOK-SPEC section 7). Replacement for "J. Walker, “Van 't Hoff Memorial Lecture” (delivered 22 May 1913):": "J. Walker, “Van 't Hoff Memorial Lecture” (delivered 22 May 1913), in Chemical Society, *Memorial Lectures Delivered before the Chemical Society 1901–1913* (1914):".
 
-1d. ch29/ep291.md:9 and note [^291-3]. "published in 1874 and 1875 on the arrangement of atoms in space" and "professor at Leipzig and the editor of the Journal" have no note. Append to note [^291-3]: "The publications of 1874 and 1875 are the Dutch pamphlet dated 5 September 1874 and *La chimie dans l'espace* (1875); type H, Cohen, pp. 12–14 and 23." (p. 23, image, gives 1875 for *La chimie dans l'espace*; pp. 12–14 rest on the stored report.)
+1d. ch29/ep291.md:9 and note [^291-3]. "published in 1874 and 1875 on the arrangement of atoms in space" and "professor at Leipzig and the editor of the Journal" have no note. Append to note [^291-3]: "The publications of 1874 and 1875 are the Dutch pamphlet dated 5 September 1874 and *La chimie dans l'espace* (1875); type H, Cohen, pp. 12–14 and 23." (p. 23, image, gives 1875 for *La chimie dans l'espace*; pp. 12–14 rest on the stored report.) For Kolbe's chair and editorship, cite the title page of *Journal* (2) 15 after opening it; I did not open it.
 
 1e. ch29/ep291.md:35. The quotation “La quantité transformée est indépendante du volume occupé par ce qui se transforme” carries no note. It is on p. 17 (image), word for word. Put [^291-6] after the translation as well, or add the page to note [^291-6]: "The conclusion on volume is on the same page."
 
@@ -26,12 +26,15 @@ H1. ch29/CH29-FRAME.md:9. "It leaves out the proof of the temperature law" rests
 
 ### Checked and found correct
 
-- Opened on the image: dedication page; *Études* pp. 3, 14, 17, 83, 86, 88, 89, 90, 95, 97; Cohen pp. 23–26; Kolbe p. 474.
+- Opened on the image: dedication page; *Études* pp. 3, 14, 17, 83, 86, 88, 89, 90, 95, 96, 97; Cohen pp. 23–26; Kolbe p. 474.
 - All quotations of 29.1 on those pages are word for word, with the page numbers of the notes: the dedication, p. 3, p. 17, p. 86, p. 88, p. 95, p. 97, Cohen p. 23 and Kolbe p. 474. The Pegasus remark is on p. 474, the same page.
-- Brandowski and Petri are spelled as on p. 14. The titres, 50.28 per cent and the neglected excess agree with p. 14.
+- The text copies the spelling of p. 14 (see B3 for the error in it). The titres, 50.28 per cent and the neglected excess agree with p. 14.
 - The two titre tables of Reicher, 1.87, the footnote with the minus sign (p. 90) and the text's account of it agree.
+- Type labels: D for the *Études* and Kolbe, H for Cohen, Walker and the Amsterdam posts. They are right by BOOK-DESIGN 3.7.
+- Sweep for "first", "never", "no one", "none", "nothing" in the head and 29.1: the one claim of this kind that fails is 1a. The sentence on the dedication page holds (image). "The book states none" (uncertainty) was not searched through the whole book.
+- "Neither the proportion of the mixture nor repeated runs" holds on pp. 96 and 97 (images).
 - The join with 28.8 works: 28.8 ends with a laboratory where a composition shifts with temperature.
-- Not opened on the image: pp. 5 to 13, 15, 16, 84, 85, 91 to 94, 96; Cohen pp. 2 and 7; Walker (stored source report).
+- Not opened on the image: pp. 5 to 13, 15, 16, 84, 85, 91 to 94; Cohen pp. 2 and 7; Walker (stored source report).
 
 ## 29.2
 
@@ -50,6 +53,8 @@ None.
 - The unit "92 K°. par M³" with the reference to p. 23, the equations for $k'C'$ and $k''C''^2$ and the three names (Guldberg and Waage, Pfaundler, Horstmann) agree.
 - "These ... record no meeting" is right: the pages give use of work only.
 - §28.2 of Chapter 28 does hold Maxwell's requirement that as many pairs pass into new velocities as pass back.
+- Type labels: all D; right. The cross-references to §27.6 and §27.7 and to equations (27.242), (27.244) and (27.254) exist in Chapter 27.
+- No claim of priority stands in 29.2.
 - No working names in the four episodes or in the head, apart from the ordinary word "frame" in two places (a translation in 29.3, a physical sense in 29.4).
 
 ## 29.3
@@ -69,13 +74,14 @@ None.
 - "The book leaves the proof out" and "Van 't Hoff printed a proof in 1886" agree with p. 128 and with the memoir pp. 19–20 (the law is derived there from relation (5), as the text says). Presentation date and imprint year are kept apart.
 - The footnote of p. 130 limits the deduction as the text says. The cases of pp. 128–130 (Berthelot 65.2 and 66.5, Ostwald 0.963 and 0.99, 1700 and 2250 degrees) agree with the pages.
 - The two remarks of p. 20 on limestone and on solutions agree.
+- Type labels: all D; right. No claim of priority stands in 29.3. No personal tie is claimed.
 - Not opened on the image: *Études* pp. 131, 132; memoir pp. 3, 5–7, 14–17, 53 (stored source report). The proofs and the arithmetic belong to another reviewer.
 
 ## 29.4
 
 ### Blocking
 
-None.
+B2. ch29/ep294.md:72 (also ch29/chapter29.md:911), "Wilhelm Schwab made the measurements". The forename is wrong. The *Études* lists among its abbreviations (the page before the first division, image) “D. S. Bijdrage tot de kennis der estervorming. L. C. Schwab.” Page 113 has "M. Schwab" and Arrhenius p. 229 "Schwab". No stored source gives "Wilhelm". Replacement: "L. C. Schwab made the measurements of the second and third series in van 't Hoff's laboratory". In note [^294-4] add: "The initials are those of the list of abbreviations of the *Études*, which cites his work as *Bijdrage tot de kennis der estervorming*."
 
 ### Non-blocking
 
@@ -85,21 +91,22 @@ None.
 
 ### Checked and found correct
 
-- Opened on the image: *Études* pp. 113, 116, 117, 118, 161, 170, 171, 172, 173, 174 (and 115, 127); Arrhenius 1889, p. 231.
+- Opened on the image: *Études* pp. 112, 113, 116, 117, 118, 161, 170, 171, 172, 173, 174 (and 115, 127); Arrhenius 1889, pp. 229, 231 and 248.
 - The quotations from pp. 115, 116, 117, 118, 161 (principle and footnote), 171 (Thomsen and Berthelot, with 1853 and 1867) and 173, and the Arrhenius sentence on p. 231, are word for word apart from 4a. The page numbers of the notes are right.
-- Schwab made the second and third series in van 't Hoff's laboratory (p. 113). The printed 0.0525 at 90 °C and the three fitted formulas with $\log A=3.76125$ agree with pp. 113 and 116.
+- M. Schwab made the second and third series in van 't Hoff's laboratory (p. 113); Arrhenius p. 229 gives all three series to Schwab, as note [^294-4] says. Page 112 names no observer, gives the limit of 100 degrees and the row at 101. Page 248 is signed at Leipzig, July 1889. The printed 0.0525 at 90 °C and the three fitted formulas with $\log A=3.76125$ agree with pp. 113 and 116.
 - p. 172: Thomsen 1883, Berthelot's "external energy" and the sentence on the defence agree with the report in the text. The literature of note [^294-8] is the literature of the page.
 - pp. 170 and 174: water near 1000 degrees, the limit at absolute zero and the remark for a variable $q$ agree.
-- Arrhenius's conclusion (no definite solution; a new hypothesis is needed) is on p. 231. No priority or "first" claim stands in 29.4.
-- Not opened on the image: *Études* pp. 112, 114, 162–164, 168; Arrhenius p. 229 (stored source report).
+- Arrhenius's conclusion (no definite solution; a new hypothesis is needed) is on p. 231. No claim of priority stands in 29.4.
+- Type labels: all D; right. "The last section of the book, headed *L'affinité*" agrees with the table of contents (p. 177; only the list of notations follows). §26.3 of Chapter 26 exists.
+- Not opened on the image: *Études* pp. 114, 162–164, 168 (stored source report).
 
 ## "Not found" in ch29/END-MATTER.md (the same list stands in ch29/chapter29.md)
 
 ### Blocking
 
-B1. ch29/END-MATTER.md:130 (and ch29/chapter29.md:2470), "**Arrhenius's letter.** The original was not searched for. Its date and wording are unknown." The second sentence is not true as written. The source report of this chapter (EVIDENCE.md:84256, row A2; also LIVES.md:5860 and ledger row L29-V07) records a letter of Arrhenius to van 't Hoff dated 30 March 1887, from Würzburg, with one sentence quoted, on the authority of R. E. van den Berg's study of 2021 (type H, seen as a search extract only, no page). What is not established is that this is the letter meant on p. 501 of the 1887 paper. The reader must not be told that nothing is known; the letter of p. 501 must still not be dated. Replacement:
+B1. ch29/END-MATTER.md:130 (and ch29/chapter29.md:2470), "**Arrhenius's letter.** The original was not searched for. Its date and wording are unknown." The second sentence is not true as written. The source report of this chapter (EVIDENCE.md:84256, row A2; also LIVES.md:5860 and ledger row L29-V07) records a letter of Arrhenius to van 't Hoff dated 30 March 1887, from Würzburg, with one sentence quoted, on the authority of R. E. van den Berg's study of 2021 (type H, seen as a search extract only, no page). What is not established is that this is the letter meant on p. 501 of the 1887 paper. The reader must not be told that nothing is known; the letter of p. 501 must still not be dated. The chapter and its figures give no date for it (searched for "30 Mar" and "Würzburg"). Replacement:
 
-"- **Arrhenius's letter.** The sentence of 1887 that reports it gives no date and none of its wording, and the original was not opened. Later literature quotes a letter from Arrhenius of that spring; it was not checked at first hand, and it was not established that it is the letter the sentence means. No date is therefore given for it."
+"- **Arrhenius's letter.** The sentence of 1887 that reports it gives no date and none of its wording, and the original was not opened. A date and a sentence reported in a later study were not checked at first hand and are not used here."
 
 (The stored copies of the van den Berg chapters that I looked at are web pages without the text, so I could not check the report.)
 

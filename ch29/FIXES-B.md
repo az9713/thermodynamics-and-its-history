@@ -30,3 +30,27 @@ All 2 blocking and 9 non-blocking items were confirmed and repaired.
 Checks after A2: ep295_affinity.py, ep296_wall.py, ep297_constant.py, ep298_factor.py and solutions.py pass. chapter_checks.py on a preview: equations, notes, solutions and working names pass; the symbol check fails only on §§29.1 to 29.4, which are under repair by the other writer (last run: {'29.2': ['D'], '29.4': ['g']}). No equation-width check was run. The preview is rebuilt after Review B2.
 
 Last run, after the two A1 items: ep295_affinity.py and every chapter_checks.py item pass on a new preview, the symbol check included.
+
+## Review B2 (history): §§29.5, 29.8 and image captions
+
+No blocking items. All 18 non-blocking items were applied; two replacements differ from the review.
+
+| Item | Decision | Repair |
+|---|---|---|
+| 5a | Confirmed on *Études* p. 206. | "In his symbols". |
+| 5b | Confirmed on pp. 160 and 161. | The whole French sentence with translation; the friend is not named. |
+| 5c | Confirmed on p. 197; a text search of the scan finds 2860 only there and no printed −85. | Adapted: p. 197 gives 2860 as the heat given out and does not say how it was found. |
+| 5d, 5e | Confirmed (p. 207 cites Helmholtz). | As proposed. |
+| 5f | Confirmed on Helmholtz p. 825. | The sentence now says that he named this as the case where such a test was possible first. |
+| 8a | Confirmed on Stockholm pp. 24 and 26. | The sentence on 1.88 is added. |
+| 8b, 8c | Confirmed on *Zeitschrift* 1, p. 631. | As proposed. |
+| 8d, 8e, 8f, 8g | Confirmed. | As proposed. |
+| C1, C2, C3 | Confirmed on the three images. | As proposed. |
+| C4 | Confirmed that "constant-temperature water bath" is wrong (p. 22 image). The proposed "three manometers" is also wrong: p. 22 names one manometer and two thermometers. | Caption: "the glass vessel of liquid with the closed cell, its manometer and two thermometers." |
+| C5 | Confirmed: no files. | The four lines are deleted. |
+
+US spelling (vapor, sulfur, liter, meter, behavior, judgment and related forms) is applied to the text of ep295.md to ep298.md, add_figures.py and the parts of §§29.5 to 29.8 in END-MATTER.md, including this book's own translations. URLs, file names and German titles are unchanged.
+
+Checks: the four section scripts and solutions.py pass; on a new preview add_figures.py places 21 source images and 7 drawn figures, and chapter_checks.py passes.
+
+Outside my files: ch29/img/MANIFEST.md (row pfeffer-1877-fig5-p22.jpg) says "constant-temperature water bath with three manometers"; code/ch29/figures.py has British spellings in figure text or code; ep291.md to ep294.md have British spellings.

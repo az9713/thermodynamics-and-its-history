@@ -24,7 +24,7 @@ A letter can change its meaning from one section to another.
 | $y$, $y_{\rm e}$, $y_{\rm m}$, $s$, $w$ | Concentration converted and the two roots; a function of time; integration variable. |
 | $\theta_C$, $\alpha$, $\beta$, $X$, $Y$ | Celsius temperature; two positive numbers; two driving substances. |
 | $u_j$, $s_j^\circ$, $j$, $d$ | Molar energy and entropy of gas $j$; substance index; differential. |
-| $D$ | Vapour density relative to air. |
+| $D$ | Vapor density relative to air. |
 
 ### §29.3
 
@@ -53,14 +53,14 @@ A letter can change its meaning from one section to another.
 
 | Symbols | Meaning in this section |
 |---|---|
-| $D$, $S$, $S_e$, $S_z$, $S'$, $S''$ | His letter for the osmotic pressure $\Pi$; vapour tensions (in subsections 1 and 8, $S$ is entropy). |
+| $D$, $S$, $S_e$, $S_z$, $S'$, $S''$ | His letter for the osmotic pressure $\Pi$; vapor tensions (in subsections 1 and 8, $S$ is entropy). |
 | $A$, $B$ | The two water compartments of his trough; $A$ is also his letter for the work $W$ in the quoted sentence. |
-| $C$, $C'$, $C''$, $q'$, $q''$ | Vapour concentrations and heats of the two hydrates. |
+| $C$, $C'$, $C''$, $q'$, $q''$ | Vapor concentrations and heats of the two hydrates. |
 | $Q$, $W_{\rm out}$, $W_{\rm el}$, $z$ | Heat taken in; all the work done; electrical work; moles of electrons. |
 | $P$ | His letter for $T_{\rm tr}$. |
 | $b$, $u$, $\theta$, $d$ | Slope of a linear heat; $T_{\rm tr}/T-1$; integration temperature; differential. |
-| $r$, $m$ | Indices for rhombic and monoclinic sulphur. |
-| $\Delta_{\rm f}$, $V_1^*$, $n_1$ | Depression of the freezing point; volume of a mole of liquid water; kilogram-molecules of water vapour. |
+| $r$, $m$ | Indices for rhombic and monoclinic sulfur. |
+| $\Delta_{\rm f}$, $V_1^*$, $n_1$ | Depression of the freezing point; volume of a mole of liquid water; kilogram-molecules of water vapor. |
 
 ### §29.6
 
@@ -73,7 +73,7 @@ A letter can change its meaning from one section to another.
 | $p_{\rm sol}$, $P_{\rm ext}$, $\Lambda$, $\varepsilon$, $c_{\rm in}$, $c_{\rm fin}$ | Pressure in the solution; excess load; constant of the wall; pressure difference; initial and final concentrations. |
 | $\Omega$, $S'$, $E'$, $\beta$, $\phi$ | Potential and entropy of the open contents; its energy account; a constant; an unknown function. |
 | $V_1$, $V_2$, $\Pi_1$, $V_1^*$ | Initial and final volumes of the solution and pressure at $V_1$ (subsection 3); in subsection 9, $V_1^*$ is the molar volume of the pure solvent and $\bar V_1$, $\bar V_2$ are partial molar volumes. |
-| $k_{\rm P}$ | Constant of Henry's law for a vapour pressure. |
+| $k_{\rm P}$ | Constant of Henry's law for a vapor pressure. |
 | $\theta_0$, $\theta_{C1}$, $\theta_{C2}$ | His constant 273 as fitted; Celsius temperatures of two runs. |
 | $W_1$ to $W_6$ | The six works of the paper's cycle. |
 | $f$, $y$, $k_{\rm H}$, $\rho$, $\alpha_1$, $\kappa_T$, $u$, $d$ | Correction function of the solute; integration variable; Henry constant; volume ratio; expansion coefficient of the solvent; compressibility; integration variable; differential. |
@@ -84,8 +84,8 @@ A letter can change its meaning from one section to another.
 |---|---|
 | $J$, $\rho$, $A$, $R_{\rm h}$, $\sigma$ | Heat units per work; density of hydrogen; his sign for $J$; his gas constant; specific gravity. |
 | $\theta_C$, $\alpha$, $h_{\rm b}$, $h_{\rm d}$, $h_{\rm c}$, $v$, $v^0$, $V_{\rm f}$, $D$, $S$, $O$ | Pfeffer's reduction: temperatures, expansion coefficient of air, barometer, level and capillary terms, air volumes, final-to-filling ratio, sum of corrections, osmotic head. |
-| $r$, $p$, $c_{\rm iso}$, $C_{\rm KNO_3}$ | Relative difference; head in millimetres in the table of $i$; isotonic coefficient; limit concentration. |
-| $\delta$, $M$, $M_1$, $P_{\rm s}$, $K_{\rm R}$, $f$, $f'$ | Relative lowering of vapour pressure; molecular weights of solute and solvent; grams of solute per 100 g; Raoult's molecular lowering; two vapour pressures. |
+| $r$, $p$, $c_{\rm iso}$, $C_{\rm KNO_3}$ | Relative difference; head in millimeters in the table of $i$; isotonic coefficient; limit concentration. |
+| $\delta$, $M$, $M_1$, $P_{\rm s}$, $K_{\rm R}$, $f$, $f'$ | Relative lowering of vapor pressure; molecular weights of solute and solvent; grams of solute per 100 g; Raoult's molecular lowering; two vapor pressures. |
 | $a_1$, $n_1$, $n_2$, $u$, $\bar V_1$, $V_1$, $p_0$, $p_{\rm v}$, $p_{\rm s}$, $p^*$ | Solvent activity; amounts; integration variable; partial and pure molar volume; pressures. |
 | $\Delta_{\rm f}$, $t_{\rm R}$, $\ell_{\rm f}$, $A_{\rm R}$, $T_f$, $T'$, $d$ | Freezing depression; molecular lowering; heat of fusion per mass; lowering per gram; freezing point of the solvent; integration variable; differential. |
 | $s$, $v_{\rm v}$, $v_{\rm c}$, $s_{\rm v}$, $s_{\rm c}$, $L$, $C_p$ | Molar entropy and volume of the two phases; molar heat of a transition; heat capacity. |
@@ -97,7 +97,7 @@ A letter can change its meaning from one section to another.
 | $i$, $i_j$, $i_1$, $i_2$ | Van 't Hoff's factor: $\Pi V/(n_2RT)$; subscript for a body of a reaction or a solution. |
 | $\Pi$, $\Pi_j$, $V$, $V_j$, $R$, $T$ | Osmotic pressure; volume of solution or of cylinder; gas constant; absolute temperature. |
 | $n_1$, $n_2$ | Amounts of solvent and of solute (computed from mass and formula weight). |
-| $\delta$ | Relative lowering of vapour pressure, 1 part of solute to 100 of water (the memoir prints $\Delta$). |
+| $\delta$ | Relative lowering of vapor pressure, 1 part of solute to 100 of water (the memoir prints $\Delta$). |
 | $M$ | Molecular weight (the memoir prints $m$). |
 | $t_{\rm R}$ | Raoult's molecular lowering of the freezing point. It refers to 1 g per 100 g, times $M$. |
 | $c$, $c_j$, $c_{jA}$, $c_{jB}$, $c_1$, $c_2$, $c^\circ$, $c_0$ | Concentrations; values in vessels $A$, $B$; standard and reference concentration. $c_2=n_2/V$ in subsection 4. Only ratios enter logarithms. |
@@ -108,8 +108,8 @@ A letter can change its meaning from one section to another.
 | $p_0$, $x$ (subsection 4), $\bar V_1$, $\mu_1$, $\mu_1^*$, $\mu_2$, $\mu_j$, $\mu_j^\circ$, $a^{\rm act}_j$ | Outer pressure; mole fraction of solute; molar volume of solvent; chemical potentials; activity. |
 | $\alpha$, $g$ | Split fraction and number of particles per split unit (model). |
 | $\kappa$, $\Sigma\kappa\,lC={\rm K}$, $l$ | Fitted exponents of Guldberg and Waage; natural logarithm in the print. |
-| $Q$, $Q_1$, $x$ (case 1) | Quantities of potassium carbonate and sulphate put in; part converted. Counted per molecular quantity of barium sulphate. |
-| $x$, $V$ (case 4) | Fraction of acid converted; volume that holds a fixed amount of acid. $x$ has four uses in this section: subsection 4, case 1, case 4, and cases 2 and 5. $V$ in litres. |
+| $Q$, $Q_1$, $x$ (case 1) | Quantities of potassium carbonate and sulfate put in; part converted. Counted per molecular quantity of barium sulfate. |
+| $x$, $V$ (case 4) | Fraction of acid converted; volume that holds a fixed amount of acid. $x$ has four uses in this section: subsection 4, case 1, case 4, and cases 2 and 5. $V$ in liters. |
 | $r$, $C$ (case 4) | Ratio of exponents; the memoir's number in $xV^{C}/(1-x)^{1+C}$. |
 | $x$, $\gamma$, $k$ (cases 2, 5) | Pressure of carbonic acid; dissolved carbonate; constant. Units as printed. |
 | $P_{,}$, $P_{,,}$, $C_{,}$, $C_{,,}$, $a_{,}$, $a_{,,}$, $i_{,}$, $i_{,,}$ | The 1887 paper's pressures, concentrations, molecular numbers and factors of the two systems. His units. |
@@ -127,7 +127,7 @@ A letter can change its meaning from one section to another.
 - **Means not recomputed.** The mean lowerings used for acetic acid and benzene were not recomputed from Raoult's tables, and Raoult's notes in volumes 94 to 101 of the *Comptes rendus* and his memoir in volume (5) 28 of the *Annales de chimie et de physique* were not read.
 - **The meaning of "1 per cent".** No recipe was found that fixes how Pfeffer prepared a 1 per cent sugar solution.
 - **Printed values that do not follow.** No printed correction was found for the density of hydrogen (0.08956 against 0.08958), for the figure 846.05, or for the table entry 1.01 for sugar.
-- **Arrhenius's letter.** The sentence of 1887 that reports it gives no date and none of its wording, and the original was not opened. Later literature quotes a letter from Arrhenius of that spring; it was not checked at first hand, and it was not established that it is the letter the sentence means. No date is therefore given for it.
+- **Arrhenius's letter.** The sentence of 1887 that reports it gives no date and none of its wording, and the original was not opened. A date and a sentence reported in a later study were not checked at first hand and are not used here.
 - **Order of two publications.** The circulation days of the Dutch article and of the Stockholm memoir were not found, so no order of priority between them is claimed.
 
 ## Problems

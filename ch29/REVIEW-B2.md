@@ -1,3 +1,4 @@
+<!-- OWNER (team lead, 00:38): this reviewer covers 29.5, 29.6, 29.8 and the captions. 29.7 is with another reviewer (REVIEW-B3.md). -->
 # Chapter 29, review B2. Sections covered: 29.5, 29.8, image captions (in progress). 0 blocking, 18 non-blocking
 
 Paths are relative to the book root. "Image" means I opened the page image in this review.

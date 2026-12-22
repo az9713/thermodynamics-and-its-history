@@ -14,6 +14,8 @@
 
 **Boltzmann 1897 (60, pp. 392-398).** Unprovable assumption A: improbable state at the start and still now. Fluctuation universe; the past is the direction of less probable states.
 
+**Found in the reprint (section 5c).** Boltzmann, Wien. Ber. 106 (presented 7 January 1897): the theorem is right, Zermelo's proof is not enough; own proof with a return time below V tau / gamma (reprint only). Boltzmann, Math. Ann. 50 (1898): an H-curve built on urn draws; it cannot have a property forward that it lacks backward. There the gas H increases, the opposite sign to 1895-1897.
+
 **Flags**
 1. R14 MISQUOTE: "extremely improbable, but never absolutely impossible" is said of the dice event, not of H-curve summits (p. 415; for H see p. 414).
 2. Step 5 P6: the footnote reads "76. p. 373", not 378.
@@ -28,4 +30,4 @@
 
 **Ties.** Proved: Boltzmann with Culverwell and Burbury (print), Bryan (conversations at Oxford 1894), Schuetz (assistant), Zermelo (print). Zermelo-Planck: secondary source only.
 
-**Gaps.** No private letters; Schuetz's given name and dates; reprint volume and Boltzmann's 1877 papers not opened.
+**Gaps.** No private letters; Schuetz's given name and dates; first printing of Wien. Ber. 106 and Boltzmann's 1877 papers not opened.

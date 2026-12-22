@@ -47,6 +47,7 @@ N = (4 pi)^(n-1) * int_0^a v_1^2 dv_1 int_0^sqrt(a^2 - v_1^2) v_2^2 dv_2 ... int
 ### What the estimate does and does not show
 - It assumes that the gas passes every velocity cell once before it repeats one. Poincaré's theorem gives no such thing and gives no time. The printed words are that by the theorem the old state "braucht ... nicht früher wiederzukehren": the theorem does not force an earlier return. So the estimate is not a proof that the time is this long; it shows that the theorem alone cannot show a conflict with observation.
 - It counts cells, not their probabilities.
+- In January 1897 Boltzmann himself calls the number a "numerische obere Grenze" for the return time (Wien. Ber. 106; reprint p. 595; section 5c). By his theorem, such a bound holds for some states of a region, not for one given gas state.
 
 ### Chain of R16
 

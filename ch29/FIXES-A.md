@@ -62,7 +62,7 @@ The scripts of §§29.1 to 29.4 and `solutions.py` pass. `chapter_checks.py` pas
 
 # Review B1 (history: head and §§29.1 to 29.4)
 
-The complete review has 1 blocking item (B1) and 11 non-blocking items. All 12 were confirmed and applied; 1d, 1f and 4b were adapted.
+The complete review has 3 blocking items (B1, B2, B3) and 11 non-blocking items. All 14 were confirmed and applied; 1d, 1f, 4b and B3 were adapted.
 
 | Item | Checked against | Repair |
 |---|---|---|
@@ -73,7 +73,9 @@ The complete review has 1 blocking item (B1) and 11 non-blocking items. All 12 w
 | 1d | Cohen pp. 14, 16 and 17, page images. | Note [^291-3]. Pages changed from the review's "12–14 and 23" to 14 (date of 5 September 1874) and 16 (May 1875); p. 17 added for Kolbe at Leipzig. The title page of *J. prakt. Chem.* (2) 15 was opened and added for Kolbe as editor. |
 | 1e | *Études* p. 17 image. | Note marker after the quotation and a sentence in note [^291-6]. |
 | 1f | *Études* pp. 83 and 118 images. | "the third part of the study of the course of change"; under the Arsine heading "his study", so that the phrase has an antecedent. |
-| B1 (blocking) | Research record: a letter of 30 March 1887 is reported by a later study, seen as an extract only. | "Arrhenius's letter" entry of the "Not found" list replaced. No date is given. |
+| B1 (blocking) | Research record: a letter of 30 March 1887 is reported by a later study, seen as an extract only. | "Arrhenius's letter" entry of the "Not found" list replaced with the revised wording of the review. No date is given. |
+| B2 (blocking) | *Études* list of abbreviations ("L. C. Schwab") and p. 113 ("M. Schwab") images. | "L. C. Schwab" in §29.4; the source of the initials added to note [^294-4]. |
+| B3 (blocking) | *Études* p. 14 image ("Brandowski", "B. B. XII. 344"); publisher's record of the *Berichte* article (E. Bandrowski). | "Bandrowski (printed “Brandowski” in the *Études*)"; note [^291-7] extended with the article's title and year, in US spelling. |
 | N1 | Research record of what was not read; the Raoult citations of §29.7. | The volumes are named. |
 | 2a | *Études* p. 126 image. | "holds only at weak concentrations". |
 | 4a | *Études* p. 127 image: "problable". | Quotation as printed. |

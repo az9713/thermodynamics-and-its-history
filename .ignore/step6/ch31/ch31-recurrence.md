@@ -20,6 +20,8 @@ Result ids: D:Boltzmann:R14, R15, R16, R17. Access marks: IMG, OCR, REC, SEC, NO
 
 **Boltzmann 1897 (60, pp. 392-398).** Unprovable assumption A: improbable state at the start and still now. Fluctuation universe; the past is the direction of less probable states.
 
+**Found in the reprint (section 5c).** Boltzmann, Wien. Ber. 106 (presented 7 January 1897): the theorem is right, Zermelo's proof is not enough; own proof with a return time below V tau / gamma (reprint only). Boltzmann, Math. Ann. 50 (1898): an H-curve built on urn draws; it cannot have a property forward that it lacks backward. There the gas H increases, the opposite sign to 1895-1897.
+
 **Flags**
 1. R14 MISQUOTE: "extremely improbable, but never absolutely impossible" is said of the dice event, not of H-curve summits (p. 415; for H see p. 414).
 2. Step 5 P6: the footnote reads "76. p. 373", not 378.
@@ -34,7 +36,7 @@ Result ids: D:Boltzmann:R14, R15, R16, R17. Access marks: IMG, OCR, REC, SEC, NO
 
 **Ties.** Proved: Boltzmann with Culverwell and Burbury (print), Bryan (conversations at Oxford 1894), Schuetz (assistant), Zermelo (print). Zermelo-Planck: secondary source only.
 
-**Gaps.** No private letters; Schuetz's given name and dates; reprint volume and Boltzmann's 1877 papers not opened.
+**Gaps.** No private letters; Schuetz's given name and dates; first printing of Wien. Ber. 106 and Boltzmann's 1877 papers not opened.
 
 ## 2. Heads of the papers
 
@@ -366,6 +368,7 @@ N = (4 pi)^(n-1) * int_0^a v_1^2 dv_1 int_0^sqrt(a^2 - v_1^2) v_2^2 dv_2 ... int
 - pp. 395-397, § 4: "Ich habe selbst wiederholt gewarnt, einer Ausdehnung unserer Gedankenbilder über die Erfahrung hinaus zu sehr zu vertrauen". For one who wishes to picture the universe there are two pictures: (a) the whole universe is now in a very improbable state; (b) the universe is in equilibrium, "also todt", with here and there small regions the size of our star space ("Einzelwelten") that depart from equilibrium for eons, as often with rising as with falling probability. Then time has no direction for the universe, as space has no up and down; a living being in such a world calls the direction toward the less probable states the past. "Diese Methode scheint mir die einzige", by which one can think the second law without a one-way change of the whole universe. The objection of waste (so many dead parts) he rejects, with the story of a person who would not believe the distance of the sun.
 - p. 397, § 5: whether one speculates so is a matter of taste; the choice between Carnot-Clausius and the mechanical picture is not. The mechanical picture agrees with everything observed and points to new observations: motion of small bodies in liquids and gases, friction and heat conduction in very dilute gases. The page cites "l. c. p. 791" for Zermelo's remark on taste; the remark is on p. 793 (misprint).
 - pp. 397-398, § 6 (appendix): he has always measured the probability of a state, independently of the time course, by the extension gamma of its region, using Liouville for 30 years (Sitz. Ber. 58, p. 517, 1868; 63, pp. 679, 712, 1871; 66, 1872; 76, p. 373, 1877). The Maxwell state is most probable because it can be realised in the most ways. The H-curve shows the "reciproken Werthe" of the probability so measured (as printed; H is minus a logarithm of it, not its reciprocal). Apart from vanishingly few special initial states the most probable state also occurs most often. Small ordinates are not preferentially maxima; very large ones are, more so the larger. Figure: ragged curve with a line at height H_0. "Eine richtige Figur hätte der Zinkograph nicht herstellen können"; the curve is better called an aggregate of many very close points or short horizontal strokes. Refers to Nature 1894 and 1895.
+- p. 398, figure of an H-curve with the ordinate H_0, printed beside the text: "Vgl. die nebenstehende Figur, die freilich sehr cum grano zu nehmen ist." A true figure could not be made: the curve is better called an aggregate of very close points or short horizontal strokes.
 - p. 398: Poincaré never applies to a body in our hands (never closed), nor to a closed gas of kinetic theory if first the number of molecules and then the ratio of observation time to time between collisions are made infinite.
 
 ## 5. Chains of the results and own checks
@@ -428,6 +431,7 @@ Label: exact theorem (forces from position only, bounded coordinates and velocit
 
 - It assumes that the gas passes every velocity cell once before it repeats one. Poincaré's theorem gives no such thing and gives no time. The printed words are that by the theorem the old state "braucht ... nicht früher wiederzukehren": the theorem does not force an earlier return. So the estimate is not a proof that the time is this long; it shows that the theorem alone cannot show a conflict with observation.
 - It counts cells, not their probabilities.
+- In January 1897 Boltzmann himself calls the number a "numerische obere Grenze" for the return time (Wien. Ber. 106; reprint p. 595; section 5c). By his theorem, such a bound holds for some states of a region, not for one given gas state.
 
 ### Boltzmann 1896: Chain of R16
 
@@ -503,7 +507,7 @@ Limits.
 ### A finite model for the H-curve: the Ehrenfest urn
 
 Label: later model (1907); exact results for the model only, no statement about a gas.
-This model is P. and T. Ehrenfest's, 1907 (year as given in the task file; paper not opened). Boltzmann did not have it. The computation is the agent's (script urn.py).
+This model is P. and T. Ehrenfest's, 1907 (year as given in the task file; paper not opened). Boltzmann did not have it. His own lottery model of 1898 (section 5c) slides a window over independent draws; it is a different model. The computation is the agent's (script urn.py).
 
 Model. N balls are in two urns. At each step one ball, chosen with equal chance 1/N, moves to the other urn. The state k is the number of balls in urn 1. P(k -> k-1) = k/N, P(k -> k+1) = (N-k)/N. Take as analogue of H the quantity H(k) = -ln C(N,k).
 
@@ -515,16 +519,80 @@ Model. N balls are in two urns. At each step one ball, chosen with equal chance 
 
 What needs the probability model: steps 3, 4 and 5. What follows from time symmetry alone: only that rise and fall have equal weight over all histories. The model proves nothing about a gas: its chance rule is put in, not derived from dynamics. That the time fraction in state k equals pi_k is the ergodic theorem for finite Markov chains: standard, not proved here.
 
+## 5c. Two further papers of Boltzmann, found in the reprint
+
+The task's "Reprints" item is https://archive.org/details/wissenschaftliche-abhandlungen. The PDF there is vol. III (1909, Google scan, later witness). Its contents (p. VII, image) give the task's Boltzmann items: no. 112 (Nature, p. 535), no. 114 (Minimum Theorem, p. 546), no. 119 (Entgegnung, p. 567), no. 120 (Zu Hrn. Zermelos, p. 579). These were not compared with the first printings. Two papers outside the task list bear on R14-R17: nos. 121 and 128. Seen in the contents and not opened: nos. 113 (Erwiderung an Culverwell, p. 545), 117 and 118 (letters to Bertrand, pp. 564, 566), 123 (lesser-known papers on gas theory, p. 598), 125 and 126 (irreversible radiation processes, pp. 615, 618).
+
+### Boltzmann 1897b: "Über einen mechanischen Satz Poincaré's"
+
+**Head.** Wien. Ber. 106, pp. 12-20, 1897. Presented at the session of 7 January 1897 (session record, Sitzungsberichte 106, Abtheilung 1, OCR, https://archive.org/details/sitzungsberichte106kais). Footnote 1 cites an advance notice, Wien. Anz. 34, p. 3. Opened: the 1909 reprint, pp. 587-595 (PDF page indices 606-614), IMG. **First printing not opened:** the copy of vol. 106 found online is Abtheilung 1 (minerals, botany, zoology, geology) and does not hold the paper. Quotes below have the reprint's modernised spelling.
+
+**Page map.**
+- p. 587: in the Entgegnung he granted Poincaré's theorem, not Zermelo's proof: "Natürlich habe ich damit keineswegs dem von Hrn. Zermelo am zitierten Orte gegebenen Beweise des Poincaréschen Satzes zugestimmt." Basis of the theorem: the solutions of the mechanical equations are unique and reversible, plus Liouville. Footnote 4: continuous forces do not suffice for uniqueness.
+- p. 588: "Satz A": two different initial states never lead to the same state after the same time. All systems stay in a finite region of extension V. The N initial states fill a smaller region g_0 of extension gamma.
+- p. 589: n = the first integer larger than V/gamma. Case 1: the later regions always have a finite part in common with g_0. Case 2: tau = the shortest time after which the region has no finite part in common with g_0.
+- p. 590: regions g_1, ..., g_n at times t_0 + tau, t_0 + 2 tau, ... Because n gamma > V, two of g_0, ..., g_n share a finite part s. "Satz C": the states of a connected region stay a connected region.
+- p. 591: "Satz B": one step back in time keeps a common part of the same extension (Satz A and Liouville). By steps, g_0 and g_(b-a) share a part s_0. So infinitely many of the N systems return to g_0 within a time less than n tau.
+- p. 592: statement: the return comes after a time shorter than V tau / gamma. The initial points P that never return fill no region of finite extension ("singuläre Fälle", Poincaré's word).
+- p. 593: the same for a second return and for any finite number of returns.
+- pp. 594-595: criticism of Zermelo's proof.
+
+**Symbols (Boltzmann's).** p_1..p_n coordinates and q_1..q_n momenta (n degrees of freedom); n again, on p. 589, the first integer above V/gamma (two meanings); V, gamma extensions of the whole region and of g_0; tau the first time of no finite overlap.
+
+**His criticism of Zermelo (pp. 594-595), and the agent's check.**
+Label: agent's verdict on two printed texts; the main agent must not state that Zermelo's proof is wrong on Boltzmann's word alone.
+Zermelo's next steps "were not understandable" to him, so he treats two readings of the region G (all states that come from g_0 by a later time T):
+- Case 1: each part of G is counted as often as the states sweep it in the time T - t. Then Gamma can grow with T. Zermelo's step "gamma constant and Gamma >= gamma, so Gamma constant" (l. c. p. 488) becomes false if T is constant and t grows; if T - t is constant, the step "Gamma can only decrease" fails.
+- Case 2: each part is counted once. Gamma then tends to a finite limit, and he grants that the conclusion "Gamma constant" is justified ("gerechtfertigt"). His objection: Zermelo does not use Satz B, so he gives no upper bound for the return time and no proof "daß nicht jedes der Systeme erst nach einer unendlichen Zeit" returns.
+- He adds: "Da der Poincarésche Satz selbst richtig ist, so kann natürlich kein Zweifel sein, daß sich der Beweis Hrn. Zermelos ergänzen läßt" (p. 595).
+- Agent's check: Zermelo's printed G is "ihre Gesammtheit", the whole of the later phases, the "Zukunft" (p. 488, image read again), with no time T and counted as one region. This is Case 2, where Boltzmann grants the step. No upper bound: correct. "Return only after an infinite time": this does not fit Zermelo's definition, because a state of the "Zukunft" is reached after a finite time. The limit on measure 0 (my check of Zermelo's proof above) remains.
+
+**Own check of Boltzmann's proof.**
+Label: exact theorem (unique reversible motion, all states in a bounded region, volume conserved); gaps as listed.
+- His extra hypothesis for "Satz C" (a connected region stays connected): the forces are single-valued functions of the coordinates that Taylor's theorem can expand, in the whole region (p. 590).
+- The volume count is sound. With the n regions g_0, ..., g_(n-1) already n gamma > V, so b - a <= n - 1 <= V/gamma. This gives the bound V tau / gamma of p. 592 (with "<="). The text of pp. 590-591 counts n + 1 regions and gets only "less than n tau".
+- "No region of finite extension" for the points P: the argument shows that P contains no subregion. That alone does not give measure 0. The same volume count applied to the set P itself would give it (if P had positive volume, a point of P would return into P).
+- The bound is for the first return of some states of g_0. It is not a bound for one given gas state.
+- p. 595 calls his number of 1896 a "numerische obere Grenze". That number is (count of velocity cells) x (time per cell), the same form as (V/gamma) x tau (agent's reading).
+
+### Boltzmann 1898: "Ueber die sogenannte H-Curve"
+
+**Head.** Mathematische Annalen, vol. 50, pp. 325-332, 1898; "Wien, Weihnachten 1897". First printing, IMG: https://archive.org/details/sim_mathematische-annalen_1898_50 , leaves 328-335. Reprint no. 128, p. 629 (spelled "Kurve").
+
+**Page map.**
+- p. 325: the curve is treated apart from its meaning for heat; footnote: Nature 51 p. 413 and Wied. Ann. 60 p. 392 (with a figure). An urn with equally many white and black balls; 2N + 1 draws with replacement; a_k = number of white balls in the n draws that start at draw k (n even). Point B_k: abscissa k/n, ordinate the absolute value of 1 - 2 a_k/n.
+- p. 326: formula (1); n large, N/n large, numbers large but finite. The name: "die H-Curve des Lottos". At most points y is near 0.
+- p. 327: humps ("Buckel"). N = 1000 x 2^n: about 2000 runs of n black and 2000 of n white, so the top height 1 occurs "etwa 4000 Mal". No tangent: each step is 0 or 2/n over 1/n. "Quasitangente": the chord over l steps, 1 much smaller than l, l smaller than n.
+- p. 328: at y = 1 the quasi-tangent is at 45 degrees. Geometers will mock the curve; curves of weather instruments look like it. The draws can be taken in reverse order.
+- p. 329: "Es kann nicht möglich sein zu beweisen, dass sie eine Eigenschaft für wachsende Abscissen, nicht aber eben so gut für abnehmende besitze." A smooth symmetric curve J would have mean slope zero at points of a given high ordinate. The H-curve does not: over l/n the ordinate falls in both directions. Three cases for such a point: top of a hump; near a top; near a higher hump.
+- p. 330: the third case is vanishingly rare, because humps become rare fast with height. A continuous version of the curve.
+- p. 331: gas: H, "das Mass der Wahrscheinlichkeit oder Ungeordnetheit", increases with extreme probability from an ordered state, stays at its maximum for an enormous time and, after a much longer time, departs from it again. Real bodies are never wholly isolated. That "critical" initial states do not occur is explained by the ordered initial state of the world.
+- p. 332: a world with the reversed order of time is as thinkable; its inhabitant "würde eben das, was wir Zukunft nennen, als Vergangenheit und „umgekehrt“ bezeichnen."
+
+**Symbols and a warning on sign.** y = lottery ordinate, 0 at the most probable composition, so humps point up. The gas H of p. 331 is called a measure of probability and **increases** to a maximum. This is the opposite sign to the H of 1895 to 1897, which falls to a minimum. Do not mix the two.
+
+**Own check** (script hcurve.py).
+Label: model of the time (a lottery; the chance rule is put in); expected values are exact.
+- The 4000 counts windows, that is points with y = 1: expected (2N - n + 2) 2^(-n) per colour = 2000. Separate humps of height 1 are fewer: a run of at least n equal draws starts with probability 2^(-(n+1)), so about 1000 per colour, 2000 in all (agent's recount).
+- Quasi-tangent from a window with a < n/2 white balls: the mean change of the ordinate over l <= n steps is -y l/n. So the slope is -y: 45 degrees only at y = 1. Boltzmann says that it can be computed in a similar way; the value -y is the agent's.
+- Printed slips: p. 326 counts 2N - n + 2 points and then 2N - n + 1; the sum y = Sum f_k of p. 330 counts white draws (n + 1 draws for nu = 1), not the y of formula (1).
+
+**For the chapter.**
+- Boltzmann himself printed a finite chance model of the H-curve. It slides a window over independent draws. It is not the Ehrenfest urn, which is a chain of single exchanges.
+- p. 329 states the time symmetry of the curve in one sentence.
+- pp. 329-330 answer the argument "the curve would be maxima only" (Zermelo 1896b, pp. 798-799) by the three cases. The paper does not name Zermelo.
+- pp. 331-332 repeat the ordered initial state and the reversed-world remark of 1897.
+
 ## Where Zermelo and Boltzmann differ
 
-Both accept: Poincaré's theorem is correct; a closed bounded system of the mechanical theory returns; the motion is quasi-periodic (Boltzmann 1896, p. 775).
+Both accept: Poincaré's theorem is correct; a closed bounded system of the mechanical theory returns; the motion is quasi-periodic (Boltzmann 1896, p. 775). They differ on the proof: in January 1897 Boltzmann rejected Zermelo's proof of the theorem as incomplete (section 5c).
 
 | point | Zermelo | Boltzmann |
 |---|---|---|
 | status of the second law | a principle of experience, to be kept exact; so change the mechanics or the principle (1896a p. 493; 1896b pp. 793-794) | a probability theorem (1896 p. 773) |
 | observable return | the printed number is for one exact state; a physical state has many microstates and can return much sooner (1896b p. 794) | periods are far beyond observation (1896 pp. 777, 782-784) |
 | meaning of probability | volume in phase (Poincaré p. 71), constant in time; so no prevailing direction (1896b pp. 795-796, 799) | volume gamma of a state's region (1897 pp. 397-398); direction comes from assumption A (p. 392) |
-| the H-curve | not shown; probability is not duration (p. 796) | hump curve; most time near the minimum (1896 pp. 774-775; 1897 p. 398) |
+| the H-curve | not shown; probability is not duration (p. 796) | hump curve; most time near the minimum (1896 pp. 774-775; 1897 p. 398); lottery model (1898, section 5c) |
 | special initial state | an extra assumption that presupposes the result (pp. 798-799) | unprovable assumption A, a unifying view (1897 p. 392) |
 | order of limits | not treated in the two papers | infinite number of molecules first removes Poincaré (1896 p. 774; 1897 p. 398) |
 
@@ -551,6 +619,7 @@ Present in 1895-1897 and not in the chapter 28 sections that I read (§28.1 and 
 | Boltzmann - Schuetz | Tie (assistant) | Nature 51 p. 415, "my old assistant" | proved. Given name, dates and post: not established here (task lives) |
 | Zermelo - Planck | Tie (assistant) | secondary only (MacTutor) | SEC; no primary document opened. Neither Zermelo paper read here names Planck |
 | Zermelo - Boltzmann | Tie (dispute in print, both directions) | 57, 485; 57, 773; 59, 793; 60, 392 | proved. No private letter searched |
+| Boltzmann - Zermelo | Judgement in print (Boltzmann on Zermelo's proof, by name) | Wien. Ber. 106; reprint pp. 587, 594-595 | proved from the reprint |
 | Zermelo - Poincaré | Use of work | 1896a p. 485 | proved |
 | Poincaré - Helmholtz | Judgement in print (Poincaré on Helmholtz by name) | Compt. rend. 108 p. 550 | an answer was not searched |
 | Boltzmann - Gibbs | Use of work (a quotation) | 1896 p. 779 | proved |
@@ -588,6 +657,8 @@ None in these texts.
 11. Chapter entry, persons: add Bryan (brief). Larmor, FitzGerald and Watson also wrote in the exchange.
 12. New for the chapter: Poincaré's note of 1889 argued that entropy increase and Hamiltonian mechanics cannot both hold.
 13. Misprints: Boltzmann 1897 p. 395 "vermischter" (sense needs unmixed); p. 397 "l. c. p. 791" (is p. 793). Zermelo 1896a p. 490 prints Hamilton's equations with the signs exchanged.
+14. Boltzmann accepted Poincaré's theorem, not Zermelo's proof of it (Wien. Ber. 106, 1897; reprint p. 587). A sentence "Boltzmann accepted the theorem" must not imply that he accepted the proof.
+15. R16: in 1897 Boltzmann calls his number of 1896 a "numerische obere Grenze" (reprint p. 595). It is a count of cells times the time per cell, not a computed return time of a given gas state.
 
 ## 8. Ledger entries
 
@@ -699,7 +770,7 @@ None in these texts.
 - quote: "Der von Hrn. Zermelo zu Anfang auseinander gesetzte Satz Poincaré's ist selbstverständlich richtig, aber dessen Anwendung auf die Wärmetheorie ist es nicht."
 - translation: "The theorem of Poincaré that Mr. Zermelo sets out at the start is of course correct, but its application to the theory of heat is not." (translation by the agent)
 - edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_4 , leaf 184, IMG
-- limits: none.
+- limits: In January 1897 he rejected Zermelo's proof of the theorem (L31-R21).
 
 ### L31-R12
 - claim: Boltzmann stated in 1896 that he had already stressed that the second law is only a probability theorem.
@@ -781,6 +852,26 @@ None in these texts.
 - edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_4 , leaf 184; https://archive.org/details/sim_annalen-der-physik_1896_59_4 , leaf 122, IMG
 - limits: No private letter searched.
 
+### L31-R20
+- claim: Boltzmann built the H-curve on draws from an urn and stated that it cannot have a property for increasing abscissae that it lacks for decreasing ones.
+- class: quote
+- source: Ludwig Boltzmann, "Ueber die sogenannte H-Curve", Mathematische Annalen, vol. 50, 1898, p. 329; dated Wien, Weihnachten 1897; first printing.
+- type: D
+- quote: "Es kann nicht möglich sein zu beweisen, dass sie eine Eigenschaft für wachsende Abscissen, nicht aber eben so gut für abnehmende besitze."
+- translation: "It cannot be possible to prove that it has a property for increasing abscissae but not just as well for decreasing ones." (translation by the agent)
+- edition opened: https://archive.org/details/sim_mathematische-annalen_1898_50 , leaf 332, IMG
+- limits: The model is a lottery with chance put in, not a gas.
+
+### L31-R21
+- claim: Boltzmann held that Poincaré's theorem is correct and that he had not agreed to Zermelo's proof of it.
+- class: quote
+- source: Ludwig Boltzmann, "Über einen mechanischen Satz Poincaré's", Wien. Ber. 106, 1897, pp. 12-20; read in Wissenschaftliche Abhandlungen, vol. III, p. 587.
+- type: D
+- quote: "Natürlich habe ich damit keineswegs dem von Hrn. Zermelo am zitierten Orte gegebenen Beweise des Poincaréschen Satzes zugestimmt."
+- translation: "Of course I have by no means thereby agreed to the proof of Poincaré's theorem that Mr. Zermelo gives at the place cited." (translation by the agent)
+- edition opened: https://archive.org/details/wissenschaftliche-abhandlungen , PDF page index 606, IMG
+- limits: Later witness (1909) with modernised spelling; first printing not opened.
+
 ## 9. Episode proposals
 
 1. Oxford and the letters. Situation: discussion of Bryan's report on thermodynamics at the British Association, Oxford, 1894, with Boltzmann present (Bryan, Nature 51 p. 31); on 25 October Culverwell asks what the H-theorem proves (vol. 50 p. 617). Work: Burbury's condition A (vol. 51 p. 78), Boltzmann's H-curve and dice model (pp. 413-415). Consequence: 4 July 1895, Boltzmann names condition A as the weakest point (vol. 52 p. 221). The documents do not say that the Oxford talk caused Culverwell's letter.
@@ -791,7 +882,8 @@ Prologue for 2: Poincaré's note of 18 March 1889 and the theorem in Acta 13 (pp
 ## 10. Not found, not legible, open
 
 - Acta Mathematica 13: only pp. 52, 54, 55, 57 and 67-74 were read. The task asked for the theorem, its proof and what it needs.
-- Wissenschaftliche Abhandlungen, vol. 3 (reprint of Boltzmann): not opened.
+- Wissenschaftliche Abhandlungen, vol. III (reprint): opened for p. VII of the contents and no. 121; nos. 112, 114, 119, 120 located, not compared with the first printings; nos. 113, 117, 118, 123, 125, 126 not opened.
+- Wien. Ber. 106, pp. 12-20, first printing: not found. archive.org advancedsearch, queries "title:(Sitzungsberichte) AND volume:106" (10 items), "title:(Sitzungsberichte mathematisch-naturwissenschaftliche Classe)" and two queries with the dates 1897-1898. The two scans opened (sitzungsberichte106kais, sitzungsbericht395klasgoog) hold the session record, not the paper. The other items of the list were not opened.
 - Boltzmann's papers of 1877, 1878 and the lecture of 1886: not opened (chapter 28 covers 1877).
 - Watson's book, Culverwell's Phil. Mag. 1890 paper, Lorentz 1887, Gibbs p. 229, Helmholtz Berl. Ber.: not opened.
 - Ehrenfest 1907 (year from the task file) and Kac: not opened.
@@ -804,5 +896,6 @@ Prologue for 2: Poincaré's note of 18 March 1889 and the theorem in Acta 13 (pp
 ## Check scripts (code/ch31/step6-checks/recurrence/), each prints PASS
 
 - urn.py: Ehrenfest urn, exact fractions.
+- hcurve.py: Boltzmann's lottery H-curve: window and run counts, slope of the quasi-tangent.
 - recur_estimate.py: Boltzmann's recurrence estimate of 1896.
 - dice_pcurve.py: the dice model of 1895 and the insurance example of 1897.

@@ -108,7 +108,7 @@
 - quote: "Der von Hrn. Zermelo zu Anfang auseinander gesetzte Satz Poincaré's ist selbstverständlich richtig, aber dessen Anwendung auf die Wärmetheorie ist es nicht."
 - translation: "The theorem of Poincaré that Mr. Zermelo sets out at the start is of course correct, but its application to the theory of heat is not." (translation by the agent)
 - edition opened: https://archive.org/details/sim_annalen-der-physik_1896_57_4 , leaf 184, IMG
-- limits: none.
+- limits: In January 1897 he rejected Zermelo's proof of the theorem (L31-R21).
 
 ### L31-R12
 - claim: Boltzmann stated in 1896 that he had already stressed that the second law is only a probability theorem.
@@ -199,7 +199,8 @@ Prologue for 2: Poincaré's note of 18 March 1889 and the theorem in Acta 13 (pp
 
 ## Not found, not legible, open
 - Acta Mathematica 13: only pp. 52, 54, 55, 57 and 67-74 were read. The task asked for the theorem, its proof and what it needs.
-- Wissenschaftliche Abhandlungen, vol. 3 (reprint of Boltzmann): not opened.
+- Wissenschaftliche Abhandlungen, vol. III (reprint): opened for p. VII of the contents and no. 121; nos. 112, 114, 119, 120 located, not compared with the first printings; nos. 113, 117, 118, 123, 125, 126 not opened.
+- Wien. Ber. 106, pp. 12-20, first printing: not found. archive.org advancedsearch, queries "title:(Sitzungsberichte) AND volume:106" (10 items), "title:(Sitzungsberichte mathematisch-naturwissenschaftliche Classe)" and two queries with the dates 1897-1898. The two scans opened (sitzungsberichte106kais, sitzungsbericht395klasgoog) hold the session record, not the paper. The other items of the list were not opened.
 - Boltzmann's papers of 1877, 1878 and the lecture of 1886: not opened (chapter 28 covers 1877).
 - Watson's book, Culverwell's Phil. Mag. 1890 paper, Lorentz 1887, Gibbs p. 229, Helmholtz Berl. Ber.: not opened.
 - Ehrenfest 1907 (year from the task file) and Kac: not opened.
@@ -211,5 +212,26 @@ Prologue for 2: Poincaré's note of 18 March 1889 and the theorem in Acta 13 (pp
 
 ## Check scripts (code/ch31/step6-checks/recurrence/), each prints PASS
 - urn.py: Ehrenfest urn, exact fractions.
+- hcurve.py: Boltzmann's lottery H-curve: window and run counts, slope of the quasi-tangent.
 - recur_estimate.py: Boltzmann's recurrence estimate of 1896.
 - dice_pcurve.py: the dice model of 1895 and the insurance example of 1897.
+
+### L31-R20
+- claim: Boltzmann built the H-curve on draws from an urn and stated that it cannot have a property for increasing abscissae that it lacks for decreasing ones.
+- class: quote
+- source: Ludwig Boltzmann, "Ueber die sogenannte H-Curve", Mathematische Annalen, vol. 50, 1898, p. 329; dated Wien, Weihnachten 1897; first printing.
+- type: D
+- quote: "Es kann nicht möglich sein zu beweisen, dass sie eine Eigenschaft für wachsende Abscissen, nicht aber eben so gut für abnehmende besitze."
+- translation: "It cannot be possible to prove that it has a property for increasing abscissae but not just as well for decreasing ones." (translation by the agent)
+- edition opened: https://archive.org/details/sim_mathematische-annalen_1898_50 , leaf 332, IMG
+- limits: The model is a lottery with chance put in, not a gas.
+
+### L31-R21
+- claim: Boltzmann held that Poincaré's theorem is correct and that he had not agreed to Zermelo's proof of it.
+- class: quote
+- source: Ludwig Boltzmann, "Über einen mechanischen Satz Poincaré's", Wien. Ber. 106, 1897, pp. 12-20; read in Wissenschaftliche Abhandlungen, vol. III, p. 587.
+- type: D
+- quote: "Natürlich habe ich damit keineswegs dem von Hrn. Zermelo am zitierten Orte gegebenen Beweise des Poincaréschen Satzes zugestimmt."
+- translation: "Of course I have by no means thereby agreed to the proof of Poincaré's theorem that Mr. Zermelo gives at the place cited." (translation by the agent)
+- edition opened: https://archive.org/details/wissenschaftliche-abhandlungen , PDF page index 606, IMG
+- limits: Later witness (1909) with modernised spelling; first printing not opened.

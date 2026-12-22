@@ -26,7 +26,7 @@ Limits.
 ### A finite model for the H-curve: the Ehrenfest urn
 
 Label: later model (1907); exact results for the model only, no statement about a gas.
-This model is P. and T. Ehrenfest's, 1907 (year as given in the task file; paper not opened). Boltzmann did not have it. The computation is the agent's (script urn.py).
+This model is P. and T. Ehrenfest's, 1907 (year as given in the task file; paper not opened). Boltzmann did not have it. His own lottery model of 1898 (section 5c) slides a window over independent draws; it is a different model. The computation is the agent's (script urn.py).
 
 Model. N balls are in two urns. At each step one ball, chosen with equal chance 1/N, moves to the other urn. The state k is the number of balls in urn 1. P(k -> k-1) = k/N, P(k -> k+1) = (N-k)/N. Take as analogue of H the quantity H(k) = -ln C(N,k).
 
@@ -40,14 +40,14 @@ What needs the probability model: steps 3, 4 and 5. What follows from time symme
 
 ## Where Zermelo and Boltzmann differ
 
-Both accept: Poincaré's theorem is correct; a closed bounded system of the mechanical theory returns; the motion is quasi-periodic (Boltzmann 1896, p. 775).
+Both accept: Poincaré's theorem is correct; a closed bounded system of the mechanical theory returns; the motion is quasi-periodic (Boltzmann 1896, p. 775). They differ on the proof: in January 1897 Boltzmann rejected Zermelo's proof of the theorem as incomplete (section 5c).
 
 | point | Zermelo | Boltzmann |
 |---|---|---|
 | status of the second law | a principle of experience, to be kept exact; so change the mechanics or the principle (1896a p. 493; 1896b pp. 793-794) | a probability theorem (1896 p. 773) |
 | observable return | the printed number is for one exact state; a physical state has many microstates and can return much sooner (1896b p. 794) | periods are far beyond observation (1896 pp. 777, 782-784) |
 | meaning of probability | volume in phase (Poincaré p. 71), constant in time; so no prevailing direction (1896b pp. 795-796, 799) | volume gamma of a state's region (1897 pp. 397-398); direction comes from assumption A (p. 392) |
-| the H-curve | not shown; probability is not duration (p. 796) | hump curve; most time near the minimum (1896 pp. 774-775; 1897 p. 398) |
+| the H-curve | not shown; probability is not duration (p. 796) | hump curve; most time near the minimum (1896 pp. 774-775; 1897 p. 398); lottery model (1898, section 5c) |
 | special initial state | an extra assumption that presupposes the result (pp. 798-799) | unprovable assumption A, a unifying view (1897 p. 392) |
 | order of limits | not treated in the two papers | infinite number of molecules first removes Poincaré (1896 p. 774; 1897 p. 398) |
 
@@ -74,6 +74,7 @@ Present in 1895-1897 and not in the chapter 28 sections that I read (§28.1 and 
 | Boltzmann - Schuetz | Tie (assistant) | Nature 51 p. 415, "my old assistant" | proved. Given name, dates and post: not established here (task lives) |
 | Zermelo - Planck | Tie (assistant) | secondary only (MacTutor) | SEC; no primary document opened. Neither Zermelo paper read here names Planck |
 | Zermelo - Boltzmann | Tie (dispute in print, both directions) | 57, 485; 57, 773; 59, 793; 60, 392 | proved. No private letter searched |
+| Boltzmann - Zermelo | Judgement in print (Boltzmann on Zermelo's proof, by name) | Wien. Ber. 106; reprint pp. 587, 594-595 | proved from the reprint |
 | Zermelo - Poincaré | Use of work | 1896a p. 485 | proved |
 | Poincaré - Helmholtz | Judgement in print (Poincaré on Helmholtz by name) | Compt. rend. 108 p. 550 | an answer was not searched |
 | Boltzmann - Gibbs | Use of work (a quotation) | 1896 p. 779 | proved |
@@ -108,3 +109,5 @@ None in these texts.
 11. Chapter entry, persons: add Bryan (brief). Larmor, FitzGerald and Watson also wrote in the exchange.
 12. New for the chapter: Poincaré's note of 1889 argued that entropy increase and Hamiltonian mechanics cannot both hold.
 13. Misprints: Boltzmann 1897 p. 395 "vermischter" (sense needs unmixed); p. 397 "l. c. p. 791" (is p. 793). Zermelo 1896a p. 490 prints Hamilton's equations with the signs exchanged.
+14. Boltzmann accepted Poincaré's theorem, not Zermelo's proof of it (Wien. Ber. 106, 1897; reprint p. 587). A sentence "Boltzmann accepted the theorem" must not imply that he accepted the proof.
+15. R16: in 1897 Boltzmann calls his number of 1896 a "numerische obere Grenze" (reprint p. 595). It is a count of cells times the time per cell, not a computed return time of a given gas state.
