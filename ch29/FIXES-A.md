@@ -59,3 +59,21 @@ No item of review A1 was rejected. Item A9 was adapted as stated in its row.
 ## Checks after A1
 
 The scripts of §§29.1 to 29.4 and `solutions.py` pass. `chapter_checks.py` passes on a preview of 2,770 lines. The preview had the state of §§29.5 to 29.8 at the time of the run. The render check was not run. `chapter29.md` and `chapter29.html` are unchanged and are now behind the episode files.
+
+# Review B1 (history: head and §§29.1 to 29.4)
+
+0 blocking and 9 non-blocking items. All 9 were confirmed and applied; 1d and 4b were adapted.
+
+| Item | Checked against | Repair |
+|---|---|---|
+| H1 | *Études* p. 128 image. | p. 128 added to note [^290-2]. |
+| 1a | The old sentence has no source. | Replacement first sentence in §29.1. |
+| 1b | Scan text of Cohen's dedication. | Added to note [^291-2]. |
+| 1c | Research record of the edition opened (*Memorial Lectures 1901–1913*, 1914). | Publication named in note [^291-2]. |
+| 1d | Cohen pp. 14, 16 and 17, page images. | Note [^291-3]. Pages changed from the review's "12–14 and 23" to 14 (date of 5 September 1874) and 16 (May 1875); p. 17 added for Kolbe at Leipzig. |
+| 1e | *Études* p. 17 image. | Note marker after the quotation and a sentence in note [^291-6]. |
+| 2a | *Études* p. 126 image. | "holds only at weak concentrations". |
+| 4a | *Études* p. 127 image: "problable". | Quotation as printed. |
+| 4b | *Études* pp. 115 to 118 and 127 images; Arrhenius p. 231 image. | Both replacements. |
+
+Not covered by any note: that Kolbe was the editor of the *Journal für praktische Chemie*. No title page of the journal was opened.

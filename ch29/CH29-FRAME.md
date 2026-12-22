@@ -42,7 +42,7 @@ In sections that count substances in a reaction, the running index is $j$, so th
 
 [^290-1]: Type D. J. H. van 't Hoff, [*Études de dynamique chimique*](https://archive.org/details/etudesdedynamiqu00hoff) (Amsterdam: Frederik Muller, 1884), pp. 5 and 124–127.
 
-[^290-2]: Type D. *Études*, pp. 115 and 177–203. J. H. van 't Hoff, [*Lois de l'équilibre chimique dans l'état dilué, gazeux ou dissous*](https://archive.org/details/svenskavetenskap21kung2/page/n532/mode/1up), Kongl. Svenska Vetenskaps-Akademiens Handlingar 21, no. 17 (presented 14 October 1885, Stockholm 1886); [the article in the *Archives néerlandaises* 20](https://archive.org/details/archivesneerland2018baum/page/n272/mode/1up) (fascicle wrapper 1885, volume title 1886); [*Zeitschrift für physikalische Chemie* 1](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n486/mode/1up) (1887), pp. 481–508.
+[^290-2]: Type D. *Études*, pp. 115, 128 and 177–203. J. H. van 't Hoff, [*Lois de l'équilibre chimique dans l'état dilué, gazeux ou dissous*](https://archive.org/details/svenskavetenskap21kung2/page/n532/mode/1up), Kongl. Svenska Vetenskaps-Akademiens Handlingar 21, no. 17 (presented 14 October 1885, Stockholm 1886); [the article in the *Archives néerlandaises* 20](https://archive.org/details/archivesneerland2018baum/page/n272/mode/1up) (fascicle wrapper 1885, volume title 1886); [*Zeitschrift für physikalische Chemie* 1](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n486/mode/1up) (1887), pp. 481–508.
 
 # Part 2. Writing and assembly instructions
 

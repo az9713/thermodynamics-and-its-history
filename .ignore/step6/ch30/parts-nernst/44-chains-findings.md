@@ -22,7 +22,7 @@ Gaps in the print: the signs and the single-ion potential P are handled by force
 | 1 | Definition of a reversible electrode | ZPC 4, p.147 | definition |
 | 2 | dE = −V dp with pV = p₀ gives E = A − p₀ ln p | pp.147–148 | exact for ideal ions |
 | 3 | E = p₀ ln (P/p), P "eine andere Konstante" | p.148, eqs.(6),(7) | integration constant |
-| 4 | P read as a pressure, the "elektrolytische Lösungstension" of the metal | pp.150–153; first print found: Sitzungsber. 1889, pp.86–88 | model of the time |
+| 4 | P read as a pressure, the "elektrolytische Lösungstension" of the metal | pp.150–153; earliest printing found: Sitzungsber. 1889, pp.86–88 | model of the time |
 | 5 | Electrodes reversible to the anion: E′ = p₀ ln (p/P′) | pp.148–149, eq.(8) | same |
 | 6 | Eq.(18): E = (p₀/w) ln (P/p) + (p₀/w′) ln (P′/p′) + A | pp.176 ff. | A is the metal–metal contact term |
 

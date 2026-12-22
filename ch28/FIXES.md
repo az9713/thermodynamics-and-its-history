@@ -119,3 +119,17 @@ The blocking item was confirmed and repaired. All four non-blocking items were a
 | 4 | Done. | "548 days after the reading" deleted. |
 
 Checks after B2 (28.8): `ep288_shell.py`, the scripts for 28.5 to 28.7, `solutions.py` and `chapter_checks.py` on a preview pass.
+
+## Review B2 (end matter and captions)
+
+The blocking item was confirmed on the plate image and repaired. All four non-blocking items were applied.
+
+| Item | Decision | Repair or remark |
+|---|---|---|
+| Blocking, caption of Plate VI | Confirmed: the image also shows drawings numbered 7 to 11 and an unnumbered crank. | New caption, adapted: Figs. 1 and 2 continue on the facing leaf; "the other drawings, among them those numbered 7 to 11". That they belong to other articles rests on the Kundt and Warburg text citing Figs. 1 to 3 only, as the review reports. |
+| 1 | Done. | Katherine Maxwell caption. |
+| 2 | Done, and also "saturated vapor" in §28.3. | US spelling in our own text. |
+| 3 | Done. | Problem 28.6: densities relative to dry air. |
+| 4 | Done. | §28.8. |
+
+Checks after B2 (end matter and captions): `ep283_paths.py`, `ep286_measure.py`, `ep288_shell.py`, `solutions.py` and `chapter_checks.py` on a preview pass. `add_figures.py` parses; it was not run.

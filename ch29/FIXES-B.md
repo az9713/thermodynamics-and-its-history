@@ -20,6 +20,13 @@ All 2 blocking and 9 non-blocking items were confirmed and repaired.
 | N8 | Confirmed: 2.06 was not stated at that place. | §29.8 states it. |
 | N9 | Confirmed: (29.437) is in activities. | §29.8 writes "activities". |
 
+## Review A1, items in §29.5 (passed on by the writer of §§29.1 to 29.4)
+
+| Item | Decision | Repair |
+|---|---|---|
+| A6, repeated at ep295.md:35 | Confirmed: (29.197) gives the sign of a slope and no rate. | §29.5 says that thermodynamics favors the first trace and that (29.197) says nothing about the rate. |
+| A9, repeated at §29.5.8 | Confirmed: coexistence at a given pressure is equality of $G$. $F_1=F_2$ needs equal volumes or the neglect of $p\,(V_1-V_2)$. | The derivation of (29.261) and (29.262) is now in $G$ with $q=H_2-H_1$; the $F$ form is stated with its premise. |
+
 Checks after A2: ep295_affinity.py, ep296_wall.py, ep297_constant.py, ep298_factor.py and solutions.py pass. chapter_checks.py on a preview: equations, notes, solutions and working names pass; the symbol check fails only on §§29.1 to 29.4, which are under repair by the other writer (last run: {'29.2': ['D'], '29.4': ['g']}). No equation-width check was run. The preview is rebuilt after Review B2.
 
-Outside my files: undeclared symbols D (§29.2) and g (§29.4).
+Last run, after the two A1 items: ep295_affinity.py and every chapter_checks.py item pass on a new preview, the symbol check included.

@@ -4,7 +4,7 @@ Chapter 27 asked which variation increases the entropy of an isolated system, an
 
 > **Question.** If the equations permit a gas to return from an almost uniform distribution to a concentrated one, what makes one direction the ordinary course of events?
 
-Maxwell's 1870 letter places the question in an exchange with John William Strutt. William Thomson made the reversal public. Loschmidt built it into the original conditions of a gravitational model. Boltzmann's answer in 1877 changes the question from what can occur to how many choices represent a given appearance of the gas. A later paper by Maxwell places that choice of statistical description beside the hypothesis about trajectories.[^280-2]
+Maxwell's 1870 letter places the question in an exchange with John William Strutt. William Thomson set out the reversal in print in 1874. Loschmidt built it into the original conditions of a gravitational model. Boltzmann's answer in 1877 changes the question from what can occur to how many choices represent a given appearance of the gas. A later paper by Maxwell places that choice of statistical description beside the hypothesis about trajectories.[^280-2]
 
 
 <figure id="fig28-1" class="fig drawn">
@@ -36,25 +36,35 @@ Chapter 22 gives the molecular speed density and the ideal-gas relation between 
 <figcaption><strong>Fig. 28.2.</strong> Maxwell to Strutt, Glenlair, 6 December 1870: the simultaneous reversal and the opening of the doorkeeper proposal. A page of the family edition of 1924, printed by the recipient’s son. <a href="https://archive.org/details/lifeofjohnwillia0000thir/page/n66/mode/1up">R. J. Strutt, John William Strutt, Third Baron Rayleigh, p. 47</a></figcaption>
 </figure>
 
-On 6 December 1870 James Clerk Maxwell wrote from Glenlair to John William Strutt, the future Lord Rayleigh. The two were already exchanging letters: one from Glenlair is dated 18 May 1870, and another from Maxwell follows on 15 March 1871. “Many thanks for your two papers”, he wrote near the end. In a postscript he listed three changes made to his book on Strutt's advice, one of them a correction of sign. The letter opens with a change of sign on a much larger scale.[^281-1]
+<figure id="fig28-3" class="fig gallery">
+<a href="img/strutt-reid-royal-society.jpg"><img src="img/strutt-reid-royal-society.jpg" alt="John William Strutt, Lord Rayleigh. Painting by George Reid (died 1913), undated; Royal Society." width="800" height="677"></a>
+<figcaption><strong>Fig. 28.3.</strong> John William Strutt, Lord Rayleigh. Painting by George Reid (died 1913), undated; Royal Society. <a href="https://commons.wikimedia.org/wiki/File:George_Reid_(1841-1913)_-_John_William_Strutt_(1842%E2%80%931919),_3rd_Baron_Rayleigh_-_RS.9749_-_Royal_Society.jpg">Wikimedia Commons, George Reid (1841-1913) – John William Strutt (1842–1919), 3rd Baron Rayleigh – RS.9749</a></figcaption>
+</figure>
+
+On 6 December 1870 James Clerk Maxwell wrote from Glenlair to John William Strutt, the future Lord Rayleigh. The two were already exchanging letters: one from Glenlair is dated 18 May 1870, and another from Maxwell follows on 15 March 1871. “Many thanks for your two papers”, he wrote near the end. In a postscript he listed three changes made to his book on Strutt's advice, one of them a correction of sign. The letter opens by reversing every velocity in the world.[^281-1]
 
 “If this world is a purely dynamical system, and if you accurately reverse the motion of every particle of it at the same instant, then all things will happen backwards to the beginning of things, the raindrops will collect themselves from the ground and fly up to the clouds”. Men would see their friends passing from the grave to the cradle. Maxwell then added: “The possibility of executing this experiment is doubtful, but I do not think it requires such a feat to upset the 2nd law of thermodynamics.”[^281-1]
 
 His second way of getting heat to go the wrong way starts from a gas at uniform temperature, whose molecules nevertheless move with very different velocities. Put it into a vessel with two compartments and make a small hole in the wall between them. Appoint “a doorkeeper very intelligent and exceedingly quick, with microscopic eyes, but still an essentially finite being”. He lets fast molecules go from $A$ to $B$ and slow ones from $B$ to $A$. So $B$ may be warmed and $A$ cooled “without any expenditure of work”. Maxwell compared the doorkeeper to a pointsman on a railway, and drew his moral: “The 2nd law of thermodynamics has the same degree of truth as the statement that if you throw a tumblerful of water into the sea, you cannot get the same tumblerful of water out again.”[^281-1]
 
-The two proposals in the letter differ in kind. The doorkeeper makes a succession of decisions. In the rain example there is a single intervention, and once made it is supposed to suffice for the rest of the history.
+The two proposals in the letter differ in kind. The doorkeeper acts again at each molecule, although Maxwell adds that he does “not see why even intelligence might not be dispensed with and the thing made self-acting.”[^281-1] In the rain example there is a single intervention, and once made it is supposed to suffice for the rest of the history.
 
 On Monday 16 February 1874 Sir William Thomson was in the chair at the Royal Society of Edinburgh. His own communication on the dissipation of energy was item 9. The account that he signed appeared in *Nature* on 9 April. It opens with a definition: “In abstract dynamics an instantaneous reversal of the motion of every moving particle of a system causes the system to move backwards, each particle of it along its old path, and at the same speed as before when again in the same position”. In the language of mathematics, he adds, a solution remains a solution when $t$ is changed into $-t$. In physical dynamics this perfect reversibility fails, and he lists why: friction of solids, imperfect fluidity of fluids, imperfect elasticity, conduction of heat, diffusion, chemical change, radiation and more. He had drawn the theory of the dissipation of energy from these failures twenty-three years earlier, and communicated it to the same Society in 1852.[^281-2]
 
-His question is what becomes of the failures if every agency in the list is itself molecular motion. “If, then, the motion of every particle of matter in the universe were precisely reversed at any instant, the course of nature would be simply reversed for ever after.” The bubble of foam at the foot of a waterfall would reunite and climb the fall, and boulders would recover from the mud the material needed to rebuild them. He sets aside what this would mean for living things and turns to the case of matter uninfluenced by life. He takes a bar of metal, varnished so that no heat enters or leaves, with one half at one temperature and the other half at another. The temperatures draw together, “but never in any finite time attaining perfectly” to uniformity. Suppose one waited until a difference could scarcely be detected. Which change, made just once, would suffice to restore it?[^281-3]
+His question is what becomes of the failures if every agency in the list is itself molecular motion. “If, then, the motion of every particle of matter in the universe were precisely reversed at any instant, the course of nature would be simply reversed for ever after.” The bubble of foam at the foot of a waterfall would reunite and climb the fall, and boulders would recover from the mud the material needed to rebuild them. He sets aside what this would mean for living things and turns to the case of matter uninfluenced by life. He takes a bar of metal, varnished so that no heat enters or leaves, with one half at one temperature and the other half at another. The temperatures draw together, “but never in any finite time attaining perfectly” to uniformity. For the reversal itself he passes from the bar to a gas. Suppose one waited until a difference of temperature in it could scarcely be detected. Which change, made just once, would suffice to restore the difference?[^281-3]
 
+
+<figure id="fig28-4" class="fig gallery">
+<a href="img/thomson-annan-c1900.jpg"><img src="img/thomson-annan-c1900.jpg" alt="William Thomson, Lord Kelvin, beside his marine compass binnacle. Photograph by T. &amp; R. Annan &amp; Sons, about 1900, restored by Adam Cuerden." width="1160" height="1500"></a>
+<figcaption><strong>Fig. 28.4.</strong> William Thomson, Lord Kelvin, beside his marine compass binnacle. Photograph by T. &amp; R. Annan &amp; Sons, about 1900, restored by Adam Cuerden. <a href="https://commons.wikimedia.org/wiki/File:Sir_William_Thomson,_Baron_Kelvin_by_T._%26_R._Annan_%26_Sons.jpg">Wikimedia Commons, Sir William Thomson, Baron Kelvin by T. &amp; R. Annan &amp; Sons</a></figcaption>
+</figure>
 ### Work
 
 #### Which data have to change
 
-<figure id="fig28-3" class="fig gallery">
+<figure id="fig28-5" class="fig gallery">
 <a href="img/thomson-1874-opening.jpg"><img src="img/thomson-1874-opening.jpg" alt="The first page of William Thomson’s signed article in Nature, 9 April 1874, with the abstract reversal argument in the lower half." width="1320" height="1903"></a>
-<figcaption><strong>Fig. 28.3.</strong> The first page of William Thomson’s signed article in Nature, 9 April 1874, with the abstract reversal argument in the lower half. <a href="https://archive.org/details/paper-doi-10_1038_009441c0/page/n0/mode/1up">Nature 9, p. 441</a></figcaption>
+<figcaption><strong>Fig. 28.5.</strong> The first page of William Thomson’s signed article in Nature, 9 April 1874, with the abstract reversal argument in the lower half. <a href="https://archive.org/details/paper-doi-10_1038_009441c0/page/n0/mode/1up">Nature 9, p. 441</a></figcaption>
 </figure>
 
 **Thomson’s mechanical argument.** In abstract dynamics, he says, each particle can retrace its path with its old speed at each position. In his gas example he waits for approximate equality of temperature, reverses every motion and waits again for an interval equal to the first. The unequal temperatures return. A thermometer reading at the instant of reversal would have given no warning of the change in prospect. The kinetic energies, even those of the individual particles, did not change when the velocities changed sign.[^281-3]
@@ -107,9 +117,9 @@ A reversal of velocities preserves a temperature profile inferred from kinetic e
 
 #### How often would a jar look separated?
 
-<figure id="fig28-4" class="fig gallery">
+<figure id="fig28-6" class="fig gallery">
 <a href="img/thomson-1874-signature.jpg"><img src="img/thomson-1874-signature.jpg" alt="The end of Thomson’s article: the appendix with the probability calculation and the signature." width="1320" height="1903"></a>
-<figcaption><strong>Fig. 28.4.</strong> The end of Thomson’s article: the appendix with the probability calculation and the signature. <a href="https://archive.org/details/paper-doi-10_1038_009441c0/page/n3/mode/1up">Nature 9, p. 444</a></figcaption>
+<figcaption><strong>Fig. 28.6.</strong> The end of Thomson’s article: the appendix with the probability calculation and the signature. <a href="https://archive.org/details/paper-doi-10_1038_009441c0/page/n3/mode/1up">Nature 9, p. 444</a></figcaption>
 </figure>
 
 **Thomson’s placement model.** A sealed glass jar of air holds, in his round numbers, $2\times10^{12}$ molecules of oxygen and $8\times10^{12}$ of nitrogen. “If examined any time in the infinitely distant future”, he asks, what are the odds against finding all the oxygen and none of the nitrogen in one stated fifth of the volume? His appendix states the assumption first. The sphere within which a molecule acts on its neighbours is infinitely small compared with the distance between them, so that the chance that one molecule is in a part $A$ of the vessel is $a/(a+b)$, “however many or few other molecules there may be in $A$ at the same time”. Imagine taking one look at the jar. Ignore excluded volume, and suppose each molecule has a uniform position independent of all the others. Call the two volumes $a,b$ and put $r=a/(a+b)$. Of $n$ molecules of one species, the probability that $i$ specified molecules are in the first portion and the rest in the second is $r^i(1-r)^{n-i}$. Choosing the $i$ labels gives $n(n-1)\cdots(n-i+1)$ choices in order, with $i!$ orders for each set. The events for different sets are disjoint. Thus
@@ -171,10 +181,10 @@ The appendix counts placements at one look. The body of the article goes further
 $$\Delta N_A=m-100,\qquad\Delta U_A=E_2-E_1,\qquad
 P_A=\frac{2U_A}{3V},\qquad T_A=\frac{2U_A}{3N_Ak_B}. \tag{28.14}$$
 
-Thomson requires the pressure to stay the same in $A$ and $B$. By the third relation in (28.14) that holds after every exchange, from an equal start, only if $E_1=E_2$. The words quoted say “less energy”. They are consistent with equal pressure if they mean less energy for each molecule, with equal totals. With that reading, after $r$ exchanges from $N_0$ molecules at temperature $T_0$ on each side,
+Thomson requires the pressure to stay the same in $A$ and $B$. By the third relation in (28.14) that holds after every exchange, from an equal start, only if $E_1=E_2$. The words quoted say “less energy”. Read as a statement about the totals, they give $E_2<E_1$, and the pressures then differ. They are consistent with equal pressure if they mean less energy for each molecule, with equal totals. With that reading, after $\ell$ exchanges from $N_0$ molecules at temperature $T_0$ on each side,
 
 $$\begin{aligned}
-&N_A=N_0+r(m-100),\quad N_B=2N_0-N_A,\\
+&N_A=N_0+\ell(m-100),\quad N_B=2N_0-N_A,\\
 &T_A=T_0\frac{N_0}{N_A},\quad T_B=T_0\frac{N_0}{N_B},\quad P_A=P_B.
 \end{aligned}\tag{28.15}$$
 
@@ -188,15 +198,19 @@ since $(2k)!\ge2^kk!$. By independence the mean of $e^{tD}$ is $\prod_a\cosh(te_
 
 $$\Pr\bigl(|D|>\delta U\bigr)\le2\exp\!\left(-\frac{\delta^2U^2}{2\sum_ae_a^2}\right). \tag{28.17}$$
 
-For energies drawn from Maxwell's distribution, $e=k_BT\,\chi/2$ where $\chi$ is a sum of three squared standard normal variables. It has mean $\tfrac32k_BT$ and mean square $\tfrac{15}{4}(k_BT)^2$. For large $N$ the averages of $e_a$ and $e_a^2$ approach these values, so $U^2/\sum e_a^2$ approaches $3N/5$ and the bound approaches $2e^{-3N\delta^2/10}$. “Nine-tenths” of the energy in one half is $\delta=0.8$, for which the exponent is $-0.192N$. “Six-tenths” is $\delta=0.2$, with exponent $-0.012N$. At $N=10^4$ the two bounds are $2e^{-1920}$ and $2e^{-120}$. Thomson's judgment that the first happens enormously less often than the second is correct for the probabilities at one look.[^281-9]
+For energies drawn from Maxwell's distribution, $e=k_BT\,\chi/2$ where $\chi$ is a sum of three squared standard normal variables. It has mean $\tfrac32k_BT$ and mean square $\tfrac{15}{4}(k_BT)^2$. For large $N$ the averages of $e_a$ and $e_a^2$ approach these values, so $U^2/(N\sum e_a^2)$ approaches $3/5$, and the exponent of the bound divided by $N$ approaches $-3\delta^2/10$. The bound is then about $2e^{-3N\delta^2/10}$. “Nine-tenths” of the energy in one half is $\delta=0.8$, for which the exponent is $-0.192N$. “Six-tenths” is $\delta=0.2$, with exponent $-0.012N$. At $N=10^4$ the two bounds are $2e^{-1920}$ and $2e^{-120}$. Two upper bounds do not compare two probabilities. The second also needs a lower bound. Let $\mathsf H$ be the $h=\lfloor0.2N\rfloor+1$ molecules of largest energy. Their mean energy is at least $U/N$, so their total exceeds $0.2U$. With chance $2^{-h}$ all of them are in the first half. By symmetry the signed sum of the other energies is then nonnegative with chance at least $\tfrac12$, so that $D>0.2U$. Counting both signs,
 
-**Coming back.** He also asserts that if any finite number of perfectly elastic molecules be left long enough in a rigid vessel, such an inequality “must happen over and over again”. A modern argument gives a related statement. Let $\mathsf X$ be the set of states with the given energy, of finite measure $\mu$, and let $\mathcal T$ be the motion over a fixed time, which preserves $\mu$ (§28.8 derives this property for smooth forces and flat walls, with a steep smooth repulsion in place of each contact between balls or with a curved wall). Take a set $\mathsf A$ of states and let $\mathsf B$ be those states of $\mathsf A$ that never return to $\mathsf A$ at any later multiple of that time. No two of the sets $\mathsf B,\mathcal T^{-1}\mathsf B,\mathcal T^{-2}\mathsf B,\ldots$ overlap: a common point of the $j$th and $k$th, $j<k$, would give a point of $\mathsf B$ that returns to $\mathsf B$ after $k-j$ steps. All have measure $\mu(\mathsf B)$, so for every $n$
+$$\Pr(|D|>0.2U)\ge2^{-h}\ge2^{-(0.2N+1)}.$$
+
+Since $0.2\log2=0.1386$ is less than $0.192$, division of the upper bound for nine-tenths by this lower bound gives, for large $N$ and the Maxwell energies, a ratio of at most about $4e^{-(0.192-0.1386)N}=4e^{-0.0534N}$. At $N=10^4$ this is about $4e^{-534}$. Thomson's judgment that the first happens enormously less often than the second is therefore correct for the probabilities at one look.[^281-9]
+
+**Coming back.** He also asserts that if any finite number of perfectly elastic molecules be left long enough in a rigid vessel, such an inequality “must happen over and over again”. A modern argument gives a related statement. Let $\mathsf X$ be the set of states with the given energy, of finite measure $\mu$, and let $\mathcal T$ be the motion over a fixed time, which preserves $\mu$ (§28.8 derives this property for smooth forces, and for flat walls with free motion near them, with a steep smooth repulsion in place of each contact between balls or with a curved wall). Take a set $\mathsf A$ of states and let $\mathsf B$ be those states of $\mathsf A$ that never return to $\mathsf A$ at any later multiple of that time. No two of the sets $\mathsf B,\mathcal T^{-1}\mathsf B,\mathcal T^{-2}\mathsf B,\ldots$ overlap: a common point of the $j$th and $k$th, $j<k$, would give a point of $\mathsf B$ that returns to $\mathsf B$ after $k-j$ steps. All have measure $\mu(\mathsf B)$, so for every $n$
 
 $$n\,\mu(\mathsf B)\le\mu(\mathsf X)<\infty,\qquad\text{hence}\quad\mu(\mathsf B)=0. \tag{28.18}$$
 
-Almost every start in $\mathsf A$ returns to $\mathsf A$. This is less than Thomson's sentence. It returns a state to a region that it has already occupied. It does not take a gas that starts uniform into the region where nine-tenths of the energy is in one half. That further step needs a premise about which regions one history visits.
+Almost every start in $\mathsf A$ returns to $\mathsf A$. Apply (28.18) with $\mathcal T^k$ in place of $\mathcal T$, for each $k$. Almost every start in $\mathsf A$ then returns after arbitrarily long times, and so infinitely often. This is less than Thomson's sentence. It returns a state to a region that it has already occupied. It does not take a gas that starts uniform into the region where nine-tenths of the energy is in one half. That further step needs a premise about which regions one history visits.
 
-**A thousand years and a million.** Of the iron bar he says that it is very improbable that in 1,000 years one half will of itself become warmer than the other by a degree, and that the chance of its happening before a million years pass is 1,000 times as great. Suppose the history could be cut into independent periods of 1,000 years, each with the same small chance $p$. The chance of at least one occurrence in $k$ periods is $1-(1-p)^k$. Induction on $k$ and inclusion and exclusion give
+**A thousand years and a million.** Of the iron bar he says that it is very improbable that in 1,000 years one half will of itself become warmer than the other by a degree, that the chance of its happening before a million years pass is 1,000 times as great, and “that it certainly will happen in the course of some very long time”. Suppose the history could be cut into independent periods of 1,000 years, each with the same small chance $p$. The chance of at least one occurrence in $k$ periods is $1-(1-p)^k$. Induction on $k$ and inclusion and exclusion give
 
 $$kp-\binom k2p^2\le1-(1-p)^k\le kp. \tag{28.19}$$
 
@@ -206,13 +220,18 @@ With $k=1000$ the factor is 1,000 to within a relative error below $500p$. The i
 
 ### Consequence
 
-Thomson went on record with the possibility of an unequal distribution returning after apparent equalization. On 27 January 1876 Josef Loschmidt presented a paper in Vienna with a particularly economical choice of initial data. All his atoms were at rest. He had raised just one of them to the top of a vessel. If the operation (28.2) worked, even a second reversal would be superfluous. What could a column of gas under gravity tell an observer about the choice of initial data? Section 28.2 takes up Loschmidt’s diagram.[^281-11]
+<figure id="fig28-7" class="fig gallery">
+<a href="img/tait-reid-nationalgalleries.jpg"><img src="img/tait-reid-nationalgalleries.jpg" alt="Peter Guthrie Tait. Painting by George Reid (died 1913), undated; National Galleries of Scotland." width="554" height="800"></a>
+<figcaption><strong>Fig. 28.7.</strong> Peter Guthrie Tait. Painting by George Reid (died 1913), undated; National Galleries of Scotland. <a href="https://commons.wikimedia.org/wiki/File:George_Reid_(1841-1913)_-_Professor_Peter_Guthrie_Tait_(1831%E2%80%931901),_Physicist_-_PG_600_-_National_Galleries_of_Scotland.jpg">Wikimedia Commons, George Reid (1841-1913) – Professor Peter Guthrie Tait (1831–1901) – PG 600</a></figcaption>
+</figure>
+
+Thomson went on record with the possibility of an unequal distribution returning after apparent equalization. On 27 January 1876 Josef Loschmidt presented a paper in Vienna with a particularly economical choice of initial data. All his atoms were at rest. In his example just one of them starts at the top of a vessel. If the operation (28.2) worked, even a second reversal would be superfluous. What could a column of gas under gravity tell an observer about the choice of initial data? Section 28.2 takes up Loschmidt’s diagram.[^281-11]
 
 ## 28.2 Vienna, 27 January 1876. A column under gravity
 
 ### Situation
 
-The man who raised one atom to the top of a vessel had worked with Boltzmann. On 10 March 1870 the Vienna Academy received Josef Loschmidt's experiments on the diffusion of gases. Under one of its tables stands a footnote on the trial runs: “Bei diesen Vorversuchen hatte ich mich der thätigen Unterstützung des Hern Dr. L. Boltzmann zu erfreuen” (in this book's translation, “In these preliminary trials I had the benefit of Dr L. Boltzmann's active assistance”).[^282-1] A published inventory of Boltzmann's correspondence lists a letter from him to Loschmidt, sent from Vienna on 25 November 1875, 63 days before the gravity paper was presented. The entry gives the writer, the recipient, the place and the date. The letter's text was not available for this book, and nothing is known here about its subject.[^282-2] Twenty years later, in a memorial address of 29 October 1895, Boltzmann called Loschmidt “einem meiner teuersten Freunde” (“one of my dearest friends”, this book's translation) and remembered an evening on which Loschmidt had sketched his diffusion apparatus on the back of a ten-gulden note.[^282-3] These three witnesses record help with an experiment, the existence of a letter and a later memory. None of them records a word about reversal.
+The man who imagined one atom raised to the top of a vessel had worked with Boltzmann. On 10 March 1870 the Vienna Academy received Josef Loschmidt's experiments on the diffusion of gases. Below the table of its trial runs Loschmidt wrote: “Bei diesen Vorversuchen hatte ich mich der thätigen Unterstützung des Hern Dr. L. Boltzmann zu erfreuen” (in this book's translation, “In these preliminary trials I had the benefit of Dr L. Boltzmann's active assistance”).[^282-1] A published inventory of Boltzmann's correspondence lists a letter from him to Loschmidt, sent from Vienna on 25 November 1875, 63 days before the gravity paper was presented. The entry gives the writer, the recipient, the place and the date. The letter's text was not available for this book, and nothing is known here about its subject.[^282-2] Twenty years later, in a memorial address of 29 October 1895, Boltzmann spoke of Loschmidt as one of his dearest friends and told how the diffusion apparatus had once been sketched for him on a banknote (Chapter 23, §23.8). In the same address he recalled that Loschmidt had been much occupied with “die Idee des Umkehrens alles Geschehens” (“the idea of reversing everything that happens”, this book's translation). On another occasion, he said, Loschmidt had imagined tiny intelligent beings, like the doorkeeper of §28.1, that could separate the slow molecules of a gas from the fast ones. A lively quarrel between the two friends followed, and Stefan listened in silence.[^282-3] These are memories set down many years after the events. The passage gives no date for the quarrel and reports no exchange between the two men about the reversal of velocities.
 
 The question of the column was older than the paper. Did a gas at rest under gravity settle at one temperature at every height, or did gravity leave the top colder than the bottom? On 23 October 1873 the journal *Nature* carried two signed pieces by Maxwell on it. One was a letter on the column, prompted by Principal Guthrie's correspondence in the same journal. The other was a short paper, “On the Final State of a System of Molecules in Motion Subject to Forces of Any Kind”. In the letter Maxwell wrote that “a far more direct and general method was suggested to me by the investigation of Dr. Ludwig Boltzmann”, gave the reference to Boltzmann's Vienna paper of 8 October 1868, and ended: “I am greatly indebted to Boltzmann for the method used in the latter part of the sketch of the general investigation”.[^282-4]
 
@@ -220,9 +239,9 @@ The question of the column was older than the paper. Did a gas at rest under gra
 
 #### Maxwell's permanent state
 
-<figure id="fig28-5" class="fig gallery">
+<figure id="fig28-8" class="fig gallery">
 <a href="img/maxwell-gravity-1873.jpg"><img src="img/maxwell-gravity-1873.jpg" alt="The first page of the printing of Maxwell’s paper on the final state in Nature, 23 October 1873, with its series of equations." width="1320" height="1840"></a>
-<figcaption><strong>Fig. 28.5.</strong> The first page of the printing of Maxwell’s paper on the final state in Nature, 23 October 1873, with its series of equations. <a href="https://archive.org/details/paper-doi-10_1038_008537a0/page/n0/mode/1up">Nature 8, p. 537</a></figcaption>
+<figcaption><strong>Fig. 28.8.</strong> The first page of the printing of Maxwell’s paper on the final state in Nature, 23 October 1873, with its series of equations. <a href="https://archive.org/details/paper-doi-10_1038_008537a0/page/n0/mode/1up">Nature 8, p. 537</a></figcaption>
 </figure>
 
 **The argument as printed.** Maxwell takes perfectly elastic molecules of several kinds in a vessel with elastic sides. Each kind is acted on by forces that have a potential, which may differ from kind to kind. “Forces of any kind” in the title must be read with that condition. For a permanent state he requires that as many pairs pass from the velocities $V_1,V_2$ to $V_1',V_2'$ as pass back. With $f_1,f_2$ the densities of velocities for two kinds, this is $f_1f_2=f_1'f_2'$. The only relation he uses between the velocities before and after is the conservation of kinetic energy. He concludes that the logarithm of each $f$ is linear in the square of the speed. In the symbols of his equation (12), the number of molecules of one kind, of mass $M$, in a cell of position and velocity is
@@ -251,9 +270,14 @@ $$\left\langle \tfrac12M|\mathbf v|^2\right\rangle=\frac{3}{-4A},\qquad
 
 The page prints $-3/(2A)$ for the mean kinetic energy, twice the value in (28.64). That printed number is the mean of $M|\mathbf v|^2$. Equation (21) of the paper prints $(-\pi/A)^{3/2}$, without the mass. Neither slip touches the argument about height. The missing factor $M^{-3/2}$ does not depend on $z$ and is absorbed into the constant for each kind, and the mean energy remains a fixed multiple of $1/(-A)$.[^282-7]
 
+
+<figure id="fig28-9" class="fig gallery">
+<a href="img/maxwell-katherine-1869.jpg"><img src="img/maxwell-katherine-1869.jpg" alt="Katherine Clerk Maxwell, 1869, cropped from a photograph of her and James Clerk Maxwell. Photographer unknown." width="149" height="172"></a>
+<figcaption><strong>Fig. 28.9.</strong> Katherine Clerk Maxwell, 1869, cropped from a photograph of her and James Clerk Maxwell. Photographer unknown. <a href="https://commons.wikimedia.org/wiki/File:KatherineClerkMaxwell-1869.jpg">Wikimedia Commons, KatherineClerkMaxwell-1869</a></figcaption>
+</figure>
 #### Loschmidt's objection and his vessel
 
-Loschmidt's paper, “Über den Zustand des Wärmegleichgewichtes eines Systems von Körpern mit Rücksicht auf die Schwerkraft”, was presented on Thursday 27 January 1876. Its target on these pages is an earlier work, Maxwell's paper of 1868 in the *Philosophical Magazine*. A footnote on p. 137 names that paper's equations (22) and (23), the pair balance and the energy relation, on p. 187. Loschmidt's complaint is that the distribution of velocities had been derived for molecules that move in straight lines between collisions, while gravity bends their paths into parabolas. “Man ist also nicht berechtigt”, he writes, to apply a law derived on the supposition that no external forces act to a problem whose whole point is to find the influence of gravity (“One is therefore not entitled”, this book's translation).[^282-8] Equations (28.62) and (28.63) include the force during the free flight. They are the kind of step the objection asks for, under the assumption that the density has the form (28.61) at each height.
+Loschmidt's paper, “Über den Zustand des Wärmegleichgewichtes eines Systems von Körpern mit Rücksicht auf die Schwerkraft”, was presented on Thursday 27 January 1876. Its target on these pages is an earlier work, Maxwell's “On the Dynamical Theory of Gases” of 1866–67, which Loschmidt cites in the *Philosophical Magazine* printing of 1868. A footnote on p. 137 names equations (22) and (23), the pair balance and the energy relation, on p. 187 of that printing. Loschmidt's complaint is that the distribution of velocities had been derived for molecules that move in straight lines between collisions, while gravity bends their paths into parabolas. “Man ist also nicht berechtigt”, he writes, to apply a law derived on the supposition that no external forces act to a problem whose whole point is to find the influence of gravity (“One is therefore not entitled”, this book's translation).[^282-8] Equations (28.62) and (28.63) include the force during the free flight. They are the kind of step the objection asks for, under the assumption that the density has the form (28.61) at each height.
 
 He then builds an example. Figure 9 is a vessel $ABCD$ holding $n$ equal atoms of mass $m$, with elastic-sphere forces between atoms and walls and gravity as the only external force. This book writes $N$ for his $n$. One atom $m_1$ is lifted to the upper wall $AB$, “während die übrigen n—1 auf den Boden des Gefässes zerstreut in absoluter Ruhe liegen bleiben” (“while the remaining $n-1$ stay scattered on the floor of the vessel in absolute rest”, this book's translation). The first atom is let fall with initial velocity zero from the height $h$. The point of release is chosen so that $m_1$ strikes a second atom $m_2$ off centre. The kinetic energy $mgh$ is divided between them, both rise in parabolas, they fall back and strike others, until all $N$ atoms cross the vessel in all directions.[^282-9]
 
@@ -268,7 +292,7 @@ $$\frac{mc^2}{2}=\frac1\tau\int_0^\tau\frac{mv^2}{2}\,dt,\qquad
 
 The calligraphic $\mathcal N$ is this book's letter for the second count, printed as $N$ on the page. The two averages are taken over different sets: the first follows one atom through time, the second collects crossings of a level.[^282-10]
 
-He argues from the top downward. In the uppermost layer the mean of the second kind must be zero, because one atom reaches height $h$ only if all the others lie motionless on the floor at that moment and that atom moves exactly vertically. He judges that once $N$ is much larger than one, “niemals ein Atom an jene Grenze hinauf gelangen werde” (“no atom will ever get up to that boundary”, this book's translation). A lower plane then serves as the upper limit of what atoms reach. There the mean is again to be set to zero, so that in a thin layer of thickness $\Delta z$ just below it the mean takes “einen Werth von der Grössenordnung Δz” (“a value of the order of $\Delta z$”).[^282-11] The argument uses the fact that the atoms in this vessel share a limited store of energy. A distribution of the form (28.61) has no largest speed and no highest height.
+He argues from the top downward. In the uppermost layer the mean of the second kind must be zero, because one atom reaches height $h$ only if all the others lie motionless on the floor at that moment and that atom moves exactly vertically. He judges it very probable that, once $N$ is much larger than one, “niemals ein Atom an jene Grenze hinauf gelangen werde” (“no atom will ever get up to that boundary”, this book's translation). A lower plane then serves as the upper limit of what atoms reach. There the mean is again to be set to zero, so that in a thin layer of thickness $\Delta z$ just below it the mean takes “einen Werth von der Grössenordnung Δz” (“a value of the order of $\Delta z$”).[^282-11] The argument uses the fact that the atoms in this vessel share a limited store of energy. A distribution of the form (28.61) has no largest speed and no highest height.
 
 #### The column at a fixed temperature
 
@@ -383,7 +407,7 @@ which is again linear in height and tends to $2k_BT$ for large $N$. For $N=1$ it
 
 #### The proposed law and what became of it
 
-On p. 140 Loschmidt puts forward a general law for the dependence of temperature on height, “wenn auch zunächst nur als Hypothese” (“even if at first only as a hypothesis”, this book's translation). He adds that it must seem questionable whether any such general law exists in nature. If one is to be set up, he chooses
+On p. 140 Loschmidt puts forward a general law for the dependence of temperature on height, “wenn auch zunächst nur als Hypothese” (“even if at first only as a hypothesis”, this book's translation). He adds that it must seem questionable whether any such general law exists in nature. If one is to be set up on trial, he sees little choice but the law that has held in his special cases,
 
 $$T_z=T_0+az, \tag{28.84}$$
 
@@ -391,7 +415,7 @@ with $T_0$ the absolute temperature at the highest boundary of the body, $z$ cou
 
 Equation (28.78) has this form, with $T_0=0$ and $a=2mg/[k_B(5N-2)]$. The resemblance has a definite limit. The coefficient in (28.78) depends on the number of atoms as well as on their mass and tends to zero for a body of ordinary size. The calculation therefore supports a gradient in a vessel of a few atoms under an assumed weighting. It does not establish (28.84) for a gas or a solid.
 
-The series continued, and Loschmidt's position changed in stages. This looks past the date of the episode. On 9 March 1876, in the second part, he set out to show that for a gas under external forces not only Maxwell's proof but the theorem itself must be rejected, starting from a treatment that S. H. Burbury had printed in *Nature* during a dispute with R. C. Nichols.[^282-13] The fourth part, presented on 5 July 1877, is more reserved. He states that he had aimed to show an effect of gravity on thermal equilibrium, that the proof could be carried out for certain systems such as crystals, and that for gases “ist ein solcher Nachweis bis jetzt nicht gelungen” (“such a proof has not succeeded up to now”, this book's translation). He then examines two papers by Boltzmann. His second conclusion is that equal temperature in all layers is not guaranteed by Boltzmann's formula, because one must assume in addition that the limits of the molecular velocities are the same throughout the gas: “Diese Annahme aber ist für Systeme mit wenig Molecülen unzulässig, für solche mit vielen nicht erwiesen” (“This assumption is inadmissible for systems with few molecules and not proven for those with many”).[^282-14] Equations (28.75) to (28.79) separate the two halves of that sentence under the fixed-energy weighting. With few atoms the limit $\sqrt{2(E-mgz)/m}$ does vary with height and affects the mean. With many, the limit still varies, but its effect on the distribution at a fixed height vanishes.
+The series continued, and Loschmidt's position changed in stages. This looks past the date of the episode. On 9 March 1876, in the second part, he set out to show that for a gas under external forces not only Maxwell's proof but the theorem itself must be rejected, starting from a treatment that S. H. Burbury had printed in *Nature* during a dispute with R. C. Nichols.[^282-13] The fourth part, presented on 5 July 1877, is more reserved. He states that he had aimed to show an effect of gravity on thermal equilibrium, that the proof could be carried out for certain systems such as crystals, and that for gases “ist ein solcher Nachweis bis jetzt nicht gelungen” (“such a proof has not succeeded up to now”, this book's translation). He then examines two papers by Boltzmann. His second conclusion is that equal temperature in all layers is not guaranteed by Boltzmann's formula, because one must assume in addition that the limits of the molecular velocities are the same throughout the gas: “Diese Annahme aber ist für Systeme mit wenig Molecülen unzulässig, für solche mit vielen nicht erwiesen” (“This assumption is inadmissible for systems with few molecules and not proven for those with many”).[^282-14] Equations (28.75) to (28.79) separate the two halves of that sentence under the fixed-energy weighting. With few atoms the limit $\sqrt{2(E-mgz)/m}$ does vary with height and affects the mean. With many, the limit still varies, but its effect on the distribution at a fixed height vanishes. By (28.75) the density of $\mathbf p$ at height $z$ is proportional to $(1-K/W)^{(5N-7)/2}$ for $K\le W$. With $E=\tfrac52Nk_BT$ one has $W=\tfrac52Nk_BT-mgz$ and $(5N-7)/(2W)\to1/(k_BT)$. The factor therefore tends to $e^{-K/(k_BT)}$, the Maxwell factor, at every height.
 
 #### Turning the velocities round
 
@@ -417,26 +441,31 @@ The struck atom takes $16/25$ of the fall's kinetic energy. It reaches the floor
 | 1 | $847/3000$ | $123/1000$ | $12/25$ | $13/50$ |
 | 2 | $-6/25$ | $3149/15000$ | $-12/25$ | $37/150$ |
 
-The horizontal position is measured from the lower atom's starting line. Negate the four velocity entries and run the same rules for $3/2$ time units. The events occur in the opposite order: the two floor impacts, the pair collision, then the lower atom's earlier hops. The run ends with the upper atom at rest at its release point, at height $74/125$, and the lower atom in the reversed phase of its hopping. All coordinates agree exactly, because the computation uses fractions and square roots of perfect squares. The total energy is $706/1125$ throughout. A computation in rounded decimals would return only approximately, and in a many-atom gas the errors would grow at each collision. Exactness is a property of the stipulated mechanics.
+The horizontal position is measured from the lower atom's starting line. Negate the four velocity entries and run the same rules for $3/2$ time units. The events occur in the opposite order: the two floor impacts, the pair collision, then the lower atom's earlier hops. The run ends with the upper atom at rest at its release point, at height $74/125$, and the lower atom in the reversed phase of its hopping. All coordinates agree exactly, because the computation uses fractions and square roots of perfect squares. The total energy is $706/1125$ throughout. A computation in rounded decimals would return only approximately, and in a many-atom gas the errors can be expected to grow at each collision. Exactness is a property of the stipulated mechanics.
 
 The energy of the two atoms makes the earlier sampling results concrete. The struck atom left the collision with the larger share and the falling atom with the smaller. A reversal at that moment sends both shares back into one atom.
 
 
-<figure id="fig28-6" class="fig drawn">
+<figure id="fig28-10" class="fig drawn">
 <a href="fig/two-atom-reversal.svg"><img src="fig/two-atom-reversal.svg" alt="Heights and vertical velocities of two atoms against time. At time 1.5 all velocities are reversed and each height curve retraces itself as a mirror image." width="600" height="700"></a>
-<figcaption><strong>Fig. 28.6.</strong> Modern reconstruction of the two-atom run of §28.2: two point centres in a plane with g = 1, m = 1, a contact distance D = 127/1800 and an elastic floor, computed from free fall and one collision, (28.85)–(28.86). Momenta are reversed at t = 1.5. The upper atom is back at rest at height 74/125 at t = 3. </figcaption>
+<figcaption><strong>Fig. 28.10.</strong> Modern reconstruction of the two-atom run of §28.2: two point centres in a plane with g = 1, m = 1, a contact distance D = 127/1800 and an elastic floor, computed from free fall and one collision, (28.85)–(28.86). Momenta are reversed at t = 1.5. The upper atom is back at rest at height 74/125 at t = 3. </figcaption>
 </figure>
 ### Consequence
 
 Maxwell's distribution is preserved by the column's dynamics and gives one temperature at all heights. Loschmidt's vessel begins at a state that such a distribution would give very little weight, and the mechanics runs from it and back to it. Nothing in the first result conflicts with the second: one concerns a distribution over many states, the other a single history. Under a fixed total energy a few atoms do show a mean kinetic energy that falls with height, and the effect vanishes for many.
 
-Loschmidt ends the page with a wider claim. In any system the whole course of events must run backward if all velocities are momentarily reversed. The famous problem of undoing what has happened, he writes, has thereby received no solution but a simple formulation, the instruction “die momentanen Geschwindigkeiten aller Atome des Universums plötzlich umzukehren” (“suddenly to reverse the momentary velocities of all atoms in the universe”, this book's translation). The claim is conditional on forces that reverse, as §28.1 showed, and no observation accompanies it. Its force is logical. An argument that concluded from the laws of motion alone that a gas must approach equilibrium would apply to the reversed state too. Boltzmann read it, and on 11 January 1877 he put before the Academy a reply that names Loschmidt and calls the idea “äusserst scharfsinnig erdacht” (“exceptionally penetrating”). Section 28.3 takes up that argument.[^282-16]
+Loschmidt ends the page with a wider claim. In any system the whole course of events must run backward if all velocities are momentarily reversed. The famous problem of undoing what has happened, he writes, has thereby received no solution but a simple formulation, the instruction “die momentanen Geschwindigkeiten aller Atome des Universums plötzlich umzukehren” (“suddenly to reverse the momentary velocities of all atoms in the universe”, this book's translation). The claim is conditional on forces that reverse, as §28.1 showed, and no observation accompanies it. An argument that concluded from the laws of motion alone that a gas must approach equilibrium would apply to the reversed state too. Boltzmann read it, and the Academy entered at its session of 11 January 1877 a reply, sent from Graz, that names Loschmidt and calls the idea “äusserst scharfsinnig erdacht” (“exceptionally penetrating”). Section 28.3 takes up that argument.[^282-16]
 
 ## 28.3 Vienna, January 1877. The exceptional initial condition
 
 ### Situation
 
-The minutes of the Vienna Academy for 11 January 1877 begin their second section with a paper sent by post: “Das c. M. Herr Prof. Ludwig Boltzmann in Graz übersendet eine Abhandlung” (“Corresponding member Prof. Ludwig Boltzmann in Graz sends in a paper”, this book's translation).[^283-1] The author had moved. A catalogue of the University of Graz dates Boltzmann's second appointment there, to a chair of general and experimental physics, 18 August 1876, 146 days before the meeting.[^283-2] The paper offers remarks on several problems in the mechanical theory of heat. Its first problem is the specific heat of a liquid in contact with its saturated vapour. The second, which begins on p. 67, is Loschmidt's theorem.
+<figure id="fig28-11" class="fig gallery">
+<a href="img/boltzmann-fenzl-lithograph-1898.jpg"><img src="img/boltzmann-fenzl-lithograph-1898.jpg" alt="Ludwig Boltzmann. Lithograph by Rudolf Fenzl, 1898." width="448" height="647"></a>
+<figcaption><strong>Fig. 28.11.</strong> Ludwig Boltzmann. Lithograph by Rudolf Fenzl, 1898. <a href="https://commons.wikimedia.org/wiki/File:Ludwig_Boltzmann_1898.jpg">Wikimedia Commons, Ludwig Boltzmann 1898.jpg</a></figcaption>
+</figure>
+
+The minutes of the second session of the Vienna Academy in 1877, on 11 January, enter a paper sent in from Graz: “Das c. M. Herr Prof. Ludwig Boltzmann in Graz übersendet eine Abhandlung” (“Corresponding member Prof. Ludwig Boltzmann in Graz sends in a paper”, this book's translation).[^283-1] The author had moved. A catalogue of the University of Graz dates to 18 August 1876 Boltzmann's second appointment there, to a chair of general and experimental physics, 146 days before the meeting.[^283-2] The paper offers remarks on several problems in the mechanical theory of heat. Its first problem is the specific heat of a liquid in contact with its saturated vapor. The second, which begins on p. 67, is Loschmidt's theorem.
 
 Loschmidt's first paper on the column under gravity had been presented 350 days earlier. A third part followed the reply by 28 days, on 8 February 1877. So Boltzmann was answering a series still in progress, and he was selective. He took up one passage of it, the reversal of all velocities. He introduces the author by name and says why the page needs to be written out again:
 
@@ -479,7 +508,7 @@ $$\int_0^\tau\frac{\dot Q_R(s)}{T_R(s)}\,ds=-\int_0^\tau\frac{\dot Q(\tau-s)}{T(
 
 The change of variable is $t=\tau-s$. If the heat came from other interacting bodies their states must be included in $z$. Turning one body's velocities while leaving the other bodies as they were does not in general implement (28.122). That is the purpose of Boltzmann's footnote on the material points of the universe.
 
-One difference from Chapter 18 has to be kept in view. Boltzmann writes the integral for a process without saying that it is closed. The inequality of Chapter 18 bounds $\oint\delta Q/T$ above by zero for a cycle, with the heat entering through the boundary at the boundary temperature. For an open process the bound uses the entropy difference between the ends. An integral from one endpoint to another may have either sign without any violation of the second law. The sign change (28.123) does produce a violation when the forward process is an irreversible cycle, whose integral is strictly negative. Boltzmann does not say on these pages which convention for the heat and which temperature he intends for an open process.
+One difference from Chapter 18 has to be kept in view. Boltzmann writes the integral for a process without saying that it is closed. The inequality of Chapter 18 bounds $\oint\delta Q/T$ above by zero for a cycle, with the heat entering through the boundary at the boundary temperature. For an open process the bound uses the entropy difference between the ends. An integral from one endpoint to another may have either sign without any violation of the second law. The sign change (28.123) does produce a violation when the forward process is an irreversible cycle, whose integral is strictly negative. It also produces one when the forward process is open and strictly irreversible. There $\int\delta Q/T<\Delta S$. The replay then has $\int\delta Q/T>-\Delta S$, although its entropy change is $-\Delta S$. Boltzmann does not say on these pages which convention for the heat and which temperature he intends for an open process.
 
 #### What cannot follow from the forces
 
@@ -489,7 +518,7 @@ Boltzmann says that a proof “muss also vergeblich sein” (“must then be fut
 
 **Proof.** Fix $z$ and $t>0$, and apply the hypothesis to the starting point $\mathcal R\Phi_tz$. After time $t$ this point has moved to $\Phi_t\mathcal R\Phi_tz=\mathcal Rz$, by (28.121). So $S(\mathcal Rz)\ge S(\mathcal R\Phi_tz)$. Evenness removes both reversals and gives $S(z)\ge S(\Phi_tz)$. Together with the hypothesis this is equality.
 
-The theorem uses (28.121) and evenness only. It covers any count of molecules in cells, any function of squared speeds, and any entropy built from such data. It leaves two escapes. A law of increase may hold for most states rather than all of them, or it may hold for a description that is not a function of the exact state. Boltzmann takes the first.
+The theorem uses (28.121) and evenness only. It covers any count of molecules in cells, any function of squared speeds, and any entropy built from such data. A function that is not even escapes it: for free particles in unbounded space $\sum_i\mathbf q_i\cdot\mathbf p_i$ never decreases. An entropy built from positions and speeds is even, and for such a function two escapes remain. A law of increase may hold for most states rather than all of them, or it may hold for a description that is not a function of the exact state. Boltzmann takes the first.
 
 #### The balls and the lottery
 
@@ -503,9 +532,9 @@ The lottery separates the chance of one draw from the chance of a class of draws
 
 The rest of p. 71 applies this to histories. It cannot be proved, he says, that a mixture must become uniform from every start. What can be proved is
 
-> “dass unendlich vielmal mehr Anfangszustände nach Verlauf einer bestimmten längeren Zeit zu einer gleichförmigen, als zu einer ungleichförmigen Zustandsvertheilung führen”
+> “dass unendlich vielmal mehr Anfangszustände nach Verlauf einer bestimmten längeren Zeit zu einer gleichförmigen, als zu einer ungleichförmigen Zustandsvertheilung führen und dass auch im letzteren Falle nach Verlauf einer noch längeren Zeit die Zustandsvertheilung wieder gleichförmig wird”
 
-“that infinitely many times more initial states lead, after a certain longer time, to a uniform than to a nonuniform distribution of states” (this book's translation). Then comes the step in which Loschmidt's theorem changes sides. There are far more uniform than nonuniform states. So the states that follow, after time $t_1$, upon uniform ones are far more numerous than those that follow upon nonuniform ones. And it is the latter that, according to Loschmidt, have to be chosen as starting conditions if a nonuniform state is to appear after $t_1$. The theorem that produces the exceptional starts also shows how few they are.[^283-7]
+“that infinitely many times more initial states lead, after a certain longer time, to a uniform than to a nonuniform distribution of states, and that in the latter case too, after a still longer time, the distribution of states becomes uniform again” (this book's translation). Then comes the step in which Loschmidt's theorem changes sides. There are far more uniform than nonuniform states. So the states that follow, after time $t_1$, upon uniform ones are far more numerous than those that follow upon nonuniform ones. And it is the latter that, according to Loschmidt, have to be chosen as starting conditions if a nonuniform state is to appear after $t_1$. The theorem that produces the exceptional starts also shows how few they are.[^283-7]
 
 #### The same choices counted
 
@@ -544,7 +573,7 @@ $$\mu\{z:f_\Theta(z)\ge c\}\le\mu(\mathcal N)/c. \tag{28.128}$$
 
 If $\mu(\mathcal N)=10^{-12}$, at most one start in $10^{9}$ spends as much as a thousandth of any given period in $\mathcal N$.
 
-**What the count leaves open.** Equations (28.126)–(28.128) speak about all starts, or about uniform ones. The case in which a law of approach is wanted is the other one. A gas is prepared in $\mathcal N$ and one asks for $\Pr(z_t\in\mathcal U\mid z_0\in\mathcal N)$. No bound follows, because $\mathcal N$ is the small set. A counterexample is at hand. Let all balls move parallel to the partition between the halves, or stand still. The measure is preserved, uniform arrangements predominate, and a gas that starts in the left half stays there. The same holds if the motion conserves any quantity that keeps the state in $\mathcal N$. Boltzmann's sentence about the longer time asserts for his balls what the count alone does not supply. A proof would need a property of the motion. This is the first gap in the argument. The second is the unnamed measure.
+**What the count leaves open.** Equations (28.126)–(28.128) speak about all starts, or about uniform ones. The case in which a law of approach is wanted is the other one. A gas is prepared in $\mathcal N$ and one asks for $\Pr(z_t\in\mathcal U\mid z_0\in\mathcal N)$. No bound follows, because $\mathcal N$ is the small set. A counterexample is at hand if the collisions are dropped. Let the balls be points that do not act on one another, in a rectangular box, and let every velocity be parallel to the partition. Give equal weight to all positions, and to the velocities a weight that depends only on the speed. The walls reflect as before. The motion and reversal preserve this measure, uniform arrangements predominate, and a gas that starts in the left half stays there. The same holds if a motion conserves any quantity that keeps the state in $\mathcal N$. For elastic balls of finite size an off-center collision turns such a velocity across the partition. The example therefore shows that the premises used so far do not suffice. It does not decide the case of Boltzmann's balls. The first half of Boltzmann's sentence on p. 71 is (28.126). Its second half, that a start which has led to a nonuniform state becomes uniform again after a still longer time, asserts for his balls what the count does not supply. A proof would need a property of the motion. This is the first gap in the argument. The second is the unnamed measure.
 
 #### A gas whose returns can be counted
 
@@ -599,9 +628,14 @@ $$\begin{aligned}
 
 Each ball now has four possible velocities with chance $\tfrac14$ each. If one took these two laws as independent, each of 16 combinations would have the chance $\tfrac1{16}$. The true joint law gives four combinations $\tfrac14$ each and the other twelve nothing. Reverse all velocities and let the balls meet again. The true pairs all return to the four original pairs, with every sign changed. The exchange is one-to-one, so of the 16 combinations drawn from the product law only the same four do so, and together they have the chance $\tfrac14$. A calculation that applies the product anew to the reversed gas has replaced its initial state by another one with the same one-particle densities.[^283-10]
 
-This says which part of Loschmidt's start the densities omit. It does not prove that the product holds in a gas that has not been so prepared. Loschmidt himself questioned such a product in the fourth part of his series (§28.2), for neighbouring layers of his column.
+This says which part of Loschmidt's start the densities omit. It does not prove that the product holds in a gas that has not been so prepared. Loschmidt himself questioned that product in a footnote to the fourth part of his series (p. 225), on the ground that the kinetic energies of neighbouring molecules are not independent of one another.
 
 ### Consequence
+
+<figure id="fig28-12" class="fig gallery">
+<a href="img/boltzmann-graz-group-1887.jpg"><img src="img/boltzmann-graz-group-1887.jpg" alt="A group in Graz, October 1887. The Wikimedia Commons description names Ludwig Boltzmann among the men, with Nernst, Streintz, Arrhenius and others; the image itself carries no names." width="1024" height="685"></a>
+<figcaption><strong>Fig. 28.12.</strong> A group in Graz, October 1887. The Wikimedia Commons description names Ludwig Boltzmann among the men, with Nernst, Streintz, Arrhenius and others; the image itself carries no names. <a href="https://commons.wikimedia.org/wiki/File:Boltzmann-grp.jpg">Wikimedia Commons, Boltzmann-grp.jpg</a></figcaption>
+</figure>
 
 Boltzmann closes the discussion of the balls with a claim about heat. In some special cases, he reports, it has been shown that when a system passes from a nonuniform to a more uniform distribution $\int dQ/T$ is negative, and in the opposite case positive. In practice the second case may be regarded as impossible. If oxygen and nitrogen are shut in one vessel, it is “nur äusserst unwahrscheinlich aber nicht unmöglich” (“only exceedingly improbable but not impossible”, this book's translation) that after a month the oxygen should be found below and the nitrogen above. He keeps Loschmidt's theorem for what it reveals:
 
@@ -664,17 +698,17 @@ Boltzmann sets $N=b=\lambda=7$. Thus $J=\binom{13}{6}=1716$. Every sorted septet
 
 The last two columns give each row's probability under the two ways of drawing described below: equal weight for every admissible word, and the shortcut in which impossible slips are removed as the draw proceeds.
 
-The row with all the energy at one place has seven possible locations. An equal share at each place gives only one word. Row 10 allows $7!/(3!2!1!1!)=420$ words, a probability $35/143$ below one quarter. Even in this model the largest single weight leaves most admissible words elsewhere.
+The row with all the energy at one place has seven possible locations. An equal share at each place gives only one word. Row 10 allows $7!/(3!2!1!1!)=420$ words, a probability $35/143$ below one quarter. So even in this model most admissible words lie outside the most probable row.
 
 
-<figure id="fig28-7" class="fig drawn">
+<figure id="fig28-13" class="fig drawn">
 <a href="fig/seven-molecules.svg"><img src="fig/seven-molecules.svg" alt="Horizontal bars for the 15 sorted septets: probability under equal weight of words and under the pruned draw. The largest moves from 0001123 to 0000016." width="600" height="750"></a>
-<figcaption><strong>Fig. 28.7.</strong> Modern reconstruction. Probabilities of the 15 rows for N = λ = 7. The first bar weights each of the 1716 words equally; the largest is 420/1716. The second follows the pruned draw of the footnote on p. 381 with equal weight for each surviving numeral. </figcaption>
+<figcaption><strong>Fig. 28.13.</strong> Modern reconstruction. Probabilities of the 15 rows for N = λ = 7. The first bar weights each of the 1716 words equally; the largest is 420/1716. The second follows the pruned draw of the footnote on p. 381 with equal weight for each surviving numeral. </figcaption>
 </figure>
 
-<figure id="fig28-8" class="fig gallery">
+<figure id="fig28-14" class="fig gallery">
 <a href="img/boltzmann-urn-reprint.jpg"><img src="img/boltzmann-urn-reprint.jpg" alt="Boltzmann’s 15 rows of ordered energies with their multiplicities, in the reprint of 1909. The same table is on p. 379 of the 1877 printing." width="575" height="897"></a>
-<figcaption><strong>Fig. 28.8.</strong> Boltzmann’s 15 rows of ordered energies with their multiplicities, in the reprint of 1909. The same table is on p. 379 of the 1877 printing. <a href="https://books.google.com/books?id=YdFLAQAAMAAJ&amp;pg=PA170">Wissenschaftliche Abhandlungen II, p. 170</a></figcaption>
+<figcaption><strong>Fig. 28.14.</strong> Boltzmann’s 15 rows of ordered energies with their multiplicities, in the reprint of 1909. The same table is on p. 379 of the 1877 printing. <a href="https://books.google.com/books?id=YdFLAQAAMAAJ&amp;pg=PA170">Wissenschaftliche Abhandlungen II, p. 170</a></figcaption>
 </figure>
 #### How to draw the words
 
@@ -725,12 +759,16 @@ $$\mathsf p(F)\approx\sqrt{2\pi k}\prod_i\frac{1}{\sqrt{2\pi kF_i}}\ \propto\ \B
 
 For the multinomial chance, then, a distribution is the more probable the *smaller* the product $F_1F_2\cdots$. The formula printed on p. 384 for the chance of the unordered sample is $(kF_1)!\,(kF_2)!\cdots/(F_1^{kF_1}F_2^{kF_2}\cdots)$, which is the reciprocal of (28.188) without its constant $k!$. The next words of the page, that it is proportional in first approximation to $\sqrt{F_1F_2\cdots}$, hold for the printed fraction. The probability itself goes as the inverse square root.[^284-9]
 
-Boltzmann's own complaint on p. 383 concerns the other direction. Seeking the maximum of the product without powers, with the three momentum sums and the energy held constant, he finds results that tend to no definite limit. On p. 384 he adds that the reciprocal fraction brings back this same problem of the maximum, and leaves it to his fourth section. A one-dimensional analogue can be checked, with the number of molecules and the energy fixed. Take energy indices $0,1,\ldots,p$ and require $\sum F_i=1$ and a mean energy index of one, $\sum iF_i=1$. Maximize $\sum_i\log F_i$, which is strictly concave. Lagrange's condition is $1/F_i=a+bi$. With $t=b/a$, the two constraints read
+Boltzmann's own complaint on p. 383 concerns the other direction. Seeking the maximum of the product without powers, with the three momentum sums and the energy held constant, he finds results that tend to no definite limit. On p. 384 he adds that the printed fraction brings back this same problem of the maximum, and leaves it to his fourth section. A one-dimensional analogue can be checked, with the number of molecules and the energy fixed. Take energy indices $0,1,\ldots,p$ and require $\sum F_i=1$ and a mean energy index of one, $\sum iF_i=1$. Maximize $\sum_i\log F_i$, which is strictly concave. Lagrange's condition is $1/F_i=a+bi$. With $t=b/a$, the two constraints read
 
 $$F_i=\frac{F_0}{1+ti},\qquad F_0^{-1}=\sum_{i=0}^p\frac1{1+ti},\qquad
 \sum_{i=0}^p\frac{i-1}{1+ti}=0. \tag{28.190}$$
 
-Solved numerically, $F_0$ is 0.6456 at $p=7$, 0.9483 at $p=100$ and 0.9990 at $p=10^4$. As the grid of energies is extended, the maximizing distribution puts an ever larger share at zero energy and leaves a vanishing share to carry the whole mean far out. Its limit at each fixed energy does not have the prescribed mean. The answer depends on where the grid was cut.
+Solved numerically, $F_0$ is 0.6456 at $p=7$, 0.9483 at $p=100$ and 0.9990 at $p=10^4$. The share at zero tends to one as the grid is extended. Put $S=\sum_{i=0}^p(1+ti)^{-1}=1/F_0$. Since $\sum_iF_i=\sum_iiF_i$ and $\sum_ii/(1+ti)=(p+1-S)/t$, the constraint for $t>0$ is $g(t)\equiv(1+t)S=p+1$. Each term of $g$ is convex in $t$, $g(0)=p+1$, and $g'(0)=(p+1)(1-p/2)<0$ for $p>2$. So there is one positive root, and any $t_0>0$ with $g(t_0)\le p+1$ lies at or below it. Since $(1+ti)^{-1}\le(ti)^{-1}$ and $\sum_{i=1}^p1/i\le1+\log p$, we have $S\le1+(1+\log p)/t$. Take $p\ge8$ and $t_0=p-2(1+\log p)\ge1$. Then $g(t_0)\le t_0+1+(1+\log p)(1+t_0)/t_0\le t_0+1+2(1+\log p)=p+1$. Hence
+
+$$F_0=\frac{1+t}{p+1}\ge\frac{1+t_0}{p+1}\longrightarrow1.$$
+
+Every other share is at most $1-F_0$ and tends to zero. The limit at each fixed energy is $1,0,0,\ldots$, whose mean is zero and not the prescribed one. The answer depends on where the grid was cut.
 
 ### Consequence
 
@@ -740,7 +778,7 @@ The row counts depend both on what the observer chooses to record and on how the
 
 ### Situation
 
-The seven-molecule table told Boltzmann which row wins and how much of the sample space it occupies. With thousands of places, writing out the rows would leave the same question unanswered for most of them. In the paper of October 1877 (§28.4) he turned from the rows to the factorials in their denominators. He kept the number of molecules and the energy sum fixed. A continuous approximation would let him ask first where the largest count lay, then what a cell in the count ought to represent.[^285-1]
+The seven-molecule table told Boltzmann which row wins and how much of the sample space it occupies. With thousands of places the rows are too many to write out. In the paper of October 1877 (§28.4) he turned from the rows to the factorials in their denominators. He kept the number of molecules and the energy sum fixed. A continuous approximation would let him ask first where the largest count lay, then what a cell in the count ought to represent.[^285-1]
 
 He says plainly which problem he is not solving. The equations for the exact maximum are awkward, but “glücklicherweise interessirt uns hier nicht die allgemeine Lösung der Aufgabe für beliebige endliche Werthe von $p$ und $n$, sondern nur der Grenzfall” (“fortunately we are interested here not in the general solution of the problem for arbitrary finite values of $p$ and $n$, but only in the limiting case”, this book's translation) of an ever larger number of molecules. Two limits are taken in the pages that follow. The number of molecules grows, and the steps of energy or velocity shrink. This section works through both, first by his route and then with bounds on what each limit leaves out.[^285-2]
 
@@ -844,7 +882,7 @@ Both errors are bounded at fixed $p$ while $nq_0^*$ grows, so the occupations ar
 $$n\bigl[H_g(q^*)-H_g(w^\circ/n)\bigr]\le\frac Bn,\qquad
 B=\frac{[p(p-1)/2]^2}{q_0^*}+\frac{[p(p+1)/2-1]^2}{q_1^*}+\sum_{j\ge2}\frac1{q_j^*}.$$
 
-For other energies an exact sum can obstruct integer approximation. One can instead condition on a mean window containing the rounded types and shrinking to the specified mean.
+For other energies, among them those of the velocity grid introduced below, an exact sum can obstruct integer approximation. The end of this subsection treats them with a window on the mean.
 
 **The neighborhood of the maximum takes nearly all the weight.** We first convert (28.244) into a distance. For $z\ge0$,
 
@@ -871,6 +909,18 @@ At fixed $K$ the last term wins. Take $p=7$, so $K=8$, with one unit of energy p
 | 1000 | $3.51\times10^{-6}$ | 493 | 0.0370 |
 
 The last column falls while the third falls much faster. The most probable row becomes a smaller part of the whole, and the rows close to it become nearly the whole. This is a statement about equally weighted words. It has yet to tell us what an individual trajectory does.[^285-4]
+
+**Other energies, and the velocity grid.** Let the $K$ cells have energies $e_i$ that are not all equal, with every $g_i=1$, and let $\mu$ lie strictly between the smallest and the largest. Put $D=\max_ie_i-\min_ie_i$. Give equal weight to all words whose mean energy lies within $KD/n$ of $\mu$, and take $q^*$ and $\beta$ from (28.243). The window contains a row near $q^*$. Set $w_i=\lfloor nq_i^*\rfloor$ for $i\ge2$ and $w_1=n-\sum_{i\ge2}w_i$. Then $0\le w_1-nq_1^*<K-1$ and $|w_i-nq_i^*|<1$ for $i\ge2$. Since $\sum_i(w_i-nq_i^*)=0$, the mean energy of this row differs from $\mu$ by $n^{-1}\bigl|\sum_{i\ge2}(w_i-nq_i^*)(e_i-e_1)\bigr|\le(K-1)D/n$, so the row lies in the window. Its squared error obeys $\sum_i(w_i/n-q_i^*)^2/q_i^*\le B_D/n^2$, where $B_D=(K-1)^2/q_1^*+\sum_{i\ge2}1/q_i^*$.
+
+Now let $q$ be any type with mean energy $\bar e$. Since $\ln q_i^*=-\beta e_i-\ln Z$,
+
+$$H_g(q)=H_g(q^*)+\beta(\bar e-\mu)-\sum_iq_i\ln\frac{q_i}{q_i^*}.$$
+
+The last sum is at least $\tfrac12\bigl(\sum_i|q_i-q_i^*|\bigr)^2$, as shown above, and at most $\sum_i(q_i-q_i^*)^2/q_i^*$. So a type in the window at distance $\delta$ or more has $H_g(q)\le H_g(q^*)+|\beta|KD/n-\delta^2/2$, and the row just built has $H_g\ge H_g(q^*)-|\beta|KD/n-B_D/n^2$. There are at most $(n+1)^{K-1}$ types. The bounds after (28.242) therefore give
+
+$$\Pr\Bigl(\sum_i|q_i-q_i^*|\ge\delta\Bigr)\le(n+1)^{K-1}\exp\Bigl[K\bigl(1+\tfrac12\ln n\bigr)+2|\beta|KD+\frac{B_D}{n}-\frac{n\delta^2}{2}\Bigr]\longrightarrow0 .$$
+
+So at a fixed velocity grid, of the kind set up below, nearly all words in a shrinking energy window lie near the Gaussian occupation. The grid is refined only afterwards.
 
 #### The seven places again
 
@@ -900,6 +950,8 @@ The left side is $-\lambda$ at $x=0$ and $n(p+1)(p/2-\lambda/n)$ at $x=1$. So if
 
 $$3.4534,\ 1.7574,\ 0.8943,\ 0.4551,\ 0.2316,\ 0.1178,\ 0.0600,\ 0.0305 .$$
 
+The print has $3{\cdot}4535$, $0{\cdot}0599$ and $0{\cdot}0304$ for the first and the last two.
+
 Rounding all eight gives six places and four units. Setting $w_3$ to one restores both totals and produces the already counted winning row $0001123$. Boltzmann makes this one exception to the rounding. Its optimality in this sample rests on the exact counts. The real calculation helps locate it.
 
 **Thirteen molecules, nineteen units.** His second example has no upper limit on the digits, so the series is infinite. Then $x=\lambda/(n+\lambda)=19/32$ and $w_0=n^2/(n+\lambda)=169/32=5.28125$. The next occupations are $3.13574$, $1.86185$, $1.10547$, $0.65637$, $0.38972$ and $0.23140$. The print has $1{\cdot}86815$ for the third, with two digits exchanged, and its later figures differ from these by less than $0.0006$. Rounding gives $5,3,2,1,1,0$, which is twelve molecules with fourteen units. Raising $w_5$ to one supplies the thirteenth molecule and the missing five units. The row is $0000011122345$, with
@@ -922,16 +974,16 @@ All admissible words together number $\binom{31}{12}=141\,120\,525$. The winner 
 
 $$J\simeq\frac1{\sqrt{2\pi}}\,\frac{\lambda^{n-1}e^{n-1}}{(n-1)^{n-1/2}}$$
 
-needs $\lambda$ large compared with $n^2$, a condition he does not state there. Taking logarithms and using $(n-\tfrac12)\ln(1-1/n)\to-1$ gives
+needs $\lambda$ large compared with $n^2$, a condition he does not state there. He states there only that $\lambda/n$ is very large. Taking logarithms and using $(n-\tfrac12)\ln(1-1/n)\to-1$ gives
 
 $$\ln J=n\ln\frac\lambda n+n-\ln\lambda+\tfrac12\ln n-\tfrac12\ln(2\pi)$$
 
 up to vanishing terms. The print has a further $-1$, which does not vanish. For $n=100$ and $\lambda=10^6$ the exact logarithm is $1008.606$, the formula without the $-1$ gives $1008.602$, and with it $1007.602$. The constant plays no part in the later argument.
 
 
-<figure id="fig28-9" class="fig drawn">
+<figure id="fig28-15" class="fig drawn">
 <a href="fig/finite-optimum.svg"><img src="fig/finite-optimum.svg" alt="Occupation numbers of levels 0 to 7: the winning integer row, the continuous optimum with a cap, and the geometric law without a cap." width="600" height="475"></a>
-<figcaption><strong>Fig. 28.9.</strong> Modern reconstruction for n = λ = 7. Integer row 0001123, the continuous optimum (28.245) with cap p = 7 (x = 0.50887), and the law without a cap (x = 1/2). </figcaption>
+<figcaption><strong>Fig. 28.15.</strong> Modern reconstruction for n = λ = 7. Integer row 0001123, the continuous optimum (28.245) with cap p = 7 (x = 0.50887), and the law without a cap (x = 1/2). </figcaption>
 </figure>
 #### From energy steps to a density
 
@@ -1029,7 +1081,7 @@ p_E(E)=\frac{2}{\sqrt{\pi}}\beta^{3/2}\sqrt E\,e^{-\beta E}
 \tag{28.248}
 $$
 
-Boltzmann does not carry out the variation for three components here. On p. 403 he refers for it to his paper on the equilibrium of gases on which external forces act. The following proof uses (28.244) again.
+Boltzmann does not carry out the variation for three components here. On p. 403 he refers for it to his paper on the thermal equilibrium of gases on which external forces act. The following proof uses (28.244) again.
 
 Let $F$ be any density that meets the two constraints, and let $z=F/F_*$, which is defined everywhere because $F_*>0$. At each point
 
@@ -1042,7 +1094,7 @@ $$-\int F\ln(F\Delta_0)\,d^3v=\ln\frac{(2\pi/\beta m)^{3/2}}{\Delta_0}+\frac32
 
 The last integrand is nonnegative. Its integral may be infinite, in which case the functional is $-\infty$. In every case the value at $F_*$ is not exceeded, and equality holds only if $z=1$ almost everywhere. The factor $\sqrt E$ in (28.248) comes from $4\pi c^2\,dc=(4\pi\sqrt2/m^{3/2})\sqrt E\,dE$. An energy bin now carries the whole velocity-shell volume, including the integral of $\sqrt E$ across the first bin. This is the explicit change of measure that the urn required.[^285-11]
 
-**A gas with a mean velocity.** Boltzmann adds on p. 406 the condition that the center of mass moves with a given velocity. Let $\int\mathbf vF\,d^3v=\mathbf V$ be prescribed too. The variable $\mathbf v'=\mathbf v-\mathbf V$ has mean zero and the same volume element. Its mean energy is $\int\tfrac m2|\mathbf v'|^2F\,d^3v=\mu-\tfrac m2|\mathbf V|^2$, since the cross term is $-m\mathbf V\cdot\mathbf V$. The previous theorem applies to it, and the maximum is
+**A gas with a mean velocity.** Boltzmann adds on p. 406 the condition that the center of mass moves with a given velocity. Let $\int\mathbf vF\,d^3v=\mathbf V$ be prescribed too, with $\mu>\tfrac m2|\mathbf V|^2$. The variable $\mathbf v'=\mathbf v-\mathbf V$ has mean zero and the same volume element. Its mean energy is $\int\tfrac m2|\mathbf v'|^2F\,d^3v=\mu-\tfrac m2|\mathbf V|^2$, since the cross term is $-m\mathbf V\cdot\mathbf V$. The previous theorem applies to it, and the maximum is
 
 $$F_*(\mathbf v)=\left(\frac{\beta m}{2\pi}\right)^{3/2}e^{-\beta m|\mathbf v-\mathbf V|^2/2},
 \qquad\frac3{2\beta}=\mu-\tfrac m2|\mathbf V|^2. \tag{28.250}$$
@@ -1057,7 +1109,7 @@ The coefficient of $\ln(2\pi)$ is $(1-K)/2$. With $K=(2p+1)(2q+1)(2r+1)$ cells t
 
 #### Which volume?
 
-The change from slips with energies to slips with velocities altered the answer. A reader may ask what makes the second urn right. Boltzmann raises the question himself on p. 404. If one modified the definition only by filling the urn in the way first described, “so würde der Satz bereits falsch sein” (“the theorem would already be false”, this book's translation). The number of slips has to be equal for equal products $d\xi\,d\eta\,d\zeta\,du\,dv\,dw$ of the elements of position and velocity. His reason is that this product keeps its value during the motion. If the molecules in one such element occupy after some time the element $d\Xi\,dH\,dZ\,dU\,dV\,dW$, then
+The change from slips with energies to slips with velocities altered the answer. A reader may ask what makes the second urn right. Boltzmann raises the question himself on p. 404. If one modified the definition only by filling the urn in the way first described, “so würde der Satz bereits falsch sein” (“the theorem would already be false”, this book's translation). The number of slips has to be equal for equal velocity volumes $du\,dv\,dw$. His reason is that the product $d\xi\,d\eta\,d\zeta\,du\,dv\,dw$ of the elements of position and velocity keeps its value during the motion. If the molecules in one such element occupy after some time the element $d\Xi\,dH\,dZ\,dU\,dV\,dW$, then
 
 $$d\xi\,d\eta\,d\zeta\,du\,dv\,dw=d\Xi\,dH\,dZ\,dU\,dV\,dW. \tag{28.252}$$
 
@@ -1065,7 +1117,7 @@ For the general theorem, with coordinates and momenta of any system, he cites p.
 
 ### Consequence
 
-Boltzmann's method has gained a proof and a condition. For a fixed set of cells, the geometric or Gaussian occupation is the only maximum, and as the number of molecules grows nearly all admissible words lie close to it. The cells must be fixed before the molecules multiply, and their volumes must be those the motion preserves. Nothing in this selects the words that a given gas passes through.
+Boltzmann's method has gained a proof and a condition. For a fixed set of cells and a prescribed mean energy, the geometric or Gaussian occupation is the only maximum, and as the number of molecules grows nearly all admissible words lie close to it. For equally spaced levels the admissible words are those that meet the energy exactly. For other energies they are those whose mean lies within a window that shrinks as $1/n$. The cells must be fixed before the molecules multiply, and their volumes must be those the motion preserves. Nothing in this selects the words that a given gas passes through.
 
 What remains of the count is a logarithm. The factorials of (28.241) have become $\Omega=-\iiint f\ln f\,du\,dv\,dw$, the measure of permutability, which is fixed up to a constant and is largest for Maxwell's law. So far it is a number attached to a distribution of velocities. Boltzmann's title promises a relation to the second law, and that requires a comparison of $\Omega$ with a quantity obtained from heat and temperature.[^285-13]
 
@@ -1073,7 +1125,7 @@ What remains of the count is a logarithm. The factorials of (28.241) have become
 
 ### Situation
 
-The Academy's notice of 4 April 1878 reported that the issue holding Boltzmann's long paper of October 1877, introduced in §28.4, had appeared. Section V of the paper, which opens on p. 426, takes up the “Beziehung der Entropie zu derjenigen Grösse, welche ich als die Vertheilungswahrscheinlichkeit bezeichnet habe” (the “relation of the entropy to the quantity which I have called the probability of distribution”, this book's translation). He begins with what he calls the simplest and clearest case, a monatomic gas on which no external forces act.[^286-1]
+Boltzmann made that comparison in the last section of the same paper. Section V, which opens on p. 426, takes up the “Beziehung der Entropie zu derjenigen Grösse, welche ich als die Vertheilungswahrscheinlichkeit bezeichnet habe” (the “relation of the entropy to the quantity which I have called the probability of distribution”, this book's translation). He begins with what he calls the simplest and clearest case, a monatomic gas on which no external forces act.[^286-1]
 
 His measure had so far lived on velocities. It now has to include positions. In the velocity calculation, he writes, it had been assumed as self-evident that the gas fills its vessel uniformly. The maximum of the enlarged expression should deliver that distribution too: it “liefert dann auch die Vertheilung der ganzen Gasmasse in dem sie umschliessenden Gefässe” (it “then also gives the distribution of the whole mass of gas in the vessel that encloses it”, this book's translation).[^286-1]
 
@@ -1274,9 +1326,9 @@ The volume term agrees with (28.314). The energy term has the coefficient $4N/9$
 
 #### Equation (65) and its constant
 
-<figure id="fig28-10" class="fig gallery">
+<figure id="fig28-16" class="fig gallery">
 <a href="img/boltzmann-permutability-reprint.jpg"><img src="img/boltzmann-permutability-reprint.jpg" alt="Equation (65) with the factor outside the measure, in the reprint of 1909." width="575" height="909"></a>
-<figcaption><strong>Fig. 28.10.</strong> Equation (65) with the factor outside the measure, in the reprint of 1909. <a href="https://books.google.com/books?id=YdFLAQAAMAAJ&amp;pg=PA216">Wissenschaftliche Abhandlungen II, p. 216</a></figcaption>
+<figcaption><strong>Fig. 28.16.</strong> Equation (65) with the factor outside the measure, in the reprint of 1909. <a href="https://books.google.com/books?id=YdFLAQAAMAAJ&amp;pg=PA216">Wissenschaftliche Abhandlungen II, p. 216</a></figcaption>
 </figure>
 
 The slip does not travel to the next page. P. 428 opens: “Da hier $N$ als eine rein Constante anzusehen ist, so ist bei passender Bestimmung dieser Constante” (“Since $N$ is here to be regarded as a pure constant, with a suitable determination of this constant”, this book's translation)
@@ -1294,7 +1346,7 @@ $$
 
 In the worked case, $C=7.9460$, $\tfrac{2N}{3}\ln(V\mu^{3/2})=9.9789$, and their sum is $\tfrac23\Omega_*=17.9249$. The constant depends on $N$ and on $m$. Equation (65) is a statement about one fixed quantity of one gas. It does not test how $\Omega$ depends on the number of molecules.[^286-9]
 
-Boltzmann draws the consequence for “jede sogenannte umkehrbare Zustandsänderung” (“every so-called reversible change of state”, this book's translation). That is one during which the gas is in thermal equilibrium, or may be regarded as infinitely close to it. For such a change the increase of $\tfrac23\Omega$ equals $\int dQ/T$ over the whole change, and so equals the increase of the entropy. He then checks it for a small quantity of heat: from (63) and (64), $dQ=N\,dT+\tfrac{2N}{3V}T\,dV$, and from (62), $d\Omega=N\,dV/V+\tfrac{3N}{2}\,dT/T$. These are (28.314) and (28.311) in his letters. They are correct.[^286-10]
+Boltzmann draws the consequence for “jede sogenannte umkehrbare Zustandsänderung” (“every so-called reversible change of state”, this book's translation). That is one during which the gas is in thermal equilibrium, or may be regarded as infinitely close to it. For such a change the increase of $\tfrac23\Omega$ equals $\int dQ/T$ over the whole change, and so equals the increase of the entropy. Here, as in (28.318) and (28.320), $T$ is his mean kinetic energy, this book's $\mu$. His $\int dQ/T$ is the $\int\delta Q_{\rm rev}/\mu$ of (28.316), a number without units, and the entropy in kelvin units is $\tfrac32k_B$ times it. He then checks it for a small quantity of heat: from (63) and (64), $dQ=N\,dT+\tfrac{2N}{3V}T\,dV$, and from (62), $d\Omega=N\,dV/V+\tfrac{3N}{2}\,dT/T$. These are (28.314) and (28.311) in his letters. They are correct.[^286-10]
 
 #### The same result in kelvins
 
@@ -1374,7 +1426,7 @@ The entropy difference is read from a different process joining the same end sta
 
 For a monatomic ideal gas at equilibrium, two independent calculations now agree. One integrates $-f\ln f$ for the Maxwellian density. The other integrates heat divided by mean kinetic energy along a reversible path. Their ratio is $3/2$, or $k_B$ once temperature is measured in kelvins, up to a constant that depends on $N$. The wrong exponent at the foot of p. 427 does not enter the correct Eq. (65) on p. 428. The agreement does not show that $\Omega$ grows along a path away from equilibrium.
 
-The gas in this calculation has a definite capacity for heat. At fixed volume $C_V=(\partial U/\partial T)_{V,N}=\tfrac32Nk_B$, since $U=N\mu=\tfrac32Nk_BT$. It counts translational kinetic energy only. Maxwell had raised a separate difficulty in 1875. Measured heat increments test how much energy a real gas stores for each degree, and whether three translational motions are enough. A column of mercury vapour gave Kundt and Warburg a way to make the comparison with sound.[^286-15]
+The gas in this calculation has a definite capacity for heat. At fixed volume $C_V=(\partial U/\partial T)_{V,N}=\tfrac32Nk_B$, since $U=N\mu=\tfrac32Nk_BT$. It counts translational kinetic energy only. Maxwell had raised a separate difficulty in 1875. Measured heat increments test how much energy a real gas stores for each degree, and whether three translational motions are enough. A column of mercury vapor gave Kundt and Warburg a way to make the comparison with sound.[^286-15]
 
 ## 28.7 Strasbourg, 1875–1876. The sound of a gas
 
@@ -1419,6 +1471,11 @@ Here $\gamma=C_P/C_V$. Boltzmann himself wrote $\gamma'$ and $\gamma$ for the tw
 
 #### What Kundt and Warburg set out to decide
 
+<figure id="fig28-17" class="fig gallery">
+<a href="img/kundt-album-1885.jpg"><img src="img/kundt-album-1885.jpg" alt="August Kundt, carte de visite, 1885. The photographer is not named." width="801" height="1269"></a>
+<figcaption><strong>Fig. 28.17.</strong> August Kundt, carte de visite, 1885. The photographer is not named. <a href="https://commons.wikimedia.org/wiki/File:Das_Fotoalbum_f%C3%BCr_Weierstra%C3%9F_028_(August_Kundt).jpg">Wikimedia Commons, Das Fotoalbum für Weierstraß 028 (August Kundt)</a></figcaption>
+</figure>
+
 The paper opens with the theory, and it opens with Clausius. For an ideal gas whose specific heat does not depend on temperature, the total energy $H$ and the translational energy $K$ satisfy $H/K=\tfrac23\cdot1/(k-1)$, where $k$ is the ratio of the specific heats. A material point has $H=K$, so $k=1.666\ldots$. For elastic molecules that are not spheres, Maxwell had found $H=2K$, so $k=1.333\ldots$. For a molecule of $n$ atoms held together by forces, the authors took Boltzmann's theorem that each atom has on average the translational kinetic energy of the whole molecule. The kinetic part of $H$ is then $nK$. Note that their $n$ counts atoms, not variables.[^287-4]
 
 Call the mean potential energy of all the molecules $\varphi$. Then $dH=n\,dK+d\varphi$. They took unit mass, so that $K=\tfrac32R\tau$, with $\tau$ the absolute temperature and $R$ the gas constant of that mass, and they set $\varepsilon=(1/R)\,\partial\varphi/\partial\tau$. Dividing by $dK/d\tau=\tfrac32R$ gives
@@ -1438,12 +1495,12 @@ There are gases, they went on, that the chemical reactions make monatomic if hyd
 
 #### A glass tube, two dusts and fifty burners
 
-<figure id="fig28-11" class="fig gallery">
-<a href="img/mercury-apparatus.jpg"><img src="img/mercury-apparatus.jpg" alt="Plate VI: Kundt and Warburg’s sound apparatus for mercury vapour and air, with its cross-section in Fig. 3 of the plate. The engraver is not named." width="1320" height="1457"></a>
-<figcaption><strong>Fig. 28.11.</strong> Plate VI: Kundt and Warburg’s sound apparatus for mercury vapour and air, with its cross-section in Fig. 3 of the plate. The engraver is not named. <a href="https://archive.org/details/sim_annalen-der-physik_1876_157_4/page/n176/mode/1up">Annalen der Physik und Chemie 157, issue 4 binding</a></figcaption>
+<figure id="fig28-18" class="fig gallery">
+<a href="img/mercury-apparatus.jpg"><img src="img/mercury-apparatus.jpg" alt="Part of Plate VI of the Annalen, 1876. Figures 1 to 3 belong to Kundt and Warburg: one end of the sounding tube (Fig. 1), the heating boxes over the burners (Fig. 2) and their cross-section (Fig. 3); Figs. 1 and 2 continue on the facing leaf. The other drawings, among them those numbered 7 to 11, belong to other articles. The engraver is not named." width="1320" height="1457"></a>
+<figcaption><strong>Fig. 28.18.</strong> Part of Plate VI of the Annalen, 1876. Figures 1 to 3 belong to Kundt and Warburg: one end of the sounding tube (Fig. 1), the heating boxes over the burners (Fig. 2) and their cross-section (Fig. 3); Figs. 1 and 2 continue on the facing leaf. The other drawings, among them those numbered 7 to 11, belong to other articles. The engraver is not named. <a href="https://archive.org/details/sim_annalen-der-physik_1876_157_4/page/n176/mode/1up">Annalen der Physik und Chemie 157, issue 4 binding</a></figcaption>
 </figure>
 
-The method was one that one of the two authors had introduced earlier. A glass tube rubbed so that it sounds drives the gas at its end into a standing wave. A light powder in the gas collects into a pattern, and the spacing of the pattern gives half a wavelength. If the same tone drives two gases, the two spacings compare their sound speeds. The authors named two main difficulties: to produce sharp enough standing waves in a space holding only mercury vapor at about 300 °C, and to determine the temperature of that space accurately enough.[^287-6]
+The method was Kundt's, which the paper calls the method given earlier by one of its two authors. A glass tube rubbed so that it sounds drives the gas at its end into a standing wave. A light powder in the gas collects into a pattern, and the spacing of the pattern gives half a wavelength. If the same tone drives two gases, the two spacings compare their sound speeds. The authors named two main difficulties: to produce sharp enough standing waves in a space holding only mercury vapor at about 300 °C, and to determine the temperature of that space accurately enough.[^287-6]
 
 The sounding tube was in two sections of unequal width, separated by a glass wall. It was held at nodes and rubbed to give its third longitudinal tone. One section held the mercury. Inside it lay a second, open tube, held by wires at two nodes, with a little ignited silica as the powder. The inner tube was needed. In the outer tube alone, the transverse vibrations that always accompany the longitudinal ones spoiled the figures. A weighed quantity of mercury went in through a side outlet. The apparatus was dried by admitting dry air many times, pumped out as far as the mercury pump allowed, and sealed. The other end of the sounding tube reached into a tube of room air about 1600 mm long, dusted with lycopodium spores.[^287-6]
 
@@ -1453,12 +1510,17 @@ The mercury figures needed one more device, because the hot tube could not be wa
 
 #### From node spacing to a ratio of heats
 
+<figure id="fig28-19" class="fig gallery">
+<a href="img/warburg-album-1885.jpg"><img src="img/warburg-album-1885.jpg" alt="Emil Warburg, carte de visite, 1885. The photographer is not named." width="812" height="1198"></a>
+<figcaption><strong>Fig. 28.19.</strong> Emil Warburg, carte de visite, 1885. The photographer is not named. <a href="https://commons.wikimedia.org/wiki/File:Das_Fotoalbum_f%C3%BCr_Weierstra%C3%9F_035_(Emil_Warburg).jpg">Wikimedia Commons, Das Fotoalbum für Weierstraß 035 (Emil Warburg)</a></figcaption>
+</figure>
+
 The paper states the relation between the lengths and the specific heats without deriving it. The derivation below is the modern one. Let gas of density $\rho_0$ rest in a tube, and let a small disturbance have velocity $u_1$, density $\rho_1$ and pressure $p_1$. Conservation of mass is $\partial_t\rho+\partial_x(\rho u)=0$, and the momentum balance is $\rho(\partial_tu+u\,\partial_xu)=-\partial_xp$, as in Chapter 11. Put $\rho=\rho_0+\rho_1$ and drop every product of two small quantities:
 
 $$\partial_t\rho_1=-\rho_0\,\partial_xu_1,\qquad
 \rho_0\,\partial_tu_1=-\partial_xp_1. \tag{28.363}$$
 
-Differentiate the first equation in time, exchange the order of the derivatives on the right, and use the second. The result is $\partial_t^2\rho_1=\partial_x^2p_1$. Now assume that the compressions are too fast for heat to flow and that they are reversible to this order, so that the entropy $s$ per unit mass stays fixed. Then $p_1=c^2\rho_1$ with $c^2=(\partial p/\partial\rho)_s$, and $\partial_t^2\rho_1=c^2\,\partial_x^2\rho_1$.
+Differentiate the first equation in time, exchange the order of the derivatives on the right, and use the second. The result is $\partial_t^2\rho_1=\partial_x^2p_1$. Now assume that the compressions are too fast for heat to flow and that they are reversible to this order, so that the entropy $s$ per unit mass stays fixed. Then $p_1=c^2\rho_1$ with $c^2=(\partial p/\partial\rho)_s$, and $\partial_t^2\rho_1=c^2\,\partial_x^2\rho_1$. (Differentiate the second equation of (28.363) in time and use the first: $\partial_t^2u_1=c^2\,\partial_x^2u_1$.)
 
 For an ideal gas let $R_s$ be the gas constant per unit mass, $c_V$ the specific heat at constant volume, taken constant, and $U_{\rm s}$ the energy per unit mass. The identity $T\,ds=dU_{\rm s}+p\,d(1/\rho)$ becomes $T\,ds=c_V\,dT-R_sT\,d\rho/\rho$. With $ds=0$ and the gas law $p=\rho R_sT$, and with $c_P=c_V+R_s$,
 
@@ -1504,9 +1566,9 @@ Written out, this is the formula of page 364. The two instruments used had $V=34
 
 #### The measurements
 
-<figure id="fig28-12" class="fig gallery">
+<figure id="fig28-20" class="fig gallery">
 <a href="img/mercury-table.jpg"><img src="img/mercury-table.jpg" alt="The 16 observations of Kundt and Warburg (1876) and the reported ratio 1.186 of the two heat ratios. Stars mark trials from the earlier communication." width="1320" height="2068"></a>
-<figcaption><strong>Fig. 28.12.</strong> The 16 observations of Kundt and Warburg (1876) and the reported ratio 1.186 of the two heat ratios. Stars mark trials from the earlier communication. <a href="https://archive.org/details/sim_annalen-der-physik_1876_157_3/page/n14/mode/1up">Annalen 157, p. 367</a></figcaption>
+<figcaption><strong>Fig. 28.20.</strong> The 16 observations of Kundt and Warburg (1876) and the reported ratio 1.186 of the two heat ratios. Stars mark trials from the earlier communication. <a href="https://archive.org/details/sim_annalen-der-physik_1876_157_3/page/n14/mode/1up">Annalen 157, p. 367</a></figcaption>
 </figure>
 
 For two of the experiments the authors printed every half wavelength in the mercury vapor, in millimeters. The first has 25: 21.0, 20.8, 20.9, 20.9, 21.6, 21.2, 21.4, 20.6, 21.6, 21.2, 20.9, 21.0, 20.9, 21.4, 21.2, 20.4, 21.9, 21.3, 21.4, 21.6, 20.8, 20.6, 21.1, 21.3, 21.0. Their mean is 21.12, as printed. The second has 16: 18.3, 20.8, 19.9, 19.5, 20.4, 19.9, 20.9, 19.7, 20.9, 20.0, 19.1, 19.9, 20.4, 19.6, 19.7, 18.8. These digits have the mean 19.86, while the page prints 19.84. The standard deviations are 0.36 mm and 0.73 mm. The corresponding standard errors of the means are 0.34 and 0.92 percent. The page does not say which of the sixteen trials the two lists belong to. For the air tube, where about 30 waves were measured each time, the authors put the mean error of $l$ below one third of a percent.[^287-12]
@@ -1597,9 +1659,9 @@ $$\frac{c_{\rm Hg}}{c_{\rm air}}=\frac{\gamma_{\rm air}-1}{\gamma_{\rm Hg}-1}. \
 With the authors' scale $c_{\rm air}=0.1690$ and the values 1.405 and 1.666 this gives 0.10277. The page prints 0.1027. That is what the product $1.186\times1.405=1.66633$, taken before rounding, would give (0.10272); 1.6663 is also the printed mean of $k'$ for apparatus II alone. The authors called it the smallest specific heat of this kind then known.[^287-18]
 
 
-<figure id="fig28-13" class="fig drawn">
+<figure id="fig28-21" class="fig drawn">
 <a href="fig/mercury-ratios.svg"><img src="fig/mercury-ratios.svg" alt="Sixteen mercury heat ratios scattered about their mean near 1.667, with reference lines at 5/3, 7/5 and 4/3." width="600" height="525"></a>
-<figcaption><strong>Fig. 28.13.</strong> Modern reconstruction. Kundt and Warburg’s 16 printed ratios γ(Hg)/γ(air), each multiplied by Röntgen’s value 1.405 for air, the calibration the authors favour. The mean is compared with the classical ratios 5/3, 7/5 and 4/3. The scatter is that of the trials only and is not a total uncertainty. </figcaption>
+<figcaption><strong>Fig. 28.21.</strong> Modern reconstruction. Kundt and Warburg’s 16 printed ratios γ(Hg)/γ(air), each multiplied by Röntgen’s value 1.405 for air, the calibration the authors favor. The mean is compared with the classical ratios 5/3, 7/5 and 4/3. The scatter is that of the trials only and is not a total uncertainty. </figcaption>
 </figure>
 #### A question left open in the hot tube
 
@@ -1637,24 +1699,24 @@ Section 28.8 proves what each square receives. For a fixed total energy, each sq
 
 ### Consequence
 
-The mercury measurement gave the classical theory one clean agreement: a gas that chemistry counted as monatomic had the ratio of a material point. It did not remove the contradiction for hydrogen, nitrogen and oxygen, as Kundt and Warburg had said beforehand that it would not. Rigid molecules of two atoms give a ratio near theirs, but only by leaving out the vibrations that spectra seemed to require. Nineteen years later, on 30 May 1895, Max Planck and seven colleagues proposed Warburg to the Berlin Academy. The nomination recalled the experiments that Warburg had made “in Gemeinschaft mit seinem Lehrer u. Freunde Kundt” (translation by this book: “together with his teacher and friend Kundt”), among them the speed of sound in monatomic mercury vapor, important for the kinetic theory of gases. It judged that in them Warburg's thorough theoretical training and Kundt's brilliant experimental skill had been happily united. That is an appraisal made after the fact. The paper itself does not say who did what.[^287-24]
+The mercury measurement gave the classical theory one agreement: a gas that chemistry counted as monatomic had the ratio of a material point. It did not remove the contradiction for hydrogen, nitrogen and oxygen, as Kundt and Warburg had said beforehand that it would not. Rigid molecules of two atoms give a ratio near theirs, but only by leaving out the vibrations that spectra seemed to require. Nineteen years later, on 30 May 1895, Max Planck and seven colleagues proposed Warburg for membership of the Berlin Academy. The nomination recalled the experiments that Warburg had made “in Gemeinschaft mit seinem Lehrer u. Freunde Kundt” (translation by this book: “together with his teacher and friend Kundt”), among them the speed of sound in monatomic mercury vapor, important for the kinetic theory of gases. It judged that in them Warburg's thorough theoretical training and Kundt's brilliant experimental skill had been happily united. That is an appraisal made after the fact. The paper itself does not say who did what.[^287-24]
 
-In the pages just read, Boltzmann also recommended a book that had just appeared, Watson's treatise on the kinetic theory of gases, as a clear and connected account of his own results with new theorems added. The argument now turns on whether molecules really do share energy equally among their variables. Watson's book and Maxwell's answer to it are where that question was taken up.[^287-25]
+In the pages just read, Boltzmann also recommended a book that had just appeared, Watson's treatise on the kinetic theory of gases, as a clear and connected account of his own results with new theorems added. The argument now turns on whether molecules really do share energy equally among their variables. Watson's book and a paper of Maxwell's that drew on the same question are where it was taken up next.[^287-25]
 
 ## 28.8 Cambridge, 1878–1879. Many systems with one energy
 
 ### Situation
 
-<figure id="fig28-14" class="fig gallery">
+<figure id="fig28-22" class="fig gallery">
 <a href="img/cambridge-1878-minutes.jpg"><img src="img/cambridge-1878-minutes.jpg" alt="The minutes of the Cambridge Philosophical Society for 6 May 1878 record Maxwell’s paper and the deferral of its publication." width="1252" height="2100"></a>
-<figcaption><strong>Fig. 28.14.</strong> The minutes of the Cambridge Philosophical Society for 6 May 1878 record Maxwell’s paper and the deferral of its publication. <a href="https://archive.org/download/proceedingscamb10socigoog/proceedingscamb10socigoog.pdf#page=195">Proceedings of the Cambridge Philosophical Society III, p. 161</a></figcaption>
+<figcaption><strong>Fig. 28.22.</strong> The minutes of the Cambridge Philosophical Society for 6 May 1878 record Maxwell’s paper and the deferral of its publication. <a href="https://archive.org/download/proceedingscamb10socigoog/proceedingscamb10socigoog.pdf#page=195">Proceedings of the Cambridge Philosophical Society III, p. 161</a></figcaption>
 </figure>
 
-Henry William Watson dated the preface to his kinetic theory of gases at Berkswell Rectory, near Coventry, on 17 September 1876. He wanted to make scattered memoirs better known by putting them into “a systematic and continuous form”. For the most part he followed Boltzmann. In place of a molecule made of attracting particles he put “a material system possessing a given number of degrees of freedom”. He had also had trouble. Boltzmann's deduction of the second law contained steps he could not follow, and he told “my friend Mr. S. H. Burbury”, who found another proof and let him print it. The preface ends with a debt:
+Henry William Watson dated the preface to his kinetic theory of gases at Berkswell Rectory, near Coventry, on 17 September 1876. He wanted to make scattered memoirs better known by putting them into “a systematic and continuous form”. For the most part he followed Boltzmann. In place of a molecule made of attracting particles he put “a material system possessing a given number of degrees of freedom”. He had also had trouble. He had felt some difficulty in following Boltzmann's deduction of the second law, and he told “my friend Mr. S. H. Burbury”, who found another proof and let him print it. The preface ends with a debt:
 
 > “To Professor Clerk Maxwell I am indebted for much kind assistance, and especially for access to some of his manuscript notes on this subject, from which I have taken many valuable suggestions.”
 
-An index of Maxwell's papers lists a letter from Watson of 29 October 1875. Its text was not available for this book. The preface is the evidence for what passed between them.[^288-1]
+The index of the published edition of Maxwell's letters and papers lists a letter from Watson of 29 October 1875. Its text was not available for this book. The preface is the evidence for what passed between them.[^288-1]
 
 Maxwell reviewed the finished book in *Nature* on 26 July 1877. “No part of mathematical science requires more careful handling than that which treats of probabilities and averages”, he wrote, and he found that Watson had “conferred a great benefit on the students of the kinetic theory” by setting out all the necessary steps in propositions none of which was too long to grasp. The review ends with the vibrations of molecules, for whose energy the measured specific heats seem to leave no room. Boltzmann had pointed to an exchange of energy with the ether. Maxwell answers, as in 1875 (§28.7), that the ether cannot give relief. “All it can do is to take up its own due proportion of energy according to the number of its degrees of freedom.”[^288-2]
 
@@ -1662,20 +1724,25 @@ On 6 May 1878, a Monday, the Cambridge Philosophical Society met with Arthur Cay
 
 One assumption he could remove. Watson's treatment supposes that molecules act on each other only during short and isolated encounters. Maxwell remarks that it is hard to see where the proofs use this. In a liquid or a solid the particles are never free of their neighbors, so a theorem meant for such bodies must do without it. His own calculation lets the points act on each other at all distances, by any law consistent with the conservation of energy. Another assumption he could only state.
 
+
+<figure id="fig28-23" class="fig gallery">
+<a href="img/watson-mactutor-1903.jpg"><img src="img/watson-mactutor-1903.jpg" alt="Henry William Watson. Artist unknown, undated, before 1903." width="268" height="326"></a>
+<figcaption><strong>Fig. 28.23.</strong> Henry William Watson. Artist unknown, undated, before 1903. <a href="https://commons.wikimedia.org/wiki/File:Henry_William_Watson.jpg">Wikimedia Commons, Henry William Watson.jpg</a></figcaption>
+</figure>
 ### Work
 
 #### What one system would have to do
 
-<figure id="fig28-15" class="fig gallery">
+<figure id="fig28-24" class="fig gallery">
 <a href="img/maxwell-cambridge-1879.jpg"><img src="img/maxwell-cambridge-1879.jpg" alt="The opening of Maxwell’s article, “Read May 6, 1878”, in the Cambridge Transactions, printed in 1879." width="575" height="766"></a>
-<figcaption><strong>Fig. 28.15.</strong> The opening of Maxwell’s article, “Read May 6, 1878”, in the Cambridge Transactions, printed in 1879. <a href="https://books.google.com/books?id=Xf0IAAAAIAAJ&amp;pg=PA547">Transactions of the Cambridge Philosophical Society 12, p. 547</a></figcaption>
+<figcaption><strong>Fig. 28.24.</strong> The opening of Maxwell’s article, “Read May 6, 1878”, in the Cambridge Transactions, printed in 1879. <a href="https://books.google.com/books?id=Xf0IAAAAIAAJ&amp;pg=PA547">Transactions of the Cambridge Philosophical Society 12, p. 547</a></figcaption>
 </figure>
 
 > “The only assumption which is necessary for the direct proof is that the system, if left to itself in its actual state of motion, will, sooner or later, pass through every phase which is consistent with the equation of energy.”
 
 A phase is a set of values of all coordinates and momenta. On the same page, 548, Maxwell gives the cases in which the assumption is false. A system on which no external forces act obeys six equations besides that of energy, so it cannot reach phases that violate them. If the force between particles is proportional to their distance, the whole motion repeats itself after a finite time. The way out he sees is a vessel. Except for special forms of the wall, he says, each encounter with it shifts the system from one undisturbed path to another. He grants that in such complexity it is difficult to reach “a thoroughly satisfactory conclusion”. One may still “with considerable confidence assert” that after enough encounters the system will pass through every phase that the energy allows.[^288-4]
 
-**The assumption cannot hold to the letter.** Let the system have $n$ degrees of freedom. Its phases form a space of $2n$ dimensions, and those with a given energy form a surface of dimension $d=2n-1$. A smooth path cannot fill this surface if $n\ge2$. Take the part of the path run through in one unit of time. Divide the unit into $k$ equal parts. If the speed in phase space is at most $c$ there, each part lies in a ball of radius $c/k$, and such a ball cuts from the surface an area of at most a constant times $(c/k)^d$. The whole piece is covered by $k$ balls, with total area at most a constant times $k^{1-d}$. Since $d\ge3$, this tends to zero as $k$ grows. The piece has area zero, and so has the union of the countably many pieces that make up an endless history.
+**The assumption cannot hold to the letter.** Let the system have $n$ degrees of freedom. Its phases form a space of $2n$ dimensions, and those with a given energy form, at a regular energy, a smooth surface of dimension $d=2n-1$. A smooth path cannot fill this surface if $n\ge2$. Take the part of the path run through in one unit of time. Divide the unit into $k$ equal parts. If the speed in phase space is at most $c$ there, each part lies in a ball of radius $c/k$, and such a ball cuts from the surface an area of at most a constant times $(c/k)^d$. The whole piece is covered by $k$ balls, with total area at most a constant times $k^{1-d}$. Since $d\ge3$, this tends to zero as $k$ grows. The piece has area zero, and so has the union of the countably many pieces that make up an endless history.
 
 Maxwell's definition on p. 553 is less exposed to this objection than his sentence on p. 548. There a system is “in the phase” when its coordinates and momenta lie between given narrow limits. A path may well enter every such small cell. That weaker property still says nothing about how long the path stays in each. For averages one needs the times.
 
@@ -1699,7 +1766,7 @@ $$\frac d{dt}\det M=\Bigl(\sum_iB_{ii}\Bigr)\det M=\operatorname{div}X\,\det M=0
 
 So $\det M(t)=1$ at all times. The change of variables in the integral over a set $A$ then gives $\int_{\Phi_tA}dq\,dp=\int_A|\det M|\,dq\,dp=\int_Adq\,dp$. Volume in phase space is preserved. A numerical integration of a system with two degrees of freedom and coupled terms, over six units of time, gives a determinant that differs from 1 by $1.4\times10^{-13}$. In one molecule's coordinates and velocities this is the equality (28.252) that Boltzmann needed for his slips.
 
-**Walls.** An elastic wall interrupts the smooth motion. For a flat wall at $x=0$ and free motion near it, a particle that starts at $x<0$ with velocity $u>0$ is, after its reflection, at $-(x+ut)$ with velocity $-u$. This is the free motion followed by a change of sign of both variables. Each step has determinant $+1$. The other coordinates are unaffected. For balls that strike each other, or for curved walls, the theorem is used here for a steep but smooth repulsion in place of the ideal contact. It then holds for every degree of steepness.
+**Walls.** An elastic wall interrupts the smooth motion. For a flat wall at $x=0$ and free motion near it, a particle that starts at $x<0$ with velocity $u>0$ is, after its reflection, at $-(x+ut)$ with velocity $-u$. This is the free motion followed by a change of sign of both variables. Each step has determinant $+1$. The other coordinates are unaffected. For balls that strike each other, or for curved walls, the theorem is used here for a steep but smooth repulsion in place of the ideal contact. It then holds for every degree of steepness. Nothing is proved here about the limit of infinite steepness.
 
 #### The measure on one energy surface
 
@@ -1760,7 +1827,7 @@ $$\left|\frac1\Theta\int_0^\Theta K_i\,dt-\frac{E_i}2\right|
 
 The time averages are $E_1/2$ and $E_2/2$, and they differ whenever $E_1\ne E_2$. The ensemble at total energy $E=E_1+E_2$ is steady as well. In coordinates scaled so that $H=z_1^2+z_2^2+z_3^2+z_4^2$, it is uniform on a sphere, and each kinetic energy has the ensemble mean $E/4$.
 
-Take $E_1=9$, $E_2=1$, $\omega_1=1$, $\omega_2=\sqrt2$. After $10^4$ units of time the averages from zero initial phases are $4.49987$ and $0.50001$. The ensemble mean at $E=10$ is $2.5$ for each. The frequencies have an irrational ratio, so the path comes arbitrarily near every phase that has these two energies. It does not matter. The ensemble contains all divisions of the energy. In it $E_1$ is uniformly distributed from 0 to 10, by the block formula below, and the time average of $K_1$ is spread uniformly from 0 to 5. Any function of $E_1$ is constant along paths. Used as the density $\rho$, it gives another steady distribution, for instance one in which the first oscillator always has the larger share.[^288-9]
+Take $E_1=9$, $E_2=1$, $\omega_1=1$, $\omega_2=\sqrt2$. After $10^4$ units of time the averages from zero initial phases are $4.49987$ and $0.50001$. The ensemble mean at $E=10$ is $2.5$ for each. Even a path that came arbitrarily near every phase with these two energies would not help. The ensemble contains all divisions of the energy. In it $E_1$ is uniformly distributed from 0 to 10, by the block formula below, and the time average of $K_1$ is spread uniformly from 0 to 5. Any function of $E_1$ is constant along paths. Used as the density $\rho$, it gives another steady distribution, for instance one in which the first oscillator always has the larger share.[^288-9]
 
 #### How the energy is shared on the shell
 
@@ -1795,9 +1862,9 @@ which is his (49) on p. 557. For $n=2$ and $r=1$ the largest and smallest values
 The equal means are averages with a wide spread. For a single square the relative standard deviation is $\sqrt{2(n-1)/(n+2)}$, close to $\sqrt2$ for large $n$. For a block of $r=10^{20}$ squares out of $2\times10^{20}$ it is $10^{-10}$. Two large portions of a body share the kinetic energy in the ratio of their degrees of freedom with a precision that no single molecule shows. This is the content of Maxwell's statement on p. 549 that in the ultimate state the average kinetic energies of two portions “must be in the ratio of the number of degrees of freedom of those portions”. He identifies it with equality of temperature.[^288-10]
 
 
-<figure id="fig28-16" class="fig drawn">
+<figure id="fig28-25" class="fig drawn">
 <a href="fig/shell-density.svg"><img src="fig/shell-density.svg" alt="Densities of one quadratic coordinate on an energy shell for 3, 5, 10 and 50 coordinates, approaching a Gaussian curve." width="600" height="487"></a>
-<figcaption><strong>Fig. 28.16.</strong> Modern reconstruction. Density of one coordinate x, in units of its root mean square, when n quadratic coordinates share a fixed energy (uniform measure on a sphere of radius √n). It is flat for n = 3 and approaches the Gaussian of the canonical ensemble as n grows. The variance is 1 for every n, as (28.423) requires. </figcaption>
+<figcaption><strong>Fig. 28.25.</strong> Modern reconstruction. Density of one coordinate x, in units of its root mean square, when n quadratic coordinates share a fixed energy (uniform measure on a sphere of radius √n). It is flat for n = 3 and approaches the Gaussian of the canonical ensemble as n grows. The variance is 1 for every n, as (28.423) requires. </figcaption>
 </figure>
 #### A bath in place of a fixed energy
 
@@ -1850,7 +1917,7 @@ Let $\varphi$ be a function on the shell with $\int\varphi^2d\mu_E<\infty$ and d
 
 $$A_\Theta\varphi(z)=\frac1\Theta\int_0^\Theta\varphi(\Phi_tz)\,dt . \tag{28.426}$$
 
-Measure distances by $\|\varphi\|^2=\int\varphi^2d\mu_E$, with inner product $\langle\varphi,\psi\rangle=\int\varphi\psi\,d\mu_E$. The operation $U_t\varphi=\varphi\circ\Phi_t$ preserves both, because $\mu_E$ is preserved. Averages therefore do not increase the norm.
+Measure distances by $\|\varphi\|^2=\int\varphi^2d\mu_E$, with inner product $\langle\varphi,\psi\rangle=\int\varphi\psi\,d\mu_E$. The operation $U_t\varphi=\varphi\circ\Phi_t$ preserves both, because $\mu_E$ is preserved. Averages therefore do not increase the norm. The flow is smooth and the surface compact, so $\varphi\circ\Phi_t$ depends continuously on $t$ in this norm, and the time integrals below exist.
 
 **Theorem (convergence in the mean).** As $\Theta\to\infty$, $A_\Theta\varphi$ converges in this norm to $\bar\varphi$, the projection of $\varphi$ onto the functions that are constant along paths.
 
@@ -1895,15 +1962,15 @@ The last pages of the paper show Maxwell supplying the missing time from another
 
 In those experiments the inequalities of hydrogen and carbonic acid fell to less than a third in half an hour. Two hours, Maxwell reckons, would reduce them to a hundredth. The time grows as the square of the length. A tube of 20 centimeters therefore needs $120\times0.2^2=4.8$ minutes, and he prints 4 minutes 48 seconds. To get by gravity the separation that the whirling tube would give, the tube would have to be 1720 meters high. The same approach to the final state would take $2\times1720^2$ hours, or 675 years. All that time the tube would have to be guarded from inequalities of temperature.[^288-13]
 
-The figures bring Loschmidt back into the argument. He had been helped by Boltzmann in the preliminary trials of his diffusion experiments (§28.2). An equilibrium theorem of Boltzmann's and a rate measured by Loschmidt stand on the same page, because neither contains the other.
+The figures bring Loschmidt back into the argument. He had thanked Boltzmann for active help in the preliminary trials of his diffusion experiments (§28.2). The paper on Boltzmann's theorem ends with a calculation of times that rests on Loschmidt's diffusion experiments. The theorem does not give the rate of diffusion, and the measurement does not prove the theorem.
 
 ### Consequence
 
 Maxwell's paper replaces one system followed forever by many systems counted at once. For these the uniform distribution on a surface of constant energy is steady, and it gives each square in the kinetic energy the same mean. Both results are theorems. That a single gas samples its shell in this way is an assumption, and he printed it as one. The measured specific heats then become a sharper test, because the theorem no longer depends on how molecules collide.
 
-Maxwell died in Cambridge on 5 November 1879, 548 days after the reading.[^288-14] No letter between Maxwell and Boltzmann, and no dated visit, was found for this chapter. The printed works document use in both directions. Boltzmann in 1877 had cited Watson for the theorem on volumes, Watson had credited it to Boltzmann “and subsequently modified by Professor Maxwell”, and Maxwell took it up again under Boltzmann's name.
+Maxwell died in Cambridge on 5 November 1879.[^288-14] No letter between Maxwell and Boltzmann, and no dated visit, was found for this chapter. The printed works document use in both directions. Maxwell's paper takes as its subject Boltzmann's theorem of 1868 on the sharing of energy. Boltzmann in December 1876 credited Maxwell and Watson with a generalization of his own theorems and took over their term “degrees of freedom” (§28.7). In October 1877 he cited Watson for the theorem on volumes, which Watson had called “due originally to Dr. Ludwig Boltzmann and subsequently modified by Professor Maxwell”.
 
-The question at the head of this chapter has received a divided answer. The equations of motion permit the return. A count of states under a preserved measure makes returns rare, and for an ideal gas the logarithm of the count changes in equilibrium as the entropy does. The law of approach needs something more about the motion or about the start. Chemists did not wait for it. The entropy and work of reversible changes can be compared by measurement, and Chapter 29 follows them into a laboratory where the composition of a reacting mixture shifts with temperature.
+The question at the head of this chapter has received a divided answer. The equations of motion permit the return. A count of states under a preserved measure makes returns rare, and for an ideal gas the logarithm of the count changes in equilibrium as the entropy does. The law of approach needs something more about the motion or about the start. The thermodynamic relations for reversible changes do not depend on that law, and their results can be compared with measurement. Chapter 29 goes to a laboratory where the composition of a reacting mixture is followed in time and then at rest.
 
 ## Symbols used in individual sections
 
@@ -1917,9 +1984,10 @@ The symbols $d$, $\delta$ and $\Delta$ mark differentials, small variations and 
 | $v,J,n,b$ | Velocity, specular reflection, unit normal of a wall or contact, and drag coefficient. |
 | $u,x,t,L,\kappa,a(t),T_h,T_c$ | Temperature deviation in the bar, position, time, length, thermal diffusivity, first cosine coefficient and the two initial temperatures. |
 | $n,i,r,a,b,P_i,N_O,N_N$ | In the jar: number of molecules of one kind, number in the first portion, its volume fraction, the two volumes, binomial probability, and the oxygen and nitrogen counts. |
-| $d_n,x,I_j,B_n,\epsilon_n$ | Auxiliary quantities of the factorial estimate, with $x=1/(2n+1)$ there. |
+| $d_n,c,x,I_j,B_n,\epsilon_n$ | Auxiliary quantities of the factorial estimate and the limit $c$ of $d_n$, with $x=1/(2n+1)$ there. |
 | $N_A,U_A,E_1,E_2,m,N_0,T_0$ | Molecules and energy in part $A$, energies exchanged, number of molecules entering in one exchange, and initial values. |
 | $e_a,\sigma_a,D,\delta,t,\chi$ | Energy of molecule $a$, sign of its half, energy difference of the halves, fraction of the total energy, a free parameter and a sum of three squared normal variables. |
+| $\mathsf H,h,\ell$ | Molecules of largest energy and their number in the lower bound, and number of exchanges with the demons. |
 | $\mathsf X,\mathsf A,\mathsf B,\mathcal T,\mu,p,k$ | States at the given energy, two subsets, the motion over a fixed time, its invariant measure, chance in one period and number of periods. |
 | $c,T_c,j$ | Subscript of the colder temperature; summation index in the factorial estimate. |
 
@@ -1956,6 +2024,7 @@ The symbols $d$, $\delta$ and $\Delta$ mark differentials, small variations and 
 | $m,(m)_w,s,r,d,C(s,r)$ | Slips of each numeral, falling product, places left, sum still required, next digit and number of completions. |
 | $\bar w_j,\rho$ | Mean occupation over all words and the limit of $\lambda/N$, the mean number of steps per molecule. |
 | $F_i,k,\mathsf p,a,t,F_0$ | Source fractions, sample size, chance of the sample, a multiplier, the ratio of two multipliers and the zero-energy fraction. |
+| $S,g,t_0$ | In the limit of the fine grid: the sum $1/F_0$, the function $(1+t)S$ and a lower bound for the root. |
 | $i,n$ | Summation and class index; argument of the factorial estimate. |
 
 ### §28.5
@@ -1966,6 +2035,7 @@ The symbols $d$, $\delta$ and $\Delta$ mark differentials, small variations and 
 | $a,b,\Gamma,\varphi,r_k,\epsilon_k,x$ | Multipliers, gamma function, Stirling remainders and common ratio. |
 | $K,e_i,g_i,q_i,W_g,H_g,\mu,\beta,Z,q_i^*,z_i$ | Number of cells, their energies and weights, fractions, weighted count, its rate, mean energy, multiplier, partition sum, maximizing fractions and $q_i/q_i^*$. |
 | $w^\circ,B,\delta,J,E,\varepsilon,u$ | Approximating row and its error constant, a distance, number of all words, energy, energy step and $\varepsilon/\mu$. |
+| $D,B_D,\bar e$ | For unequal energies: their spread, the error constant of the rounded row and the mean energy of a type. |
 | $\mathbf v,c,u,v,w,F,f,\Delta,\Delta_0,\Omega$ | Velocity, speed, components, normalized density, number density, cell volume, reference volume and measure of permutability. |
 | $a,s,F_*,p_E,\mathbf V,\zeta,\eta,w_{abc}$ | From the passage on the two limits onward: half-side and cell side of the velocity box, maximizing density, energy density, mean velocity, two further cell sides and the occupation of a cell. |
 | $\alpha,\beta,\gamma,\theta_j,h,i,j$ | Components of the mean velocity in Boltzmann's letters; rounding remainders; $h(z)$, the auxiliary function of the inequality (also his exponent coefficient); indices. |
@@ -2005,7 +2075,7 @@ The symbols $d$, $\delta$ and $\Delta$ mark differentials, small variations and 
 | $E,\eta,d\sigma,I_\varphi,\mu_E,\varphi$ | Energy, band width, surface element, surface integral, shell probability and a test function. |
 | $A,q',p',t,t',\rho,f,C$ | In Maxwell's calculation: the action, initial coordinates and momenta, times, density of systems, weight and its constant. |
 | $E_i,\omega_i,\phi_i,K_i,\Theta$ | Energy, frequency, phase and kinetic energy of oscillator $i$, and the averaging time. |
-| $K,A(q),V(q),z,G_n,\epsilon,r,x,y,a,\mu_n,\theta$ | Kinetic energy, mass matrix, potential, rescaled momenta, shell weight of a ball, available kinetic energy, block size, block energy and fraction, last momentum, its mass coefficient and a fixed energy per two degrees of freedom. |
+| $K,A(q),V(q),z,G_n,\epsilon,r,x,y,a,\mu_n,\theta$ | Kinetic energy, matrix of the kinetic energy in the momenta (the inverse of the mass matrix), potential, rescaled momenta, shell weight of a ball, available kinetic energy, block size, block energy and fraction, last momentum, its mass coefficient and a fixed energy per two degrees of freedom. |
 | $\beta,Z,T,k_B,x,x_\pm,I_i,\kappa,h,\vartheta,\chi,I$ | Canonical parameter, partition integral, temperature, a coordinate and its limits, moments of inertia, spring constant, pendulum energy scale, rotor angles and rotor inertia. |
 | $N,f,U,P,V,C_V,C_P,\gamma$ | Molecules, quadratic terms, energy, pressure, volume, heat capacities and their ratio. |
 | $A_\Theta,U_t,\bar\varphi,\mathcal I,\mathcal D,\chi,\psi,C(s),\delta$ | Time average, evolution of functions, projection onto invariant functions, the two sets of functions, functions, correlation and a tolerance. |
@@ -2013,13 +2083,13 @@ The symbols $d$, $\delta$ and $\Delta$ mark differentials, small variations and 
 
 ## Not found
 
-- No correspondence between William Thomson and Josef Loschmidt was seen, and no evidence was found that Thomson's 1874 argument reached Loschmidt. A pencilled comment on reversal that is attributed to Thomson carries no date, and the original was not seen.
-- A published inventory lists Boltzmann's letter to Loschmidt of 25 November 1875. Neither the letter nor its text was available. Its subject is unknown, and no record of a conversation between the two men about reversal was found.
+- No correspondence between William Thomson and Josef Loschmidt was seen, and no evidence was found that Thomson's 1874 argument reached Loschmidt. A pencilled comment on reversal that is attributed to Thomson (printed by Knott, *Life and Scientific Work of Peter Guthrie Tait*, p. 214; Chapter 24, §24.1, quotes it) carries no date, and the original was not seen.
+- A published inventory lists Boltzmann's letter to Loschmidt of 25 November 1875. Neither the letter nor its text was available. Its subject is unknown. Boltzmann's memorial address of 1895 says that Loschmidt was much occupied with the idea of reversal and tells of a quarrel between the two over sorting beings. No dated record of an exchange between them about reversal before Loschmidt's paper of January 1876 was found.
 - How and when Watson received the manuscript notes of Maxwell, for which his preface gives thanks, is not established. No meeting of the two men about them was found.
 - The days on which the separate Vienna issues and offprints first circulated were not established. The dates of the Academy's meetings are the dates of presentation or record. No precise day of issue is established for Maxwell's 1879 paper.
-- Maxwell's 1868 paper was not compared at the pages that Loschmidt cites. S. H. Burbury's article in *Nature*, from which the second part of Loschmidt's series starts, was not opened.
+- The *Philosophical Magazine* printing of 1868 of Maxwell's paper of 1866–67 was not compared at the pages that Loschmidt cites. S. H. Burbury's article in *Nature*, from which the second part of Loschmidt's series starts, was not opened.
 - The preliminary mercury report of 1875 is known here from its bibliographical record and from the full paper's reference to it. Its text was not read.
-- No unrounded work sheets of Kundt and Warburg were found. The difference in trial 13 and the printed product 1.655 therefore cannot be traced to one input. The paper gives no information on how the errors of the trials are correlated, so no total uncertainty follows. It does not say which man took which readings.
+- No unrounded work sheets of Kundt and Warburg were found. The difference in trial 13 and the printed product 1.655 therefore cannot be traced to one input. The paper gives no information on how the errors of the trials are correlated, so no total uncertainty follows. It says that one observer read the thermometers of the sound tube and excited the tube while a second read the air thermometer, without naming them.
 - The paper prints none of the air-thermometer readings from which the mercury temperatures were computed. The sixteen temperatures cannot be computed again.
 - No letter between Maxwell and Boltzmann and no dated visit were found.
 
@@ -2037,7 +2107,7 @@ Each problem states its data and assumptions. The numerical data are cases for c
 
 **Problem 28.5. Entropy of a monatomic ideal gas (§28.6).** A vessel contains 0.5 mol of a force-free monatomic ideal gas, $R=8.314462618\,\mathrm{J/(mol\,K)}$. The initial state has $T=300$ K and $V=10$ L, the final state 450 K and 30 L. Assume a uniform position density and a Maxwellian velocity density at each end. (a) Derive $\Omega=-\int f\ln(f/f_{\rm ref})\,d^3r\,d^3v$ and find the entropy change from $k_B\Delta\Omega$. (b) Find the heat along two reversible paths, first heating at 10 L and then expanding at 450 K, or first expanding at 300 K and then heating at 30 L. Show that $\int\delta Q/T$ agrees with (a). (c) With $\mu$ the mean kinetic energy per molecule, compare $\frac23\ln[V_1\mu_1^{3/2}/(V_0\mu_0^{3/2})]$ with the same expression with the inner exponent $2/3$. (d) Find the entropy change and the heat when the gas, insulated and doing no work, doubles its volume into a vacuum.
 
-**Problem 28.6. A sound measurement (§28.7).** Trial 14 of Kundt and Warburg gives air at 23.2 °C with half wavelength 40.70 mm, mercury vapour at 337.6 °C with half wavelength 24.00 mm, and $\log_{10}d+10=9.99702$ for the density $d$ of the air at the reference conditions. The reference density of mercury vapour is $d'=6.9783$ in the same units. Take absolute temperature as Celsius plus 273. Assume linear adiabatic sound in ideal gases at one common frequency. (a) Derive the formula for $\gamma_{\rm Hg}/\gamma_{\rm air}$ and evaluate it. (b) With $\gamma_{\rm air}=1.405$, compare the result with $5/3$ and $7/5$. (c) Find the change if the mercury temperature is 5 K higher. (d) Each half wavelength is rounded to 0.01 mm. Find the largest relative change that this rounding permits.
+**Problem 28.6. A sound measurement (§28.7).** Trial 14 of Kundt and Warburg gives air at 23.2 °C with half wavelength 40.70 mm, mercury vapor at 337.6 °C with half wavelength 24.00 mm, and $\log_{10}d+10=9.99702$ for the density $d$ of the room air relative to dry air. The density of mercury vapor on the same scale is $d'=6.9783$. Take absolute temperature as Celsius plus 273. Assume linear adiabatic sound in ideal gases at one common frequency. (a) Derive the formula for $\gamma_{\rm Hg}/\gamma_{\rm air}$ and evaluate it. (b) With $\gamma_{\rm air}=1.405$, compare the result with $5/3$ and $7/5$. (c) Find the change if the mercury temperature is 5 K higher. (d) Each half wavelength is rounded to 0.01 mm. Find the largest relative change that this rounding permits.
 
 **Problem 28.7. Classical vibration (§28.8).** A dilute ideal gas is in the canonical state at temperature $T$. Each molecule's energy is a sum of independent classical quadratic terms, each variable ranging over the whole real line. (a) Prove that each term has mean $k_BT/2$. (b) Count the terms and find $\gamma$ for a linear molecule with one vibration, and for a molecule of three atoms with all vibrations harmonic, both linear and bent. (c) Find the heat needed to raise 2 mol of diatomic molecules by 10 K at fixed volume, with the vibration absent and present. Take $R$ as in Problem 28.5. (d) Maxwell's formula $\gamma=1+2/(n+e)$ with $\gamma=1.408$ gives what value of $n+e$? Can the count of (b) with a whole number of terms produce it?
 
@@ -2137,15 +2207,15 @@ The error is at most $E_i/(2\omega_i\tau)$. The limits are $1.5$ J and $0.5$ J.
 
 (c) The chances are $(4-3)/4=1/4$ and $0.2/4=0.05$.
 
-(d) No. $H_1$ stays equal to 3 J for all times, whatever the frequencies. An irrational ratio lets the two phases fill the surface with $H_1=3$ and $H_2=1$ densely, but that surface is only one part of the energy shell. The motion gives kinetic means 1.5 and 0.5 J, the shell 1 and 1 J.
+(d) No. $H_1$ stays equal to 3 J for all times, whatever the frequencies. Even if the path filled the surface with $H_1=3$ and $H_2=1$ densely, that surface is only one part of the energy shell. The motion gives kinetic means 1.5 and 0.5 J, the shell 1 and 1 J.
 
 [^280-1]: Not a claim about the past. Chapter 27 §§27.2 and 27.4 give the energy and entropy comparisons at fixed bulk constraints. Chapter 24 gives the collision balance and its assumption on the incident-pair distribution.
 
-[^280-2]: Type D for Maxwell to Strutt, William Thomson’s printed argument, Loschmidt’s fig. 9 and Boltzmann’s two 1877 papers. Each textual witness is identified in the section where the act or argument occurs. The order of the figures and equations follows that argument.
+[^280-2]: Type D for Maxwell to Strutt, William Thomson’s printed argument, Loschmidt’s fig. 9 and Boltzmann’s two 1877 papers. Each textual witness is identified in the section where the act or argument occurs.
 
-[^281-1]: Type D. Maxwell to John William Strutt, Glenlair, 6 December 1870, in R. J. Strutt, *John William Strutt, Third Baron Rayleigh, O.M., F.R.S.* (London, Edward Arnold & Co., 1924), [p. 47](https://archive.org/details/lifeofjohnwillia0000thir/page/n66/mode/1up) and [p. 48](https://archive.org/details/lifeofjohnwillia0000thir/page/n67/mode/1up). All the quotations from the letter are on p. 47. The letters of 18 May 1870 and 15 March 1871 are on pp. 46–49. The postscript on p. 48 lists the changes. Type R for the son’s account of the succession in 1873, [p. 64](https://archive.org/details/lifeofjohnwillia0000thir/page/n83/mode/1up). The family edition supplies the letter text.
+[^281-1]: Type D. Maxwell to John William Strutt, Glenlair, 6 December 1870, in R. J. Strutt, *John William Strutt, Third Baron Rayleigh, O.M., F.R.S.* (London, Edward Arnold & Co., 1924), [p. 47](https://archive.org/details/lifeofjohnwillia0000thir/page/n66/mode/1up) and [p. 48](https://archive.org/details/lifeofjohnwillia0000thir/page/n67/mode/1up). All the quotations from the letter are on p. 47. The letters of 18 May 1870 and 15 March 1871 are on pp. 46–49. The postscript on p. 48 lists the changes. Type R for the son's account of how Strutt succeeded to the title on his father's death in June 1873, [p. 64](https://archive.org/details/lifeofjohnwillia0000thir/page/n83/mode/1up). The family edition supplies the letter text.
 
-[^281-2]: Type D. William Thomson, “The Kinetic Theory of the Dissipation of Energy”, *Proceedings of the Royal Society of Edinburgh* 8, no. 88, pp. 325–334, [meeting p. 289](https://archive.org/download/proceedingso818721875roya/proceedingso818721875roya.pdf#page=315), [item 9 p. 325](https://archive.org/download/proceedingso818721875roya/proceedingso818721875roya.pdf#page=351). The collected volume bears 1875. “Kinetic Theory of the Dissipation of Energy”, *Nature* 9 (9 April 1874), [pp. 441–444](https://archive.org/details/paper-doi-10_1038_009441c0/page/n0/mode/1up), signed on p. 444. The date of the pencil comment attributed to Thomson in C. G. Knott, *Life and Scientific Work of Peter Guthrie Tait* (Cambridge, 1911), [p. 214](https://archive.org/details/cu31924064123148/page/n237/mode/1up), remains unknown. Type R for the attribution. The date 11 December 1867 belongs to Maxwell’s letter to Tait on pp. 213–214.
+[^281-2]: Type D. William Thomson, “The Kinetic Theory of the Dissipation of Energy”, *Proceedings of the Royal Society of Edinburgh* 8, no. 88, pp. 325–334, [meeting p. 289](https://archive.org/download/proceedingso818721875roya/proceedingso818721875roya.pdf#page=315), [item 9 p. 325](https://archive.org/download/proceedingso818721875roya/proceedingso818721875roya.pdf#page=351). The collected volume bears 1875. “Kinetic Theory of the Dissipation of Energy”, *Nature* 9 (9 April 1874), [pp. 441–444](https://archive.org/details/paper-doi-10_1038_009441c0/page/n0/mode/1up), signed on p. 444.
 
 [^281-3]: Type D. Thomson, *Nature* 9, [p. 442](https://archive.org/details/paper-doi-10_1038_009441c0/page/n1/mode/1up) on the bar and Maxwell’s selective beings, [p. 443](https://archive.org/details/paper-doi-10_1038_009441c0/page/n2/mode/1up) on the mechanical return. On p. 442, right column, the phrase “equal temperature in A and B” conflicts with the unequal temperatures and equal pressure specified in that paragraph. On p. 443 Thomson expressly reverses directions, so the equality of velocities he mentions means equality in magnitude.
 
@@ -2165,11 +2235,11 @@ The error is at most $E_i/(2\omega_i\tau)$. The limits are $1.5$ J and $0.5$ J.
 
 [^281-11]: Type D. J. Loschmidt, “Über den Zustand des Wärmegleichgewichtes eines Systems von Körpern mit Rücksicht auf die Schwerkraft”, *Sitzungsberichte der kaiserlichen Akademie der Wissenschaften*, Vienna, mathematical and natural sciences class, II, 73 (1876), pp. 128–142, [meeting p. 85](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/94/) and [Fig. 9, p. 137](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/154/). No evidence of a transmission from Thomson to Loschmidt was found.
 
-[^282-1]: Type D. Loschmidt's experiments on the diffusion of gases, *Sitzungsberichte* of the Vienna Academy, II, 61 (1870), [p. 373, note](https://archive.org/details/sbaww_61_2_0367-0380/page/n6/mode/1up). The print appears to read “Hern”.
+[^282-1]: Type D. J. Loschmidt, “Experimental-Untersuchungen über die Diffusion von Gasen ohne poröse Scheidewände”, *Sitzungsberichte* of the Vienna Academy, II, 61 (1870), [p. 373](https://archive.org/details/sbaww_61_2_0367-0380/page/n6/mode/1up). The print reads “Hern”.
 
 [^282-2]: Type D through an edited inventory. W. Höflechner (ed.), *Ludwig Boltzmann. Leben und Briefe* (Graz, 1994), letter no. 67, as recorded in [correspSearch](https://correspsearch.net/api/v2.0/tei-xml.xql?e=a55bb150-d056-4d74-ac9a-4159047d78cc&s=http://d-nb.info/gnd/119550407). Neither the letter's text nor the autograph was seen.
 
-[^282-3]: Type R. Boltzmann, *Populäre Schriften* (Leipzig, Barth, 1905), no. 15, [p. 228](https://archive.org/download/populreschrifte00boltgoog/populreschrifte00boltgoog.pdf#page=238) and [p. 232](https://archive.org/download/populreschrifte00boltgoog/populreschrifte00boltgoog.pdf#page=242). The address is dated 29 October 1895. The sketch was of the diffusion apparatus.
+[^282-3]: Type R. Boltzmann, *Populäre Schriften* (Leipzig, Barth, 1905), no. 15, “Zur Erinnerung an Josef Loschmidt”, [p. 228](https://archive.org/download/populreschrifte00boltgoog/populreschrifte00boltgoog.pdf#page=238), [p. 231](https://archive.org/download/populreschrifte00boltgoog/populreschrifte00boltgoog.pdf#page=241) and [p. 232](https://archive.org/download/populreschrifte00boltgoog/populreschrifte00boltgoog.pdf#page=242). The address is dated 29 October 1895. The reversal and the quarrel are on p. 231, the sketch of the diffusion apparatus on p. 232.
 
 [^282-4]: Type D. Maxwell, “On the Equilibrium of Temperature of a Gaseous Column subjected to Gravity”, *Nature* 8 (23 October 1873), [pp. 527–528](https://archive.org/details/paper-doi-10_1038_008527b0). The two quoted sentences are on p. 527 and p. 528. The letter reports that the general investigation was communicated in condensed form to the British Association on 20 September 1873.
 
@@ -2185,7 +2255,7 @@ The error is at most $E_i/(2\omega_i\tau)$. The limits are $1.5$ J and $0.5$ J.
 
 [^282-10]: Type D. [Loschmidt p. 138](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/155/), the two displayed averages.
 
-[^282-11]: Type D. [Loschmidt p. 138](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/155/) and [p. 139](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/156/). The first quotation runs across the two pages.
+[^282-11]: Type D. [Loschmidt p. 138](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/155/) and [p. 139](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/156/). Both quotations are on p. 139; the sentence that carries the first begins on p. 138.
 
 [^282-12]: Type D. [Loschmidt p. 140](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/157/). The fixed-energy and canonical calculations in this episode are not his.
 
@@ -2197,7 +2267,7 @@ The error is at most $E_i/(2\omega_i\tau)$. The limits are $1.5$ J and $0.5$ J.
 
 [^282-16]: Type D. [Loschmidt p. 139](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_73_1876/156/), last two paragraphs. Boltzmann, “Bemerkungen über einige Probleme der mechanischen Wärmetheorie”, *Sitzungsberichte*, II, 75 (1877), [p. 67](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/71/).
 
-[^283-1]: Type D. Boltzmann, “Bemerkungen über einige Probleme der mechanischen Wärmetheorie”, *Sitzungsberichte* of the Vienna Academy, II, 75 (1877), [minutes p. 59](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/63/) and [paper pp. 62–73](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/66/), original page images. “C. M.” abbreviates *correspondirendes Mitglied*.
+[^283-1]: Type D. Boltzmann, “Bemerkungen über einige Probleme der mechanischen Wärmetheorie”, *Sitzungsberichte* of the Vienna Academy, II, 75 (1877), [minutes p. 59](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/63/) and [paper pp. 62–100](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/66/), original page images; this episode uses section II, pp. 67–73. “C. M.” abbreviates *correspondirendes Mitglied*.
 
 [^283-2]: Type H. W. Höflechner (ed.), University of Graz [exhibition catalogue, 2006, pp. 17, 22 and 25](https://static.uni-graz.at/fileadmin/Wissenschaftsgeschichte/katalog.pdf#page=17). The decree of appointment was not inspected. Loschmidt's third part is dated by the Academy's record of the session of 8 February 1877.
 
@@ -2221,7 +2291,7 @@ The error is at most $E_i/(2\omega_i\tau)$. The limits are $1.5$ J and $0.5$ J.
 
 [^283-12]: Type D. [Boltzmann, p. 71](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_75_1877/75/). In October he quoted this passage and began from it, II 76, [p. 374](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/378/).
 
-[^284-1]: Type D. Academy meeting [p. 359](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/363/); Boltzmann, “Über die Beziehung zwischen dem zweiten Hauptsatze der mechanischen Wärmetheorie und der Wahrscheinlichkeitsrechnung respective den Sätzen über das Wärmegleichgewicht”, II 76, [pp. 373–378](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/377/); the January words that he quotes and the identification of entropy with probability are on pp. 373–374. The bound volume title is dated 1878. The Academy's meeting in October 1877 and the issue notice of [4 April 1878, p. 81](https://archive.org/details/anzeigerderkaise151878kais) give distinct dates.
+[^284-1]: Type D. Academy meeting [pp. 359–360](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/363/), the paper entered on p. 360; Boltzmann, “Über die Beziehung zwischen dem zweiten Hauptsatze der mechanischen Wärmetheorie und der Wahrscheinlichkeitsrechnung respective den Sätzen über das Wärmegleichgewicht”, II 76, [pp. 373–378](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/377/); the January words that he quotes and the identification of entropy with probability are on pp. 373–374. The bound volume title is dated 1878. The Academy's meeting in October 1877 and the issue notice of [4 April 1878, p. 81](https://archive.org/details/anzeigerderkaise151878kais) give distinct dates.
 
 [^284-2]: Type D. Boltzmann, II 76, [pp. 375–376](https://viewer.acdh.oeaw.ac.at/viewer/image/MN_2Abt_76_1877/379/). He cites Meyer, *Die kinetische Theorie der Gase* (Breslau, 1877), p. 262. Meyer's book was not opened for this book, so the account of Meyer here is Boltzmann's.
 

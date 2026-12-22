@@ -1,4 +1,4 @@
-STATUS: PARTIAL
+STATUS: COMPLETE
 
 # Chapter 30. Ions: Nernst 1888 and 1889 (E:Nernst:R1, R2, R3)
 
@@ -23,7 +23,7 @@ Ids: R1 = diffusion (1888); R2 = electrode, solution tension, no E°; R3 = junct
 5. Step 5 row R3 prints ln(p1/p2) for the concentration cell; p.154 prints ln(p₂/p₁).
 6. The silver test "0.0608 V" recomputes to 0.0607 V.
 7. The dependence on transport number and on the log of the concentration ratio is Helmholtz's (1877/1878). Do not credit it to Nernst.
-8. **HCl data.** Tab. VI (0.086 normal) does not fit p.166 (0.098 normal). Nernst sent revised values to Planck (Planck 1890, p.575). The combined cell (p.169), which Nernst calls "durchaus befriedigend", is 3.6% above observation as printed and 8% above with 0.0276 V, the value for nearly equal concentrations.
+8. **HCl data.** Tab. VI treats 0.086 normal HCl as equal in ion pressure to 0.1 normal salt. By 1890 HCl counted as only as dissociated as the salts; Nernst sent revised values to Planck (p.575). With that dissociation and an electrode term, the 1889 data fit within 0.002 V (agent). The combined cell (p.169) is then 8% above observation, against 3.6% as printed.
 9. Print errors and author slips: 1888 p.629 says the potassium salts have larger k; the table shows all five smaller. Two "Diff." entries and one LiCl k₁₈ wrong; 0.0367 for 0.00367. 1889: ClO₃ 43 for 42; "KCl" for "HCl" (p.167); combined cell 0.0613 for 0.0607; NaOH thermocell quotient 0.91 for 0.74; exponent of 0·02542 (p.163).
 10. 1888 multiplies Kohlrausch's mobilities by 1.16; 1889 does not. Kohlrausch's values are for m = 0.1, not limiting values.
 11. Fick 1855 p.66 prints ∂y/∂t with a minus sign; the sign must be plus.
@@ -214,7 +214,7 @@ All III values recompute from the table of speeds. Marignac's rule (the differen
 
 **p. 634, higher concentrations.** Undissociated salt diffuses as a non-electrolyte with force κ per g-molecule; fraction 1−a by (2), fraction a by (8). The printed formula has a bracket in the wrong place: −p₀qz must multiply both terms. Not carried out. Relation of a to c from conductivity or from Ostwald's relation (ZPC 2, 270).
 
-**pp. 634–636, section 8: the liquid-junction potential. FIRST PRINTING IS HERE, 1888, not 1889.** From (6), with c = p/p₀, integrate from p₂ to p₁ (p. 635):
+**pp. 634–636, section 8: the liquid-junction potential. THE EARLIEST PRINTING FOUND IS HERE, 1888, not 1889.** From (6), with c = p/p₀, integrate from p₂ to p₁ (p. 635):
 
 (16) P₁ − P₀ = p₀ (u−v)/(u+v) log. p₁/p₂ .
 
@@ -267,7 +267,7 @@ The 12 sections (p. 129): 1 Fundamentalhypothesen; 2 general principle; 3 potent
 
 ### B.2 Page map, pp. 129–139
 
-**pp. 129–130.** Helmholtz 1879 computed the e.m.f. of concentration currents from vapour pressures and Hittorf numbers, by mechanical theory of heat "mit teilweiser Hinzuziehung des zweiten Hauptsatzes". The mechanism and seat of the force stayed open. Nernst: his diffusion paper (ZPC 2, 613) shows that van 't Hoff's theory, with free ions "nach dem Vorgange von Clausius", gives a simple picture of one class of e.m.f.
+**pp. 129–130.** Helmholtz 1879 computed the e.m.f. of concentration currents from vapour pressures and Hittorf numbers, by mechanical theory of heat "mit teilweiser Hinzuziehung des zweiten Hauptsatzes". The mechanism and seat of the force stayed open. The year 1879 is Nernst's word ("Bedeutend später, im Jahre 1879", p.129, IMG, no footnote there); the paper that he cites on p.162 is of November 1877. Nernst: his diffusion paper (ZPC 2, 613) shows that van 't Hoff's theory, with free ions "nach dem Vorgange von Clausius", gives a simple picture of one class of e.m.f.
 
 **p. 131, assumptions (model of the time).** (a) van 't Hoff: dissolved molecules have the partial pressure of the same substance as a gas in the same volume; so the gas laws hold. (b) Equivalent: the reversible work of a change in solution equals that of the gas. (c) Real solutions deviate from "idealer Lösungen".
 
@@ -472,7 +472,7 @@ Tab. VI (18°, gram-molecules per litre, calomel electrodes; the first electroly
 
 **pp. 168–169, a combined cell (test of addition).** Hg, Hg₂Cl₂, 0·103 HCl, 0·0091 HCl, 0·0091 KCl, Hg₂Cl₂, Hg: observed E = 0·118 V at 18°. Printed parts: (1) electrodes, 0.860 T ln (0·103/0·0091) × 10⁻⁴ = 0·0613; (2) junction in HCl, with the conductivity ratio, 0·0394; (3) HCl|KCl from Tab. VI, 0·0215; sum 0·1222. Recomputed: part (1) is **0.0607**, not 0.0613; sum 0.1216. Also (1) uses the concentration ratio and (2) the conductivity ratio. With one ratio for both (from the printed 0·0394, ln(k₁/k₂) = 2.354), part (1) is 0.0589 and the sum 0.1198, against 0.118 observed (agent).
 
-**The value 0·0215 in part (3) is from the unequal pair 0·086 HCl / 0·1 KCl, but the cell has equal concentrations (0·0091 / 0·0091).** Nernst's own observation at nearly equal concentrations (p.166, row 2: 0·0098 HCl / 0·010 KCl) is 0·0276 V. With 0·0276 the sum is 0.0607 + 0.0394 + 0.0276 = 0.1277 V, 8% above the observed 0·118 V (the print's sum 0·1222 is 3.6% above). So the printed judgement "durchaus befriedigend" (p.169, IMG) depends on the choice of 0·0215 (agent). p.168 also says that taking out the 0·0091 HCl solution lowered the e.m.f. "um etwa 6 %". See part D.2 for the revision of the HCl values in 1890.
+**Part (3) depends on the dissociation of HCl.** Nernst takes 0·0215 from the pair 0·086 HCl / 0·1 KCl, which in his 1889 model has equal ion pressures (p.169: "gleich konzentrierten (sehr verdünnten und daher vom gleichen Partialdruck der Ionen)"), so the choice was consistent for him. If HCl is as dissociated as KCl (the view of 1890), equal concentrations are equal ion pressures; the value then is near the observation at 0·0098 HCl / 0·010 KCl, 0·0276 V (p.166), and the sum is 0.0607 + 0.0394 + 0.0276 = 0.1277 V, 8% above the observed 0·118 V (the printed sum 0·1222 is 3.6% above). p.168 also says that taking out the 0·0091 HCl solution lowered the e.m.f. "um etwa 6 %". See part D.2.
 
 **pp. 169–175, §11, thermocells** (outside the three ids). van 't Hoff: p = aμT. Chain V gives
 
@@ -516,113 +516,7 @@ Thanks (p. 181, quote): "Zum Schlusse dieser Arbeit erfülle ich die angenehme P
 
 Dateline: "Leipzig, Zweites (physikalisch-)chemisches Laboratorium, Mai 1889."
 
-## C. The first print of the cell theory: the Berlin Academy extract (January–February 1889)
-
-Step 5 does not have this item. It is the earlier print of the e.m.f. theory.
-
-- W. Nernst, "Zur Theorie umkehrbarer galvanischer Elemente", Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin 1889, pp. 83–95. "(Vorgelegt von Hrn. von Helmholtz am 17. Januar [s. oben S. 13].)" (p. 83, IMG, leaf 105). The issue with the Gesammtsitzung of 7 February ends on p. 95 "Ausgegeben am 14. Februar." (IMG, leaf 117).
-- The minute (p. 13, IMG, leaf 33): 17 January, Gesammtsitzung, item 2: "Hr. von Helmholtz legte vor eine Abhandlung von Hrn. Dr. Nernst in Leipzig zur Theorie umkehrbarer galvanischer Elemente."
-- Scan: https://archive.org/details/sitzungsberichte1889deut (leaf = page + 22 at pp. 83–95; p. 13 = leaf 33). Access: pp. 13, 83, 89, 95 IMG; other pages OCR.
-- Content (page numbers from the OCR running heads): junction potential by reversible work, eqs. (1)–(3), pp. 84–85; thermocell, eq. (4), pp. 85–86; "Lösungstension" and first print of "elektrolytische Lösungstension", pp. 86–88; electrode force eq. (5), p. 88; concentration cell eq. (6), p. 89; silver test against Miesler, p. 90; comparison with Helmholtz and the vapour-pressure law with factor 2, pp. 90–92; calomel chains, eq. (11), p. 93; first table of measured against computed (HCl, HBr, LiCl, KCl), p. 94; split into parts, p. 95.
-- p. 83 (quote, IMG): "Gelegentlich von Betrachtungen, welche ich kürzlich, anknüpfend an die in neuester Zeit vornehmlich von Hrn. van 't Hoff und Hrn. Arrhenius ausgearbeitete Theorie der Lösungen, angestellt habe, um einen Einblick in die Mechanik der Hydrodiffusion zu gewinnen, scheint sich in einfacher Weise eine Anschauung dafür ergeben zu haben, wie eine Gattung elektromotorischer Kräfte in Wirksamkeit tritt."
-- p. 89 (quote, IMG), on a value of P: "Wie ich mir von Hrn. Ostwald gütigst mitgetheilten, noch nicht publicirten Beobachtungen entnehme, ladet sich Zink in seinen Salzen (ZnSO₄, ZnCl₂, ZnBr₂) bei den Concentrationen 1/2, 1/20 und 1/200 normal negativ; daraus wäre zu schliessen, dass die elektrolytische Lösungstension des Zinks in Wasser noch erheblich grösser, als der osmotische Druck dieses Metalls in einer 1/2 normalen Zinksalzlösung, etwa 2—3 Atmosphaeren anzunehmen ist." Label: a lower bound only, from unpublished data of Ostwald. The ZPC memoir does not repeat this passage.
-- p. 90: the formula is derived for very high dilution and binary univalent electrolytes; for ZnSO₄ the factor is halved.
-- p. 95 (IMG): LiCl junction/electrode ratio "0.39fache" (recomputed 30/78 = 0.385).
-- The four cells of p. 94 are rows of Tab. V of May (HCl 0.0710/0.0717; HBr 0.0932/0.0917; LiCl 0.0354/0.0336; KCl 0.0532/0.0542).
-
-## D. Inputs from other persons
-
-### D.1 Kohlrausch 1885 (opened)
-
-F. Kohlrausch, "Ueber das Leitungsvermögen einiger Electrolyte in äusserst verdünnter wässeriger Lösung", Ann. Phys. Chem. (Wiedemann) 26 (1885) 161 ff. Scan https://archive.org/details/sim_annalen-der-physik_1885_26_10 (leaf = page − 161 on pp. 195–197 and 214).
-
-- p. 214 (IMG, leaf 53): "Ich setze die Beweglichkeiten der Ionen" K 52, NH₄ 50, Na 32, Li 24, Ag 42, H 272, ½Ba 30, ½Mg 26, ½Zn 24; Cl 54, J 55, NO₃ 48, **ClO₃ 42**, C₂H₃O₂ 26, OH 143. The page gives them for the concentration m = 0,1, the largest dilution with known transport numbers: they are **not** limiting mobilities.
-- Nernst p. 133 prints ClO₃ = **43** (checked on an enlarged crop) and then uses 42/(42+42) = 0.50. So 43 is a copying error of the 1889 print. Nernst's list adds Br 55, which p. 214 does not give.
-- pp. 195–197 (IMG, leaves 34–36), Tab. IV, 10⁸ k/m, mercury units, at m = 0,01 and 0,1: KCl 1147, 1047; NH₄Cl 1142, 1035; NaCl 962, 865; LiCl 875, 775; AgNO₃ 1017, 886; HCl 3416, 3244; KOH 2124, 1986; NaOH 1870, 1700; KC₂H₃O₂ 879, 784.
-
-Result (agent): with these values, linear interpolation in log m, and eq. (11), column V of Tab. V recomputes within 0.0003 V for 11 of 12 rows (script `numbers_1889.py`). The exception is NH₄OH (0.0161 against 0.0188; conductivity of ammonia changes steeply with m; bracketed row). The two conductivity ratios printed on pp. 144 and 156 (10·47/1·147; 8·86/1·017) are m·(k/m) from p. 195 exactly.
-
-## Part D.2. Planck 1890 (two papers) and Scheffer 1888
-
-### Planck, first paper (named only; outside the result ids)
-
-M. Planck, "Ueber die Erregung von Electricität und Wärme in Electrolyten", Annalen der Physik und Chemie (Wiedemann), N. F. 39 (1890) 161 ff. Dateline "Berlin, December 1889" (OCR). Scan: https://archive.org/details/sim_annalen-der-physik_1890_39_2 (p.161 = leaf 0). Read: pp.162–163 (OCR only).
-
-What the pages say (historical claim, D, OCR): Planck credits Nernst with the diffusion coefficients and the voltages that follow from the combined action of the partial osmotic pressures and the electrostatic forces of the ionic charges ("Nernst hat nämlich lediglich aus dem Zusammenwirken der osmotischen Partialdrucke und der von den Ladungen der Ionen ausgehenden electrostatischen Kräfte..."). Planck judges Nernst's assumption (no free electricity in the interior) as very nearly correct and sufficient for Nernst's purpose, but exact only for infinitely large ionic charges. Planck then gives a stricter treatment with electrostatics and hydrodynamics. Class: Judgement in print. The paraphrase after the quoted words is by the agent; check the image before the chapter quotes more.
-
-### Planck, second paper
-
-M. Planck, "Ueber die Potentialdifferenz zwischen zwei verdünnten Lösungen binärer Electrolyte", Wied. Ann. 40 (1890) 561–576. Dateline "Berlin, Mai 1890". Read in part to the Physikalische Gesellschaft zu Berlin on 18 April 1890. Scan: https://archive.org/details/sim_annalen-der-physik_1890_40_8 (p.561 = leaf 0; p.575 = leaf 14).
-
-p.561 (IMG), first words: "Die von Nernst aufgestellte und dann von mir strenger begründete Theorie der Electricitätserregung in verdünnten electrolytischen Lösungen..." Planck says that for two different solutions, Nernst's work and Planck's first paper covered only the same electrolyte at two concentrations. The new paper does the general case.
-
-What it adds (exact theorem within the model; not derived again here): the potential difference between two dilute solutions of different binary electrolytes. For equal total concentration it reduces to 0,0577 Volt times the logarithm of a ratio of mobility sums (IMG/OCR as read; p.574 prints a formula with "0,02507 .log").
-
-p.575 (IMG), table "beobachtet Volt / berechnet Volt":
-
-| pair | observed (V) | computed (V) |
-|---|---|---|
-| HCl, KCl | +0,0285 | +0,0282 |
-| HCl, NaCl | +0,035 | +0,0334 |
-| HCl, LiCl | +0,040 | +0,0358 |
-| KCl, NaCl | +0,0040 | +0,0052 |
-| KCl, LiCl | +0,0069 | +0,0077 |
-| NaCl, LiCl | +0,0027 | +0,0024 |
-
-Text on p.575, word for word: "die drei ersten verdanke ich einer gütigen brieflichen Mittheilung des Hrn. Nernst, welcher seine Beobachtungen, die mit einer HCl-Lösung vom Gehalte 0,086 normal angestellt wurden, auf den Gehalt 0,1 normal umgerechnet hat." A footnote says that solubility observations made it very probable that HCl is only as strongly dissociated as the salts. Another footnote cites Nernst, ZPC 4, 166.
-
-Footnote 2 on p.575 (IMG), word for word: "Erstere Verdünnung hatte Hr. Nernst deshalb gewählt, weil aus dem Leitungsvermögen folgen würde, dass eine HCl-Lösung dieser Concentration ebenso viel freie Cl-Ionen enthält, wie eine 0,1 normale Lösung von KCl, NaCl oder LiCl. Inzwischen hat sich aber aus Beobachtungen über die Beeinflussung der Löslichkeit von Salzen als höchst wahrscheinlich ergeben, dass HCl nur ebenso stark dissociirt ist, wie die genannten Salze, sodass äquivalente Lösungen auch gleichviel freie Ionen enthalten würden. Demgemäss ist in der Tabelle auch für HCl die Concentration 0,1 normal eingeführt. Die Zahl für HCl | KCl ist berechnet auf Grund der l. c. p. 166 mitgetheilten Beobachtungen für die Concentrationen 0,086 und 0,098 normal durch eine kleine Extrapolation; die beiden anderen Zahlen sind aus den Beobachtungen einfach durch Vergrösserung um denselben Bruchtheil erhalten und demgemäss unsicherer."
-
-What follows (checked in `cells.py`):
-1. Tie (D): by May 1890 Nernst had sent Planck recalculated values by letter. The date of the letter is not printed.
-2. The method reproduces from Nernst's p.166: 0,0215 V (0·086 n HCl) and 0,0275 V (0·098 n HCl, both against 0·1 KCl) extrapolate to 0,0285 V at 0·1 n. The factor 1,326 applied to 0·0265 and 0·0299 gives 0,0351 and 0,0396 V.
-3. **The two HCl data of 1889 do not fit one theory.** A Henderson mixture formula (later knowledge, p.133 mobilities, 18°) gives 0.02652 V at 0.086 n and 0.02796 V at 0.098 n: a change of 5.4%. The observed change, 0.0215 to 0.0275 V, is 27.9%. The 0·098 value agrees with the formula to 2%; the 0·086 value is 19% below it. Cause: **open**. Neither Nernst (pp.166–167) nor Planck states one.
-4. The ratios 0.76, 0.79, 0.83 for the Tab. VI HCl rows in `cells.py` compare 1889 data with a formula of 1890 that assumes equal ion concentrations. They are not a test of a formula that Nernst printed in 1889. With Planck's values the ratios are 1.01, 1.05, 1.11.
-
-### Scheffer 1888
-
-J. D. R. Scheffer, ZPC 2 (1888), p.401 (IMG, leaf 416 of the vol. 2 scan). Printed values: Harnstoff 7°5, k = 0·81; Chloralhydrat 9°, 0·55; Mannit 10°, 0·38. They agree with Nernst's Tab. 1 of 1888. The footnotes on p.401 cite Graham, Weber and Schuhmeister (Wien. Ber. 79, 603). Scheffer's electrolyte values that Nernst uses in Tab. 3 were not checked (not opened).
-
-## Part D.3. Inputs: Fick 1855, Helmholtz 1877, Hittorf 1853
-
-### Fick 1855 (IMG, p.66)
-
-A. Fick, "Ueber Diffusion", Annalen der Physik und Chemie (Poggendorff) 94 (1855) 59 ff. Scan: https://archive.org/details/sim_annalen-der-physik_1855_94_1 (p.59 = leaf 98; p.66 = leaf 105, tested).
-
-p.66, the fundamental law, word for word: in time dt there passes from the layer at x to the next higher layer a quantity of salt "= −Q.k.(dy/dx) dt, wo Q die Oberfläche der Schicht und k eine von der Natur der Substanzen abhängige Constante bedeutet." (model of the time, built "Genau nach dem Muster der Fourier'schen Entwickelung für den Wärmestrom").
-
-Misprint or sign slip on the same page (agent's finding): equations (1) and (2) are printed ∂y/∂t = −k(∂²y/∂x² + (1/Q)(dQ/dx)(∂y/∂x)) and ∂y/∂t = −k ∂²y/∂x². Conservation of salt with the flux −Qk ∂y/∂x gives the sign PLUS: ∂y/∂t = +k ∂²y/∂x². With the printed sign the equation would un-mix a solution. The book must not copy the printed sign without a note. Nernst 1888 uses the flux law (p.614, eq.(1)), not Fick's eq.(2), so Nernst's argument does not depend on the sign.
-
-Not read: Fick's measurements (pp.67 ff.).
-
-### Helmholtz 1877 (IMG, pp.840, 845, 848, 849 of the collected edition)
-
-H. v. Helmholtz, "Ueber galvanische Ströme, verursacht durch Concentrationsunterschiede; Folgerungen aus der mechanischen Wärmetheorie", Monatsberichte der Berliner Akademie, 26 November 1877; Wied. Ann. 3, 201–216; reprinted with a reworked ending as no. XLIV of Wissenschaftliche Abhandlungen, vol. 1, pp.840 ff. (a LATER printing; its footnote says the end was rewritten). Scan: https://archive.org/details/wissenschaftlic00helmgoog (p.840 = leaf 843; p.845 = leaf 848; p.848 = leaf 851; p.849 = leaf 852). The 1877 Monatsberichte and the Wied. Ann. 3 text were NOT opened.
-
-- p.840: n is the "Ueberführungszahl ... auf das Kation bezogen"; the anion moves the share 1 − n.
-- p.845: the work is the electrical work J(P_a − P_k) plus the work of the expanding water vapour, over a reversible process whose total mechanical work is zero.
-- p.848, eq.(5a), "angenähert richtige Formel" for constant n: P_k − P_a = b · V₀ · (1 − n) · log (q_a/q_k), where q is the quantity of water per equivalent of salt and b is Wüllner's constant of vapour-pressure lowering (p₀ − p = b/q). The formula before it, (5), keeps a term q₀ = b/p₀.
-- p.849: table for copper sulphate with copper electrodes, J. Moser's observations against the formula ("A beobachtet / A berechnet": 27/27,4; 25/23,8; 21/21,4; 16/15,8; 10/10,3, in thousandths of a Daniell cell).
-
-Comparison with 1889: Nernst's §9 (pp.162–164, eqs. (12)–(14); part B) puts van 't Hoff's vapour-pressure law with the factor 2 for two ions into Helmholtz's formula and obtains his own cell formula, with the numerical check 0.867 against 0.860 (recomputed). Helmholtz did not count free ions; he took the constant b from vapour-pressure measurements. So the factor that Nernst derives from the number of ions is inside Helmholtz's measured b.
-
-Nernst's footnote of 1888 (p.635, IMG) cites "Ges. Abh. 1, 840. 1882": Nernst read the reprint that is opened here.
-
-Note for the chapter: the dependence on the transport number and the logarithm of the concentration ratio are Helmholtz's results of 1877/1878 (read here in the reprint with a rewritten ending; eq.(5a) is not checked against the 1877 Monatsbericht or Wied. Ann. 3). Nernst p.129 cites Helmholtz 1879; p.162 cites "Berl. Sitzungsber. v. 26. November 1877". Do not credit them to Nernst. Nernst's additions are the free-ion mechanism, the constant from the gas law (no vapour-pressure datum needed) and the cells with a second, sparingly soluble salt or two electrolytes.
-
-### Hittorf 1853 (IMG, p.203)
-
-W. Hittorf, "Ueber die Wanderungen der Ionen während der Elektrolyse", Pogg. Ann. 89 (1853) 177 ff. Scan: https://archive.org/details/sim_annalen-der-physik_1853_89_6 (p.203 = leaf 30, tested).
-
-Table for silver nitrate, column "Ueberführung des Silbers", nine solutions from 1 part salt in 2,48 parts water to 1 in 247,3: 53,2; 52,2; 50,5; 49; 47,5; 47,3; 47,4; 47,4; 47,6 percent. Hittorf's mean of the last five (dilute) solutions: "47,44 Proc. Mittel". Hittorf's words: "Bei der Lösung V. erreicht die Einwirkung des Wassers eine Gränze. Eine gröfsere Verdünnung ändert die Zahl nicht weiter."
-
-Recomputation: the mean of 47,5; 47,3; 47,4; 47,4; 47,6 is 47,44. The anion share is 100 − 47,44 = 52,56 %, against Nernst's v/(u+v) = 0·527 "nach übereinstimmenden Messungen von Hittorf, sowie von Loeb und mir" (p.156). The difference 0.0014 is within the spread of Hittorf's five dilute values (47,3 to 47,6). Loeb and Nernst's numbers were not opened.
-
-### Inputs not opened (record)
-
-Kohlrausch 1879 (Wied. Ann. 6); Loeb and Nernst, ZPC 2, 948/956 (transport numbers); Ostwald and Nernst, ZPC 3, 120; J. Moser, Wied. Ann. 14, 61 (1881); Miesler, Wien. Sitzungsber. 95, 642; Boltzmann, Wien. Sitzungsber. 78 (1878); Helmholtz, Berl. Sitzungsber. 1882 and Wied. Ann. 7 text; the diffusion measurers other than Scheffer (Graham, Long, Schuhmeister, de Heen, H. F. Weber).
-
-## Part E. The modern proof that the chapter needs (agent; checked in `cells.py` unless said)
+## Part E. The modern proof that the chapter needs (agent; E.2 and E.3 checked in `cells.py`; E.4 by hand, its 1:1 case also in `cells.py`)
 
 ### E.1 Assumptions
 
@@ -714,7 +608,7 @@ Gaps in the print: the signs and the single-ion potential P are handled by force
 | 1 | Definition of a reversible electrode | ZPC 4, p.147 | definition |
 | 2 | dE = −V dp with pV = p₀ gives E = A − p₀ ln p | pp.147–148 | exact for ideal ions |
 | 3 | E = p₀ ln (P/p), P "eine andere Konstante" | p.148, eqs.(6),(7) | integration constant |
-| 4 | P read as a pressure, the "elektrolytische Lösungstension" of the metal | pp.150–153; first print found: Sitzungsber. 1889, pp.86–88 | model of the time |
+| 4 | P read as a pressure, the "elektrolytische Lösungstension" of the metal | pp.150–153; earliest printing found: Sitzungsber. 1889, pp.86–88 | model of the time |
 | 5 | Electrodes reversible to the anion: E′ = p₀ ln (p/P′) | pp.148–149, eq.(8) | same |
 | 6 | Eq.(18): E = (p₀/w) ln (P/p) + (p₀/w′) ln (P′/p′) + A | pp.176 ff. | A is the metal–metal contact term |
 
@@ -751,11 +645,11 @@ For each finding: (a) measurement equation; (b) data and who measured or average
 
 **G6. Twelve electrolytes with calomel electrodes (Tab. V).** (a) eq.(11) with conductivity ratio (column V) and with concentration ratio (column VI). (b) Part B.6; e.m.f. by Nernst, conductivities by Kohlrausch. (c) (observed − column V)/column V: HCl −1.0, −1.4%, HBr +1.6, KCl −1.8, NaCl −1.5, LiCl +5.4, NH₄Cl +2.8, NaBr +3.2, NaAc +9.3, NaOH −2.7, KOH +16.8, NH₄OH +27.7%. (d) means reliable to 1–2% in most cases (pp.156–158). Column V recomputes within 0.0003 V in 11 of 12 rows from Kohlrausch's conductivities interpolated in log m; the exception is the bracketed NH₄OH row: 0.0161 V recomputed against 0·0188 V printed (part D.1).
 
-**G7. Junction of two electrolytes (§10, Tab. VI).** (a) By eq.(8) the electrode terms cancel. (b) Nernst, 18°. HCl|KCl 0.0275 V at 0.098/0.100 and 0.0276 V at 0.0098/0.010. (c) Independent of the common concentration. (d) each Tab. VI value uncertain to 0.001 V. See part D.2 for the HCl rows.
+**G7. Junction of two electrolytes (§10, Tab. VI).** (a) By eq.(8) the electrode terms cancel. (b) Nernst, 18°. HCl|KCl 0.0275 V at 0.098/0.100 and 0.0276 V at 0.0098/0.010. (c) Independent of the common concentration. (d) each Tab. VI value uncertain to 0.001 V. The HCl rows are read at 0.086 normal; their meaning depends on the dissociation assigned to HCl (part D.2).
 
 **G8. Thermocells (Tab. VII–IX).** (a) quotient (E₂−E₁)/((t₂−t₁) ln(μ₁/μ₂)), theory 0.860 × 10⁻⁴. (b) Nernst. (c) printed means 0.895, 0.697, 0.925, total 0.839; recomputed 0.904, 0.639, 0.923, total 0.822. (d) none printed.
 
-**G9. Combined cell (pp.168–169).** (a) sum of three parts. (b) Nernst: 0.118 V at 18°. (c) printed sum 0.1222 V; part (1) recomputes 0.0607, not 0.0613; with the equal-concentration HCl|KCl value 0.0276 the sum is 0.1277 V, 8% above observation (part B.7). (d) none printed.
+**G9. Combined cell (pp.168–169).** (a) sum of three parts. (b) Nernst: 0.118 V at 18°. (c) printed sum 0.1222 V; part (1) recomputes 0.0607, not 0.0613; if HCl is as dissociated as KCl, part (3) is 0.0276 and the sum is 0.1277 V, 8% above observation (part B.7). (d) none printed.
 
 ## Part H. What Nernst says of the persons named in the task
 
@@ -768,6 +662,121 @@ For each finding: (a) measurement equation; (b) data and who measured or average
 | Boltzmann | not named | process for the work of gas diffusion (p.168) | use of work |
 
 **Thanks (tie, quote, ZPC 4, p.181, IMG):** "Zum Schlusse dieser Arbeit erfülle ich die angenehme Pflicht, meinem hochverehrten Chef, Herrn Professor W. Ostwald, für die vielfache Anregung bei Ausführung dieser Arbeit meinen herzlichsten Dank auszusprechen. Auch meinem verehrten Kollegen, Herrn Dr. J. Wagner, bin ich für die freundliche Überlassung titrierter Lösungen grossen Dank schuldig." The 1888 paper thanks nobody.
+
+## C. The earliest printing found of the cell theory: the Berlin Academy extract (January–February 1889)
+
+Step 5 does not have this item. It is the earlier print of the e.m.f. theory.
+
+- W. Nernst, "Zur Theorie umkehrbarer galvanischer Elemente", Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin 1889, pp. 83–95. "(Vorgelegt von Hrn. von Helmholtz am 17. Januar [s. oben S. 13].)" (p. 83, IMG, leaf 105). The issue with the Gesammtsitzung of 7 February ends on p. 95 "Ausgegeben am 14. Februar." (IMG, leaf 117).
+- The minute (p. 13, IMG, leaf 33): 17 January, Gesammtsitzung, item 2: "Hr. von Helmholtz legte vor eine Abhandlung von Hrn. Dr. Nernst in Leipzig zur Theorie umkehrbarer galvanischer Elemente."
+- Scan: https://archive.org/details/sitzungsberichte1889deut (leaf = page + 22 at pp. 83–95; p. 13 = leaf 33). Access: pp. 13, 83, 89, 95 IMG; other pages OCR.
+- Content (page numbers from the OCR running heads): junction potential by reversible work, eqs. (1)–(3), pp. 84–85; thermocell, eq. (4), pp. 85–86; "Lösungstension" and earliest printing found of "elektrolytische Lösungstension", pp. 86–88; electrode force eq. (5), p. 88; concentration cell eq. (6), p. 89; silver test against Miesler, p. 90; comparison with Helmholtz and the vapour-pressure law with factor 2, pp. 90–92; calomel chains, eq. (11), p. 93; first table of measured against computed (HCl, HBr, LiCl, KCl), p. 94; split into parts, p. 95.
+- p. 83 (quote, IMG): "Gelegentlich von Betrachtungen, welche ich kürzlich, anknüpfend an die in neuester Zeit vornehmlich von Hrn. van 't Hoff und Hrn. Arrhenius ausgearbeitete Theorie der Lösungen, angestellt habe, um einen Einblick in die Mechanik der Hydrodiffusion zu gewinnen, scheint sich in einfacher Weise eine Anschauung dafür ergeben zu haben, wie eine Gattung elektromotorischer Kräfte in Wirksamkeit tritt."
+- p. 89 (quote, IMG), on a value of P: "Wie ich mir von Hrn. Ostwald gütigst mitgetheilten, noch nicht publicirten Beobachtungen entnehme, ladet sich Zink in seinen Salzen (ZnSO₄, ZnCl₂, ZnBr₂) bei den Concentrationen 1/2, 1/20 und 1/200 normal negativ; daraus wäre zu schliessen, dass die elektrolytische Lösungstension des Zinks in Wasser noch erheblich grösser, als der osmotische Druck dieses Metalls in einer 1/2 normalen Zinksalzlösung, etwa 2—3 Atmosphaeren anzunehmen ist." Label: a lower bound only, from unpublished data of Ostwald. The ZPC memoir does not repeat this passage.
+- p. 90: the formula is derived for very high dilution and binary univalent electrolytes; for ZnSO₄ the factor is halved.
+- p. 95 (IMG): LiCl junction/electrode ratio "0.39fache" (recomputed 30/78 = 0.385).
+- The four cells of p. 94 are rows of Tab. V of May (HCl 0.0710/0.0717; HBr 0.0932/0.0917; LiCl 0.0354/0.0336; KCl 0.0532/0.0542).
+
+## D. Inputs from other persons
+
+### D.1 Kohlrausch 1885 (opened)
+
+F. Kohlrausch, "Ueber das Leitungsvermögen einiger Electrolyte in äusserst verdünnter wässeriger Lösung", Ann. Phys. Chem. (Wiedemann) 26 (1885) 161 ff. Scan https://archive.org/details/sim_annalen-der-physik_1885_26_10 (leaf = page − 161 on pp. 195–197 and 214).
+
+- p. 214 (IMG, leaf 53): "Ich setze die Beweglichkeiten der Ionen" K 52, NH₄ 50, Na 32, Li 24, Ag 42, H 272, ½Ba 30, ½Mg 26, ½Zn 24; Cl 54, J 55, NO₃ 48, **ClO₃ 42**, C₂H₃O₂ 26, OH 143. The page gives them for the concentration m = 0,1, the largest dilution with known transport numbers: they are **not** limiting mobilities.
+- Nernst p. 133 prints ClO₃ = **43** (checked on an enlarged crop) and then uses 42/(42+42) = 0.50. So 43 is a copying error of the 1889 print. Nernst's list adds Br 55, which p. 214 does not give.
+- pp. 195–197 (IMG, leaves 34–36), Tab. IV, 10⁸ k/m, mercury units, at m = 0,01 and 0,1: KCl 1147, 1047; NH₄Cl 1142, 1035; NaCl 962, 865; LiCl 875, 775; AgNO₃ 1017, 886; HCl 3416, 3244; KOH 2124, 1986; NaOH 1870, 1700; KC₂H₃O₂ 879, 784.
+
+Result (agent): with these values, linear interpolation in log m, and eq. (11), column V of Tab. V recomputes within 0.0003 V for 11 of 12 rows (script `numbers_1889.py`). The exception is NH₄OH (0.0161 against 0.0188; conductivity of ammonia changes steeply with m; bracketed row). The two conductivity ratios printed on pp. 144 and 156 (10·47/1·147; 8·86/1·017) are m·(k/m) from p. 195 exactly.
+
+### D.2. Planck 1890 (two papers) and Scheffer 1888
+
+#### Planck, first paper (named only; outside the result ids)
+
+M. Planck, "Ueber die Erregung von Electricität und Wärme in Electrolyten", Annalen der Physik und Chemie (Wiedemann), N. F. 39 (1890) 161 ff. Dateline "Berlin, December 1889" (OCR). Scan: https://archive.org/details/sim_annalen-der-physik_1890_39_2 (p.161 = leaf 0). Read: pp.162–163 (OCR only).
+
+What the pages say (historical claim, D, OCR): Planck credits Nernst with the diffusion coefficients and the voltages that follow from the combined action of the partial osmotic pressures and the electrostatic forces of the ionic charges ("Nernst hat nämlich lediglich aus dem Zusammenwirken der osmotischen Partialdrucke und der von den Ladungen der Ionen ausgehenden electrostatischen Kräfte..."). Planck judges Nernst's assumption (no free electricity in the interior) as very nearly correct and sufficient for Nernst's purpose, but exact only for infinitely large ionic charges. Planck then gives a stricter treatment with electrostatics and hydrodynamics. Class: Judgement in print. The paraphrase after the quoted words is by the agent; check the image before the chapter quotes more.
+
+#### Planck, second paper
+
+M. Planck, "Ueber die Potentialdifferenz zwischen zwei verdünnten Lösungen binärer Electrolyte", Wied. Ann. 40 (1890) 561–576. Dateline "Berlin, Mai 1890". Read in part to the Physikalische Gesellschaft zu Berlin on 18 April 1890. Scan: https://archive.org/details/sim_annalen-der-physik_1890_40_8 (p.561 = leaf 0; p.575 = leaf 14).
+
+p.561 (IMG), first words: "Die von Nernst aufgestellte und dann von mir strenger begründete Theorie der Electricitätserregung in verdünnten electrolytischen Lösungen..." Planck says that for two different solutions, Nernst's work and Planck's first paper covered only the same electrolyte at two concentrations. The new paper does the general case.
+
+What it adds (exact theorem within the model; not derived again here): the potential difference between two dilute solutions of different binary electrolytes. For equal total concentration it reduces to 0,0577 Volt times the logarithm of a ratio of mobility sums (IMG/OCR as read; p.574 prints a formula with "0,02507 .log").
+
+p.575 (IMG), table "beobachtet Volt / berechnet Volt":
+
+| pair | observed (V) | computed (V) |
+|---|---|---|
+| HCl, KCl | +0,0285 | +0,0282 |
+| HCl, NaCl | +0,035 | +0,0334 |
+| HCl, LiCl | +0,040 | +0,0358 |
+| KCl, NaCl | +0,0040 | +0,0052 |
+| KCl, LiCl | +0,0069 | +0,0077 |
+| NaCl, LiCl | +0,0027 | +0,0024 |
+
+Text on p.575, word for word: "die drei ersten verdanke ich einer gütigen brieflichen Mittheilung des Hrn. Nernst, welcher seine Beobachtungen, die mit einer HCl-Lösung vom Gehalte 0,086 normal angestellt wurden, auf den Gehalt 0,1 normal umgerechnet hat." A footnote says that solubility observations made it very probable that HCl is only as strongly dissociated as the salts. Another footnote cites Nernst, ZPC 4, 166.
+
+Footnote 2 on p.575 (IMG), word for word: "Erstere Verdünnung hatte Hr. Nernst deshalb gewählt, weil aus dem Leitungsvermögen folgen würde, dass eine HCl-Lösung dieser Concentration ebenso viel freie Cl-Ionen enthält, wie eine 0,1 normale Lösung von KCl, NaCl oder LiCl. Inzwischen hat sich aber aus Beobachtungen über die Beeinflussung der Löslichkeit von Salzen als höchst wahrscheinlich ergeben, dass HCl nur ebenso stark dissociirt ist, wie die genannten Salze, sodass äquivalente Lösungen auch gleichviel freie Ionen enthalten würden. Demgemäss ist in der Tabelle auch für HCl die Concentration 0,1 normal eingeführt. Die Zahl für HCl | KCl ist berechnet auf Grund der l. c. p. 166 mitgetheilten Beobachtungen für die Concentrationen 0,086 und 0,098 normal durch eine kleine Extrapolation; die beiden anderen Zahlen sind aus den Beobachtungen einfach durch Vergrösserung um denselben Bruchtheil erhalten und demgemäss unsicherer."
+
+What follows (checked in `cells.py`):
+1. Tie (D): by May 1890 Nernst had sent Planck recalculated values by letter. The date of the letter is not printed.
+2. The method reproduces from Nernst's p.166: 0,0215 V (0·086 n HCl) and 0,0275 V (0·098 n HCl, both against 0·1 KCl) extrapolate to 0,0285 V at 0·1 n. The factor 1,326 applied to 0·0265 and 0·0299 gives 0,0351 and 0,0396 V.
+3. **The two HCl data fit one theory if HCl is as dissociated as the salts** (Planck's footnote 2). Then the two calomel electrodes do not see equal chloride pressures, and eq.(8) gives an electrode term: E = junction − (RT/F) ln(0.1/c_HCl). With the Henderson mixture formula for the junction (later knowledge), the p.133 mobilities and 18°:
+
+| HCl (normal) against salt (0.1) | junction | full cell | observed | observed − calculated |
+|---|---|---|---|---|
+| 0.086 / KCl | 0.0265 | 0.0227 | 0.0215 | −0.0012 |
+| 0.098 / KCl | 0.0280 | 0.0275 | 0.0275 | 0.0000 |
+| 0.086 / NaCl | 0.0320 | 0.0282 | 0.0265 | −0.0017 |
+| 0.086 / LiCl | 0.0345 | 0.0307 | 0.0299 | −0.0008 |
+
+Nernst states 0.001 V for each value; the residuals are 0 to 0.0017 V.
+4. In Nernst's model of 1889, 0·086 n HCl has the same chloride-ion pressure as 0·1 n salt, so the electrode term is zero and each Tab. VI value is a pure junction. Under that model the values are low (for HCl|KCl, 0.0215 against 0.0282 of the equal-concentration formula of 1890). The difference comes from the dissociation assigned to HCl, which was revised by 1890. Planck's conversion uses one factor, 1.326, for all three rows; the formula above gives 1.240, 1.187 and 1.168, so his NaCl and LiCl values are the "unsicherer" ones, as he says.
+
+#### Scheffer 1888
+
+J. D. R. Scheffer, ZPC 2 (1888), p.401 (IMG, leaf 416 of the vol. 2 scan). Printed values: Harnstoff 7°5, k = 0·81; Chloralhydrat 9°, 0·55; Mannit 10°, 0·38. They agree with Nernst's Tab. 1 of 1888. The footnotes on p.401 cite Graham, Weber and Schuhmeister (Wien. Ber. 79, 603). Scheffer's electrolyte values that Nernst uses in Tab. 3 were not checked (not opened).
+
+### D.3. Inputs: Fick 1855, Helmholtz 1877, Hittorf 1853
+
+#### Fick 1855 (IMG, p.66)
+
+A. Fick, "Ueber Diffusion", Annalen der Physik und Chemie (Poggendorff) 94 (1855) 59 ff. Scan: https://archive.org/details/sim_annalen-der-physik_1855_94_1 (p.59 = leaf 98; p.66 = leaf 105, tested).
+
+p.66, the fundamental law, word for word: in time dt there passes from the layer at x to the next higher layer a quantity of salt "= −Q.k.(dy/dx) dt, wo Q die Oberfläche der Schicht und k eine von der Natur der Substanzen abhängige Constante bedeutet." (model of the time, built "Genau nach dem Muster der Fourier'schen Entwickelung für den Wärmestrom").
+
+Misprint or sign slip on the same page (agent's finding): equations (1) and (2) are printed ∂y/∂t = −k(∂²y/∂x² + (1/Q)(dQ/dx)(∂y/∂x)) and ∂y/∂t = −k ∂²y/∂x². Conservation of salt with the flux −Qk ∂y/∂x gives the sign PLUS: ∂y/∂t = +k ∂²y/∂x². With the printed sign the equation would un-mix a solution. The book must not copy the printed sign without a note. Nernst 1888 uses the flux law (p.614, eq.(1)), not Fick's eq.(2), so Nernst's argument does not depend on the sign.
+
+Not read: Fick's measurements (pp.67 ff.).
+
+#### Helmholtz 1877 (IMG, pp.840, 845, 848, 849 of the collected edition)
+
+H. v. Helmholtz, "Ueber galvanische Ströme, verursacht durch Concentrationsunterschiede; Folgerungen aus der mechanischen Wärmetheorie", Monatsberichte der Berliner Akademie, 26 November 1877; Wied. Ann. 3, 201–216; reprinted with a reworked ending as no. XLIV of Wissenschaftliche Abhandlungen, vol. 1, pp.840 ff. (a LATER printing; its footnote says the end was rewritten). Scan: https://archive.org/details/wissenschaftlic00helmgoog (p.840 = leaf 843; p.845 = leaf 848; p.848 = leaf 851; p.849 = leaf 852). The 1877 Monatsberichte and the Wied. Ann. 3 text were NOT opened.
+
+- p.840: n is the "Ueberführungszahl ... auf das Kation bezogen"; the anion moves the share 1 − n.
+- p.845: the work is the electrical work J(P_a − P_k) plus the work of the expanding water vapour, over a reversible process whose total mechanical work is zero.
+- p.848, eq.(5a), "angenähert richtige Formel" for constant n: P_k − P_a = b · V₀ · (1 − n) · log (q_a/q_k), where q is the quantity of water per equivalent of salt and b is Wüllner's constant of vapour-pressure lowering (p₀ − p = b/q). The formula before it, (5), keeps a term q₀ = b/p₀.
+- p.849: table for copper sulphate with copper electrodes, J. Moser's observations against the formula ("A beobachtet / A berechnet": 27/27,4; 25/23,8; 21/21,4; 16/15,8; 10/10,3, in thousandths of a Daniell cell).
+
+Comparison with 1889: Nernst's §9 (pp.162–164, eqs. (12)–(14); part B) puts van 't Hoff's vapour-pressure law with the factor 2 for two ions into Helmholtz's formula and obtains his own cell formula, with the numerical check 0.867 against 0.860 (recomputed). Helmholtz did not count free ions; he took the constant b from vapour-pressure measurements. So the factor that Nernst derives from the number of ions is inside Helmholtz's measured b.
+
+Nernst's footnote of 1888 (p.635, IMG) cites "Ges. Abh. 1, 840. 1882": Nernst read the reprint that is opened here.
+
+Note for the chapter: the dependence on the transport number and the logarithm of the concentration ratio are Helmholtz's results of 1877/1878 (read here in the reprint with a rewritten ending; eq.(5a) is not checked against the 1877 Monatsbericht or Wied. Ann. 3). Nernst p.129 cites Helmholtz 1879; p.162 cites "Berl. Sitzungsber. v. 26. November 1877". Do not credit them to Nernst. Nernst's additions are the free-ion mechanism, the constant from the gas law (no vapour-pressure datum needed) and the cells with a second, sparingly soluble salt or two electrolytes.
+
+#### Hittorf 1853 (IMG, p.203)
+
+W. Hittorf, "Ueber die Wanderungen der Ionen während der Elektrolyse", Pogg. Ann. 89 (1853) 177 ff. Scan: https://archive.org/details/sim_annalen-der-physik_1853_89_6 (p.203 = leaf 30, tested).
+
+Table for silver nitrate, column "Ueberführung des Silbers", nine solutions from 1 part salt in 2,48 parts water to 1 in 247,3: 53,2; 52,2; 50,5; 49; 47,5; 47,3; 47,4; 47,4; 47,6 percent. Hittorf's mean of the last five (dilute) solutions: "47,44 Proc. Mittel". Hittorf's words: "Bei der Lösung V. erreicht die Einwirkung des Wassers eine Gränze. Eine gröfsere Verdünnung ändert die Zahl nicht weiter."
+
+Recomputation: the mean of 47,5; 47,3; 47,4; 47,4; 47,6 is 47,44. The anion share is 100 − 47,44 = 52,56 %, against Nernst's v/(u+v) = 0·527 "nach übereinstimmenden Messungen von Hittorf, sowie von Loeb und mir" (p.156). The difference 0.0014 is within the spread of Hittorf's five dilute values (47,3 to 47,6). Loeb and Nernst's numbers were not opened.
+
+#### Inputs not opened (record)
+
+Kohlrausch 1879 (Wied. Ann. 6); Loeb and Nernst, ZPC 2, 948/956 (transport numbers); Ostwald and Nernst, ZPC 3, 120; J. Moser, Wied. Ann. 14, 61 (1881); Miesler, Wien. Sitzungsber. 95, 642; Boltzmann, Wien. Sitzungsber. 78 (1878); Helmholtz, Berl. Sitzungsber. 1882 and Wied. Ann. 7 text; the diffusion measurers other than Scheffer (Graham, Long, Schuhmeister, de Heen, H. F. Weber).
 
 ## Part I. Ledger entries (prefix L30-N)
 
@@ -836,10 +845,10 @@ For each finding: (a) measurement equation; (b) data and who measured or average
 - class: content of a paper
 - source: W. Nernst, "Die elektromotorische Wirksamkeit der Jonen", Zeitschrift für physikalische Chemie 4 (1889) 129–181, first printing, p. 153.
 - type: D
-- quote: "viel wichtiger ist es zunächst, die mit ihm verbundene Arbeitsleistung zu berechnen."
-- translation: "it is much more important first to compute the work connected with it." (translation by the agent)
+- quote: "mit dem Begriff der „elektrolytischen Lösungstension" operieren darf, wenn man über seine physikalische Deutung auch noch im Unklaren ist."
+- translation: "one may operate with the concept of electrolytic solution tension, even if one is still unclear about its physical meaning." (translation by the agent)
 - edition opened: https://archive.org/details/sim_zeitschrift_physikalische_chemie_1889_4, leaf 166, IMG
-- limits: "ihm" refers to the pressure-like quantity; the name "elektrolytische Lösungstension" appears first in the extract of January 1889.
+- limits: The name "elektrolytische Lösungstension" appears first in the extract of January 1889.
 
 ### L30-N08
 - claim: Nernst thanked Ostwald as chief for much stimulation and J. Wagner for titrated solutions.
@@ -918,8 +927,9 @@ No motive is given in any of these; do not add one.
 - **Nernst's letter to Planck:** not found; only Planck's report of it.
 - **Ostwald's zinc data:** not published at the time of the extract; not found.
 - **Silver acetate** (p.165): 0.0129 V needs v/(u+v) = 0.372; the p.133 mobilities give 0.0133 V. Which number Nernst used is open.
-- **HCl at 0.086 normal** (Tab. VI) against 0.098 normal (p.166): the two differ by 28%, theory allows 5%. Cause open (part D.2).
+- **Dissociation of HCl:** Planck (1890) names solubility observations as the reason for the revision; those observations were not looked up.
 - **Discrepancy of the liquid chains** (6% and 13%, p.144): Nernst leaves it open. The activity correction is later knowledge; this search did not compute it.
+- **Planck 1890, first paper:** end page not determined.
 - **Junction uniqueness** in the superposition argument: the author states the gap (p.136).
 - **Thermocell theory** (§11) and Tab. X: read for the page map only; not proved again (outside the three ids).
 - **Scans:** the printed text of the 1877 Monatsbericht and of Wied. Ann. 3 (Helmholtz) was not opened. Other unopened inputs are listed in part D.3.
