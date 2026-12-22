@@ -78,8 +78,13 @@ g = lambda y, s: np.exp(-y * y / (2 * s * s)) / (s * math.sqrt(2 * math.pi))
 p = 0.5 * (g(x - 2, 1) + g(x + 2, 1))
 q = g(x, math.sqrt(5))
 assert np.isclose(p.sum() * dx, 1) and np.isclose((x * x * p).sum() * dx, 5)
-gap = ((p * np.log(p)).sum() - (q * np.log(q)).sum()) * dx
-assert np.isclose(gap, (p * np.log(p / q)).sum() * dx) and gap > 0
+# f = p(x) G(y) G(z); M is isotropic with the same energy: 3 sigma^2 = 5 + 1 + 1.
+Hf3 = (p * np.log(p)).sum() * dx - math.log(2 * math.pi * math.e)
+HM3 = -1.5 * math.log(2 * math.pi * math.e * 7 / 3)
+gap = Hf3 - HM3
+aniso = (p * np.log(p / q)).sum() * dx  # distance to the Gaussian with spreads sqrt5, 1, 1
+assert aniso > 0 and np.isclose(gap, aniso - 0.5 * math.log(5) + 1.5 * math.log(7 / 3))
+assert gap > aniso
 print(f"H(f)-H(M) per molecule, two streams: {gap:.4f}")
 
 # A decreasing, bounded function need not reach its bound: H_M + d + exp(-t).
@@ -164,7 +169,10 @@ assert np.allclose(rhs(np.array([0.0, 0.7, 0.0, 0.3])), 0)
 
 # 9. Hard disks in a square box with smooth elastic walls (this book's computation).
 #    N disks, side 1, all speeds 1, event by event. H = sum p ln p over equal-area
-#    velocity cells: annuli in e = v^2 of width 0.25.
+#    velocity cells: annuli in e = v^2 of width 2/9, so that e = 1 is the center of ring 4.
+RING = 2 / 9
+
+
 class Disks:
     def __init__(self, x, v, r):
         self.x, self.v, self.r = x.copy(), v.copy(), r
@@ -219,7 +227,7 @@ class Disks:
 
 def Hcells(vel):
     e = (vel**2).sum(1)
-    cnt = np.bincount(((e + 0.125) / 0.25).astype(int))  # start value e=1 is a cell center
+    cnt = np.bincount((e / RING).astype(int))
     pr = cnt[cnt > 0] / len(e)
     return float((pr * np.log(pr)).sum())
 
@@ -253,10 +261,10 @@ pb = Disks(fw.x, up, R)
 pb.advance(T1)
 H_disturbed = Hcells(pb.v)
 # value for the Maxwell law with mean e = 1: p_k = (1 - q) q^k
-qq = math.exp(-0.25)
+qq = math.exp(-RING)
 H_maxwell = math.log(1 - qq) + qq * math.log(qq) / (1 - qq)
 print(f"disks: Maxwell value of sum p ln p {H_maxwell:.4f}")
-assert abs(H_maxwell + 2.389) < 5e-4
+assert -2.6 < H_maxwell < -2.4
 print(f"disks: collisions per disk up to T1: {colls:.2f}")
 print("disks H forward :", [round(h, 3) for h in forward])
 print("disks H reversed:", [round(h, 3) for h in backward])

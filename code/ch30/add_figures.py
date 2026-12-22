@@ -11,6 +11,31 @@ _spec.loader.exec_module(engine)
 engine.CHAPTER = _path.parents[2] / "ch30"
 engine.NUMBER = 30
 
+# Manifest rows that write "same item, leaf n" or a bare item name carry no link: supply the item.
+_ITEMS = {
+    "arrhenius-1884-plate.jpg": "recherchessurla00arrhgoog",
+    "zpc-1887-p634-table.jpg": "sim_zeitschrift_physikalische_chemie_1887_1",
+    "zpc-1887-p577-planck.jpg": "sim_zeitschrift_physikalische_chemie_1887_1",
+    "zpc-1888-p278-ostwald-table.jpg": "sim_zeitschrift_physikalische_chemie_1888_2",
+    "zpc-1888-p627-nernst-table3.jpg": "sim_zeitschrift_physikalische_chemie_1888_2",
+    "nernst-dissertation-1887-figures.jpg": "IA41549819_0210",
+    "zpc-1889-p157-nernst-cell.jpg": "sim_zeitschrift_physikalische_chemie_1889_4",
+    "zpc-1889-p227-arrhenius-hood.jpg": "sim_zeitschrift_physikalische_chemie_1889_4",
+    "zpc-1892-p636-planck.jpg": "sim_zeitschrift_physikalische_chemie_1892_9",
+}
+
+
+class _Links:
+    pattern = engine.LINK
+
+    def findall(self, line):
+        found = self.pattern.findall(line)
+        item = _ITEMS.get(line.strip("| ").split(" ")[0])
+        return found or ([("Internet Archive, " + item, "https://archive.org/details/" + item)] if item else [])
+
+
+engine.LINK = _Links()
+
 # Reader captions for manifest images.
 engine.CAPTIONS = {
     "arrhenius-dahllof-1895.jpg": 'Seated man with a paper on the knee, photograph by the Dahllöf studio, Stockholm, about 1895. He is taken to be Arrhenius on the authority of the Wikimedia Commons category; the library description reads “Svante Arctenius”.',
@@ -33,6 +58,7 @@ engine.CAPTIONS = {
     "nernst-dissertation-1887-figures.jpg": 'Plate of the dissertation, Figs. 1 to 3: the magnet poles and the metal plate.',
     "zpc-1888-p627-nernst-table3.jpg": 'Page 627 of Nernst’s paper of 1888, Table 3: observed and theoretical diffusion coefficients.',
     "sitzungsberichte-1889-p83-nernst.jpg": 'Page 83 of the Berlin Academy’s *Sitzungsberichte*, 1889: the opening of Nernst’s paper, presented by Helmholtz on 17 January.',
+    "zpc-1889-p157-nernst-cell.jpg": 'Page 157 of Nernst’s paper of 1889, woodcut Fig. 2: two pairs of tubes joined by capillary siphons, with the vessels A and B of the concentration cell.',
     "zpc-1889-p161-tab5.jpg": 'Page 161 of Nernst’s paper of 1889, Tab. V: observed and calculated electromotive forces.',
     "philmag-1885-p326-hood-curves.jpg": 'Page 326 of the *Philosophical Magazine*, 1885: John J. Hood’s curves for the oxidation of ferrous sulfate at different temperatures, and Table I.',
     "zpc-1889-p227-arrhenius-hood.jpg": 'Page 227 of Arrhenius’s paper of 1889: formula (1), with Hood’s measurements compared with it.',
@@ -65,6 +91,7 @@ engine.ANCHORS = {
     "nernst-dissertation-1887-figures.jpg": "#### 1. A force on a dissolved substance",
     "zpc-1888-p627-nernst-table3.jpg": "#### 6. Twenty salts",
     "sitzungsberichte-1889-p83-nernst.jpg": "### Situation",
+    "zpc-1889-p157-nernst-cell.jpg": "#### 1. The cell, and what is assumed",
     "zpc-1889-p161-tab5.jpg": "#### 6. The measurements",
     "philmag-1885-p326-hood-curves.jpg": "#### Nineteen temperatures",
     "zpc-1889-p227-arrhenius-hood.jpg": "#### One formula for eight tables",
