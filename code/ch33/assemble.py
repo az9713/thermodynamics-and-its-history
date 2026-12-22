@@ -1,6 +1,7 @@
 """Assemble Chapter 33: code/ch32/assemble.py with the chapter number 33 and nine sections."""
 
 from pathlib import Path
+import re
 
 HERE = Path(__file__).resolve()
 CODE = HERE.parents[1]
@@ -20,6 +21,11 @@ for old, new in (('CHAPTER = CODE.parent / "ch32"', 'CHAPTER = CODE.parent / "ch
     wrapper = wrapper.replace(old, new)
 
 
+def clean(*args):
+    """The assembled text without the working comments of the section files."""
+    return re.sub(r"[ \t]*<!--.*?-->", "", engine["assemble"](*args), flags=re.S)
+
+
 def frame_title():
     """The "## Chapter 33. ..." line of the frame."""
     frame = (CODE.parent / "ch33" / "CH33-FRAME.md").read_text(encoding="utf-8")
@@ -27,4 +33,4 @@ def frame_title():
 
 
 exec(compile(wrapper, str(HERE), "exec"), {"__file__": str(HERE), "__name__": __name__, "__doc__": __doc__,
-                                           "TITLE_33": frame_title(), "ASSEMBLE": engine["assemble"]})
+                                           "TITLE_33": frame_title(), "ASSEMBLE": clean})

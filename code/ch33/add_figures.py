@@ -17,7 +17,7 @@ exec(compile(_source, str(_path), "exec"), engine.__dict__)
 
 # Reader captions for manifest images.
 engine.CAPTIONS = {
-    "kirchhoff-engraving-1888.jpg": "Gustav Kirchhoff. Engraving printed in 1888, *Popular Science Monthly* 33; the engraver is not identified.",
+    "kirchhoff-engraving-1888.jpg": "Gustav Kirchhoff. Engraving signed Kruell, printed in 1888 in *Popular Science Monthly* 33.",
     "pogg-1860-p276-openings.jpg": "Page 276 of the *Annalen*, 1860: Kirchhoff states the law and begins with two screens and their openings.",
     "pogg-1860-p292-the-task.jpg": "Page 292: to find the function of wavelength and temperature is “eine Aufgabe von hoher Wichtigkeit”, a task of great importance.",
     "pogg-1860-p300-cavity.jpg": "Page 300, section 16: the statement on the closed cavity.",
@@ -30,7 +30,7 @@ engine.CAPTIONS = {
     "helmholtz-gartenlaube-1891.jpg": "Hermann von Helmholtz. Engraved portrait in *Die Gartenlaube*, 1891.",
     "university-berlin-1890s.jpg": "The University of Berlin, Unter den Linden. Photochrom of about 1890 to 1900.",
     "sitzber-1893-p62-wien-law.jpg": "Page 62 of the Berlin *Sitzungsberichte*, 1893: the sentence in spaced print and the rule with the fifth power.",
-    "annalen-1896-p492-paschen.jpg": "Page 492 of the *Annalen*, 1896: Paschen reports Wien’s letter; signed Hannover, May 1896.",
+    "annalen-1896-p492-paschen.jpg": "Page 492 of the *Annalen*, 1896: the end of an addition headed June, in which Paschen reports Wien’s letter; the date below it is Hannover, May 1896.",
     "annalen-1896-p669-wien.jpg": "Page 669: Wien names Paschen’s formula; signed Charlottenburg, June 1896.",
     "reichsanstalt-postcard-1913.jpg": "The Physikalisch-Technische Reichsanstalt in Charlottenburg on a postcard of 1913, later than the events.",
     "wien-zumbusch-1913.jpg": "Wilhelm Wien, painted by Ludwig von Zumbusch, as printed in 1913, later than the events.",
@@ -53,9 +53,12 @@ engine.CAPTIONS = {
     "annalen-1900-p731-correction.jpg": "Page 731: Planck corrects an earlier remark.",
 }
 
+engine.CAPTIONS["stewart-engraving-1877.jpg"] = "Balfour Stewart. Engraving of 1877, *Popular Science Monthly* 11; the engraver is not identified."
+
 # Where each source image goes, inside the section that the manifest names.
 engine.ANCHORS = {
     "kirchhoff-engraving-1888.jpg": "### Situation",
+    "stewart-engraving-1877.jpg": "~A paper by Balfour Stewart, read to",
     "pogg-1860-p276-openings.jpg": "#### 3. January 1860: two openings and a thin plate",
     "pogg-1860-taf3-kirchhoff-figures.jpg": "#### 3. January 1860: two openings and a thin plate",
     "pogg-1860-p300-cavity.jpg": "<### Consequence",
@@ -92,7 +95,20 @@ engine.ANCHORS = {
 }
 
 # In img/ and in the manifest, but to be placed only if the text names the person.
-UNPLACED = {"stewart-engraving-1877.jpg"}
+UNPLACED = set()
+
+# An anchor "~words" means: before the one paragraph that begins with these words.
+_position = engine.position
+
+
+def position(section, anchor):
+    if anchor and anchor.startswith("~"):
+        hits = [m.start() for m in re.finditer(rf"^{re.escape(anchor[1:])}", section, re.M)]
+        return hits[0] if len(hits) == 1 else None
+    return _position(section, anchor)
+
+
+engine.position = position
 
 NAME = engine.NAME
 # The manifest's link labels name archive files; the reader gets the name of the collection.
@@ -149,7 +165,7 @@ engine.DRAWN = {
     "reversed-wave.svg": (7, "#### 6. The oversight, 3 March 1898",
         "A resonator at the center of a mirror sphere, drawn twice. Forward, a wave leaves it and its moment dies down. Reversed, a wave closes in on it and its moment grows.",
         "Modern reconstruction, a schematic of (33.369). The moment of the reversed motion is that of the forward motion read backward in time. Rings and traces are not computed fields."),
-    "entropy-slope.svg": (8, "#### 7. The equilibrium, and Wien's law",
+    "entropy-slope.svg": (8, "#### 7. The equilibrium, and the distribution law",
         "Above, the entropy of one resonator against its energy, with a top at the energy b nu. Below, the slope of that curve, which falls through zero there.",
         "Modern reconstruction of (33.430) and its slope, in units of b and a. The slope is the inverse temperature; it vanishes at U = bν, the limit of infinite temperature."),
 }

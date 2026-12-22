@@ -10,11 +10,13 @@ The process needs a place: a space closed by walls and filled with radiation. Th
 
 The chapter goes back to 1859 and follows the answer for forty years. The laws say that the radiation depends on frequency and temperature only. With the pressure that light exerts in Maxwell's theory, they say how the total energy grows with the temperature. With a mirror that moves slowly, they say how the whole spectrum at one temperature turns into the spectrum at another. Then they stop. One curve stays unknown, and each formula for it has needed something more: a picture of molecules, a set of measurements, or an entropy for a small vibrating body.
 
-In the last sections Planck supplies such an entropy and in May 1899 calls it necessary. In March 1900 Planck writes that the increase of entropy alone does not fix it. By then, measurements in Charlottenburg have shown a formula that fits at short waves and drifts at long ones.
+In the last sections Planck supplies such an entropy and in May 1899 calls it necessary. In March 1900 Planck writes that the increase of entropy alone does not fix it. By then, measurements in Charlottenburg have shown that the constant of the distribution formula of 1896, taken from single wavelengths, grows as the waves grow longer.
 
 ### Starting quantities
 
-Chapter 18 gives the second law and the entropy (18.544). Section 22.1 gives Maxwell's law of speeds (22.20). Section 28.1 gives the reversal of motion (28.1)–(28.4). Chapter 31 gives the dispute on the second law between Boltzmann, Zermelo and Planck. From the theory of electricity the chapter takes two results and says where it uses them: radiation of energy $E$ in one direction carries the momentum $E/c$, and an oscillating dipole radiates.
+Chapter 18 gives the second law and the entropy (18.544). Section 22.1 gives Maxwell's law of speeds (22.20). Chapter 31 gives the dispute on the second law between Boltzmann, Zermelo and Planck. From the theory of electricity the chapter takes Maxwell's equations and two results, and says where it uses them: radiation of energy $E$ in one direction carries the momentum $E/c$, and an oscillating dipole radiates.
+
+A letter that a section uses in another sense is listed after the last section.
 
 | Symbol | Quantity | Meaning or units |
 |---|---|---|
@@ -23,9 +25,9 @@ Chapter 18 gives the second law and the entropy (18.544). Section 22.1 gives Max
 | $c$ | Speed of light | Planck uses $3\times10^{10}$ cm/s. |
 | $E_\nu$, $A_\nu$ | Emissive power; absorbed fraction of a surface | Power per unit area, solid angle and frequency; a pure number. |
 | $B_\nu(T)$ | Intensity of cavity radiation, both polarizations | As $E_\nu$. Planck's $\mathfrak K$ is one half of it. |
-| $u_\nu$, $u_\lambda$, $u$ | Energy density per frequency; per wavelength; in all | $u=\int u_\nu\,d\nu=\int u_\lambda\,d\lambda$; $u_\lambda=(c/\lambda^2)\,u_\nu$. |
+| $u_\nu$, $u_\lambda$, $u$ | Energy density per frequency; per wavelength; in all | $u=\int u_\nu\,d\nu$, also $\int u_\lambda\,d\lambda$; $u_\lambda=(c/\lambda^2)\,u_\nu$. |
 | $p$, $V$ | Pressure of the radiation; volume | |
-| $S$, $s$ | Entropy of the body named in the text; entropy density of radiation | In 33.8 and 33.9 $S$ is the entropy of one resonator. |
+| $S$, $s$ | Entropy of the body named in the text; entropy density of radiation | In §§33.8 and 33.9, $S$ is the entropy of one resonator. |
 | $\bar a$ | Constant of the fourth power, $u=\bar aT^4$ | The usual letter is $a$. The bar keeps it apart from Planck's $a$. |
 | $g$, $\psi$ | The unknown functions of one variable | $u_\nu=\nu^3g(\nu/T)$, $u_\lambda=T^5\psi(\lambda T)$. In a quotation from Boltzmann or Wien $\psi$ is a density. |
 | $A$ | Displacement constant, $\lambda_mT$ | μ·°C. The letter of Lummer and Pringsheim. No print read here calls it $b$. |
@@ -33,8 +35,8 @@ Chapter 18 gives the second law and the entropy (18.544). Section 22.1 gives Max
 | $C$ | Constant factor of that law | |
 | $v$, $L$, $\theta$ | Speed of the mirror; edge of the cavity; angle of a ray with the normal of the mirror | |
 | $f(t)$, $\sigma$ | Dipole moment of a resonator; its logarithmic decrement | $\sigma$ is a small pure number, not the constant of emission. |
-| $\varphi(t)$, $R$, $\tau$ | Function of the incoming spherical wave; radius of the sphere; $\tau=2R/c$ | Only in 33.7. The print of 1897 has $T$ for $\tau$. |
-| $U$ | Mean energy of one resonator | erg. In 33.3 only, $U=uV$ is the energy of the cavity; say so there. |
+| $\varphi(t)$, $R$, $\tau$ | Function of the incoming spherical wave; radius of the sphere; $\tau=2R/c$ | These meanings are those of §33.7. The print of 1897 has a German capital T for $\tau$. |
+| $U$ | Mean energy of one resonator | erg. In §§33.3 and 33.4, $U=uV$ is the energy of the whole cavity. |
 | $a$, $b$ | Planck's two constants of 1899 | s·°C; erg·s. $a=c_2/c$. Later letters: $a$ is $h/k$ and $b$ is $h$. |
 | $\Phi(U)$ | Positive function in the paper of March 1900 | The print has $f$. |
 
