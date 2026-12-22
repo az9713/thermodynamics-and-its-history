@@ -17,7 +17,7 @@ Access: the four Einstein texts and the cited places of Hertz and the Ehrenfests
 2. 1902 has no entropy-increase argument. "Second law as a statement about probable distributions" is 1903 sections 7-9 and 1904 section 2, and rests on an assumption.
 3. That Einstein did not know Gibbs's book is Einstein's own statement of October 1910 (Ann. 34, p. 176), with a preference for Gibbs's way. It is a later recollection (R).
 4. "kappa = R/2N" belongs to 1904, not to 1902 or 1903.
-5. "The same foundations" needs a limit: Einstein starts from one system on an energy shell; Gibbs, as Einstein says in 1910, starts at once from a canonical ensemble.
+5. "The same foundations" needs a limit: Einstein starts from very many isolated systems with nearly one energy (a shell; 1902 pp. 418-420, 1903 section 2; the paper of 1903 links them to the time average of one system, assumption B3); Gibbs, as Einstein says in 1910, starts at once from a canonical ensemble.
 6. Einstein accepted Hertz's criticism of the 1903 irreversibility derivation (1910). Hertz also attacked the 1902 temperature-equilibrium argument; Einstein answered that it was a misunderstanding.
 7. The Ehrenfests are later comment (closed December 1909, additions September 1911), not an input. Their objections hit Gibbs chapter XII. They do not touch the 1904 fluctuation formula. They describe the 1902-1903 method as use of the ergodic hypothesis (p. 72).
 8. Printed errors that a reader of the originals will meet: 1903 p. 178 prints 1/(4h) for 3/(4h); 1902 p. 432 has a sign slip; 1904 p. 358 lacks a factor 1/2. The results used afterwards are right.
@@ -366,7 +366,7 @@ Flag F-misprint (p. 358): in [358-b] as printed (i) the exponents of the velocit
   [359-a] p v = R T, R = 8,31.10^7; kinetic theory p v = (2/3) N L-bar; L-bar = L-bar_v. Hence
   [359-b] N . 2 kappa = R.
 > "Die Konstante 2 kappa ist also gleich dem Quotienten der Konstanten R in Anzahl der in einem Äquivalent enthaltenen Moleküle. Setzt man mit O. E. Meyer N = 6,4.10^23, so erhält man kappa = 6,5.10^-17."
-Recomputed: 8.31e7 / (2 x 6.4e23) = 6.492e-17; rounds to 6.5e-17: agrees. 2 kappa = 1.298e-16 erg/K (modern value of k 1.3807e-16, modern, not from the source: the 1904 value is 6 % low, because N = 6.4e23 is 6 % above the modern 6.022e23). The paper gives no citation for O. E. Meyer's number (NO: Meyer not opened).
+Recomputed: 8.31e7 / (2 x 6.4e23) = 6.492e-17; rounds to 6.5e-17: agrees. 2 kappa = 1.298e-16 erg/K (modern value of k 1.3807e-16, modern, not from the source: the 1904 value is 6 % low, because N = 6.4e23 is 6 % above the modern 6.022e23). The paper gives no citation for O. E. Meyer's number (NO: Meyer not opened by this task). [Corrected at S6c, 2026-12-22] See the limits of L35-E08: Meyer's figure is for one gram of hydrogen, not for one gram-molecule.
 
 **p. 359.** Section 4 "Allgemeine Bedeutung der Konstanten kappa". System in contact with a system of relatively infinite energy at T:
   [359-c] dW = C e^{-E/(2 kappa T)} omega(E) dE
@@ -469,7 +469,7 @@ Da jedoch der Gegenstand durch die Arbeiten anderer Autoren genügend klar geleg
 
 Translation by the agent (last two sentences): "I only remark further that the way taken by Gibbs in his book, which consists in starting at once from a canonical ensemble, is in my opinion to be preferred to the way I took. If Gibbs's book had been known to me at that time, I would not have published those papers at all, but would have confined myself to the treatment of some few points."
 
-Type of source: R (statement of October 1910 about 1902-1904). "jene Arbeiten" refers to the papers on the subject named in the note (footnote: 1902 and 1903).
+Type of source: R (statement of October 1910 about the papers of 1902 and 1903; the paper of 1904 is not in the footnote). "jene Arbeiten" refers to the papers on the subject named in the note (footnote: 1902 and 1903).
 
 Classes: P. Hertz - Einstein: an oral discussion, stated in print by one side ("Resultat einer mündlichen Besprechung") = tie (quote above). Gibbs - Einstein: judgement in print; no tie.
 
@@ -557,14 +557,14 @@ Let Z(b) = integral of e^{-bH} over phase space (or the trace), b = 1/(kT). Then
 Assumptions: (1) the state is canonical (postulated, or derived from a bath limit); (2) Z is finite on an open interval of b, which allows differentiation under the integral; (3) external parameters fixed, so C is the heat capacity at those parameters. No large-system assumption is needed. Einstein's derivation (p. 359-360) is this proof with 2 kappa = k; the gaps are convergence and differentiation under the integral. A PhD-level reader can check it.
 For cavity radiation U = a v T^4 gives var H = 4 k a v T^5, so var H = U^2 at v = 4k/(a T^3): Einstein's [361-c].
 
-## Symbol map to Gibbs (question 4; Gibbs was not opened)
+## Symbol map to Gibbs (question 4; Gibbs was not opened by this task; read in full in REPORT 39.2)
 | Einstein | Modern | Gibbs variable (modulus Theta) |
 |---|---|---|
 | 2 kappa | k | - |
 | 2 kappa T | kT | Theta |
 | h = 1/(4 kappa T) | 1/(2kT) | 1/(2 Theta) |
 | <eps^2> = 2 kappa T^2 dE-bar/dT | k T^2 C | Theta^2 dE-bar/dTheta |
-The last cell is algebra from Einstein's formula. Whether Gibbs's chapter VII prints this form is for the task `gibbs`. Einstein's h is not Planck's h.
+The last cell is algebra from Einstein's formula. Gibbs prints this form in 1902: equation (205), p. 72 (REPORT 39.2; page image compared again at S6c). Einstein's h is not Planck's h.
 
 ## Step 5 rows
 **E:Einstein:R1: confirmed, with one correction.** Canonical distribution: 1902 p. 422, 1903 p. 176. Equipartition: 1902 p. 428 (1903 p. 178 treats one gas molecule, with the error 1/(4h)). Temperature and entropy: 1902 pp. 428, 432; 1903 pp. 176, 182. Second law as a statement about probable distributions: 1903 pp. 182-187, 1904 pp. 355-357, **not 1902**. "From the equations of motion" holds for 1902; 1903 replaces the equations of motion by any first-order system with an energy integral (pp. 170-171). "Einstein did not know Gibbs's book": confirmed as Einstein's statement of 1910 (Ann. 34, p. 176).
@@ -650,7 +650,7 @@ The last cell is algebra from Einstein's formula. Whether Gibbs's chapter VII pr
 - quote: "Setzt man mit O. E. Meyer N = 6,4.10^23, so erhält man κ = 6,5.10^-17."
 - translation: "Setting with O. E. Meyer N = 6.4e23, one obtains kappa = 6.5e-17."
 - edition opened: same, n154, IMG
-- limits: Meyer's work was not opened and is not cited by title
+- limits: Meyer's work was not opened by this task and is not cited by title. REPORT ch34-constants opened the English edition of 1899, p. 335: 640 x 10^18 hydrogen molecules in 1 milligram, which is 6.4 x 10^23 for each gram of hydrogen and 1.29 x 10^24 for each gram-molecule of H2. The paper of 1904 uses 6,4.10^23 with R = 8,31.10^7, the value for a gram-molecule
 
 ### L35-E09
 - claim: Einstein obtains the size 0.42/T for a radiation space whose energy fluctuation equals its energy, and sets it beside the measured 0.293/T.
@@ -683,14 +683,14 @@ The last cell is algebra from Einstein's formula. Whether Gibbs's chapter VII pr
 - limits: one side's statement; place and date of the discussion not given
 
 ### L35-E12
-- claim: Einstein wrote in October 1910 that knowledge of Gibbs's book would have kept them from publishing the earlier papers, apart from a few points.
+- claim: Einstein wrote in October 1910 that knowledge of Gibbs's book would have kept them from publishing the papers of 1902 and 1903, apart from a few points.
 - class: judgement in print
 - source: as L35-E11, p. 176.
 - type: R
 - quote: "Wenn mir das Gibbssche Buch damals bekannt gewesen wäre, hätte ich jene Arbeiten überhaupt nicht publiziert, sondern mich auf die Behandlung einiger weniger Punkte beschränkt."
 - translation: "If Gibbs's book had been known to me at that time, I would not have published those papers at all, but would have confined myself to the treatment of some few points."
 - edition opened: same, n187, IMG
-- limits: a statement six to eight years after the papers; signed "Zürich, Oktober 1910", received 30 November 1910
+- limits: a statement about eight years (8.3 and 7.8) after the papers of 1902 and 1903, which are the only ones in the footnote on p. 175; signed "Zürich, Oktober 1910", received 30 November 1910
 
 ### L35-E13
 - claim: The Ehrenfests describe Einstein's papers of 1902 and 1903 as using the ergodic hypothesis and microcanonical and canonical ensembles.
@@ -718,7 +718,7 @@ The last cell is algebra from Einstein's formula. Whether Gibbs's chapter VII pr
 3. **1910.** Act: Hertz's two parts received 25 May 1910 and issued August and September (OCR). Work: criticism of two places (pp. 247-248, 552). Consequence: an oral discussion, then Einstein's note signed Zürich, October 1910, which grants one point and states a preference for Gibbs's way (L35-E10 to E12).
 
 ## Not found, not opened, not legible
-- Not opened: Boltzmann, Gastheorie II (sections 32-37; 33, 34, 42); O. E. Meyer; Gibbs (task `gibbs`); Kroó 1911; Ehrenfest 1906, 1907; Zermelo 1906; Lorentz; any modern edition of Einstein's papers; any letter of Einstein.
+- Not opened: Boltzmann, Gastheorie II (sections 32-37; 33, 34, 42); O. E. Meyer; Gibbs (by this task; read in REPORT 39.2); Kroó 1911; Ehrenfest 1906, 1907; Zermelo 1906; Lorentz; any modern edition of Einstein's papers; any letter of Einstein.
 - Not given in the source: a source for lambda_m = 0.293/T, for c = 7.06e-15 and for R.
 - Not read on the image: Hertz outside pp. 225-227, 247-248, 274, 551-552; Ehrenfest pp. 59, 63-69, 75-76, 80-89 (machine text searched in part).
 - Not checked: the print year of the Ehrenfest fascicle.

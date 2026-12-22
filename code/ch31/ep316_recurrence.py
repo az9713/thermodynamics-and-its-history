@@ -148,4 +148,5 @@ import datetime as dt
 born = dt.date(1871, 7, 27)
 assert 1895 - born.year == 24 and dt.date(1895, 12, 1) > born.replace(year=1895)
 assert 1895 - 1889 == 6
+assert dt.date(1889, 1, 21) < dt.date(1889, 3, 18)  # prize date on the title page of the memoir
 print("PASS")

@@ -35,13 +35,13 @@ State at 01:30 on 2026-12-22:
 - S6a is complete for all ten chapters (2026-12-21, 19:50): briefs in `.ignore/step6/chNN/`.
 - **State at 07:55 on 2026-12-22.** Rebuild recipe for each chapter: see the line "To rebuild one of them" above. Common brief for reviewers: `.ignore/review/REVIEW-BRIEF.md`.
 - **Chapter 30 is DONE (07:00 on 2026-12-22):** `ch30/chapter30.md` and `.html`, 8 sections, 33 figures; five reviews repaired (`ch30/FIXES-1.md`, `ch30/FIXES-2.md`); all checks pass.
-- Chapter 31: assembled; all five reviews complete (9 blocking items in all). The ONE repair pass is in work since 09:40: `ch31-fix-1` DONE (frame, 31.1 to 31.4, committed), `ch31-fix-2` (31.5 to 31.8, end matter, figures); lists `ch31/FIXES-1.md`, `FIXES-2.md`. Then rebuild and all checks; test again the links to deutsche-biographie.de and numdam.org.
+- Chapter 31: DONE on 2026-12-22 (repaired after five reviews, rebuilt, all checks pass). Open: links to deutsche-biographie.de and numdam.org without answer today.
 - Chapter 32: assembled; all five reviews complete (12 blocking items in all). Repair pass: `ch32-fix-1` DONE (frame, 32.1 to 32.4, committed); `ch32-fix-2` in work (32.5 to 32.8, end matter, figures); lists `ch32/FIXES-1.md`, `FIXES-2.md`. Then rebuild and all checks.
 - Chapter 33 (nine sections, `CH33-PLAN.md`): assembled, all checks pass; all five reviews complete (18 blocking items). The ONE repair pass is in work since 09:45: `ch33-fix-1` (frame, 33.1 to 33.3), `ch33-fix-2` (33.4 to 33.6), `ch33-fix-3` (33.7 to 33.9, end matter, figures); lists `ch33/FIXES-1.md` to `FIXES-3.md`. Then rebuild and all checks.
 - EVIDENCE.md: Part 37 (Chapter 33) and Part 38 (late reports 38.1 to 38.4, with corrections). Do not rebuild `ch33-wien.md` from `parts-wien`.
 - Chapter 34 (eight sections, `CH34-PLAN.md`; EVIDENCE Part 40): writers in work since 09:55: `ch34-w31` (34.3, then 34.1), `ch34-w24` (34.2, 34.4), `ch34-w56` (34.5, 34.6), `ch34-w78` (34.7, 34.8); `ch34-src` (`ch34-late.md`: historians, Meyer), `ch34-images`. Then build scripts, end matter, review.
-- Chapter 35: `ch35-plan` (EVIDENCE Part 39 is in; `CH35-PLAN.md`, brief and frame). Then writers.
-- Chapter 36: `ch36-modes` COMPLETE; `ch36-quanta`, `ch36-later`, `ch36-lives` in work. 37 to 39: briefs only.
+- Chapter 35 (nine sections, `CH35-PLAN.md`; EVIDENCE Part 39): writers in work since 10:05: `ch35-w15` (35.1, 35.5), `ch35-w23` (35.2, 35.3), `ch35-w46` (35.4, 35.6), `ch35-w789` (35.7 to 35.9); `ch35-src` (`ch35-late.md`: Boltzmann 1884), `ch35-images`. NEVER run `code/ch35/step6-checks/gibbs/assemble_and_check.py` (it removes corrections).
+- Chapter 36: `ch36-modes`, `ch36-quanta` COMPLETE; `ch36-later`, `ch36-lives` in work. 37 to 39: briefs only.
 - Do not rebuild the reports of 30 from `parts-lives`, `parts-rate`, `parts-nernst`: these parts are older than the corrected reports.
 - A push with images can take more than 60 s: run it in the background.
 - For the planner of 32: the ratio 1.66 of argon is the theoretical 5/3; measured were 1.644, 1.61 and later up to 1.659. "One atom" also needs a premise on rotation, and weight 40 also needs the density.

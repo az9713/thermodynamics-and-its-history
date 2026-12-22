@@ -1,4 +1,4 @@
-STATUS: IN WORK
+STATUS: COMPLETE
 
 # ch35 gibbs: Gibbs, Elementary Principles in Statistical Mechanics (1902)
 
@@ -398,7 +398,7 @@ Confirmed: (90)-(92) on p. 33; "index of probability", "modulus", "linear functi
 pp. 115-116. Precision: the definition is a limit of a thin shell of uniform density (or of a narrow Gaussian in energy), not a density on the surface.
 
 ### D:Gibbs:R12 - corrected
-Confirmed: pp. 139-151; return, and stirring toward statistical equilibrium. Corrections: the return theorem is for the fraction of an ensemble (pp. 139-142). The coarse/fine gap is not only a later criticism: Gibbs states it and the order of limits (pp. 145-146). The gap that stays is the assumption of the "general case" (p. 148). P. and T. Ehrenfest (1911): not opened by this task.
+Confirmed: pp. 139-151; return, and stirring toward statistical equilibrium. Corrections: the return theorem is for the fraction of an ensemble (pp. 139-142). The coarse/fine gap is not only a later criticism: Gibbs states it and the order of limits (pp. 145-146). The gap that stays is the assumption of the "general case" (p. 148). P. and T. Ehrenfest (1911): not opened by this task; read in REPORT 39.3, part 6. They grant that Gibbs claims only the limit (p. 62) and object that the calculation uses "Dichte" in two senses (pp. 61-62). Hertz (1910, p. 552) calls the proof correct. The three statements stand side by side.
 
 ### D:Gibbs:R13 - corrected
 Confirmed: generic and specific phases (p. 188), grand and petit ensembles (pp. 189-190), entropy of like fluids unchanged on mixing (pp. 206-207). No dynamical reason is given. Corrections: the chapter runs pp. 187-207, not 187-193; Gibbs does give reasons for the choice (p. 188 practical convenience; pp. 206-207 the requirement of entropy); the words "entropy of mixing" are not on these pages.
@@ -408,7 +408,7 @@ p. x (n15): "insecure foundation"; six against five. Correction: the row says Gi
 
 ### Chapter entry
 - Main result 3 (Einstein's energy fluctuation of 1904): Gibbs printed the same identity in 1902, (205), p. 72. Flag for the lead.
-- "no tie between Gibbs and Einstein found": the 1902 book cannot name Einstein's 1902-1904 work and does not name Einstein. Letters were not searched.
+- "no tie between Gibbs and Einstein found": the 1902 book cannot name Einstein's 1902-1904 work and does not name Einstein. Letters were not searched by this task; the search is in REPORT 39.1.
 - "gives fluctuations to ch 36, 37": Gibbs (539)-(540), p. 201, gives number fluctuations too.
 - Einstein's constant: Gibbs has the corresponding constant K (1/k) and states that it cannot be determined (p. 184). The factor 1/2 of κ = R/2N is Einstein's definition (p. 359, verified by task einstein).
 
@@ -613,7 +613,7 @@ p. x (n15): "insecure foundation"; six against five. Correction: the row says Gi
 ## 10. Not found, not legible, not opened
 
 - Not legible: p. 80 (image n103) is blurred in this scan; (236)-(240) are partly read.
-- Not opened: first printing of the 1884 abstract; P. and T. Ehrenfest (1911); Einstein 1902-1904; the works that Gibbs cites; any letter or manuscript of Gibbs; a later printing that might correct the misprints.
+- Not opened: first printing of the 1884 abstract; P. and T. Ehrenfest (1911) and Einstein 1902-1904 (both by this task; read in REPORT 39.3); the works that Gibbs cites; any letter or manuscript of Gibbs; a later printing that might correct the misprints.
 - Not found: the month of issue of the London (Arnold) imprint; the names Liouville, Poincaré, Zermelo in the book.
 - Not searched: history of the writing of the book; reviews of 1902.
 - Gibbs's life: see the records of ch. 27; not repeated.

@@ -131,6 +131,14 @@ for lam in (10, 25, 40):
 assert isclose(1 / (4 * 1e-3**2 * n), 2.5e-13)
 tail25 = sum(chain(100)[1][j] for j in range(101) if abs(j - 50) >= 25)
 assert abs(float(tail25) / 5.6e-7 - 1) < 0.02
+# k = 74 against k = 75: the chain is at 74 about 2.9 times as often; the two passages are equal
+P, p = chain(100)
+assert p[74] / p[75] == F(75, 26) and abs(float(p[74] / p[75]) - 2.9) < 0.05
+assert (P(74, 75), P(75, 74)) == (F(26, 100), F(75, 100)) and p[74] * P(74, 75) == p[75] * P(75, 74)
+# Boltzmann 1897, pp. 589-592: n = first whole number above V/gamma; (n-1) tau <= V tau/gamma < n tau
+for ratio in (F(10), F(21, 2), F(999, 7)):
+    n_b = ratio.numerator // ratio.denominator + 1
+    assert n_b > ratio >= n_b - 1
 # Ehrenfest 1907, eq. (7), at Delta/N = 1/2: peaks : up : down : troughs
 r = F(100 + 50, 100 - 50)
 assert [x * F(3, 1) for x in (r, 1, 1, 1 / r)] == [9, 3, 3, 1]

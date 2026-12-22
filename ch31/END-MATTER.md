@@ -12,6 +12,7 @@ A letter can change its meaning from one section to another.
 | $\Sigma$, $\Sigma_A$, $\Sigma_B$, $\sigma_1$, $N$ | Sum of the entropies of several gases and the value set for the first (J/K); number of gases. Here $\sigma_1$ is not the distance of two spheres. |
 | $T_1$, $T_2$, $T_1'$, $T_2'$, $Q^*$, $Q_0$ | Temperatures before and after the passage of heat (K); heat at the maximum of the entropy sum and at its second zero (J). |
 | $d$, $i$, $x$ | Sign of a differential; index of a body or a reservoir; a number below 1 in an inequality for the logarithm. |
+| $T_i$ | Temperature of reservoir $i$ (K). |
 
 ### §31.2
 
@@ -34,6 +35,8 @@ A letter can change its meaning from one section to another.
 | $R$, $F$, $D$, $f_{\mathcal R}$ | In the words of Burbury, $R$ is half the relative velocity (m/s); $F(\mathbf k)$ is the product of two densities at fixed center velocity; $D$ is the triple integral of (31.125); distribution of the reversed gas. |
 | $A$, $A_1$, $A_2$, $n$, $y$, $v$, $x$, $\Delta$ | Number of ones in a window of $6n$ throws of a die; one sixth of the window length; ordinate $(A/n-1)^2$; shift in units of six throws; throw number divided by $n$; change. All pure numbers. |
 | $c$ | Variable of the integration over the velocity of the center of mass, in $d^3c$ (m/s). |
+| $\mathsf E[\,\cdot\,]$, $\operatorname{Var}$, $\Pr$ | Expected value, variance and probability for the throws of the die. |
+| $H_1$ | The chosen ordinate of the curve of $H$. |
 
 ### §31.4
 
@@ -54,7 +57,7 @@ A letter can change its meaning from one section to another.
 
 | Symbols | Meaning in this section |
 |---|---|
-| $n$, $p$, $v$, $T_1$, $T_2$, $T_e$, $T_{\rm e}$, $r$, $V_1$, $V_2$, $V_3$, $V_4$ | Amount of gas (mol); pressure (Pa); volume, per mole where the formulas of Ostwald and Boltzmann are quoted (m³); temperatures (K), $T_{\rm e}$ that of the surroundings; ratio of two volumes. |
+| $n$, $p$, $v$, $T_1$, $T_2$, $T_{\rm e}$, $r$, $V_1$, $V_2$, $V_3$, $V_4$ | Amount of gas (mol); pressure (Pa); volume, per mole where the formulas of Ostwald and Boltzmann are quoted (m³); temperatures (K), $T_{\rm e}$ that of the surroundings; ratio of two volumes. |
 | $U$, $E$, $C_V$, $F$, $S$, $Q$, $E_{\rm vol}$, $C$, $v_0$ | Energy (J; $E$ in the notation of 1895); heat capacity at constant volume (J/K); free energy $U-TS$ (J); entropy; heat (J); a “volume energy” (J); constants of Ostwald's formula. |
 | $J$, $M$, $p_{\rm ext}$, $R$ | An intensity and its parameter in Boltzmann's notation, $J\,dM$ an energy; external pressure (Pa); gas constant (J/(mol K)). |
 | $N$, $m$, $m_i$, $\mathbf x$, $\mathbf x_i$, $\mathbf y$, $\mathbf v$, $t$, $\tau$, $\mathbf F$, $\mathbf F_i$, $Z$, $\gamma$ | Number of mass points; masses (kg); positions (m); velocity (m/s); time and half-length of a time interval (s); forces (N); a differentiable quantity of the state; friction constant (kg/s). |
@@ -106,7 +109,7 @@ A letter can change its meaning from one section to another.
 - **The letters in Nature.** Watson's book, Bryan's report of 1894 and the diploma of the Oxford doctorate were not inspected. No print that introduces the letter $H$ was found.
 - **The book of 1896.** The day of issue of the first volume was not found. Lorentz's paper of 1887 was read in the reprint of 1938, and the page of 1896 names no publication. The outline of the proof of Lanford's theorem was not opened.
 - **Lübeck.** The words spoken in the discussion are known from letters and from later memory. No report of Helm's talk as printed in the proceedings was found, and no document of 1895 that places Planck in the room. No answer of Planck to Ostwald was found in volumes 58 and 59 of the *Annalen*.
-- **Recurrence.** No answer of Poincaré to Zermelo was found. The first printing of Boltzmann's paper of January 1897 was not opened, and some pages of its reprint were not opened. The comparison with the stars in the appendix of 1896 prints no inputs.
+- **Recurrence.** No answer of Poincaré to Zermelo was found. The first printing of Boltzmann's paper of January 1897 was not opened. The comparison with the stars in the appendix of 1896 prints no inputs.
 - **The persons.** No letter between Planck and Boltzmann of these years was found.
 - **Proofs that this chapter does not give.** That the motion of hard spheres preserves volume in the space of states; that a solution of (31.190) approaches Maxwell's law in general; that a given gas which starts from an improbable state approaches equilibrium; that the form of the count of collisions, true at one time, stays true.
 
@@ -124,7 +127,7 @@ Each problem states its data and assumptions. Where a problem takes a formula fr
 
 **Problem 31.5. A second cycle (§31.5).** One mole of a monatomic ideal gas is taken round a cycle of two isotherms and two lines of constant volume: heated at the volume $V_1$ from $T_1$ to $T_2$, expanded at $T_2$ to $rV_1$, cooled at $rV_1$ to $T_1$, and compressed at $T_1$ to $V_1$. Take $T_1=273.15\,\mathrm K$, $T_2=373.15\,\mathrm K$ and $r=2$, and suppose that the heat given off at constant volume is not stored. (a) Compute $\oint p\,dV$ and compare it with that of the Carnot cycle of (31.241) for the same temperatures and the same $r$. (b) Compare the heat drawn and the efficiency of the two cycles.
 
-**Problem 31.6. Nested sets with nothing in common (§31.6).** (a) Give an infinite sequence of open sets, none of them empty, each inside the one before, with no point in all of them. (b) Show how closed intervals, each chosen inside the open set of the next step, give a common point. (c) Why is it not enough to close the sets of (a) afterward?
+**Problem 31.6. Nested sets with nothing in common (§31.6).** (a) Give an infinite sequence of open sets, none of them empty, each inside the one before, with no point in all of them. (b) Now let the open sets be chosen in turn. A rule gives, for each closed interval $K$ of positive length, a nonempty open set $W(K)$ inside $K$. Choose $K_1$, and then each $K_{j+1}$ as a closed interval of positive length inside $W(K_j)$. Show that one point lies in every $K_j$ and in every $W(K_j)$. (c) Why is it not enough to close the sets of (a) afterward?
 
 **Problem 31.7. An urn with four balls (§31.7).** For the urn of (31.364) with $N=4$, (a) compute $\pi_k$ and the mean return times $1/\pi_k$, and (b) check $1/\pi_k$ for $k=2$ and for $k=4$ from the mean numbers of steps.
 
@@ -172,7 +175,7 @@ with equality only for $n_1n_2=n_3n_4$.
 
 $$\frac{dD}{dt}=-KD\,(n_1+n_2+n_3+n_4)=-KnD,$$
 
-so $D(t)=D(0)e^{-Knt}$. Then $n_1(t)=n_1(0)+D(0)(1-e^{-Knt})/n$, the same increment for $n_2$ and the opposite one for $n_3$ and $n_4$. Here the steady state is reached.
+so $D(t)=D(0)e^{-Knt}$. Then $n_1(t)=n_1(0)+D(0)(1-e^{-Knt})/n$, the same increment for $n_2$ and the opposite one for $n_3$ and $n_4$. As $t$ grows, the state approaches the steady state of (c).
 
 (e) Reversal exchanges $n_1$ with $n_2$ and $n_3$ with $n_4$. $D$ is unchanged, so the equations relax the reversed state by the same law, and $H$ falls again. The solutions never run back.
 
@@ -184,7 +187,7 @@ so $D(t)=D(0)e^{-Knt}$. Then $n_1(t)=n_1(0)+D(0)(1-e^{-Knt})/n$, the same increm
 
 **Solution 31.6.** (a) The intervals $I_j=(0,1/j)$, $j=1,2,3,\dots$, are open, not empty, and $I_{j+1}$ lies in $I_j$. A number $x\le0$ lies in none of them, and a number $x>0$ lies outside $I_j$ when $j>1/x$.
 
-(b) Choose a closed interval $K_1$ of positive length inside $I_1$, and at each later stage a closed interval $K_{j+1}$ of positive length inside $K_j$ and inside the open set in which the next step of the argument holds. The $K_j$ are closed, bounded, nested and not empty. Their left ends increase and are bounded by every right end, so the limit of the left ends lies in every $K_j$. The next open set must be formed from the inside of $K_j$ and not from $I_j$.
+(b) Each $W(K_j)$ is open and not empty, so it contains a closed interval of positive length, and $K_{j+1}$ exists. Since $W(K_j)$ lies in $K_j$, the intervals are nested. They are closed, bounded and not empty. Their left ends increase and are bounded by every right end, so the limit $x$ of the left ends lies in every $K_j$. For every $j$ the point $x$ lies in $K_{j+1}$ and hence in $W(K_j)$. In §31.6 the balls $K_j$ and the sets $W_j$ play these two parts. The sets of (a) are not of this kind: they are fixed in advance and are not formed inside the last closed interval.
 
 (c) The closures $[0,1/j]$ meet in the point 0, which belongs to none of the $I_j$.
 

@@ -46,7 +46,7 @@ The plan asks for the time of return in 31.7. It is drawn for the urn model (bal
 
 **Data.** `ep316_recurrence.py`: `alpha`, `Ns`, final `lo`, `hi`. The script keeps only these; `figures.py` repeats its rule and checks that it reproduces them.
 
-## [urn-peak.svg](fig/urn-peak.svg) (§31.7, '#### 8. An urn of 1907: the curve made into theorems')
+## [urn-peak.svg](fig/urn-peak.svg) (§31.7, before the paragraph 'Here a difficulty that Zermelo had raised')
 
 **Text alternative.** Above, the mean number of balls before and after a visit to 75 falls toward 50 on both sides, inside a band. Below, the chance that a visit to a height is a top rises with the height and is 9/16 at 75.
 
@@ -54,10 +54,10 @@ The plan asks for the time of return in 31.7. It is drawn for the urn model (bal
 
 **Data.** `ep317_returntime.py`: `chain(100)`; the laws at m steps are its powers.
 
-## [urn-returns.svg](fig/urn-returns.svg) (§31.7, '#### 8. An urn of 1907: the curve made into theorems')
+## [urn-returns.svg](fig/urn-returns.svg) (§31.7, before '#### 9. Boltzmann's own finite model, 1898')
 
 **Text alternative.** Mean return time against number of balls on a logarithmic scale. The state with all balls in one urn climbs along a straight line to 1.27·10³⁰ steps; the even split stays below 13 steps.
 
-**Caption.** Modern reconstruction. The urn model, not a gas: the mean number of steps until a state returns, 1/π, for the state with all balls in one urn and for the even split, computed for N from 4 to 100.
+**Caption.** Modern reconstruction. The urn model, not a gas: the mean number of steps until a state returns, 1/πₖ, where πₖ is the steady chance of the state, for the state with all balls in one urn and for the even split, computed for N from 4 to 100.
 
 **Data.** `ep317_returntime.py`: `chain(N)`, `hitting`.

@@ -50,7 +50,7 @@ Note: the 1902 to 1904 papers are dated at Bern. The brief's receipt dates (26 J
 Einstein, Ann. Phys. 34 (1911), p. 176 (leaf n187, IMG, D):
 "Ich bemerke nur noch, daß der von Gibbs in seinem Buche eingeschlagene Weg, der darin besteht, daß man gleich von einer kanonischen Gesamtheit ausgeht, nach meiner Meinung, dem von mir eingeschlagenen vorzuziehen ist. Wenn mir das Gibbssche Buch damals bekannt gewesen wäre, hätte ich jene Arbeiten überhaupt nicht publiziert, sondern mich auf die Behandlung einiger weniger Punkte beschränkt."
 Translation by the agent: "I add only that the way Gibbs took in his book, which consists in starting at once from a canonical ensemble, is in my opinion to be preferred to the way I took. If Gibbs's book had been known to me at that time, I would not have published those papers at all, but would have confined myself to the treatment of a few points."
-This is the statement of independence in print that the brief asks for. It is Einstein's later account (8 years after the papers), a document of the time of its own date, and it is a judgement in print. It goes one way only: Gibbs died in 1903. "damals" refers to the 1902 and 1903 papers (footnote 1, p. 175: Ann. 9, p. 425, 1902 and Ann. 11, p. 176, 1903).
+This is the statement of independence in print that the brief asks for. It is Einstein's later account (about eight years (8.3 and 7.8) after the papers of 1902 and 1903), a document of the time of its own date, and it is a judgement in print. It goes one way only: Gibbs died in 1903. "damals" refers to the 1902 and 1903 papers (footnote 1, p. 175: Ann. 9, p. 425, 1902 and Ann. 11, p. 176, 1903).
 
 Search done: chapter entry of CHAPTER-LIST.md ("No tie between Gibbs and Einstein was found"); LIVES.md grep "Einstein" (no rows); this run found no letter, visit or meeting; OCR of the full page ranges of the three papers gives 0 hits for "Gibbs". Gibbs's papers and the Yale archives were not opened.
 
@@ -195,7 +195,7 @@ Marks: whole life yes (P1 to P4; P6 to P8; P9, P10). Setback with outcome: 1907 
 | May to Sept 1901 | Winterthur, then Schaffhausen | SEC |
 | 1901 | Gibbs: Copley Medal | Bumstead p. xxv (IMG) |
 | Dec 1901 | Gibbs's preface dated New Haven (Gibbs agent reads it); Einstein applies to the Patent Office (18 Dec) | brief; SEC |
-| 1902 | Gibbs's *Elementary Principles* (title page 1902, IMG) | archive.org `elementaryprinci00gibbrich` |
+| 1902 | Gibbs's *Elementary Principles* (title page 1902, IMG; published March 1902, copyright leaf, REPORT 39.2) | archive.org `elementaryprinci00gibbrich` |
 | Jan 1902 | Lieserl born | SEC |
 | Feb 1902 | Einstein to Bern | SEC |
 | 16, 23 June 1902 | elected; starts at the Patent Office | SEC |
@@ -271,14 +271,14 @@ Rejected: `ETH-BIB ... Grossmann Portr 00121` (Schmelhaus, CC BY-SA 4.0); `Besso
 - limits: none
 
 ### L35-V04
-- claim: Einstein wrote in 1910 (printed 1911) that he would not have published the papers if he had known Gibbs's book.
+- claim: Einstein wrote in 1910 (printed 1911) that he would not have published the papers of 1902 and 1903 if he had known Gibbs's book.
 - class: judgement in print
 - source: A. Einstein, Bemerkungen zu den P. Hertzschen Arbeiten, Ann. (4) 34, 1911, p. 176; first printing
-- type: D
+- type: R (written in October 1910 about 1902 and 1903)
 - quote: "Wenn mir das Gibbssche Buch damals bekannt gewesen wäre, hätte ich jene Arbeiten überhaupt nicht publiziert, sondern mich auf die Behandlung einiger weniger Punkte beschränkt."
 - translation: "If Gibbs's book had been known to me at that time, I would not have published those papers at all, but would have confined myself to the treatment of a few points."
 - edition opened: https://archive.org/download/sim_annalen-der-physik_1911_34_1 n187, IMG
-- limits: a statement of 8 years after the papers; one direction; not a tie
+- limits: a statement about eight years (8.3 and 7.8) after the papers of 1902 and 1903, which are the only ones in the footnote on p. 175; one direction; not a tie
 
 ### L35-V05
 - claim: Einstein thanked Besso for help and suggestions on the relativity paper.
