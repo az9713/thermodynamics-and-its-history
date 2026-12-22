@@ -36,7 +36,7 @@ State at 01:30 on 2026-12-22:
 - **State at 07:55 on 2026-12-22.** Rebuild recipe for each chapter: see the line "To rebuild one of them" above. Common brief for reviewers: `.ignore/review/REVIEW-BRIEF.md`.
 - **Chapter 30 is DONE (07:00 on 2026-12-22):** `ch30/chapter30.md` and `.html`, 8 sections, 33 figures; five reviews repaired (`ch30/FIXES-1.md`, `ch30/FIXES-2.md`); all checks pass.
 - Chapter 31: DONE on 2026-12-22 (repaired after five reviews, rebuilt, all checks pass). Open: links to deutsche-biographie.de and numdam.org without answer today.
-- Chapter 32: assembled; all five reviews complete (12 blocking items in all). Repair pass: `ch32-fix-1` DONE (frame, 32.1 to 32.4, committed); `ch32-fix-2` in work (32.5 to 32.8, end matter, figures); lists `ch32/FIXES-1.md`, `FIXES-2.md`. Then rebuild and all checks.
+- Chapter 32: DONE on 2026-12-22 (repaired after five reviews, rebuilt, all checks pass).
 - Chapter 33 (nine sections, `CH33-PLAN.md`): assembled, all checks pass; all five reviews complete (18 blocking items). The ONE repair pass is in work since 09:45: `ch33-fix-1` (frame, 33.1 to 33.3), `ch33-fix-2` (33.4 to 33.6), `ch33-fix-3` (33.7 to 33.9, end matter, figures); lists `ch33/FIXES-1.md` to `FIXES-3.md`. Then rebuild and all checks.
 - EVIDENCE.md: Part 37 (Chapter 33) and Part 38 (late reports 38.1 to 38.4, with corrections). Do not rebuild `ch33-wien.md` from `parts-wien`.
 - Chapter 34 (eight sections, `CH34-PLAN.md`; EVIDENCE Part 40): writers in work since 09:55: `ch34-w31` (34.3, then 34.1), `ch34-w24` (34.2, 34.4), `ch34-w56` (34.5, 34.6), `ch34-w78` (34.7, 34.8); `ch34-src` (`ch34-late.md`: historians, Meyer), `ch34-images`. Then build scripts, end matter, review.

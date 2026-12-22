@@ -34,6 +34,16 @@ print(f"N from N2: {pr['N2']/2:.3f}; from N2O: {(pr['N2O']-16)/2:.3f}; Stas 14.0
 c = (pr["CO"]-16, pr["CO2"]-32, 2*pr["CO"]-pr["CO2"])
 print(f"carbon three ways: {c[0]:.3f} {c[1]:.3f} {c[2]:.3f}; spread {max(c)-min(c):.3f}")
 
+print("== review checks")
+w01 = .1*222/22400                       # mg in 0.1 cubic mm at molecular weight 222
+assert abs(1/w01 - 1000) < 10
+assert abs((1/1400)*22400/222 - .072) < .0005
+assert abs(353/3996*.0969 - .0086) < 5e-5 and abs(17*.0887/3643 - .0004) < 5e-5
+v2 = (.0969 - 353/3996*.0969 - .0152) - 17*.0887/3643
+assert abs(v2 - .0727) < 1e-4, v2
+assert round(32*(710e-9/(.0727*1e-6))/1.429) == 219
+assert abs(1.7e-4/.6e-5 - 28) < .5 and abs(3e-5/.6e-5 - 5) < 1e-9 and abs(1.7e-4*6.94/42.39 - 3e-5) < .3e-5
+
 print("== niton, p. 548")
 rows = [  # total, pumped, decay, left, weighed (cu mm); apparent, air, glass, gas, He, true (umg), printed M
     (.0969, .0052, .0182, .0007, .0728, 721, 31, -29, 24, -8, 739, 227),

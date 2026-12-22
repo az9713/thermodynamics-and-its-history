@@ -80,5 +80,9 @@ near(N1 / 2, "14.009")
 near((N1 - N0) / 2, "0.001")
 near(14.05 - N1 / 2, "0.04")
 assert 35 < (14.05 - N1 / 2) / ((N1 - N0) / 2) < 40
+near(28.005 / 2, "14.0025")
+near(N0 / 2 - 28.005 / 2, "0.005")
+near(14.05 - N0 / 2, "0.042")
+assert 7.5 < (14.05 - N0 / 2) / (N0 / 2 - 28.005 / 2) < 8.5     # "about eight times"
 
 print("Chapter 32 solutions: PASS")

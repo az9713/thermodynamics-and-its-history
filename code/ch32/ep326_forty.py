@@ -79,6 +79,10 @@ check("He-Ar", 40 - 4, 36, 0)
 check("Mendeleev 1902 scale: 19.94 to H = 1", 19.94 / 1.008, 19.8, 0.05)
 check("18.8 below that, per cent", 100 * (1 - 18.8 / (19.94 / 1.008)), 5, 0.05)
 
+# review: the density that belongs to weight 38 with H = 1.008, and the printed differences
+check("38 / 2.016", 38 / 2.016, 18.85, 0.005)
+assert sorted(round(v, 1) for v in series.values()) == [31.0, 32.1, 33.1, 36.0, 36.1, 36.3, 37.4]
+
 # exercise 6
 w = (21 - 19.9) / 7
 check("exercise: share of N2, per cent", 100 * w, 15.7, 0.05)

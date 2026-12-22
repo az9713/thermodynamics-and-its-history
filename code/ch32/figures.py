@@ -53,7 +53,7 @@ def globe_dummy():
             ax.add_patch(plt.Rectangle((1.55, 1.22 + 0.32 * k), 0.9, 0.26, fc=TEXT, ec=TEXT))
         ax.text(2.75, 1.45, "weights $w_f$" if full else "weights $w_e$\n(more)", va="center", fontsize=10)
     axes[1].text(5, 2.55, "gas mass\n$m = w_e - w_f + \\rho_a^{\\prime}\\,\\Delta V$", ha="center", fontsize=10.5)
-    axes[0].text(5, 2.45, f"last term: the empty globe\nshrinks, {c * 1000:.2f} mg of air", ha="center",
+    axes[0].text(5, 2.45, f"last term:\nthe empty globe\nshrinks, {c * 1000:.2f} mg\nof air", ha="center", va="center",
                  fontsize=10, color=MUTED)
     save(fig, "globe-dummy.svg")
 

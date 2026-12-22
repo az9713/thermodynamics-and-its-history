@@ -104,6 +104,19 @@ print("halogens", diffs([19, 35.5, 80, 127]))
 print("alkalis ", diffs([7, 23, 39, 85, 133]))
 print("alkali - gas:", [b - a for a, b in zip(printed, [7, 23, 39, 85, 133])])
 
+print("== review checks")
+he_c = gamma(34.45, 69.33, 4.84, T(15), T(13.6))
+near(100 * (1 - 1.863 / he_c), 2.7, .05)                      # printed helium ratio below the computed one
+sam2 = [2.121, 2.069, 2.117, 2.114]
+near(max(sam2) - min(sam2), .052, 1e-9)
+assert max(sam2) - min(sam2) > 3 * dd
+near(gamma(34.45, 34.45, D_AIR), G_AIR, 1e-9)
+near(G_AIR * (30 / 34.35) ** 2 * 22.47 / D_AIR, 1.6667, 5e-5)  # mean of air readings, rounded
+assert 4 > 1 and 4 < 7                                          # helium between hydrogen 1 and lithium 7
+assert 19 < 20 < 23 and 80 < 82 < 85 and 127 < 128 < 133 and not 35.5 < 40 < 39
+
+near(100 * (1.644 / 1.61 - 1), 2.1, .05)                          # argon in the two tubes (32.5)
+
 print("== exercise")
 print(f"gamma {kr:.3f}; 0.2 mg -> {dd:.4f}")
 print("PASS")

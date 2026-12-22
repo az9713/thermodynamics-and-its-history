@@ -115,6 +115,9 @@ check("5 per cent against 0.96", 5 / spread(s1), 5.2, 0.05)
 check("tube difference in errors", (g_n - g_w) / se, 4.6, 0.1)
 check("1.61 below 5/3 in errors", (5 / 3 - g_w) / se, 7.7, 0.1)
 
+# review: straight average of the two ratios with 5 per cent pairs; 1.41 is the diatomic ratio
+check("straight average 1.66 and 1.41", 0.95 * 1.66 + 0.05 * 1.41, 1.6475, 1e-9)
+
 # exercise 5
 check("exercise beta 1.408", beta(1.408), 0.612, 1e-9)
 print("PASS")

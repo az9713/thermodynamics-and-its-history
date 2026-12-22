@@ -61,11 +61,11 @@ The [plotting program](../code/ch32/figures.py) takes the data from the section 
 
 **Text alternative.** Above, a straight line of the ratio of specific heats against the share of heat in translation, with air low and five argon values near the top. Below, the ratio against the share of rigid pairs, falling from 5/3, with the five argon values from 1.7 to 14 percent.
 
-**Caption.** Modern reconstruction. Above: Clausius’s relation between the ratio and the share of heat in translation; the air value is assumed, not measured here. Below: the share of rigid pairs among single atoms that each argon ratio allows. The points lie on the curve by construction; only the ratios are measured.
+**Caption.** Modern reconstruction. Above: Clausius’s relation between the ratio and the share of heat in translation; the air value is assumed, not measured here. Below: the share of rigid pairs among single atoms that corresponds to each argon ratio. The points lie on the curve by construction; only the ratios are measured.
 
 **Data.** `ep325_sound.py`: `beta`, `pairs`, `mix`, `g_w`, `runs`.
 
-## [argon-window.svg](fig/argon-window.svg) (§32.6, '#### 5. Pairs among single atoms')
+## [argon-window.svg](fig/argon-window.svg) (§32.6, '#### 5. A share of pairs and the atomic weight')
 
 **Text alternative.** The atomic weight that follows from density 19.900 falls from 39.8 as the share of pairs grows. It lies between chlorine and potassium for shares from 1.8 to 12.1 percent.
 
@@ -75,9 +75,9 @@ The [plotting program](../code/ch32/figures.py) takes the data from the section 
 
 ## [group-places.svg](fig/group-places.svg) (§32.7, '#### 9. A group, on a condition')
 
-**Text alternative.** Three rows on a scale of atomic weight: halogens, the five new gases and the alkali metals. Each gas except helium, which has no halogen below it, stands between a halogen and an alkali metal; argon at 40 stands above potassium at 39, not below it.
+**Text alternative.** Three rows on a scale of atomic weight: halogens, the five new gases and the alkali metals. Neon, krypton and xenon stand between a halogen and an alkali metal. Argon at 40 stands above potassium at 39, not between chlorine and potassium. The plot shows no halogen lighter than helium.
 
-**Caption.** Modern plot of the printed atomic weights. The five gases are taken as one atom in each molecule. Helium has no halogen below it. Argon, at 40, stands above potassium, at 39.
+**Caption.** Modern plot of the printed atomic weights. The five gases are taken as one atom in each molecule. The memoir’s table puts hydrogen in the halogen row, in the place beside helium; the plot shows no halogen lighter than helium. Argon, at 40, stands above potassium, at 39.
 
 **Data.** `ep327_companions.py`: `printed`; the halogen and alkali rows are read from the two `diffs([...])` lines of the source.
 

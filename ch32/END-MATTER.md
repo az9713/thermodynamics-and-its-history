@@ -6,7 +6,7 @@ A letter can change its meaning from one section to another. The symbols of the 
 
 | Symbols | Meaning in this section |
 |---|---|
-| $m$, $w_e$, $w_f$ | Mass of the gas in the globe; weights on the side of the globe with the globe empty and full (g). |
+| $m$, $w$, $w_e$, $w_f$ | Mass of the gas in the globe; weights added on the side of the working globe to balance it, and their values with that globe empty and full (g). |
 | $\rho_a$, $\rho_a'$, $\Delta V$, $\delta\rho_a$, $\delta m$ | Density of the outside air, the prime marking the weighing of the empty globe; shrinkage of the evacuated globe (cm³); change of the air density; false change of mass. |
 | $G$, $G_{\rm d}$, $C$, $V_{\rm x}$ | In the derivation: masses of the working globe, of the dummy and of the counterpoise (g); external volume of the full globe (cm³). |
 | $\rho$, $\rho_1$, $\rho_2$, $m_1$, $m_2$, $V$, $k$, $g$, $\lambda$ | Densities and masses of two fillings; internal volume of the globe at 0° (cm³); factor of reduction to 760 mm, 0° and the gravity at Paris; gravity (cm/s²); latitude. |
@@ -69,7 +69,7 @@ A letter can change its meaning from one section to another. The symbols of the 
 
 | Symbols | Meaning in this section |
 |---|---|
-| $m$, $V$, $p$, $T$, $T'$ | Mass of gas in a globe or bulb (g); its volume (cm³); pressure (mm of mercury); absolute temperature (K), the prime for the gas under test. |
+| $m$, $V$, $p$, $T$, $T'$ | Mass of gas in a globe or bulb (g); its volume (cm³; liters in (32.361)); pressure (mm of mercury); absolute temperature (K), the prime for the gas under test. |
 | $\rho$, $\rho_{\rm O_2}$, $d$, $\delta m$, $\delta d$ | Mass of a liter of the gas and of oxygen at 0° and 760 mm (g/l); density with oxygen 16 (pure number); errors of $m$ (g) and of $d$. |
 | $l$, $l'$, $d'$, $d_{\rm air}$, $\gamma$, $\gamma'$, $\gamma_{\rm air}$ | Half wavelengths in air and in the gas (mm); densities and ratios of specific heats (pure numbers). |
 | $c_v$, $c_{\rm int}$, $c_i$, $R$, $k_{\rm B}$, $n$ | Molar heat capacity, its internal part and that of constituent $i$, and gas constant (J/(mol K)); Boltzmann's constant (J/K); amount of gas (mol). |
@@ -107,13 +107,13 @@ A letter can change its meaning from one section to another. The symbols of the 
 
 Each problem states its data and assumptions. Where a problem takes values from a section, it says so. Gases are ideal unless a problem says otherwise.
 
-**Problem 32.1. The shrinking globe (§32.1).** The shrinkage term $\rho_a\,\Delta V$ of the globe is 0.00056 g. Take 1.20 g/l for the density of the outside air and 1836.52 cm³ for the content of the globe. The two nitrogens differ by 2.31 mg. (a) Find the change of the external volume and compare it with the content. (b) Compare the term with the difference of the nitrogens, and say what the term does to that difference.
+**Problem 32.1. The shrinking globe (§32.1).** The shrinkage term $\rho_a\,\Delta V$ of the globe is 0.00056 g. Take 1.20 g/l for the density of the outside air and 1836.52 cm³ for the content of the globe. The two nitrogens differ by 2.31 mg. (a) Find the change of the external volume and compare it with the content. (b) Compare the term with the difference of the nitrogens, and say what it does to that difference when the outside density differs by 3 percent between the two fillings.
 
-**Problem 32.2. Split molecules (§32.2).** Suppose that the whole lightness of chemical nitrogen comes from molecules split into free atoms, and that the gas from air is not split. The globe holds 2·2990 g of the one and 2·3102 g of the other. No other difference exists between the gases. (a) What share of the molecules must be split? (b) What share of the particles are then single atoms?
+**Problem 32.2. Split molecules (§32.2).** Suppose that the whole lightness of chemical nitrogen comes from molecules split into free atoms, and that the gas from air is not split. The globe holds 2·2990 g of the one and 2·3102 g of the other at the same temperature and pressure. No other difference exists between the gases. (a) What share of the molecules must be split? (b) What share of the particles are then single atoms?
 
 **Problem 32.3. Cavendish's bubble (§32.3).** Take the excess of weight as $a(D-1)=0.00487$ and the density of chemical nitrogen as 14.003 on the scale with oxygen 16. The chemical gas is pure nitrogen and one gas is added to it in the air. (a) Suppose that Cavendish's 1/120 is the whole share of the unknown gas. What density follows? (b) Suppose instead that the density is 19.9. What share follows? (c) Which premise of (a) is then contradicted?
 
-**Problem 32.4. Through the pipes (§32.4).** Nitrogen with argon escapes through porous pipes, each gas at a rate in proportion to its share and to $1/\sqrt M$. The molecular weights are 28.01 and 39.9. The share of argon in the nitrogen of ordinary air is 0.01156, a globe of chemical nitrogen holds 2.2990 g, and $D=19.9/14.003$. Assume ideal separation and complete mixing. (a) What fraction of the nitrogen is left in the pipe when the gas fills the globe with 2.6 mg more than ordinary atmospheric nitrogen? (b) What fraction is left for 3.5 mg?
+**Problem 32.4. Through the pipes (§32.4).** Nitrogen with argon escapes through porous pipes, each gas at a rate in proportion to its share and to $1/\sqrt M$. The molecular weights are 28.01 and 39.9. The share of argon in the nitrogen of ordinary air is 0.01156, a globe of chemical nitrogen holds 2.2990 g, and $D=19.9/14.003$. Assume the premises of §32.4: narrow pores, an empty space outside, one temperature, gas well mixed across the pipe at each point, and no mixing along the pipe. (a) What fraction of the nitrogen is left in the pipe when the gas fills the globe with 2.6 mg more than ordinary atmospheric nitrogen? (b) What fraction is left for 3.5 mg?
 
 **Problem 32.5. What a ratio allows (§32.5).** A gas consists of single atoms and a share $x$ of rigid pairs. Each atom has three squared terms of energy and each pair five. (a) For the ratios 1.408, 1.61, 1.644 and 1.659, find the share $\beta$ of the heat at constant volume that goes to translation. (b) Find $x$ for each. (c) Which premise is needed to pass from $\beta$ near 1 to one atom?
 
@@ -133,10 +133,10 @@ Each problem states its data and assumptions. Where a problem takes values from 
 
 **Solution 32.4.** (a) By (32.185), $a-a_0=0.0026/(2.2990\times0.4211)=0.0027$, so $a=0.0142$. Then $q/q_0=1.236$. The exponent in (32.183) is $1/r-1=-0.162$, so $\ln f=-0.212/0.162=-1.31$ and $f=0.27$. (b) The same steps with 3.5 mg give $q/q_0=1.318$ and $f=0.18$.
 
-**Solution 32.5.** (a) With $\beta=\tfrac32(\gamma-1)$ the four values are 0.612, 0.915, 0.966 and 0.989. (b) By (32.245), $x=(5-3\gamma)/(2\gamma-2)$ is 0.95 for air, and 0.139, 0.053 and 0.017 for the three argon ratios. Air is nearly all pairs by this count, as a gas of two-atom molecules should be. (c) The premise that a molecule of two or more atoms takes up energy of rotation, premise P of §32.5. Without it, a pair that does not rotate would give $\beta=1$ also.
+**Solution 32.5.** (a) With $\beta=\tfrac32(\gamma-1)$ the four values are 0.612, 0.915, 0.966 and 0.989. (b) By (32.245), $x=(5-3\gamma)/(2\gamma-2)$ is 0.95 for air, and 0.139, 0.053 and 0.017 for the three argon ratios. Air is nearly all pairs by this count, as a gas of two-atom molecules should be. (c) The premise that a molecule of two or more atoms takes up energy of rotation, premise P of §32.5, and a second step: that the measured ratios are values of $5/3$ measured low. Without premise P, a pair that does not rotate would give $\beta=1$ also.
 
 **Solution 32.6.** (a) With densities 21 for $\mathrm{N_3}$ and 14 for $\mathrm{N_2}$, (32.305) gives $w=(21-19.9)/7=0.157$. (b) Heat capacities add with the shares of molecules. A straight $\mathrm{N_3}$ has $C_V=\tfrac52R$, as $\mathrm{N_2}$ has, so $\gamma=7/5$. A bent one has $3R$, so $C_V=(0.157\times2.5+0.843\times3)R=2.92R$ and $\gamma=1.342$. (c) Neither comes near 1.61.
 
 **Solution 32.7.** (a) $\gamma=1.408\times(30/34.33)^2\times22.47/14.479=1.669$, where the note prints 1·666. The three air readings have the mean 34.35 mm, which gives 1.667. (b) By (32.362) the density changes in proportion to the mass: $2.139\times0.2/29.57=0.0145$. Ramsay's figure is 0·014.
 
-**Solution 32.8.** (a) By (32.431), $M=28.005\times0.99944/0.99906=28.016$ with the values at 0°, so the atomic weight is 14.008. With the values at room temperature, $M=28.005\times0.99970/0.99924=28.018$, and the atomic weight is 14.009. (b) The two temperatures differ by 0.001 in the atomic weight. The value 14.05 lies 0.04 above, almost forty times as far.
+**Solution 32.8.** (a) By (32.431), $M=28.005\times0.99944/0.99906=28.016$ with the values at 0°, so the atomic weight is 14.008. With the values at room temperature, $M=28.005\times0.99970/0.99924=28.018$, and the atomic weight is 14.009. (b) From one atmosphere, 14.0025, to vanishing pressure, 14.008, the change is about 0.005. The value 14·05 lies 0.042 above 14.008, about eight times as far. The two temperature pairs differ by only 0.001, and 14·05 lies almost forty times as far as that.
