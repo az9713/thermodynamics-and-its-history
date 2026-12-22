@@ -8,13 +8,13 @@ The laws of heat had been stated without that reserve. In 1865 Clausius wrote th
 
 > **Question.** Is the increase of entropy exact, or only very probable?
 
-The words are this book's. In the seven years that follow the lecture, the question is put in many forms: to an editor who must defend a proof about colliding molecules, in letters to an English weekly, before a joint session of chemists and physicists at Lübeck, and through a theorem of mechanics that was made for the motion of three heavenly bodies. In 1896 Ludwig Boltzmann prints the sentence that the second law “erweist sich sonach als ein Wahrscheinlichkeitssatz” (“thus proves to be a theorem of probability”, this book's translation).[^310-2] In 1897 Planck prints that the law, stated in full generality, “ist entweder richtig oder falsch” (“is either right or wrong”, this book's translation).[^310-3]
+The words are this book's. In the seven years that follow the lecture, the question is put in many forms: to an editor who must defend a proof about colliding molecules, in letters to an English weekly, in a gymnasium at Lübeck, and through a theorem of mechanics that was made for the motion of three heavenly bodies. In 1896 Ludwig Boltzmann prints the sentence that the second law “erweist sich sonach als ein Wahrscheinlichkeitssatz” (“thus proves to be a theorem of probability”, this book's translation).[^310-2] In 1897 Planck prints that the law, stated in full generality, “ist entweder richtig oder falsch” (“is either right or wrong”, this book's translation).[^310-3]
 
-The chapter asks of each argument what it assumes. One proof starts from an axiom of experience and reaches every body. Another starts from a rule for counting collisions and reaches one kind of gas. A third starts from mechanics alone and shows that everything returns. The three results can all be correct, because they are not about the same premises.
+The chapter asks of each argument what it assumes. One proof starts from an axiom of experience and, as far as it is carried out, reaches any body whose state two variables fix. Another starts from a rule for counting collisions and reaches one kind of gas. A third starts from mechanics alone and shows that everything returns. The three results can all be correct, because they are not about the same premises.
 
 ### Starting quantities
 
-Chapter 18 gives entropy, the inequality of Clausius for a cycle (18.542), and the increase for a passage with a reversible return (18.550). Chapter 24 gives the equation for the distribution of velocities, the assumption on the number of collisions, and the decrease of Boltzmann's quantity of 1872 (§§24.5–24.6). Chapter 28 gives the reversal of velocities and what a count of states can say (§28.3), the count itself (§§28.4–28.6), and the conservation of volume in the space of states (§28.8).
+Chapter 22 gives Maxwell's two proofs of the law of the velocities. Chapter 18 gives entropy, the inequality of Clausius for a cycle (18.542), and the increase for a passage with a reversible return (18.550). Chapter 24 gives the equation for the distribution of velocities, the assumption on the number of collisions, and the decrease of Boltzmann's quantity of 1872 (§§24.5–24.6). Chapter 28 gives the reversal of velocities and what a count of states can say (§28.3), the count itself (§§28.4–28.6), and the conservation of volume in the space of states (§28.8).
 
 | Symbol | Quantity | Meaning or units |
 |---|---|---|
@@ -25,20 +25,17 @@ Chapter 18 gives entropy, the inequality of Clausius for a cycle (18.542), and t
 | $\mathbf g=\mathbf v-\mathbf v_1$, $g$ | Relative velocity; its magnitude | m/s. |
 | $f(\mathbf v,t)$, $F(\mathbf v,t)$ | Molecules of the first and of the second kind for each unit of volume and of velocity space | s³/m⁶. $f_1$ means $f(\mathbf v_1,t)$, and $f'$, $f_1'$ in the same way. |
 | $\sigma$ | Distance of the centers of two spheres in contact | m. |
-| $n$ | Molecules for each unit of volume | 1/m³. In §31.5 only, $n$ is the amount of gas in mol. |
-| $N$ | Number of molecules, or of balls in a model | A pure number. Boltzmann prints $n$ in 1896. |
+| $n$ | Molecules for each unit of volume | 1/m³. Some sections give the letter other meanings; the tables at the end of the chapter list them. |
+| $N$ | Number of molecules, or of balls in a model | A pure number. In Boltzmann's estimate of §31.7 the number of molecules is $n$, as printed in 1896. |
 | $H$ | $\int f\ln f\,d^3v$, summed over the kinds of molecule | For each unit of volume. The logarithm takes the number that $f$ has in stated units; a change of units adds a constant for fixed $n$. |
-| $\mathcal H$ | Hamiltonian | J. Chapter 28 writes $H$ for it. |
 | $\Gamma$, $\mu$ | Set of allowed states of a mechanical system; its volume measure | Finite where stated. |
 | $\Phi_t$ | Motion of the states during the time $t$ | As in Chapter 28. $\mathcal R$ reverses all velocities. |
 | $r_0$, $v_0$, $\tau$ | Region of starting states; its volume; a step of time | Poincaré prints $v$ for the volume; Boltzmann prints $g_0$ and $\gamma$. |
 | $N_{\rm cell}$, $a$, $b$ | Number of velocity cells; largest speed of one molecule; collisions in the gas for each second | Pure number; m/s; 1/s. Only in §31.7. Boltzmann prints $N$ for the first. |
 | $k$, $\pi_k$ | Balls in the first urn; steady chance of $k$ | Pure numbers. Only in §§31.7 and 31.8. |
-| $k_{\rm B}$, $R$ | Boltzmann's constant; gas constant | J/K; J/(mol K). |
+| $k_{\rm B}$, $R$ | Boltzmann's constant; gas constant | J/K; J/(mol K). In §31.1, $R$ is $pV/T$ of a fixed quantity of gas, in J/K. |
 
 Three names need care. **Condition A** is Burbury's of 1894: after a collision all directions of the relative velocity are equally probable. **Assumption A** is Boltzmann's of December 1896: the world, or a large part of it, began in a very improbable state. **Molecular disorder** is the statement that the number of collisions of each kind is given by the product of the two densities, as in (31.61).
-
-The letter $H$ also changes its sign in the sources. From 1894 to 1897 it falls to a minimum. In a paper of 1898 the quantity called $H$ rises to a maximum. In this chapter $H$ always falls.
 
 A German *Trillion* is $10^{18}$.
 

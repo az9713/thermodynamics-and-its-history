@@ -45,8 +45,8 @@ engine.CAPTIONS = {
     "annalen-1895-p221-planck-admission.jpg": 'Page 221 of the *Annalen*, 1895: Planck writes that he had made Boltzmann’s objection to himself at the time.',
     "nature-1894-p617-culverwell-question.jpg": '*Nature*, 25 October 1894, p. 617: the letter of Edward P. Culverwell of Trinity College, Dublin, with the question what the H-theorem proves. Other letters on the page are by other writers.',
     "dublin-meyers-map-1890.jpg": 'Plan of Dublin in *Meyers Konversations-Lexikon*, 1890. Its legend lists Trinity College, from which Culverwell wrote.',
-    "nature-1895-p415-boltzmann-schuetz.jpg": '*Nature*, 28 February 1895, p. 415: Boltzmann’s dice, and the paragraph on an idea of his old assistant, Dr. Schuetz.',
-    "boltzmann-stockmann.jpg": 'Ludwig Boltzmann. Studio card of N. Stockmann, Vienna, with a handwritten line that names him. The date is not established.',
+    "nature-1895-p415-boltzmann-schuetz.jpg": '*Nature*, 28 February 1895, p. 415: Boltzmann’s dice, and the paragraph on an idea of his old assistant, Dr. Schütz.',
+    "boltzmann-stockmann.jpg": 'Ludwig Boltzmann. Studio card of N. Stockmann, Vienna, with a handwritten line that names the sitter. The lithograph of 1898 in Chapter 28 shows the same pose. The date of the card is not established.',
     "gastheorie-1896-title.jpg": 'Title page of Boltzmann’s *Vorlesungen über Gastheorie*, Part I, Leipzig, 1896.',
     "gastheorie-1896-p21.jpg": 'Page 21 of the same volume: the definition of a molecular-disordered state, and the passage to disorder as very probable.',
     "luebeck-meyers-map-1890.jpg": 'Plan of Lübeck in *Meyers Konversations-Lexikon*, 1890. It shows the town, not the halls of the meeting.',
@@ -82,7 +82,7 @@ engine.ANCHORS = {
     "annalen-1895-p221-planck-admission.jpg": "#### 4. The editor answers",
     "dublin-meyers-map-1890.jpg": "### Situation",
     "nature-1894-p617-culverwell-question.jpg": "#### 1. Culverwell's question",
-    "nature-1895-p415-boltzmann-schuetz.jpg": "#### 8. The idea of Dr. Schuetz",
+    "nature-1895-p415-boltzmann-schuetz.jpg": "#### 8. The idea of Dr. Schütz",
     "boltzmann-stockmann.jpg": "### Situation",
     "gastheorie-1896-title.jpg": "<### Work",
     "gastheorie-1896-p21.jpg": "#### 2. “A special assumption”",
@@ -99,13 +99,12 @@ engine.ANCHORS = {
     "annalen-1896-p485-zermelo.jpg": "#### 8. Berlin, December 1895",
     "annalen-1896-p783-boltzmann-number.jpg": "#### 4. What Boltzmann computed",
     "annalen-1896-p793-zermelo-reply.jpg": "#### 6. What the estimate assumes, and Zermelo's answer",
-    # Section 31.8 had no text when this was written: standard headings only.
-    "annalen-1897-p392-boltzmann-assumption.jpg": "### Situation",
-    "annalen-1897-p398-h-curve.jpg": "<### Work",
-    "planck-thermodynamik-1897-title.jpg": "### Work",
-    "planck-thermodynamik-1897-p95.jpg": "<### Consequence",
-    "gastheorie-1898-title.jpg": "### Consequence",
-    "gastheorie-1898-p256.jpg": "<### Notes",
+    "annalen-1897-p392-boltzmann-assumption.jpg": "#### 1. The assumption called A",
+    "annalen-1897-p398-h-curve.jpg": "<^The order of the two limits",
+    "planck-thermodynamik-1897-title.jpg": "#### 6. Berlin, April 1897: the law without exception",
+    "planck-thermodynamik-1897-p95.jpg": "<#### 7. Volosca, August 1898: the second volume",
+    "gastheorie-1898-title.jpg": "#### 7. Volosca, August 1898: the second volume",
+    "gastheorie-1898-p256.jpg": "<#### 8. The other results of the volume",
 }
 
 # name: (section, anchor, alternative text, caption)
@@ -133,6 +132,24 @@ engine.DRAWN = {
         "Modern reconstruction. The urn model, not a gas: the mean number of steps until a state returns, 1/π, for the state with all balls in one urn and for the even split, computed for N from 4 to 100."),
 }
 
+_position, _figure = engine.position, engine.figure
+
+
+def position(section, anchor):
+    """As in Chapter 28; "<^text" places before the one paragraph that begins with the text."""
+    if not anchor.startswith("<^"):
+        return _position(section, anchor)
+    hits = [m.start() for m in re.finditer("^" + re.escape(anchor[2:]), section, re.M)]
+    return hits[0] if len(hits) == 1 else None
+
+
+def figure(number, name, records, folder):
+    """A portrait 283 pixels wide is not enlarged to the gallery width."""
+    html = _figure(number, name, records, folder)
+    return html.replace('width="283"', 'width="283" style="max-width:283px"') if name == "poincare-pirou-1887.jpg" else html
+
+
+engine.position, engine.figure = position, figure
 engine.PLACEMENTS = engine.placements()
 globals().update({name: value for name, value in vars(engine).items() if not name.startswith("__")})
 
