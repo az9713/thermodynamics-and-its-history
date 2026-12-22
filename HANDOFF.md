@@ -33,14 +33,14 @@ State at 01:30 on 2026-12-22:
 **Chapters 30 to 39 (the user, 2026-12-21: "can you start on ch30 and beyond").** The pause is ended for them too.
 
 - S6a is complete for all ten chapters (2026-12-21, 19:50): briefs in `.ignore/step6/chNN/`.
-- S6b runs for 30, 31 and 32: twelve sonnet agents `ch30-*`, `ch31-*`, `ch32-*`. Not started: 33 to 39. A stopped agent leaves its parts in `parts-<name>/`.
-- Rule: when a site refuses a request, do not go around it with another fetch tool. The agents of 30 to 32 started with an older brief; check in their reports how each source was opened.
-- The Claude service was slow on 2026-12-21: agents stop with "API Error: No response from API". A stopped agent keeps its parts on disk. After a second stop, give the rest to a new agent that reads `parts-<name>/` first.
-- Source reports of 30: `dissociation`, `nernst`, `lives` COMPLETE; `rate` in work (`ch30-rate2`). For the writer of 30: Arrhenius 1884 does speak of freely mobile ions (part 2, pp. 6, 72); 1887 p. 633 "1 g in 1 l" is wrong by a factor of 10; the cell theory is first in the Berlin Sitzungsberichte 1889, 83 to 95; the logarithmic law with transport numbers is Helmholtz's.
-- Source reports of 31: `lives`, `recurrence` COMPLETE; `planck` (`ch31-planck3`) and `gastheory` (`ch31-gastheory2`) in work.
-- Source reports of 32: `lives` COMPLETE; `nitrogen` (seven parts, to be joined), `argon` and `companions` stopped, each needs a new agent.
-- Next after the source reports of a chapter: S6c (one chapter at a time), then plan and writing. Chapter 30 is the first.
-- Next: S6b in waves, about four sonnet agents for each chapter, chapters 30, 31 and 32 first. Source research does not depend on the text of earlier chapters. S6c runs for one chapter at a time, in the order of the numbers.
+- **State at 03:30 on 2026-12-22.** Source reports of 30, 31 and 32: all twelve COMPLETE. 33: `lives`, `laws`, `planck` COMPLETE; `wien` in work (`ch33-wien`). 34 to 39: not started.
+- Chapter 30: S6c and plan done (`CH30-PLAN.md`, `ch30/BRIEF.md`, `ch30/CH30-FRAME.md`; EVIDENCE Part 34). Writers: `ch30-w1` (30.1, then perhaps end matter), `ch30-w23` (30.2 done, 30.3 in work), `ch30-w45` (30.4, 30.5), `ch30-w67` (30.6, 30.7), `ch30-w8` (30.8). `ch30-src88` writes `ch30-zpc1888.md` for 30.5; `ch30-images` fills `ch30/img/`. After that: end matter, assembly (model: `code/ch29/`), one review by new agents, repair, build.
+- Do not rebuild the reports of 30 from `parts-lives`, `parts-rate`, `parts-nernst`: these parts are older than the corrected reports.
+- Chapter 31: `ch31-plan` does S6c and the plan (`CH31-PLAN.md`, `ch31/`; EVIDENCE Part 35). Then its writing. Chapter 32: S6c and plan after 31 (EVIDENCE Part 36).
+- For the planner of 32: the ratio 1.66 of argon is the theoretical 5/3; measured were 1.644, 1.61 and later up to 1.659. "One atom" also needs a premise on rotation, and weight 40 also needs the density.
+- Rule: when a site refuses a request, do not go around it with another fetch tool.
+- When an agent stops with "API Error: No response from API": restart it once with a message; after a second stop, give the rest to a new agent that reads `parts-<name>/` or the saved file first.
+- Next source work: 34 and 35, about four sonnet agents for each chapter. Source research does not depend on the text of earlier chapters. S6c runs for one chapter at a time, in the order of the numbers.
 - Writing follows the "depends on" lines of `CHAPTER-LIST.md`: 30, 31 and 32 can be written in parallel after 28 and 29; then 33; then 34 and 35; then 36, 37 and 38; then 39.
 
 Decisions:
