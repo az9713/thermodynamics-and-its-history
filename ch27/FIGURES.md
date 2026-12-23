@@ -57,7 +57,7 @@ The [plotting program](../code/ch27/figures.py) takes functions and values from 
 
 **Text alternative.** Above, a rising curve U of S with a dashed tangent of slope 22 that meets the vertical axis at minus 19. Below, a falling curve F of T with the point (22, minus 19) and its dashed tangent of slope minus 4.
 
-**Caption.** Modern reconstruction. The constructed surface (27.77) at fixed volume v = 2. Above: the tangent to U at S = 4 has the slope T = 22 and meets the axis at F = −19. Below: that intercept, for each temperature, is F(T); its slope is minus the entropy.
+**Caption.** Modern reconstruction. The constructed surface (27.77) at fixed volume v = 2. Above: the tangent to U at S = 4 has the slope T = 22 and meets the axis at F = −19. Below: that intercept, for each temperature, is F(T); its slope is minus the entropy. The polynomial is drawn beyond the range |y| ≤ 1 of (27.77).
 
 **Data.** `u` of `ep272_contacts.py`; F is solved from it.
 

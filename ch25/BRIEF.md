@@ -4,7 +4,7 @@ The first version of this chapter was short. The rewrite brings it to the depth 
 
 Read first, in this order: `CH25-PLAN.md` section 11 (your section 11.k in full, then 11.9 to 11.13), section 4 of the same file, `ch25/CH25-FRAME.md` (symbols), your section in `ch25/chapter25.md` (the present reader text, with all repairs; the old files `ep25k.md` do not have them), then the rows of the reports that the plan names. The reports are `.ignore/step6/ch25/ch25-forerunners.md` (F), `ch25-table.md` (T), `ch25-predict.md` (P), `ch25-lives.md` (L). Where the plan and a report differ, follow the plan. Defects that the reviews found (`ch25/REVIEW-A.md`, `REVIEW-B.md`, `FIXES.md`) must not return.
 
-The scans are in `~/AppData/Local/Temp/claude/s/ch25/` (folders forerunners, table, predict, lives). If a page is gone, open it at the link of the report. If a site refuses a request, do not go around it with another tool. No Gallica pictures.
+The scans are in the temporary folder `claude/s/ch25/` (folders forerunners, table, predict, lives). If a page is gone, open it at the link of the report. If a site refuses a request, do not go around it with another tool. No Gallica pictures.
 
 New source work: item 11.13 "needed" of your section is yours. Write what you found, with page, link and access (image or machine text), in `.ignore/step6/ch25/late-25k.md`. If you cannot open a page, leave the claim out and say so in your report. Do not edit the four reports.
 

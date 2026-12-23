@@ -33,9 +33,9 @@ The assumptions on equilibrium states, smooth branches and neglected surfaces ar
 |---|---|---|
 | $dU=T\,dS-p\,dV$ at fixed composition and amount; the four reciprocal relations; equal work and heat areas in a diagram. | Exact on smooth homogeneous states in independent state coordinates. | 27.1 |
 | The least energy of all mixtures; a plane that lies nowhere above the surface gives the equilibrium mixtures; the critical point. | Exact for bulk phases with additive mass, volume, entropy and energy. A least value is reached if the set of states is closed and bounded. | 27.2 |
-| Contacts of the plane appear on a solid model as the edge of light and shade. | A geometrical theorem for a smooth surface. | 27.3 |
+| Lines of equal pressure and of equal temperature appear on a solid model as the edge of light and shade. Two contacts of one plane need in addition equal intercepts. | A geometrical theorem for a smooth surface without thrown shadows. | 27.3 |
 | Equal temperature, pressure and potentials for free exchange; the conditions for walls, absent components, reactions and new phases; second-order stability. | Necessary or sufficient as each theorem states, without surface energy. | 27.4 |
-| $U=TS-pV+\sum_i\mu_im_i$, the potentials $F$, $H$, $G$, the Gibbs–Duhem and Gibbs–Helmholtz relations. | Exact where the derivatives exist. | 27.5 |
+| $U=TS-pV+\sum_i\mu_im_i$, the potentials $F$, $H$, $G$, the Gibbs–Duhem and Gibbs–Helmholtz relations. | Exact for homogeneous bulk phases where the derivatives exist. | 27.5 |
 | $n+2-r$ free variables for $n$ independent components and $r$ phases. | A local count under independence of the phase relations. | 27.6 |
 | $\Delta S=-R\sum_in_i\log x_i$ for different ideal gases that mix at a common temperature and pressure. | Exact in the ideal model. The pair of selective walls is this book’s arrangement. | 27.7 |
 | $E\,dq=-dF$ at fixed temperature and volume, $-dG$ at fixed temperature and pressure; the heat of a reversible cell from the slope of $E$ with temperature. | For a reversible cell. | 27.8 |

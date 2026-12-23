@@ -31,9 +31,9 @@ The assumptions on equilibrium states, smooth branches and neglected surfaces ar
 |---|---|---|
 | $dU=T\,dS-p\,dV$ at fixed composition and amount; the four reciprocal relations; equal work and heat areas in a diagram. | Exact on smooth homogeneous states in independent state coordinates. | 27.1 |
 | The least energy of all mixtures; a plane that lies nowhere above the surface gives the equilibrium mixtures; the critical point. | Exact for bulk phases with additive mass, volume, entropy and energy. A least value is reached if the set of states is closed and bounded. | 27.2 |
-| Contacts of the plane appear on a solid model as the edge of light and shade. | A geometrical theorem for a smooth surface. | 27.3 |
+| Lines of equal pressure and of equal temperature appear on a solid model as the edge of light and shade. Two contacts of one plane need in addition equal intercepts. | A geometrical theorem for a smooth surface without thrown shadows. | 27.3 |
 | Equal temperature, pressure and potentials for free exchange; the conditions for walls, absent components, reactions and new phases; second-order stability. | Necessary or sufficient as each theorem states, without surface energy. | 27.4 |
-| $U=TS-pV+\sum_i\mu_im_i$, the potentials $F$, $H$, $G$, the Gibbs–Duhem and Gibbs–Helmholtz relations. | Exact where the derivatives exist. | 27.5 |
+| $U=TS-pV+\sum_i\mu_im_i$, the potentials $F$, $H$, $G$, the Gibbs–Duhem and Gibbs–Helmholtz relations. | Exact for homogeneous bulk phases where the derivatives exist. | 27.5 |
 | $n+2-r$ free variables for $n$ independent components and $r$ phases. | A local count under independence of the phase relations. | 27.6 |
 | $\Delta S=-R\sum_in_i\log x_i$ for different ideal gases that mix at a common temperature and pressure. | Exact in the ideal model. The pair of selective walls is this book’s arrangement. | 27.7 |
 | $E\,dq=-dF$ at fixed temperature and volume, $-dG$ at fixed temperature and pressure; the heat of a reversible cell from the slope of $E$ with temperature. | For a reversible cell. | 27.8 |
@@ -83,7 +83,7 @@ He was born in New Haven on 11 February 1839, the fourth child and only son of M
 </figure>
 The son entered Yale College in 1854, won prizes in Latin and mathematics, and graduated in 1858. He received the doctorate in 1863. Klein reports that the subject was engineering, with the title of the dissertation as “On the Forms of the Teeth of Wheels in Spur Gearing”, while the Yale list of Gibbs's papers, which holds the bound manuscript, writes “Form”. For three years he was a tutor, two years in Latin and one in natural philosophy, the older name for physics. The same list has a United States patent for railroad car brakes, no. 53,971, and notes on a steam engine governor.[^271-3]
 
-In 1866 he went to Europe with his sisters. Bumstead places them in Paris in the winter of 1866–67, in Berlin the following year, where Gibbs heard Magnus and other teachers, and in Heidelberg in 1868, where Kirchhoff and Helmholtz then worked. Klein, from the notebooks and Lynde Wheeler's biography, lists Helmholtz among the lecturers whom Gibbs heard, with Liouville, Kronecker, Magnus and Kirchhoff. Gibbs returned to New Haven in June 1869. For two years he had no regular position. He lived on money inherited from his father, shared the family house with his sisters Anna and Julia and Julia's family according to Klein, and worked on an improved governor for Watt's steam engine. The Yale list calls the house the home of his sister Julia and her husband, Addison Van Name.[^271-4]
+In 1866 he went to Europe with his sisters. Bumstead places them in Paris in the winter of 1866–67, in Berlin the following year, where Gibbs heard Magnus and other teachers, and in Heidelberg in 1868, where Kirchhoff and Helmholtz then worked. Klein, from the notebooks and Lynde Wheeler's biography, lists Helmholtz among the lecturers whom Gibbs heard, with Liouville, Kronecker, Magnus and Kirchhoff. Gibbs returned to New Haven in June 1869. For two years he had no regular position, and according to Klein he “taught French to engineering students for a term”. He lived on money inherited from his father, shared the family house with his sisters Anna and Julia and Julia's family according to Klein, and worked on an improved governor for Watt's steam engine. The Yale list calls the house the home of his sister Julia and her husband, Addison Van Name.[^271-4]
 
 An offer from Bowdoin College in 1873, at $1800 a year with a chair of mathematics or of physics, did not move him. Yale offered a salary in 1880, when Gibbs was close to accepting a post at Johns Hopkins University; §27.8 gives the terms of that choice.[^271-5]
 
@@ -92,7 +92,7 @@ An offer from Bowdoin College in 1873, at $1800 a year with a chair of mathemati
 <a href="img/new-haven-view-1879.jpg"><img src="img/new-haven-view-1879.jpg" alt="New Haven in 1879, seen from above the harbor in a printed bird’s-eye view. The view is not drawn to scale. Enlarge it to find the Green and the college buildings beside it." width="1920" height="1482"></a>
 <figcaption><strong>Fig. 27.3.</strong> New Haven in 1879, seen from above the harbor in a printed bird’s-eye view. The view is not drawn to scale. Enlarge it to find the Green and the college buildings beside it. <a href="https://www.loc.gov/item/75693153/">Library of Congress</a> <a href="https://commons.wikimedia.org/wiki/File:The_city_of_New_Haven,_Conn._1879._LOC_75693153.jpg">Wikimedia Commons</a></figcaption>
 </figure>
-Gibbs had been a member of the Connecticut Academy of Arts and Sciences since 1858. The Academy was a New Haven society that sent its *Transactions* in exchange to about 170 learned societies, and Gibbs also mailed copies of his papers to about 75 scientists. The Academy had about 100 members, as A. E. Verrill of its publication committee recalled in 1925; §27.4 tells how it met the cost of printing the long memoir.[^271-6]
+Gibbs had been a member of the Connecticut Academy of Arts and Sciences since 1858. The Academy was a New Haven society that sent its *Transactions* in exchange to about 170 learned societies, and Gibbs also mailed copies of his papers to about 75 scientists. The Academy had about 100 members, as A. E. Verrill of its publication committee recalled in 1925; §27.4 tells how the cost of printing Gibbs's papers was met.[^271-6]
 
 No document that was found says why Gibbs took up thermodynamics. Wheeler conjectured an interest that grew from engineering. Klein adds that Maxwell's *Theory of Heat* of 1871 and Andrews's discovery of the critical point may have drawn him. These are conjectures.[^271-7]
 
@@ -113,7 +113,7 @@ The diagram in general use had the volume on one axis and the pressure on the ot
 
 Gibbs lists the volume $v$, pressure $p$, absolute temperature $t$, energy $\epsilon$ and entropy $\eta$ of a body in a given state, and then the work $W$ done by the body and the heat $H$ received by it in passing from one state to another. A footnote states what he assumes:[^271-9]
 
-> “It is taken for granted that the body has a uniform temperature throughout, and that the pressure (or expansive force) has a uniform value both for all points in the body and for all directions. This, it will be observed, will exclude irreversible processes, but will not entirely exclude solids”
+> “It is taken for granted that the body has a uniform temperature throughout, and that the pressure (or expansive force) has a uniform value both for all points in the body and for all directions. This, it will be observed, will exclude irreversible processes, but will not entirely exclude solids, although the condition of equal pressure in all directions renders the case very limited, in which they come within the scope of the discussion.”
 
 He writes three relations with unit factors, sets the factors to one by the choice of units, and eliminates $dW$ and $dH$. In his letters (here $H$ is his heat received, not the enthalpy of later sections) the chain is[^271-10]
 
@@ -225,7 +225,7 @@ He names two as especially important, the ordinary one and the entropy–tempera
 
 $$x=V,\quad y=p+f(V):\qquad V_x=1,\ V_y=0,\ p_y=1,\qquad\mathcal J=1 .\tag{27.10}$$
 
-**This book's step: a triple state.** Take a substance that has a triple state. A diagram of constant scale cannot give each of its triple states its own region of the page with positive area. In the triple state, solid, liquid and gas are present at one temperature and one pressure, and the volume and the entropy vary with the amounts of the three. Suppose a diagram gives these states a region of the page with positive area, one point for each state. On any circuit in that region $p$ is constant, so $\oint p\,dV=0$. Hence $\mathcal J=0$ there, against $\mathcal J=\kappa\ne0$. In the volume–pressure diagram the states of the triple region with one volume fall on one point. Bumstead makes the same remark about diagrams of constant scale, and about water with its maximum of density.[^271-16]
+**This book's step: a triple state.** Take a substance that has a triple state. In a diagram of constant scale the triple states cannot fill a region of the page with positive area. In the triple state, solid, liquid and gas are present at one temperature and one pressure, and the volume and the entropy vary with the amounts of the three. Suppose that in some diagram the points of a region of positive area all stand for triple states. On any circuit in that region $p$ is constant, so $\oint p\,dV=0$. Hence $\mathcal J=0$ there, against $\mathcal J=\kappa\ne0$. In the volume–pressure diagram the states of the triple region with one volume fall on one point. Bumstead makes the same remark about diagrams of constant scale, and about water with its maximum of density.[^271-16]
 
 **The volume–entropy diagram.** Put $x=V$, $y=S$. The determinant $\partial(V,p)/\partial(V,S)$ is $p_S$ at fixed $V$, so by (27.2)
 
@@ -304,7 +304,7 @@ Hence
 
 $$AK\cdot Ak=AL\cdot Al=AM\cdot Am=AN\cdot An=1 .\tag{27.18}$$
 
-Maxwell reads each length as a measured change. Because the heat step is $T$, a change “when heat $T$ is added” is a change per unit of $S$. The signs in the last column below are those of his figure.
+Maxwell reads each length as a measured change. Because the heat step is $T$, a change “when heat $T$ is added” is a change per unit of $S$. The words rise and fall in the two middle columns follow the directions of his figure.
 
 | Product | First length | Second length | Relation in (27.15) |
 |---|---|---|---|
@@ -575,7 +575,7 @@ $$\Big(\frac{\partial p}{\partial v}\Big)_T=0,\qquad
 
 If $u_{sv}\ne0$, Gibbs's equations with $\eta$ in place of $v$ follow from (27.82) by the chain rule. Then also $u_{vv}=u_{sv}^2/u_{ss}>0$, so the argument of (27.81) can be run with $s$ and $v$ exchanged, along constant pressure in place of constant temperature; this gives his equations for $t$. Moreover, by (27.75) $c_p=Tu_{vv}/\det\Lambda_u$ grows without bound as states with $\det\Lambda_u>0$ approach $X^*$, if $T>0$ there, while $c_v=T/u_{ss}$ stays finite. That is Gibbs's vanishing reciprocal. The theorem gives necessary conditions. It does not show that the critical state is stable, which depends on higher derivatives.
 
-**A check.** For the van der Waals fluid of §26.5, in units of the critical values and with $c_v=3/2$, the surface is $u=c_v\exp\{[s-\tfrac83\log(3v-1)]/c_v\}-3/v$. At $v=1$, $T=1$ it has $u_{ss}=2/3$ and $u_{sv}=-8/3$, so $\omega$ is proportional to $(4,1)$, and the third derivative in that direction is zero. The contacts approach this direction:
+**A check.** For the van der Waals fluid of §26.5, in units of the critical values and with $c_v=3/2$ in the unit $p_cv_c/T_c$ (the direction and the table do not depend on this value), the surface is $u=c_v\exp\{[s-\tfrac83\log(3v-1)]/c_v\}-3/v$. At $v=1$, $T=1$ it has $u_{ss}=2/3$ and $u_{sv}=-8/3$, so $\omega$ is proportional to $(4,1)$, and the third derivative in that direction is zero. The contacts approach this direction:
 
 | $T/T_c$ | $v_l/v_c$ | $v_g/v_c$ | $\Delta s/\Delta v$ |
 |---|---|---|---|
@@ -604,7 +604,7 @@ The bound is reached if a reversible process leads to a mixture of least energy 
 
 $$S_{\rm final}-S_A\ \le\ \sigma_f(U_A,V_A)-S_A=AC .\tag{27.84}$$
 
-Both lengths vanish together. Where $f$ is differentiable in $s$ and takes the value $U_A$ at $S_A+AC$, they are tied by the temperatures of the surface at $B$ and $C$. Indeed $AB=f(S_A+AC,V_A)-f(S_A,V_A)$, and convexity places this difference between the two tangent estimates:
+If the states of this volume reach entropies larger than $S_A$, both lengths vanish together. Where $f$ is differentiable in $s$ and takes the value $U_A$ at $S_A+AC$, they are tied by the temperatures of the surface at $B$ and $C$. Indeed $AB=f(S_A+AC,V_A)-f(S_A,V_A)$, and convexity places this difference between the two tangent estimates:
 
 $$T_B\ \le\ \frac{AB}{AC}\ \le\ T_C .\tag{27.85}$$
 
@@ -644,7 +644,7 @@ The paragraph about the clay does not name Gibbs. A letter of the year before do
 
 > It is only lately under the conduct of Professor Willard Gibbs that I have been led to recant an error which I had imbibed from your θΔcs, namely that the entropy of Clausius is *unavailable energy*, while that of T′ is *available energy*. The entropy of Clausius is neither one nor the other. It is only Rankine’s Thermodynamic Function….[^273-2]
 
-The sign θΔcs is Maxwell’s contraction for Tait’s *Thermodynamics*, whose first edition had proposed the word entropy for the available energy. §27.1 meets that use in Maxwell’s own book of 1871. The letter names no paper of Gibbs.
+The sign θΔcs is Maxwell’s contraction for Tait’s *Thermodynamics*, whose first edition had proposed the word entropy for the available energy. §27.1 meets that use in Maxwell’s own book of 1871. The letter’s other sign, T′, is kept as printed. The letter names no paper of Gibbs.
 
 Maxwell was then Professor of Experimental Physics at Cambridge. Gibbs’s second paper of 1873 had described a surface whose three coordinates are the volume, entropy and energy of a given quantity of one substance, and had drawn its features in plane figures. What can a solid on a table show that a plane figure cannot, and which numbers does one need in order to shape it?[^273-3]
 
@@ -819,13 +819,13 @@ The same point can be read from the segments. Along coexisting liquid and gas th
 
 #### 7. Clay, drawing, plaster
 
-On 18 February 1875 Maxwell lectured to the Chemical Society; the equal-area argument of that lecture is in §26.7. In the print of 4 March he added that he must not omit
+On 18 February 1875 Maxwell lectured to the Chemical Society; the equal-area argument of that lecture is in §26.7. The print of 4 March has him say that he must not omit
 
 > a most important American contribution to this part of thermodynamics by Prof. Willard Gibbs, of Yale College, U.S., who has given us a remarkably simple and thoroughly satisfactory method of representing the relations of the different states of matter by means of a model. By means of this model, problems which had long resisted the efforts of myself and others may be solved at once.[^273-15]
 
 Drawings followed in July. A dated sketch of the lines on the surface went to James Thomson with a letter of 8 July 1875, and another to Andrews with the letter of 15 July quoted above. The record of the Cambridge photograph of the second says that Maxwell found the lines by holding the model up to the sun. The National Museums Scotland account says that Maxwell sculpted the model in clay, which took several attempts, copied it in plaster, and drew some of the lines by setting the model at an angle in the sun and tracing where the rays grazed it.[^273-16]
 
-At the South Kensington science conferences of 1876 Maxwell spoke on Gibbs again. A bibliography of Maxwell gives 24 May 1876 for his address on the equilibrium of heterogeneous substances. Gibbs wrote to Wilhelm Ostwald in 1891 that he had distributed “a few advance sheets” of the memoir, “so that Maxwell noticed the same” at those conferences in May 1876, before the part was published in June. In 1887 he told Oliver Lodge that his term, the potential, had “received the unqualified commendation of Professor Maxwell”, and referred to this lecture.[^273-17]
+At the South Kensington science conferences of 1876 Maxwell spoke on Gibbs again. A bibliography of Maxwell gives 24 May 1876 for his address on the equilibrium of heterogeneous substances. Gibbs had given out a few advance sheets of his long memoir before its first part was issued, and he recalled that Maxwell noticed it at those conferences (§27.4). In 1887 he told Oliver Lodge that his term, the potential, had “received the unqualified commendation of Professor Maxwell”, though not with reference to the application that Gibbs was then discussing, and referred to this lecture.[^273-17]
 
 At Christmas 1876 Maxwell wrote from Glenlair to Lewis Campbell:
 
@@ -837,7 +837,7 @@ The casts went to several people. National Museums Scotland holds one that Maxwe
 
 For the cast that reached New Haven there is H. A. Bumstead’s statement of 1906 that Maxwell made the model “with his own hands” and sent Gibbs a cast of it “very shortly before his death.” Maxwell died in November 1879 (§28.8). The statement fixes neither the day of sending nor the day of receipt. The Yale Physics Department holds the cast; the three-dimensional scan published by the Yale Peabody Museum shows a copy made by Frederick E. Beach in 1909.[^273-21]
 
-What substance does the cast show? Maxwell’s words are “fancy” in 1874 and “fictitious” in the quotation of 1875. The Edinburgh museum describes a substance like water, one that expands on freezing, shaped without the data for water. Martin Klein wrote in 1990 that the surface showed the thermodynamic properties of water. Both of Maxwell’s words say that it is not the surface of a real substance, and Klein’s sentence should not be read as saying that water data went into it.[^273-6][^273-22]
+What substance does the cast show? Maxwell’s words are “fancy” in 1874 and “fictitious” in the quotation of 1875. The Edinburgh museum describes a substance like water, one that expands on freezing, and says that the model does not use accurate data for water, because such data would not fit conveniently into a compact solid. Martin Klein wrote in 1990 that the surface showed the thermodynamic properties of water. The pages read here support a surface that behaves like water in kind; they do not support reading lengths on it as measured values for water.[^273-6][^273-20][^273-22]
 
 
 <figure id="fig27-16" class="fig gallery">
@@ -848,7 +848,7 @@ What substance does the cast show? Maxwell’s words are “fancy” in 1874 and
 
 By 1876 Gibbs’s surface existed in plane figures in the Connecticut Academy’s *Transactions*, as a drawing in a textbook by the Cambridge professor, and as clay and plaster with lines traced in sunlight. The model made three things visible that the equations of §27.2 state: two or three states on one plane, the sheets of mixtures that span them, and the point where a pair of states merges. It could not give a number for any real substance, for want of the heat data.
 
-It has a further limit, and this one belongs to the construction. The surface has two horizontal coordinates because it describes a given mass of one substance. All three contacts consist of the same matter, so one set of fractions adding to one accounts for every transfer between them. In a solution, a vapor and a crystal the phases can differ in composition, and the amount of each component is a coordinate of its own. In a communication printed for 1876 Maxwell told the Cambridge Philosophical Society of the step that Gibbs had taken there: he differentiated the energy with respect to the entropy, the volume and each of the masses. “The idea of the potential of a substance is, I believe, due to Prof. Gibbs.” The first part of Gibbs’s memoir, published by his later account in June 1876, asks what must be equal between the phases when the components can pass from one to another.[^273-23]
+It has a further limit, and this one belongs to the construction. The surface has two horizontal coordinates because it describes a given mass of one substance. All three contacts consist of the same matter, so one set of fractions adding to one accounts for every transfer between them. In a solution, a vapor and a crystal the phases can differ in composition, and the amount of each component is a coordinate of its own. At a meeting that the Cambridge Philosophical Society’s *Proceedings* date 8 March 1876, a date that the order of the volume puts in doubt, Maxwell told the Society of the step that Gibbs had taken there: he differentiated the energy with respect to the entropy, the volume and each of the masses. “The idea of the potential of a substance is, I believe, due to Prof. Gibbs.” The first part of Gibbs’s memoir, published by his later account in June 1876, asks what must be equal between the phases when the components can pass from one to another.[^273-23]
 
 ## 27.4 New Haven, 1876. What can cross between phases
 
@@ -856,7 +856,7 @@ It has a further limit, and this one belongs to the construction. The surface ha
 
 At its regular meeting in June 1874 the Connecticut Academy of Arts and Sciences heard a short talk by Gibbs. In Martin J. Klein's account of 1990, “the 20 or so members who were present heard a brief talk by Gibbs on the application of the principles of thermodynamics to the determination of chemical equilibrium.” Klein takes the occasion from a later history of the Academy by R. G. Osterweis; the minutes of the meeting were not read.[^274-1]
 
-The long memoir that followed, *On the Equilibrium of Heterogeneous Substances*, was printed in sheets that carry their own dates: October 1875 on p. 113, and May 1876 on p. 241. Gibbs told Wilhelm Ostwald in 1891 that the first part was issued in June 1876. He also recalled that he had distributed a few advance sheets and that Maxwell had noticed the work at South Kensington in May 1876, before the issue. The date on which Maxwell received a sheet is not established.[^274-2][^274-3] A member of the Academy's publication committee, A. E. Verrill, recalled in 1925 that the Academy then lacked a standing publication fund, and that subscriptions were collected in New Haven, from the college and from the town, to meet the cost of printing.[^274-33]
+The long memoir that followed, *On the Equilibrium of Heterogeneous Substances*, was printed in sheets that carry their own dates: October 1875 on p. 113, and May 1876 on p. 241. Gibbs told Wilhelm Ostwald in 1891 that the first part was issued in June 1876. He also recalled that he had distributed a few advance sheets and that Maxwell had noticed the work at South Kensington in May 1876, before the issue. The day on which Maxwell received a sheet is not established. Maxwell had the content before June: he spoke on the memoir to the Cambridge Philosophical Society at a meeting that its *Proceedings* date 8 March 1876, a date that the order of the volume puts in doubt (§27.3).[^274-2][^274-3][^274-35] A member of the Academy's publication committee, A. E. Verrill, recalled in 1925 that when Gibbs presented his papers the Academy had no regular publication funds except the members' annual dues, and that on nearly every occasion subscriptions had to be collected, partly from college men and partly from business and professional men of New Haven, to meet the cost of printing.[^274-33]
 
 Above the text stand two lines of Clausius: “Die Energie der Welt ist constant. Die Entropie der Welt strebt einem Maximum zu.” (“The energy of the world is constant. The entropy of the world tends toward a maximum.”, this book's translation.) The memoir then opens:
 
@@ -996,11 +996,11 @@ He closes: “The preceding considerations will suffice, it is believed, to esta
 
 **The gap.** The second law forbids a decrease of the entropy of an isolated system. It does not say that each permitted increase happens. The passage from “work could be gained” to “the system tends that way” is a statement about the substance.
 
-**The modern statement** (this book's step). Call a function $\tau\mapsto z(\tau)$ in $Z$, with $z(0)=z_0$ and $U$ constant, a motion. The premise drawn from the second law (chapter 18; §26.3) is
+**The modern statement** (this book's step). Call a function $\tau\mapsto z(\tau)$ in $Z$ with $U$ constant a motion; it starts at $z(0)$. The premise drawn from the second law (chapter 18; §26.3) is
 
 - (P1) $S(z(\tau))$ does not decrease along any motion.
 
-**Theorem (sufficiency).** If $S(z_0)>S(z)$ for every other state $z$ of the same energy, then under (P1) each motion from $z_0$ stays at $z_0$.
+**Theorem (sufficiency).** If $S(z_0)>S(z)$ for every other state $z$ of the same energy, then under (P1) each motion that starts at $z_0$ stays at $z_0$.
 
 **Proof.**
 
@@ -1011,7 +1011,7 @@ $$
 
 The inequality is (P1), and the implication is the strictness of the maximum. $\square$
 
-With ties the theorem gives less: a motion stays in the set of states of greatest entropy, and no more follows from (P1). Let that set be a circle of states of equal $U$ and $S$, and let a state travel round it at constant speed. (P1) holds and nothing rests. To exclude this one needs a further premise about the substance, which is the place of Gibbs's second argument.
+With ties the theorem gives less: a motion that starts at a state of greatest entropy stays in the set of states of greatest entropy, and no more follows from (P1). Let that set be a circle of states of equal $U$ and $S$, and let a state travel round it at constant speed. (P1) holds and nothing rests. To exclude this one needs a further premise about the substance, which is the place of Gibbs's second argument.
 
 **Theorem (stability).** Let the states of energy $U_0$ form a closed and bounded set, let $S$ be continuous on it, and let $z_0$ be the strict maximum. Then for each neighborhood $N$ of $z_0$ there is an $\varepsilon>0$ with
 
@@ -1157,7 +1157,7 @@ In a numerical case, let the potential be $7\ {\rm kJ/kg}$ in a part that lacks 
 
 **No crossing.** A partition that passes no matter removes the terms $\delta m$ for transfer across it, and with them the equality of potentials. If it can move but conducts no heat, the entropies of the two sides are held separately as in (27.183), and what remains is equality of pressure. If two changes are tied, so that one cannot occur without the other, the condition is on the sum of their coefficients and not on each.
 
-**A wall that passes some substances.** Gibbs treats two fluid masses divided by a diaphragm that can bear a difference of pressure and lets through some components, his indices $h$, and not others. With the volumes fixed, (27.192) gives[^274-16]
+**A wall that passes some substances.** Gibbs treats two fluid masses divided by a diaphragm that can bear a difference of pressure and lets through some components, his indices $h$, and not others. His equations of condition fix the sum of the two entropies and not each one, so that heat can pass through the diaphragm. With the volumes fixed, (27.192) gives[^274-16]
 
 $$
 T'=T'',\qquad\mu_h'=\mu_h''\quad\text{for each substance that passes},
@@ -1356,7 +1356,7 @@ $$
 
 summed over $B$. Holding the volume fixed removes this direction.
 
-**Theorem (second-order test).** (a) If $\Lambda$ is positive definite on a convex region $\Gamma$ of densities, then a volume with densities $y\in \Gamma$ has less energy than any division of it into finitely many parts with densities in $\Gamma$ and the same totals, unless all parts have the density $y$. (b) If some direction $w$ has $w^{\sf T}\Lambda w<0$, a division lowers the energy.
+**Theorem (second-order test).** (a) If $\Lambda$ is positive definite on a convex region $\Gamma$ of densities, then a volume with densities $y\in \Gamma$ has less energy than any division of it into finitely many parts with densities in $\Gamma$ and the same totals, unless all parts have the density $y$. (b) Let $y$ be an interior point of the region where $e$ is defined, so that every density can be varied with both signs. If some direction $w$ has $w^{\sf T}\Lambda w<0$, a division lowers the energy.
 
 **Proof.** (a) A positive definite matrix of second derivatives makes $e$ strictly convex on $\Gamma$. With volume fractions $f_a$ and $\sum_af_ay_a=y$,
 
@@ -1593,9 +1593,9 @@ where $F=F(T,V,\mathbf m)$, $H=H(S,p,\mathbf m)$ and $G=G(T,p,\mathbf m)$. In pa
 
 The constructed surface (27.77) of §27.2 shows it. In scaled units it is $u(s,v)=20s-10v+7+[s-(2+v/2)]^2+q(v)$, with $q(v)=(v-1)^2(v-3)^2$. It is convex in $s$, so the transform in $s$ loses nothing:
 
-$$F(T,v)=(20-T)\Bigl(2+\frac v2\Bigr)-\frac{(T-20)^2}4-10v+7+q(v).$$
+$$F(T,v)=(20-T)\Bigl(2+\frac v2\Bigr)-\frac{(T-20)^2}4-10v+7+q(v)$$
 
-At $T=20$ this is $F=7-10v+q(v)$, which is not convex in $v$: at $v=2$ it is $-12$, and the straight line between its values $-3$ at $v=1$ and $-23$ at $v=3$ passes through $-13$. Now transform the volume too, $G(T,p)=\min_v\,[F(T,v)+pv]$. At $T=20$ and $p=10$ the minimum is $7$ and is reached at both $v=1$ and $v=3$. Going back, $\sup_p[G(20,p)-pv]$ for $1\le v\le3$ cannot be less than $7-10v$, the value from $p=10$. It cannot be more, since $G(20,p)$ is at most the matching mixture of $F+pv$ at $v=1$ and at $v=3$, which is $7-10v+pv$. So the double transform returns $7-10v$ on the whole interval. The unstable branch, with its $-12$ at $v=2$, is gone. What remains is the straight segment along which two phases mix.
+for $18\le T\le22$, the temperatures of the surface. At $T=20$ this is $F=7-10v+q(v)$, which is not convex in $v$: at $v=2$ it is $-12$, and the straight line between its values $-3$ at $v=1$ and $-23$ at $v=3$ passes through $-13$. Now transform the volume too, $G(T,p)=\min_v\,[F(T,v)+pv]$. At $T=20$ and $p=10$ the minimum is $7$ and is reached at both $v=1$ and $v=3$. Going back, $\sup_p[G(20,p)-pv]$ for $1\le v\le3$ cannot be less than $7-10v$, the value from $p=10$. It cannot be more, since $G(20,p)$ is at most the matching mixture of $F+pv$ at $v=1$ and at $v=3$, which is $7-10v+pv$. So the double transform returns $7-10v$ on the whole interval. The whole hump, its unstable middle with $-12$ at $v=2$ and its two metastable sides, is gone. What remains is the straight segment along which two phases mix.
 
 **Coexistence seen from $T$ and $p$.** For $m$ kilograms of water and steam at a point of the boiling curve, $g_l=g_v$, where $g$ is the Gibbs energy per kilogram of each branch. Then $G=m_lg_l+m_vg_v=m\,g$ does not depend on how the mass is divided, while the volume $m_lv_l+m_vv_g$ and the entropy do. This is the opening question in the language of $G$. The information is in the corners. Suppose that the two branches are smooth near the curve, and that the stable state has $G=m\min(g_l,g_v)$. Below the boiling pressure the vapor branch is lower, above it the liquid branch, so that
 
@@ -1610,7 +1610,7 @@ with $s_l,s_g$ the specific entropies. The two slopes give the two ends of the c
 
 **What is not a fundamental equation?** Gibbs adds a footnote. Compare an equation among $\varepsilon,\eta,v$ and the masses with one among $\varepsilon,t,v$ and the masses. Since $t$ is a derivative of the energy, “the second equation may evidently be derived from the first. But the first equation cannot be derived from the second”.[^275-13]
 
-**This book's step** supplies the freedom that is left. Let $U(T,V)$ be known. Any admissible $F$ obeys $U=F+TS=F-TF_T=-T^2\,\partial(F/T)/\partial T$. If $F_1$ and $F_2$ give the same $U$, then $\partial[(F_1-F_2)/T]/\partial T=0$, so $F_1-F_2=-T\,g(V)$ with $g$ an arbitrary function of the volume alone. The two bodies have entropies that differ by $g(V)$ and pressures that differ by $T\,g'(V)$. The ideal gas is the example. Take $n$ moles with a constant heat capacity $C$, so $U=C_V(T-T_0)$ for a chosen zero at $T_0$. With $g=nR\log(V/V_0)$ one gets $p=nRT/V$, where $R$ is the gas constant. With $g=nR\log[(V-b)/V_0]$ one gets $p=nRT/(V-b)$, a gas whose molecules exclude a volume $b$, with the same $U(T,V)$. With $g=0$ one gets a body with zero pressure. The energy as a function of $T$ and $V$ does not decide among them.
+**This book's step** supplies the freedom that is left. Let $U(T,V)$ be known. Any admissible $F$ obeys $U=F+TS=F-TF_T=-T^2\,\partial(F/T)/\partial T$. If $F_1$ and $F_2$ give the same $U$, then $\partial[(F_1-F_2)/T]/\partial T=0$, so $F_1-F_2=-T\,g(V)$ with $g$ an arbitrary function of the volume alone. The two bodies have entropies that differ by $g(V)$ and pressures that differ by $T\,g'(V)$. The ideal gas is the example. Take $n$ moles with a constant heat capacity $C_V$ at fixed volume, so $U=C_V(T-T_0)$ for a chosen zero at $T_0$. With $g=nR\log(V/V_0)$ one gets $p=nRT/V$, where $R$ is the gas constant. With $g=nR\log[(V-b)/V_0]$ one gets $p=nRT/(V-b)$, a gas whose molecules exclude a volume $b$, with the same $U(T,V)$. With $g=0$ one gets a body with zero pressure. The energy as a function of $T$ and $V$ does not decide among them.
 
 #### 4. Holding temperature and pressure while transferring salt
 
@@ -1657,13 +1657,13 @@ $$S\,dT-V\,dp+\sum_i m_i\,d\mu_i=0 .\tag{27.246}$$
 
 This is Gibbs's equation (97), obtained by him in the same way, from “the most general” differentiation of (93). It is now called the Gibbs–Duhem relation, a later name. The $n+2$ intensive quantities $T,p,\mu_1,\ldots,\mu_n$ cannot be chosen independently.[^275-15]
 
-**A second proof.** It shows where the relation comes from. By (27.241a), at fixed $T$ and $p$ each $\mu_i$ is unchanged when all masses are multiplied by $\lambda$: it is a function of degree zero. Differentiating $\mu_i(T,p,\lambda\mathbf m)=\mu_i(T,p,\mathbf m)$ at $\lambda=1$ gives $\sum_jm_j\,\partial\mu_i/\partial m_j=0$. The second derivatives of $G$ are symmetric, $\partial\mu_i/\partial m_j=\partial\mu_j/\partial m_i$. Hence $\sum_jm_j\,\partial\mu_j/\partial m_i=0$ for every $i$, which is $\sum_jm_j\,d\mu_j=0$ for any change of composition at fixed $T$ and $p$. This proof needs $G$ twice continuously differentiable, which Gibbs's does not.
+**A second proof, for fixed $T$ and $p$.** It shows where the term in the masses comes from. By (27.241a), at fixed $T$ and $p$ each $\mu_i$ is unchanged when all masses are multiplied by $\lambda$: it is a function of degree zero. Differentiating $\mu_i(T,p,\lambda\mathbf m)=\mu_i(T,p,\mathbf m)$ at $\lambda=1$ gives $\sum_jm_j\,\partial\mu_i/\partial m_j=0$. The second derivatives of $G$ are symmetric, $\partial\mu_i/\partial m_j=\partial\mu_j/\partial m_i$. Hence $\sum_jm_j\,\partial\mu_j/\partial m_i=0$ for every $i$, which is $\sum_jm_j\,d\mu_j=0$ for any change of composition at fixed $T$ and $p$. This proof needs $G$ twice continuously differentiable, which Gibbs's does not.
 
 **One potential from the other.** Take a solution of water, component 1, and salt, component 2, with $z=m_2/(m_1+m_2)$ the mass fraction of salt. At fixed $T,p$ the relation reads $(1-z)\,d\mu_1+z\,d\mu_2=0$. Suppose that $\mu_2$ has a continuous derivative in $z$ on an interval of one homogeneous phase that contains $z_0$ and $z<1$. Then
 
 $$\mu_1(z)=\mu_1(z_0)-\int_{z_0}^{z}\frac{z'}{1-z'}\,\frac{d\mu_2}{dz'}\,dz' .\tag{27.246a}$$
 
-A measurement of the salt's potential over a range of concentrations gives the water's potential over the same range, up to the constant $\mu_1(z_0)$. An increase in the potential of one component goes with a decrease in that of the other, in the ratio of the masses. The same integral is taken for dilute solutions in §30.2.
+A measurement of the salt's potential over a range of concentrations gives the water's potential over the same range, up to the constant $\mu_1(z_0)$. An increase in the potential of one component goes with a decrease in that of the other. The two changes are in the inverse ratio of the masses, $d\mu_1/d\mu_2=-m_2/m_1$. The same integral is taken for dilute solutions in §30.2.
 
 **The relation solved for the pressure.** Divide (27.246) by $V$:
 
@@ -1730,7 +1730,7 @@ The gas has $U=k'(T-T_0)$. Subtracting $U/T$ adds $-k'+k'T_0/T$ to (27.253). Dif
 
 <figure id="fig27-24" class="fig drawn">
 <a href="fig/tangent-intercept.svg"><img src="fig/tangent-intercept.svg" alt="Above, a rising curve U of S with a dashed tangent of slope 22 that meets the vertical axis at minus 19. Below, a falling curve F of T with the point (22, minus 19) and its dashed tangent of slope minus 4." width="600" height="925"></a>
-<figcaption><strong>Fig. 27.24.</strong> Modern reconstruction. The constructed surface (27.77) at fixed volume v = 2. Above: the tangent to U at S = 4 has the slope T = 22 and meets the axis at F = −19. Below: that intercept, for each temperature, is F(T); its slope is minus the entropy. </figcaption>
+<figcaption><strong>Fig. 27.24.</strong> Modern reconstruction. The constructed surface (27.77) at fixed volume v = 2. Above: the tangent to U at S = 4 has the slope T = 22 and meets the axis at F = −19. Below: that intercept, for each temperature, is F(T); its slope is minus the entropy. The polynomial is drawn beyond the range |y| ≤ 1 of (27.77). </figcaption>
 </figure>
 #### 7. Which test holds when the temperature is held?
 
@@ -1750,7 +1750,7 @@ This is his (111), with $F$ for $\psi$. Here $\delta$ is a virtual variation, a 
 
 **The gap.** The argument supposes that among the states of a given energy there is one of greatest entropy, and that heating or cooling at a fixed arrangement of matter changes both the entropy and the temperature.
 
-**The modern proof, this book's step.** Let $U(S,X)$ be differentiable, with $X$ the variables of arrangement, and twice differentiable in $S$ with $U_{SS}>0$. Then $F(T,X)=U-TS$ at $T=U_S$, and $dF=dU-T\,dS-S\,dT$. Since $dU=U_S\,dS+U_X\,dX=T\,dS+U_X\,dX$, this leaves $dF=-S\,dT+U_X\,dX$. So $F_X$ at fixed $T$ equals $U_X$ at fixed $S$: the first variations $(\delta F)_T$ and $(\delta U)_S$ along the same $\delta X$ are the same number. ∎
+**The modern proof, this book's step.** Let $U(S,X)$ be twice continuously differentiable, with $X$ the variables of arrangement, and $U_{SS}>0$. Then $T=U_S$ can be solved, locally, for a differentiable $S(T,X)$, and $F(T,X)=U-TS$ at $T=U_S$, and $dF=dU-T\,dS-S\,dT$. Since $dU=U_S\,dS+U_X\,dX=T\,dS+U_X\,dX$, this leaves $dF=-S\,dT+U_X\,dX$. So $F_X$ at fixed $T$ equals $U_X$ at fixed $S$: the first variations $(\delta F)_T$ and $(\delta U)_S$ along the same $\delta X$ are the same number. ∎
 
 At the end of p. 147 Gibbs does the same for the temperature and the pressure together. For a mass of uniform temperature and pressure he writes $\zeta=\varepsilon-t\eta+pv$ and the condition $(\delta\zeta)_{t,p}\ge0$, his (117), that is $(\delta G)_{T,p}\ge0$, and says that its equivalence with (2) follows by considerations like those used for (111).[^275-23]
 
@@ -1892,7 +1892,9 @@ $$W=\begin{pmatrix}s_{\rm v}&-v_{\rm v}&1&0\\ s_{\rm a}&-v_{\rm a}&0&1\\ s_{\rm 
 
 The rows are those of the vapor, crystal A, the solution and crystal B. There are four columns, for $T$, $p$ and the two potentials. With three rows, $D=1$: the temperature fixes the pressure. Crystal B adds a fourth row, different from that of A because the two kinds differ in entropy and volume per unit mass. If the four rows are independent, $dy=0$ and $D=0$. A second piece of crystal A adds a copy of the second row. A copy adds nothing to the rank, and $D$ stays 1. This answers both questions of the situation. It also shows why the definition of a phase ignores quantity and form.
 
-*Second proof.* Count as in heading 2. Each phase has $n_\alpha-1$ composition variables, so the unknowns number $2+\sum_\alpha(n_\alpha-1)$. A component present in $k_i$ phases gives $k_i-1$ equalities, and $\sum_i(k_i-1)=\sum_\alpha n_\alpha-n$. Hence
+*Second proof.* Count unknowns and equalities as in heading 2, now with different components in different phases. In each phase choose one component that it holds as its reference. The composition variables of phase $\alpha$ are the fractions of its other $n_\alpha-1$ components, so the unknowns number $2+\sum_\alpha(n_\alpha-1)=2+\sum_\alpha n_\alpha-r$. A phase with one component has no composition variable. A component present in $k_i$ phases gives $k_i-1$ equalities, and $\sum_i(k_i-1)=\sum_\alpha n_\alpha-n$. The second number may be subtracted from the first only if the linearized equalities are independent. The next paragraph shows that they are.
+
+A change of the unknowns solves the linearized equalities exactly when all phases that hold component $i$ show the same $d\mu_i$. Each component is held somewhere, so each solution gives one column $dy=(dT,dp,d\mu_1,\ldots,d\mu_n)$, and (27.302) for each phase gives $W\,dy=0$. The column determines the solution. In phase $\alpha$, with the potential of its reference component marked $\rm ref$, the entries $dT$, $dp$ and $d\mu_i-d\mu_{\rm ref}$ fix the composition changes, because the matrix of second derivatives of $g_\alpha$ is invertible. Conversely, take any $dy$ with $W\,dy=0$ and choose the composition changes of each phase in this way. The changes $d\mu_i^\alpha$ of that phase's potentials then have $d\mu_i^\alpha-d\mu_{\rm ref}^\alpha=d\mu_i-d\mu_{\rm ref}$. Both $d\mu^\alpha$ and $d\mu$ satisfy the row $W_\alpha$ with the same $dT$ and $dp$, and the fractions add to one, so subtraction gives $d\mu_{\rm ref}^\alpha=d\mu_{\rm ref}$. The solutions therefore correspond one to one to the columns with $W\,dy=0$. There are $n+2-r$ independent ones, because the $r$ rows of $W$ are independent. The number of independent equalities is the number of unknowns less this, $(2+\sum_\alpha n_\alpha-r)-(n+2-r)=\sum_\alpha n_\alpha-n$. That is the number of equalities, so they are independent. Hence
 
 $$\begin{aligned}
 D&=\Big(2+\sum_\alpha n_\alpha-r\Big)-\Big(\sum_\alpha n_\alpha-n\Big)\\
@@ -1903,7 +1905,7 @@ Each absent component removes one variable and one equality together. In place o
 
 #### 4. Can hydrogen and oxygen make water here?
 
-What counts as a component? Gibbs chooses them by what can vary, and theories of molecules play no part. His example is a vessel: “in considering the equilibrium in a vessel containing water and free hydrogen and oxygen, we should be obliged to recognize three components in the gaseous part.” Water could be made from hydrogen and oxygen on paper. In the vessel at ordinary temperature the mixture stays as it is.[^276-4]
+What counts as a component? Gibbs chooses them by what can vary, and theories of molecules play no part. His vessel of water, free hydrogen and oxygen in §27.4 has three components in the gas. Water could be made from the other two on paper, and at ordinary temperature the mixture stays as it is.[^276-4]
 
 The general rule follows (this book's step). Take the potentials per unit mass, so that the coefficients of a reaction are masses and $z_{j\alpha}$ is the mass fraction of species $j$. Let there be $N_{\rm s}$ chemical species and $R_{\rm r}$ independent reactions that actually proceed in both directions. Write the coefficients of the reactions as the rows of a matrix $\nu$ with $R_{\rm r}$ rows and $N_{\rm s}$ columns, of rank $R_{\rm r}$. By (27.202) of §27.4, $\sum_j\nu_j\mu_j=0$ for each reaction. Hence the changes of the species potentials satisfy $\nu\,d\mu=0$, and
 
@@ -1913,7 +1915,7 @@ where the columns of $K$ are $n=N_{\rm s}-R_{\rm r}$ independent solutions and $
 
 $$D=n+2-r,\qquad n=N_{\rm s}-R_{\rm r},\tag{27.311}$$
 
-when these reduced rows are independent. The premise is that nothing else ties the compositions. A further tie, for example a gas made only by the splitting of water, so that hydrogen and oxygen keep the proportion of water, is one more condition and lowers $D$ by one.
+when these reduced rows are independent and the premises of heading 1 hold for the phases described by these $n$ components. The premise is that nothing else ties the compositions. A further tie, for example a gas made only by the splitting of water, so that hydrogen and oxygen keep the proportion of water, is one more condition and lowers $D$ by one.
 
 One such reaction can be seen directly. Let a compound form from water and salt in the fixed mass fractions $q$ and $1-q$. Forming a mass $d\xi$ of it at fixed $T$ and $p$ changes $G$ by
 
@@ -1927,7 +1929,7 @@ For water vapor, hydrogen and oxygen the relation in Gibbs's mass units is
 
 $$9\,\mu_{\rm water}=\mu_{\rm H}+8\,\mu_{\rm O},\tag{27.314}$$
 
-where the potentials are per unit mass and 9 parts of water by mass hold 1 part of hydrogen and 8 of oxygen. It may be written only if the reaction can proceed. Gibbs writes the corresponding equation between units of the substances and then forbids it for the mixture “at ordinary temperatures”: “water is to be treated as an independent substance, and no necessary relation will subsist between the potential for water and the potentials for hydrogen and oxygen.” Take liquid water and a gas of the three species. With the reaction blocked, $n=3$, $r=2$ and $D=3$: temperature, pressure and the amount of hydrogen relative to oxygen can all be chosen. With the reaction running, $n=2$ and $D=2$. A catalyst, by removing the resistance, changes the count although it adds no component to the list of species.[^276-5]
+where the potentials are per unit mass and 9 parts of water by mass hold 1 part of hydrogen and 8 of oxygen. It may be written only if the reaction can proceed. At ordinary temperatures it does not, and §27.4 gives the words of Gibbs that water is then an independent substance. Take liquid water and a gas of the three species. With the reaction blocked, $n=3$, $r=2$ and $D=3$: temperature, pressure and the amount of hydrogen relative to oxygen can all be chosen. With the reaction running, $n=2$ and $D=2$. A catalyst, by removing the resistance, changes the count although it adds no component to the list of species.[^276-5]
 
 #### 5. Water alone
 
@@ -1968,7 +1970,7 @@ $$\frac{dp}{dT}=\frac{s''-s'}{v''-v'}=\frac{L}{T\,(v''-v')}.\tag{27.319}$$
 
 This is Gibbs's (131), where the heat is called $Q$. It is the vapor relation (17.62) of chapter 17, where Clapeyron's unknown function of temperature stands in the place that $T$ takes here. Two rows give it.
 
-**The numbers for water.** On 11 December 1873, more than two years before the sheet with the count was closed, a paper by James Thomson of Belfast was read at the Royal Society. He drew the boiling line, the line of ice with vapor and the line of ice with water, and said that they should meet in one point, “which may be called the triple point”. He added a long footnote of caution: it was not certain that ice formed from vapor and ice formed from water behave alike, or that a vessel of pure water substance could rest with all three present. The count of 1876 gives the point under stated premises: one kind of ice, three independent rows. It cannot show that the premises hold.[^276-8]
+**The numbers for water.** On 11 December 1873, more than two years before the sheet with the count was closed, a paper by James Thomson of Belfast was read at the Royal Society. He drew the boiling line, the line of ice with vapor and the line of ice with water, and said that they should meet in one point, “which may be called the triple point”. He added a long footnote of caution: it was not certain that ice formed from vapor and ice formed from water behave alike, or that a vessel of pure water substance could rest with all three present. The count of 1876 says that, if the three states coexist, with one kind of ice and three independent rows, they do so at an isolated point. It does not show that such a state exists.[^276-8]
 
 Thomson also tested a consequence. At the triple point the heat of passing from ice to vapor is the heat of melting plus the heat of evaporation, and the volume changes add in the same way. Neglect the volumes of ice and water beside that of vapor. Then (27.319), applied to the two vapor lines, gives the ratio of their slopes:
 
@@ -2004,7 +2006,7 @@ For two components, $D=4-r$. One phase leaves three free variables, two phases l
 
 $$D=3,\,2,\,1,\,0\quad\text{for}\quad r=1,2,3,4\qquad(n=2).\tag{27.321}$$
 
-Gibbs's vessel with two kinds of crystal is the case $r=4$. On 12 June 1875 Frederick Guthrie laid before the Physical Society of London a paper on one such system. He cooled solutions of common salt in a test tube and noted the temperature at which a solid began to separate. Table 27.6b is a selection from his Table XVI.[^276-10]
+Gibbs's vessel with two kinds of crystal is the case $r=4$. Frederick Guthrie described one such system in a paper on salt solutions to the Physical Society of London, which the *Philosophical Magazine* printed in May 1876. He cooled solutions of common salt in a test tube and noted the temperature at which a solid began to separate. Table 27.6b is a selection from his Table XVI.[^276-10]
 
 *Table 27.6b. Solutions of sodium chloride in water: temperature at which a solid forms (Guthrie, Table XVI).*
 
@@ -2338,8 +2340,8 @@ The upper line is Gibbs's (297). He remarks on it that the value “does not dep
 
 
 <figure id="fig27-36" class="fig gallery">
-<a href="img/gibbs-mixing-p229.jpg"><img src="img/gibbs-mixing-p229.jpg" alt="Page 229 of the memoir (1876). Equation (298) gives the increase of entropy by the numbers of molecules that are mixed, whatever the kinds of gas." width="920" height="1586"></a>
-<figcaption><strong>Fig. 27.36.</strong> Page 229 of the memoir (1876). Equation (298) gives the increase of entropy by the numbers of molecules that are mixed, whatever the kinds of gas. <a href="https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=249">Internet Archive</a></figcaption>
+<a href="img/gibbs-mixing-p229.jpg"><img src="img/gibbs-mixing-p229.jpg" alt="Page 229 of the memoir (1876). Equation (298) gives the increase of entropy by the numbers of molecules of the two different gases that are mixed, whichever two different gases they are." width="920" height="1586"></a>
+<figcaption><strong>Fig. 27.36.</strong> Page 229 of the memoir (1876). Equation (298) gives the increase of entropy by the numbers of molecules of the two different gases that are mixed, whichever two different gases they are. <a href="https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=249">Internet Archive</a></figcaption>
 </figure>
 The increase does not shrink as two different gases are made more alike. Gibbs presses the point with gases identical in all properties that act while they are gases, pure or mixed, but differing in their attraction for some other substance. Their mixing would raise the entropy, although the motion of each atom might be the same as in a mixing that does not:[^277-17]
 
@@ -2362,7 +2364,7 @@ This settles which states thermodynamics counts as the same, given the devices t
 
 On the premise of Dalton's rule with equal potentials, the entropy of an ideal mixture is the sum (27.361), and removing a partition between different gases raises it by (27.363) at fixed energy. A reversible path between the same two states would have delivered the work $T\Delta S$. The diffusion delivers none. The premise itself, and the existence of the walls, are taken from experience or supposed.
 
-In the second part of the memoir, issued in July 1878 by Gibbs's later account, the number appears again. A gas cell charged with hydrogen and nitrogen passes hydrogen over to the nitrogen at constant energy, and yet gives a current. Its work is the equivalent of the work of mixing, or of a part of it. “This is equal,” Gibbs writes, “as has been shown by Lord Rayleigh, to the work which may be gained by allowing each gas separately to expand at constant temperature from its initial volume to the volume occupied by the two gases together.” He adds that it equals the increase of entropy times the temperature, by (278) and (279), with page 220.[^277-18] An electric current can be measured. What can the measurement of a reversible cell tell about the energy, the heat and the entropy of the change inside it?
+In the second part of the memoir, issued in July 1878 by Gibbs's later account, the number appears again. A gas cell charged with hydrogen and nitrogen gives a current at constant energy, and its work is the work of mixing, or a part of it (§27.8).[^277-18] An electric current can be measured. What can the measurement of a reversible cell tell about the energy, the heat and the entropy of the change inside it?
 
 ## 27.8 Berlin, 2 February 1882, and Leipzig, 1892. Work from a cell and a book through the post
 
@@ -2429,7 +2431,7 @@ A working cell gives less than its reversible voltage, and charging it costs mor
 
 The simple rule sets the electrical work equal to the decrease of energy, with a correction for the work of the atmosphere at most. In (27.421) this amounts to $T\,dS=0$. Gibbs begins p. 510 by saying that the heat terms are often neglected in cells held at constant temperature, and continues: “It does not appear that this assumption is justified by any sufficient reason. In fact, it is easy to find a case in which the electromotive force is determined entirely by the term $t\,d\eta/de$ in (694), all the other terms in the second member of the equation vanishing.” Equation (694) is (693) solved for $E$. What follows is a series of cases. Four of them are taken here, each with what it assumes.[^278-7]
 
-**Work with no change of energy.** A Grove gas battery is charged with hydrogen on one side and nitrogen on the other. As current flows, hydrogen passes over into the nitrogen. For ideal gases at one temperature this process leaves the energy unchanged. The work of the external pressure is nothing and that of gravity is, or may be, nothing. Yet there is a current. The work that the current can do is the work, or part of the work, that could be gained by letting the gases mix in other ways. Gibbs says that this equals, as Lord Rayleigh had shown, the work gained by letting each gas expand at constant temperature from its own volume to the joint volume, and that it equals the increase of entropy multiplied by the temperature. The entropy of mixing of §27.7 has become an electrical quantity.[^278-7]
+**Work with no change of energy.** A Grove gas battery is charged with hydrogen on one side and nitrogen on the other. As current flows, hydrogen passes over into the nitrogen. For ideal gases at one temperature this process leaves the energy unchanged. The work of the external pressure is nothing and that of gravity is, or may be, nothing. Yet there is a current. The work that the current can do is the work, or part of the work, that could be gained by letting the gases mix in other ways. “This is equal,” Gibbs writes, “as has been shown by Lord Rayleigh, to the work which may be gained by allowing each gas separately to expand at constant temperature from its initial volume to the volume occupied by the two gases together.” He adds that it equals the increase of entropy multiplied by the temperature, by his (278) and (279) on page 217, and he refers also to page 220. The entropy of mixing of §27.7 has become an electrical quantity.[^278-7]
 
 **Hydrogen at two pressures.** Gibbs then removes the nitrogen. A U-shaped tube of acidulated water has an electrode in each arm, with pure hydrogen over each, under weighted pistons that keep two unequal pressures $p_1>p_2$, “as of one and two atmospheres”. The difference of pressure is balanced by a difference of height of the two water columns. He argues that such an apparatus has an electromotive force that carries hydrogen from the denser to the rarer mass, since carrying it back by an external source cannot cost less than pumping the gas. If the resistances could be made to vanish, the electromotive force would be $t\,d\eta/de$ “as a very close approximation”. He adds that gravity keeps the two pressures apart but cannot be the source of the work, since the work of gravity on this passage is negative.[^278-8]
 
@@ -2447,7 +2449,7 @@ The electrical work per mole is 1718 J. The neglected work against gravity, for 
 
 $$\frac{W}{Q_\theta}=1-\frac{277}{2773}=0.900,\tag{27.422f}$$
 
-where $Q_\theta=34{,}000$ calories is the heat of combustion. The remainder, about 3,400 calories, appears as heat in the cell or its surroundings. The computation is Carnot's: heat $Q_\theta$ taken at $T_2=2773$ K can deliver at most $Q_\theta(1-T_1/T_2)$ when the rest goes to $T_1=277$ K. Gibbs adds that 2500 °C is, according to all indications, far too high an estimate, so that the reversible voltage of water is considerably less than nine tenths of the value that the simple rule gives. His conclusion covers chemical combination in general: “the phenomena of chemical combination do not in general seem to indicate any possibility of obtaining from the combination of substances by any process whatever an amount of mechanical work which is equivalent to the heat produced by the direct union of the substances.”[^278-9]
+where $Q_\theta=34{,}000$ calories is the heat of combustion. The remainder, about 3,400 calories, appears as heat in the cell or its surroundings. The computation is Carnot's: heat $Q_\theta$ taken at $T_2=2773$ K can deliver at most $Q_\theta(1-T_1/T_2)$ when the rest goes to $T_1=277$ K. Gibbs adds that 2500 °C is, according to all indications, far too high an estimate, so that the reversible voltage of water is considerably less than nine tenths of the value that the simple rule gives. He had stated the general point before the example: “the phenomena of chemical combination do not in general seem to indicate any possibility of obtaining from the combination of substances by any process whatever an amount of mechanical work which is equivalent to the heat produced by the direct union of the substances.”[^278-9]
 
 **No jump at a melting point.** The fourth argument is the sharpest test of the rule, because it uses a single metal as ion and electrode. Let the temperature be at the melting point of the metal. A small change of temperature decides whether the metal is deposited as solid or as liquid. The energy change of the cell then differs by the heat of melting. A rule that reads the voltage from the energy alone predicts a jump. Gibbs says that experiment shows none, and that with the entropy term there ought to be none, since the energy and $t$ times the entropy differ by the same amount.[^278-10]
 
@@ -2533,7 +2535,7 @@ Helmholtz derived the same equality on pp. 24 and 25 from the two laws written o
 
 $$\frac{\delta Q_{\rm rev}}{E\,dq}=\frac{T}{E}\left(\frac{\partial E}{\partial T}\right)_q .\tag{27.424}$$
 
-**Exact for a reversible cell.** A cell whose voltage rises with temperature takes heat from its bath while it delivers current. A cell whose voltage falls gives heat off. No calorimeter appears on the right side: two readings of a voltage at two temperatures give the reversible heat. Helmholtz states the experimental reason on p. 25. The reversible heat is mostly small, and in a strongly working cell it would be hard to find among the much larger heat of the resistance, which grows with the square of the current. “Dagegen lässt sich viel leichter und mit grosser Schärfe ermitteln, ob die elektromotorische Kraft eines constanten galvanischen Elements mit steigender Temperatur ab- oder zunimmt” (“It can on the other hand be determined much more easily, and sharply, whether the electromotive force of a constant galvanic element falls or rises with rising temperature”, this book's translation).[^278-22]
+**Exact for a reversible cell.** A cell whose voltage rises with temperature takes heat from its bath while it delivers current. A cell whose voltage falls gives heat off. No calorimeter appears on the right side: two readings of a voltage at two temperatures give an estimate of the reversible heat for each unit of charge. Helmholtz states the experimental reason on p. 25. The reversible heat is mostly small, and in a strongly working cell it would be hard to find among the much larger heat of the resistance, which grows with the square of the current. “Dagegen lässt sich viel leichter und mit grosser Schärfe ermitteln, ob die elektromotorische Kraft eines constanten galvanischen Elements mit steigender Temperatur ab- oder zunimmt” (“It can on the other hand be determined much more easily, and sharply, whether the electromotive force of a constant galvanic element falls or rises with rising temperature”, this book's translation).[^278-22]
 
 At constant pressure the same relation holds with $G$ in place of $F$. Gibbs derived it in a letter to Oliver Lodge, the secretary of the Electrolysis Committee of the British Association, dated New Haven, 21 November 1887. It is a derivation from after Helmholtz's paper, and Gibbs says that its method differs from his. Gibbs writes $E$ for $V'-V''$, the negative of the electromotive force of this book. His equation (8) is $E=\epsilon''-\epsilon'-t(\eta''-\eta')+p(v''-v')$, with one accent for the values before the unit of charge passes and two for those after it. He lets the temperature vary at constant pressure. Each of the two states obeys $d\epsilon=t\,d\eta-p\,dv$, and all terms cancel except (10), $dE=(\eta'-\eta'')\,dt$. The reversible heat $Q$ received while the charge passes is $t(\eta''-\eta')$. Hence his (11), $dE/dt=-Q/t$, “which is Helmholtz's equation.”[^278-23]
 
@@ -2561,8 +2563,8 @@ In this book's translation: “Mr. L. Clark himself has stated that the force de
 
 
 <figure id="fig27-40" class="fig gallery">
-<a href="img/helmholtz-cell-data-1882.jpg"><img src="img/helmholtz-cell-data-1882.jpg" alt="Helmholtz’s paper of 2 February 1882 (Sitzungsberichte of the Berlin Academy, p. 26). The lower paragraph compares Clark’s value with two zinc salt preparations. The ratio 1 to 4.2 is the heat released against the electrical work in the concentrated case." width="1400" height="2143"></a>
-<figcaption><strong>Fig. 27.40.</strong> Helmholtz’s paper of 2 February 1882 (Sitzungsberichte of the Berlin Academy, p. 26). The lower paragraph compares Clark’s value with two zinc salt preparations. The ratio 1 to 4.2 is the heat released against the electrical work in the concentrated case. <a href="https://digilib.bbaw.de/digitallibrary/digilib.html?fn=%2Fsilo10%2FBibliothek.tiff%2F10-sitz%2F1882-1%2Ftif%2F&amp;pn=41">BBAW digital library</a></figcaption>
+<a href="img/helmholtz-cell-data-1882.jpg"><img src="img/helmholtz-cell-data-1882.jpg" alt="Helmholtz’s paper of 2 February 1882 (Sitzungsberichte of the Berlin Academy, p. 26). The lower paragraph sets Clark’s 0.06 percent beside Helmholtz’s own 0.08 percent with powdered zinc salt and 0.03 percent in strongly diluted solution. The ratio 1 to 4.2 is the heat released against the electrical work in the concentrated case." width="1400" height="2143"></a>
+<figcaption><strong>Fig. 27.40.</strong> Helmholtz’s paper of 2 February 1882 (Sitzungsberichte of the Berlin Academy, p. 26). The lower paragraph sets Clark’s 0.06 percent beside Helmholtz’s own 0.08 percent with powdered zinc salt and 0.03 percent in strongly diluted solution. The ratio 1 to 4.2 is the heat released against the electrical work in the concentrated case. <a href="https://digilib.bbaw.de/digitallibrary/digilib.html?fn=%2Fsilo10%2FBibliothek.tiff%2F10-sitz%2F1882-1%2Ftif%2F&amp;pn=41">BBAW digital library</a></figcaption>
 </figure>
 **The inference.** For the most concentrated case Helmholtz states that the work given off as heat is to the work that reappears as electromotive force “wie” $\vartheta\,\partial p/\partial\vartheta:p=1:4.2$. The left side is negative, since the voltage falls, while $1:4.2$ is positive: the formula as printed lacks a minus sign for the heat that is given off. The temperature is not stated on the page. Planck's note of 1902 supplies $\vartheta=273+25=298$, and then[^278-25]
 
@@ -2590,11 +2592,11 @@ Gibbs's pages of 1878 cite Helmholtz. On p. 511, a sheet dated June 1878, Gibbs 
 
 The paper of 1882 refers on p. 24 to Helmholtz's own communication of 26 November 1877 on currents caused by differences of concentration, and says that the question how the electromotive force of cells with unpolarized electrodes is connected with the chemical changes in them had led him to the concept of free chemical energy. No citation of Gibbs was found in its pages, 22 to 39. A printed citation is missing; that does not show whether Helmholtz had seen the memoir. No document read for this book shows that Helmholtz knew it in February 1882, and nothing here establishes that he did not.[^278-27]
 
-In 1887 Gibbs cited the paper of 1882, pp. 24 and 25, in the letter to Lodge. He had written to Lodge already on 8 January 1887, after receiving a proof of Lodge's report on electrolysis with an invitation to comment. That letter asks whether two radicals that give a quantity of heat when they unite directly will give the same amount of electrical work in a cell, and answers: “Certainly not, unless the radicles can produce the heat at an infinitely high temperature, which is not, so far as we know, the usual case.” If $t''$ is the highest temperature at which the heat can be produced, and $t'$ that of the cell, a perfect cell gives the fraction $(t''-t')/t''$ as work and the rest as reversible heat. This is (27.422f) in general form.[^278-28]
+In his letter to Lodge of 21 November 1887 Gibbs cited the paper of 1882, pp. 24 and 25. He had written to Lodge already on 8 January 1887, after receiving a proof of Lodge's report on electrolysis with an invitation to comment. That letter asks whether two radicals that give a quantity of heat when they unite directly will give the same amount of electrical work in a cell, and answers: “Certainly not, unless the radicles can produce the heat at an infinitely high temperature, which is not, so far as we know, the usual case.” If $t''$ is the highest temperature at which the heat can be produced, and $t'$ that of the cell, a perfect cell gives the fraction $(t''-t')/t''$ as work and the rest as reversible heat. This is (27.422f) in general form.[^278-28]
 
 The same letter separates two problems. The equation of Joule, Helmholtz and Thomson relates the electromotive force to the reversible heat, so that with a cell set up one of the two can be found from the other. “But the considerations just adduced enable us to predict both the electromotive force and the reversible heat without setting up the cell at all.” For that, the heat of union is not enough; the data must relate to entropy as well as to energy, which Gibbs calls “a field of inquiry which has been far too much neglected.” He points Lodge to pp. 510 to 519 of his own paper, sends the second part, and says that his separate copies of the first part had long been exhausted.[^278-28]
 
-The second letter turns the argument into a cycle. After a unit of charge has passed, the cell is brought back to its first state by reversible chemical processes, which take work and heat from outside. The first law sets the sum of all work and heat to zero, and the second sets to zero the sum of each portion of heat divided by the temperature at which it is received. The result gives the electromotive force from quantities that can be measured “*without setting up the cell*.” If all the heat of the return passes at one temperature $t''$, then in Gibbs's symbols $V''-V'=[Q](t''-t')/t''+[W]+W_P$, with brackets for the return processes and $W_P$ the work of the atmosphere during the passage of current. For processes spread over several temperatures he defines $t''$ by $[Q]/t''=\int d[Q]/t$; it is the highest temperature at which the whole heat could be obtained. He notes that the equation which gives the voltage from the energy and the entropy, his (5), is his (694) of 1878 with gravity left out.[^278-23]
+The second letter turns the argument into a cycle. After a unit of charge has passed, the cell is brought back to its first state by reversible chemical processes, which take work and heat from outside. The first law sets the sum of all work and heat to zero, and the second sets to zero the sum of each portion of heat divided by the temperature at which it is received. The result gives the electromotive force from quantities that can be measured “*without setting up the cell*.” If all the heat of the return passes at one temperature $t''$, then in Gibbs's symbols $V''-V'=[Q](t''-t')/t''+[W]+W_P$, with brackets for the return processes and $W_P$ the work of the atmosphere during the passage of current. For processes spread over several temperatures he defines $t''$ by $[Q]/t''=\int d[Q]/t$. When the current separates radicals whose reunion gives out heat, this $t''$ is the highest temperature at which the whole of that heat could be obtained. He notes that the equation which gives the voltage from the energy and the entropy, his (5), is his (694) of 1878 with gravity left out.[^278-23]
 
 A reviewer in *Nature*, who did not sign the notice, drew the comparison in 1892. With the theory of the cell at the end of Gibbs's paper, the reviewer wrote, “distinctly for the first time is it pointed out that the electromotive force of the cell depends on other factors than the variations of its energy. Von Helmholtz's theory, which differs from that given by Prof. Gibbs only in the greater fulness of detail, was not published till 1882.” The words “first” and “only” are the reviewer's judgment. What the documents show is narrower. Gibbs's equations of 1878 and Helmholtz's equations of 1882 agree for the cell; Gibbs's citation runs to Helmholtz in both 1878 and 1887; and the pages of 1882 do not cite Gibbs.[^278-29]
 
@@ -2610,7 +2612,7 @@ On 16 August 1891 Gibbs wrote from Goshen, Massachusetts, about the proofs. “I
 
 The translation, *Thermodynamische Studien*, appeared at Leipzig with Wilhelm Engelmann in 1892, with the author's participation named in its bibliographic record. On 14 July 1892 the notice in *Nature* gave as one reason for it the inaccessibility of the originals to the general scientific public, and it added that part of the ground covered by Gibbs had been gone over again by later writers who believed themselves to be pioneers. It called the third paper, at 344 pages, five sixths of the book.[^278-29]
 
-The difficulty of reading did not end with access. According to the historian Martin Klein, Lord Rayleigh wrote to Gibbs in 1892 that the memoir was “too condensed and too difficult for most, I might say all, readers”, and Gibbs replied that it now seemed to him “too long”, and that he had lacked a sense of the value of time, his own or others', when he wrote it.[^278-35]
+The difficulty of reading did not end with access. According to the historian Martin Klein, Lord Rayleigh wrote to Gibbs in 1892, urging him to expand on his ideas, that the memoir was “too condensed and too difficult for most, I might say all, readers”, and Gibbs replied that it now seemed to him “too long”, and that he had lacked a sense of the value of time, his own or others', when he wrote it.[^278-35]
 
 In 1880 Gibbs had been offered a professorship at Johns Hopkins University. Klein reports that he was close to accepting, that Yale then offered him a salary for the first time, at two thirds of the sum that Hopkins would have paid, and that J. D. Dana wrote to him that Hopkins could do better without him than Yale could. He stayed. The later honors, the book of 1902 and his death in 1903 belong to Chapter 35. Helmholtz's life is told in Chapter 15, and Ostwald's part in the chemistry of solutions in Chapters 30 and 31.[^278-36]
 
@@ -2639,7 +2641,7 @@ The units are those of the list at the head of the chapter unless a row or the t
 | Symbols | Meaning in this section |
 |---|---|
 | $\mathsf A$; $\epsilon$; $C$ | The set of homogeneous states; Gibbs’s letter for energy; the set of possible mean states. |
-| $\ell,\ell_0,a,b,c$; $L$ | Affine functions and their constants; the energy difference of a two-state trial. |
+| $\ell,\ell_0,a,b,c$; $L$ | Affine functions and their constants; the expression with multipliers whose variations vanish. |
 | $\sigma,\sigma_f$; $\theta,\varepsilon$; $g$ | Greatest entropy at given energy and volume; auxiliary numbers; a convex function, later an energy coordinate. |
 | $h,y$; $E,P,P_n,Q_n,N,N_n$; $i$ | Offsets from a point; sets, points and normal vectors of the proof of the supporting plane; an index. |
 | $\Lambda_u$; $\omega,\omega_n$; $\varphi_n$; $\varsigma$ | Matrix of second derivatives of $u$; unit directions; a difference along a chord; the entropy along an isotherm. |
@@ -2662,7 +2664,7 @@ The units are those of the list at the head of the chapter unless a row or the t
 | Symbols | Meaning in this section |
 |---|---|
 | $\epsilon$; $Z,z,z_0$; $q,\tau$ | Gibbs’s letter for energy; the set of allowed states and states in it; heat added along a path and the parameter of a motion. |
-| $\lambda,\varepsilon$; $N$ | Size of a variation; a small number; also a normal vector in the separation proof. |
+| $\lambda,\varepsilon$; $N$ | Size of a variation; a small number; a neighborhood of $z_0$, and in the separation proof a normal vector. |
 | $k$; $a,b,h,i,j$; $\mathcal A,\mathcal P$ | Number of parts; indices and, for $b$, a trial body; the sets of parts where a substance is actual and where it is only possible. |
 | $\nu,\nu_{j\rho}$; $\xi_\rho$; $\rho$ | The coefficients as a whole and for reaction $\rho$; its extent; its label (in $\rho_i$, a mass per unit volume). |
 | $A_{je},e,\lambda_e$ | Atoms of element $e$ in species $j$; an element; its potential. |
@@ -2729,7 +2731,7 @@ The units are those of the list at the head of the chapter unless a row or the t
 - **The models (§27.3).** The days on which Maxwell sent the cast and Gibbs received it are not known. Letters 564 and 567 of the edition of Maxwell’s letters were not opened, so the words of July 1875 are second hand. The words of the South Kensington address of 1876 were not read.
 - **The memoir (§27.4).** The minutes of the Connecticut Academy of June 1874 were not opened, and no total cost of the printing was found. The day on which Maxwell received an advance sheet is not established. Some signs in equations (44) and (45) are unclear in the scan.
 - **Massieu (§27.5).** His memoir of 1876 was not opened, so what it says of the choice of variables is open. Nivoit was read in a web transcription. No early print with the names Gibbs–Duhem or Gibbs–Helmholtz was found.
-- **The phase rule (§27.6).** The memoir of Regnault, the paper of Konovalov and Roozeboom’s work of 1886 were not opened. No printing date was found for the continuation of Guthrie’s paper, and he prints no uncertainty for his temperatures. The solid that he called a subcryohydrate is not identified here by later data.
+- **The phase rule (§27.6).** The memoir of Regnault, the paper of Konovalov and Roozeboom’s work of 1886 were not opened. No reading date was found for the part of Guthrie’s paper that holds Table XVI, and he prints no uncertainty for his temperatures. The solid that he called a subcryohydrate is not identified here by later data.
 - **Mixing (§27.7).** The date on which Gibbs read Rayleigh’s paper is not known.
 - **The cell (§27.8).** The papers of Favre, Raoult, Moser and Sainte-Claire Deville, Clark’s paper in the *Proceedings of the Royal Society*, the two British Association volumes, the printing of the Lodge letter in the *Zeitschrift für physikalische Chemie* and the title leaf of 1892 were not opened. The German words of Ostwald’s letters were not seen. Rayleigh’s letters of 1892 are known through Klein. Helmholtz’s original voltage series and temperature calibration were not available.
 - **Print history.** The changes of single symbols between the print of 1876 and the edition of 1906 were not collated.
@@ -2790,7 +2792,7 @@ $$
 
 Integration gives $\mu_1=\mu_1^{0}+a\log(1-z)+bz^2$. The constant $\mu_1^0$ is the value that this formula approaches as $z\to0$, the potential of pure water. The data on $\mu_2$ do not give it.
 
-**Solution 27.6.** The species are NH₄Cl, NH₃ and HCl, so $N_{\rm s}=3$. There is one reaction, $R_{\rm r}=1$, and $n=N_{\rm s}-R_{\rm r}=2$. The phases are the solid and the gas, $r=2$. (a) By (27.311) the count without further restriction is $D=n+2-r=2$. All the gas comes from the solid, so the mole fractions of NH₃ and HCl are equal. This is one further equation among the variables, and one variable remains: $D=1$. At each temperature the pressure is fixed. (b) With extra ammonia the two fractions are independent again, and $D=2$. The argument assumes that the two added equations are independent of those already counted.
+**Solution 27.6.** The species are NH₄Cl, NH₃ and HCl, so $N_{\rm s}=3$. There is one reaction, $R_{\rm r}=1$, and $n=N_{\rm s}-R_{\rm r}=2$. The phases are the solid and the gas, $r=2$. (a) By (27.311) the count without further restriction is $D=n+2-r=2$. All the gas comes from the solid, so the mole fractions of NH₃ and HCl are equal. This is one further equation among the variables, and one variable remains: $D=1$. At each temperature the pressure is fixed. (b) With extra ammonia the two fractions are independent again, and $D=2$. The argument assumes that the reaction condition and the equality of the two mole fractions are independent of the conditions already counted.
 
 **Solution 27.7.** The mole fractions are $\tfrac14$ and $\tfrac34$. By (27.363),
 
@@ -2896,7 +2898,7 @@ Hence $Q=-14.38$ kJ: the cell gives heat off. With the work $p\,\Delta V$ neglec
 
 [^273-1]: Type D through a period edition. Maxwell to Andrews, extract in *The Scientific Papers of the Late Thomas Andrews*, ed. P. G. Tait and A. Crum Brown (1889), Memoir [pp. liv–lv](https://archive.org/details/cu31924012212019/page/n64/mode/1up), page images. The editors date the letter to November 1874; no day is given.
 
-[^273-2]: Type R. Maxwell to Tait, 1 December 1873, in C. G. Knott, *Life and Scientific Work of Peter Guthrie Tait* (1911), [p. 115](https://archive.org/details/lifescientificwo00knotrich/page/n136/mode/1up), page image; the letter begins on p. 114. The identification of θΔcs and Tait’s use of the word entropy are from Knott’s footnote on p. 115.
+[^273-2]: Type D through a period edition. Maxwell to Tait, 1 December 1873, in C. G. Knott, *Life and Scientific Work of Peter Guthrie Tait* (1911), [p. 115](https://archive.org/details/lifescientificwo00knotrich/page/n136/mode/1up), page image; the letter begins on p. 114. The identification of θΔcs and Tait’s use of the word entropy are from Knott’s footnote on p. 115.
 
 [^273-3]: Type D. Maxwell, *Theory of Heat*, fourth ed. (1875), [title page](https://archive.org/download/theory-of-heat/Theory_of_Heat.pdf#page=8) and [p. 195](https://archive.org/download/theory-of-heat/Theory_of_Heat.pdf#page=212), with the footnote to the Connecticut *Transactions*, vol. II.
 
@@ -2924,7 +2926,7 @@ Hence $Q=-14.38$ kJ: the cell gives heat off. With the work $p\,\Delta V$ neglec
 
 [^273-15]: Type D. J. Clerk Maxwell, “On the Dynamical Evidence of the Molecular Constitution of Bodies”, [*Nature* 11 (4 March 1875), p. 359](https://archive.org/details/paper-doi-10_1038_011357a0), page image. The footnote there cites Gibbs’s paper on surfaces.
 
-[^273-16]: Type REC. The [plate list of P. M. Harman, ed., *The Scientific Letters and Papers of James Clerk Maxwell*, III](https://assets.cambridge.org/97805212/56278/frontmatter/9780521256278_frontmatter.pdf#page=22), plates IV and V, letters 564 and 567; Cambridge Digital Library, [record of the photograph of the 15 July sketch](https://cudl.lib.cam.ac.uk/view/PH-CAVENDISH-P-00094). The letter to Thomson is not quoted, since the edition of its text was not seen. Type H for the making of the model: National Museums Scotland, [account of its models](https://www.nms.ac.uk/discover-catalogue/uncovering-the-history-of-a-thermodynamic-model-by-james-clerk-maxwell).
+[^273-16]: Type D for the sketch; Type H for the plate list and for the library’s present-day description of the sketch. The [plate list of P. M. Harman, ed., *The Scientific Letters and Papers of James Clerk Maxwell*, III](https://assets.cambridge.org/97805212/56278/frontmatter/9780521256278_frontmatter.pdf#page=22), plates IV and V, letters 564 and 567; Cambridge Digital Library, [record of the photograph of the 15 July sketch](https://cudl.lib.cam.ac.uk/view/PH-CAVENDISH-P-00094). The letter to Thomson is not quoted, since the edition of its text was not seen. Type H for the making of the model: National Museums Scotland, [account of its models](https://www.nms.ac.uk/discover-catalogue/uncovering-the-history-of-a-thermodynamic-model-by-james-clerk-maxwell).
 
 [^273-17]: Type H, for the date: [Maxwell bibliography of the James Clerk Maxwell Foundation, p. 18](https://clerkmaxwellfoundation.org/Bibliography.pdf#page=18). Gibbs to Ostwald, 11 December 1891, type D in a modern edition: [*Bulletin for the History of Chemistry* 27 (2002), p. 124](https://acshist.scs.illinois.edu/bulletin_open_access/FullIssues/bhc2002v027f2.pdf#page=46). Gibbs to Lodge, 8 January 1887, as reprinted in *The Scientific Papers of J. Willard Gibbs*, I (1906), [p. 408](https://archive.org/download/bub_gb_-neYVEbAm4oC/bub_gb_-neYVEbAm4oC.pdf#page=438), page image; the word “potential” is the subject of the passage, which begins on p. 407. The words of the address itself are not quoted here; they were not seen.
 
@@ -2932,13 +2934,13 @@ Hence $Q=-14.38$ kJ: the cell gives heat off. With the work $p\,\Delta V$ neglec
 
 [^273-19]: Type R/H. Campbell and Garnett, *Life*, [p. 575](https://archive.org/download/lifeofjamesclerk00camprich/lifeofjamesclerk00camprich.pdf#page=617), page image.
 
-[^273-20]: Type H and secondary. National Museums Scotland, [account of its models](https://www.nms.ac.uk/discover-catalogue/uncovering-the-history-of-a-thermodynamic-model-by-james-clerk-maxwell), which quotes the review signed C.G.K. in *Nature* of 14 February 1907. Type D for what Boynton saw and R for what he was told: W. B. Boynton, [*Nature* 61 (1 March 1900), p. 414](https://archive.org/details/paper-doi-10_1038_061414a0/page/n0/mode/1up), page image.
+[^273-20]: Type H and secondary. National Museums Scotland, [account of its models](https://www.nms.ac.uk/discover-catalogue/uncovering-the-history-of-a-thermodynamic-model-by-james-clerk-maxwell), which quotes the review signed C.G.K. in *Nature* of 14 February 1907 and describes the substance of the model. Type D for what Boynton saw and R for what he was told: W. B. Boynton, [*Nature* 61 (1 March 1900), p. 414](https://archive.org/details/paper-doi-10_1038_061414a0/page/n0/mode/1up), page image.
 
 [^273-21]: Type R/H. H. A. Bumstead, biographical sketch in *The Scientific Papers of J. Willard Gibbs*, I (1906), [p. xvi](https://archive.org/download/bub_gb_-neYVEbAm4oC/bub_gb_-neYVEbAm4oC.pdf#page=18), page image. Type H: Yale Peabody Museum, [account of the scanned copy](https://peabodyhsi.wordpress.com/2020/07/15/3d-scanning-the-famous-maxwell-gibbs-thermodynamic-model/).
 
-[^273-22]: Type R/H. M. J. Klein, “The Physics of J. Willard Gibbs in his Time”, *Physics Today* 43, no. 9 (1990), p. 44.
+[^273-22]: Type H. M. J. Klein, “The Physics of J. Willard Gibbs in his Time”, *Physics Today* 43, no. 9 (1990), [p. 44](https://terpconnect.umd.edu/~cjarzyns/CHEM-CHPH-PHYS_703_Spr_20/resources/Physics-of-Gibbs-in-his-time.pdf#page=6).
 
-[^273-23]: Type D. J. Clerk Maxwell, “On the Equilibrium of Heterogeneous Substances”, from the *Proceedings of the Cambridge Philosophical Society* II (1876), in *Scientific Papers*, II (1890), [pp. 498–499](https://archive.org/details/scientificpapers02maxwuoft/page/n523/mode/1up), page images. This is a communication to the Cambridge society, distinct in its heading from the address at South Kensington.
+[^273-23]: Type D. J. Clerk Maxwell, “On the Equilibrium of Heterogeneous Substances”, *Proceedings of the Cambridge Philosophical Society* II, [pp. 427–430](https://archive.org/details/proceedingscamb06socigoog), page images; the heading of the meeting is on p. 422. The heading reads “March 8, 1876”, but it stands between meetings of 27 March and 22 May, so it may be a misprint for 8 May; that is an inference. (In 1876, 8 March was a Wednesday; 27 March, 8 May and 22 May were Mondays.) Reprinted in *Scientific Papers*, II (1890), [pp. 498–500](https://archive.org/details/scientificpapers02maxwuoft/page/n523/mode/1up). This is a communication to the Cambridge society, distinct in its heading from the address at South Kensington.
 
 
 
@@ -3010,6 +3012,8 @@ Hence $Q=-14.38$ kJ: the cell gives heat off. With the work $p\,\Delta V$ neglec
 
 [^274-33]: Type R, a recollection written about fifty years later. A. E. Verrill, “How the works of Professor Willard Gibbs were published,” *Science* 61, 9 January 1925, [pp. 41–42; the funds are on p. 42](https://archive.org/download/sim_science_1925-01-09_61_1567/sim_science_1925-01-09_61_1567.pdf#page=22).
 
+[^274-35]: Type D. J. Clerk Maxwell, *Proceedings of the Cambridge Philosophical Society* II, [pp. 427–430](https://archive.org/details/proceedingscamb06socigoog), page images; the date stands in the heading of the meeting on p. 422. The doubt is stated in §27.3.
+
 
 
 [^275-1]: Type D. F. Massieu, “Sur les fonctions caractéristiques des divers fluides”, *Comptes rendus* 69 (1869), [pp. 858–862](https://archive.org/download/comptesrendusheb69acad/comptesrendusheb69acad.pdf#page=864), headed “Mémoire de M. F. Massieu. (Extrait par l’Auteur.)”; quotation from [p. 859](https://archive.org/download/comptesrendusheb69acad/comptesrendusheb69acad.pdf#page=865), after equation (5). Page image. The date is that of the session, [p. 841](https://archive.org/download/comptesrendusheb69acad/comptesrendusheb69acad.pdf#page=847).
@@ -3070,9 +3074,9 @@ Hence $Q=-14.38$ kJ: the cell gives heat off. With the work $p\,\Delta V$ neglec
 
 [^276-3]: Type D. Gibbs, [p. 153](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=173), image.
 
-[^276-4]: Type D. Gibbs, [p. 117](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=137), image.
+[^276-4]: Type D. Gibbs, [p. 117](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=137) for the vessel and [p. 150](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=170) for ordinary temperatures, images.
 
-[^276-5]: Type D. Gibbs, [p. 150](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=170), equation between units of water, hydrogen and oxygen and the quoted words; [p. 153](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=173) for the $h$ relations, with his references to (43) and (51). Images. The count with the catalyst is this book's.
+[^276-5]: Type D. Gibbs, [p. 150](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=170), the equation between units of water, hydrogen and oxygen and its limit; [p. 153](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=173) for the $h$ relations, with his references to (43) and (51). Images. The count with the catalyst is this book's.
 
 [^276-6]: Type D. Gibbs, [p. 153](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=173), image.
 
@@ -3082,7 +3086,7 @@ Hence $Q=-14.38$ kJ: the cell gives heat off. With the work $p\,\Delta V$ neglec
 
 [^276-9]: Type D. Thomson, [p. 31](https://archive.org/download/philtrans06260824/06260824.pdf#page=5) (heats and 1·13), [p. 32](https://archive.org/download/philtrans06260824/06260824.pdf#page=6) (Regnault's remark on his curve, quoted in French by Thomson), [p. 34](https://archive.org/download/philtrans06260824/06260824.pdf#page=8) (Tables I and II) and [p. 35](https://archive.org/download/philtrans06260824/06260824.pdf#page=9) (Table III), page images; p. 32 read in the machine text of the scan. The tables print no unit; millimeters of mercury is inferred from p. 35, which speaks of millimeters in Regnault's tables. Regnault's memoir of 1847 was not opened for this section.
 
-[^276-10]: Type D. F. Guthrie, “On Salt Solutions and Attached Water”, *Proceedings of the Physical Society of London* 2, communicated 12 June 1875 (the date stands on p. 1; the table is in the continuation from p. 53, whose date of printing was not found), [p. 59](https://archive.org/download/proceedings-of-the-physical-society_1875-06-12_2/proceedings-of-the-physical-society_1875-06-12_2.pdf#page=59) (Table XVI), with [p. 55](https://archive.org/download/proceedings-of-the-physical-society_1875-06-12_2/proceedings-of-the-physical-society_1875-06-12_2.pdf#page=55) (“subcryohydrate, Na Cl 2 H₂O (?)”), [p. 58](https://archive.org/download/proceedings-of-the-physical-society_1875-06-12_2/proceedings-of-the-physical-society_1875-06-12_2.pdf#page=58) (method) and [p. 60](https://archive.org/download/proceedings-of-the-physical-society_1875-06-12_2/proceedings-of-the-physical-society_1875-06-12_2.pdf#page=60) (the two or three degrees), page images; [p. 54](https://archive.org/download/proceedings-of-the-physical-society_1875-06-12_2/proceedings-of-the-physical-society_1875-06-12_2.pdf#page=54) (the cryohydrate solidifies as a whole), read in the machine text of the scan. The values at 26.5 and 26.8 percent, which Guthrie takes from Poggiale, are not reproduced.
+[^276-10]: Type D. F. Guthrie, “On Salt Solutions and Attached Water”, part IV, *Proceedings of the Physical Society of London* 2, from p. 53 (no reading date is printed there; the date 12 June 1875 on p. 1 belongs to part III); also *Philosophical Magazine*, series 5, vol. 1 (May 1876), [pp. 354–369](https://archive.org/details/londonedinburgh511876lond), read in the machine text of the scan. Page images of the *Proceedings*: [p. 59](https://archive.org/download/proceedings-of-the-physical-society_1875-06-12_2/proceedings-of-the-physical-society_1875-06-12_2.pdf#page=59) (Table XVI), with [p. 55](https://archive.org/download/proceedings-of-the-physical-society_1875-06-12_2/proceedings-of-the-physical-society_1875-06-12_2.pdf#page=55) (“subcryohydrate, Na Cl 2 H₂O (?)”), [p. 58](https://archive.org/download/proceedings-of-the-physical-society_1875-06-12_2/proceedings-of-the-physical-society_1875-06-12_2.pdf#page=58) (method) and [p. 60](https://archive.org/download/proceedings-of-the-physical-society_1875-06-12_2/proceedings-of-the-physical-society_1875-06-12_2.pdf#page=60) (the two or three degrees); [p. 54](https://archive.org/download/proceedings-of-the-physical-society_1875-06-12_2/proceedings-of-the-physical-society_1875-06-12_2.pdf#page=54) (the cryohydrate solidifies as a whole), read in the machine text of the scan. The values at 26.5 and 26.8 percent, which Guthrie takes from Poggiale, are not reproduced.
 
 [^276-11]: Type D. Gibbs, [p. 155](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=175), image; the sentence on the separating line continues on [p. 156](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=176).
 
@@ -3128,7 +3132,7 @@ Hence $Q=-14.38$ kJ: the cell gives heat off. With the work $p\,\Delta V$ neglec
 
 [^277-17]: Type D. Gibbs, [pp. 228–229](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=248).
 
-[^277-18]: Type D. Gibbs, [p. 510](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=530), with the footnote to *Philosophical Magazine*, vol. 49, p. 311. Month of issue of the second part: Gibbs to Ostwald, 11 December 1891, [letter 105](https://acshist.scs.illinois.edu/bulletin_open_access/FullIssues/bhc2002v027f2.pdf#page=46).
+[^277-18]: Type D. Gibbs, [p. 510](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=530). Month of issue of the second part: Gibbs to Ostwald, 11 December 1891, [letter 105](https://acshist.scs.illinois.edu/bulletin_open_access/FullIssues/bhc2002v027f2.pdf#page=46).
 
 
 
@@ -3194,7 +3198,7 @@ Hence $Q=-14.38$ kJ: the cell gives heat off. With the work $p\,\Delta V$ neglec
 
 [^278-31]: Type D. Letters 90, 91 and 92, [pp. 117–118](https://acshist.scs.illinois.edu/bulletin_open_access/FullIssues/bhc2002v027f2.pdf#page=39). Letters 90 and 92 are Gibbs's English; letter 91 is in the editors' translation.
 
-[^278-32]: Type R, a recollection written about fifty years after the printing. A. E. Verrill, “How the works of Professor Willard Gibbs were published”, *Science* 61 (9 January 1925), [p. 42](https://archive.org/download/sim_science_1925-01-09_61_1567/sim_science_1925-01-09_61_1567.pdf#page=22), page image. It gives no date for the vote.
+[^278-32]: Type R, a recollection written about fifty years after the printing. A. E. Verrill, “How the works of Professor Willard Gibbs were published”, *Science* 61 (9 January 1925), [p. 42](https://archive.org/download/sim_science_1925-01-09_61_1567/sim_science_1925-01-09_61_1567.pdf#page=22), page image. It puts the request “not long after the publication of his papers” and gives no date for the vote.
 
 [^278-33]: Type D. Letter 97, [p. 120](https://acshist.scs.illinois.edu/bulletin_open_access/FullIssues/bhc2002v027f2.pdf#page=42), with the editors' note 32 identifying the printing in *Zeitschrift für physikalische Chemie* 3 (1889), pp. 159–163, which was not opened; letters 94 and 98–100, [pp. 118–121](https://acshist.scs.illinois.edu/bulletin_open_access/FullIssues/bhc2002v027f2.pdf#page=40).
 

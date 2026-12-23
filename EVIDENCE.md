@@ -112614,3 +112614,493 @@ For each: identity, date, **maker and year of the maker's death** (obligatory fo
 ## Forms
 - Life sheet: one table for each person: date, event, source, type (D/R/H), access label; then the four marks (whole life, setback, change, stakes) with "empty" where no document is found.
 - Tie event: the block form of `ROOT/EVIDENCE.md` lines 2645 to 2675 (heading "A - B: subject"; Event; Class check; Source; Type; Quote with translation; Quote status; Competing accounts), then the `### Lnn-V..` ledger entry. Classes as in BRIEF-common.md.
+
+# PART 45. Late reports for the rewrite of chapter 25
+
+Copied on 2026-12-23. Each report holds the source facts that the writer of one section read on 2026-12-22 for the rewritten text. The earlier reports of this chapter are in PART 29. Where the two differ, the later one holds. The reviews (`ch25/REVIEW-*.md`) and the repair records (`ch25/FIXES-1.md`, `ch25/FIXES-2.md`) correct some of these statements; they have precedence.
+
+## Report 45.1. `late-251.md`
+
+### Section 25.1: source facts found in the rewrite (22 December 2026)
+
+Leaf links are archive.org page numbers of the items named. "Image" = read on the page image.
+
+| Fact | Where | Access |
+|---|---|---|
+| CR 54 pp. 759-760 (Prout, Dumas, lead-sulfur product, numbers 44, 43, 36, primes, divisibility by 4, spectral lines, "faites ou à faire") | https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1862-04-07_54_13/page/n10/mode/1up (leaves n10-n11) | image (report F had machine text) |
+| CR 54 pp. 840-843 (origin, friendship, generators 7/8, 3/4, 11/12, 15/16, fractional numbers fit "plus exactement", Prout "imparfaitement démontrée") | https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1862-04-21_54_15/page/n35/mode/1up (leaves n35-n38) | image |
+| CR 54 pp. 968-971 (tables 1-3, slopes -15, +17, -3, rubidium 85 to 87, odd-even couples, number 7, tube, Cisancourt, Laur, tellurium in medicine) | https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1862-05-05_54_17/page/n27/mode/1up (leaves n27-n30) | image |
+| Deville, CR 54 pp. 782-783, sitting of 14 April: lectures 1852-53 at the Collège de France; table of 22 January 1855; "soit de nouveaux corps simples, soit de nouvelles propriétés"; no priority claim | https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1862-04-14_54_14/page/n9/mode/1up and n10 | image. Closes "page not checked" of row L-L25-F1 |
+| Career: polytechnique 1838, Corps des mines; topography 1848-55; Le Play 1855; chef de cabinet of Prince Napoléon 1856; chair of geology 1875; died 14 November 1886. The notices disagree on the years of the deputy post (1852; 1856; "1862") | https://www.annales.org/archives/x/chancourtois.html | web page, secondary |
+| No number is printed for gold, Mg, S, Te, Sr, Ba, U or Bi in pp. 757-761, 840-843, 967-971; no element not yet known is given a number or property there | the fourteen pages | image |
+| Gap in the print: the list of eleven halved equivalents (p. 757) has neither Li nor Rb, yet Rb stands at 85 (p. 969) | this book's observation | image |
+
+## Report 45.2. `late-252.md`
+
+### Section 25.2: source facts added in the rewrite
+
+"Image" = read on the page image in this pass. "Machine text" = read in the machine text of the scan.
+AR = Newlands, On the Discovery of the Periodic Law (1884), https://archive.org/details/ondiscoveryperi00newlgoog (printed page p, link /page/nN/mode/1up).
+
+| Fact | Source and page | Access |
+|---|---|---|
+| Letter of 7 Feb 1863: "1 of lithium + 4 of potassium = 163, the equivalent of a metal not yet discovered"; old equivalent numbers; alkalis Li 7, Na 23, K 39, Rb 85, Cs 123, Tl 204 | AR pp. 1-2 (n13, n14) | Image |
+| The 1863 letter "was signed with my initials" | AR p. 6 (n18) | Image |
+| "owing to the atomic weight of caesium having been raised"; 2Li+3K=Cs, 131 | AR p. 9 (n21) | Image |
+| Letter with the mean 73 is SIGNED 12 July 1864 and PRINTED 30 July 1864 (CN 10 p. 59); the older text of 25.2 called 30 July the date of the letter | AR pp. 5, 10 (n17, n22) | Image |
+| Group table of July 1864; blank means in rows II, III, X; "open to considerable controversy"; Group III, (28+118)/2 = 73 | AR p. 8 (n20) | Image |
+| "we may almost predict" (indium) | AR p. 10 (n22) | Image |
+| (Not used in 25.2; for 25.8) Preface: missing element of weight 73 identified with Mendeleev's eka-silicium; blanks since filled by gallium and indium | AR p. vi (n10) | Image |
+| Letter printed 20 Aug 1864 (dated 8 Aug): numbered list, "eighth note of an octave"; As 26, step P-As 13 | AR pp. 11-12 (n23, n24) | Image |
+| Derived in this pass: each number >= 26 of the Aug 1864 table is one higher in 1866 (14 of 14); the 10 below 26 are unchanged. Fits one insertion at 26 (indium) | AR p. 11 against CN 13 p. 113 | Computed |
+| Gladstone's two objections; G. F. Foster "humorously inquired"; Newlands: "tried several other schemes" | CN 13 p. 113, https://archive.org/details/chemicalnewsand48unkngoog/page/n123/mode/1up | Image |
+| Reply dated 14 March 1866: rule with "when not consecutive"; "the rule, and not the exception"; indium changed P-As from 13 to 14 | CN 13 p. 130, same item, /page/n140 | Image |
+| Letter of 8 Aug 1865 (printed 18 Aug): "Law of Octaves"; shared numbers rule | CN 12 p. 83, https://archive.org/details/chemicalnewsand00sgoog/page/n403/mode/1up | Image |
+| Odling: statements on intermediates; "more or less analogous" | QJS 1, pp. 643-644, https://archive.org/details/sim_journal-of-science_1864-10_1_4/page/n56/mode/1up | Image |
+| Odling: "accidental ... not to depend upon some hitherto unrecognized general law" | p. 648 (/page/n61) | Image |
+| Odling footnote: niobium 195 (H. Rose), 173 (Deville and Troost), mean 184; table heading Monads, Dyads, Triads, Tetrads | p. 646 (/page/n59) | Image |
+| Meyer p. 137 table, each value checked | same Meyer item, /page/n142 | Image |
+| Meyer footnote naming Gmelin, Pettenkofer, Dumas is on p. 135 (not p. 136) | https://archive.org/details/b22371333/page/n140/mode/1up | Image |
+| Meyer p. 136 (six groups), p. 138 (16, 46, 87-90), p. 139 (warning against correcting weights) | same item, /page/n141, n143, n144 | Image |
+| Meyer sheet of 1868, 52 element entries (count of this pass; struck-out Al not counted) | Seubert, Ostwalds Klassiker 68, pp. 6-7, https://archive.org/details/dasnatrlichesys00seubgoog/page/n8/mode/1up | Image |
+| Remele's note (handed over July 1868; shown again 29 May 1893) | same, p. 8 (/page/n10) | Image |
+
+Not found: first printings of the CN letters of 1863 and 1864 (the reprint of 1884 is used). Not identified from a source here: forenames of G. F. Foster.
+
+## Report 45.3. `late-253.md`
+
+### Late source work for section 25.3 (2026-12-22)
+
+Access: IMG = read on a page image by the section writer. MT = machine text only.
+Russian journal: cache, table/ru/jrxo1869.pdf (third-party copy of a Google scan, cdn.infourok.ru; index = printed page + 10).
+Chronicle: cache, lives/let.pdf (index = printed page; link fragment #page = printed page + 1),
+https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf
+
+| Source and page | Access | Content used |
+|---|---|---|
+| Russian p. 66 | IMG | Atomic weight is the one numerical datum that belongs to the element ("не углю и алмазу, а углероду") |
+| p. 67 | IMG | Weight no longer confused with equivalent; heat capacity; first trial; "какъ бы періодъ свойствъ"; three runs (Cd = 40, Cl = 35,3, B damaged); Ag to J run; six groups (prints "Ka = 39") |
+| p. 68 | IMG | No true homologous difference; differences 16, 16, 16, 16, 17 (F-Cl recomputes to 16.5); only Te falls out of the series; 126-124 |
+| p. 69 | IMG | "законъ" with no proof before, only hints; table is one of many, not final; footnote with alternative layouts |
+| pp. 69-70 | IMG | The seven-line layout is in that footnote (not a stage before the table). Its last line of numbers: 19 35,5 58 80 190 127 160 190 220. Plan and report T call it the second attempt |
+| p. 70 | IMG | Table re-read: agrees with report T 5.1 except Pl for Pd, Bi = 210 without "?", I for J. Question marks: 10 (German print 11). Plan 11.3 gives 11 for this section; 10 is correct for the Russian form |
+| p. 71 | IMG | Elements first set in one continuous order by weight; breaks noticed; at least eight elements from H = 1 to Na = 23 |
+| Z. f. Chem. p. 405 | IMG (cache table/leaf411.jpg) | Te = 128? above J = 127; table |
+| pp. 69-70 footnote digits | IMG, 600 dpi | The second and third numbers of the Li line look like 28 and 89 at low resolution; read as 23 and 39, the weights of Na and K in the same paper. The fifth number of the F line reads 190 |
+| pp. 35, 76, 77 | IMG | Re-read, agree with report T |
+| Z. f. Chem. p. 406 | IMG (cache table/leaf412.jpg) | Conclusion 7 wording |
+| J. Chem. Soc. 55, pp. 635-636 | IMG | Eight items; "I vividly remember the impression produced by his speeches" (Cannizzaro at Karlsruhe) |
+| K68 (1895) pp. 72-73 | MT | Text of 1871: equivalent plus heat capacity, vapor density, isomorphism, analogy; only vapor density and chemical arguments called firm criteria |
+| Chronicle pp. 21-22, 25-26, 28, 31, 34, 48-49, 59, 63, 73, 82, 85-86, 90, 93, 108-110 | IMG | Life to 1869. p. 28 prints a draft ("one of the variants") of the dedication of 1887 |
+| Chronicle p. 50 | MT | Docent, 9 January 1857 |
+| Chronicle p. 110 | IMG | Sheets sent and departure on "Март, 1". The machine text of the PDF reads "Март, 7": wrong |
+
+Not opened: printed dedication of 1887; manuscript of 17 February 1869; printer's bill; letter to Voskresensky;
+Odling's Course in Savchenkov's translation; minutes of 3 April 1869; autobiographical notes.
+
+## Report 45.4. `late-254.md`
+
+### Late source facts for section 25.4 (2026-12-22)
+
+Access "image" = page image read. "OCR" = machine text only.
+
+#### Berichte pages of the dispute (opened; earlier work had not opened them)
+Scans in open records (license field cc-zero on the 1871 record; "Open" on the others).
+- Berichte 4 (1871) 348-352, Mendelejeff, "Zur Frage ueber das System der Elemente". https://zenodo.org/records/2480182 , doi 10.1002/cber.187100401120. Image. Received 12 April; signed "Maerz 1871".
+  - p. 351 footnote **: Mendeleev corrects the abstract's "stufenweise" to "periodische".
+  - p. 351: Meyer "unwillkuerlich ... nur wiederholen konnte".
+- Berichte 13 (1880) 259-265, Meyer, "Zur Geschichte der periodischen Atomistik", dated Tuebingen 29 January 1880. https://zenodo.org/records/1425204 , doi 10.1002/cber.18800130174. Image. p. 261: Mendeleev published first; three series against one.
+- Berichte 13 (1880) 1796-1804, Mendelejeff, "Zur Geschichte des periodischen Gesetzes", German by G. Wagner, dated 4/16 April 1880, received 10 May. https://zenodo.org/records/1425208 , doi 10.1002/cber.188001302136. Image.
+  - p. 1797 footnote 3: the first published table "traegt das Datum 18. III. 1. 69" (glyphs as they look; damaged or misset), French title of the sheet. Concerns section 25.3.
+  - p. 1800 footnote 1: quotes his 1870 Bulletin note: Meyer "zuerst ausgesprochen" In = 113.
+  - p. 1801: specific gravities Ag 10.5, Cd 8.6, Sn 7.3, Sb 6.7, Te 6.2, J 5.0 (from August 1869).
+  - p. 1803: Meyer sent him an offprint (upgrades report row V8 from the Russian editors to Mendeleev's own print).
+- Berichte 13, 2043 (Meyer's reply): NOT opened.
+
+#### K68 (archive.org dasnatrlichesys00seubgoog, leaf = page + 3; cache forerunners/img/seub_13..20)
+Image, pp. 10-17 all read. p. 12: 56 elements stated; table shows 55 symbols; gaps; Te before J, Os before Ir and Pt, "diese vor das Gold". p. 13: valence line over two rows; "periodische Functionen". p. 14: five maxima. p. 16: Te, Pt, Ir, Os "etwas zu gross"; indium; uranium. p. 17: Regnault footnote; cerium; "voreilig"; Carlsruhe, December 1869.
+The reprint of the abstract (p. 18) omits "?" after Bi = 210; the first print has it.
+
+#### Other
+- Zeitschrift fuer Chemie 12 (1869), title page: Leipzig, Verlag von Quandt & Haendel (archive.org bub_gb_tRI0AAAAIAAJ, OCR).
+- Meyer's life: NDB (Kraetz 1994) and ADB at https://www.deutsche-biographie.de/118733419.html . Secondary.
+
+## Report 45.5. `late-255.md`
+
+### Late source facts for section 25.5
+
+Source for all rows: K. Seubert (ed.), Das natürliche System der chemischen Elemente, Ostwalds Klassiker 68 (1895), reprint of the German print of Mendeleev's 1871 paper. Scan: https://archive.org/details/dasnatrlichesys00seubgoog . Access: page image, unless stated. Link rule: printed page p is https://archive.org/details/dasnatrlichesys00seubgoog/page/n{p+2}/mode/1up (checked: n19 shows p. 17). Links of the form n{p+3} in the old text of 25.5 and in other sections point one page too far.
+
+| p. | Fact |
+|---|---|
+| 17 | Meyer footnote: Regnault 1840, specific heat 0,062 of the black oxide then held to be metal; for U = 180 molecular heat 0,062·U2O3 = 25,3, near Fe2O3, Cr2O3, As2O3, Sb2O3, Bi2O3. Body text: Meyer declines to change weights on such grounds. |
+| 41 | Title; translator Felix Wreden; Annalen, VIII. Supplementband (1871), S. 133—229. |
+| 55 | Table remarks: weights rounded; "?" conventions; 125? for Te in Table I "nicht 128". |
+| 56 | Table II: Te = 125 without "?". Unnumbered dashes mark further vacancies. |
+| 66 | R is fixed by X, Y (row) and R', R'' (group); "Die Eigenschaften von R lassen sich aus den bekannten Eigenschaften von X, Y, R', R'' bestimmen." Scheme: rows n-2, n, n+2; R''-R about R-R', about 45. |
+| 67 | Se: 78 = (75+80+32+125)/4, exact. Atomanalogie. End rows and groups: relations not fully valid; arithmetic proportions X':X = R':R = Y':Y, or X':R' = X:R = X'':R''. |
+| 72-73 | Weights of little-studied elements: besides the equivalent, heat capacity, vapor density, isomorphism; only two firm criteria (vapor densities of many compounds; chemical criteria); heat capacity and isomorphism auxiliary. |
+| 74-75 | E times 1..7; one product fits a vacant place and the analogies. E = 38: 38, 76, 114, 152, 190; In = 113 from Winkler's E = 37,8; old weight 75 (InO). |
+| 77 | Mendeleev's own In specific heat 0,055; Bunsen 0,057. |
+| 80 | Regnault 0,062: UO (U=120) gives 8,4; UO2 (U=240) gives 16,9; MnO2 13,8, SnO2 14,0, PbCl2 18,5. |
+| 81 | With H. Bauer he did not obtain molten uranium. |
+| 86 | Cerium metal from Schuchardt, Görlitz: 0,050; 0,05·138 = 6,9, 0,05·96 = 4,8 (printed). |
+| 87 | La: "44,5 = 138,3/3" is inconsistent arithmetic (138,3/3 = 46,1). |
+| 91 | Discovery without the law "bloss Sache der Beobachtung". |
+| 92 | Naming rule eka, dwi, tri, tschatur; Ec = 175, Dc = 220. Eb = 44 from position after Ca and before Ti, V; Eb determined from Ca and Ti only. |
+| 93-97 | Eb, Ea, Es paragraphs. |
+| 98 | List of further missing elements: Ec = 175, Dc = 220, En = 146, Et = 235, Em = 100, Tm = 190. |
+| 118 | Date line of the text: "St. Petersburg, August 1871." |
+| 124 | Editor: the paper "vom August 1871", translation by Felix Wreden. Not an issue date. |
+| 76 | Al density 2,67, Tl 11,8; unobserved properties of indium listed (pp. 76-77). |
+| 78-79 | Uranium: properties against U = 120; UO3 with U = 240, row 12; volume 240/18,4 = 13; Cr 7,6, Mo 11, W 10. |
+| 82-83 | Cerite equivalents near 45 (Ce 46); RO gives 92, not group VIII, nor II or III; R2O3 gives 138, not group VIII (needs about 150); Ce density 5,5, volumes 17 and 25. |
+| 84 | Ce2O3 and CeO2, Ce = 138, group IV row 8; Ce 140 given provisionally. |
+| 88 | Di = 138, La = 180; conviction only after further work. |
+| 90 | Yt 29,3 = 88/3 against Bunsen 30,85; Er 59,3 = 178/3 against 56,3; admixture of Yt suggested. |
+| 99 | Ninth row and nearly a long period after Ce = 140 missing; whether the number of elements is limited. |
+
+## Report 45.6. `late-256.md`
+
+### Section 25.6: source facts found during the rewrite
+
+All pages below were read on the page image (archive.org, identifier prefix `comptes-rendus-hebdomadaires-academie-des-sciences_`). Link form: `https://archive.org/details/<identifier>/page/n<K>/mode/1up`.
+
+#### Comptes rendus 86 (1878), issue 15 April, `1878-04-15_86_15`
+Lecoq de Boisbaudran, "Sur l'équivalent du gallium" (Mémoires lus). p. 941 (n32), p. 942 (n33), p. 943 (n34).
+- p. 942: alum 3,1044 g gave oxide 0,5885 g, printed 70,032, "H = 1, O = 16". Metal 0,4481 g gave 0,60345 g; blank 0,00105; net 0,6024; printed 69,698. Mean 69,865, "seulement comme une première approximation". Losses "en sens inverse". Alum made from gallium "isolé par M. Jungfleisch et par moi". Method checked on very pure aluminum ammonium alum (no figures).
+- p. 943: oxide sesquioxide Ga2O3. Third-person summary: from classification 69,66 to 69,97, mean 69,82; from spectra 69,86; a little higher than Mendeleev's value.
+- p. 941: several degrees of chlorination of gallium.
+- Point not in the plan: losses of oxide alone would put the alum value below the metal value; the print has it above by 0,334.
+
+#### Comptes rendus 81 (1875)
+- `1875-09-20_81_12`, pp. 494 (n9), 495 (n10): 417 and 404 "sur l'échelle des longueurs d'onde"; additional note naming gallium.
+- `1875-12-06_81_23`, pp. 1100-1105 (n35-n40): p. 1101 fractions with sodium carbonate; p. 1102 ammonium alum, not analyzed; p. 1103 Ga2Cl6, electrolysis; p. 1104 Malgor (engineer of the mine), Santander blende from Friedel, blank trial on Vieille-Montagne zinc, at most 1/100 mg at the first observation, the 22 November issue reached Lecoq while he prepared the dispatch, equivalent computed at once by his spectral law (no number); p. 1105 ignorance of the prediction.
+
+#### Comptes rendus 82 (1876), `1876-05-01_82_18`
+- p. 1036 (n29): title "Nouvelles recherches sur le gallium" (the old note had another title); about 10 cg from 431 kg of ores; melting near 29,5.
+
+#### Comptes rendus 83 (1876), `1876-09-18_83_12`
+- p. 612 (n29): mean of Al and In given as "4,8 (à 5,1)". Page n of p. 612 is n29, of p. 613 n30.
+
+#### Life
+- CTHS notice (web, type H, read through a fetch tool, 2026-12-22): https://cths.fr/an/savant.php?id=115362 : born Cognac 18 April 1838, died Paris 28 May 1912, wine merchant, private laboratory in Paris 1859, corresponding member 1878. Its statement on study at the École polytechnique is not used.
+
+#### Other pages read on images in this rewrite
+- K68 (reprint of 1895, `dasnatrlichesys00seubgoog`), pp. 56, 94, 95: Table II; the Ea paragraphs.
+- Chronicle of 1984, p. 189 (PDF page 190), https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=190 : entry of 11 January 1879 (no asterisk, so Old Style): Mendeleev demonstrated at a sitting of the Russian Physico-Chemical Society samples of gallium and its compounds received from Lecoq, and the spectrum of gallium.
+
+## Report 45.7. `late-257.md`
+
+### 25.7: new source facts (opened 2026-12-22)
+
+Access: IMG = page image read. OCR = machine text only. All archive.org.
+
+- CR 86 (1878), session of 1 April, pp. 823-826. Nilson and Pettersson, "Sur les propriétés physiques et sur la chaleur spécifique de glucinium". IMG pp. 823-826. Item comptes-rendus-hebdomadaires-academie-des-sciences_1878-04-01_86_13, pages n46-n49. https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1878-04-01_86_13/page/n46/mode/1up
+  - Metal: silica 0,99, Fe 2,08, BeO 9,99, Be 86,94. Density 1,910 (impure), 1,64 computed. Oxide c = 0,2471 (0-100). Metal c: 0,4112 0,4146 0,4012 0,4066, mean 0,4084. x9,2: 3,78 3,81 3,61 3,74 (3,73). x13,8: 5,68 5,72 5,54 5,61 (5,64). Be = 13,8, Be2O3.
+  - Print error: 0,4012 x 9,2 = 3,69, not 3,61; mean should be 3,76.
+  - The note does not name the periodic law. Plan's "0.41 x 9.2 = 3.8" agrees with 3.76.
+- CR 98 (1884), session of 21 April, pp. 988-990. Same authors, "Détermination de la densité des vapeurs du chlorure de glucinium". IMG. Item ..._1884-04-21_98_16, pages n41-n43.
+  - Nine runs, 490 to 812 C, D from 6,7 (?) to 2,753; computed BeCl 1,385, BeCl2 2,770, BeCl3 4,155, Be2Cl6 8,310; Gl = 9,1. Chloride stable at 706 in CO2 without air.
+  - Says atomic heat found six years before was 5,8 with 13,65 (1878 print: 5,64 with 13,8).
+- CR 88 p. 647 (lives cache leaf23) IMG: Thalen's apparatus; Nilson: weight for ScO below 90, "ne sera pas notablement inférieur au minimum" because the lines are sharp. This explains 160-180 (upper end 2 x 89.83 = 179.66).
+- CR 89 p. 419 (leaf31) IMG: atomicity sentence; footnote 13 per 100 scandine.
+- Faraday Lecture, J. Chem. Soc. 55, pp. 649-651, IMG (n664-n666). p. 650: beryllium, Brauner, "victory of the periodic law". p. 651: "in Nilson's hands".
+- K68 pp. 56, 74, 126-127 IMG (n58, n76, n128, n129).
+- Letopis pp. 242 and 265, page renderings: letters of 17 April NS and 16 April OS 1884; Nilson's congratulation; editors' judgment on beryllium.
+- Thorpe, Cleve Memorial Lecture, Memorial Lectures 1901-1913 (memoriallectures0002vari), pp. 94 and 109, OCR: born 10 Feb 1840, thirteenth child; chair of chemistry at Uppsala; died 18 June 1905.
+- Not opened: Berichte 11 (1878) 381 and 872; Chem. News 51, 121; Nilson in Berichte 12 and CR 91.
+
+## Report 45.8. `late-258.md`
+
+### Source work for section 25.8 (2026-12-22)
+
+Access "image" = page image read. "Machine text" = OCR or text layer only. JPC viewer n = page + 9; JCS viewer n = page + 15.
+
+#### Winkler, J. prakt. Chem. (2) 34 (1886), "Mittheilungen ueber das Germanium", image
+Item https://archive.org/details/sim_journal-fuer-praktische-chemie-1834_1886_34
+- p.177 /page/n186: start; discovery in argyrodite from "Himmelsfuerst Fundgrube".
+- p.178 /page/n187: eight analyses, constant shortfall of 7 %.
+- p.182, 183 /page/n191, n192: antimony confusion; Richter 25 Feb, Mendeleev (14.) 26 Feb, Meyer 27 Feb.
+- p.187, 188, 189: Weisbach, Th. Richter; composition (silver reads 74,72, NOT 74.12 as in the plan); formula 878,18.
+- p.196 /page/n205: Newlands, 20 May 1886, weight 73, paper of 30 July 1864 (second hand).
+- p.197, 198: prediction quoted from Ann. Chem. Suppl. 8, 200 (1872). p.197 does not say that fluorine or ethyl compounds were not yet made (report predict, 5.5, has this from OCR); claim left out.
+- p.201, 202, 203, 204: metal d 5,469; first weight 72,75; titration table; "Mittel 72,32"; Lecoq 72,28 (10 June 1886); Tiemann.
+- p.205, 206: specific heats; vapor densities. p.206 "Jodidmolekuel = 506,16"; p.227 /page/n236 prints Ge 72,32 + 4 J 506,12 = 578,44, so 506,16 is not the molecule (slip, origin undecided). Calculated densities 7,40 and 20,02 need a divisor 28.886 to 28.900, not 28.87.
+- p.212, 224: oxide 4,703 and analysis; chloride 86 deg, 1,887, 113,3.
+
+#### Mendeleev, Faraday Lecture, J. Chem. Soc. Trans. 55 (1889), image
+Item https://archive.org/details/sim_journal-of-the-chemical-society-transactions_1889_55
+- pp. 634, 638, 648, 649 (footnote: dvi-tellurium), 650, 651, 652, 656.
+
+#### Brauner, same volume, pp. 382-411, image of pp. 382, 383, 409, 410, 411
+- tetrabromide Te 127.64; dibromide Br 54.658-55.14 (printed calc. 55.62, recomputed 55.61); p.411 "Tellurium is not a simple substance", syntheses 125-126; results communicated 6 June 1889.
+
+#### Letopis' zhizni i deyatel'nosti Mendeleeva (1984), image of pp. 248, 249, 282, 306, 473
+https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=(printed page + 1)
+- p.248: discovery *6 Feb; letters. p.249: telegram 17 Feb OS; meeting 7 Mar OS; Brauner letter *9 Mar.
+- p.282, p.306 n.12: Dewar read the lecture, *4 June 1889. p.473: death 20 January 1907 (OS).
+- p.266 (image): commentary on Mendeleev's first doubt (weights 160-165, eka-cadmium 155).
+
+#### Other
+- TU Freiberg page on Winkler (fetched by WebFetch, secondary): born 26 Dec 1838, professor 1873, years 1838-1904.
+  https://tu-freiberg.de/universitaet/geschichte/persoenlichkeiten-der-geschichte-der-bergakademie/clemens-alexander-winkler
+
+
+# PART 46. Late reports for the rewrite of chapter 27
+
+Copied on 2026-12-23. Each report holds the source facts that the writer of one section read on 2026-12-22 for the rewritten text. The earlier reports of this chapter are in PART 31. Where the two differ, the later one holds. The reviews (`ch27/REVIEW-*.md`) and the repair records (`ch27/FIXES-1.md`, `ch27/FIXES-2.md`) correct some of these statements; they have precedence.
+
+## Report 46.1. `late-271.md`
+
+### Late source facts from the writer of 27.1 (2026-12-22)
+
+For the writers of 27.4 and 27.8.
+
+#### Not opened
+- L. P. Wheeler, *Josiah Willard Gibbs* (1951, 2nd ed. 1952): the Internet Archive copy `josiahwillardgib0000lynd` is loan-only (access-restricted). Google Books gives snippet or no view. Not opened; not gone around.
+- R. G. Osterweis, *Trans. Conn. Acad.* 38 (1949), 103-149: no open copy found. Not opened.
+- So the records of June 1874, of the vote to print and the total cost are NOT read. No total cost was found.
+
+#### A. E. Verrill, the printing (NEW, open, image read)
+A. E. Verrill, "How the works of Professor Willard Gibbs were published", *Science* 61 (no. 1567, 9 January 1925), 41-42. DOI 10.1126/science.61.1567.41.c.
+Open scan: https://archive.org/download/sim_science_1925-01-09_61_1567/sim_science_1925-01-09_61_1567.pdf#page=21 (p. 41), #page=22 (p. 42). Page 42 seen as image.
+Type R (recollection, about 50 years later, by a member of the publication committee, president "during most of that period").
+Words on p. 42 (checked on the image):
+- "When Professor Gibbs presented his papers the academy had no regular publication funds, except the annual dues of the members—about 100 at that time."
+- "They were expensive to set up, owing to the complex mathematical formulae. Our funds were small. On nearly every occasion we had to go out and raise a subscription to pay the cost, partly among college men and partly among the business and professional men of New Haven."
+- "Two able mathematical professors were on the committee—Loomis and Newton. Both protested that they did not understand Gibbs's papers at all. One insisted that no man ever lived who could except Maxwell and he was dead."  WARNING: Maxwell died 5 November 1879, after both parts of the memoir were issued (June 1876, July 1878). The detail cannot belong to the time of printing.
+- "Therefore we raised the money and printed each paper as it came in."
+- Newton raised funds; Loomis headed one subscription list with $100.
+- Later, the VOTE in this account is about a reprint in Germany, not about printing: "Not long after the publication of his papers, Professor Gibbs asked me to request a vote of the academy at a regular meeting as to giving permission to somebody in Germany to reprint his papers there. ... The vote was put and the vote was unanimous in favor of giving permission." (p. 42; "Not long after" is vague: Ostwald's request is of 1888, see the letters.) Useful for 27.8.
+
+#### M. J. Klein, Physics Today, September 1990 (type R/H; file lives/physics-gibbs.pdf, PDF page = printed - 38)
+Link: https://terpconnect.umd.edu/~cjarzyns/CHEM-CHPH-PHYS_703_Spr_20/resources/Physics-of-Gibbs-in-his-time.pdf#page=N (N = PDF page). Access: printed pp. 40-44 (PDF 2-6) were also seen as page images, so the words of p. 41 (salary, Bowdoin, Johns Hopkins, Dana) are checked. pp. 45 and 47 (Rayleigh) were read in the text layer only: render PDF 7 and 9 before you quote.
+- p. 41 (PDF 3): official record of the appointment has "without salary"; Yale Corporation 13 July 1871 (p. 40). Bowdoin offer 1873: $1800 a year and choice of the chair of mathematics or physics.
+- p. 41: JOHNS HOPKINS 1880: Gibbs "was on the verge of accepting a professorship"; then Yale offered a salary, two-thirds of what Hopkins would have paid; J. D. Dana wrote to him "Johns Hopkins can get on vastly better without you than we can" and "We can not." Klein's stated source for biography is Wheeler 1952 (secondary).
+- p. 44 (PDF 6): June 1874 regular meeting of the Academy, "the 20 or so members who were present heard a brief talk by Gibbs" on thermodynamics and chemical equilibrium (Klein's ref. 12 = Osterweis). Exchange of the Transactions with some 170 societies; copies to about 75 scientists.
+- p. 45 (PDF 7): RAYLEIGH 1892: Rayleigh urged Gibbs to expand, calling the memoir "too condensed and too difficult for most, I might say all, readers." Gibbs answered that it now seemed "too long" and showed a lack of a "sense of the value of time, of my own or others, when I wrote it." (secondary; the letters themselves not read.)
+- p. 47 (PDF 9): same letter of Gibbs to Rayleigh: "Just now I am trying to get ready for publication something on thermodynamics from the a priori point of view, or rather on 'Statistical Mechanics' ..." 
+
+#### Yale finding aid GEN MSS 1175 (type REC), https://ead-pdfs.library.yale.edu/584.pdf#page=9
+- Box 2, folder 57: Franklin Bowditch Dexter, 3 signed letters to Gibbs "concerning his salary as professor at Yale", 28 April 1880, 29 June 1880, 15 November 1893. Folder 59: Timothy Dwight, 2 letters on the same, 15 November 1893 and 25 January 1896. Letters not read; the list gives their dates and subject only. The 1880 dates agree with Klein's account of the salary offer.
+
+#### Gibbs to Ostwald, 11 December 1891 (letter 105, printed p. 124, PDF page 46 of the ACS bulletin 27-2), seen in the edition's text
+- Also says: the American Academy of Arts and Sciences (Boston) gave him its Rumford gold medal in 1880 for these papers.
+
+#### Osterweis, one more search (2026-12-22)
+Internet Archive item in.ernet.dli.2015.21414 is vol. XXXVII (1949): its full text shows that volume number and has no "Osterweis", "Gibbs" or "Sesquicentennial". Vol. 38 was not found. Stopped.
+
+## Report 46.2. `late-272.md`
+
+### Late source facts for 27.2 (2026-12-22)
+
+G2 = Transactions of the Connecticut Academy II, scan cache `surfaces/gibbs-academy2-main.pdf`, PDF page = printed + 26. Link: https://archive.org/download/transactionsconn02conn/transactionsconn02conn.pdf#page=N. Access: page images (rendered from the scan).
+
+| Page (#page) | What the page has |
+|---|---|
+| 340 (366), footnote | "An example of this is doubtless to be found at the critical point of a fluid." Cites Andrews, Phil. Trans. 159 p. 575. |
+| 382-383 (408-409), footnote | J. Thomson surface; "the latter relation is by no means determined by the former". |
+| 385 (411) | Interfaces left out of account; names "primitive surface" and "derived surface"; center of gravity begins here, ends p. 386. |
+| 387-388 (413-414) | Rolling double tangent plane (p. 387); dp/dt = (eta''-eta')/(v''-v') = r/[t(v''-v')] (p. 388). |
+| 389-391 (415-417) | Body in medium of constant P, T; inequality (e) on p. 390; stable case quoted p. 391; "parallel but not identical" p. 391. |
+| 392 (418) | Unstable and neutral cases; continuous and discontinuous changes. |
+| 393-396 (419-422) | Limit of absolute stability; Fig. 2; limit of essential instability; contact of the third order; critical conditions; sheet signature "34 ... Dec., 1873" at the foot of p. 395. |
+| 398 (424) | "as t is necessarily positive"; "surface of dissipated energy". |
+| 400-403 (426-429) | Available energy (p. 400), capacity for entropy (p. 401), Fig. 3 footnote, footnote on the word entropy (pp. 402-403), case with a medium (p. 403). |
+
+Klein, Physics Today, September 1990, p. 43 (PDF p. 5 of `lives/physics-gibbs.pdf`, page image): quotes the p. 340 footnote; "It seems to me that Andrews's discovery ... would have been just the sort of thing to capture Gibbs's attention". Type H.
+
+Also seen as images: G2 p. 379 (#page=405), signature line "32 ... Dec., 1873"; Gibbs to Ostwald, 11 December 1891, Bull. Hist. Chem. 27 (2002) p. 124 (modern transcription): "Vol II Part 2 ... was published in Dec 1873"; Andrews, Scientific Papers (1889), memoir pp. liv-lv, scans `lives/andrews-liv.jpg`, `andrews-lv.jpg`: Maxwell's clay model, November 1874.
+
+Not opened: James Thomson's 1871 paper.
+
+## Report 46.3. `late-273.md`
+
+### Late source work, section 27.3 (2026-12-22)
+
+#### Item 5: Harman III, letters 564 and 567 (July 1875): not opened
+No open edition of the volume was found. The frontmatter plate list is open (already in the lives report). Not gone around.
+
+- Secondary, open access: M. Friedman and K. Krauthausen, "How to Grasp an Abstraction ... Introduction" (Springer 2022), https://link.springer.com/chapter/10.1007/978-3-030-97833-4_1 , section II, quotes part of Maxwell to Andrews, 15 July 1875, from Garber, Brush and Everitt (1995) pp. 247-248. Web text. It names Gibbs, the three coordinates, the lack of entropy data, and "a fictitious substance". Used as secondary.
+- The sentences of the same letter on plaster and grazing sunlight were seen only on Wikipedia (from Garber et al. p. 248) and eoht.info. Not quoted.
+- Cambridge Digital Library PH-CAVENDISH-P-00094 (record text): sketch enclosed with the 15 July letter; lines found by holding the model to the sun. Harman III pp. 236-238 cited there.
+- The 8 July letter to James Thomson: text seen only on tertiary pages. Not used.
+- Unread lead: eoht.info quotes Alexander Freeman to Gibbs, 18 February 1875, on the clay model, citing Gibbs's Scientific Correspondence p. 86 (Beinecke). Yale finding aid lists Freeman letters 1875-1890, b. 2 f. 64. Not used. eoht.info has transcription errors.
+
+#### Read on image
+- Knott 1911 pp. 114-115, https://archive.org/details/lifescientificwo00knotrich (images n135, n136). Maxwell to Tait, 1 Dec. 1873, p. 115: "It is only lately under the conduct of Professor Willard Gibbs that I have been led to recant an error which I had imbibed from your θΔcs, namely that the entropy of Clausius is unavailable energy, while that of T' is available energy. The entropy of Clausius is neither one nor the other. It is only Rankine's Thermodynamic Function...." Note 4 of Knott explains Tait's use. Type R. The letter names no paper of Gibbs.
+- Maxwell, Scientific Papers II, No. LXXVI, pp. 498-500, "From the Proceedings of the Cambridge Philosophical Society, Vol. II, 1876": https://archive.org/details/scientificpapers02maxwuoft/page/n523/mode/1up (p. 498), n524 (p. 499). Pp. 498-499 image, p. 500 machine text. This is NOT shown to be the South Kensington address: the plan's description ("conference paper of May 1876") does not fit. It does not print the equality of potentials as a numbered condition; p. 499 states that theta, p, mu_1..mu_n must have the same values in all parts. For 27.4.
+- Maxwell, Theory of Heat 4th ed., p. 203: node-couple curves traced with a greased sheet of glass rolled on the model (image). Pp. 197-198 sunlight (image). The print does not speak of a horizontal ray.
+- Nature 11, p. 359 (4 March 1875), image: the Gibbs paragraph of the Chemical Society lecture.
+- Gibbs to Lodge, 8 January 1887, Scientific Papers I, p. 408 (image): commendation of the potential.
+- Campbell and Garnett pp. 396-397, 575 (image); Andrews memoir pp. liv-lv (image); Boynton, Nature 61 p. 414 (image); Bumstead p. xvi (image).
+- Gibbs to Ostwald, 11 Dec. 1891 (ACS Bulletin 27-2, PDF p. 46, machine text of the born-digital file): advance sheets and South Kensington.
+- National Museums Scotland article (web): five or more casts; Tait 1878; Chrystal; quotes a Nature review of 14 February 1907 signed C.G.K. ("six at least"), secondary.
+
+#### Not read
+- The Conferences volume of South Kensington 1876 (p. 145 per Gibbs).
+
+## Report 46.4. `late-274.md`
+
+### Section 27.4: source facts read on 2026-12-22
+
+Source: Gibbs, Trans. Conn. Acad. III, scan cache, folder ch27, equilibrium/t-vol3-main.pdf, PDF = printed page + 20. Link base: https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=N. Access: page images.
+
+- Pages read as images: 108-134, 138-140, 149, 150, 162-172, 248.
+- Further dated sheets seen: p. 121 and p. 129 "October, 1875"; p. 169 "January, 1876" (beside the known p. 113).
+- p. 248 errata, read: "Page 167, formula (168), for m1 read mu1." and "formula (169), for m1, . . . mn-1 read mu1, . . . mun-1." Third erratum: p. 239, (333), C/t read C/(a2 t).
+- With (168) and (169) as first printed, the conditions after (166) do not test two substances against each other. 3x3 counterexample in ch27/ep274.md, section 9 of Work.
+- pp. 126-128: multiplier argument. p. 126 footnote names Lagrange's method. The signs in (44) and (45) are unclear in this scan, also at 300 dpi; not quoted.
+- pp. 112-115: sufficiency and necessity; quoted in the section.
+- p. 117 prints "substracted".
+- p. 140: "it is only differences of energy and of entropy that can be measured, or indeed, that have a physical meaning".
+- M. J. Klein, Physics Today, September 1990, p. 44 (lives/physics-gibbs.pdf, PDF p. 6), image: June 1874 meeting, "the 20 or so members who were present". Osterweis 1949 not opened.
+- ACS Bulletin 27(2), p. 124, image: letter 105, "a few advance sheets".
+- Printing of the memoir: Verrill 1925, as recorded in late-271.md; paraphrased, not quoted.
+
+## Report 46.5. `late-275.md`
+
+### Late source facts for section 27.5 (read 2026-12-22)
+
+Access: IMG = page image seen; TEXT = web transcription or machine text.
+
+#### Massieu's life
+- TEXT, H. E. Nivoit, "Notice sur la vie et les travaux de M. Massieu", Annales des mines, 9th series, 11 (1897), http://www.annales.org/archives/x/massieu.html (with the funeral speeches of 1896; transcription, printed journal not seen).
+  - François-Jacques-Dominique Massieu, born Vatteville (Seine-Inférieure) 4 August 1832; father died before his birth.
+  - Ecole Polytechnique 1851; Ecole des Mines; Privas 1856; Saint-Etienne March 1857; Caen 1859.
+  - Two doctoral theses, Sorbonne, 19 August 1861 (Lamé, Delaunay, Puiseux).
+  - Rennes from October 1861: mineralogical sub-district and course of geology and mineralogy at the Faculty of Sciences; professor by decree of 13 August 1864. This is the post of 1869.
+  - Paris 1886; inspector general of mines 21 December 1887; honorary professor 9 February 1889; died 5 February 1896; buried at Vatteville.
+  - "Il est probable" that Athanase Dupré encouraged the work on thermodynamics.
+  - Nivoit dates the presentation of the memoir to 1870; CR 69 shows October 1869.
+  - A library authority record (seen in a search summary only) gives 1 August as the birth day; not used.
+
+#### The judgment of the memoir
+- IMG, D. CR 69, p. 858 (https://archive.org/download/comptesrendusheb69acad/comptesrendusheb69acad.pdf#page=864): committee Combes, Regnault, Bertrand.
+- IMG, D. CR 71, issue of 25 July 1870, pp. 257-260, report (Bertrand reporting): https://archive.org/download/comptes-rendus-hebdomadaires-academie-des-sciences_1870-07-25_71_4/comptes-rendus-hebdomadaires-academie-des-sciences_1870-07-25_71_4.pdf#page=13
+  - p. 257: title of the memoir as in the plan (verified).
+  - p. 258: final formulas H = TS - U, dH = S dt + A p dv ("définitivement adoptées par M. Massieu").
+  - p. 259: comparison with the service of Clausius (quoted in the text).
+  - p. 260: approval and insertion in the Recueil des Savants étrangers, adopted.
+
+#### The longer memoir
+- IMG, D. Gibbs, abstract, Amer. J. Sci. (3) 16 (1878), 441-458, in Scientific Papers I, p. 358 footnote (https://archive.org/download/bub_gb_-neYVEbAm4oC/bub_gb_-neYVEbAm4oC.pdf#page=388): title, "Mém. Savants Etrang., t. xxii", report in CR 71 p. 257, and "M. Massieu appears to have been the first to solve the problem ... by means of a single function."
+- H. R. Balian, C. R. Physique 18 (2017) 526-530, https://doi.org/10.1016/j.crhy.2017.09.011: vol. XXII (1876), pp. 1-92; Massieu followed Bertrand's advice in changing to H = T psi.
+- The memoir itself was not opened: no copy found outside Gallica in an archive search. What Massieu says there of the choice of variables is therefore open. In CR 69 p. 860 he says that v,t for superheated vapour "conduirait à des expressions peu maniables".
+
+#### Other new readings (IMG)
+- Gibbs III p. 144 footnote (what is not fundamental); p. 148 "heat function for constant pressure" (the plan says p. 147); p. 159 footnote (Gibbs's own reservoir bodies for constant T, P); pp. 145-147 (105)-(117); p. 1060 of CR 69 ("ce qui n'a lieu que pour les gaz").
+
+#### Not found
+- An early print with the names Gibbs-Duhem or Gibbs-Helmholtz (not searched further; the text says "a later name").
+- Klein 1990: no mention of Massieu found in the machine text of the file.
+
+## Report 46.6. `late-276.md`
+
+### Section 27.6, late source work (2026-12-22)
+
+"Image" = page image seen. "Text" = machine text of the scan only.
+
+#### Water (item 6)
+James Thomson, "A Quantitative Investigation of certain Relations between the Gaseous, the Liquid, and the Solid States of Water-Substance", Proc. R. Soc. 22; received 20 June 1873, read 11 Dec. 1873.
+https://archive.org/download/philtrans06260824/06260824.pdf (PDF page = printed page - 26)
+- p. 27 (image): date, title, three curves; p. 28 (image): "which may be called the triple point"; footnote of caution.
+- p. 29 (text): sketch; melting line drawn with the fall exaggerated.
+- p. 31 (image): Regnault's 606.5 thermic units; fusion "about 78 or 79"; 606/(79+606) = 1/1.13.
+- p. 32 (text): Regnault's French remark (curve too low from 0 to -16 deg; numbers raised).
+- p. 34 (image): Tables I and II, Regnault formulas (D) water and (E) ice, -3 to +3 deg C. 0 deg: 4.600 and 4.610. The tables print no unit; millimeters of mercury is Regnault's unit (p. 35 speaks of millimeters).
+- p. 35 (image): Table III, ratios 1.06 ... 1.13; "about 1.09 or 1.10" at the freezing point. 437/385 = 1.135, printed 1.13.
+- No uncertainty printed. Regnault 1847 itself not opened.
+
+#### Common salt and water (item 6)
+F. Guthrie, "On Salt Solutions and Attached Water" (continued), Proc. Phys. Soc. London, vol. 2 by the archive's label.
+https://archive.org/download/proceedings-of-the-physical-society_1875-06-12_2/proceedings-of-the-physical-society_1875-06-12_2.pdf (PDF page = printed page for pp. 53-60)
+- p. 53 (image): start of the part. p. 54 (text): a solution of cryohydrate strength solidifies as a whole.
+- p. 55 (image): "subcryohydrate, Na Cl 2 H2O (?)". p. 58 (image): method; mean of four or five readings.
+- p. 59 (image): Table XVI, ice line and cryohydrate 23.6 percent, -22.0 deg C; difference from Kremers seldom above 0.3 percent (solubilities).
+- p. 60 (image): cannot say "within two or three degrees" the range of subcryohydrate and NaCl.
+- p. 1 (image): communicated 12 June 1875; printing date of the continuation (pp. 53-60) not found; a paper before it was read in March 1876.
+- G3 p. 145 (image): sheet 19, "January, 1876"; it holds p. 152.
+- No uncertainty printed for temperatures. Open tube in air: atmospheric pressure, no vapor phase held in equilibrium (this book's reading of the method).
+
+#### The rule's later use
+P. Duhem, Josiah-Willard Gibbs a propos de la publication de ses Memoires scientifiques (Paris, 1908).
+https://archive.org/download/josiahwillardgib00duheuoft/josiahwillardgib00duheuoft.pdf (PDF page = printed page + 4)
+- p. 22 (text): chapter gives no example for the definition (Gibbs p. 153 does give two).
+- pp. 23-24 (image): van der Waals pointed Bakhuis Roozeboom to Gibbs; Roozeboom 1886; the sentence on "perspicacite".
+- p. 25 (image): Konovalov 1881; Gibbs 1876 "en trois lignes" (footnote: reprint vol. 1 p. 99, image checked: the equal-composition passage).
+
+#### Gibbs pages seen as images
+G3 pp. 117, 150, 152-157, 187-190, 248 (errata: none on these pages). Klein p. 44 (image).
+
+#### Not opened
+Regnault 1847; Konovalov 1881; Roozeboom 1886.
+
+#### Repair pass (reviews A2, B2)
+
+- Proc. Phys. Soc. 2, pdf p. 1 (image): "Communicated June 12, 1875" stands on part III. p. 53 (image): part IV opens without a reading date.
+- Phil. Mag. series 5, vol. 1, No. 5, May 1876, from p. 354 (machine text, https://archive.org/details/londonedinburgh511876lond): part IV again, Table XVI.
+
+## Report 46.7. `late-277.md`
+
+### Late source facts for 27.7
+
+Archive items: Rayleigh in `londonedinburg4491875lond` (PDF page = printed page + 14); Gibbs in `transactionsconn03conn` (PDF page = printed page + 20). All read as page images.
+
+#### 1. Rayleigh 1875
+
+- Lord Rayleigh, M.A., F.R.S., "On the Work that may be gained during the Mixing of Gases", Philosophical Magazine, series 4, vol. 49, No. 325, April 1875, article XXXIV, pp. 311-319 (the text ends on p. 319). https://archive.org/download/londonedinburg4491875lond/londonedinburg4491875lond.pdf#page=325
+- The date "Cambridge, March 10, 1875" on p. 311 closes the article before. It is not Rayleigh's date.
+- Devices: condensation of steam out of hydrogen (pp. 312-313); absorption of carbonic anhydride by quicklime (p. 313); vertical column under gravity (pp. 314-317). No wall that passes one gas in pp. 311-319. The plaster plug (p. 311) is the opening observation.
+- Result: p. 312 in words (quoted in the section); eq. (6) p. 317, W = (P1+P2) log[(v1+v2)^(v1+v2) / (v1^v1 v2^v2)]. No entropy, no temperature symbol.
+- Same composition: p. 314, "there is, of course, no possibility of doing work"; p. 316, "W vanishes". He has no sentence on "two gases of the same kind".
+- Last pages (318-319): the work is "in general small"; more for a scarce ingredient.
+
+#### 2. Gibbs cites Rayleigh in 1876, not first in 1878
+
+- G3 p. 220, footnote: "This result has been given by Lord Rayleigh, (Phil. Mag., vol. xlix, 1875, p. 311). It will be observed that equation (279) might be deduced immediately from this principle in connection with equation (260) which expresses the properties ordinarily assumed for perfect gases." https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=240
+- The page is on the signature dated April 1876 (pp. 217-224), before the mixing pages 227-229. Those pages are on the next sheet, pp. 225-232, dated May 1876 (foot of p. 225). The plan's 'April 1876 (p. 217)' is not the date of the mixing pages.
+- This corrects the plan's "no tie found for 1876" (part 27.7, item 3). The citation does not date Gibbs's reading.
+- The plan's part on 27.8 is affected: p. 510 refers back to "page 217, (see also page 220,)".
+
+#### 3. What p. 510 says
+
+- The equality of the work of mixing with the separate expansion, credited to Rayleigh. It does not mention a selective wall. In the section the wall arrangement is called this book's.
+
+#### 4. Other pages
+
+- G3 pp. 219-220 give the argument that the final temperature equals the initial one.
+- G3 p. 215 (the rule), p. 216 ("provisionally"), p. 218 (law of Dalton), p. 219 (converse).
+
+## Report 46.8. `late-278.md`
+
+### Late source facts from the writer of 27.8 (2026-12-22)
+
+All read as page images unless stated. G3 PDF page = printed + 20. Reprint of 1906 = printed + 30. H viewer pn = page + 15.
+
+#### Gibbs, G3 pp. 503-520
+- p. 511 (sheet dated June 1878): cites "MM. Helmholtz and Moser", Annalen, N.F. III, February 1878.
+- p. 511: gravity work is negative when hydrogen goes from denser to rarer; t d(eta)/de "as a very close approximation".
+- pp. 515-517: Favre, six cells plus one electrolysis (34825, 2113, 36938). All six rows close. p. 516 footnote: for Cd the measured total is 7968 cal.
+- p. 517 footnote: Favre's memoir of 1877 omits the heat absorption for this Zn-Pt cell and the Cd cell.
+- p. 519 footnote: Raoult, bismuth: 885 cal per equivalent, predicted 0.037 Daniell, observed 0.002.
+
+#### Gibbs to Lodge, reprint pp. 406-412
+- 8 January 1887 (p. 407): copies of the First Part "long been exhausted".
+- 21 November 1887: (1)-(11); E there is V'-V''; "which is Helmholtz's equation"; cites Berlin 1882 pp. 24, 25.
+
+#### Helmholtz 1882, pp. 22-39
+- Print faults: p. 29 extra d(vartheta); (1k), (1l) used on p. 32 and p. 34; p. 35 sign in dW = dF - J d(sigma); p. 26 minus sign. No citation of Gibbs found.
+- p. 26 footnote cites Clark as Proc. Roy. Soc. XX, 444 (not Phil. Trans. 164, as the plan guessed). Not opened.
+- The added paragraph on the parameters: Planck 1902, p. 36.
+
+#### Ostwald-Gibbs, Bulletin 27(2)
+- Editors' note 32: the letter Ostwald translated (no. 97) is that of 21 November 1887, Z. physik. Chem. 3 (1889) 159-163. Gibbs's letter 105, P.S., says "one of which you translated".
+
+#### Nature 46, 14 July 1892, p. 245
+- Unsigned notice. On the cell theory: "distinctly for the first time ... Von Helmholtz's theory, which differs from that given by Prof. Gibbs only in the greater fulness of detail, was not published till 1882."
+- Ostwald "had the benefit of the author's revision"; a few obvious corrections.
+
+#### Not opened
+Favre; Raoult; Moser; Sainte-Claire Deville; Clark; British Association Reports 1886 and 1888; Z. physik. Chem. 3; Wheeler; Rayleigh's letters of 1892 (Klein p. 45 only); title leaf of 1892; German originals of Ostwald's letters.

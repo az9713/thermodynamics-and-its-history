@@ -334,7 +334,7 @@ def two_walls():
     ax.set_xlim(-0.08, 2.1)
     ax.set_ylim(-0.55, 3.1)
     ax.axis("off")
-    for row, (shift, title) in enumerate(((0.0, "B inside A: the mixture"), (0.5, "B half drawn out"),
+    for row, (shift, title) in enumerate(((0.0, "A and B coincide: the mixture"), (0.5, "B half drawn out"),
                                           (1.0, "B drawn out: two gases apart"))):
         base = 2.2 - row * 1.05
         h = 0.56

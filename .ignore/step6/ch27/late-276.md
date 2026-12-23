@@ -36,3 +36,8 @@ G3 pp. 117, 150, 152-157, 187-190, 248 (errata: none on these pages). Klein p. 4
 
 ## Not opened
 Regnault 1847; Konovalov 1881; Roozeboom 1886.
+
+## Repair pass (reviews A2, B2)
+
+- Proc. Phys. Soc. 2, pdf p. 1 (image): "Communicated June 12, 1875" stands on part III. p. 53 (image): part IV opens without a reading date.
+- Phil. Mag. series 5, vol. 1, No. 5, May 1876, from p. 354 (machine text, https://archive.org/details/londonedinburgh511876lond): part IV again, Table XVI.

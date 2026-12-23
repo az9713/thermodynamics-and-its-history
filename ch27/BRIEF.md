@@ -4,7 +4,7 @@ The first version of this chapter was short. The rewrite brings it to the depth 
 
 Read first, in this order: `CH27-PLAN.md`, last part "Rewrite of 2026-12-22": the page rules, your section in full, then overlaps, symbols, traps, source work and faults; then `ch27/CH27-FRAME.md` (symbols), your section in `ch27/chapter27.md` (the present reader text), then the rows of the reports that the plan names. The reports are `.ignore/step6/ch27/ch27-surfaces.md`, `ch27-equilibrium.md`, `ch27-mixing.md`, `ch27-lives.md`. Where the plan and a report differ, follow the plan. Defects that the reviews found (`ch27/REVIEW-A.md`, `REVIEW-B.md`, `FIXES.md`) must not return.
 
-The scans are in `~/AppData/Local/Temp/claude/s/ch27/`; the plan has the file and the page offset of each source. If a page is gone, open it at the link of the report. If a site refuses a request, or a book is only on loan, do not go around it. No Gallica pictures.
+The scans are in the temporary folder `claude/s/ch27/`; the plan has the file and the page offset of each source. If a page is gone, open it at the link of the report. If a site refuses a request, or a book is only on loan, do not go around it. No Gallica pictures.
 
 Source work of your section in the plan is yours. Write what you found, with page, link and access (image or machine text), in `.ignore/step6/ch27/late-27k.md`. If you cannot open a source, leave the claim out and say so in your report. Do not edit the four reports.
 

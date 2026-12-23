@@ -17,7 +17,7 @@ The units are those of the list at the head of the chapter unless a row or the t
 | Symbols | Meaning in this section |
 |---|---|
 | $\mathsf A$; $\epsilon$; $C$ | The set of homogeneous states; Gibbs’s letter for energy; the set of possible mean states. |
-| $\ell,\ell_0,a,b,c$; $L$ | Affine functions and their constants; the energy difference of a two-state trial. |
+| $\ell,\ell_0,a,b,c$; $L$ | Affine functions and their constants; the expression with multipliers whose variations vanish. |
 | $\sigma,\sigma_f$; $\theta,\varepsilon$; $g$ | Greatest entropy at given energy and volume; auxiliary numbers; a convex function, later an energy coordinate. |
 | $h,y$; $E,P,P_n,Q_n,N,N_n$; $i$ | Offsets from a point; sets, points and normal vectors of the proof of the supporting plane; an index. |
 | $\Lambda_u$; $\omega,\omega_n$; $\varphi_n$; $\varsigma$ | Matrix of second derivatives of $u$; unit directions; a difference along a chord; the entropy along an isotherm. |
@@ -40,7 +40,7 @@ The units are those of the list at the head of the chapter unless a row or the t
 | Symbols | Meaning in this section |
 |---|---|
 | $\epsilon$; $Z,z,z_0$; $q,\tau$ | Gibbs’s letter for energy; the set of allowed states and states in it; heat added along a path and the parameter of a motion. |
-| $\lambda,\varepsilon$; $N$ | Size of a variation; a small number; also a normal vector in the separation proof. |
+| $\lambda,\varepsilon$; $N$ | Size of a variation; a small number; a neighborhood of $z_0$, and in the separation proof a normal vector. |
 | $k$; $a,b,h,i,j$; $\mathcal A,\mathcal P$ | Number of parts; indices and, for $b$, a trial body; the sets of parts where a substance is actual and where it is only possible. |
 | $\nu,\nu_{j\rho}$; $\xi_\rho$; $\rho$ | The coefficients as a whole and for reaction $\rho$; its extent; its label (in $\rho_i$, a mass per unit volume). |
 | $A_{je},e,\lambda_e$ | Atoms of element $e$ in species $j$; an element; its potential. |
@@ -107,7 +107,7 @@ The units are those of the list at the head of the chapter unless a row or the t
 - **The models (§27.3).** The days on which Maxwell sent the cast and Gibbs received it are not known. Letters 564 and 567 of the edition of Maxwell’s letters were not opened, so the words of July 1875 are second hand. The words of the South Kensington address of 1876 were not read.
 - **The memoir (§27.4).** The minutes of the Connecticut Academy of June 1874 were not opened, and no total cost of the printing was found. The day on which Maxwell received an advance sheet is not established. Some signs in equations (44) and (45) are unclear in the scan.
 - **Massieu (§27.5).** His memoir of 1876 was not opened, so what it says of the choice of variables is open. Nivoit was read in a web transcription. No early print with the names Gibbs–Duhem or Gibbs–Helmholtz was found.
-- **The phase rule (§27.6).** The memoir of Regnault, the paper of Konovalov and Roozeboom’s work of 1886 were not opened. No printing date was found for the continuation of Guthrie’s paper, and he prints no uncertainty for his temperatures. The solid that he called a subcryohydrate is not identified here by later data.
+- **The phase rule (§27.6).** The memoir of Regnault, the paper of Konovalov and Roozeboom’s work of 1886 were not opened. No reading date was found for the part of Guthrie’s paper that holds Table XVI, and he prints no uncertainty for his temperatures. The solid that he called a subcryohydrate is not identified here by later data.
 - **Mixing (§27.7).** The date on which Gibbs read Rayleigh’s paper is not known.
 - **The cell (§27.8).** The papers of Favre, Raoult, Moser and Sainte-Claire Deville, Clark’s paper in the *Proceedings of the Royal Society*, the two British Association volumes, the printing of the Lodge letter in the *Zeitschrift für physikalische Chemie* and the title leaf of 1892 were not opened. The German words of Ostwald’s letters were not seen. Rayleigh’s letters of 1892 are known through Klein. Helmholtz’s original voltage series and temperature calibration were not available.
 - **Print history.** The changes of single symbols between the print of 1876 and the edition of 1906 were not collated.
@@ -168,7 +168,7 @@ $$
 
 Integration gives $\mu_1=\mu_1^{0}+a\log(1-z)+bz^2$. The constant $\mu_1^0$ is the value that this formula approaches as $z\to0$, the potential of pure water. The data on $\mu_2$ do not give it.
 
-**Solution 27.6.** The species are NH₄Cl, NH₃ and HCl, so $N_{\rm s}=3$. There is one reaction, $R_{\rm r}=1$, and $n=N_{\rm s}-R_{\rm r}=2$. The phases are the solid and the gas, $r=2$. (a) By (27.311) the count without further restriction is $D=n+2-r=2$. All the gas comes from the solid, so the mole fractions of NH₃ and HCl are equal. This is one further equation among the variables, and one variable remains: $D=1$. At each temperature the pressure is fixed. (b) With extra ammonia the two fractions are independent again, and $D=2$. The argument assumes that the two added equations are independent of those already counted.
+**Solution 27.6.** The species are NH₄Cl, NH₃ and HCl, so $N_{\rm s}=3$. There is one reaction, $R_{\rm r}=1$, and $n=N_{\rm s}-R_{\rm r}=2$. The phases are the solid and the gas, $r=2$. (a) By (27.311) the count without further restriction is $D=n+2-r=2$. All the gas comes from the solid, so the mole fractions of NH₃ and HCl are equal. This is one further equation among the variables, and one variable remains: $D=1$. At each temperature the pressure is fixed. (b) With extra ammonia the two fractions are independent again, and $D=2$. The argument assumes that the reaction condition and the equality of the two mole fractions are independent of the conditions already counted.
 
 **Solution 27.7.** The mole fractions are $\tfrac14$ and $\tfrac34$. By (27.363),
 
