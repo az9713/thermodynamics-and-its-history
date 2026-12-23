@@ -1,4 +1,4 @@
-# HANDOFF — resume point for the history book
+# HANDOFF — resume point for `thermodynamics-and-its-history`
 
 **Read this file first in each new session.** The standing rules are in `~/.claude/CLAUDE.md`, which loads automatically. This repository has no `CLAUDE.md` of its own. Old states are in `HANDOFF-HISTORY.md`; do not resume from that file.
 
@@ -8,7 +8,7 @@
 - Subject: heat, steam and atoms, from Boyle 1662 to the Solvay conference of 1911. Two threads are woven together: a documented history of the people, and a post-graduate textbook with each step of each proof. The book has no title.
 - Size: 2,770,753 words with formulas and notes, 3,314 numbered equations, 6,248 notes.
 - Last work: Chapters 25, 26 and 27 rewritten (`ec062d7`, `244dee8`, `ea784ca`), the citation of (27.363) in Chapter 35 corrected (`ad1a506`), the git history rewritten, `DEVELOPMENT-JOURNEY.md` extended (`df6e74c`).
-- Git: one branch, `main`, in a private GitHub repository. GitHub Pages is off. This file is tracked and pushed.
+- Git: one branch, `main`, in the private GitHub repository `thermodynamics-and-its-history`. The owner chose this name on 2026-12-23; the old name was `my-history-book`. The local folder is still `my_history_book`, because 139 tracked files, 49 of them Python scripts, use that path. GitHub Pages is off. This file is tracked and pushed.
 - Only on the owner's computer: most raw source notes in `.ignore/` (37 MB, ignored by git), and the backup of the old history.
 
 **Git history.** On 2026-12-23 personal data was removed from all old commits, and each commit number changed. Commit numbers in the files are the new ones. Do not push an old clone: make a new one. Three places still hold the old data:

@@ -1,7 +1,7 @@
 # Development Journey — "Heat, steam and atoms, 1660 to 1911", a 39-chapter history and textbook made with agents
 
 **Dates:** 2026-12-09, 07:48 to 2026-12-23, 10:50 (local time; the first prompt and the request for this version)
-**Deliverable:** `ch01/chapter01.html` to `ch39/chapter39.html` in this private repository. The book has no title and no start page.
+**Deliverable:** `ch01/chapter01.html` to `ch39/chapter39.html` in this private repository, `thermodynamics-and-its-history`. The book has no title and no start page.
 **Brief:** the first prompt, word for word, with one local path removed:
 
 > "read everything in [an earlier textbook project]. then propose 20 book topics that exceed the scope of the [earlier] project. need not be science and can span multiple domains."
@@ -284,7 +284,7 @@ The files and the old commits held home-folder paths, a first name, an email add
 
 ### 7.7 Human decisions on the last day
 
-The owner decided on the rewrites, on the history, and on the end of the project: "commit and push everything to repo. we need to close this project". Because of the word "everything", I set aside an earlier rule and also committed eight leftover working files from the main folder. The owner also reduced the number of agents: "At a good time, please change the number of agents to 5." No agent was working at that time, so this limit is a rule for later work.
+The owner decided on the rewrites, on the history, and on the end of the project: "commit and push everything to repo. we need to close this project". Because of the word "everything", I set aside an earlier rule and also committed eight leftover working files from the main folder. The owner also chose a new name for the repository, `thermodynamics-and-its-history` (before: `my-history-book`). I had suggested `heat-steam-atoms`. The owner refused it: "no. this book started as thermodynamics + its history." The local folder keeps its old name, because scripts and plans use that path. The owner also reduced the number of agents: "At a good time, please change the number of agents to 5." No agent was working at that time, so this limit is a rule for later work.
 
 ## 8. Verification
 
