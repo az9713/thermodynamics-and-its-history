@@ -1,6 +1,6 @@
 ﻿"""Download helper: dl.py text ID | dl.py pn ID | dl.py img ID LEAF [W] | dl.py meta ID. Output to the scratch folder."""
 import re, sys, os, urllib.request
-SCR = "~/AppData/Local/Temp/claude/s/ch22/law1860/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch22/law1860/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120 Safari/537.36"}
 def ok(s):
     assert re.fullmatch(r"[A-Za-z0-9._-]+", s), s

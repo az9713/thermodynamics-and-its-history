@@ -2,7 +2,7 @@
 Run: python -X utf8 -I names.py   (last line PASS). OCR only: a count is a lower bound (OCR splits or garbles names); the page of a name is read on the image, see the page map."""
 import re
 
-D = "~/AppData/Local/Temp/claude/s/ch19/clausius/"
+D = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch19/clausius/")
 t3 = open(D + "sim_annalen-der-physik_1856_97_3/sim_annalen-der-physik_1856_97_3_djvu.txt", encoding="utf-8", errors="replace").read()
 t4 = open(D + "sim_annalen-der-physik_1856_97_4/sim_annalen-der-physik_1856_97_4_djvu.txt", encoding="utf-8", errors="replace").read()
 

@@ -4,7 +4,7 @@ Usage: python -X utf8 -I dl_pages.py FIRST_LEAF LAST_LEAF [width]
 import sys, os, time, urllib.request
 
 ID = "histoiredelacad80hist"
-OUT = "~/AppData/Local/Temp/claude/s/ch07/memoir/img"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch07/memoir/img")
 os.makedirs(OUT, exist_ok=True)
 a, b = int(sys.argv[1]), int(sys.argv[2])
 w = sys.argv[3] if len(sys.argv) > 3 else "1000"

@@ -4,7 +4,7 @@ Usage: python -X utf8 -I dl.py txt ID  [-> SCRATCH/ID.txt]
        python -X utf8 -I dl.py meta ID
 Prints PASS on the last line."""
 import sys, os, urllib.request, json
-S = '~/AppData/Local/Temp/claude/s/ch08/lives/'
+S = (__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch08/lives/')
 os.makedirs(S + 'img', exist_ok=True)
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120 Safari/537.36'}
 

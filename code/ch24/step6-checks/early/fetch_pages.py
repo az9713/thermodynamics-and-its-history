@@ -1,7 +1,7 @@
 # fetch page images for task early (ch24). Usage: python -X utf8 -I fetch_pages.py bsb|ia ...
 import re, sys, time, urllib.request, os
 UA = {"User-Agent": "book-research-client/1.0"}
-OUT = "~/AppData/Local/Temp/claude/s/ch24/early"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch24/early")
 def get(url, dest):
     if os.path.exists(dest) and os.path.getsize(dest) > 1000:
         return "cached"

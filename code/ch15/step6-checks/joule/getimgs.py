@@ -1,6 +1,6 @@
 """usage: getimgs.py ID LEAF [LEAF...]  -> downloads page/leafN_w1300 jpg (or w1800) into scratch img/"""
 import sys
-sys.path.insert(0, "~/Downloads/my_history_book/code/ch15/step6-checks/joule")
+sys.path.insert(0, (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/code/ch15/step6-checks/joule"))
 import fetch
 ID = sys.argv[1]
 w = "1800"

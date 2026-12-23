@@ -4,7 +4,7 @@ usage: python -X utf8 -I fetch.py meta ID
        python -X utf8 -I fetch.py img ID LEAF [W]
 """
 import sys, os, json, urllib.request
-SCR = "~/AppData/Local/Temp/claude/s/ch15/joule"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch15/joule")
 UA = {"User-Agent": "Mozilla/5.0 (X11; research-client)"}
 
 def get(url, out=None, timeout=120):

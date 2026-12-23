@@ -6,7 +6,7 @@ Also checks the arithmetic of the numbers in Experiment II. Last line: PASS.
 """
 import json, re
 
-SCR = "~/AppData/Local/Temp/claude/s/ch08/davy/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch08/davy/")
 leaves = json.load(open(SCR + "leaftext.json", encoding="utf8"))
 T = [re.sub(r"\s+", " ", t.replace("\u017f", "s")) for t in leaves]
 

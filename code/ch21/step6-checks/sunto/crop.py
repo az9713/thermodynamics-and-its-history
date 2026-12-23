@@ -2,7 +2,7 @@
    region in fractions 0..1 of the page (before rotation). ROT in degrees (90 or 270) rotates the output image."""
 import sys, re, fitz
 from PIL import Image
-SCR = "~/AppData/Local/Temp/claude/s/ch21/sunto/img/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/sunto/img/")
 pdf, idx, out, z = sys.argv[1], int(sys.argv[2]), sys.argv[3], float(sys.argv[4])
 x0, y0, x1, y1 = [float(v) for v in sys.argv[5:9]]
 rot = int(sys.argv[9]) if len(sys.argv) > 9 else 0

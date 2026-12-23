@@ -6,7 +6,7 @@ Files go to ~/AppData/Local/Temp/claude/s/ch18/entropy/ID/ .
 Prints PASS on the last line when every request answered."""
 import sys, os, json, time, urllib.request
 
-ROOT = "~/AppData/Local/Temp/claude/s/ch18/entropy"
+ROOT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch18/entropy")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) history-book-research"}
 
 

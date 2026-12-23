@@ -1,7 +1,7 @@
 """Search a scratch OCR text. Usage: python -X utf8 -I find.py ID REGEX [CONTEXT] [MAXHITS]
 Prints line numbers (splitlines) and lines. Id validated."""
 import re, sys
-SCR = "~/AppData/Local/Temp/claude/s/ch20/forerunners/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch20/forerunners/")
 ID = sys.argv[1]
 assert re.fullmatch(r"[A-Za-z0-9._-]+", ID), ID
 pat = re.compile(sys.argv[2], re.I)

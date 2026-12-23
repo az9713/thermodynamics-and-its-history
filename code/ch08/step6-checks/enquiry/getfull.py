@@ -2,7 +2,7 @@
 import sys, urllib.request, os
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppData Chrome/120 Safari/537.36"}
 item, prefix = sys.argv[1], sys.argv[2]
-d = "~/AppData/Local/Temp/claude/s/ch08/enquiry/img/"
+d = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch08/enquiry/img/")
 for a in sys.argv[3:]:
     lf = int(a)
     out = f"{d}{prefix}_full{lf}.jpg"

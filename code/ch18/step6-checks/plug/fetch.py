@@ -4,7 +4,7 @@ Everything goes to the scratch folder SCR.
 """
 import sys, os, json, urllib.request, time
 
-SCR = "~/AppData/Local/Temp/claude/s/ch18/plug/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch18/plug/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120 Safari/537.36"}
 
 

@@ -1,6 +1,6 @@
 """Probe: does the signed Google Books page URL give a larger image with &w=? usage: python -X utf8 -I gb_probe.py LABEL W"""
 import re, sys, urllib.request, html
-SCR = "~/AppData/Local/Temp/claude/s/ch21/heats/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/heats/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)", "Accept-Language": "en"}
 label, w = sys.argv[1], sys.argv[2]
 assert re.fullmatch(r"P[A-Z]\d{1,4}", label) and re.fullmatch(r"\d{3,4}", w)

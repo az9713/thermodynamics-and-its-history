@@ -2,7 +2,7 @@
 Page of a hit: the nearest earlier OCR line that is only a page number or a running head with a number
 (approximate; stated as OCR)."""
 import re, pathlib
-p = pathlib.Path("~/AppData/Local/Temp/claude/s/ch20/lives/scientificpapers01joul.txt")
+p = pathlib.Path((__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch20/lives/scientificpapers01joul.txt"))
 lines = p.read_text(encoding="utf-8", errors="replace").splitlines()
 pats = {"Clausius": r"Clausius", "Kronig": r"Kr[oöéo]e?nig|Kroenig", "Herapath": r"Herapath", "Waterston": r"Waterston"}
 pagepat = re.compile(r"^\s*(\d{1,3})\s*$|^\s*(\d{1,3})\s+[A-Z][A-Za-z ,.']{5,}|[A-Z][A-Za-z ,.']{5,}\s+(\d{1,3})\s*$")

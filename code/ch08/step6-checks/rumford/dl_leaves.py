@@ -1,7 +1,7 @@
 """Download page images (leaves) from an archive.org item into the scratch folder.
 usage: dl_leaves.py ITEM FIRST LAST [width] [prefix]"""
 import urllib.request, sys, os, time
-S = "~/AppData/Local/Temp/claude/s/ch08/rumford/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch08/rumford/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) research-client"}
 item, a, b = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
 w = sys.argv[4] if len(sys.argv) > 4 else "w1400"

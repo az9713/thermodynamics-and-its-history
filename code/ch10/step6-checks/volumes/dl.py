@@ -1,7 +1,7 @@
 """Download IA page images: python -X utf8 -I dl.py ITEM leaf [leaf ...]  (saves to the scratch folder).
 Not a check script: a helper. Prints the saved paths."""
 import sys, os, urllib.request, time
-S = '~/AppData/Local/Temp/claude/s/ch10/volumes/img'
+S = (__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch10/volumes/img')
 os.makedirs(S, exist_ok=True)
 item = sys.argv[1]
 size = 'w1300'

@@ -1,7 +1,7 @@
 """Download helper: dl.py text ID | dl.py pn ID | dl.py meta ID | dl.py img ID LEAF[,LEAF] [W]. Output to the scratch folder.
 The last line prints PASS when every download worked."""
 import re, sys, os, urllib.request, time
-SCR = "~/AppData/Local/Temp/claude/s/ch22/viscosity/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch22/viscosity/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120 Safari/537.36"}
 def ok(s):
     assert re.fullmatch(r"[A-Za-z0-9._-]+", s), s

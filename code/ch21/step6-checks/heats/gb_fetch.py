@@ -4,7 +4,7 @@ URLs of the book page (method of ../sunto/gb_page.py, which found the route). Ad
 usage: python -X utf8 -I gb_fetch.py W LABEL [LABEL ...]   (LABEL like PA339; W 600 to 1600)
 Output: scratch/gb_<label>_w<W>.png ; prints PASS when every label gave an image."""
 import re, sys, time, urllib.request, html, os
-SCR = "~/AppData/Local/Temp/claude/s/ch21/heats/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/heats/")
 os.makedirs(SCR, exist_ok=True)
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)", "Accept-Language": "en"}
 W = sys.argv[1]

@@ -1,7 +1,7 @@
 """Download the OCR text (ID_djvu.txt) of archive.org items to the scratch folder.
 usage: python -X utf8 -I dlocr.py ID [ID ...]   Prints sizes and PASS."""
 import sys, os, urllib.request, time
-OUT = "~/AppData/Local/Temp/claude/s/ch10/lives/ocr"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch10/lives/ocr")
 os.makedirs(OUT, exist_ok=True)
 ok = True
 for item in sys.argv[1:]:

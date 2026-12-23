@@ -1,5 +1,5 @@
 import re, urllib.request, os
-OUT = "~/AppData/Local/Temp/claude/s/ch10/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch10/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 a = open(OUT + "s6a/b2168764x_djvu.txt", encoding="utf-8", errors="replace").read()
 print(len(a))

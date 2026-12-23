@@ -1,6 +1,6 @@
 """Phil. Mag. ser. 3 vol. 37 (1850): metadata, OCR text, page_numbers, leaf images of pp. 121 to 129. Prints PASS."""
 import json, os, time, urllib.request
-S = "~/AppData/Local/Temp/claude/s/ch16/freezing/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch16/freezing/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) book-research"}
 ID = "londonedinburg3371850lond"
 def get(url, dest, tries=3):

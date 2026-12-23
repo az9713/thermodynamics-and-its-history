@@ -1,4 +1,4 @@
-f = "~/Downloads/my_history_book/.ignore/step6/ch21/parts-sunto/06-pagemap-c.md"
+f = (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/.ignore/step6/ch21/parts-sunto/06-pagemap-c.md")
 t = open(f, encoding="utf-8", newline="").read()
 def sub(old, new):
     global t

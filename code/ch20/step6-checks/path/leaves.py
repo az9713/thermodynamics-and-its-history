@@ -3,7 +3,7 @@
   python -X utf8 -I leaves.py crop ID LEAF X0 Y0 X1 Y1 [ZOOM]   (fractions 0..1 of the image; output PNG in scratch)
 Ids validated. Output paths printed. PASS last."""
 import re, sys, os, urllib.request
-SCR = "~/AppData/Local/Temp/claude/s/ch20/path/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch20/path/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120 Safari/537.36"}
 def ok(s):
     assert re.fullmatch(r"[A-Za-z0-9._-]+", s), s

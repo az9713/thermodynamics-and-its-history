@@ -8,7 +8,7 @@ Files go to ~/AppData/Local/Temp/claude/s/ch19/clausius/ID/ .
 Prints PASS on the last line when every request answered."""
 import sys, os, json, time, re, urllib.request
 
-ROOT = "~/AppData/Local/Temp/claude/s/ch19/clausius"
+ROOT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch19/clausius")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) history-book-research"}
 OKID = re.compile(r"^[A-Za-z0-9._-]+$")
 

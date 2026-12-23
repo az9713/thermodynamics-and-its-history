@@ -3,7 +3,7 @@ Numbers read on page images (IMG). FLAG = printed value differs from computed va
 import re, sys
 from fractions import Fraction as F
 
-OCR = r"~/AppData/Local/Temp/claude/s/ch08/s6a/107032_djvu.txt"
+OCR = (__import__('os').path.expanduser('~') + r"/AppData/Local/Temp/claude/s/ch08/s6a/107032_djvu.txt")
 flags = []
 def chk(name, printed, computed, tol=F(1, 1000)):
     d = abs(F(printed) - F(computed))

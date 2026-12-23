@@ -3,7 +3,7 @@ usage: python -X utf8 -I viewer.py ID LEAF [LEAF ...]
 For each leaf N it downloads leafN_w1000.jpg and compares its MD5 with nK_w1000.jpg for K = N-20 .. N+20 and prints the K with the same bytes.
 Scratch: ~/AppData/Local/Temp/claude/s/ch22/lives/. Last line PASS (or an error)."""
 import re, sys, os, time, hashlib, urllib.request, urllib.error
-OUT = "~/AppData/Local/Temp/claude/s/ch22/lives/viewer/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch22/lives/viewer/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 os.makedirs(OUT, exist_ok=True)
 i = sys.argv[1]

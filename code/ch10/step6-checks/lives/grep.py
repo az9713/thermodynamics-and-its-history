@@ -9,7 +9,7 @@ a = int(sys.argv[4]) if len(sys.argv) > 4 else 350
 mx = int(sys.argv[5]) if len(sys.argv) > 5 else 8
 if not name.endswith(".txt"):
     name += "_djvu.txt"
-base = "~/AppData/Local/Temp/claude/s/ch10/"
+base = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch10/")
 path = base + "lives/ocr/" + name
 if not os.path.exists(path):
     path = base + "s6a/" + name

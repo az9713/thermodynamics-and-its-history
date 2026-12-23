@@ -1,7 +1,7 @@
 """ocr_search_names.py: count the names of persons in the OCR of the paper of 1867 (Phil. Trans. 157, pp. 49 to 88), case-insensitive,
 tolerating the OCR's misreadings. Prints the counts and the line numbers in the extract. Last line PASS."""
 import re
-P = "~/AppData/Local/Temp/claude/s/ch22trans/p1867_ocr.txt"
+P = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch22trans/p1867_ocr.txt")
 t = open(P, encoding="utf-8").read()
 # the paper ends at the head of the next paper (Wilde)
 end = t.find("Esperimental im Mapetion")

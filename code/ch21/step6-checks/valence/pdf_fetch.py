@@ -3,7 +3,7 @@ usage: python -X utf8 -I pdf_fetch.py URL OUTNAME [ZOOM]
   writes scratch/OUTNAME.pdf and scratch/OUTNAME_pN.png (N from 1), prints the page count, the text length per page and the first 150 chars.
 Last line PASS."""
 import re, sys, os, urllib.request, urllib.parse
-OUT = "~/AppData/Local/Temp/claude/s/ch21/valence/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/valence/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 url, name = sys.argv[1], sys.argv[2]
 zoom = float(sys.argv[3]) if len(sys.argv) > 3 else 1.6

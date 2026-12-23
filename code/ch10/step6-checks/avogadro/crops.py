@@ -1,5 +1,5 @@
 import fitz, sys
-OUT = "~/AppData/Local/Temp/claude/s/ch10/avogadro/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch10/avogadro/")
 d = fitz.open(OUT + "avogadro1811.pdf")
 # spec: name, page index, y0, y1 in the 2.2x coordinates (page image 936 x 1257)
 specs = [

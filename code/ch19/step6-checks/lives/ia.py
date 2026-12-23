@@ -6,7 +6,7 @@ Prints PASS on the last line when the command ends without an error.
 """
 import sys, os, re, json, time, urllib.request, urllib.error
 
-SCR = "~/AppData/Local/Temp/claude/s/ch19/lives/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch19/lives/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120 Safari/537.36"}
 os.makedirs(SCR, exist_ok=True)
 IDRE = re.compile(r"^[A-Za-z0-9._-]+$")

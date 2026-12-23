@@ -1,7 +1,7 @@
 """Download page images from archive.org.  Usage: dl.py ID FIRST LAST [width]
 Saves to the scratch folder as ID_leafN.jpg.  Prints PASS at the end."""
 import sys, os, urllib.request, time
-SCR = '~/AppData/Local/Temp/claude/s/ch09/table/'
+SCR = (__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch09/table/')
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120 Safari/537.36'}
 
 def get(url, dest):

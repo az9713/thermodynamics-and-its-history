@@ -1,6 +1,6 @@
 ﻿import re, difflib, sys
-R = "~/AppData/Local/Temp/claude/s/ch22trans/scientificpapers02maxwuoft/leaf%03d.txt"
-F = "~/AppData/Local/Temp/claude/s/ch22trans/philosophicaltra1571roya/leaf%03d.txt"
+R = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch22trans/scientificpapers02maxwuoft/leaf%03d.txt")
+F = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch22trans/philosophicaltra1571roya/leaf%03d.txt")
 def head(path):
     try:
         return open(path, encoding="utf-8").read().split("\n")[0][:60]

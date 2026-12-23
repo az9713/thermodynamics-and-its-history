@@ -1,6 +1,6 @@
 """Source 2 helper: find the Proceedings RSE item with pp. 267 to 271 and the Phil. Mag. 37 volume. Prints PASS."""
 import json, os, time, urllib.request, urllib.parse
-S = "~/AppData/Local/Temp/claude/s/ch16/freezing/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch16/freezing/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) book-research"}
 
 def get(url, dest=None, tries=3):

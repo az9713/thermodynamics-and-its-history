@@ -1,6 +1,6 @@
 ﻿"""Reprint check of the 1799 paper in Complete Works of Count Rumford vol. 2 (OCR only). PASS on last line."""
 import urllib.request, re
-D = "~/AppData/Local/Temp/claude/s/ch08/rumford/cw2.txt"
+D = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch08/rumford/cw2.txt")
 try:
     t = open(D, encoding="utf-8").read()
 except OSError:

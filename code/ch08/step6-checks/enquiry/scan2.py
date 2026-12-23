@@ -1,5 +1,5 @@
 import re, json
-d = "~/AppData/Local/Temp/claude/s/ch08/enquiry/"
+d = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch08/enquiry/")
 raw = open(d + "s3id13528420_djvu.txt", encoding="utf-8", errors="replace").read()
 t = re.sub(r"\s+", " ", raw)
 open(d + "s3id_norm.txt", "w", encoding="utf-8").write(t)

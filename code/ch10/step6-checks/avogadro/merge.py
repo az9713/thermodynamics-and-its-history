@@ -1,6 +1,6 @@
 import sys, os, re
-SCR = "~/AppData/Local/Temp/claude/s/ch10/avogadro/"
-REP = "~/Downloads/my_history_book/.ignore/step6/ch10/ch10-avogadro.md"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch10/avogadro/")
+REP = (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/.ignore/step6/ch10/ch10-avogadro.md")
 status = sys.argv[1]  # PARTIAL or COMPLETE
 parts = sys.argv[2:]
 body = ""

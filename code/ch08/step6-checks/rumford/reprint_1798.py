@@ -1,6 +1,6 @@
 """Print contexts of the OCR of Complete Works vol. 1 (1870) at the places that are checked against the first printing (1798)."""
 import re
-P = "~/AppData/Local/Temp/claude/s/ch08/s6a/completeworksofc11870rumf_djvu.txt"
+P = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch08/s6a/completeworksofc11870rumf_djvu.txt")
 t = open(P, encoding="utf-8", errors="replace").read()
 start = t.find("Source of the Heat which is excited by Friction")
 print("title offsets:", [m.start() for m in re.finditer(r"Source of the Heat which is", t)][:6])

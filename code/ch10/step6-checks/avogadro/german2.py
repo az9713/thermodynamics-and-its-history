@@ -1,5 +1,5 @@
 import re
-OUT = "~/AppData/Local/Temp/claude/s/ch10/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch10/")
 d = open(OUT + "avogadro/german_H3c6.txt", encoding="utf-8", errors="replace").read()
 print(d[113900:115200])
 print("=======")

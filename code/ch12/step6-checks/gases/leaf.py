@@ -1,6 +1,6 @@
 """Locate leaves in the OCR text (split on form feed). Usage: leaf.py ID  pattern [pattern...]  or  leaf.py ID show N [M]"""
 import sys, re
-S = "~/AppData/Local/Temp/claude/s/ch12/gases/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch12/gases/")
 ident = sys.argv[1]
 txt = open(S + ident + "_djvu.txt", encoding="utf8").read()
 leaves = txt.split("\f")

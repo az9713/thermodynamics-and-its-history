@@ -1,5 +1,5 @@
 import fitz, sys, json
-OUT = "~/AppData/Local/Temp/claude/s/ch10/avogadro/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch10/avogadro/")
 d = fitz.open(OUT + "avogadro1811.pdf")
 # spec file (JSON): list of [name, page index, x0, y0, x1, y1 (2.2x coordinates), zoom]
 specs = json.load(open(sys.argv[1], encoding="utf-8"))

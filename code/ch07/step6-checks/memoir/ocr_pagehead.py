@@ -1,6 +1,6 @@
 """Print every OCR line of the memoir range that looks like a running head (a 3-digit page 355 to 408 with MEMOIRES / SCIENCES / signature) so a hit line can be mapped to a page. Then map the name hits."""
 import re
-TXT = "~/AppData/Local/Temp/claude/s/ch07/histoiredelacad80hist.txt"
+TXT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch07/histoiredelacad80hist.txt")
 lines = open(TXT, encoding="utf-8", errors="replace").read().split("\n")
 heads = []
 for i in range(21860, 24430):

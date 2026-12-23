@@ -1,7 +1,7 @@
 """usage: crop.py infile outfile x0 y0 x1 y1 [scale]   (fractions 0-1 of width/height)"""
 import sys
 from PIL import Image
-S = "~/AppData/Local/Temp/claude/s/ch12/cooling/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch12/cooling/")
 im = Image.open(S + sys.argv[1])
 W, H = im.size
 x0, y0, x1, y1 = [float(v) for v in sys.argv[3:7]]

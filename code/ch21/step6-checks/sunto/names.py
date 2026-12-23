@@ -1,7 +1,7 @@
 ﻿"""Name search in the text layer of b21687158 (the translation of 1910): count per name, pages (printed English page and head).
 Normalises spaces and joins line-end hyphens. Prints the table and writes names_tr.json."""
 import fitz, re, json
-PDF = "~/AppData/Local/Temp/claude/s/ch21/sunto/b21687158/b21687158.pdf"
+PDF = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/sunto/b21687158/b21687158.pdf")
 d = fitz.open(PDF)
 pages = {}
 for i in range(8, 63):
@@ -36,5 +36,5 @@ for n, rx in NAMES.items():
     tot = sum(c for _, _, c in hits)
     out[n] = {"total": tot, "pages": hits}
     print(f"{n:38s} {tot:3d}  " + "; ".join(f"p.{p} {h} x{c}" for p, h, c in hits))
-json.dump(out, open("~/AppData/Local/Temp/claude/s/ch21/sunto/names_tr.json", "w", encoding="utf-8"), ensure_ascii=False)
+json.dump(out, open((__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/sunto/names_tr.json"), "w", encoding="utf-8"), ensure_ascii=False)
 print("PASS")

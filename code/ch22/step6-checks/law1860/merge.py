@@ -1,6 +1,6 @@
 """merge.py [final]: join the part files into ch22-law1860.md (LF only, no BOM). Line 1 is STATUS: PARTIAL until 'final'."""
 import sys, glob, os
-ROOT = "~/Downloads/my_history_book/.ignore/step6/ch22/"
+ROOT = (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/.ignore/step6/ch22/")
 parts = sorted(glob.glob(ROOT + "parts-law1860/p*.md"))
 body = []
 for p in parts:

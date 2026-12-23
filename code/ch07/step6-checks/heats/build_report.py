@@ -1,8 +1,8 @@
 """Join the scratch parts into the report file (UTF-8). Usage: python -X utf8 -I build_report.py part1.md part2.md ...
 Applies small text fixes listed in FIXES, then writes the report."""
 import sys
-SCR = "~/AppData/Local/Temp/claude/s/ch07/heats/"
-OUT = "~/Downloads/my_history_book/.ignore/step6/ch07/ch07-heats.md"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch07/heats/")
+OUT = (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/.ignore/step6/ch07/ch07-heats.md")
 FIXES = [
     ("STATUS: PARTIAL (source 1, pp. 378 to 392 done; pp. 393 to 408, sources 2 to 5 follow)\n", ""),
     ("= 42 806.4 gr = 4 l. 10 on. 2 g. 38.4 gr?? my script prints 37.0 gr (4 l. 10 on. 2 g. 37.03 gr); printed 36 gr. Difference 1.0 gr.",

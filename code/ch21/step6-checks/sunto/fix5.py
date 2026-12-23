@@ -1,4 +1,4 @@
-f = "~/Downloads/my_history_book/.ignore/step6/ch21/parts-sunto/03-inventory-symbols.md"
+f = (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/.ignore/step6/ch21/parts-sunto/03-inventory-symbols.md")
 t = open(f, encoding="utf-8", newline="").read()
 old = "| ½ molecule, \"O½ = O⅛ ... \" in T7 | half or an eighth of a molecule: the atom as a fraction of the molecule | 16 (T7) | the print's table of atoms against molecules (T7) |"
 assert t.count(old) == 1

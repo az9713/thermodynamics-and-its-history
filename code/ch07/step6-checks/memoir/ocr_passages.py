@@ -1,6 +1,6 @@
 """List headings and later-added passages in the OCR of the memoir (lines 21860 to 24425): ARTICLE headings, 'depuis', 'dernier', years, 'nous avons', 'ci-dessus'."""
 import re
-TXT = "~/AppData/Local/Temp/claude/s/ch07/histoiredelacad80hist.txt"
+TXT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch07/histoiredelacad80hist.txt")
 lines = open(TXT, encoding="utf-8", errors="replace").read().split("\n")
 A, B = 21860, 24425
 head_re = re.compile(r"(ACAD|SCIENCES|Sciences|S\s*C\s*I\s*E\s*N)")

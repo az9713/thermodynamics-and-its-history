@@ -1,5 +1,5 @@
 import re
-OUT = "~/AppData/Local/Temp/claude/s/ch10/avogadro/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch10/avogadro/")
 ia = open(OUT + "ia_MxgT.txt", encoding="utf-8", errors="replace").read()
 s = ia[124427:171173]
 for w in [r"\bloi\b", r"\bloix\b", r"particule", r"atome", r"supposition", r"densit[ée]"]:

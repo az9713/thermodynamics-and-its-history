@@ -5,7 +5,7 @@ Usage: python -X utf8 -I fetch.py KIND ID [LEAF|FILENAME] [SIZE]
   KIND leaf   : https://archive.org/download/ID/page/leafN_wSIZE.jpg -> scratch/ID_leafN.jpg
 Every id is validated; downloads go only to the scratch folder."""
 import re, sys, urllib.request, pathlib
-SCRATCH = pathlib.Path("~/AppData/Local/Temp/claude/s/ch20/lives")
+SCRATCH = pathlib.Path((__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch20/lives"))
 UA = {"User-Agent": "Mozilla/5.0 (history-book-research)"}
 OK = re.compile(r"[A-Za-z0-9._-]+")
 

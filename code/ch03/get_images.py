@@ -16,9 +16,9 @@ import urllib.request
 
 from PIL import Image
 
-ROOT = "~/Downloads/my_history_book"
+ROOT = (__import__('os').path.expanduser('~') + "/Downloads/my_history_book")
 OUT_DIR = os.path.join(ROOT, "ch03", "img")
-RESULTS = "~/AppData/Local/Temp/claude/s/992101074435/scratchpad/ch03-images-results.json"
+RESULTS = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/992101074435/scratchpad/ch03-images-results.json")
 UA = "book-research-bot/1.0"
 API = "https://commons.wikimedia.org/w/api.php"
 PD_MARKERS = ("public domain", "cc0", "pd-", "no restrictions", "public domain mark")

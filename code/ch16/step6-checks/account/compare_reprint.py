@@ -4,7 +4,7 @@
 import re, csv, os
 from collections import Counter
 here=os.path.dirname(os.path.abspath(__file__))
-ocr=r'~/AppData/Local/Temp/claude/s/ch16/account/k01.txt'
+ocr=(__import__('os').path.expanduser('~') + r'/AppData/Local/Temp/claude/s/ch16/account/k01.txt')
 L=open(ocr,encoding='utf-8').read().split('\n')
 def vals(a,b):
     txt='\n'.join(L[a-1:b])

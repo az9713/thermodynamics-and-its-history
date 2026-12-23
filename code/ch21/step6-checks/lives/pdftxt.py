@@ -5,7 +5,7 @@ usage: python -X utf8 -I pdftxt.py URL NAME            -> writes scratch/NAME.pd
 Last line PASS."""
 import re, sys, os, urllib.request, urllib.parse
 import fitz
-OUT = "~/AppData/Local/Temp/claude/s/ch21/lives/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/lives/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 ALLOW = ("sites.unipa.it", "archive.org", "zenodo.org", "digbib.bibliothek.kit.edu")
 a = sys.argv[1]

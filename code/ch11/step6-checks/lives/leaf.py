@@ -1,6 +1,6 @@
 """Download page images (leaves) of an IA item. Usage: python -X utf8 -I leaf.py ID N [N...]  -> scratch/ID_leafN.jpg"""
 import sys, urllib.request, time
-OUT = "~/AppData/Local/Temp/claude/s/ch11/lives/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch11/lives/")
 i = sys.argv[1]
 for n in sys.argv[2:]:
     u = "https://archive.org/download/%s/page/leaf%s_w1000.jpg" % (i, n)

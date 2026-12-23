@@ -4,7 +4,7 @@ example: djvupage.py e/e5 Berzelius_Bref_1.djvu 9 10
 Waits 6 s between downloads; plain client name. Prints PASS at the end."""
 import sys, time, urllib.request, os
 UA = "ch10-lives-research/1.0 (history book source check)"
-OUT = "~/AppData/Local/Temp/claude/s/ch10/lives/img"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch10/lives/img")
 hp, fn, pages = sys.argv[1], sys.argv[2], sys.argv[3:]
 for p in pages:
     url = f"https://upload.wikimedia.org/wikipedia/commons/thumb/{hp}/{fn}/page{p}-960px-{fn}.jpg"

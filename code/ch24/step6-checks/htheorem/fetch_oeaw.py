@@ -2,7 +2,7 @@
 # Usage: python -X utf8 -I fetch_oeaw.py first_canvas last_canvas [width]
 import json, os, re, sys, time, urllib.request
 UA = {"User-Agent": "book-research-client/1.0"}
-OUT = "~/AppData/Local/Temp/claude/s/ch24/htheorem"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch24/htheorem")
 m = json.load(open(f"{OUT}/oeaw_manifest.json", encoding="utf-8"))
 cs = m["sequences"][0]["canvases"]
 a, b = int(sys.argv[1]), int(sys.argv[2]); w = int(sys.argv[3]) if len(sys.argv) > 3 else 1700

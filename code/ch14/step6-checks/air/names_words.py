@@ -2,7 +2,7 @@
 import re,sys
 import json
 import re as _re
-T=[_re.sub(r'\s+',' ',_re.sub(r'-\s*\n\s*','',t)) for t in json.load(open('~/AppData/Local/Temp/claude/s/ch14/air/leaves.json',encoding='utf-8'))]
+T=[_re.sub(r'\s+',' ',_re.sub(r'-\s*\n\s*','',t)) for t in json.load(open((__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch14/air/leaves.json'),encoding='utf-8'))]
 def page(leaf):
     if leaf<=243: return str(leaf-34)
     if leaf>=273: return str(leaf-36)

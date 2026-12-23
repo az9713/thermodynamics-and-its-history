@@ -2,7 +2,7 @@
 Both OCR files are in the scratch folder. Footnotes are kept in place by the OCR; differences of spelling and the notes of 1881 are listed.
 """
 import re, difflib
-S = "~/AppData/Local/Temp/claude/s/ch16/scale/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch16/scale/")
 pm = re.sub(r"[ \t]+", " ", open(S + "pm33.txt", encoding="utf8").read())
 kv = re.sub(r"[ \t]+", " ", open(S + "kelv_mathematicalphys01kelv.txt", encoding="utf8").read())
 a0 = pm.find("On an Absolute Thermometric Scale founded"); a1 = pm.find("ON A SINGULAR", a0)

@@ -1,4 +1,4 @@
-f = "~/Downloads/my_history_book/code/ch21/step6-checks/sunto/make_names.py"
+f = (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/code/ch21/step6-checks/sunto/make_names.py")
 t = open(f, encoding="utf-8").read()
 pairs = [
  ('hypothesis credited with Ampère (pp. 1, 2, 3, 4, 5, 24, 33, 42); ', 'hypothesis credited with Ampère; '),

@@ -1,5 +1,5 @@
 import re, sys, json
-d = "~/AppData/Local/Temp/claude/s/ch08/enquiry/"
+d = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch08/enquiry/")
 t = open(d + "s3id13528420_djvu.txt", encoding="utf-8", errors="replace").read()
 print(len(t))
 for pat in [r"Enquiry concerning the Nature of Heat", r"Inquiry concerning the Nature of Heat", r"Nature of Heat, and the Mode", r"cooling emanations", r"frigorific", r"Chamouny", r"thermoscope"]:

@@ -1,5 +1,5 @@
 import urllib.request, sys, os
-S = "~/AppData/Local/Temp/claude/s/ch12/cooling/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch12/cooling/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 def get(url, out):
     req = urllib.request.Request(url, headers=UA)

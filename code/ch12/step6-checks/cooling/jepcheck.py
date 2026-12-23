@@ -1,6 +1,6 @@
 """Source 3: locate key strings in the Journal de l'Ecole polytechnique OCR between the head (p.189) and the end (p.294)."""
 import re
-S = "~/AppData/Local/Temp/claude/s/ch12/cooling/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch12/cooling/")
 t = open(S + "jep.txt", encoding="utf-8", errors="replace").read()
 m0 = re.search(r"LA\s+MESURE\s+DES\s+TEMPERATURES", t)
 assert m0, "head not found"

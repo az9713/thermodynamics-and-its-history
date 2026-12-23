@@ -1,7 +1,7 @@
 """Download the OCR text of archive.org items into the scratch folder. Usage: python -X utf8 -I ia_get.py ID [ID...]
 Lists the file names with /metadata first and picks the *_djvu.txt file."""
 import sys, json, urllib.request, os, time
-OUT = "~/AppData/Local/Temp/claude/s/ch11/lives/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch11/lives/")
 H = {"User-Agent": "Mozilla/5.0"}
 for i in sys.argv[1:]:
     try:

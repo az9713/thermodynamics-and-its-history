@@ -2,7 +2,7 @@
 Bonn Sept. 1857 (amtlicherbericht33gese) and Karlsruhe Sept. 1858 (bub_gb_gssoZbv8rwUC), for the names
 Clausius, Krönig, Buys/Buijs Ballot, Joule, Waterston, Herapath. Prints count and context. OCR only."""
 import re, pathlib
-S = pathlib.Path("~/AppData/Local/Temp/claude/s/ch20/lives")
+S = pathlib.Path((__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch20/lives"))
 names = {"Clausius": r"Clausius|Clausi[uo]s", "Kronig": r"Kr[oö]e?nig|Kr[oö]nig", "BuysBallot": r"Buys|Buijs|Ballot",
          "Joule": r"\bJoule\b", "Waterston": r"Waterston", "Herapath": r"Herapath", "Siemens": r"Siemens"}
 for item in ("amtlicherbericht33gese", "bub_gb_gssoZbv8rwUC"):

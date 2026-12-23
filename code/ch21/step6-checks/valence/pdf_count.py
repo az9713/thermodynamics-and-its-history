@@ -2,7 +2,7 @@
 usage: python -X utf8 -I pdf_count.py NAME REGEX [REGEX ...]  -> for each regex: total hits and page list; then the lines (max 12)
 Last line PASS"""
 import re, sys, fitz
-OUT = "~/AppData/Local/Temp/claude/s/ch21/valence/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/valence/")
 name = sys.argv[1]
 assert re.fullmatch(r"[A-Za-z0-9._-]+", name)
 d = fitz.open(OUT + name + ".pdf")

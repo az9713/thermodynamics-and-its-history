@@ -1,6 +1,6 @@
 """Leaf images of Phil. Mag. ser. 3 vol. 37 (leaf = page + 14): pp. 122 to 128. Prints PASS."""
 import os, time, urllib.request
-S = "~/AppData/Local/Temp/claude/s/ch16/freezing/img/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch16/freezing/img/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) book-research"}
 ID = "londonedinburg3371850lond"
 for page in range(122, 129):

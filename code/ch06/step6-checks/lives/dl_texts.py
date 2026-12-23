@@ -1,6 +1,6 @@
 """Download djvu texts and page-number maps of archive.org items into the scratch folder (skips files present). usage: python -X utf8 -I dl_texts.py ID [ID ...]"""
 import sys, os, urllib.request, json
-S = "~/AppData/Local/Temp/claude/s/ch06/lives/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch06/lives/")
 UA = {"User-Agent": "Mozilla/5.0"}
 def get(url):
     return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=180).read()

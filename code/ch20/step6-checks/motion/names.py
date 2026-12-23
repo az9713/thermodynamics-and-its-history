@@ -2,7 +2,7 @@
 The OCR blob has no page breaks; the paper starts at the title and ends before the next article.
 Page of a hit is found by the running-head pattern of the OCR where possible; otherwise by leaf image (agent)."""
 import re, sys
-S = "~/AppData/Local/Temp/claude/s/ch20/motion/sim_annalen-der-physik_1857_100_3_djvu.txt"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch20/motion/sim_annalen-der-physik_1857_100_3_djvu.txt")
 t = open(S, encoding="utf8").read()
 a = t.find("Art der Bewegung")
 print("start of title at", a, "of", len(t))

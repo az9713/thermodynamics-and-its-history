@@ -2,7 +2,7 @@
 Reads the two OCR files from the scratch folder (pm33.txt, pcps2n.txt). Prints the differing word runs; OCR noise is not a difference of print.
 """
 import re, difflib
-S = "~/AppData/Local/Temp/claude/s/ch16/scale/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch16/scale/")
 pm = open(S + "pm33.txt", encoding="utf8").read()
 pc = open(S + "pcps2n.txt", encoding="utf8").read()
 pm = re.sub(r"[ \t]+", " ", pm)

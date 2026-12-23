@@ -1,6 +1,6 @@
 """Cambridge and Dublin Mathematical Journal vol. 5 (1850): metadata, page_numbers, leaf images of pp. 247 to 256. Prints PASS."""
 import json, time, urllib.request
-S = "~/AppData/Local/Temp/claude/s/ch16/freezing/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch16/freezing/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) book-research"}
 ID = "sim_cambridge-and-dublin-mathematical-journal_the-cambridge-and-dublin-mathematical-jour_1850_5"
 def fetch(url, tries=3):

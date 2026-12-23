@@ -1,7 +1,7 @@
 ﻿"""Search an OCR text. Usage: grep.py FILE REGEX [CTX=300] [MAX=12] ; or grep.py FILE @OFFSET [CTX=1500].
 Prints PASS last."""
 import sys, re
-S = '~/AppData/Local/Temp/claude/s/ch08/'
+S = (__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch08/')
 f, pat = sys.argv[1], sys.argv[2]
 ctx = int(sys.argv[3]) if len(sys.argv) > 3 else 300
 mx = int(sys.argv[4]) if len(sys.argv) > 4 else 12

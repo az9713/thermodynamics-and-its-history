@@ -1,6 +1,6 @@
 """Triage leaves 97-202 (pp. 77-182) by key words. Prints a table: page, hits."""
 import json, re
-d = "~/AppData/Local/Temp/claude/s/ch08/enquiry/"
+d = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch08/enquiry/")
 leaves = {int(k): v for k, v in json.load(open(d + "leaves.json", encoding="utf-8")).items()}
 words = ["caloric", "frigorific", "latent", "capacity", "motion", "vibrat", "undulat", "ether", "aether", "material", "substance",
          "Pictet", "Prevost", "Saussure", "Davy", "Leslie", "Lavoisier", "Black", "Crawford", "Irvine", "Newton", "Banks", "Fordyce",

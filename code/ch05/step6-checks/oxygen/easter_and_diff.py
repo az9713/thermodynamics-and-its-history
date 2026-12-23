@@ -10,7 +10,7 @@ def easter(y):
 e=easter(1775); print("Easter 1775 =",e, e.strftime("%A"))
 for d in (datetime.date(1775,4,26),datetime.date(1778,8,8)):
     print(d, d.strftime("%A"), "days after Easter 1775:", (d-e).days)
-SC="~/AppData/Local/Temp/claude/s/ch05/oxygen/"
+SC=(__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch05/oxygen/")
 def norm(s):
     s=s.replace('ſ','s')
     return s

@@ -2,7 +2,7 @@
 usage: python -X utf8 -I fetch.py ID FILENAME [FILENAME...]
 """
 import re, sys, os, urllib.request
-SCR = "~/AppData/Local/Temp/claude/s/ch21/sunto/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/sunto/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 def ok(s): return re.fullmatch(r"[A-Za-z0-9._-]+", s) is not None
 def get(url, dest):

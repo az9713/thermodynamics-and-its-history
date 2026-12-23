@@ -8,7 +8,7 @@ for a in sys.argv[3:]:
         x, y = a.split("-"); leaves += list(range(int(x), int(y) + 1))
     else:
         leaves.append(int(a))
-d = "~/AppData/Local/Temp/claude/s/ch08/enquiry/img/"
+d = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch08/enquiry/img/")
 import os; os.makedirs(d, exist_ok=True)
 for lf in leaves:
     out = f"{d}{prefix}_leaf{lf}.jpg"

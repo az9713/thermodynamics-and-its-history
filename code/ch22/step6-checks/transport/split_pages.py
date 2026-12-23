@@ -5,7 +5,7 @@ import re, sys, os, urllib.request
 import xml.etree.ElementTree as ET
 ID = sys.argv[1]
 assert re.fullmatch(r"[A-Za-z0-9_.\-]+", ID)
-OUT = "~/AppData/Local/Temp/claude/s/ch22trans/" + ID + "/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch22trans/") + ID + "/"
 os.makedirs(OUT, exist_ok=True)
 xml = OUT + "djvu.xml"
 if not os.path.exists(xml):

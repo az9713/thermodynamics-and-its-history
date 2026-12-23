@@ -7,7 +7,7 @@ Usage: python code/ch19/check_links.py [--table]    (--table prints the TABLE fo
 import sys, json, hashlib, pathlib, urllib.request
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import add_links as AL
-CACHE = pathlib.Path("~/AppData/Local/Temp/claude/s/ch19/w4"); CACHE.mkdir(parents=True, exist_ok=True)
+CACHE = pathlib.Path((__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch19/w4")); CACHE.mkdir(parents=True, exist_ok=True)
 PN = {"A3", "A4", "A79", "PM12", "PT144", "T20", "PAT", "TH1", "TH2", "INST", "MAN", "MISC", "PAMB39"}
 FIXED_OFFSET = {"INST": 17}                      # the item holds three volumes: the leaf = page + 17 of the first one
 OFFSET_N = {"PAMB48": 19, "HIRN62": 28, "HIRN65": 22, "BUL": 18}      # N = page + offset (read on page images)

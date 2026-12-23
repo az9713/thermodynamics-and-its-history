@@ -1,8 +1,8 @@
 ﻿"""fp_vs_reprint_numbers.py: numbers with 3 or more digits in the OCR of first printing pp. 49-88 against the reprint pp. 26-78; prints the numbers that occur in one text only (OCR noise is likely: check on the image)."""
 import re
 from collections import Counter
-R = "~/AppData/Local/Temp/claude/s/ch22trans/scientificpapers02maxwuoft/leaf%03d.txt"
-F = "~/AppData/Local/Temp/claude/s/ch22trans/philosophicaltra1571roya/leaf%03d.txt"
+R = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch22trans/scientificpapers02maxwuoft/leaf%03d.txt")
+F = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch22trans/philosophicaltra1571roya/leaf%03d.txt")
 def nums(fmt, first, last, off):
     c = Counter(); where = {}
     for p in range(first, last + 1):

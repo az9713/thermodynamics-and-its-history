@@ -1,5 +1,5 @@
 import re, fitz
-OUT = "~/AppData/Local/Temp/claude/s/ch10/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch10/")
 d = fitz.open(OUT + "avogadro/avogadro1811.pdf")
 txt = "\n".join(p.get_text() for p in d)
 for w in ["ailleurs", "ci-apr", "mémoire suivant", "dans un autre", "suite", "je montrerai", "dans la suite", "j'exposerai", "nous verrons"]:

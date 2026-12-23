@@ -5,7 +5,7 @@ Usage:  python -X utf8 -I ia.py meta ID
         python -X utf8 -I ia.py file ID FILENAME
 """
 import sys, os, time, urllib.request, json
-SCR = '~/AppData/Local/Temp/claude/s/ch11/sound'
+SCR = (__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch11/sound')
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36'}
 
 def get(url, path=None, tries=4):

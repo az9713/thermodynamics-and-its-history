@@ -109,7 +109,7 @@ import re, glob
 MON = {"Jan": 1, "Feb": 2, "Mar": 3, "Apr": 4, "May": 5, "June": 6, "July": 7, "Aug": 8, "Sept": 9, "Oct": 10, "Nov": 11, "Dec": 12}
 DAY = {"Mon": 0, "Tue": 1, "Wed": 2, "Thu": 3, "Fri": 4, "Sat": 5, "Sun": 6}
 bad, n = [], 0
-for p in sorted(glob.glob("~/Downloads/my_history_book/.ignore/step6/ch21/parts-lives/p*.md")):
+for p in sorted(glob.glob((__import__('os').path.expanduser('~') + "/Downloads/my_history_book/.ignore/step6/ch21/parts-lives/p*.md"))):
     txt = open(p, encoding="utf-8").read()
     for m in re.finditer(r"\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun)\.? (\d{1,2})\b", txt):
         mm = re.search(r"\b(Jan|Feb|Mar|Apr|May|June|July|Aug|Sept|Oct|Nov|Dec)\.? (\d{4})\b", txt[m.end():m.end() + 70])

@@ -1,5 +1,5 @@
 ﻿import re
-f = "~/Downloads/my_history_book/.ignore/step6/ch21/parts-sunto/05-pagemap-b.md"
+f = (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/.ignore/step6/ch21/parts-sunto/05-pagemap-b.md")
 t = open(f, encoding="utf-8").read()
 a = t.index(' Italian (SEC): "Confrontate, dico loro')
 b = t.index("- table H1 (IMG)")

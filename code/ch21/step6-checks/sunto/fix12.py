@@ -1,4 +1,4 @@
-R = "~/Downloads/my_history_book/.ignore/step6/ch21/parts-sunto/"
+R = (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/.ignore/step6/ch21/parts-sunto/")
 def load(fn):
     return open(R + fn, encoding="utf-8", newline="").read()
 def save(fn, t):

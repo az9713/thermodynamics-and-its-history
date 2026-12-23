@@ -1,7 +1,7 @@
 """Download ID_hocr_searchtext.txt.gz, split into pages, save per-page text as ID_pages.json
 usage: pages_txt.py ID"""
 import sys, gzip, json, urllib.request, re
-S = "~/AppData/Local/Temp/claude/s/ch12/cooling/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch12/cooling/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 ID = sys.argv[1]
 url = "https://archive.org/download/%s/%s_hocr_searchtext.txt.gz" % (ID, ID)

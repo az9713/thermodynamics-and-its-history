@@ -7,7 +7,7 @@ Usage:
 Prints PASS on the last line of a successful run.
 """
 import sys, re, os, json, time, urllib.request, urllib.error
-SCR = "~/AppData/Local/Temp/claude/s/ch19/rankine/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch19/rankine/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 ID_RE = re.compile(r"^[A-Za-z0-9._-]+$")
 

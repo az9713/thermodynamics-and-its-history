@@ -1,6 +1,6 @@
 """usage: leafimg.py ID leaf [leaf...]   (leaf numbers 1-based as archive.org page/leafN); saves ID_Lnnn.jpg, w1300"""
 import sys, urllib.request, time
-S = "~/AppData/Local/Temp/claude/s/ch12/cooling/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch12/cooling/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 ID = sys.argv[1]
 for L in sys.argv[2:]:

@@ -6,7 +6,7 @@
   python -X utf8 -I fetch.py file ID NAME      (a file inside an item; NAME validated)
 Files go to the scratch folder. Ids and names are validated. Prints the path, then PASS."""
 import re, sys, os, urllib.request
-SCR = "~/AppData/Local/Temp/claude/s/ch20/forerunners/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch20/forerunners/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120 Safari/537.36"}
 def ok(s):
     assert re.fullmatch(r"[A-Za-z0-9._-]+", s), s

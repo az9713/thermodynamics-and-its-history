@@ -2,7 +2,7 @@
 Usage: python -X utf8 -I dl.py histoiredelacad80hist 482 483
 """
 import sys, os, urllib.request, time
-SCR = "~/AppData/Local/Temp/claude/s/ch07/heats/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch07/heats/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 
 def get(url, out):

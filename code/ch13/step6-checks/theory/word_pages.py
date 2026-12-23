@@ -5,7 +5,7 @@ Page starts are the damaged page heads of the OCR, numbered in order; the four h
 p.47 table, p.59 Welter. A word count is an OCR count, not a finding. Last line PASS.
 """
 import re
-T = open("~/AppData/Local/Temp/claude/s/ch13/s6a/carnot_djvu.txt", encoding="utf-8").read()
+T = open((__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch13/s6a/carnot_djvu.txt"), encoding="utf-8").read()
 b = T[T.index("Pebsokne"):]
 heads = [m.start() for m in re.finditer(r"(?m)^\s*\(\s*[^)\n]{1,6}\)\s*$", b)]
 # pages that have a recognised head, in order, starting with p.3; the OCR lost heads of p.10 and p.25 and p.51

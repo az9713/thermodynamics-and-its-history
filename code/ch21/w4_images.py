@@ -9,7 +9,7 @@ Usage: python -X utf8 -I code/ch21/w4_images.py
 import re, html, os, urllib.request
 import numpy as np
 from PIL import Image
-SCR = "~/AppData/Local/Temp/claude/s/ch21W4/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21W4/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)", "Accept-Language": "en"}
 LABEL = "PA327"
 def get(u):

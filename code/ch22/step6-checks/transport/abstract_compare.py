@@ -1,5 +1,5 @@
 ﻿import difflib, re
-b = "~/AppData/Local/Temp/claude/s/ch22/transport/"
+b = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch22/transport/")
 a = open(b + "philtrans00461941/djvu.txt", encoding="utf-8").read()
 c = open(b + "paper-doi-10_1098_rspl_1866_0039/djvu.txt", encoding="utf-8").read()
 w = lambda s: re.sub(r"\s+", " ", s).split()

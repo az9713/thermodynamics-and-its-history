@@ -1,5 +1,5 @@
 import os, glob
-R = r'~\Downloads\my_history_book'
+R = (__import__('os').path.expanduser('~') + r'\Downloads\my_history_book')
 os.chdir(R)
 for n in range(1, 40):
     nn = f'{n:02d}'

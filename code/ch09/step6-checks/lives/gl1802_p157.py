@@ -1,7 +1,7 @@
 """Fetch Gay-Lussac 1802 (scan at Notre Dame) and find the page with 'Charles' (quote for the Charles tie only).
 Saves page images in scratch/img.  Prints PASS last."""
 import urllib.request, os, re, sys
-SCR = "~/AppData/Local/Temp/claude/s/ch09/lives/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch09/lives/")
 pdf = SCR + "gaylussac1802.pdf"
 if not os.path.exists(pdf):
     req = urllib.request.Request("https://academicweb.nd.edu/~powers/ame.20231/gaylussac1802.pdf", headers={"User-Agent": "Mozilla/5.0"})

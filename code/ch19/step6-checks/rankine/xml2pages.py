@@ -1,6 +1,6 @@
 """Turn djvu.xml of a scratch item into pages.txt (one page per leaf, split by form feed)."""
 import sys, re
-SCR = "~/AppData/Local/Temp/claude/s/ch19/rankine/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch19/rankine/")
 ident = sys.argv[1]
 if not re.match(r"^[A-Za-z0-9._-]+$", ident):
     raise SystemExit("bad id")

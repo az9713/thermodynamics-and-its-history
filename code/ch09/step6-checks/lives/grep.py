@@ -1,7 +1,7 @@
 """grep an OCR text with context.  python -X utf8 -I grep.py FILE REGEX [before] [after] [maxhits]
 FILE may be an id (looked up in the scratch folder or in s6a) .  Prints PASS last."""
 import sys, re, os
-SC = ["~/AppData/Local/Temp/claude/s/ch09/lives/", "~/AppData/Local/Temp/claude/s/ch09/s6a/"]
+SC = [(__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch09/lives/"), (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch09/s6a/")]
 f = sys.argv[1]
 if not os.path.exists(f):
     for s in SC:

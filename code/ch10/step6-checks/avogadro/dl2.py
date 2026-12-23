@@ -1,5 +1,5 @@
 import urllib.request, os, time
-OUT = "~/AppData/Local/Temp/claude/s/ch10/avogadro/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch10/avogadro/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 ID = "bub_gb_MxgTAAAAQAAJ"
 for leaf in [8, 85, 63]:

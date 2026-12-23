@@ -5,8 +5,8 @@ t_c_not_gallica_bnf, t_d_not_us_only, t_e_no_cc_label, reason.
 A row with status USE must pass all five tests; a row with status EXCLUDED must fail at least one test or carry a reason. Last line: PASS."""
 import csv, glob, os, re, sys, urllib.request
 from PIL import Image
-SCR = "~/AppData/Local/Temp/claude/s/ch21/lives/"
-OUT = "~/Downloads/my_history_book/code/ch21/step6-checks/lives/images.csv"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/lives/")
+OUT = (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/code/ch21/step6-checks/lives/images.csv")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 T = (True,) * 5
 CM = "https://commons.wikimedia.org/wiki/File:"

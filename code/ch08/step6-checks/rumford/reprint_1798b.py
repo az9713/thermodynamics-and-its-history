@@ -1,8 +1,8 @@
 """More contexts in the OCR of Complete Works vol. 1 and the leaf of its pages (scratch folder)."""
 import re, json, urllib.request
-S = "~/AppData/Local/Temp/claude/s/ch08/rumford/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch08/rumford/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) research-client"}
-P = "~/AppData/Local/Temp/claude/s/ch08/s6a/completeworksofc11870rumf_djvu.txt"
+P = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch08/s6a/completeworksofc11870rumf_djvu.txt")
 t = open(P, encoding="utf-8", errors="replace").read()
 a = 801739
 seg = t[a - 1500: a + 27000]

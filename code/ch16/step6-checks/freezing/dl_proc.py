@@ -1,7 +1,7 @@
 """Download the OCR text, page_numbers.json and the PDF of the Proceedings RSE issues (scratch folder).
 Usage: python dl_proc.py ID [ID ...] . Prints PASS."""
 import sys, json, time, urllib.request
-S = "~/AppData/Local/Temp/claude/s/ch16/freezing/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch16/freezing/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) book-research"}
 def get(url, dest, tries=3):
     for i in range(tries):

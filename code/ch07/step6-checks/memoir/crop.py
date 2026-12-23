@@ -3,7 +3,7 @@ Writes crop_LEAF_X0_Y0.png to the scratch folder img/."""
 import sys, os, urllib.request
 from PIL import Image
 ID = "histoiredelacad80hist"
-OUT = "~/AppData/Local/Temp/claude/s/ch07/memoir/img"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch07/memoir/img")
 leaf = int(sys.argv[1])
 x0, y0, x1, y1 = [int(v) for v in sys.argv[2:6]]
 scale = float(sys.argv[6]) if len(sys.argv) > 6 else 1.0

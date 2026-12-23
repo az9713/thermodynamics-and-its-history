@@ -2,7 +2,7 @@
 URL that the book page gives. usage: python -X utf8 -I gb_page.py PA321 [ZOOM]  (ZOOM 1 to 6; default 3)
 Output: scratch/gb_<label>_z<zoom>.png"""
 import re, sys, urllib.request, html
-SCR = "~/AppData/Local/Temp/claude/s/ch21/sunto/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/sunto/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)", "Accept-Language": "en"}
 label = sys.argv[1]
 zoom = sys.argv[2] if len(sys.argv) > 2 else "3"

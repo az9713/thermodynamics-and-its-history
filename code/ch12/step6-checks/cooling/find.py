@@ -1,5 +1,5 @@
 import sys, re
-S = "~/AppData/Local/Temp/claude/s/ch12/cooling/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch12/cooling/")
 f = sys.argv[1]
 pat = sys.argv[2]
 ctx = int(sys.argv[3]) if len(sys.argv) > 3 else 0

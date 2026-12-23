@@ -1,6 +1,6 @@
 """Download metadata and OCR text of the three IA volumes (gases task). Run: python -X utf8 -I fetch.py"""
 import urllib.request, os, sys, json
-S = "~/AppData/Local/Temp/claude/s/ch12/gases/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch12/gases/")
 os.makedirs(S, exist_ok=True)
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) research-reader"}
 

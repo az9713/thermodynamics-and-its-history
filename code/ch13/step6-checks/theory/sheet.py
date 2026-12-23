@@ -1,7 +1,7 @@
 """Contact sheet of leaves. usage: python -X utf8 -I sheet.py FIRST LAST OUT"""
 import sys
 from PIL import Image, ImageDraw
-D = "~/AppData/Local/Temp/claude/s/ch13/theory/img"
+D = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch13/theory/img")
 a, b, out = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
 leaves = list(range(a, b + 1))
 cols = 6

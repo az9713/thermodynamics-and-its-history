@@ -1,6 +1,6 @@
 import sys, os, re, urllib.request
 # usage: python -X utf8 -I get_ocr.py ID [ID ...]  -> saves ID_djvu.txt in the S6b scratch text folder and prints a profile
-D = '~/AppData/Local/Temp/claude/s/ch10/volumes/txt'
+D = (__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch10/volumes/txt')
 os.makedirs(D, exist_ok=True)
 for i in sys.argv[1:]:
     out = f'{D}/{i}_djvu.txt'

@@ -3,7 +3,7 @@ Spaces in REGEX match any whitespace run. Prints offset and context."""
 import sys, re
 f = sys.argv[1]
 if not f.startswith(("C:", "/")):
-    f = "~/AppData/Local/Temp/claude/s/ch11/lives/" + f
+    f = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch11/lives/") + f
 rx = re.compile(sys.argv[2].replace(" ", r"\s+"), re.I)
 ctx = int(sys.argv[3]) if len(sys.argv) > 3 else 200
 mx = int(sys.argv[4]) if len(sys.argv) > 4 else 12

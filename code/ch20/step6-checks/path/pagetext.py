@@ -3,7 +3,7 @@ Usage: python -X utf8 -I pagetext.py ID REGEX [FIRSTLEAF LASTLEAF]   prints leaf
        python -X utf8 -I pagetext.py ID --leaf N                    prints the OCR text of leaf N
 Ids validated. PASS last."""
 import re, sys, json, xml.etree.ElementTree as ET
-SCR = "~/AppData/Local/Temp/claude/s/ch20/path/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch20/path/")
 ID = sys.argv[1]
 assert re.fullmatch(r"[A-Za-z0-9._-]+", ID), ID
 def pages():

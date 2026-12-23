@@ -1,5 +1,5 @@
 import re
-OUT = "~/AppData/Local/Temp/claude/s/ch10/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch10/")
 a = open(OUT + "s6a/b2168764x_djvu.txt", encoding="utf-8", errors="replace").read()
 print(repr(a[48000:49300]))
 print("-----")

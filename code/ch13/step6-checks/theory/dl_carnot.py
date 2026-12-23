@@ -3,7 +3,7 @@ usage: python -X utf8 -I dl_carnot.py FIRST LAST
 """
 import sys, os, urllib.request, time
 ID = "bub_gb_QX9iIWF3yOMC"
-OUT = "~/AppData/Local/Temp/claude/s/ch13/theory/img"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch13/theory/img")
 os.makedirs(OUT, exist_ok=True)
 a, b = int(sys.argv[1]), int(sys.argv[2])
 for n in range(a, b + 1):

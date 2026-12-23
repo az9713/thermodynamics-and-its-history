@@ -1,7 +1,7 @@
 """print the nearest page heads before an offset.  python -X utf8 -I pg.py ID OFFSET REGEX ; PASS last
 REGEX example for Arago: 'GAY-LUSSAC\\.\\s+(\\d+)|(\\d+)\\s+GAY-LUSSAC\\.'"""
 import sys, re, os
-SC = ["~/AppData/Local/Temp/claude/s/ch09/lives/", "~/AppData/Local/Temp/claude/s/ch09/s6a/"]
+SC = [(__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch09/lives/"), (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch09/s6a/")]
 f = sys.argv[1]
 for s in SC:
     if os.path.exists(s + f + "_djvu.txt"):

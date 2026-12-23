@@ -1,5 +1,5 @@
 import sys, json
-sys.path.insert(0, "~/Downloads/my_history_book/code/ch15/step6-checks/joule")
+sys.path.insert(0, (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/code/ch15/step6-checks/joule"))
 import fetch
 ids = ["londonedinburghp23lond","londonedinburghp19lond","londonedinburghp26lond","londonedinburghp27lond","londonedinburghp31lond","philosophicaltra1691roya","philosophicaltra1401roya","scientificpapers01joul"]
 for i in ids:

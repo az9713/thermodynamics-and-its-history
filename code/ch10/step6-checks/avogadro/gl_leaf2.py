@@ -1,5 +1,5 @@
 import re, urllib.request, os, json
-OUT = "~/AppData/Local/Temp/claude/s/ch10/avogadro/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch10/avogadro/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 def get(u, n=400):
     return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=n).read()

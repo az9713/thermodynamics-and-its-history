@@ -1,5 +1,5 @@
 ﻿import re
-p = "~/AppData/Local/Temp/claude/s/ch22trans/philosophicaltra1571roya/leaf%03d.txt"
+p = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch22trans/philosophicaltra1571roya/leaf%03d.txt")
 pat = re.compile(r"ten million|10,000,000|10 000 000|copper|Peclet|Rankine", re.I)
 n = 0
 for page in range(49, 89):

@@ -1,7 +1,7 @@
 ﻿"""Crop the top strip (page-number line) of several leaves and stack them into one image, to read printed page numbers."""
 import sys
 from PIL import Image
-base = "~/AppData/Local/Temp/claude/s/ch08/davy/img/bim_eighteenth-century_contributions-to-physica_1799/leaf%d.jpg"
+base = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch08/davy/img/bim_eighteenth-century_contributions-to-physica_1799/leaf%d.jpg")
 leaves = [int(a) for a in sys.argv[2:]]
 strips = []
 for n in leaves:

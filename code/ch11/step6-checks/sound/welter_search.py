@@ -8,7 +8,7 @@ IDS = {3:'s3id13207680',4:'s3id13207750',5:'s3id13207690',7:'s3id13207740',8:'s3
        11:'s3id13207790',12:'s3id13207800',13:'s3id13207810',14:'s3id13207820',16:'s3id13207840',17:'s3id13207850',18:'s3id13207860',
        19:'s3id13207870',20:'s3id13207880',21:'s3id13207890',22:'s3id13207900',23:'s3id13207910',24:'s3id13207920',25:'s3id13207930',
        26:'s3id13207940',27:'s3id13207950',28:'s3id13207960',29:'s3id13207970',30:'s3id13207980','T':'s3id13207990'}
-S6A = '~/AppData/Local/Temp/claude/s/ch11/s6a/'
+S6A = (__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch11/s6a/')
 out = []
 for t, id_ in IDS.items():
     path = S6A + id_ + '_djvu.txt'

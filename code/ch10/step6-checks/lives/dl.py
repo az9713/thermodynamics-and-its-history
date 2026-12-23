@@ -2,7 +2,7 @@
 usage: python -X utf8 -I dl.py ITEM leaf [leaf ...]   (also ITEM A-B for a range)
 Prints PASS on the last line when every file is saved."""
 import sys, os, urllib.request, time
-OUT = "~/AppData/Local/Temp/claude/s/ch10/lives/img"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch10/lives/img")
 os.makedirs(OUT, exist_ok=True)
 item = sys.argv[1]
 leaves = []

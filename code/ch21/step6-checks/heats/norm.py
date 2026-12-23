@@ -1,7 +1,7 @@
 """Collapse the doubled spaces of the OCR of the translation b21687158 into tr_norm.txt (scratch); prints line count and the lines
 that carry a page head marker."""
 import re
-SCR = "~/AppData/Local/Temp/claude/s/ch21/heats/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/heats/")
 t = open(SCR + "tr.txt", encoding="utf-8", errors="replace").read()
 lines = [re.sub(r"[ \t]+", " ", l).strip() for l in t.splitlines()]
 open(SCR + "tr_norm.txt", "w", encoding="utf-8", newline="\n").write("\n".join(lines))

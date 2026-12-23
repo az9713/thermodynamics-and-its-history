@@ -1,7 +1,7 @@
 """Stitch two leaves side by side. usage: python -X utf8 -I pair.py LEAF_A LEAF_B OUT [crop_top_frac crop_bottom_frac]"""
 import sys
 from PIL import Image
-D = "~/AppData/Local/Temp/claude/s/ch13/theory/img"
+D = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch13/theory/img")
 a, b, out = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
 ct = float(sys.argv[4]) if len(sys.argv) > 4 else 0.0
 cb = float(sys.argv[5]) if len(sys.argv) > 5 else 1.0

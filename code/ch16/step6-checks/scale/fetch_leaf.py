@@ -3,7 +3,7 @@ usage: python -X utf8 -I fetch_leaf.py ID LEAF[,LEAF...] [width]
 Saves ~/AppData/Local/Temp/claude/s/ch16/scale/img/ID_leafN.jpg
 """
 import sys, os, subprocess
-OUT = "~/AppData/Local/Temp/claude/s/ch16/scale/img"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch16/scale/img")
 os.makedirs(OUT, exist_ok=True)
 ident = sys.argv[1]
 leaves = [int(x) for x in sys.argv[2].split(",")]

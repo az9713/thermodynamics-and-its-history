@@ -1,6 +1,6 @@
 # Which leaves of BHL mmoiresdelacad21memo are plates (little OCR text) in 49-365 and near the end; plate citations in the text
 import json,re
-T=json.load(open('~/AppData/Local/Temp/claude/s/ch14/air/leaves.json',encoding='utf-8'))
+T=json.load(open((__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch14/air/leaves.json'),encoding='utf-8'))
 print('sparse leaves 49-365 (<250 chars):',[(i+1,len(t)) for i,t in enumerate(T) if 49<=i+1<=365 and len(t)<250])
 print('sparse leaves 366-824 (<120 chars):',[(i+1,len(t)) for i,t in enumerate(T) if i+1>365 and len(t)<120][:60])
 for i,t in enumerate(T):

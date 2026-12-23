@@ -12,7 +12,7 @@ Every archive id is checked: letters, digits, dot, hyphen, underscore only. Last
 """
 import sys, re, os, json, time, urllib.request, urllib.error, urllib.parse
 
-SCR = "~/AppData/Local/Temp/claude/s/ch19/engines/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch19/engines/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 ID_RE = re.compile(r"^[A-Za-z0-9._-]+$")
 

@@ -1,5 +1,5 @@
 import fitz
-OUT = "~/AppData/Local/Temp/claude/s/ch10/avogadro/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch10/avogadro/")
 d = fitz.open(OUT + "avogadro1811.pdf")
 print("pages", len(d))
 for i, p in enumerate(d):

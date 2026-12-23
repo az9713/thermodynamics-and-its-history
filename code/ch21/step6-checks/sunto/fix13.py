@@ -1,4 +1,4 @@
-R = "~/Downloads/my_history_book/.ignore/step6/ch21/parts-sunto/"
+R = (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/.ignore/step6/ch21/parts-sunto/")
 t = open(R + "03-inventory-symbols.md", encoding="utf-8", newline="").read()
 i = t.index("## 3. Symbol table")
 inv, sym = t[:i], t[i:]

@@ -1,7 +1,7 @@
 """Download the OCR text of two later printings and search them. Usage: other_printings.py ID NEEDLE [NEEDLE ...]
 ID = archive.org item id. Saves to the scratch folder as ID.txt (only if absent). Prints line numbers and 100 characters of context (UTF-8)."""
 import sys, re, os, urllib.request
-SCR = "~/AppData/Local/Temp/claude/s/ch07/memoir/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch07/memoir/")
 ident = sys.argv[1]
 path = SCR + ident + ".txt"
 if not os.path.exists(path):

@@ -2,7 +2,7 @@
 import time, urllib.request, sys
 
 UA = "history-book-source-check/1.0"
-S = "~/AppData/Local/Temp/claude/s/ch11/heats/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch11/heats/")
 items = {
     "annales81_1812.pdf": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Annales_de_chimie%2C_Tome_81%2C_1812.pdf",
     "annales85_1813.pdf": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Annales_de_chimie%2C_Tome_85%2C_1813.pdf",

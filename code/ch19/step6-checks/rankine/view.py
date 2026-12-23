@@ -3,7 +3,7 @@ Downloads the full leaf if absent (validated id), crops the margins (x 2-99.5 pe
 scales to WIDTH pixels and saves vLEAF_WIDTH.jpg in the item's scratch folder. Prints the paths."""
 import sys, re, os, urllib.request, time
 from PIL import Image
-SCR = "~/AppData/Local/Temp/claude/s/ch19/rankine/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch19/rankine/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 ident = sys.argv[1]
 if not re.match(r"^[A-Za-z0-9._-]+$", ident):

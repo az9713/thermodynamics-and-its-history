@@ -1,6 +1,6 @@
 """Merge the part files of task motion into ch20-motion.md (LF only, no BOM). Usage: python -X utf8 -I merge.py [COMPLETE|PARTIAL]. Prints PASS last."""
 import glob, os, sys
-D = "~/Downloads/my_history_book/.ignore/step6/ch20/"
+D = (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/.ignore/step6/ch20/")
 status = sys.argv[1] if len(sys.argv) > 1 else "PARTIAL"
 assert status in ("COMPLETE", "PARTIAL")
 order = ["p00-front.md"] + [os.path.basename(f) for f in sorted(glob.glob(D + "parts-motion/p4[0-7]-*.md"))] + \

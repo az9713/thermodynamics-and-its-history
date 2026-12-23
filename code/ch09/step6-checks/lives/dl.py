@@ -7,7 +7,7 @@ Usage:
 Prints PASS on the last line.
 """
 import sys, os, json, urllib.request, urllib.parse, time
-SCR = "~/AppData/Local/Temp/claude/s/ch09/lives/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch09/lives/")
 os.makedirs(SCR + "img", exist_ok=True)
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 

@@ -1,6 +1,6 @@
 """Make per-leaf OCR text of the volume from djvu.xml. Writes leaves.json {leafnum: text} and paper pages file."""
 import re, json, html
-d = "~/AppData/Local/Temp/claude/s/ch08/enquiry/"
+d = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch08/enquiry/")
 x = open(d + "djvu.xml", encoding="utf-8", errors="replace").read()
 objs = x.split("<OBJECT ")[1:]
 print("leaf objects:", len(objs))

@@ -1,7 +1,7 @@
 """Download helper (source 1): metadata of transactionsofro16roy, page images of pp. 574 to 581.
 Scratch folder holds the files. Prints PASS at the end."""
 import json, os, sys, urllib.request, time
-S = "~/AppData/Local/Temp/claude/s/ch16/freezing/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch16/freezing/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) book-research"}
 
 def get(url, dest, tries=4):

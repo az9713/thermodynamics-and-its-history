@@ -1,7 +1,7 @@
 """Fetch URLs (http/https only) to the scratch folder; print status, size, first bytes.
 usage: python -X utf8 -I try_url.py OUTNAME URL"""
 import sys, re, urllib.request
-SCR = "~/AppData/Local/Temp/claude/s/ch21/sunto/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/sunto/")
 name, url = sys.argv[1], sys.argv[2]
 assert re.fullmatch(r"[A-Za-z0-9._-]+", name)
 assert url.startswith("https://")

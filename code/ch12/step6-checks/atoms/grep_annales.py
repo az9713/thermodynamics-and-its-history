@@ -2,7 +2,7 @@
 # Prints every hit of "Dulong et Petit", "Petit et Dulong", "capacit... pour la chaleur", "chaleurs sp... des atomes" with 1 line of context.
 # usage: python -X utf8 -I grep_annales.py
 import re, sys, urllib.request
-S = "~/AppData/Local/Temp/claude/s/ch12/atoms/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch12/atoms/")
 IDS = {11: "s3id13207790", 12: "s3id13207800", 13: "s3id13207810", 14: "s3id13207820",
        16: "s3id13207840", 17: "s3id13207850", 18: "s3id13207860", 19: "s3id13207870", 20: "s3id13207880", 21: "s3id13207890"}
 PATS = [r"Dulong\s+et\s+Petit", r"Petit\s+et\s+Dulong", r"capacit[eéè]s?\s+pour\s+la\s+chaleur", r"loi\s+de\s+MM", r"atomes?\s+[^.]{0,60}chaleur"]

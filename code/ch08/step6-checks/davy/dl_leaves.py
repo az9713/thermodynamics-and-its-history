@@ -4,7 +4,7 @@ Scratch: ~/AppData/Local/Temp/claude/s/ch08/davy/img/ITEM/leafN.jpg
 """
 import sys, os, time, urllib.request
 
-SCR = "~/AppData/Local/Temp/claude/s/ch08/davy/img"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch08/davy/img")
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
 
 def leaves(args):

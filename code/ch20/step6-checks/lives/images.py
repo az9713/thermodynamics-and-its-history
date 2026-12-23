@@ -7,7 +7,7 @@ import re, csv, json, pathlib, urllib.request
 UA = {"User-Agent": "Mozilla/5.0 (history-book-research)"}
 OK = re.compile(r"[A-Za-z0-9._-]+")
 HERE = pathlib.Path(__file__).resolve().parent
-SCR = pathlib.Path("~/AppData/Local/Temp/claude/s/ch20/lives")
+SCR = pathlib.Path((__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch20/lives"))
 
 def get(url):
     return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120).read()

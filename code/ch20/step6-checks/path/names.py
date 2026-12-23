@@ -2,7 +2,7 @@
 Prints, for each name, the count of hits in the paper and the printed pages. The OCR is not the image: a hit is checked on the image where the report says IMG.
 Run first: pagetext.py needs the djvu.xml in the scratch folder (downloaded by fetch step). PASS last."""
 import re, sys, json, xml.etree.ElementTree as ET
-SCR = "~/AppData/Local/Temp/claude/s/ch20/path/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch20/path/")
 ID = "sim_annalen-der-physik_1858_105_10"
 pages = []
 for ev, el in ET.iterparse(f"{SCR}{ID}_djvu.xml", events=("end",)):

@@ -1,7 +1,7 @@
 # Source 5 search 2: Thomson's Annals of Philosophy, 1819-1820 (IA ids), OCR: every "Dulong"/"Petit" hit with context.
 # usage: python -X utf8 -I grep_annals_phil.py
 import os, re, urllib.request
-S = "~/AppData/Local/Temp/claude/s/ch12/atoms/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch12/atoms/")
 IDS = ["annalsofphilosop13phil", "annalsofphilosop14phil", "annalsofphilosop15phil", "annalsofphilosop16phil"]
 for ID in IDS:
     fn = S + ID + ".txt"

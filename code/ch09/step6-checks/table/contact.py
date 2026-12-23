@@ -1,7 +1,7 @@
 """Contact sheet of leaves.  Usage: contact.py ID FIRST LAST OUT.jpg"""
 import sys
 from PIL import Image
-SCR = '~/AppData/Local/Temp/claude/s/ch09/table/'
+SCR = (__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch09/table/')
 ident, a, b, out = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]
 ims = []
 for n in range(a, b + 1):

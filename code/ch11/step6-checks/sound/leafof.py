@@ -1,6 +1,6 @@
 """leafof.py FILE REGEX : print the 0-based page index (count of form feeds before the hit) and offset of each hit."""
 import sys, re
-SCR = '~/AppData/Local/Temp/claude/s/ch11/sound/'
+SCR = (__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch11/sound/')
 f = sys.argv[1]
 if not ('/' in f or '\\' in f):
     f = SCR + f

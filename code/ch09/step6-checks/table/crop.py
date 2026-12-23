@@ -1,7 +1,7 @@
 """Crop and enlarge a part of a saved leaf.  Usage: crop.py ID LEAF x0 y0 x1 y1 (fractions 0..1) OUT.jpg [scale]"""
 import sys
 from PIL import Image
-SCR = '~/AppData/Local/Temp/claude/s/ch09/table/'
+SCR = (__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch09/table/')
 ident, leaf = sys.argv[1], sys.argv[2]
 x0, y0, x1, y1 = [float(v) for v in sys.argv[3:7]]
 out = sys.argv[7]

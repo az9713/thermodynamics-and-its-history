@@ -1,6 +1,6 @@
 """grep.py FILE REGEX [CONTEXT] : print offsets and context of regex hits (case-insensitive, whitespace flexible)."""
 import sys, re
-SCR = '~/AppData/Local/Temp/claude/s/ch11/sound/'
+SCR = (__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch11/sound/')
 f = sys.argv[1]
 if not ('/' in f or '\\' in f):
     f = SCR + f

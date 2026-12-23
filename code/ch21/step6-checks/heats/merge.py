@@ -2,7 +2,7 @@
 usage: python -X utf8 -I merge.py [COMPLETE]
 Without the argument line 1 is "STATUS: PARTIAL"; with COMPLETE it is "STATUS: COMPLETE". Prints the size and checks CR and BOM."""
 import sys, glob, os
-ROOT = "~/Downloads/my_history_book/.ignore/step6/ch21/"
+ROOT = (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/.ignore/step6/ch21/")
 parts = sorted(glob.glob(ROOT + "parts-heats/p*.md"))
 status = "STATUS: COMPLETE" if len(sys.argv) > 1 and sys.argv[1] == "COMPLETE" else "STATUS: PARTIAL"
 body = []

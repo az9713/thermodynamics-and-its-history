@@ -7,7 +7,7 @@ usage:
   python -X utf8 -I ia.py head ID N               -> prints the OCR of leaf N (from the scratch text; pages split at form feeds)
 Ids and numbers are validated. Last line of every command: PASS (or an error)."""
 import re, sys, os, json, urllib.request
-OUT = "~/AppData/Local/Temp/claude/s/ch21/valence/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/valence/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 os.makedirs(OUT, exist_ok=True)
 def chk(i):

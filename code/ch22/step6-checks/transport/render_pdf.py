@@ -1,6 +1,6 @@
 ﻿import fitz, sys
 for d in ("philtrans00461941", "paper-doi-10_1098_rspl_1866_0039"):
-    base = "~/AppData/Local/Temp/claude/s/ch22/transport/" + d + "/"
+    base = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch22/transport/") + d + "/"
     doc = fitz.open(base + "p.pdf")
     print(d, "pages", len(doc))
     for i, pg in enumerate(doc):

@@ -4,7 +4,7 @@ python -X utf8 -I ocrtool.py ID grep REGEX    list line numbers and lines that m
 python -X utf8 -I ocrtool.py ID count         number of lines
 Prints PASS on the last line."""
 import sys, re, os
-ROOT = "~/AppData/Local/Temp/claude/s/ch18/entropy"
+ROOT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch18/entropy")
 ident, cmd = sys.argv[1], sys.argv[2]
 t = open(os.path.join(ROOT, ident, ident + "_djvu.txt"), encoding="utf-8", errors="replace").read()
 lines = t.splitlines()

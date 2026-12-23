@@ -2,7 +2,7 @@
 usage: python -X utf8 -I getleaves.py ITEM LEAF [LEAF ...]   (LEAF may be a-b range)
 Saves SCRATCH/ITEM_leafN.jpg  (w1000)."""
 import sys, os, subprocess
-SCR = "~/AppData/Local/Temp/claude/s/ch05/oxygen"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch05/oxygen")
 item = sys.argv[1]
 leaves = []
 for a in sys.argv[2:]:

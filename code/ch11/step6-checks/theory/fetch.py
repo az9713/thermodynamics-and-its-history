@@ -2,7 +2,7 @@
 Usage: python -X utf8 -I fetch.py ocr ID | leaf ID N [N...] | meta ID
 Files go to the scratch folder (not the project)."""
 import sys, os, time, urllib.request, json
-S = '~/AppData/Local/Temp/claude/s/ch11/theory'
+S = (__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch11/theory')
 UA = {'User-Agent': 'Mozilla/5.0 (research client)'}
 
 def get(url, dest, tries=4):

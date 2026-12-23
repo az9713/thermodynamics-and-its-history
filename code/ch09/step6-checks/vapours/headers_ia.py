@@ -2,7 +2,7 @@
 Usage: python -X utf8 -I headers_ia.py ID A B OUT.png   Scratch folder as in fetch_ia2.py. Last line: PASS."""
 import sys, io, urllib.request
 from PIL import Image, ImageDraw
-SCR = '~/AppData/Local/Temp/claude/s/ch09/vapours/'
+SCR = (__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch09/vapours/')
 ID, A, B, OUT = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]
 bands = []
 for n in range(A, B + 1):

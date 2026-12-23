@@ -2,7 +2,7 @@
 The page of a hit = the last running head (a line with ACADEMIE or SCIENCES and a number 355 to 408) before the hit.
 Long s variants: the OCR writes f for the long s; patterns below allow both."""
 import re, sys
-TXT = "~/AppData/Local/Temp/claude/s/ch07/histoiredelacad80hist.txt"
+TXT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch07/histoiredelacad80hist.txt")
 lines = open(TXT, encoding="utf-8", errors="replace").read().split("\n")
 A, B = 21860, 25200
 head_re = re.compile(r"(ACAD|SCIENCES|Sciences|S\s*C\s*I\s*E\s*N)")

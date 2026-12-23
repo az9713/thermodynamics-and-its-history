@@ -1,6 +1,6 @@
 """Download leaf images. Usage: getleaf.py ID first last [width]"""
 import sys, os, urllib.request, time
-S = "~/AppData/Local/Temp/claude/s/ch12/gases/img/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch12/gases/img/")
 os.makedirs(S, exist_ok=True)
 ident = sys.argv[1]; a = int(sys.argv[2]); b = int(sys.argv[3]); w = sys.argv[4] if len(sys.argv) > 4 else "1300"
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) research-reader"}

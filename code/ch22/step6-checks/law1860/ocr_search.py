@@ -1,7 +1,7 @@
 ﻿"""ocr_search.py: search the OCR of Part I (printed pp. 19 to 32) of londonedinburghp19maga for words; print the counts and the printed page of each hit.
 The OCR file has no page marks; the page is found from the running heads (the OCR misreads some numbers, so pages are numbered in order from 19)."""
 import re
-S = "~/AppData/Local/Temp/claude/s/ch22/law1860/londonedinburghp19maga/djvu.txt"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch22/law1860/londonedinburghp19maga/djvu.txt")
 t = open(S, encoding="utf-8", errors="replace").read()
 start = t.find("On the Motions and Collisions of Perfectly Elastic Spheres. 19")
 head = re.compile(r"\n\n\n[^\n]{0,12}(?:Prof\. Maxwell on the Motions|of Perfectly Elastic Spheres)[^\n]*\n")

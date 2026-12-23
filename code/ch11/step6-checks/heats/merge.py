@@ -3,8 +3,8 @@ Usage: python -X utf8 -I merge.py PARTIAL|COMPLETE
 Reads head.md (summary, written last; a stub at first) and part1.md ... part9.md in the scratch folder."""
 import sys, os, glob
 
-S = "~/AppData/Local/Temp/claude/s/ch11/heats/"
-OUT = "~/Downloads/my_history_book/.ignore/step6/ch11/ch11-heats.md"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch11/heats/")
+OUT = (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/.ignore/step6/ch11/ch11-heats.md")
 status = sys.argv[1] if len(sys.argv) > 1 else "PARTIAL"
 head = open(S + "head.md", encoding="utf8").read() if os.path.exists(S + "head.md") else "# ch11-heats (task heats): report in parts\n\n(summary written at the end)\n"
 parts = sorted(glob.glob(S + "part*.md"))

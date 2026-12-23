@@ -1,7 +1,7 @@
 """Montage of single table cells of the Google Books page PA327 (Nuovo Cimento 1858, p. 327), to compare the digit shapes of 3 and 5.
 Cells are pixel boxes in the 575x958 z3 image (weight column x 195..265, row centre y +-11). usage: python -X utf8 -I gb_montage.py"""
 from PIL import Image
-S = "~/AppData/Local/Temp/claude/s/ch21/sunto/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/sunto/")
 im = Image.open(S + "gb_PA327.png")
 cells = [("NO", 664), ("As 300", 429), ("I2 254", 399), ("PH3 35", 554), ("HCl 36.5", 484), ("Ossigeno 32", 289)]
 tiles = []

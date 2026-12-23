@@ -1,6 +1,6 @@
 """Download the OCR texts of the items of the lives task (one process). Prints PASS last."""
 import urllib.request, os
-S = '~/AppData/Local/Temp/claude/s/ch08/lives/'
+S = (__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch08/lives/')
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120 Safari/537.36'}
 ITEMS = ['memoirofsirbenja00elli', 'royalinstitution00jonerich', 'royalinstitutio00jonegoog',
          'memoirslifesirh00davygoog', 'memoirslifesirh01davygoog', 'b3377965x', 'collectedworkss01davygoog']

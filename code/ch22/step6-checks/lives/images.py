@@ -4,7 +4,7 @@ usage: python -X utf8 -I images.py        Last line: PASS (every candidate that 
 import csv, json, os, re, urllib.request
 
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
-OUT = "~/AppData/Local/Temp/claude/s/ch22/lives/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch22/lives/")
 CSV = os.path.join(os.path.dirname(os.path.abspath(__file__)), "images.csv")
 # id, leaf, viewer index (MD5 test, viewer.py), page, what, maker, date of the object, basis of the right
 C = [

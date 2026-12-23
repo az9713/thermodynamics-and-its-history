@@ -3,7 +3,7 @@ python -X utf8 -I pdfpages.py find FILE.pdf PATTERN
 python -X utf8 -I pdfpages.py render FILE.pdf INDEX0 [INDEX0...] [--zoom 1.6]   (0-based page index; output FILE_pN.png in scratch)"""
 import sys, re, os
 import fitz
-S = '~/AppData/Local/Temp/claude/s/ch11/theory'
+S = (__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch11/theory')
 cmd, f = sys.argv[1], sys.argv[2]
 doc = fitz.open(f)
 base = os.path.splitext(os.path.basename(f))[0]

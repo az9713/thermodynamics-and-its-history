@@ -12,7 +12,7 @@ print("fraction of weight: 3/16 grain / W = 1 /", float(W / g), "; 1/16 grain / 
 print("Rumford's apparent gain (1799): 1/35904 of 4811.23 gr; Fordyce 1/16 gr of W = 1/%.0f ; ratio of the two denominators %.4f" % (W / F(1, 16), (W / F(1, 16)) / 35904))
 print("Fordyce 'one second in 28000' -> seconds per day:", 86400 / 28000, " (printed: almost three seconds a day)")
 print("1/28000 of W =", float(W / 28000), "grain (Fordyce's gain 1/16 grain =", 1/16, "; no derivation printed)")
-t = open("~/AppData/Local/Temp/claude/s/ch08/rumford/106764_djvu.txt", encoding="utf-8", errors="replace").read()
+t = open((__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch08/rumford/106764_djvu.txt"), encoding="utf-8", errors="replace").read()
 for w in ["latent", "caloric", "capacity", "heat", "motion", "Rumford", "Black", "Crawford", "Roy"]:
     print("OCR count", w, len(re.findall(w, t)))
 print("PASS")

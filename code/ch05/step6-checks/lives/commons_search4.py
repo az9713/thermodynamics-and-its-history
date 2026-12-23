@@ -10,7 +10,7 @@ def api(**kw):
             time.sleep(10 * (attempt + 1)); err = e
     return {"error": str(err)}
 Q = ["Henry Cavendish William Alexander watercolour", "Henry Cavendish portrait British Museum", "Charles Cavendish 1704-1783 Royal Society", "Cavendish Clapham house 1810", "Devonshire House Piccadilly London", "Lavoisier laboratory Arsenal Paris", "Academie royale des sciences Louvre", "College des Quatre-Nations Mazarin Paris engraving", "Calne Wiltshire Lansdowne", "Bayen 1725 1798", "Lavoisier Wilson portrait 1743-1794", "Lavoisier medal balance apparatus Musee des arts et metiers", "Priestley Rembrandt Peale 1801", "Joseph Priestley engraving 1783", "Marie-Anne Paulze Lavoisier Jacques-Louis David detail", "Hackney Newcome school", "Antoine Lavoisier Edouard Grimaux Lavoisier 1743-1794 book", "Cavendish Wilson Life of the Honourable Henry Cavendish 1851"]
-out = open("~/AppData/Local/Temp/claude/s/ch05/lives/commons_out4.txt", "w", encoding="utf8")
+out = open((__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch05/lives/commons_out4.txt"), "w", encoding="utf8")
 titles = {}
 for q in Q:
     d = api(list="search", srsearch=q, srnamespace=6, srlimit=5)

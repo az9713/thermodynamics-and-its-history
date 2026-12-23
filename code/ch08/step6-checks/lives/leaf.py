@@ -1,7 +1,7 @@
 """Find the leaf (0-based form-feed count) of a regex in an OCR text. Usage: leaf.py FILE REGEX [MAX]. Prints PASS last.
 Self-test: Bence Jones p. 322 text 'His first lecture was on Tuesday evening' is at leaf 340 (image-checked)."""
 import sys, re
-S = '~/AppData/Local/Temp/claude/s/ch08/'
+S = (__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch08/')
 f, pat = sys.argv[1], sys.argv[2]
 mx = int(sys.argv[3]) if len(sys.argv) > 3 else 10
 t = open(S + f, encoding='utf-8', errors='replace').read()

@@ -1,5 +1,5 @@
 import json, datetime
-d = "~/AppData/Local/Temp/claude/s/ch08/enquiry/"
+d = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch08/enquiry/")
 pn = json.load(open(d + "pn.json", encoding="utf-8"))
 print(type(pn), list(pn.keys()) if isinstance(pn, dict) else len(pn))
 pages = pn["pages"] if isinstance(pn, dict) and "pages" in pn else pn

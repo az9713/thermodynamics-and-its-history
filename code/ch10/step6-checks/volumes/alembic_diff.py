@@ -1,7 +1,7 @@
 """Word-level diff of the Alembic Club Reprint No. 4 extract of Dalton Part II (Appendix) against the OCR of the first printing.
 Run: python -X utf8 -I alembic_diff.py. Prints each difference (opcode, Alembic words, first-printing words). OCR noise is not filtered."""
 import re, difflib
-S = '~/AppData/Local/Temp/claude/s/ch10/s6a/'
+S = (__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch10/s6a/')
 def norm(s): return re.sub(r'\s+', ' ', s)
 al = norm(open(S + 'b2168764x_djvu.txt', encoding='utf8').read())
 i = al.find('Some observations on nitric acid'); j = al.find('ESSAY ON A MANNER OF DETER')

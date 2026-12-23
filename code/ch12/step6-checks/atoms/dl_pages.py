@@ -1,5 +1,5 @@
 import urllib.request, sys, os, time
-S = '~/AppData/Local/Temp/claude/s/ch12/atoms/'
+S = (__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch12/atoms/')
 UA = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}
 def get(url, out):
     if os.path.exists(out) and os.path.getsize(out) > 5000:

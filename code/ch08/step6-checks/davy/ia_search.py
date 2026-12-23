@@ -4,7 +4,7 @@ usage: python -X utf8 -I ia_search.py search "QUERY"
 """
 import sys, os, json, urllib.request, urllib.parse
 
-SCR = "~/AppData/Local/Temp/claude/s/ch08/davy"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch08/davy")
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
 
 def fetch(url, timeout=120):

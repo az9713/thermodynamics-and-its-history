@@ -1,8 +1,8 @@
 """Section 7 (names table): count each name in the OCR of the translation (pp. 1-55, spaces and hyphen breaks normalised),
 list the pages, and mark which of those pages I read on the image. usage: python -X utf8 -I make_names.py"""
 import fitz, re
-PDF = "~/Downloads/../AppData/Local/Temp/claude/s/ch21/sunto/b21687158/b21687158.pdf"
-PDF = "~/AppData/Local/Temp/claude/s/ch21/sunto/b21687158/b21687158.pdf"
+PDF = (__import__('os').path.expanduser('~') + "/Downloads/../AppData/Local/Temp/claude/s/ch21/sunto/b21687158/b21687158.pdf")
+PDF = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/sunto/b21687158/b21687158.pdf")
 d = fitz.open(PDF)
 T = {}
 for i in range(8, 63):
@@ -92,5 +92,5 @@ w("| date relation | 5 Jan. 1857 (Monday) to 12 Mar. 1858 (Friday) = 431 days; 1
 w("| class | judgement in print by Cannizzaro about the work of the physicists (one direction); an answer of Clausius: none found (see `ch20-motion.md`, STATUS COMPLETE: no Cannizzaro in it) |")
 w("| the Italian print has the name? | the Italian text of 1991 (SEC) has \"da Gay-Lussac a Clausius\"; the 1858 page image was not seen, so for the first printing: not checked |")
 w("| a later statement (type R) | Faraday Lecture 1872 p. 946 (IMG): \"the theory of Avogadro, Ampère, Kroenig, and Clausius\" (Krönig is added in 1872; he is not in the letter of 1858) |")
-open("~/Downloads/my_history_book/.ignore/step6/ch21/parts-sunto/10-names.md", "w", encoding="utf-8", newline="\n").write("\n".join(out) + "\n")
+open((__import__('os').path.expanduser('~') + "/Downloads/my_history_book/.ignore/step6/ch21/parts-sunto/10-names.md"), "w", encoding="utf-8", newline="\n").write("\n".join(out) + "\n")
 print("written")

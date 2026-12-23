@@ -2,7 +2,7 @@
 Cambridge and Dublin Math. J. vol. 5 (pp. 248 to 255). OCR noise is large: every difference listed is then to be checked on the image.
 Prints PASS."""
 import re, difflib
-S = "~/AppData/Local/Temp/claude/s/ch16/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch16/")
 t = open(S + "account/t16.txt", encoding="utf-8", errors="replace").read()
 c = open(S + "freezing/cdmj_1850_5.txt", encoding="utf-8", errors="replace").read()
 a0 = t.index("Some time ago my brother")

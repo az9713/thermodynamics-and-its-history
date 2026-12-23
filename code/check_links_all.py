@@ -24,7 +24,7 @@ Exit code 1 when a link is wrong.
 import sys, re, json, time, hashlib, pathlib, urllib.request, urllib.error
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-CACHE = pathlib.Path("~/AppData/Local/Temp/claude/s/links"); CACHE.mkdir(parents=True, exist_ok=True)
+CACHE = pathlib.Path((__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/links")); CACHE.mkdir(parents=True, exist_ok=True)
 ID_RE = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]*")
 
 def safe(i):

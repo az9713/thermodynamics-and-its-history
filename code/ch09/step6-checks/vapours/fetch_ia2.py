@@ -4,7 +4,7 @@ Usage: python -X utf8 -I fetch_ia2.py ID text            -> SCR/ID_djvu.txt
 Scratch folder: ~/AppData/Local/Temp/claude/s/ch09/vapours/ (the project folder gets no downloads).
 """
 import sys, urllib.request
-SCR = '~/AppData/Local/Temp/claude/s/ch09/vapours/'
+SCR = (__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch09/vapours/')
 
 def get(url):
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})

@@ -1,5 +1,5 @@
 """Record the Italian first-printing images (Google scan VQOrAAAAIAAJ, pp. 321, 322, 323, 325, 326, 327, 328, 366, 367 head) in the parts."""
-R = "~/Downloads/my_history_book/.ignore/step6/ch21/parts-sunto/"
+R = (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/.ignore/step6/ch21/parts-sunto/")
 
 def load(fn):
     return open(R + fn, encoding="utf-8", newline="").read().split("\n")

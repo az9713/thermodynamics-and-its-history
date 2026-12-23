@@ -1,6 +1,6 @@
 """Merge the part files of task path into ch20-path.md (LF only, no BOM). Usage: python -X utf8 -I merge.py [COMPLETE|PARTIAL]. Prints PASS last."""
 import re, sys
-D = "~/Downloads/my_history_book/.ignore/step6/ch20/"
+D = (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/.ignore/step6/ch20/")
 status = sys.argv[1] if len(sys.argv) > 1 else "PARTIAL"
 assert status in ("COMPLETE", "PARTIAL")
 order = ["p00-front.md", "p10-pages-239-246.md", "p20-pages-247-250.md", "p30-pages-251-254.md", "p40-pages-255-258.md",

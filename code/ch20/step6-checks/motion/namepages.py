@@ -1,6 +1,6 @@
 """Pages of name hits in the quoted sentences of the part files (pages from the page-map headings). Prints PASS last."""
 import re, glob
-D = "~/Downloads/my_history_book/.ignore/step6/ch20/parts-motion/"
+D = (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/.ignore/step6/ch20/parts-motion/")
 names = ["Gay-Lussac", "Mariotte", "Regnault", "Rankine", "Joule", "Krönig"]
 hits = {}
 for f in sorted(glob.glob(D + "p4[0-7]*.md")):

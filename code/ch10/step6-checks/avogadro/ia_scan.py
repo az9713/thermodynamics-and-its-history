@@ -1,5 +1,5 @@
 import re
-OUT = "~/AppData/Local/Temp/claude/s/ch10/avogadro/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch10/avogadro/")
 t = open(OUT + "ia_MxgT.txt", encoding="utf-8", errors="replace").read()
 print(len(t))
 print("--- head")

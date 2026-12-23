@@ -1,6 +1,6 @@
 """Find article headings (III, IV), short upper-case or italic title lines, and key words in the OCR of the memoir after p. 378 (lines 22980 to 24425)."""
 import re
-TXT = "~/AppData/Local/Temp/claude/s/ch07/histoiredelacad80hist.txt"
+TXT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch07/histoiredelacad80hist.txt")
 lines = open(TXT, encoding="utf-8", errors="replace").read().split("\n")
 rx = re.compile(r"ARTI|Arti|\bIII\b|\bIV\b|[Cc]onséquences|[Cc]onféquences|[Rr]efpiration|[Rr]espiration|[Aa]rticle|chaleur animale|de la chaleur & de")
 cur = None

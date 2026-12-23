@@ -4,7 +4,7 @@ Prints leaf numbers (0-based, as used in /page/leafN) and a snippet. Long s and 
 """
 import sys, re, os, urllib.request
 
-SCR = "~/AppData/Local/Temp/claude/s/ch08/davy"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch08/davy")
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"
 
 def get_pages(item):

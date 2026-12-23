@@ -2,7 +2,7 @@
 Asserts the weekdays that a source prints. Last line: PASS."""
 import datetime as dt
 D = dt.date
-OUT = "~/AppData/Local/Temp/claude/s/ch16/lives/parts/p05.md"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch16/lives/parts/p05.md")
 # (date or (y, m) or None for undated, label if the day is unknown, text, where)
 E = [
  (D(1845,1,17), "Tripos list day (\"the fateful 17th of January\", letter text of 9 Jan. 1845, OCR); Thomson Second Wrangler, Smith's Prize first (T11)", "Thompson p. 97 (IMG); letter of 9 Jan. 1845 before p. 103 (OCR, page not checked)"),

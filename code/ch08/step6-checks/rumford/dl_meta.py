@@ -1,6 +1,6 @@
 """Download metadata and page-number files of the items used by task rumford (scratch folder only)."""
 import urllib.request, json, os, sys
-S = "~/AppData/Local/Temp/claude/s/ch08/rumford/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch08/rumford/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) research-client"}
 def get(url, out=None, binary=False):
     req = urllib.request.Request(url, headers=UA)

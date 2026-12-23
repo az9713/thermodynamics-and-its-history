@@ -14,7 +14,7 @@ Q = ["Henry Cavendish 1731-1810", "Henry Cavendish chemist portrait", "Madame La
  "Bowood House", "Earl of Shelburne portrait", "Pierre Bayen pharmacist", "Carl Wilhelm Scheele", "Scheele Koping pharmacy",
  "Torbern Bergman", "Benjamin Franklin Duplessis", "Lavoisier balance Musee arts et metiers", "Traite elementaire de chimie 1789 plate",
  "Priestley Experiments and Observations on Different Kinds of Air plate", "Cavendish Experiments on Factitious Air", "Opuscules physiques et chimiques 1774", "Scheele Chemische Abhandlung von der Luft und dem Feuer"]
-out = open("~/AppData/Local/Temp/claude/s/ch05/lives/commons_out3.txt", "w", encoding="utf8")
+out = open((__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch05/lives/commons_out3.txt"), "w", encoding="utf8")
 titles = {}
 for q in Q:
     d = api(list="search", srsearch=q, srnamespace=6, srlimit=5)

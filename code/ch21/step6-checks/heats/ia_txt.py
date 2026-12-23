@@ -1,7 +1,7 @@
 """Download the OCR text (<id>_djvu.txt) of archive.org items to the scratch folder and print the size.
 usage: python -X utf8 -I ia_txt.py ID [ID ...]   (ids validated with re.fullmatch; last line PASS)"""
 import re, sys, os, urllib.request
-OUT = "~/AppData/Local/Temp/claude/s/ch21/heats"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/heats")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 os.makedirs(OUT, exist_ok=True)
 for i in sys.argv[1:]:

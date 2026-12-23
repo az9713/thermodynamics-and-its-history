@@ -1,7 +1,7 @@
 """Download page images (leaves) of an archive.org item into the ch06 lives scratch folder.
 usage: python -X utf8 -I fetch_leaf.py ITEM LEAF [LEAF ...]   (saves SCRATCH/img/ITEM30_leafN.jpg)"""
 import sys, os, urllib.request, time
-S = "~/AppData/Local/Temp/claude/s/ch06/lives/img/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch06/lives/img/")
 os.makedirs(S, exist_ok=True)
 item = sys.argv[1]
 for l in sys.argv[2:]:

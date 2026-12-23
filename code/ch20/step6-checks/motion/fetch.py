@@ -5,7 +5,7 @@
   python -X utf8 -I fetch.py leaf ID N [W]
 Files go to the scratch folder. Ids are validated."""
 import re, sys, os, urllib.request, json
-SCR = "~/AppData/Local/Temp/claude/s/ch20/motion/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch20/motion/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/120 Safari/537.36"}
 def ok(s):
     assert re.fullmatch(r"[A-Za-z0-9._-]+", s), s

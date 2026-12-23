@@ -2,8 +2,8 @@
 (file = page + 11, pp. 26-78). Prints the differing word runs with the reprint page and the first-printing page. OCR noise is filtered by a similarity cut.
 Last line PASS. The output is a list of candidates: each one is checked on the image before it is called a difference."""
 import re, difflib, sys
-R = "~/AppData/Local/Temp/claude/s/ch22trans/scientificpapers02maxwuoft/leaf%03d.txt"
-F = "~/AppData/Local/Temp/claude/s/ch22trans/philosophicaltra1571roya/leaf%03d.txt"
+R = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch22trans/scientificpapers02maxwuoft/leaf%03d.txt")
+F = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch22trans/philosophicaltra1571roya/leaf%03d.txt")
 def words(path_fmt, first, last, off):
     out = []
     for p in range(first, last + 1):

@@ -1,6 +1,6 @@
 """usage: leafimg2.py ID leaf [leaf...]  : like leafimg but quiet, w1300 only"""
 import sys, urllib.request, time
-S = "~/AppData/Local/Temp/claude/s/ch12/cooling/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch12/cooling/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 ID = sys.argv[1]
 bad = []

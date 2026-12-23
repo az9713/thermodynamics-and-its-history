@@ -3,7 +3,7 @@ Usage: python -X utf8 -I itempage.py ID [ID ...]   (ID: letters, digits, dot, hy
 The page is saved under the scratch folder; the metadata record (fetch.py meta) holds the same fields as the page, the page also holds the site's fixed text."""
 import re, sys, os, urllib.request
 
-ROOT = "~/AppData/Local/Temp/claude/s/ch19/clausius/itempages"
+ROOT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch19/clausius/itempages")
 os.makedirs(ROOT, exist_ok=True)
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) history-book-research"}
 WORDS = re.compile(r"(rights|licen[sc]e|public domain|non-?commercial|copyright|terms of use|Wiley|usage|reuse)", re.I)

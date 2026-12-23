@@ -1,7 +1,7 @@
 """Source 3 vs tome 7: spot-check printed numbers in the Journal de l'Ecole polytechnique OCR (pp.189-294)
 against the Annales tome 7 OCR. Prints count of each token in each text (OCR noise possible)."""
 import re
-S = "~/AppData/Local/Temp/claude/s/ch12/cooling/"
+S = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch12/cooling/")
 j = open(S + "jep.txt", encoding="utf-8", errors="replace").read()
 m0 = re.search(r"LA\s+MESURE\s+DES\s+TEMPERATURES", j)
 m1 = re.search(r"294\s+PHYSIQUE", j)

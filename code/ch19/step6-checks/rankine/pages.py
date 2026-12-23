@@ -4,7 +4,7 @@ Usage: python -X utf8 -I pages.py ID "regex" [context_chars]   -> prints leaf in
 Leaf index = 0-based index of the page in the djvu text (tested against the images by the agent).
 """
 import sys, re
-SCR = "~/AppData/Local/Temp/claude/s/ch19/rankine/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch19/rankine/")
 ident = sys.argv[1]
 if not re.match(r"^[A-Za-z0-9._-]+$", ident):
     raise SystemExit("bad id")

@@ -2,7 +2,7 @@
 Usage: python -X utf8 -I clausius_ocr_hits.py PATTERN [CONTEXT]
 Prints each hit with its character offset, an estimated page (linear between the start of the paper at p. 1 and the end mark), and the context. Last line PASS."""
 import re, sys
-D = "~/AppData/Local/Temp/claude/s/ch22/transport/sim_annalen-der-physik_1862_115_1/djvu.txt"
+D = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch22/transport/sim_annalen-der-physik_1862_115_1/djvu.txt")
 t = open(D, encoding="utf-8").read()
 s = t.find("Wärmeleitung gasförmiger")
 if s < 0:

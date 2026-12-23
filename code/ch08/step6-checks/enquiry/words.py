@@ -1,6 +1,6 @@
 """Occurrences of key words in pp. 77-182 of the OCR (per leaf; page = leaf - 20). Prints a table."""
 import json, re
-d = "~/AppData/Local/Temp/claude/s/ch08/enquiry/"
+d = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch08/enquiry/")
 leaves = {int(k): v for k, v in json.load(open(d + "leaves.json", encoding="utf-8")).items()}
 terms = {
  "caloric": r"calori[ce]\b", "latent": r"latent", "capacity": r"capacit", "specific heat": r"specific\s+heat", "frigorific": r"frigorif",

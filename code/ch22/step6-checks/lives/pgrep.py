@@ -4,7 +4,7 @@ Running-head patterns (OCR; tests, not findings): "NNN JAMES CLERK MAXWELL", "CH
 are not reliable: for items other than the Life the page is the last bare number of 1 to 3 digits on a line before the hit (page 'near').
 Scratch text: ~/AppData/Local/Temp/claude/s/ch22/lives/ID_djvu.txt (made by ia.py txt). Last line PASS."""
 import re, sys, bisect
-OUT = "~/AppData/Local/Temp/claude/s/ch22/lives/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch22/lives/")
 i, rx = sys.argv[1], sys.argv[2]
 ctx = int(sys.argv[3]) if len(sys.argv) > 3 else 150
 mx = int(sys.argv[4]) if len(sys.argv) > 4 else 60

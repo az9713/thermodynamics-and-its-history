@@ -1,7 +1,7 @@
 """Download one https page (host allow-list) to scratch as NAME.html and count/print context for regexes.
 usage: python -X utf8 -I fetch_grep.py URL NAME REGEX [REGEX ...]   Last line PASS"""
 import re, sys, urllib.request, urllib.parse
-OUT = "~/AppData/Local/Temp/claude/s/ch21/valence/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/valence/")
 url, name = sys.argv[1], sys.argv[2]
 assert re.fullmatch(r"[A-Za-z0-9._-]+", name)
 assert url.startswith("https://") and urllib.parse.urlparse(url).netloc in ("sgipt.org", "zenodo.org", "archive.org")

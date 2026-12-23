@@ -4,7 +4,7 @@ import sys, re, os
 name = sys.argv[1]
 if not name.endswith(".txt"):
     name += "_djvu.txt"
-base = "~/AppData/Local/Temp/claude/s/ch10/"
+base = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch10/")
 path = base + "lives/ocr/" + name
 if not os.path.exists(path):
     path = base + "s6a/" + name

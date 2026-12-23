@@ -1,7 +1,7 @@
 """Word census of the essay, pp. 58-76, on the text layer of the Notre Dame PDF (OCR). Counts are a locator only;
 each rare word was then looked for on the page images (see the report)."""
 import fitz, re, unicodedata
-OUT = "~/AppData/Local/Temp/claude/s/ch10/avogadro/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch10/avogadro/")
 d = fitz.open(OUT + "avogadro1811.pdf")
 def norm(s):
     s = unicodedata.normalize("NFD", s.lower())

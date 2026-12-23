@@ -6,7 +6,7 @@ Kroenig 1856 (Annalen 99 pp. 315 to 322); Buijs-Ballot 1858 (Annalen 103 pp. 240
 Downloads go to the scratch folder through fetch.py. Prints counts and the first hit lines; the last line is PASS."""
 import re, sys, pathlib, subprocess
 HERE = pathlib.Path(__file__).resolve().parent
-SCR = pathlib.Path("~/AppData/Local/Temp/claude/s/ch20/lives")
+SCR = pathlib.Path((__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch20/lives"))
 S = r"\s+"
 ITEMS = [
     ("annalsofphilosop01lond", "Herapath part 1", S.join(["MATHEMATICAL", "INQUIRY"]), 21),

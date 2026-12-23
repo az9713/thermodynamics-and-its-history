@@ -1,7 +1,7 @@
 ﻿"""Number-token comparison of the first printing (Phil. Trans. 156, pp. 249-268, OCR) and the reprint (Scientific Papers II, pp. 1-25, OCR).
 Differences are candidates only: each is checked on the image before it is recorded as a difference. Ends with PASS."""
 import re, difflib, sys
-B="~/AppData/Local/Temp/claude/s/ch22/viscosity/"
+B=(__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch22/viscosity/")
 a=open(B+"per_abstracts-of-the-papers-printed-in-the-philoso_1866_156/djvu.txt",encoding="utf8").read().split("\n")
 b=open(B+"scientificpapers02maxwuoft/djvu.txt",encoding="utf8").read().split("\n")
 A=a[14800:15905]; Bz=b[313:1983]

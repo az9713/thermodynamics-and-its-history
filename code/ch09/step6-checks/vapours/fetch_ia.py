@@ -6,7 +6,7 @@ import sys, urllib.request, io, os
 from PIL import Image, ImageDraw
 
 ID = 'bim_eighteenth-century_memoirs-of-the-literary-_literary-and-philosophic_1785_5'
-SCR = '~/AppData/Local/Temp/claude/s/ch09/vapours/'
+SCR = (__import__('os').path.expanduser('~') + '/AppData/Local/Temp/claude/s/ch09/vapours/')
 
 def get(n, w=None):
     suffix = '_w%d' % w if w else ''

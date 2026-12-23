@@ -3,7 +3,7 @@ The djvu text is split on form feed; leaf N = N-th page (0-based), as the page/l
 """
 import sys, re
 
-SCR = "~/AppData/Local/Temp/claude/s/ch18/plug/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch18/plug/")
 
 
 def pages(i):

@@ -1,5 +1,5 @@
 import re, urllib.request, os
-OUT = "~/AppData/Local/Temp/claude/s/ch10/avogadro/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch10/avogadro/")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120 Safari/537.36"}
 p = OUT + "ia_MxgT_djvu.xml"
 if not os.path.exists(p) or os.path.getsize(p) < 100000:

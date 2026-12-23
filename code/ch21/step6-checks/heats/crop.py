@@ -4,7 +4,7 @@ Y0, Y1, X0, X1 are in the pixels of the small 575 x 958 frame (the frame of the 
 against the crop of the 1400 px image (default 1). Output: scratch/crop_<label>_<y0>_<y1>.png"""
 import sys, re
 from PIL import Image
-SCR = "~/AppData/Local/Temp/claude/s/ch21/heats/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/heats/")
 label = sys.argv[1]
 assert re.fullmatch(r"P[A-Z]\d{1,4}", label)
 y0, y1 = int(sys.argv[2]), int(sys.argv[3])

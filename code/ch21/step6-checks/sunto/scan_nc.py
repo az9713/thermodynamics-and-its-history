@@ -1,6 +1,6 @@
 """Download the djvu text of candidate Nuovo Cimento Google scans and look for the Sunto (volume 7, 1858)."""
 import re, sys, os, urllib.request
-SCR = "~/AppData/Local/Temp/claude/s/ch21/sunto/nc/"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/sunto/nc/")
 os.makedirs(SCR, exist_ok=True)
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 ids = sys.argv[1:]

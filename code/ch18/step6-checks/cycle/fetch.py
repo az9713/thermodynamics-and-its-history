@@ -6,7 +6,7 @@ Usage:
   python -X utf8 -I fetch.py imgs ID L1 L2 [W] -> several leaves
 """
 import sys, os, json, time, urllib.request
-SCR = "~/AppData/Local/Temp/claude/s/ch18/cycle"
+SCR = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch18/cycle")
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) history-research"}
 
 def get(url, tries=3):

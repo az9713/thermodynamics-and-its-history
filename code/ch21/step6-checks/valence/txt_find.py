@@ -3,7 +3,7 @@ usage: python -X utf8 -I txt_find.py NAME REGEX [CTX] [MAXHITS]   (NAME = file s
    or:  python -X utf8 -I txt_find.py NAME @OFFSET [LEN]         (print LEN chars from OFFSET)
 Last line PASS"""
 import re, sys
-OUT = "~/AppData/Local/Temp/claude/s/ch21/valence/"
+OUT = (__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/valence/")
 name, rx = sys.argv[1], sys.argv[2]
 assert re.fullmatch(r"[A-Za-z0-9._-]+", name)
 t = open(OUT + name + "_djvu.txt", encoding="utf-8", errors="replace").read()

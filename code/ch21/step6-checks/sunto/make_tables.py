@@ -2,7 +2,7 @@
 usage: python -X utf8 -I make_tables.py"""
 import io, contextlib, importlib.util
 from fractions import Fraction as F
-D = "~/Downloads/my_history_book/code/ch21/step6-checks/sunto/"
+D = (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/code/ch21/step6-checks/sunto/")
 def load(name):
     spec = importlib.util.spec_from_file_location(name, D + name + ".py")
     m = importlib.util.module_from_spec(spec)
@@ -149,5 +149,5 @@ w("| T12 | 46 (head \"[p. 359\", sideways) | \"SUBSTITUTION IN THE ACIDS HX, AND
 w("| T13 | 48 (head \"[P. 361\", sideways) | \"MUTUAL SUBSTITUTION OF THE COMPOUNDS CONTAINING A MONATOMIC RADICAL, RⁱmX\": with the chlorides of the monatomic radicals / of the biatomic radicals | 3 reactions and the general line on each side (see the page map) |")
 w("| T14 | 53 (head \"pp. 365-6]\") | \"DOUBLE DECOMPOSITIONS OF HYDRATED SULPHURIC ACID, H²SO⁴\": with the monochlorides RⁱmCl / with the bichlorides RⁱⁱmCl² | 3 reactions on each side: 2 NaCl + H²SO⁴ = 2 HCl + Na²SO⁴; 2 NaCl + Ag²SO⁴ = 2 AgCl + Na²SO⁴; 2 C²H⁵Cl + Ag²SO⁴ = 2 AgCl + (C²H⁵)²SO⁴; HgCl² + H²SO⁴ = 2 HCl + HgSO⁴; HgCl² + Ag²SO⁴ = 2 AgCl + HgSO⁴; C²H⁴Cl² + Ag²SO⁴ = 2 AgCl + C²H⁴SO⁴ |")
 w("The tables on pp. 22, 28 to 30 (specific heats) are task `heats`'s: p. 22 has 3 rows (bromine, iodine, mercury: 80 x 0.08432 = 6.7456 against the printed 6.74560; 127 x 0.05412 = 6.87324; 200 x 0.03241 = 6.482); the others are listed by page in the page map (section 4, pp. 22 to 31).")
-open("~/Downloads/my_history_book/.ignore/step6/ch21/parts-sunto/08-tables.md", "w", encoding="utf-8", newline="\n").write("\n".join(out) + "\n")
+open((__import__('os').path.expanduser('~') + "/Downloads/my_history_book/.ignore/step6/ch21/parts-sunto/08-tables.md"), "w", encoding="utf-8", newline="\n").write("\n".join(out) + "\n")
 print("written", len(out), "lines")

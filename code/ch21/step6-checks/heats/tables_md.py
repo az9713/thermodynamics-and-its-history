@@ -6,8 +6,8 @@ from fractions import Fraction as F
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from heats_data import *
 
-OUT = "~/Downloads/my_history_book/.ignore/step6/ch21/parts-heats/p40-tables.md"
-OCR = open("~/AppData/Local/Temp/claude/s/ch21/heats/tr_norm.txt", encoding="utf-8").read()
+OUT = (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/.ignore/step6/ch21/parts-heats/p40-tables.md")
+OCR = open((__import__('os').path.expanduser('~') + "/AppData/Local/Temp/claude/s/ch21/heats/tr_norm.txt"), encoding="utf-8").read()
 OCRN = re.sub(r"(?<=\d)[-,](?=\d)", ".", OCR)  # 6-74560 and 6,74560 -> 6.74560
 
 def ulp(s):

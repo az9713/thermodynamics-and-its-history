@@ -2,7 +2,7 @@
 Writes ch21-sunto.md from parts-sunto/*.md (sorted by name), LF only, no BOM.
 Line 1 is STATUS: PARTIAL unless --final is given (then STATUS: COMPLETE)."""
 import sys, glob, os
-ROOT = "~/Downloads/my_history_book/.ignore/step6/ch21/"
+ROOT = (__import__('os').path.expanduser('~') + "/Downloads/my_history_book/.ignore/step6/ch21/")
 parts = sorted(glob.glob(ROOT + "parts-sunto/*.md"))
 status = "STATUS: COMPLETE" if "--final" in sys.argv else "STATUS: PARTIAL"
 body = []
