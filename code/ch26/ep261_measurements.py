@@ -19,6 +19,7 @@ CSV = Path(__file__).with_name("step6-checks") / "coexistence" / "andrews1869.cs
 # Misreadings in the transcription file, checked against the page images of 1869.
 # (table, row index within table, column): (value in the file, value in the print)
 CORRECTIONS = {
+    ("I", 1, "delta_inverse"): ("48.75", "48.76"),     # p. 581
     ("I", 2, "epsilon_inverse"): ("80.96", "80.90"),   # p. 581
     ("II", 0, "delta_inverse"): ("48.76", "46.70"),    # p. 582
     ("II", 0, "epsilon_inverse"): ("67.25", "67.26"),  # p. 582
@@ -149,6 +150,7 @@ def check_tables(rows):
     for table, target in expected.items():
         compare(smallest[table], target, 2 if target < 10 else 1)
     compare((75.40 - 73.83) / log(108.7 / 60.9), 2.71, 2)
+    compare(73.83 / (75.40 - 73.83), 47, 0)
     print("smallest secant -dp/dln l:", {k: round(v, 3) for k, v in smallest.items()})
 
 
@@ -165,11 +167,14 @@ def check_trace_air():
         assert computed == (p500, p1000), (l, computed)
         print(f"trace of air: l {l}: x {x:.3f}, y=1/500 {computed[0]:.2f}, y=1/1000 {computed[1]:.2f}")
     compare(eps_inverse / 500, 0.162, 3)
+    compare((52.20 - 48.89) / (49.63 - 48.89), 4.5, 1)
+    for x, targets in [(0.715, (0.06, 0.03)), (0.301, (0.38, 0.19))]:
+        assert tuple(round(eps_inverse * y * (1 / x - 1), 2) for y in (1 / 500, 1 / 1000)) == targets
 
 
 def check_air_gauge():
     assert round(1 - 0.25 / 20, 4) == 0.9875
-    z_low_end = 1 - (0.25 / 20) * 31.67 / 20  # fall continues at the mean rate from 1 to 20 atm
+    z_low_end = 1 - (0.25 / 20) * (31.67 - 1) / 19  # fall continues at the mean rate from 1 to 20 atm
     z_high_end = 1 - 0.25 / 20               # no further fall after 20 atm
     compare(z_low_end, 0.980, 3)
     pv = {31.67: 26968, 45.92: 26908, 59.53: 26791, 73.03: 26789, 84.21: 26778,
@@ -261,6 +266,8 @@ def check_forerunners():
     compare((90 - 32) * Q(5, 9), 32.2, 1)
     compare((86 - 32) * Q(5, 9), 30.0, 1)
     assert 1869 - 1845 == 24
+    assert (200 - 187.5, 500 * 0.76) == (12.5, 380)
+    assert sum(p > 46 for p in (35.04, 40.44, 47.04, 48.89, 53.77, 60.05, 61.13, 65.78, 70.39)) == 7
 
 
 def check_mendeleev():

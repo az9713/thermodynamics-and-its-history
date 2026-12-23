@@ -1,120 +1,139 @@
-"""Chapter 26.6. Check the calendar, amount and unit conversions, and pressure series.
-
-Run with python -X utf8 code/ch26/ep266_normalization.py (requires SymPy).
-The hydrogen data are the printed row in Mendeleev, 1875, I, ch. II, §20.
-The proposed mg and L convention is conditional. Rounding limits are not
-measurement uncertainty. The logarithm is from Maxwell, Nature 10 (1874), 480.
-"""
+"""Every computed number of section 26.6 (normalization of the gas constant)."""
 from datetime import date, timedelta
-from fractions import Fraction as F
-from math import ceil, floor
-
-import sympy as sp
+from math import log, pi
 
 
+def near(x, y, tol):
+    assert abs(x - y) <= tol, (x, y, tol)
+
+
+# Calendar: Old Style + 12 days in the 19th century; weekdays (Monday = 0).
 def calendar():
-    # Difference between the Julian and Gregorian labels for September 1874.
-    century = 1874 // 100
-    offset = century - century // 4 - 2
-    assert offset == 12
-    for day, gregorian in [(12, 24), (17, 29)]:
-        assert date(1874, 9, day) + timedelta(days=offset) == date(1874, 9, gregorian)
-    dates = [(1873, 10, 11, 5), (1874, 2, 5, 3), (1874, 4, 15, 2),
-             (1874, 4, 16, 3), (1874, 8, 19, 2), (1874, 8, 26, 2),
-             (1874, 9, 24, 3), (1874, 9, 29, 1), (1874, 10, 15, 3),
-             (1877, 3, 22, 3), (1877, 4, 5, 3)]
-    for year, month, day, wk in dates:
-        assert date(year, month, day).weekday() == wk
-    assert date(1874, 8, 20) - timedelta(days=1) == date(1874, 8, 19)
-    print("Calendar", offset, "days,", len(dates), "weekday checks")
+    for d, wd in [((1873, 10, 11), 5), ((1874, 2, 5), 3), ((1874, 4, 15), 2),
+                  ((1874, 4, 16), 3), ((1874, 8, 19), 2), ((1874, 8, 26), 2),
+                  ((1874, 10, 15), 3), ((1875, 2, 18), 3), ((1877, 3, 22), 3),
+                  ((1877, 4, 5), 3)]:
+        assert date(*d).weekday() == wd, d
+    off = timedelta(12)
+    assert date(1874, 9, 12) + off == date(1874, 9, 24)
+    assert date(1874, 9, 17) + off == date(1874, 9, 29)
+    assert date(1874, 10, 15) - date(1874, 8, 26) == timedelta(50)  # seven weeks
 
 
-def ideal_law():
-    # Boyle at t, Gay-Lussac at P0, and Avogadro at (P0, 0).
-    P, P0, C, t, V0, K, M, A, Mi, Mj, Ai, Aj, R, alpha = sp.symbols(
-        "P P0 C t V0 K M A Mi Mj Ai Aj R alpha", positive=True)
-    V = P0 / P * V0 * (1 + t / C)
-    assert sp.simplify(P * V / (C + t) - P0 * V0 / C) == 0
-    charge_volume = V.subs(V0, K * C * M / (P0 * A))
-    vi = charge_volume.subs({M: Mi, A: Ai})
-    vj = charge_volume.subs({M: Mj, A: Aj})
-    assert sp.simplify(vi / vj - (Mi / Ai) / (Mj / Aj)) == 0  # 26.301
-    assert sp.simplify(A * P * charge_volume - K * M * (C + t)) == 0  # 26.302
-    assert sp.expand(R * (1 + alpha * t) - alpha * R * (t + 1 / alpha)) == 0
-    assert sp.simplify(M * (C + t) / (A * P * charge_volume) - 1 / K) == 0
-    print("26.301–302, 304: ideal scaling, thesis slope, matched-unit reciprocal")
+MMHG_M = 13595.1 * 9.80665  # Pa per metre of mercury
+G0 = 9.80665
 
 
-def coefficients():
-    pa_per_m_hg = 1000 * F("133.322")
-    m3_per_litre = F(1, 1000)
-    mol_per_kgmolecule = 1000
-    factor = pa_per_m_hg * m3_per_litre / mol_per_kgmolecule
-    r74 = 62 * factor
-    assert r74 == F("8.265964") and round(r74, 3) == F("8.266")
-    print("26.303", float(r74), "J/(mol K) with historical K near 62")
-
-    # 26.304–305. Fixed row entries, then variable printed inputs.
-    a, p, v, t = 2, F(".76"), 1, 0
-    m, c = F("89.578"), F("273.15")
-
-    def k0(mass, offset):
-        return mass * (offset + t) / (a * p * v)
-
-    # Same table, carbon dioxide at p=.76, v=1, t=0.
-    a_co2, c_co2 = 44, F("269.5")
-    assert F(a, a_co2) == F(1, 22) and c_co2 < c
-    k = k0(m, c)
-    assert floor(1000 * k) == 16097520 and round(k) == 16098
-    dm, dc = F(".0005"), F(".005")
-    lo, hi = k0(m - dm, c - dc), k0(m + dm, c + dc)
-    assert (floor(100 * lo), ceil(100 * hi)) == (1609713, 1609791)
-    assert round(lo) == 16097 and round(hi) == 16098
-    print("26.305", float(k), "rounding limits", float(lo), float(hi))
-
-    # Only if the table has mg per litre at pressures in m Hg.
-    k_from_row = F(10**6, round(k))
-    r75 = k_from_row * factor
-    assert round(k_from_row, 2) == F("62.12")
-    assert round(r75, 3) == F("8.282")
-    assert r75 == pa_per_m_hg / 16098
-    print("1875 conditional K", float(k_from_row), "and R", float(r75))
-
-    # 26.306–307. 845 kgf m per kilogram-molecule per degree.
-    r77 = 845 * F("9.80665") / mol_per_kgmolecule
-    assert r77 == F("8.28661925") and round(r77, 3) == F("8.287")
-    print("26.306–307", float(r77), "J/(mol K)")
+def constants():
+    near(MMHG_M, 133322, 0.5)
+    near(1e6 / 16000, 62.5, 1e-9)
+    r1874 = 62 * MMHG_M * 1e-3 / 1e3
+    near(r1874, 8.266, 5e-4)
+    near(0.5 * MMHG_M * 1e-6, 0.067, 5e-4)
+    r1877 = 845 * G0 / 1e3
+    near(r1877, 8.287, 5e-4)
+    near(MMHG_M / 16000, 8.333, 5e-4)
 
 
-def mechanical_comparison():
-    # W is the inward-positive pair sum and K is the time mean.
-    K, W, p, V = sp.symbols("K W p V")
-    wall = sp.solve(2 * K - 3 * p * V - W, p)[0] * V
-    assert sp.simplify(wall - (2 * K / 3 - W / 3)) == 0
-    eta = sp.symbols("eta")
-    ell = sp.log(1 - 8 * eta + 17 * eta**2)
-    maxwell = 1 - 2 * ell
-    thesis = 1 / (1 - 4 * eta)
-    for f, coefficients in [(ell, (0, -8, -15)), (maxwell, (1, 16, 30)),
-                            (thesis, (1, 4, 16))]:
-        actual = tuple(sp.diff(f, eta, i).subs(eta, 0) / sp.factorial(i)
-                       for i in range(3))
-        assert actual == coefficients
-        print("26.308–311", f, "coefficients", actual)
-    diameter = sp.symbols("d", positive=True)
-    exclusion = 4 * sp.pi * diameter**3 / 3
-    particle = 4 * sp.pi * (diameter / 2)**3 / 3
-    assert sp.simplify(exclusion / (2 * particle)) == thesis.diff(eta).subs(eta, 0)
-    # The two conditions for all vapour have differences of the same sign.
-    m, rho, v = sp.symbols("m_c rho_star V", positive=True)
-    assert sp.simplify((rho - m / v) / (v - m / rho)) == rho / v
-    assert (rho / v).is_positive
-    print("26.312 equivalent under positive density and volume")
+# Table of section 20: A, M (mg per litre), C0, printed K0. P = 0.76 m, V = 1 l, T = 0.
+ROWS = {"H2": (2, 89.578, 273.15, 16098), "N2": (28, 1256.2, 272.5, 16085),
+        "O2": (32, 1429.8, 272.5, 16020), "CO": (28, 1251.7, 272.6, 16032),
+        "CO2": (44, 1977.4, 269.5, 15939), "air": (28.836, 1293.2, 272.5, 16079)}
+COLS = {"H2": (8.282, 8.282), "N2": (8.289, 8.269), "O2": (8.322, 8.302),
+        "CO": (8.316, 8.299), "CO2": (8.365, 8.253), "air": (8.292, 8.272)}
+
+
+def table():
+    r1, r2 = {}, {}
+    for g, (A, M, C0, K0) in ROWS.items():
+        near(M * C0 / (A * 0.76), K0, 3)
+        r1[g] = MMHG_M / K0
+        r2[g] = r1[g] * C0 / 273.15
+        near(r1[g], COLS[g][0], 5e-4)
+        near(r2[g], COLS[g][1], 5e-4)
+    near(ROWS["H2"][1] * 273.15 / 1.52, 16097.52, 5e-3)
+    lo = 89.5775 * 273.145 / 1.52
+    hi = 89.5785 * 273.155 / 1.52
+    near(lo, 16097.1, 0.05)
+    near(hi, 16097.9, 0.05)
+    near(sum(r[3] for r in ROWS.values()) / 6, 16042, 0.5)
+    assert max(r1, key=r1.get) == "CO2" and min(r2, key=r2.get) == "CO2"
+    near(0.209 * 32 + 0.791 * 28, 28.836, 1e-9)
+
+
+def logarithm():
+    # Taylor coefficients of -2 log(1-x), x = 8e - 17e^2 + c e^3.
+    def coeffs(c):
+        x = [0, 8, -17, c]
+
+        def mul(a, b):
+            return [sum(a[i] * b[n - i] for i in range(n + 1)) for n in range(4)]
+        x2 = mul(x, x)
+        x3 = mul(x2, x)
+        return [2 * x[n] + x2[n] + 2 * x3[n] / 3 for n in range(4)]
+    for c in (0, 5):
+        k = coeffs(c)
+        assert k[1] == 16 and k[2] == 30
+        near(k[3], 208 / 3 + 2 * c, 1e-9)
+    return coeffs
+
+
+def Z_maxwell(e):
+    return 1 - 2 * log(1 - 8 * e + 17 * e * e)
+
+
+def hard_spheres():
+    coeffs = logarithm()
+    # Argument 1 - 8e + 17e^2 + c e^3 means x = 8e - 17e^2 - c e^3.
+    near(coeffs(-1)[3], 208 / 3 - 2, 1e-9)
+    near(16 / log(10), 6.95, 5e-3)
+    for e, m, b, v in [(0.01, 1.163, 1.042, 1.041), (0.05, 1.885, 1.250, 1.225),
+                       (0.10, 2.989, 1.667, 1.500)]:
+        near(Z_maxwell(e), m, 6e-4)
+        near(1 / (1 - 4 * e), b, 6e-4)
+        near(1 + 4 * e + 10 * e * e, v, 6e-4)
+    near(5 / 8 * 16, 10, 1e-12)
+    for e in (0.0, 0.1, 4 / 17, 0.5, 1.0):
+        near(17 * (e - 4 / 17) ** 2 + 1 / 17, 1 - 8 * e + 17 * e * e, 1e-12)
+    top = 1 + 2 * log(17)
+    near(top, 6.666, 5e-4)
+    near(Z_maxwell(4 / 17), top, 1e-12)
+    assert max(Z_maxwell(i / 1000) for i in range(1001)) <= top + 1e-12
+    d, V, N = 1.0, 1e6, 100
+    near(2 * pi * N * d ** 3 / 3, 4 * N * pi * d ** 3 / 6, 1e-9)
+    near(V * (1 - 1 / Z_maxwell(N * pi / 6 / V)) / (N * pi / 6), 16, 0.02)
+
+
+def mixture():
+    w = {32: 0.209 * 32, 28: 0.791 * 28}
+    m = sum(w.values())
+    near(1 / sum(mi / m / A for A, mi in w.items()), 28.836, 1e-9)
+
+
+def andrews():
+    x = 3 / 7.05
+    near(x, 0.4255, 5e-5)
+    assert (3 / 7.02 - x) / x < 0.01  # the two analyses
+    for theta, d in [(0.00926, 46), (0.00495, 86), (0.00404, 105),
+                     (0.00332, 128), (0.00272, 156)]:
+        near(x / theta, d, 0.5)
+    sat = 17000 / 220.3
+    near(sat, 77.2, 0.05)
+    near(x / 0.00272 / sat, 2.0, 0.05)
+    near(x / sat, 0.00551, 5e-6)
+    near(30.9 - 2.2, 29, 0.5)
+    for a, b, mean in [(68.7, 113.2, 90.9), (77.6, 107.8, 92.7), (91.6, 103.2, 97.4)]:
+        near((a + b) / 2, mean, 0.051)
+    near(100 / 4.43, 22.5, 0.1)
+    near(3.43 / 4.43, 0.774, 5e-4)
+    near(3.43 / 4.43 * 91.6, 70.9, 0.05)
 
 
 if __name__ == "__main__":
     calendar()
-    ideal_law()
-    coefficients()
-    mechanical_comparison()
+    constants()
+    table()
+    hard_spheres()
+    mixture()
+    andrews()
     print("PASS")

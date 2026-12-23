@@ -289,6 +289,8 @@ def carbon_dioxide():
         print(t, round(T, 4), got, seen[t], round(pc * saturation(T) - seen[t], 1))
         assert got == row, (got, row)
         assert (seen[t] > row[2]) == (t > 16)
+    assert [round(x, 1) for x in (24.891 - 17, 33.557 - 17, 43.473 - 35.04)] == [7.9, 16.6, 8.4]
+    assert round(12.4 / (36 - 35.04)) == 13 and seen[22.22] < pc < seen[25.39]
     T0, T28 = unit, (1 + warm * 28.3) * unit
     assert (round(pc * saturation(T0) - 35.04, 1), round(pc * saturation(T28) - 70.39, 1)) == (3.4, -12.4)
 
@@ -301,6 +303,7 @@ def water():
     assert (round(first, 1), round(second, 2)) == (11.4, 6.26)
     at100 = 4.525 * 10**(11.4 * 100 / 373 - 6.277 * log10(1 + 100 / 273))
     assert round(at100) == 726
+    assert round(4.525 * 10**(11.4 * -32 / 241 - 6.277 * log10(1 - 32 / 273)), 3) == 0.303
 
 
 def main():

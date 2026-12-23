@@ -30,6 +30,8 @@ def dates():
     assert age(date(1862, 6, 9)) == 40 and age(date(1871, 8, 3)) == 49 and age(died) == 70
     assert date(1871, 8, 3).strftime("%A") == "Thursday"
     assert 1871 - 1862 == 9 and 1870 - 1861 == 9
+    assert 1873 - 1869 == 4 and 1871 - 1869 == 2  # four years before the thesis; two after the lecture
+    assert (date(1871, 8, 10) - date(1871, 8, 3)).days == 7
     close((213 - 32) * 5 / 9, 100.556, 1e-3)
     close((220 - 32) * 5 / 9, 104.444, 1e-3)
 
@@ -69,6 +71,11 @@ def worked_example():
     close(1 / math.sqrt(3), 0.5774, 5e-5)
     # rigid vessel at x = 0: f(x) = x^4/4 - x^2/2 (linear term cancels)
     f = lambda x: x**4 / 4 - x**2 / 2
+    close(round(g(roots[0], D), 3) - round(g(roots[2], D), 3), -0.398, 1e-9)
+    # proposed problem, x0 = 0.7
+    assert -(3 * F(7, 10)**2 - 1) == F(-47, 100)
+    assert F(85, 100) - F(15, 100) == F(7, 10)
+    assert f(0.7) - (-0.25) > 0 and abs(f(0.7) + 0.184975) < 1e-12 and abs(f(0.7) + 0.25 - 0.065025) < 1e-12
     for d in (0.01, 0.5, 1.0, 1.4):
         close(f(d) + f(-d) - 2 * f(0), d**4 / 2 - d**2)
         assert f(d) + f(-d) < 0
@@ -87,7 +94,7 @@ def worked_example():
 
 
 def turning_tangent():
-    """p_v = -c t' + k x^2/2 with t' = T - Tc: two turning points below Tc."""
+    """p_v = c t - k x^2/2 with t = Tc - T: two turning points below Tc."""
     c, k = 2.0, 3.0
     for t in (1e-2, 1e-4):
         root = math.sqrt(2 * c * t / k)
