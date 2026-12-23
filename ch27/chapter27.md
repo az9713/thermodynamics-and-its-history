@@ -2496,10 +2496,10 @@ After the partition is gone the temperature and the pressure are what they were.
 **Printed.** Gibbs writes $\eta$ for entropy, $t$ for absolute temperature and $v$ for volume. A subscript marks the component: $m_i$ is its mass, $a_i$ its gas constant per unit mass, $c_i$ its specific heat at fixed volume per unit mass, taken as constant, and $H_i$ a constant of integration. In SI units $a_i$ and $c_i$ are in J/(kg K). His equation (278), in the sum sign of today, is[^277-2]
 
 $$
-\eta=\sum_i m_i\left[\begin{gathered}
-H_i+c_i\log t\\
-{}+a_i\log(v/m_i)
-\end{gathered}\right].\tag{27.361}
+\begin{aligned}
+\eta=\sum_i m_i\big[&H_i+c_i\log t\\
+&{}+a_i\log(v/m_i)\big].
+\end{aligned}\tag{27.361}
 $$
 
 Each component enters with the whole volume $v$. The logarithms of quantities with dimensions are taken in fixed reference units, and $H_i$ depends on the choice. A difference of entropy between two states of the same masses does not depend on it. The next three headings show where the formula comes from, and which premise makes it a sum.
