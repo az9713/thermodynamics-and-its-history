@@ -355,7 +355,9 @@ $$
 p(x)-p(1)=\frac{y}{\epsilon_{\rm s}}\left(\frac1x-1\right)p_0 .\tag{26.10}
 $$
 
-$\square$ With $y=1/500$ the coefficient $y/\epsilon_{\rm s}$ is 0.162 atmosphere, against Andrews's round 0.1. The next table starts from the reading 48.89 of the air manometer.
+$\square$
+
+With $y=1/500$ the coefficient $y/\epsilon_{\rm s}$ is 0.162 atmosphere, against Andrews's round 0.1. The next table starts from the reading 48.89 of the air manometer.
 
 | $l$ | $x$ | Read | $y=1/500$ | $y=1/1000$ |
 |---:|---:|---:|---:|---:|
@@ -474,7 +476,9 @@ $$
 \Delta V_{\rm m}=\frac{\pi r^2h_{\rm m}}{3}.\tag{26.15}
 $$
 
-$\square$ For water at 130.8 degrees he had $r=0.1942$ cm and $h_{\rm m}=0.143$ cm, so $\Delta V_{\rm m}=0.00565$ cm³. The printed expression shows no exponent on $r$, but its value agrees with (26.15). The mark at 11.46 mm held 1.8493 cm³, the reading 21.43 lay 9.97 mm above it, and the tube held 0.01183 cm³ per millimeter there. The glass had expanded since calibration at 15.2 degrees, by his coefficient 0.0000277 per degree. To refer the volume to one atmosphere he undid the compression of the liquid under the excess of its vapor pressure, 2.74 atm, over 1 atm, at 0.00004 per atmosphere. Then
+$\square$
+
+For water at 130.8 degrees he had $r=0.1942$ cm and $h_{\rm m}=0.143$ cm, so $\Delta V_{\rm m}=0.00565$ cm³. The printed expression shows no exponent on $r$, but its value agrees with (26.15). The mark at 11.46 mm held 1.8493 cm³, the reading 21.43 lay 9.97 mm above it, and the tube held 0.01183 cm³ per millimeter there. The glass had expanded since calibration at 15.2 degrees, by his coefficient 0.0000277 per degree. To refer the volume to one atmosphere he undid the compression of the liquid under the excess of its vapor pressure, 2.74 atm, over 1 atm, at 0.00004 per atmosphere. Then
 
 $$
 \begin{aligned}
@@ -3429,7 +3433,7 @@ The units are those of the list at the head of the chapter unless a row or the t
 
 - **Andrews (§26.1).** The three single readings behind 30.92 degrees are not printed. Thilorier's paper was read in a web transcription, and the scan of the lecture of 1876, the lines on Andrews's retirement and death and the letter to Mrs. Andrews in machine text; the letter has no date. Regnault's memoir on the compression of air, Amagat's memoir of 1893 and the article of Span and Wagner were not opened; the modern values are those of the NIST WebBook. The interval for the true pressure rests on an assumption that the text states.
 - **Clausius (§26.2).** The minutes of the Bonn society for June 1870 were not opened, so nothing is said of the hearers. His later papers on the virial, of 1873 and 1874, were not opened, and the paper in volume 142 of the *Annalen* was read on one page.
-- **James Thomson (§26.3).** Page 125 of Maxwell's *Theory of Heat* of 1871 and the volume of the British Association for 1871 are cited through the thesis. The papers of Donny and Dufour are cited through Thomson. The Russian paper of 1860 and the report of Andrews's discourse of 2 June 1871 were not opened. No letter between Andrews and Thomson on the reflex curve was found.
+- **James Thomson (§26.3).** Page 125 of Maxwell's *Theory of Heat* of 1871 and the volume of the British Association for 1871 are cited through the thesis. The papers of Donny and Dufour are cited through Thomson. Facts of Thomson's life were read in machine text. The Russian paper of 1860 and the report of Andrews's discourse of 2 June 1871 were not opened. No letter between Andrews and Thomson on the reflex curve was found.
 - **The thesis (§26.4).** Laplace's volume, Quincke's papers, Lorentz's paper of 1881 and Rijke's letter of 1865 were not opened. The coefficient $\frac58$ is cited from Boltzmann and not proved here. Two biographies disagree on the year in which van der Waals began at Deventer, 1864 or 1865.
 - **The numbers of the thesis (§26.5).** The prints of Regnault, Cailletet, Joule and Thomson, William Thomson and Young were not opened for this section; their numbers are given as van der Waals prints them. The temperature of the ninth series of his table is inferred. No measured law for the approach to the critical point is given.
 - **Mendeleev, Horstmann, Maxwell and Andrews in 1874 (§26.6).** The first Russian prints of September 1874 and the article in the *Journal of Artillery* were not opened, and the book of 1875 is known here from a reproduction of one page. The volume of the British Association and one page of Horstmann were read in machine text. Pages 383–384, 386–387 and 389–391 of Andrews's *Scientific Papers* were not opened. How Maxwell obtained his logarithm is not known, and no later calculation of his on this point was found.

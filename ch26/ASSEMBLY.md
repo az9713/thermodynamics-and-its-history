@@ -21,7 +21,7 @@ No other file loads them: `break_wide.py`, `repair_checks.py`, `units.py`. They 
 
 | Section | Edit |
 |---|---|
-| 26.1 | First sentences join it to §25.8. (26.9), (26.16) and (26.17) broken for narrow screens. |
+| 26.1 | First sentences join it to §25.8. (26.9), (26.16) and (26.17) broken for narrow screens. Two end-of-proof marks stand on their own line. |
 | 26.2 | Cites (26.185) and (26.186) by number. (26.69), (26.71b) and (26.76) broken for narrow screens. |
 | 26.3 | (26.121), (26.121a), (26.122), (26.122a), (26.122b) and (26.125a) broken. |
 | 26.4 | Cites (26.64), (26.68), (26.71), (26.72), (26.73), (26.76) and (26.77) by number. (26.182c), (26.182d), (26.182g), (26.182n), (26.184), (26.185c) and (26.185d) broken. One inline formula in the proof of Theorem 5 made shorter: it ran 11 px over the page at 768 px. |
@@ -59,6 +59,7 @@ Fixed for later chapters: (26.122) and (26.243). In 26.7: old (26.362) is (26.36
 
 ## Open points
 
+- The writer of 26.3 proposed the first print of Thomson's dotted figure (*Proceedings of the Royal Society* 20, p. 4, archive.org proceedingso20187172roya n21). The chapter keeps the reprint of 1912, with the year in the caption.
 - `check_links.py --online`: 135 of 139 sources answer. `doi.org/10.1119/1.12877` refuses automated requests (403). Three gave a timeout in three runs: the reproduction of Mendeleev's table (premisrecerca.uvic.cat) and two biographies (resources.huygens.knaw.nl, van der Waals and Rijke). Open them once by hand.
 - `chapter_checks.py` of Chapter 26 does not read the new format; use `checks.py`.
 - Sources that were not opened are in "Not found" of the chapter.
