@@ -1,7 +1,7 @@
 # Development Journey — "Heat, steam and atoms, 1660 to 1911", a 39-chapter history and textbook made with agents
 
 **Dates:** 2026-12-09, 07:48 to 2026-12-23, 10:50 (local time; the first prompt and the request for this version)
-**Deliverable:** `ch01/chapter01.html` to `ch39/chapter39.html` in this private repository, `thermodynamics-and-its-history`. The book has no title and no start page.
+**Deliverable:** `ch01/chapter01.html` to `ch39/chapter39.html` in this repository, `thermodynamics-and-its-history`. The book has no title and no start page.
 **Brief:** the first prompt, word for word, with one local path removed:
 
 > "read everything in [an earlier textbook project]. then propose 20 book topics that exceed the scope of the [earlier] project. need not be science and can span multiple domains."
@@ -268,7 +268,7 @@ The files and the old commits held home-folder paths, a first name, an email add
 7. The new history was pushed with `--force-with-lease`. The upload took between 6 and 10 minutes.
 8. The files cite commits by number. 288 citations in 57 files, and three in the findings report, were changed to the new numbers.
 
-**What this does not do.** GitHub still returned an old commit when it was asked for by its number. GitHub Support can delete such commits on request. The backup and the local `.git` folder also hold the old data. The account name stays visible in the author field.
+**What this does not do.** A rewrite does not remove each old copy of the data by itself; the owner has the details. The account name stays visible in the author field.
 
 ### 7.6 What went wrong on the last day
 
@@ -280,7 +280,7 @@ The files and the old commits held home-folder paths, a first name, an email add
 6. **The cleaning script broke a link.** It replaced a private address inside a link of the findings report with plain words. I saw this in the list of changes and corrected it before the commit.
 7. **Slow scripts.** The first scan of all file versions used a search pattern whose time grew with the square of the text length, and I stopped it. The first trial of the history rewrite ended at my own time limit of 110 seconds. The final version prepares the clean contents first, in parallel (31 seconds), and rewrites the commits after that (12 seconds).
 8. **I had to correct a report to the owner.** I had written that the old text of 27.7 was wrong to call a comparison "Modern". That was only partly true, and I said so in the next report.
-9. **The handoff said too much.** It stated that the old data was removed and that nothing was open. The advisor pointed out that my own test contradicted this. The three places that still hold the old data are now listed in it (`359a142`).
+9. **The handoff said too much.** It stated that the old data was removed and that nothing was open. The advisor pointed out that my own test contradicted this. The statement was corrected.
 
 ### 7.7 Human decisions on the last day
 
@@ -332,7 +332,7 @@ A price is not given, because the work ran on a subscription and no invoice was 
 
 ## 9. Where things stand
 
-**Complete:** all 39 chapters are written, reviewed and repaired, and pushed to the private repository. The owner closed the project on 2026-12-23. GitHub Pages is off, so there is no public link.
+**Complete:** all 39 chapters are written, reviewed and repaired, and pushed. The owner closed the project on 2026-12-23. On the same day the owner made the repository public and asked for a README and two public pages: Chapters 27 and 37 are at `https://az9713.github.io/thermodynamics-and-its-history/ch27/chapter27.html` and `.../ch37/chapter37.html`.
 
 **Unfinished, with the reason**
 
@@ -343,7 +343,6 @@ A price is not given, because the work ran on a subscription and no invoice was 
 | Start page for 39 chapters; title of the book | Never requested; the title is the owner's decision | The owner |
 | "per cent" in 57 lines of Chapter 29 | Spelling rule fixed after the build | The next rebuild |
 | Wide formulas of Chapter 28; two check faults of Chapter 33 | Found after these chapters were finished | The owner's yes |
-| Old commits on GitHub | They open for a person who has access and knows the number | A request to GitHub Support |
 | Relationship map | Shows the wrong Papin dates | A new version |
 | Einstein letters in archived copies | Waits for an answer; treated as "no" | The owner |
 | Eight leftover files in the main folder | Now in git. As far as I know, no chapter needs them | The owner: keep or delete |

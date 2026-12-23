@@ -8,14 +8,11 @@
 - Subject: heat, steam and atoms, from Boyle 1662 to the Solvay conference of 1911. Two threads are woven together: a documented history of the people, and a post-graduate textbook with each step of each proof. The book has no title.
 - Size: 2,770,753 words with formulas and notes, 3,314 numbered equations, 6,248 notes.
 - Last work: Chapters 25, 26 and 27 rewritten (`ec062d7`, `244dee8`, `ea784ca`), the citation of (27.363) in Chapter 35 corrected (`ad1a506`), the git history rewritten, `DEVELOPMENT-JOURNEY.md` extended (`df6e74c`).
-- Git: one branch, `main`, in the private GitHub repository `thermodynamics-and-its-history`. The owner chose this name on 2026-12-23; the old name was `my-history-book`. The local folder is still `my_history_book`, because 139 tracked files, 49 of them Python scripts, use that path. GitHub Pages is off. This file is tracked and pushed.
-- Only on the owner's computer: most raw source notes in `.ignore/` (37 MB, ignored by git), and the backup of the old history.
+- Git: one branch, `main`, in the GitHub repository `thermodynamics-and-its-history`, which is public since 2026-12-23. The owner chose this name on 2026-12-23; the old name was `my-history-book`. The local folder is still `my_history_book`, because 139 tracked files, 49 of them Python scripts, use that path. This file is tracked and pushed.
+- GitHub Pages serves only Chapters 27 and 37. The workflow `.github/workflows/pages.yml` copies them with their pictures and MathJax, and runs after each push that changes them. `README.md` shows both chapters with screenshots from `readme/`.
+- Only on the owner's computer: most raw source notes in `.ignore/` (37 MB, ignored by git).
 
-**Git history.** On 2026-12-23 personal data was removed from all old commits, and each commit number changed. Commit numbers in the files are the new ones. Do not push an old clone: make a new one. Three places still hold the old data:
-
-- GitHub: an old commit opens for a person who has access and knows its number. GitHub Support can delete these commits on request.
-- The backup `my_history_book_backup_2026-12-23.bundle` in the Downloads folder. Do not share it.
-- The local `.git` folder. Do not clear its reflog without a yes from the user.
+**Git history.** The history was rewritten on 2026-12-23, and each commit number changed. Commit numbers in the files are the new ones. Do not push an old clone: make a new one. Read the local memory note `old-history-exposure` before you work on the history. Do not clear the local reflog without a yes from the user.
 
 ## Next task
 
