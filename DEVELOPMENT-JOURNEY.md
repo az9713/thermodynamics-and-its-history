@@ -10,7 +10,7 @@
 
 **Personal data.** Names of private persons, account names, email addresses, home-folder paths, session links and unrelated projects are left out of this document. "The owner" is the person who directed the work. Quotations of the owner are word for word, except for text in square brackets.
 
-**Sources of this document.** The work took 21 Claude Code sessions and one Codex session. Almost all of it is older than the context in which this document was written, so the document is a reconstruction. A script extracted each owner message, each main-session reply, each tool error and each token count from the session transcripts. These were read with the git history (732 commits), `HANDOFF.md`, `PIPELINE.md`, `BOOK-DESIGN.md`, `BOOK-SPEC.md` and the review files. Sections 1 to 3 rest on a nearly full reading of the early replies. Sections 4 to 6 rest partly on shortened extracts and keyword searches of the three largest sessions. The transcripts of the 709 subagents were counted, not read.
+**Sources of this document.** The work took 20 Claude Code sessions with content and one Codex session. Almost all of it is older than the context in which this document was written, so the document is a reconstruction. A script extracted each owner message, each main-session reply, each tool error and each token count from the session transcripts. These were read with the git history (732 commits), `HANDOFF.md`, `PIPELINE.md`, `BOOK-DESIGN.md`, `BOOK-SPEC.md` and the review files. Sections 1 to 3 rest on a nearly full reading of the early replies. Sections 4 to 6 rest partly on shortened extracts and keyword searches of the three largest sessions. The transcripts of the 709 subagents were counted, not read.
 
 ---
 
@@ -37,7 +37,7 @@ The next message gave the design task: "weave the epic and the hard science thre
 
 ## 2. Cold start — from an empty folder to a method
 
-At the start the project folder was empty and was not a git repository. By the evening of the first day the only record of nine hours of research was one conversation of about 362,000 tokens. The first saved step was therefore not book text. It was `EVIDENCE.md` (the reports, copied word for word by a script) and `HANDOFF.md` (the resume file).
+At the start the project folder was empty and was not a git repository. After about four and a half hours, the only record of the research was one conversation of about 362,000 tokens. The first saved step was therefore not book text. It was `EVIDENCE.md` (the reports, copied word for word by a script) and `HANDOFF.md` (the resume file).
 
 **An early wrong claim:** I had told the owner that there were nine research reports, and that each of the 60 relations would have its own source link. The transcript held eight reports, and a script found links for 52 of the 60 relations.
 
@@ -55,7 +55,7 @@ The plan had nine steps. Each step ended with an "accept" from the owner.
 | 8 | Sample chapter (Chapter 17, "Two laws") | 12-09 to 12-10 |
 | 9 | The rest | 12-10 to 12-22 |
 
-Step 7 came before step 6 because the owner accepted a change of order: chapter list first, then sources one chapter at a time. Source access was tested before it was needed. Four old sources passed. A modern edition in copyright failed, and this limited the letters that the book can quote.
+Step 7 came before step 6 because the owner accepted a change of order: chapter list first, then sources one chapter at a time. Source access was tested before it was needed. Old sources in the public domain opened. A modern edition in copyright failed, and this limited the letters that the book can quote.
 
 Git started late, at 23:00 on 2026-12-09, with a private remote copy (`d064952`, 35 files). Until then one disk held everything.
 
@@ -170,7 +170,7 @@ The owner chose the speed at each point: "you can spin up more agents to paralle
 **Agents and services**
 
 6. **Wrong model by default.** The first four source agents of Chapter 17 ran on Fable for 42 minutes, because no `model` parameter was set. The owner stopped this: "do not use fable for subagents". A running agent cannot change its model, so four new agents took over the partial files.
-7. **Usage limits.** Codex reached its limit during the second review of Chapter 17. On 2026-12-12 at 06:37: `You've hit your weekly limit · resets Dec 16, 7pm`. Four agents stopped in mid-task. About 50 minutes later the owner wrote that the limit was reset and set the cap of two agents. Partial files on disk made a restart possible.
+7. **Usage limits.** Codex reached its limit during the second review of Chapter 17 (reset: 2026-12-16, 09:00). On 2026-12-12 at 06:37: `You've hit your weekly limit · resets Dec 16, 7pm` [time zone removed]. Four agents stopped in mid-task. About 50 minutes later the owner wrote that the limit was reset and set the cap of two agents. Partial files on disk made a restart possible.
 8. **Stalls.** Agents stopped with "no progress for 600s". One had written nothing. New instruction: read large files in slices, write reports in parts.
 9. **Service errors.** On the evening of 2026-12-21 at least 11 agents stopped because the service gave no answer (`No response from API`). One reviewer failed twice, and its findings were lost. New rule: restart once; after a second stop, give the rest to a new agent that reads the saved parts.
 10. **Reports that change after "done".** Several agents changed their report files after the first completion notice. A script now compares each report with its copy. In Chapter 39 I gave the owner review counts from an early version of a file (2 and 9) and had to correct them (1 and 14).
@@ -197,7 +197,7 @@ The owner chose the speed at each point: "you can spin up more agents to paralle
 - **Work with no copy.** On 2026-12-21 seven Chapter 28 drafts and the Chapter 29 reports existed on one disk only, because `.ignore/` is not in git. They were committed before new agents started (`a3415a7`).
 - **A wrong picture.** The picture for Pfeffer's apparatus showed a page of text. The drawing was on the page before it.
 
-**Fragility:** `figures.py` changes internal ids in some SVG files on each run. The online link test depends on sites that answer differently from day to day. Two scripts must never run again, because they remove later corrections: `code/ch35/step6-checks/gibbs/assemble_and_check.py` and `code/ch29/ch29_copy_step6.py` with force.
+**Fragility:** `figures.py` changes internal ids in at least one SVG file on each run. The online link test depends on sites that answer differently from day to day. Two scripts must never run again, because they remove later corrections: `code/ch35/step6-checks/gibbs/assemble_and_check.py` and `code/ch29/ch29_copy_step6.py` with force.
 
 ## 7. Verification
 
