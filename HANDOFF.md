@@ -5,7 +5,11 @@ This file gives the current state and the next step. It does not repeat the evid
 
 **START HERE (2026-12-23): the book is complete. All 39 chapters are written, reviewed and repaired. Chapters 25, 26 and 27 have been rewritten to the depth of Chapters 28 to 39.** The markers "START HERE" further down are history. No task is open. Start none of these without a yes from the user: phone layout and internal names in the visible text of Chapters 1 to 24; wide formulas of Chapter 28; a start page for the 39 chapters; letters of the Einstein archive; the two check faults of Chapter 33 (note 333-25 has no type, symbol d in Section 33.6).
 
-**Git history rewritten on 2026-12-23** (the user: "rewrite git history"): home-folder paths, first name, email address and private links are removed from all old commits. Commit numbers cited in the files are the new ones. An old clone must not be pushed: make a new clone.
+**Git history rewritten on 2026-12-23** (the user: "rewrite git history"): home-folder paths, first name, email address and private links are removed from all old commits. Commit numbers cited in the files are the new ones. An old clone must not be pushed: make a new clone. Three places still hold the old data:
+
+- GitHub returns old commits to a person who has access and knows the full commit number, until GitHub deletes them. GitHub Support can delete them on request. The repository is private.
+- The backup of the old history: `my_history_book_backup_2026-12-23.bundle` in the Downloads folder, outside the repository. Do not share it.
+- The `.git` folder of the working copy (reflog). Do not clear it without a yes from the user.
 
 **REWRITE OF CHAPTER 26: DONE on 2026-12-23.** 8 sections, 165 equations, 33 images, 12 drawings. Plan: `CH26-REWRITE-A.md`, `CH26-REWRITE-B.md`. Reviews A1, A2, B1, B2; records `ch26/FIXES-1.md`, `ch26/FIXES-2.md`; build: `ch26/ASSEMBLY.md`. Late source reports: `EVIDENCE.md` Part 47.
 
@@ -18,7 +22,7 @@ This file gives the current state and the next step. It does not repeat the evid
 - Chapter 25: 8 sections, 77 equations, 206 notes, 35 images, 11 drawings. Reviews A1, A2, B1, B2, B3; records `ch25/FIXES-1.md`, `ch25/FIXES-2.md`. Plan: `CH25-PLAN.md` section 11. Late source reports: `EVIDENCE.md` Part 45.
 - Chapter 27: 8 sections, 199 equations, 192 notes, 30 images, 10 drawings. Reviews A1, A2, B1, B2; records `ch27/FIXES-1.md`, `ch27/FIXES-2.md`. Plan: `CH27-PLAN.md`, last part. Late source reports: `EVIDENCE.md` Part 46.
 - `REVIEW-A.md`, `REVIEW-B.md` and `FIXES.md` in both folders belong to the OLD text.
-- All checks pass, also `chapter_checks.py` of 26, 28 to 32, 35, 38 and 39. No formula scrolls more than 15 px at 390 px.
+- All checks pass, also `chapter_checks.py` of 28 to 32, 35, 38 and 39. No formula scrolls more than 15 px at 390 px.
 - Eight equations of 27 are cited by Chapters 29, 35 and 38; keep number and content: (27.242), (27.244), (27.245), (27.254), (27.361), (27.363), (27.423), (27.424).
 - Do not change or delete `code/ch25/build_html.py`, `xref_check.py`, `symbol_scan.py`, or `INSPECT`, `Page` and `probe` in `code/ch27/`: later chapters load them.
 - `figures.py` of both chapters changes internal ids and last digits in some SVG files at each run: restore them with git when no drawing changed.
