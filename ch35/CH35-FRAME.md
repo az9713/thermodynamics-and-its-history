@@ -18,7 +18,7 @@ The chapter first follows the book of 1902. It then goes to Bern, to three paper
 
 ### Starting quantities
 
-Chapter 18 gives the second law and the entropy (18.544). Chapter 24 gives Boltzmann's papers of 1871. Section 28.8 gives the uniform distribution on a surface of constant energy (28.422), equal means for the squares (28.423) and (28.424), and what must hold if one system is to visit its whole surface (28.427). Section 31.6 gives the return of a motion in a bounded space (31.308). Section 27.7 gives the entropy of mixing (27.361). Section 28.1 gives the integrals of powers of the sine (28.10).
+Chapter 18 gives the second law and the entropy (18.544). Chapter 24 gives Boltzmann's papers of 1871. Section 28.8 gives the uniform distribution on a surface of constant energy (28.422), equal means for the squares (28.423) and (28.424), and what must hold if one system is to visit its whole surface (28.427). Section 31.6 gives the return of a motion in a bounded space (31.308). Section 27.7 gives the entropy of mixing (27.363). Section 28.1 gives the integrals of powers of the sine (28.10).
 
 A letter that a section uses in another sense is listed after the last section.
 
