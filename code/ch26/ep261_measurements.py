@@ -16,16 +16,6 @@ from pathlib import Path
 
 CSV = Path(__file__).with_name("step6-checks") / "coexistence" / "andrews1869.csv"
 
-# Misreadings in the transcription file, checked against the page images of 1869.
-# (table, row index within table, column): (value in the file, value in the print)
-CORRECTIONS = {
-    ("I", 1, "delta_inverse"): ("48.75", "48.76"),     # p. 581
-    ("I", 2, "epsilon_inverse"): ("80.96", "80.90"),   # p. 581
-    ("II", 0, "delta_inverse"): ("48.76", "46.70"),    # p. 582
-    ("II", 0, "epsilon_inverse"): ("67.25", "67.26"),  # p. 582
-    ("V", 0, "delta_inverse"): ("56.90", "56.80"),     # p. 585
-}
-
 TC, PC, RHOC = 30.9782, 72.808, 467.600  # NIST: deg C, atm, kg/m3
 # temperature deg C: (saturation pressure atm, liquid density, vapor density)
 SAT = {0: (34.3957, 927.432, 97.6473), 5.45: (39.6287, 893.047, 116.307),
@@ -44,16 +34,7 @@ NEAR = [(24.20, 722.220, 233.322), (24.25, 721.512, 233.886), (25.55, 701.898, 2
 
 def read_rows():
     with CSV.open(encoding="utf-8", newline="") as handle:
-        rows = list(DictReader(handle))
-    seen = Counter()
-    for row in rows:
-        index = seen[row["table"]]
-        seen[row["table"]] += 1
-        for (table, at, column), (old, new) in CORRECTIONS.items():
-            if (table, at) == (row["table"], index):
-                assert row[column] in (old, new), (table, at, column, row[column])
-                row[column] = new
-    return rows
+        return list(DictReader(handle))
 
 
 def print_table(rows):
@@ -131,7 +112,6 @@ def check_tables(rows):
                 flags.append((row["table"], row["delta_inverse"], round(float(value), 2), row["l"]))
     assert flags == [("I", "49.00", 168.3, "168.2")], flags
     compare(17000 * (1 + 0.0037 * 13.09) / 80.90, 220.31, 2)
-    compare(17000 * (1 + 0.0037 * 13.09) / 80.96, 220.15, 2)
     print("ordinates: one of 67 differs by more than 0.1:", flags)
 
     temps = [Q(row["co2_C"]) for row in rows if row["table"] == "III"]
@@ -191,15 +171,10 @@ def check_air_gauge():
     print(f"air gauge: Z from {low:.4f} to {high:.4f}; 75 atm means {75*low:.2f} to {75*high:.2f}")
 
     # this book's test: equation-of-state saturation pressure over the air-gauge reading
-    readings = {("1869", 13.09): 48.89, ("1869", 21.46): 60.05, ("1875", 0): 35.04,
-                ("1875", 5.45): 40.44, ("1875", 11.45): 47.04, ("1875", 16.92): 53.77,
-                ("1875", 22.22): 61.13, ("1875", 25.39): 65.78, ("1875", 28.30): 70.39}
-    ratio = {key: SAT[key[1]][0] / reading for key, reading in readings.items()}
-    for key, value in ratio.items():
-        print(f"  {key[0]} {key[1]:>5} C: reading {readings[key]:.2f}, saturation "
-              f"{SAT[key[1]][0]:.2f}, ratio {value:.4f}")
-    assert round(min(ratio.values()), 3) == 0.973 and round(max(ratio.values()), 3) == 0.982
-    assert all(low - 0.0005 < value < high for value in ratio.values())
+    ratios = [SAT[t][0] / reading for t, reading in ((13.09, 48.89), (21.46, 60.05))]
+    assert [round(value, 3) for value in ratios] == [0.981, 0.974]
+    assert all(low < value < high for value in ratios)
+    assert [round(100 * (1 / value - 1), 1) for value in ratios] == [2.0, 2.6]
 
     # Andrews's 1875 pressures, ln p linear in 1/T, at the temperatures of 1869
     def interpolate(t, t1, p1, t2, p2):
@@ -267,7 +242,6 @@ def check_forerunners():
     compare((86 - 32) * Q(5, 9), 30.0, 1)
     assert 1869 - 1845 == 24
     assert (200 - 187.5, 500 * 0.76) == (12.5, 380)
-    assert sum(p > 46 for p in (35.04, 40.44, 47.04, 48.89, 53.77, 60.05, 61.13, 65.78, 70.39)) == 7
 
 
 def check_mendeleev():

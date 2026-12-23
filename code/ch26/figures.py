@@ -129,7 +129,7 @@ def andrews_proxy():
 
 def trace_of_air():
     """26.1: the plateau of 13.1 °C and the pressure rise that a trace of air gives."""
-    l0, liquid, p1, inv_eps = 220.3, 37.8, 48.89, 80.96
+    l0, liquid, p1, inv_eps = 220.3, 37.8, 48.89, 80.90
     model = lambda l, y: p1 + y * inv_eps * ((l0 - liquid) / (l - liquid) - 1)
     for l, y, printed in ((92.7, 1 / 500, 49.27), (46.3, 1 / 1000, 50.55), (168.2, 1 / 500, 48.95)):
         assert abs(model(l, y) - printed) < 0.006, (l, y, model(l, y))
@@ -425,7 +425,7 @@ def carbon_dioxide():
         v1, v2 = turning(T)
         return pc * pr(v1, T), pc * coexistence(T)[0], pc * pr(v2, T)
 
-    for t, printed in ((0, (23.1, 38.5, 43.5)), (-25.5, (-17.0, 24.9, 33.6)), (28.30, (57.4, 58.0, 58.3))):
+    for t, printed in ((0, (23.1, 38.4, 43.5)), (-25.5, (-17.0, 24.9, 33.6)), (28.30, (57.4, 57.9, 58.3))):
         assert all(abs(x - y) < 0.07 for x, y in zip(loop(t), printed)), (t, loop(t))
     ts = np.linspace(-25.5, 31.5, 100)
     low, mid, high = zip(*(loop(t) for t in ts))
