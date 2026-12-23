@@ -239,7 +239,7 @@ def path_round():
     dome_p = [c[0] for c in co] + [1] + [c[0] for c in co][::-1]
     bottom.fill(dome_v, dome_p, color=GRID, alpha=0.7)
     bottom.plot(dome_v, dome_p, color=TEXT, lw=1.6)
-    bottom.text(1.25, 0.2, "two phases", ha="center", fontsize=10)
+    bottom.text(1.25, 0.45, "two phases", ha="center", fontsize=10)
     for (T, P, color, ls), name in zip(legs, names):
         top.plot(T, P, color=color, ls=ls, lw=2.4)
         bottom.semilogx([volume(t, p) for t, p in zip(T, P)], P, color=color, ls=ls, lw=2.4, label=name)
@@ -249,7 +249,10 @@ def path_round():
     for x, p, word, ax, va in ((T0, p1, "A", top, "top"), (T0, p2, "D", top, "bottom"),
                                (volume(T0, p1), p1, "A", bottom, "top"), (volume(T0, p2), p2, "D", bottom, "bottom")):
         ax.plot(x, p, "s", color=TEXT, ms=5)
-        ax.text(x, p + (0.05 if va == "bottom" else -0.05), word, ha="center", va=va)
+        off = 0.05 if va == "bottom" else -0.05
+        if word == "A" and ax is bottom:
+            off = -0.13  # below the lower edge of the grey region
+        ax.text(x, p + off, word, ha="center", va=va)
     top.set_xlim(0.69, 1.19)
     top.set_xlabel("temperature $T_r$")
     bottom.set_xlim(0.45, 12)
@@ -321,7 +324,7 @@ def minimum_and_cooling():
         ax.axvline(value, color=color, ls=ls, lw=1.6, label=f"{label}: $T_r={value:.2f}$")
     for T, word, at in ((27 / 4, "27/4", 6.75), (27 / 8, "27/8", 3.375)):
         ax.plot(T, 0, "o", color=TEXT, clip_on=False)
-        ax.text(at, 0.25, word, ha="center", va="bottom")
+        ax.text(at + 0.1, 0.25, word, ha="left", va="bottom")
     ax.set_xlim(0, 7.3)
     ax.set_ylim(0, 9.8)
     ax.set_xlabel("temperature $T_r$")

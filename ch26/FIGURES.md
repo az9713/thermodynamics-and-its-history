@@ -1,33 +1,201 @@
-# Chapter 26 figures and rendering
+# Chapter 26 figures
 
-The twenty source images are used once each. The manifest records the individual source links, public-domain basis and caveats. The two calculated plots use the same dark reading palette as the chapter. Readers can select an image to open the full-size copy.
+12 drawn figures and 33 source images, for the chapter as written again on 2026-12-23. The [source manifest](img/MANIFEST.md) records source, maker, date and rights. The [plotting program](../code/ch26/figures.py) computes every curve and fails if two texts of a drawing overlap. Each drawing was rendered at 390 px width and looked at; each carries the words "modern reconstruction".
 
-| Figure | Episode | Subject |
-|---|---|---|
-| 26.1 | 26.1 | Andrews and the compound apparatus, Bakerian Plate LXIII |
-| 26.2 | 26.1 | Andrews’s original isotherms as reprinted in 1889 |
-| 26.3 | 26.1 | Sixty-seven points from Andrews’s six principal series |
-| 26.4 | 26.1 | Mendeleev’s 1861 absolute boiling definition |
-| 26.5 | 26.2 | Clausius’s 1870 separation of internal and applied pressure virials |
-| 26.6 | 26.3 | James Thomson and his two model surfaces |
-| 26.7 | 26.3 | Thomson’s reflex curve |
-| 26.8 | 26.3 | Mendeleev’s 1870 response and silicon chloride comparison |
-| 26.9 | 26.4 | The Leiden Academiegebouw, thesis title and portrait of the younger van der Waals |
-| 26.10 | 26.4 | The original thesis equation (δ) |
-| 26.11 | 26.5 | The dissertation foldout, ETH-Bibliothek Zürich Rar 24694 |
-| 26.12 | 26.6 | Andrews’s letter to James Thomson, 5 February 1874 |
-| 26.13 | 26.6 | Maxwell’s review and his letter to Andrews |
-| 26.14 | 26.7 | Maxwell’s original lettered isotherm |
-| 26.15 | 26.7 | Equal-area construction on a reduced isotherm |
-| 26.16 | 26.8 | Plate I of the 1908 helium report |
-| 26.17 | 26.8 | Photograph of Onnes with van der Waals |
+An anchor is a proposed "####" heading, taken from the outlines of the rewrite plans. The assembler corrects the anchors against the written sections.
 
-The Andrews reconstruction uses the published air-comparator scale and volume ordinate. Segments connect consecutive observations within each nominal temperature series. The 16 appendix rows lack a published volume ordinate and remain in the manuscript table. The reduced van der Waals reconstruction uses the independently checked numerical method of episode 26.7. It identifies the outer coexistence roots, middle root and spinodals separately and labels both opposing signed areas. Its numbers are calculated for a model and are distinct from the nineteenth-century illustration.
+## Drawings of the plan
 
-The render check inspects the actual loaded MathJax and all images at 1400, 768 and 390 pixels. Equations or tables requiring additional space on a smaller screen may scroll locally. The page itself must stay within the viewport.
+| Plan | State |
+|---|---|
+| D1 | drawn |
+| D2 | not drawn: no opened source for a density equation of carbon dioxide |
+| D3 | drawn |
+| D4 | drawn |
+| D5 | drawn |
+| D6 | not drawn: a geometry sketch, dropped to keep the number of drawings; the text carries the construction |
+| D7 | drawn |
+| B-1 | drawn |
+| B-2 | drawn |
+| B-3 | not drawn: the 30 points of thesis p. 77 were not transcribed |
+| B-4 | drawn |
+| B-5 | not drawn: number of drawings limited; p. 468 is placed as a picture |
+| B-6 | drawn |
+| B-7 | not drawn: dropped to keep the number of drawings |
+| B-8 | drawn |
+| B-9 | not drawn: the full series of readings of 10 July 1908 is not in the plan |
 
-The rendered chapter passed at all three widths. Each viewport showed 61 display equations and all 22 images, with no MathJax errors, broken images or page-width overflow. The desktop view needed no equation scroll regions. The tablet and mobile views contained the wider equations in their own scroll regions. Equation (26.3) was wrapped across two rows without changing its terms. The two draft Markdown image references in the helium episode were replaced with individually captioned figures at the same narrative points.
+Also drawn: the Andrews readings and the equal areas, which replace `andrews-pressure-proxy.png` and `maxwell-coexistence.png`. The two PNG files are left in `fig/`.
 
-The reading copy passed checks for 221 HTML anchors, 292 links, and 22 images. The preflight scraped 97 unique source URL targets including PDF page fragments. Of the 58 underlying remote documents, 57 answered the automated probe. The KNAW PDF on corresponding states returned HTTP 403 to the scripted request and its cited PDF page opened in the research browser as the original 1880 paper.
+## Drawings
 
-The review repair revised the sideways Andrews caption and the date attributions for the laboratory photograph. The rebuilt page passed at all three widths with 63 equations, 223 anchors, 297 links and the same 22 images. See `FIXES.md` for the chapter repairs and source limitations.
+## [trace-of-air.svg](fig/trace-of-air.svg) (§26.1, '<#### 6. Thirteen degrees: a line that should be flat')
+
+**Text alternative.** Measured points at 13.1 °C rise slowly as the volume falls. Two model curves for 1/500 and 1/1000 of air rise more steeply at small volumes.
+
+**Caption.** Modern reconstruction. The line that should be flat, enlarged. The model keeps all the air in the vapor space; for the last three points it gives too much.
+
+**Data.** Plan A, Statement 3; points from the CSV. Plan number: D1.
+
+## [andrews-pressure-proxy.svg](fig/andrews-pressure-proxy.svg) (§26.1, '<#### 8. Which temperature did three trials measure?')
+
+**Text alternative.** Volume of carbonic acid against the air-manometer reading for six temperatures. At 13.1 and 21.5 °C the curves have a nearly vertical part; above 31 °C they do not.
+
+**Caption.** Modern reconstruction. The measurements of 1869 at six bath temperatures, joined by straight lines. The horizontal axis is the reading of the air manometer, not a true pressure.
+
+**Data.** `andrews1869.csv` (83 rows, Appendix not drawn).
+
+## [running-mean.svg](fig/running-mean.svg) (§26.2, '<#### 4. Bounded is not enough for a mean')
+
+**Text alternative.** Above, a running mean that keeps moving between 1/2 and 3/4. Below, a bound that falls toward zero.
+
+**Caption.** Modern reconstruction. A bounded motion whose mean kinetic energy has no limit, while the difference of the two averages of the theorem still goes to zero. Logarithmic time.
+
+**Data.** Amplitude 1 and 2 on blocks that grow by powers of 4; the joins of unit length are drawn as jumps. Plan number: D3.
+
+## [three-loads.svg](fig/three-loads.svg) (§26.3, '<#### 6. The second law asks for a minimum')
+
+**Text alternative.** Above, the isotherm at 0.9 of the critical temperature with three horizontal loads. Below, g against volume for each load, with two minima and one maximum.
+
+**Caption.** Modern reconstruction. One isotherm, three loads. Each crossing above is a stationary point of g below. At the middle load the two minima are level.
+
+**Data.** Reduced van der Waals equation at T_r = 0.9. Plan number: D4.
+
+## [path-round-the-end.svg](fig/path-round-the-end.svg) (§26.3, '<#### 9. Round the end of the line')
+
+**Text alternative.** Above, the coexistence line in the temperature and pressure plane ends at a point; a path of three legs passes to the right of it. Below, the same path in volume and pressure passes over the two-phase region.
+
+**Caption.** Modern reconstruction. From gas A to liquid D without crossing the line: heat, compress, cool. No surface appears on the way.
+
+**Data.** Reduced van der Waals equation: T_r 0.85 to 1.15, p_r 0.30 to 1.30. Plan number: D5.
+
+## [second-coefficient.svg](fig/second-coefficient.svg) (§26.4, '<#### 10. What is exact in a dilute gas')
+
+**Text alternative.** Four rising curves of pv/RT against b/v that share their first slope.
+
+**Caption.** Modern reconstruction. Spheres without attraction. All four agree at first order; the model lies above the hard-sphere series with 5/8.
+
+**Data.** Formulas; 5/8 is the hard-sphere third coefficient, which needs a source in the text. Plan number: D7.
+
+## [three-volumes.svg](fig/three-volumes.svg) (§26.5, '<#### 2. How many volumes exist at each temperature and pressure')
+
+**Text alternative.** Temperature and pressure plane with the two turning-pressure curves meeting at (1,1) and the coexistence curve between them.
+
+**Caption.** Modern reconstruction. The reduced equation has three volumes in the shaded part: below the upper curve, and above both the lower curve and zero pressure. The lower curve crosses zero pressure at T_r = 27/32.
+
+**Data.** Plan B, (26.248). Plan number: B-1.
+
+## [minimum-and-cooling.svg](fig/minimum-and-cooling.svg) (§26.5, '<#### 7. The minimum of $pv$, and gases that nobody had liquefied')
+
+**Text alternative.** Two arches in the temperature and pressure plane, the larger one for cooling, with vertical lines for helium and air.
+
+**Caption.** Modern reconstruction. The curve of the minima of pv and the border of cooling of the model, in reduced units. The parts near low temperature are not all stable states.
+
+**Data.** Plan B, Theorems 26.5-C and D; helium with T_c = 5.3 K, air with −157.9 °C. Plan number: B-2.
+
+## [covolume-functions.svg](fig/covolume-functions.svg) (§26.6, '<#### 7. His logarithm, term by term')
+
+**Text alternative.** Three curves against the share of filled volume; the logarithm is the steepest.
+
+**Caption.** Modern reconstruction. Maxwell's two-term logarithm, a constant b, and the first-order line of slope 4.
+
+**Data.** Formulas (26.312) to (26.315) of Plan B. Plan number: B-4.
+
+## [equal-areas.svg](fig/equal-areas.svg) (§26.7, '<#### 2. Maxwell's lecture')
+
+**Text alternative.** Isotherm with a horizontal line that cuts off two equal shaded areas.
+
+**Caption.** Modern reconstruction. The horizontal line at p_r = 0.6470 cuts off equal areas of 0.0618 above and below.
+
+**Data.** Computed from the reduced equation. Plan number: keeps Fig. 26.15.
+
+## [free-energy-distance.svg](fig/free-energy-distance.svg) (§26.7, '<#### 6. The least free energy of all mixtures')
+
+**Text alternative.** Above, D(v) is never negative and touches zero twice. Below, its slope crosses zero three times.
+
+**Caption.** Modern reconstruction. The distance of the free energy from the line through the two contacts, at T_r = 0.9. Dotted lines mark the two turning points of the slope.
+
+**Data.** Reduced van der Waals equation. Plan number: B-6.
+
+## [carbon-dioxide.svg](fig/carbon-dioxide.svg) (§26.7, '<#### 11. The rule against the measured vapor pressures')
+
+**Text alternative.** Three curves of the model against temperature and the measured points, which cross above the upper curve near 17 °C.
+
+**Caption.** Modern reconstruction. Carbon dioxide with a = 0.00874 and b = 0.0023. From about 17 °C the measured pressure is above the greatest pressure of the calculated loop, so no choice of the line can repair these constants.
+
+**Data.** Plan B, Table B; α = 1/273; measured values of 1875 (air manometer) and values that the thesis cites on p. 121. Plan number: B-8.
+
+# Source images
+
+### §26.1
+
+| File | Anchor | Caption | Source |
+|---|---|---|---|
+| [andrews-portrait.jpg](img/andrews-portrait.jpg) | #### 1. A sentence in a textbook, 1863 | Thomas Andrews (1813–1885), with a facsimile signature. Frontispiece of his *Scientific Papers* (1889). | [1889 frontispiece, IA direct n7](https://archive.org/download/cu31924012212019/page/n7/mode/1up) |
+| [cagniard-1822-p127.jpg](img/cagniard-1822-p127.jpg) | #### 2. Liquids that vanished upward | Cagniard de la Tour, 1822, p. 127: the memoir opens with the question whether the expansion of a heated liquid has a limit. No portrait of the author was found. | [*Annales de chimie et de physique* 21, p. 127](https://archive.org/details/s3id13207890) |
+| [andrews-apparatus.jpg](img/andrews-apparatus.jpg) | #### 3. Two tubes and one screw | Plate LXIII of the lecture of 1869: the compound apparatus with its two capillary tubes and screws. Lithograph from a teaching copy. | [1869 first print, Notre Dame PDF p. 17](https://www3.nd.edu/~powers/ame.20231/andrews1869.pdf#page=17) |
+| [mendeleev-1861-p11.jpg](img/mendeleev-1861-p11.jpg) | #### 9. Mendeleev's tube | Mendeleev, Heidelberg, 1861, p. 11: the "absolute boiling temperature". The next article begins at the foot of the page. | [Original *Annalen der Chemie und Pharmacie* 119 p. 11, direct n22](https://archive.org/download/annalenderchemi26liebgoog/page/n22/mode/1up) |
+| [andrews-isotherms.jpg](img/andrews-isotherms.jpg) | #### 10. Fifty degrees and 150 atmospheres | Andrews's curves of carbonic acid. The page is printed sideways: pressure, read on the air manometer, runs vertically. | [1889 *Scientific Papers*, p. 308, direct n393](https://archive.org/download/cu31924012212019/page/n393/mode/1up) |
+
+### §26.2
+
+| File | Anchor | Caption | Source |
+|---|---|---|---|
+| [clausius-weierstrass-album.jpg](img/clausius-weierstrass-album.jpg) | #### 1. A society for nature and medicine | Rudolf Clausius (1822–1888), from a photograph album given to Weierstrass. Taken between 1870 and 1885; the photographer is not known. | [Commons](https://commons.wikimedia.org/wiki/File:Das_Fotoalbum_f%C3%BCr_Weierstra%C3%9F_2_4_(Rudolf_Clausius).jpg) |
+| [clausius-1870-p128.jpg](img/clausius-1870-p128.jpg) | #### 6. Virial and ergal | Clausius, 1870, p. 128: the theorem with the pressure term, printed above the start of the proof. | [Original *Annalen* 141 p. 128](https://archive.org/details/sim_annalen-der-physik_1870_141_9) |
+
+### §26.3
+
+| File | Anchor | Caption | Source |
+|---|---|---|---|
+| [thomson-notes-1862-p322.jpg](img/thomson-notes-1862-p322.jpg) | #### 1. A block of wood in June 1862 | James Thomson's notes of June 1862, printed in 1912: curves of constant pressure with a fold, the unstable part dotted. These are not isotherms. | [*Collected Papers* (1912), p. 322](https://archive.org/details/collectedpapersi00thomrich/page/n431/mode/1up) |
+| [thomson-models.jpg](img/thomson-models.jpg) | #### 1. A block of wood in June 1862 | Thomson's two wooden surfaces, of 1862 and 1869, from the volume of 1912. | [1912 *Collected Papers*, p. 277, direct n389](https://archive.org/download/collectedpapersi00thomrich/page/n389/mode/1up) |
+| [thomson-portrait.jpg](img/thomson-portrait.jpg) | #### 2. An engineer who thinks in surfaces | James Thomson (1822–1892), engineer, older brother of William Thomson. | [1912 frontispiece, direct n7](https://archive.org/download/collectedpapersi00thomrich/page/n7/mode/1up) |
+| [thomson-reflex-curve.jpg](img/thomson-reflex-curve.jpg) | #### 3. Edinburgh and London, 1871 | Thomson's continuation of an isotherm (reprint of 1912). The rising part is a supposed homogeneous state. | [1912 *Collected Papers*, p. 281, direct n393](https://archive.org/download/collectedpapersi00thomrich/page/n393/mode/1up) |
+| [mendeleev-kramskoi-1878.jpg](img/mendeleev-kramskoi-1878.jpg) | #### 10. St Petersburg, November 1870 | Mendeleev painted by Ivan Kramskoi in 1878, eight years after the reply to Andrews. | [Commons](https://commons.wikimedia.org/wiki/File:Kramskoy_Mendeleev_01.jpg) |
+| [mendeleev-1870-p622.jpg](img/mendeleev-1870-p622.jpg) | #### 10. St Petersburg, November 1870 | Mendeleev's reply, 1870, p. 622. The range measured in sealed tubes and the extrapolation must be kept apart. | [Original *Annalen der Physik* 141 p. 622, n141](https://archive.org/details/sim_annalen-der-physik_1870_141_12/page/n141/mode/1up) |
+
+### §26.4
+
+| File | Anchor | Caption | Source |
+|---|---|---|---|
+| [waals-young.png](img/waals-young.png) | #### 1. Three o'clock on a Saturday | Van der Waals as a younger man. The photographer is unknown and the sources disagree on the year. | [Commons](https://commons.wikimedia.org/wiki/File:Heike_Kamerlingh_Onnes_-_10_-_Johannes_Diderik_van_der_Waals_(1837-1923),_around_35_years_old.png) |
+| [waals-1873-title.jpg](img/waals-1873-title.jpg) | #### 1. Three o'clock on a Saturday | Title page of the thesis, with the date and hour of the defense, 14 June 1873. | [ETH Rar 24694, e-rara PDF p. 6](https://www.e-rara.ch/zut/download/pdf/24374531#page=6) |
+| [leiden-laboratory-1859.jpg](img/leiden-laboratory-1859.jpg) | #### 2. Laplace's pressure | The laboratory building at the Steenschuur, Leiden, shortly after 1859. The physics department had the right wing. | [Commons](https://commons.wikimedia.org/wiki/File:Heike_Kamerlingh_Onnes_-_19_-_The_laboratory_at_the_Steenschuur_in_Leiden,_the_Netherlands,_shortly_after_completion_in_1859_The_physics_department_resided_in_the_right_wing.png) |
+| [leiden-academiegebouw.jpg](img/leiden-academiegebouw.jpg) | #### 2. Laplace's pressure | The Academy building of Leiden University, lithograph of about 1865–1875. | [Rijksmuseum RP-F-F01127-CD](https://id.rijksmuseum.nl/200336854) |
+| [waals-1873-equation.jpg](img/waals-1873-equation.jpg) | #### 9. Equation (δ) | Thesis p. 56: equation (δ) in the notation of the author. | [ETH Rar 24694, e-rara PDF p. 69](https://www.e-rara.ch/zut/download/pdf/24374531#page=69) |
+| [waals-1873-plate.jpg](img/waals-1873-plate.jpg) | #### 12. A thesis in Dutch | The folding plate of the thesis. The figures have different status: some are measured curves, some constructions; Figs. 7 and 8 are taken from Maxwell. | [ETH Rar 24694, e-rara PDF p. 150](https://www.e-rara.ch/zut/download/pdf/24374531#page=150) |
+
+### §26.5
+
+| File | Anchor | Caption | Source |
+|---|---|---|---|
+| [waals-1873-p86.jpg](img/waals-1873-p86.jpg) | #### 6. The critical point: what agrees and what does not | Thesis p. 86: the computed critical temperature 32°.5 stands beside the measured 30°.9. In Dutch. | [ETH Rar 24694, e-rara PDF p. 99](https://www.e-rara.ch/zut/download/pdf/24374531#page=99) |
+
+### §26.6
+
+| File | Anchor | Caption | Source |
+|---|---|---|---|
+| [horstmann-1899.jpg](img/horstmann-1899.jpg) | #### 2. Horstmann, 1873: one molecular weight | August Horstmann, in a portrait printed in 1899, about 26 years after his paper. | [Commons](https://commons.wikimedia.org/wiki/File:August_Friedrich_Horstmann_01.jpg) |
+| [maxwell-1874-p480.jpg](img/maxwell-1874-p480.jpg) | #### 6. Maxwell keeps the walls in place | Maxwell's review in *Nature*, 1874, p. 480, on the pressure at the walls and the virial. The publisher's line at the foot is modern. | [Original *Nature* 10 p. 480, IA article p. 4](https://archive.org/details/paper-doi-10_1038_010477a0) |
+| [maxwell-to-andrews-1874.jpg](img/maxwell-to-andrews-1874.jpg) | #### 8. A test with nitrogen | Maxwell's letter to Andrews, printed in 1889; the editors date it November 1874. | [1889 Andrews memoir, p. liv, direct n63](https://archive.org/download/cu31924012212019/page/n63/mode/1up) |
+| [andrews-to-thomson-1874.jpg](img/andrews-to-thomson-1874.jpg) | #### 8. A test with nitrogen | Andrews to James Thomson, 5 February 1874; the postscript mentions the Dutch thesis. | [1912 *Collected Papers*, p. lxxi, direct n76](https://archive.org/download/collectedpapersi00thomrich/page/n76/mode/1up) |
+| [andrews-mixture-p468.jpg](img/andrews-mixture-p468.jpg) | #### 9. What Andrews measured | Andrews, p. 468: for a mixture with nitrogen, the pressures at which the liquid appears and reappears. Manometer pressures. | [*Scientific Papers* (1889), p. 468](https://archive.org/details/cu31924012212019/page/n553/mode/1up) |
+
+### §26.7
+
+| File | Anchor | Caption | Source |
+|---|---|---|---|
+| [maxwell-1875-equal-areas.jpg](img/maxwell-1875-equal-areas.jpg) | #### 2. Maxwell's lecture | Maxwell's figure of 1875: the curve and the horizontal line with lettered points. The statement on equal areas is on the next page. | [Original *Nature* 11 p. 358, IA article p. 2](https://archive.org/details/paper-doi-10_1038_011357a0) |
+| [andrews-1875-p385.jpg](img/andrews-1875-p385.jpg) | #### 11. The rule against the measured vapor pressures | Andrews, p. 385: seven pressures at which carbonic acid liquefies, read on an air manometer. | [*Scientific Papers* (1889), p. 385](https://archive.org/details/cu31924012212019/page/n470/mode/1up) |
+
+### §26.8
+
+| File | Anchor | Caption | Source |
+|---|---|---|---|
+| [amsterdam-university-c1875.jpg](img/amsterdam-university-c1875.jpg) | #### 1. A teacher becomes a professor | Courtyard of the university building at the Oudemanhuispoort, Amsterdam, about 1875. Photograph by A. T. Rooswinkel. | [Commons](https://commons.wikimedia.org/wiki/File:A_T_Rooswinkel,_Afb_010005001357.jpg) |
+| [onnes-1908-apparatus.jpg](img/onnes-1908-apparatus.jpg) | #### 6. Friday 10 July 1908 | The helium apparatus as published in the report of 1908 (Plate I). | [Proceedings XI, PDF p. 209](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=209) |
+| [onnes-1908-plate3.jpg](img/onnes-1908-plate3.jpg) | #### 6. Friday 10 July 1908 | Plate III of the report: the liquefier in section. | [*Proceedings* XI, PDF p. 213](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=213) |
+| [onnes-1908-p181.jpg](img/onnes-1908-p181.jpg) | #### 6. Friday 10 July 1908 | The report, p. 181: the surface of the liquid "stood out sharply defined like the edge of a knife". | [*Proceedings* XI, PDF p. 205](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=205) |
+| [onnes-and-van-der-waals.jpg](img/onnes-and-van-der-waals.jpg) | #### 9. The attraction of helium | Onnes (seated) and van der Waals at the helium apparatus. The Leiden archive dates the photograph 1911; other sources give 1908 or 1909. It does not show the run of 10 July 1908. | [Commons](https://commons.wikimedia.org/wiki/File:Heike_Kamerlingh_Onnes_and_Johannes_Diderik_van_der_Waals.jpg) |
+| [waals-about-1900.jpg](img/waals-about-1900.jpg) | #### 9. The attraction of helium | Van der Waals in a portrait that the archive dates to about 1900. | [Commons](https://commons.wikimedia.org/wiki/File:Portret_van_de_Nederlandse_fysicus_Prof_van_der_Waals,_SFA022800173.jpg) |
