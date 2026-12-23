@@ -29,7 +29,7 @@ Checks: `tag_check.py`, the eight `ep25*_*.py`, `solutions.py`, `assemble.py --p
 
 ## Open
 
-- The caption of `scandium-q.svg` in `add_figures.py` writes `Q = 80x/(y − x)`. The text of 25.7 now writes `m_o` and `m_s`. The figure owner must change the caption, and the figure labels if they use x and y.
+- Done after this step: the caption of `scandium-q.svg` now uses `m_o` and `m_s`.
 - 25.5 is about 9,200 words and 25.2 about 8,200. More reduction needs a decision to cut quotations or derivations.
 - *Berichte* footnote 3 places the first table on p. 406 of the *Zeitschrift*; the table examined is on p. 405. The note says so.
 - Sources that were not opened are listed under “Not found” in `END-MATTER.md`.
