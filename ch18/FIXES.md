@@ -1,6 +1,6 @@
 # Chapter 18: repair after reviews A and B (2026-12-13)
 
-Reviewed state: `ch18/chapter18.md` of commit bed7449. Review A (axis P: 2 blocking, A-B1 and A-B2, 12 non-blocking A-N1 to A-N12) and review B (5 blocking, B-B1 to B-B5, 13 non-blocking B-N1 to B-N13) were applied together. Every edit was found by its text, not by its line number, and each old text was counted before any file was written (every count was as expected). Nothing is committed. `code/ch18/assemble.py` was never run. Files are UTF-8 without BOM and with LF.
+Reviewed state: `ch18/chapter18.md` of commit aa81cde. Review A (axis P: 2 blocking, A-B1 and A-B2, 12 non-blocking A-N1 to A-N12) and review B (5 blocking, B-B1 to B-B5, 13 non-blocking B-N1 to B-N13) were applied together. Every edit was found by its text, not by its line number, and each old text was counted before any file was written (every count was as expected). Nothing is committed. `code/ch18/assemble.py` was never run. Files are UTF-8 without BOM and with LF.
 
 **Scope limit.** Written: `ch18/chapter18.md`, `ch18/chapter18.html` (rebuilt by `build_html.py`), `ch18/FIGURES.md`, `ch18/img/MANIFEST.md`, `ch18/FIXES.md`, and the scripts `add_figures.py`, `add_links.py`, `xref_check.py`, `ep182_dissipation.py`. The drafts `ep181.md` to `ep1810.md`, `ASSEMBLY.md`, `AGENT-REPORTS.md` and `assemble.py` were not changed and hold the pre-repair text (in particular the alt text "bearded man" for `joule-1860.jpg` at `assemble.py` line 445). If the chapter is built again from the drafts, the repairs are lost.
 

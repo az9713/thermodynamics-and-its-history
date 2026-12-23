@@ -1,7 +1,7 @@
 # Review B of chapter 4 "Watt: steam measured and the separate condenser": axes E, T, L, W, O
 
 Date: 2026-12-12. Reviewer: V-B, independent, alone, no sub-agents. Form: that of `ch03/REVIEW-B.md`.
-File reviewed: `ch04/chapter04.md` at git commit 12a91e3 (1613 lines, 78 828 words; head at lines 1 to 100; episodes 4.1 to 4.11 at lines 102, 185, 238, 306, 401, 514, 617, 702, 766, 833, 943; notation at 1116; "Not found" at 1274; problems at 1300; solutions at 1324; notes at 1351 to 1613). The working tree has no change in `ch04/`.
+File reviewed: `ch04/chapter04.md` at git commit 2ac7dae (1613 lines, 78 828 words; head at lines 1 to 100; episodes 4.1 to 4.11 at lines 102, 185, 238, 306, 401, 514, 617, 702, 766, 833, 943; notation at 1116; "Not found" at 1274; problems at 1300; solutions at 1324; notes at 1351 to 1613). The working tree has no change in `ch04/`.
 Rules used: `PIPELINE.md` (rules for every agent, stage V), `ch04/BRIEF.md`, `BOOK-DESIGN.md` Part 2 and sections 3.4, 3.5, 3.7, 3.8, 3.9, 3.12, and the model `ch03/REVIEW-B.md` with the repair record `ch03/FIXES.md` (item B-B6).
 Record used: `EVIDENCE.md` Part 9 (from line 19510), `LEDGER.md` from line 4030 (tie events T4-1 to T4-24, line 4734 on), `LIVES.md` from line 804, the end of `ch03/chapter03.md` (lines 1590 to 1710 and 2154 to 2160), and the page images that the chapter-4 writers saved in `~/AppData/Local/Temp/claude/s/ch04/`.
 I changed no chapter file. I did not score axes P and S. Line numbers are lines of `chapter04.md` as it stands now.

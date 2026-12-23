@@ -2,7 +2,7 @@
 
 ## Old W2 agent ep137+ep138 (nineteenth session; finished in the twentieth)
 
-- Wrote ep137.md (PASS 102, commit bca77d3). Did NOT write ep138.md: the twentieth-session ep138 agent wrote it first. Its 13.8 draft is in scratch `~\AppData\Local\Temp\claude\s\ch13\e137\` (h0.md, h1.md, h2.md), not in the book.
+- Wrote ep137.md (PASS 102, commit 10e69a1). Did NOT write ep138.md: the twentieth-session ep138 agent wrote it first. Its 13.8 draft is in scratch `~\AppData\Local\Temp\claude\s\ch13\e137\` (h0.md, h1.md, h2.md), not in the book.
 - `code/ch13/ep138_dates.py` (PASS 76) is this agent's; the ep138.md in the book does not cite it.
 - Page-image checks to use at W3 for 13.8 (the book's ep138.md marks some "OCR only"):
   - German erratum on p. 586 refers to p. 576 line 13; replaces "vergrössern" with "erhöhen" (corrects the German print's own word). Both pages seen as images.

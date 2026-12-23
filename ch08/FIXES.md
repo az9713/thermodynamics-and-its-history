@@ -1,6 +1,6 @@
 # Chapter 8: repair after reviews A and B (2026-12-12)
 
-Reviewed state: commit 4ae9b07 (`ch08/chapter08.md`, 1370 lines). "Review line" = the line the review names; in the working file the lines are 0 to 1 higher (for example the (8.203a) display is line 475, the review says 474). Every edit was found by its text, not by its number.
+Reviewed state: commit a1144d4 (`ch08/chapter08.md`, 1370 lines). "Review line" = the line the review names; in the working file the lines are 0 to 1 higher (for example the (8.203a) display is line 475, the review says 474). Every edit was found by its text, not by its number.
 Nothing is committed. `code/ch08/assemble.py --force` was never run; `chapter08.md` was edited in place and not deleted. The line endings (CRLF) of `chapter08.md` are kept. Each edit is inside one line, except the added sentence in section 8.1 (same paragraph).
 
 **Warning.** Every text fix is in `ch08/chapter08.md` and, for the captions, in `ch08/FIGURES.md` (the source that `add_figures.py` reads). The episode drafts (`ch08/ep8*.md`) keep the old text. A later `assemble.py --force` would remove all fixes of this file.

@@ -6,7 +6,7 @@ STATUS: COMPLETE
 
 ## 1. Scope
 
-Text: §§36.5 to 36.9 in `ch36/ep365.md` to `ep369.md` and `ch36/chapter36.md`, Problems and Solutions 36.5 to 36.9, the §36.5 to §36.9 rows of the end symbol tables, and the captions of Figs. 36.25, 36.28, 36.32, 36.37 and 36.42. In §§36.5 to 36.9 the 71 displays and the other text lines of the section files equal those of `chapter36.md`, apart from the figures and the "Notes" headings (compared by script). `ep365.md` changed during the review (commit 58610f6, a link in a note); line numbers did not move.
+Text: §§36.5 to 36.9 in `ch36/ep365.md` to `ep369.md` and `ch36/chapter36.md`, Problems and Solutions 36.5 to 36.9, the §36.5 to §36.9 rows of the end symbol tables, and the captions of Figs. 36.25, 36.28, 36.32, 36.37 and 36.42. In §§36.5 to 36.9 the 71 displays and the other text lines of the section files equal those of `chapter36.md`, apart from the figures and the "Notes" headings (compared by script). `ep365.md` changed during the review (commit 5884735, a link in a note); line numbers did not move.
 
 Notes: the comparison above left out the note lines. A second comparison of the notes finds one difference, note 365-22 (N13 below). Notes with mathematics, checked and correct: 366-11, 367-12, 367-19, 368-9, 368-17, 369-10.
 

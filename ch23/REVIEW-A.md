@@ -2,7 +2,7 @@
 
 Date: 2026-12-19. Scope: `ch23/chapter23.md` (941 lines, about 47,000 words, sections 23.1 to 23.8, 63 notes, 22 figure blocks, end matter N1 to N6, "Not found", Problems 23.1 to 23.8 with Solutions), `code/ch23/`, `ch23/img/`. Axis: P (proofs) and the numbers.
 Rule: review only. I did not edit `chapter23.md`. I wrote this file only.
-Commit: `git log --oneline -1` gives **9caac65** "ch23 W4: 22 figures (25 images), links, layout, chapter23.html (render_check PASS)". Line numbers below are those of `ch23/chapter23.md` at that commit.
+Commit: `git log --oneline -1` gives **f86ee90** "ch23 W4: 22 figures (25 images), links, layout, chapter23.html (render_check PASS)". Line numbers below are those of `ch23/chapter23.md` at that commit.
 
 **Verdict: PASS after 6 blocking fixes (B1 to B6).** All fixes are text edits. The main results stand: the mean relative speed 4/3 v and sqrt 2 c, the relation s = 8 eps l and s = 6 sqrt 2 eps l, eps_air = 1/1155, the series and the working formula (23.185), the four bounds of Thomson (N not above 5.97e21 per cm3, s not below l/5000), the mean paths 965.7, 560.3, 482.2 and 379.2 tenth-metres from eq. (7) of Maxwell, the factors 2.74 and 2.76, the ratios 1155, 21.9, 52.6, 316 and 6928, and all day counts and weekdays.
 

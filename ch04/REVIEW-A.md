@@ -1,6 +1,6 @@
 # Review A of chapter 4: axis P (proofs, measured findings) and the numbers
 
-Reviewer: independent model (Sonnet 5.5), working alone, no sub-agents. File reviewed: `ch04/chapter04.md`, about 1500 lines (commit 12a91e3). Line numbers are lines of this file.
+Reviewer: independent model (Sonnet 5.5), working alone, no sub-agents. File reviewed: `ch04/chapter04.md`, about 1500 lines (commit 2ac7dae). Line numbers are lines of this file.
 Rules applied: `PIPELINE.md` "Rules for every agent" and stage V; `ch04/BRIEF.md` hard rules 1 to 12; `ch04/ASSEMBLY.md` (13 resolutions, open doubts). Form: `ch03/REVIEW-A.md`.
 
 ## 0. Method
@@ -103,7 +103,7 @@ Total: 11 records; 10 agree; 1 with the known LEDGER misreading, not repeated in
 
 ## 6. Blocking defects
 
-Each item gives the line, the defect, and the full replacement text. Line numbers are of commit 12a91e3.
+Each item gives the line, the defect, and the full replacement text. Line numbers are of commit 2ac7dae.
 
 **B1. Line 219: the number 29.800 is $e$, and the text calls it $E$ (gap type (g)).** The sentence defines $E = \Theta^{5.14}/C_S$ with $\Theta = t + 52$, after the quotation "$E = e - 1/10$". At 212 °F, $\Theta^{5.14}/C_S$ = 29.700 (recomputed: $264^{5.14}/(94250\times10^6)$ = 29.7004). The value 29.800 is $E + 1/10$, which is $e$. The script `ep42_numbers.py` line 183 adds the 0.1 inside `south()`. The next sentence, "So his atmosphere is 29.8 inches", is correct for $e$. The second form and the four points are values of $e$ and stay as they are (30.001 is $e$, from $E$ = 29.9006). Lines 1123 and 1148 define $E$ as $e - 1/10$ and need no change.
 - Old: "The formula gives 29.800 inches at 212 °F <!-- code: code/ch04/ep42_numbers.py §F -->. So his atmosphere is 29.8 inches, the same as the unit of his four loads."

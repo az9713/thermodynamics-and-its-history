@@ -1,6 +1,6 @@
 # Chapter 4: repair after reviews A and B (2026-12-12)
 
-Reviewed state: commit 12a91e3 (`ch04/chapter04.md`, 1613 lines). "Review line" = the line the review names in that file.
+Reviewed state: commit 2ac7dae (`ch04/chapter04.md`, 1613 lines). "Review line" = the line the review names in that file.
 Nothing is committed. `code/ch04/assemble.py` was run without `--force` only (it printed "exists and was not changed ... PASS").
 Body lines did not move. One note (43-16) and its blank line were deleted, so the note lines from the old line 1423 on are 2 lines higher.
 

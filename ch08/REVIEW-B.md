@@ -1,6 +1,6 @@
 # Review B of chapter 8 (reviewer V-B, independent)
 
-Files read: `ch08/chapter08.md` (commit 25bcbda), `ch08/BRIEF.md`, `ch08/img/MANIFEST.md`, the end of `ch07/chapter07.md`, `PIPELINE.md` (stage V, W1b), `BOOK-DESIGN.md` Part 2, `ch06/REVIEW-B.md` (form).
+Files read: `ch08/chapter08.md` (commit 61420c9), `ch08/BRIEF.md`, `ch08/img/MANIFEST.md`, the end of `ch07/chapter07.md`, `PIPELINE.md` (stage V, W1b), `BOOK-DESIGN.md` Part 2, `ch06/REVIEW-B.md` (form).
 Sources used: `EVIDENCE.md` PART 13, `LEDGER.md` from line 8377, `LIVES.md` part 3 to 5, archive.org page images (Phil. Trans. 87 pp. 233; 88 pp. 87, 93, 99; Davy 1799 p. 19 and the Addenda; Ellis pp. 241, 548, 564; Guizot p. 418), the Commons and Library of Congress records of the images.
 Method: I reran the four `code/ch08` check scripts (all print PASS). I recomputed 69 weekdays (69 of 69 agree). I compared about 17 quotations and numbers on page images. I read §8.1 to §8.6, §8.7 (first part), §8.8, §8.9, and about 20 notes. I did not read every note and every problem line (see section 6).
 

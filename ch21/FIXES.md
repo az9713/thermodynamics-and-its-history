@@ -1,6 +1,6 @@
 # Chapter 21: repair after reviews A and B (2026-12-18)
 
-Reviewed state: `ch21/chapter21.md` of commit 06106fe. Review A (`REVIEW-A.md`, 2026-12-14: 2 blocking, A-B1 and A-B2; 15 non-blocking, A-N1 to A-N15) and review B (`REVIEW-B.md`, 2026-12-18: 2 blocking, B-B1 and B-B2; 7 non-blocking, B-N1 to B-N7) were applied together. Every edit was found by its text and not by its line number; each old text was counted before the file was written (39 edits in `chapter21.md`, every count as expected; 9 later changes of my own new text after `xref_check.py`). Review B was written by the main session, not by a helper agent.
+Reviewed state: `ch21/chapter21.md` of commit 9c17637. Review A (`REVIEW-A.md`, 2026-12-14: 2 blocking, A-B1 and A-B2; 15 non-blocking, A-N1 to A-N15) and review B (`REVIEW-B.md`, 2026-12-18: 2 blocking, B-B1 and B-B2; 7 non-blocking, B-N1 to B-N7) were applied together. Every edit was found by its text and not by its line number; each old text was counted before the file was written (39 edits in `chapter21.md`, every count as expected; 9 later changes of my own new text after `xref_check.py`). Review B was written by the main session, not by a helper agent.
 
 **Scope limit.** Written: `ch21/chapter21.md`, `ch21/chapter21.html` (rebuilt by `build_html.py`), `code/ch21/ep218_karlsruhe.py` (one name), `ch21/FIXES.md`. The drafts `ep211.md` to `ep219.md`, `ASSEMBLY.md`, `AGENT-REPORTS.md` and `assemble.py` hold the pre-repair text. If the chapter is built again from the drafts, the repairs are lost. `assemble.py --force` was not run.
 

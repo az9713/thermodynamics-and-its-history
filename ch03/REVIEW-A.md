@@ -1,6 +1,6 @@
 # Review A of chapter 3: axis P (proofs, measured findings) and the numbers
 
-Reviewer: independent model (Sonnet 5.5), working alone, no sub-agents. File reviewed: `ch03/chapter03.md`, 2408 lines (commit a42d95d). Line numbers are lines of this file.
+Reviewer: independent model (Sonnet 5.5), working alone, no sub-agents. File reviewed: `ch03/chapter03.md`, 2408 lines (commit 6ff33ce). Line numbers are lines of this file.
 Rules applied: `ch03/BRIEF.md` hard rules 5 to 9; `BOOK-DESIGN.md` section 3.6 and Part 2, axis P; `BOOK-SPEC.md` section 6. Form: `ch02/REVIEW-A.md`.
 
 ## 0. Method
@@ -129,7 +129,7 @@ Total: 10 records; 9 agree without remark; 1 agrees with a label difference (N9)
 
 ## 6. Blocking defects
 
-Each item gives the line, the defect, and the full replacement text. Line numbers are of commit a42d95d.
+Each item gives the line, the defect, and the full replacement text. Line numbers are of commit 6ff33ce.
 
 **B1. Line 291: the symbol $c(h)$ is not defined (gap type (b)).** The sentence uses $\chi(h)$, then $c(h)$, then $c$; N2 gives $c$ as a capacity and N6 has no row for it in §3.1. The script `ep31_sympy.py` uses $c(h)$ for the fraction lost, which equals $\chi(h)$.
 - Old: "The loss over a finite interval is $\chi(h) = 1 - e^{-\kappa h}$ as a fraction of the heat at its start, and $\chi(2h) = 2c(h) - \chi(h)^2$, not $2c(h)$ <!-- code: code/ch03/ep31_sympy.py §4 -->."

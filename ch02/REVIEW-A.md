@@ -1,6 +1,6 @@
 # Review A of chapter 2: axis P (proofs, measured findings) and the numbers
 
-Reviewer: independent model (Opus). File reviewed: `ch02/chapter02.md`, 3091 lines (commit 4a83a77). Line numbers are lines of this file.
+Reviewer: independent model (Opus). File reviewed: `ch02/chapter02.md`, 3091 lines (commit 56d8a16). Line numbers are lines of this file.
 Rules applied: `ch02/BRIEF.md` hard rules 5 to 9; `BOOK-DESIGN.md` section 3.6 and Part 2, axis P; `BOOK-SPEC.md` section 6. Form: `ch01/REVIEW-A.md`.
 
 ## 0. Method
@@ -150,7 +150,7 @@ Total: 27 leaves or PDF pages over all ten episodes; 24 agree, 2 disagree, 1 und
 
 ## 6. Blocking defects
 
-Each item gives the line, the defect, and the full replacement text. Line numbers are of commit 4a83a77.
+Each item gives the line, the defect, and the full replacement text. Line numbers are of commit 56d8a16.
 
 **B1. Lines 167 and 209: "at the outer pressure" contradicts $r p_0$ (gap types (d) and (b)).** If the air left were at the outer pressure, its push would be $p_0$. The value $r p_0$ needs (H) and the air filling the cylinder at the outer temperature.
 - 167, old: "If a fraction $r$ of the air stays under the piston at the outer pressure, the push on the inner face is $r p_0$ per unit area, and by the same ring sum"

@@ -1,6 +1,6 @@
 # Chapter 11: repair after reviews A and B (2026-12-12)
 
-Reviewed state: the working copy after commit 36663e3 (`ch11/chapter11.md`, 1588 lines; 1595 after the repair). Every edit was found by its text, not by its number; each Old text was checked to occur exactly the expected number of times before it was replaced (all counts as expected). Line numbers below are lines of `chapter11.md` after the repair. Nothing is committed. `code/ch11/assemble.py --force` was never run. Line endings (LF) are kept.
+Reviewed state: the working copy after commit 2a9db2d (`ch11/chapter11.md`, 1588 lines; 1595 after the repair). Every edit was found by its text, not by its number; each Old text was checked to occur exactly the expected number of times before it was replaced (all counts as expected). Line numbers below are lines of `chapter11.md` after the repair. Nothing is committed. `code/ch11/assemble.py --force` was never run. Line endings (LF) are kept.
 
 **Scope limit.** Written: `chapter11.md`, `chapter11.html`, `code/ch11/xref_check.py`, `code/ch11/ep115_numbers.py` (7 checks added) and this file. The drafts `ch11/ep111.md` to `ep118.md` and `code/ch11/assemble.py` were not changed. If the chapter is built again from the drafts, the repairs below are lost; the main session must carry them into the drafts first.
 

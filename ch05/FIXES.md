@@ -1,6 +1,6 @@
 # Chapter 5: repair after reviews A and B (2026-12-12)
 
-Reviewed state: commit fb6d19c (`ch05/chapter05.md`, 1645 lines). "Review line" = the line the review names in that file.
+Reviewed state: commit 082ecdb (`ch05/chapter05.md`, 1645 lines). "Review line" = the line the review names in that file.
 Nothing is committed. `code/ch05/assemble.py` was run only with `--dry` (it wrote nothing; `--force` was never run).
 Body lines did not move. One note (55-15) and its blank line were added after note 55-14, so the note lines from the old line 1603 on are 2 lines lower than the review says.
 
@@ -46,7 +46,7 @@ Body lines did not move. One note (55-15) and its blank line were added after no
 - A-N5, A-N6: the review asks for no action.
 - The Not found list was not extended with the 1772 talk (it is not a gap: it is documented).
 
-## Join to chapter 4, rechecked against the committed `ch04/chapter04.md` (commit be2e151)
+## Join to chapter 4, rechecked against the committed `ch04/chapter04.md` (commit ef1a939)
 
 All items agree: Watt's note p. 115 ("about 1800"; "In the contrivance of this experiment I was assisted by Dr Black", type R) is at §4.8 line 720 and 736; (4.236), (4.237), (4.238), (4.244) exist and say what chapter 5 says (1800 is 1.124 times 1601.6; the pair 17 1/2 ounces and 4 1/4 grains gives 1801.5 and "is not used as a reading"); Desaguliers 14000 is at §4.8 line 710; §4.6 names Priestley and De Luc in a note of 1814 (type R; line 526); §4.11 ends with the hand-over to chapter 5 (line 1113: Black and Priestley pass; "No document ... joins the 1800 of the notes with the weighing of airs"). Chapter 5 line 26 and 55 say the same. One change: chapter 5 no longer says that the Darwin letter was "found as a search result only" (line 103 and note 51-1), because chapter 4 §4.8 (line 708) and its note 48-3 say that the page image of p. 237 was read (IMG). Review B proposed "OCR text only; page image not seen" from an earlier state of chapter 4. **Open in chapter 4, not mine:** `ch04/chapter04.md` §4.11 item 3 (line 1001) still says "OCR text only; page image not seen" for the same letter, and note 411-10 does not give a reading. The two places in chapter 4 disagree.
 

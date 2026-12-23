@@ -1,6 +1,6 @@
 # Review A of chapter 1: axis P (proofs, measured findings) and the numbers
 
-Reviewer: independent model. File reviewed: `ch01/chapter01.md`, 2426 lines (commit f10d930). Line numbers are lines of this file.
+Reviewer: independent model. File reviewed: `ch01/chapter01.md`, 2426 lines (commit a02fe7e). Line numbers are lines of this file.
 Rules applied: `ch01/BRIEF.md` hard rules 5 to 9; `BOOK-DESIGN.md` section 3.6 and Part 2, axis P; `BOOK-SPEC.md` section 6.
 Method: I read all 2426 lines. For each numbered result and each proof I derived the result first, then compared it with the text. I recomputed every printed number of the tables, the bounds and the problems in Python from the data that the chapter prints (scratch scripts in my temp folder, not in the book folder). I ran a scan of the single-letter symbols in all math segments. Only this file was written.
 

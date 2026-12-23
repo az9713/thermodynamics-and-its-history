@@ -14,7 +14,7 @@ The repair is 3 text edits in `chapter12.md` and one rebuild of the HTML. No dat
 - I recomputed with my own Python (`datetime`, `itertools` corner enumeration over the half-units of all printed inputs, `statistics`) in `~/AppData/Local/Temp/claude/s/ch12-review/`. The scripts are `c_dates.py`, `c_121_122.py` and `c_124_126.py`. I did not copy numbers from the scripts of the chapter. I also recomputed by hand the proofs listed in section 1 and all nine Solutions.
 - I ran the scripts of `code/ch12/` that write nothing (section 4). I did not run `assemble.py`, `add_*.py`, `break_wide.py`, `build_html.py` or `figures.py` (`figures.py` writes the SVG files).
 - I compared a sample of quotes and numbers with page images of archive.org (section 5): 4 pages, 4 different documents or volumes.
-- `git status --short` at the end: the three untracked entries `c141.jpg`, `l357.jpg`, `p36.jpg`, none of them mine. At the start there were also `ch11/ep113.md`, `ch11/ep114.md` and two `code/ch11/` scripts as untracked entries. They are committed now (commit `a0c61ac`, by another agent). I changed no file of the project except this review.
+- `git status --short` at the end: the three untracked entries `c141.jpg`, `l357.jpg`, `p36.jpg`, none of them mine. At the start there were also `ch11/ep113.md`, `ch11/ep114.md` and two `code/ch11/` scripts as untracked entries. They are committed now (commit `4673f51`, by another agent). I changed no file of the project except this review.
 - I wrote only this file. I did not commit.
 
 ## 1. Results and proofs: verdicts

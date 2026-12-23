@@ -1,7 +1,7 @@
 # Chapter 2: repair after reviews A and B (2026-12-11)
 
-Reviewed state: commit 8850e90 (the reviews were made on 4a83a77; the chapter text is the same in both).
-"Review line" = the line that the review names (8850e90). "Now" = the line in `ch02/chapter02.md` after this repair.
+Reviewed state: commit 4fca2fa (the reviews were made on 56d8a16; the chapter text is the same in both).
+"Review line" = the line that the review names (4fca2fa). "Now" = the line in `ch02/chapter02.md` after this repair.
 Nothing is committed. `code/ch02/assemble.py` was not run.
 
 **Warning.** Every fix is in `ch02/chapter02.md` only. The episode drafts (`ch02/ep2*.md`) keep the old text, for example

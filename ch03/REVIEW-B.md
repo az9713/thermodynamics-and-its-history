@@ -1,7 +1,7 @@
 # Review B of chapter 3 "The degree and the quantity of heat": axes E, T, L, W, O
 
 Date: 2026-12-11. Reviewer: independent, alone, no sub-agents. Form: that of `ch02/REVIEW-B.md`.
-File reviewed: `ch03/chapter03.md` at git commit a42d95d (2408 lines, 97 015 words; 10 episodes 3.1 to 3.10 at lines 105, 412, 566, 818, 909, 1122, 1243, 1351, 1444, 1614; notation at 1830; "Not found" at 1964; problems at 1999; solutions at 2017; notes at 2036 to 2408).
+File reviewed: `ch03/chapter03.md` at git commit 6ff33ce (2408 lines, 97 015 words; 10 episodes 3.1 to 3.10 at lines 105, 412, 566, 818, 909, 1122, 1243, 1351, 1444, 1614; notation at 1830; "Not found" at 1964; problems at 1999; solutions at 2017; notes at 2036 to 2408).
 Rules used: `ch03/BRIEF.md`, `BOOK-DESIGN.md` Part 2 and sections 3.4, 3.5, 3.7, 3.8, `BOOK-SPEC.md`, `CH03-PLAN.md`.
 Record used: `EVIDENCE.md` Part 8 (from line 15555) and the Black life sheet (lines 18346 to 18385), `LEDGER.md` lines 2832 to 4000 (tie rows T-C1 to T-C7, T-W1 to T-W7, T-R1 to T-R3, T-I1, T-I2, T-FB1), `LIVES.md` lines 599 to 790, and page images.
 I changed no chapter file. I did not score axes P and S. Line numbers are lines of `chapter03.md` as it stands now.

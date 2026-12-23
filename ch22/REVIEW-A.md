@@ -13,7 +13,7 @@ Counts: blocking 4; non-blocking 25; page images compared 34 (31 without a defec
 3. I compared 34 page images with the chapter (section 5).
 4. I ran the read-only scripts (section 4). I started no server and no subagent.
 
-Line numbers are the lines of `chapter22.md` at commit 61ddb4d.
+Line numbers are the lines of `chapter22.md` at commit 35368be.
 
 5. Items N16, N17 and N18 change a label to IMG. Those labels rest on my reading. The author must open the image before the label changes.
 

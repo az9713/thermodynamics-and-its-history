@@ -1,6 +1,6 @@
 # Chapter 9: repair after reviews A and B (2026-12-12)
 
-Reviewed state: commit b71d786 (`ch09/chapter09.md`, about 1930 lines). Every edit was found by its text, not by its number; each Old text was checked to occur exactly once before it was replaced. Review A and review B were applied together.
+Reviewed state: commit 4da0c01 (`ch09/chapter09.md`, about 1930 lines). Every edit was found by its text, not by its number; each Old text was checked to occur exactly once before it was replaced. Review A and review B were applied together.
 Nothing is committed. `code/ch09/assemble.py --force` was never run; `chapter09.md` was edited in place and not deleted. The line endings (LF) are kept.
 
 **Warning.** Every text fix is in `ch09/chapter09.md` and, for the captions and alt text, in `ch09/FIGURES.md` (the source that `add_figures.py` reads). The episode drafts (`ch09/ep9*.md`) keep the old text. A later `assemble.py --force` would remove all fixes of this file.

@@ -1,6 +1,6 @@
 # Chapter 12: repair after reviews A and B (2026-12-12)
 
-Reviewed state: the working copy after commit 3f51cd2 (`ch12/chapter12.md`, 2339 lines). Every edit was found by its text, not by its number; each Old text was checked to occur exactly the expected number of times before it was replaced (33 replacements in `chapter12.md`, all counts as expected). Review A and review B were applied together. Nothing is committed. `code/ch12/assemble.py --force` was never run. Line endings (LF) are kept.
+Reviewed state: the working copy after commit 094740d (`ch12/chapter12.md`, 2339 lines). Every edit was found by its text, not by its number; each Old text was checked to occur exactly the expected number of times before it was replaced (33 replacements in `chapter12.md`, all counts as expected). Review A and review B were applied together. Nothing is committed. `code/ch12/assemble.py --force` was never run. Line endings (LF) are kept.
 
 **Scope limit.** Only `chapter12.md`, `chapter12.html`, `FIGURES.md`, `fig/fig-timeline.svg` and `code/ch12/figures.py` were written. The drafts `ch12/ep121.md` to `ep129.md` and `code/ch12/assemble.py` were not changed. If the chapter is built again from the drafts, the repairs below are lost; the main session must carry them into the drafts first.
 

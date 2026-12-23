@@ -1,6 +1,6 @@
 # Chapter 6: repair after reviews A and B (2026-12-12)
 
-Reviewed state: commit 16e9056 (`ch06/chapter06.md`, 1908 lines); the working copy at HEAD 0d6a7f8 (the Planche IV caption already changed). "Review line" = the line the review names in that file.
+Reviewed state: commit c071d02 (`ch06/chapter06.md`, 1908 lines); the working copy at HEAD d353ba3 (the Planche IV caption already changed). "Review line" = the line the review names in that file.
 Nothing is committed. `code/ch06/assemble.py --force` was never run; `chapter06.md` was edited in place and not deleted. Line endings of `chapter06.md` (CRLF) and of `ep67_numbers.py` (CRLF) are kept.
 Body and note lines did not move (every edit is inside one line), so the review line numbers still hold.
 

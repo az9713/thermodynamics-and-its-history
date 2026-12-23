@@ -1,6 +1,6 @@
 # Review A of chapter 5: axis P (proofs, measured findings) and the numbers
 
-Reviewer: independent model (Sonnet 5.5), working alone, no sub-agents. File reviewed: `ch05/chapter05.md`, 1025 long lines, 67,350 words (commit fb6d19c). Line numbers are lines of this file.
+Reviewer: independent model (Sonnet 5.5), working alone, no sub-agents. File reviewed: `ch05/chapter05.md`, 1025 long lines, 67,350 words (commit 082ecdb). Line numbers are lines of this file.
 Rules applied: `PIPELINE.md` "Rules for every agent" and stage V; `ch05/BRIEF.md` hard rules; `ch05/ASSEMBLY.md` (10 resolutions, open doubts). Form: `ch04/REVIEW-A.md`.
 
 Verdict: **FAIL on axis P and the numbers, 1 blocking defect (B1, one date style). 8 non-blocking items.** B1 is a repair of one sentence and three numbers. No conclusion of the chapter changes.
@@ -111,7 +111,7 @@ Total: 15 record groups (20 rows); all agree. The Old Style question of B1 has n
 
 ## 6. Blocking defects
 
-Each item gives the line, the defect, and the full replacement text. Line numbers are of commit fb6d19c.
+Each item gives the line, the defect, and the full replacement text. Line numbers are of commit 082ecdb.
 
 **B1. Line 105 (and note 51-4, line 1514): the date 24 November 1749 is used as New Style. The weekday, the age and the length of stay then disagree with the rule of line 96 (gap type (d), a wrong step).** Line 96 states: "All dates New Style. English dates before 14 September 1752 are Old Style, 11 days behind in the 18th century." The Peterhouse admission is an English date before that day, and Wilson prints no style (as for the birth). The text gives three numbers for it: "a Monday", "18 years 1 month 14 days" and "3 years 2 months 30 days". They hold only if 24 November 1749 is New Style. If it is Old Style, the day is 5 December 1749 New Style, a Friday (`datetime`: 24 Nov. 1749 Gregorian is a Monday and 5 Dec. 1749 is a Friday), the age from 10 October 1731 is 18 years 1 month 25 days, and the stay to 23 February 1753 (after the change, New Style) is 3 years 2 months 18 days (1176 days; 1187 days with the printed date). The "annos habens octodecim" of the college book agrees with both. The chapter treats the doubt of style for the birth and none for this date. The book's rule must hold for both.
 - Old: "He was admitted at Peterhouse, Cambridge, on 24 November 1749 (a Monday, at the age of 18 years 1 month 14 days)"

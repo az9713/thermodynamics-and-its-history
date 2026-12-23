@@ -6,7 +6,7 @@
 
 > "read everything in [an earlier textbook project]. then propose 20 book topics that exceed the scope of the [earlier] project. need not be science and can span multiple domains."
 
-**Last book commit:** `3e68549` (Chapter 39). **Last handoff commit:** `3d2811c`.
+**Last book commit:** `d4e0b84` (Chapter 39). **Last handoff commit:** `5cd5357`.
 
 **Personal data.** Names of private persons, account names, email addresses, home-folder paths, session links and unrelated projects are left out of this document. "The owner" is the person who directed the work. Quotations of the owner are word for word, except for text in square brackets.
 
@@ -57,7 +57,7 @@ The plan had nine steps. Each step ended with an "accept" from the owner.
 
 Step 7 came before step 6 because the owner accepted a change of order: chapter list first, then sources one chapter at a time. Source access was tested before it was needed. Old sources in the public domain opened. A modern edition in copyright failed, and this limited the letters that the book can quote.
 
-Git started late, at 23:00 on 2026-12-09, with a private remote copy (`d064952`, 35 files). Until then one disk held everything.
+Git started late, at 23:00 on 2026-12-09, with a private remote copy (`b2b926d`, 35 files). Until then one disk held everything.
 
 ## 3. Design decisions
 
@@ -113,7 +113,7 @@ The work also found faults in the originals: arithmetic faults in Boyle's tables
 
 ### 4.3 One fact that was "corrected" in the wrong direction
 
-The first map said that Papin worked with Boyle from 1676 to 1679. The Chapter 1 sources had documents only for 1679 to 1681. I changed the dates in the chapter list and republished the map. Chapter 1 then said that the earlier date "has no document", and the owner approved it. The next day a Chapter 2 writer read Papin's letter of 25 May 1679: "plus de trois années" with Boyle. The work had started in 1676 or earlier. Chapter 1 was corrected (`3a63467`). The online map was not changed again and still shows the wrong dates.
+The first map said that Papin worked with Boyle from 1676 to 1679. The Chapter 1 sources had documents only for 1679 to 1681. I changed the dates in the chapter list and republished the map. Chapter 1 then said that the earlier date "has no document", and the owner approved it. The next day a Chapter 2 writer read Papin's letter of 25 May 1679: "plus de trois années" with Boyle. The work had started in 1676 or earlier. Chapter 1 was corrected (`c0d2b11`). The online map was not changed again and still shows the wrong dates.
 
 Rule learned: "no document found" is a statement about the search, not about the past.
 
@@ -194,7 +194,7 @@ The owner chose the speed at each point: "you can spin up more agents to paralle
 **Near-misses**
 
 - **Deletion through links.** On 2026-12-19, during an approved cleanup of scratch folders, one folder was listed as "exact copies" of repository files. It held links into the live repository. A look at the content before the deletion stopped it. 17 folders (8.06 GB) were deleted, and 1,555 scripts and notes were first copied and checked by hash. Some check scripts of Chapters 4 to 20 now need a new download of their page images.
-- **Work with no copy.** On 2026-12-21 seven Chapter 28 drafts and the Chapter 29 reports existed on one disk only, because `.ignore/` is not in git. They were committed before new agents started (`a3415a7`).
+- **Work with no copy.** On 2026-12-21 seven Chapter 28 drafts and the Chapter 29 reports existed on one disk only, because `.ignore/` is not in git. They were committed before new agents started (`b3d9a7f`).
 - **A wrong picture.** The picture for Pfeffer's apparatus showed a page of text. The drawing was on the page before it.
 
 **Fragility:** `figures.py` changes internal ids in at least one SVG file on each run. The online link test depends on sites that answer differently from day to day. Two scripts must never run again, because they remove later corrections: `code/ch35/step6-checks/gibbs/assemble_and_check.py` and `code/ch29/ch29_copy_step6.py` with force.

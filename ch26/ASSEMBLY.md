@@ -1,6 +1,6 @@
 # Chapter 26: assembly of the eight rewritten sections
 
-State: FINAL, 23 December 2026. `chapter26.md` and `chapter26.html` hold the eight rewritten sections: 165 equations, 225 notes, 8 problems with solutions, 33 pictures, 12 drawings, about 64,400 words with markup and notes. The text before the rewrite is in git (commit 30ce980 and earlier).
+State: FINAL, 23 December 2026. `chapter26.md` and `chapter26.html` hold the eight rewritten sections: 165 equations, 225 notes, 8 problems with solutions, 33 pictures, 12 drawings, about 64,400 words with markup and notes. The text before the rewrite is in git (commit 7d9ac27 and earlier).
 
 ## Files
 

@@ -1,7 +1,7 @@
 # Review B of chapter 2 "Fire and the weight of the atmosphere": axes E, T, L, W, O
 
 Date: 2026-12-11. Reviewer: independent, on a different model from the writers. Form: that of `ch01/REVIEW-B.md`.
-File reviewed: `ch02/chapter02.md` at git commit 4a83a77 (3091 lines, about 96 500 words, 10 episodes, 34 figures, `ch02/img/MANIFEST.md`).
+File reviewed: `ch02/chapter02.md` at git commit 56d8a16 (3091 lines, about 96 500 words, 10 episodes, 34 figures, `ch02/img/MANIFEST.md`).
 Rules used: `ch02/BRIEF.md` (hard rules 1 to 4, 10, 11), `BOOK-DESIGN.md` Part 2 and sections 3.4, 3.5, 3.7, 3.8, `BOOK-SPEC.md` sections 7 and 10, `CH02-PLAN.md` sections 4 and 10, `CH02-FRAME.md` Part 3 (join table).
 Record used: `EVIDENCE.md` Part 7, `LEDGER.md` lines 1393 to 2827, `LIVES.md` lines 292 to 596, and page images.
 I changed no chapter file. I did not score axes P and S. Line numbers are lines of `chapter02.md` as it stands now.

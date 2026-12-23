@@ -1,6 +1,6 @@
 # REVIEW-B, chapter 23: The size and the number of molecules, 1865 to 1899
 
-Stage V-B. Reviewer: a sonnet subagent (not the writer of the chapter). Commit under review: **9caac65** ("ch23 W4: 22 figures (25 images), links, layout, chapter23.html (render_check PASS)"). Axes E (evidence), T (text), L (licences), W (links, joins), O (order, notation, lists). Axis P (proofs) and the numbers belong to `REVIEW-A.md`, which was read first. Its items are written "A-B1", "A-N1" and so on, and are not repeated. The numbers B1 to B9 and N1 to N14 are the numbers of this file.
+Stage V-B. Reviewer: a sonnet subagent (not the writer of the chapter). Commit under review: **f86ee90** ("ch23 W4: 22 figures (25 images), links, layout, chapter23.html (render_check PASS)"). Axes E (evidence), T (text), L (licences), W (links, joins), O (order, notation, lists). Axis P (proofs) and the numbers belong to `REVIEW-A.md`, which was read first. Its items are written "A-B1", "A-N1" and so on, and are not repeated. The numbers B1 to B9 and N1 to N14 are the numbers of this file.
 
 Files read: `ch23/chapter23.md` (all 941 lines), `ch23/chapter23.html` (as text; not rendered), `ch23/REVIEW-A.md`, `ch23/ASSEMBLY.md`, `ch23/FIGURES.md`, `ch23/img/MANIFEST.md`, `ch22/chapter22.md` (22.490, the join), `ch22/REVIEW-B.md` (form), `BOOK-DESIGN.md` sections 3.7 and 3.8, `PIPELINE.md` (image rules), `LIVES.md` (for the lives of Stefan and Stoney only), `ch16/img/MANIFEST.md` (the row of the Thomson portrait). Changed: this file only. No subagent and no server was started. The 12 link targets got one HEAD request each with the client name "book-research-client/1.0". No process was stopped.
 
@@ -53,7 +53,7 @@ Not compared with an image (the page is not in `ch23/img/`; the notes say the pa
 
 ## 3. Blocking defects
 
-Each item gives the line of `chapter23.md` at commit 9caac65, the text now there, and the text to put there.
+Each item gives the line of `chapter23.md` at commit f86ee90, the text now there, and the text to put there.
 
 **B1 (axis E). The quotation "eine Trillion" is not on the page of the abstract.** (23.22), line 191, and (23.366), line 610. The page (Anzeiger 2, p. 163) prints "so würde diese Anzahl zur Trillion aufsteigen". The two words "eine Trillion" are not in the sentence. (23.21) quotes the sentence correctly.
 

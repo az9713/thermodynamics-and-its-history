@@ -1,6 +1,6 @@
 # REVIEW-B: chapter 24, axes E, T, L, W, O
 
-Reviewer: B (stage V-B). Date: 2026-12-19. Commit read: 4f6e6ae ("ch24 W4: 23 figures (21 images, 3 drawn), links, wide equations, chapter24.html; render_check PASS").
+Reviewer: B (stage V-B). Date: 2026-12-19. Commit read: 39d72c8 ("ch24 W4: 23 figures (21 images, 3 drawn), links, wide equations, chapter24.html; render_check PASS").
 Files read: `ch24/chapter24.md` (1465 lines), `ch24/chapter24.html` (structure), `ch24/BRIEF.md`, `ch24/ASSEMBLY.md`, `ch24/FIGURES.md`, `ch24/img/MANIFEST.md`, `ch24/REVIEW-A.md`, `ch23/REVIEW-B.md` (form), end of `ch23/chapter23.md` (line 660, (23.428)), `CHAPTER-LIST.md` (chapters 24, 25), `BOOK-DESIGN.md` 3.7 and 3.8, `PIPELINE.md` (W1b), the manifests of ch16, ch20, ch22, ch23 (four portraits).
 I changed no file except this one. I ran `xref_check.py`, `symbol_scan.py`, `problems.py` (read-only), and `curl -sI` on the 11 links.
 

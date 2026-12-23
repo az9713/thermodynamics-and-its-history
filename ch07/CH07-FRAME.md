@@ -3,7 +3,7 @@
 <!-- Sources: CH07-PLAN.md; ch07/BRIEF.md; EVIDENCE.md Part 12 (from E-line 28366: REPORT 12.1 memoir, 12.2 inputs, 12.3 heats, 12.4 lives); LEDGER.md from line 7443 (L-M7-1 to 21, L-I7-1 to 25, L-C7-1 to 28, L-V7-1 to 17; tie events from line 8245); LIVES.md from line 1456; ch06/CH06-FRAME.md and code/ch06/units.py (model of form); ch06/chapter06.md (last paragraph of 6.9 and note [^69-14]: join 0); ch03/CH03-FRAME.md, ch04/CH04-FRAME.md, ch05/CH05-FRAME.md (symbols); the scripts of code/ch07/step6-checks/. -->
 <!-- code: code/ch07/units.py (prints PASS; 333 checks). Every number of this file that is not a printed number of a source comes from that script; the section of the script is named in brackets, e.g. [units.py §4]. The sections are: §0 units, scales, weekdays, intervals, ages; §1 to §9 the episodes 7.1 to 7.9. A difference between a printed number and the computed number is asserted at its size in the script (the lines "DIFF" and the flags H, U, D of prec(); run with -v to list them): the script fails if a size or a flag changes. Flags: H = the printed digits are a rounding of the computed value (inside half of the last printed unit); U = the printed digits are a truncation (inside one unit, outside the half-unit); D = the difference lies inside the bound that the raw data allow; empty = none of the three. -->
 <!-- Images opened by the frame agent on 2026-12-12 (scratch folder ~/AppData/Local/Temp/claude/s/ch07/frame/): Mém. Acad. 1780 p. 384 (leaf 490 = page + 106, IMG) and p. 377 (leaf 481 = page + 104, IMG). No other page image was opened by this frame. -->
-<!-- Join 0 is read from ch06/chapter06.md (committed 6dab8da), last paragraph of §6.9 and note [^69-14]. Files of ch06/, ch04/, ch05/, ch08/ and .ignore/step6/ch08/ were not touched. -->
+<!-- Join 0 is read from ch06/chapter06.md (committed 5996036), last paragraph of §6.9 and note [^69-14]. Files of ch06/, ch04/, ch05/, ch08/ and .ignore/step6/ch08/ were not touched. -->
 
 # Part 1. Chapter head (book text)
 
@@ -528,7 +528,7 @@ Rule for the layers of a proof (BRIEF rule 6): Layer 1 is the original argument,
 
 # Part 3. The joins (frame, internal)
 
-Each episode opens with a first paragraph that repeats the last item of the episode before. The text of join 0 is taken from the end of `ch06/chapter06.md` (committed 6dab8da). A join written "two dates and one object" means that no document links the two episodes by an act of a person. The chapter says so in its own words.
+Each episode opens with a first paragraph that repeats the last item of the episode before. The text of join 0 is taken from the end of `ch06/chapter06.md` (committed 5996036). A join written "two dates and one object" means that no document links the two episodes by an act of a person. The chapter says so in its own words.
 
 | Join | From (end of) | To (start of) | What carries over | Kind |
 |---|---|---|---|---|

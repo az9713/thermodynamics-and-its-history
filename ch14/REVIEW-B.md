@@ -1,6 +1,6 @@
 # Review B of chapter 14 "Regnault: the numbers for steam" (reviewer V-B, independent)
 
-Scope: axes E, T, L, W, O of BOOK-DESIGN Part 2, plus the join to chapter 13, the join to chapter 15 (provisional), the images and the reader surface. Axis P and the numbers belong to V-A (commit 6f2b963: P4, PASS). Files read: `ch14/chapter14.md` (1981 lines, read in slices; the Work subsections of 14.3 and 14.5 to 14.9 were read only in part), `ch14/chapter14.html`, `ch14/img/MANIFEST.md`, `ch13/chapter13.md` lines 1655 to 1665. Model of form: `ch13/REVIEW-B.md`.
+Scope: axes E, T, L, W, O of BOOK-DESIGN Part 2, plus the join to chapter 13, the join to chapter 15 (provisional), the images and the reader surface. Axis P and the numbers belong to V-A (commit 9cbb3f7: P4, PASS). Files read: `ch14/chapter14.md` (1981 lines, read in slices; the Work subsections of 14.3 and 14.5 to 14.9 were read only in part), `ch14/chapter14.html`, `ch14/img/MANIFEST.md`, `ch13/chapter13.md` lines 1655 to 1665. Model of form: `ch13/REVIEW-B.md`.
 
 ## 1. Verdict
 

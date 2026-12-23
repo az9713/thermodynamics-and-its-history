@@ -1,6 +1,6 @@
 # Review A of chapter 7: axis P (proofs, measured findings) and the numbers
 
-Reviewer: independent model (Sonnet 5.5), working alone, no sub-agents. File reviewed: `ch07/chapter07.md` (commit 9e0f6cc; working copy at HEAD bd2d9c3; 1275 lines of text, notes after). Line numbers are lines of this file as I read it.
+Reviewer: independent model (Sonnet 5.5), working alone, no sub-agents. File reviewed: `ch07/chapter07.md` (commit b001d97; working copy at HEAD ddb87c0; 1275 lines of text, notes after). Line numbers are lines of this file as I read it.
 Rules applied: `PIPELINE.md` "Rules for every agent" and stage V; `ch07/ASSEMBLY.md` (21 resolutions, joins, open doubts). Form: `ch06/REVIEW-A.md`.
 Scope given: axis P, the numbers, every date conversion and weekday, the uncertainty bounds against the half units of the printed INPUTS (not the result), the N6 table and Problems 7.1 to 7.9 (written at assembly), and a look at the page images for the key numbers.
 

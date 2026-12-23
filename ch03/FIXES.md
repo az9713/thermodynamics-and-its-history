@@ -1,6 +1,6 @@
 ﻿# Chapter 3: repair after reviews A and B (2026-12-11)
 
-Reviewed state: commit a42d95d (`ch03/chapter03.md`, 2408 lines). "Review line" = the line the review names in that file.
+Reviewed state: commit 6ff33ce (`ch03/chapter03.md`, 2408 lines). "Review line" = the line the review names in that file.
 Nothing is committed. `code/ch03/assemble.py` was not run.
 After the repair the figures (47) and links (51) were inserted again, so lines of `chapter03.md` moved by 2 to 3 per figure. Find a place by its text.
 

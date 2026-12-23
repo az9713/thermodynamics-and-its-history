@@ -1,6 +1,6 @@
 # Chapter 10: repair after reviews A and B (2026-12-12)
 
-Reviewed state: the working copy after commit 14a87eb (`ch10/chapter10.md`, 1423 lines). Every edit was found by its text, not by its number; each Old text was checked to occur exactly once before it was replaced. Review A and review B were applied together. Nothing is committed. `code/ch10/assemble.py --force` was never run. Line endings (LF) are kept.
+Reviewed state: the working copy after commit 767efdb (`ch10/chapter10.md`, 1423 lines). Every edit was found by its text, not by its number; each Old text was checked to occur exactly once before it was replaced. Review A and review B were applied together. Nothing is committed. `code/ch10/assemble.py --force` was never run. Line endings (LF) are kept.
 
 **How `assemble.py` stays PASS.** I applied the same text changes to the drafts `ch10/ep101.md` to `ep109.md` (19 replacements) and changed 4 asserted edits in `code/ch10/assemble.py` whose output had held the old wording (the sentence of 10.9 about the table of 1814, note 106-5, note 107-3 and note 109-4; the draft note 106-5 keeps its old text and its edit now gives "image seen."). I built the chapter into a scratch file with `assemble.py --to`: all 23 repaired texts are in the build. `assemble.py` prints PASS. Its line "differs from the file" is the existing state (links, figures and the hand-written end matter are not in the build; the new rows of N6 and the new wording of N1 are in the hand-written end matter).
 

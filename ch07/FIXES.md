@@ -1,6 +1,6 @@
 # Chapter 7: repair after reviews A and B (2026-12-12)
 
-Reviewed state: commit 9e0f6cc (`ch07/chapter07.md`; working copy at HEAD b0e8806). "Review line" = the line the review names in that file.
+Reviewed state: commit b001d97 (`ch07/chapter07.md`; working copy at HEAD 2d7e990). "Review line" = the line the review names in that file.
 Nothing is committed. `code/ch07/assemble.py --force` was never run; `chapter07.md` was edited in place and not deleted. Line endings (CRLF) are kept.
 Every edit before the old line 494 is inside one line, so the review line numbers hold up to there. The removal of Fig. 7.4 (B-B2) deleted 7 lines at 494 to 500, so the lines after that are 7 lower than in the reviews.
 

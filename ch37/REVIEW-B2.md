@@ -51,7 +51,7 @@ N6. ch 11, ch 1078 (ep374 259), ch 1080 (ep375 1). The chapter never says what L
 
 N7. Rights decision for the lead, Figs. 37.23 and 37.28. img/MANIFEST.md marks smoluchowski-1913.jpg "DOUBTFUL: anonymous, publication of 1913 documented" and paris-pantheon-photochrom.jpg "DOUBTFUL: anonymous, published by 1905; no explicit PD mark". PIPELINE line 40 allows PD by age or a PD mark. Decide: keep on the documented publication date, or replace. No caption text is wrong. (The chapter's other DOUBTFUL images also carry no caveat in the caption.)
 
-N8. Five scan links open the wrong page (checked by fetching archive.org/download/<item>/page/nN images, the same n count as the reader link; not clicked in the reader; commit 09565da corrected links of this form in ch30).
+N8. Five scan links open the wrong page (checked by fetching archive.org/download/<item>/page/nN images, the same n count as the reader link; not clicked in the reader; commit 23a5756 corrected links of this form in ch30).
 
 | Figure | ch line | link now | shows | correct link |
 |---|---|---|---|---|

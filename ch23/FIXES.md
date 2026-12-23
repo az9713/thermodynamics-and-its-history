@@ -1,6 +1,6 @@
 # Chapter 23: repair after reviews A and B (2026-12-19)
 
-Reviewed state: `ch23/chapter23.md` of commit 9caac65. Review A (`REVIEW-A.md`, sonnet helper: PASS after 6 blocking fixes, A-B1 to A-B6; 11 non-blocking, A-N1 to A-N11) and review B (`REVIEW-B.md`, sonnet helper: REVISE, 9 blocking, B-B1 to B-B9; 14 non-blocking, B-N1 to B-N14). No second review follows the repair (PIPELINE.md, stage R).
+Reviewed state: `ch23/chapter23.md` of commit f86ee90. Review A (`REVIEW-A.md`, sonnet helper: PASS after 6 blocking fixes, A-B1 to A-B6; 11 non-blocking, A-N1 to A-N11) and review B (`REVIEW-B.md`, sonnet helper: REVISE, 9 blocking, B-B1 to B-B9; 14 non-blocking, B-N1 to B-N14). No second review follows the repair (PIPELINE.md, stage R).
 
 **Scope limit.** Written: `ch23/chapter23.md`, `ch23/chapter23.html` (rebuilt), `ch23/img/MANIFEST.md` (one row for the turned copy; the row of Fig. 23.12 now says four experiments), `code/ch23/w4_figures.py` (three alt texts and captions), `code/ch23/ep231_vienna.py`, `units.py`, `ep232_stoney.py`, `ep233_thomson.py`, `ep236_bradford.py` (asserted values and one comment). Two pages opened on the image or the machine text to check a reviewer's claim before the change: Nature 1 p. 552 (leaf 1 of `paper-doi-10_1038_001551a0`: the 1,130 is on the image, so the label IMG of 23.124 to 23.127 stands) and Nature 8 p. 439 (machine text of `paper-doi-10_1038_008437a0`: "It has been standing here since Friday" stands between the page heads 439 and 440).
 

@@ -1,6 +1,6 @@
 # REVIEW-B: Chapter 25, axes E, T, L, W and O
 
-Reviewer B, stage V-B, 19 December 2026. Reviewed the W4 working-copy chapter and HTML at git base `4e43b42`. I changed only this report. Mathematics is covered in V-A.
+Reviewer B, stage V-B, 19 December 2026. Reviewed the W4 working-copy chapter and HTML at git base `4399dc7`. I changed only this report. Mathematics is covered in V-A.
 
 **Verdict: REVISE. Four blocking items (B1–B4).** The supporting images and proposed changes are below.
 

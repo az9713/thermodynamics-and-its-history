@@ -2,7 +2,7 @@
 
 Date: 2026-12-19. Scope: `ch24/chapter24.md` (1,465 lines, sections 24.1 to 24.8, 83 notes, 23 figure blocks, end matter N1 to N6, "Not found", Problems 24.1 to 24.8 with Solutions), `code/ch24/`, `ch24/img/`. Axis: P (proofs) and the numbers.
 Rule: review only. I did not edit `chapter24.md`. I wrote this file only.
-Commit: `git log --oneline -1` gives **4f6e6ae** "ch24 W4: 23 figures (21 images, 3 drawn), links, wide equations, chapter24.html; render_check PASS". Line numbers below are those of `ch24/chapter24.md` at that commit.
+Commit: `git log --oneline -1` gives **39d72c8** "ch24 W4: 23 figures (21 images, 3 drawn), links, wide equations, chapter24.html; render_check PASS". Line numbers below are those of `ch24/chapter24.md` at that commit.
 
 **Verdict: PASS after 3 blocking fixes (B1 to B3).** All three fixes are text edits. The main results stand: the circle law and the shell marginal of 1868, the time-fraction limit of 1871, the product form and the four forms of dE/dt of 1872, the three-level and discrete-energy cases, and all dates and day counts. B1 is a wrong coefficient (1/2 for 1/4). B2 is a link between Maxwell and Boltzmann that no source supports. B3 is a proof step written only for chi = 0 that the result needs for every chi.
 
