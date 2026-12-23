@@ -5,7 +5,7 @@ A textbook of heat, steam and atoms, from Robert Boyle's tables of 1662 to the S
 The book has two threads in one text:
 
 - **A post-graduate textbook.** Each result is derived step by step, with its assumptions, its units and its uncertainty. Chapters end with problems and solutions.
-- **A documented history.** Each section starts at a place and a date, with the question that the person had. A quotation comes from the original print, with its page and a link to the scan. The people are joined by letters, shared work, patronage and disputes, not only by citations.
+- **A documented history.** Each section starts at a place and a date, with the question that the person had. Most quotations come from the original print, with the page and a link to the scan; the notes name the second-hand ones. The people are joined by letters, shared work, patronage and disputes, not only by citations.
 
 The first and second laws, absolute temperature and entropy are in Chapters 13 to 18. Their explanation by molecules is in Chapters 20 to 24, 28, 31 and 35. Nernst's heat theorem, now called the third law, is in Chapter 38.
 
