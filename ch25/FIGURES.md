@@ -45,7 +45,7 @@ The [plotting program](../code/ch25/figures.py) takes the data from the section 
 
 **Text alternative.** A histogram of the count S over 100,000 random assignments. The counts lie between about 3 and 32, most near 13. A broken vertical line far to the right marks the value 58 of the printed table.
 
-**Caption.** Modern reconstruction. The wide family list: the count S in 100,000 random assignments of the labels, with the seed of the section’s script, and the count 58 of the table of 1866. No drawing exceeded 32.
+**Caption.** Modern reconstruction. The wide family list: the count S in 100,000 random assignments of the labels, with a fixed seed, and the count 58 of the table of 1866. No drawing exceeded 32.
 
 **Data.** `ep252_orders.py`.
 
@@ -77,7 +77,7 @@ The [plotting program](../code/ch25/figures.py) takes the data from the section 
 
 **Text alternative.** Two dot plots of the size of the error of a rule. For the mean of two row neighbors, most of 27 cells lie at 1 or below. For the mean of four neighbors, 7 cells spread from 0 to 2.75. Three broken lines mark the later errors for germanium, scandium and gallium.
 
-**Caption.** Modern reconstruction. The errors of two rules on the cells of Table II whose neighbors have printed weights, rounded to the nearest eighth for stacking. The broken lines are the errors of the printed weights found later: germanium 0.32, scandium 1, gallium 1.865.
+**Caption.** Modern reconstruction. The errors of two rules on the cells of Table II whose neighbors have printed weights, rounded to the nearest eighth for stacking. The broken lines are the errors of the printed weights found later: germanium 0.32, scandium 1, gallium 1.865. A parenthesized repeat is not used as a neighbor. The paper states its rule of four neighbors for properties; the mean of weights is this book's use of its selenium example.
 
 **Data.** `ep255_prediction.py`; later errors from `ep258_germanium.py`: `errors`.
 
@@ -99,9 +99,9 @@ The [plotting program](../code/ch25/figures.py) takes the data from the section 
 
 ## [found-predicted.svg](fig/found-predicted.svg) (§25.8, '#### 7. What did not come')
 
-**Text alternative.** Found divided by predicted for 14 quantities of gallium, scandium and germanium. Most lie within 3 percent of 1. The two gallium densities of May lie near 0.8, the boiling point of germanium chloride at 0.86, and the scandium oxide density at 1.09. A list below names what was open or not confirmed.
+**Text alternative.** Found divided by predicted for 15 quantities of gallium, scandium and germanium. Most lie within 3 percent of 1. The two gallium densities of May lie near 0.8, the boiling point of germanium chloride at 0.86, and the scandium oxide density at 1.09. A list below names what was open or not confirmed.
 
-**Caption.** Modern reconstruction of the table of this section, with a list of the open and unconfirmed entries. The ratio of two Celsius temperatures depends on the zero of the scale, so the boiling point ratio measures less than the others.
+**Caption.** Modern reconstruction of the table of this section, with a list of the open and unconfirmed entries. The ratio of two Celsius temperatures depends on the zero of the scale, so the two boiling point ratios measure less than the others.
 
 **Data.** `ep258_germanium.py`: `table`; the open items read from §25.8.
 

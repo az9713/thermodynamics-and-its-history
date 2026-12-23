@@ -119,6 +119,10 @@ near(100 * F("72.32") / (F("72.32") + o2), "69.38")
 near(100 * o2 / (F("72.32") + o2), "30.62")
 check(F("70.38") + F("29.62") == 100 and F("70.38") - F("69.38") == 1)
 
+# Winkler 1887: germanium ethyl, vapor density calculated against 8.50 measured
+near((F("72.32") + 8 * F("11.97") + 20) / F("28.9"), "6.51")
+check(F("72.32") + F("95.76") + 20 == F("188.08"))
+
 # Predicted and found: predicted, found, predicted - found, found/predicted in lowest terms
 table = [
     ("Ga weight", "68", "69.865", "-1.865", None),
@@ -135,6 +139,7 @@ table = [
     ("GeCl4 boiling", "100", "86", "14", "43/50"),
     ("GeCl4 density", "1.9", "1.887", "0.013", "1887/1900"),
     ("GeCl4 volume", "113", "113.3", "-0.3", None),
+    ("GeEt4 boiling", "160", "160", "0", "1"),
 ]
 for name, p, f, d, ratio in table:
     check(F(p) - F(f) == F(d), name)

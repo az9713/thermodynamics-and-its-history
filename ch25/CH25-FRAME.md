@@ -17,19 +17,22 @@ Chapter 24 ended with a question: do the atomic weights put the elements in one 
 - §21.4: the choice between two atomic weights of mercury by specific heat, with equation (21.184) (§25.3), and Cannizzaro's numbers for lead (§25.1).
 - §21.5: the limits of the rule of atomic heats (§25.3).
 - §21.8: the congress at Karlsruhe in September 1860 (§25.3, §25.4).
+- §24.8: the calendar of the date 17 February 1869 (§25.3).
+
+One value comes from a later chapter: §25.1 takes from §38.1 Weber's printing of Regnault's specific heat of diamond.
 
 ### Status of the results
 
 | Result | Status | Section |
 |---|---|---|
 | Points of a helix on one generator differ by a multiple of 16; any two points lie on many helices | Proved, on the geometry stated | §25.1 |
-| Steps of 7 follow from writing numbers down columns of seven; the families of Newlands stand at multiples of 7 more often than random labels would | Proved; and a modern test under a stated null model | §25.2 |
+| Steps of 7 follow from writing numbers down columns of seven; in the table of Newlands, chemical families stand at multiples of 7 more often than random labels would | Proved; and a modern test under a stated null model | §25.2 |
 | The table of 1869 has recurrences and no period of seven places | Proved from the printed table | §25.3 |
 | Atomic volume against atomic weight chooses a weight for indium | A measured density, an equivalent and a curve drawn by judgment | §25.4 |
-| Weights, densities and formulas for three vacant places | Predictions by interpolation; no error printed. The errors of such rules on known cells are computed by this book | §25.5 |
+| Weights, densities and formulas for three vacant places | Predictions by interpolation; no error printed. The paper states a general rule for properties and writes a mean of weights for selenium only; the errors of rules for weights on known cells are computed by this book | §25.5 |
 | Density of gallium | Measured: 4.7, then 5.935 on a purer and larger sample | §25.6 |
 | Scandium, atomic weight 45 | Measured equivalent with a formula Sc₂O₃ argued from salts | §25.7 |
-| Germanium | Measured weight, chloride vapor density and oxide density, compared with 1871 | §25.8 |
+| Germanium | Measured weight, chloride vapor density, oxide density and boiling point of the ethyl compound, compared with 1871 | §25.8 |
 
 The periodic law of the nineteenth-century papers is an empirical regularity. It is not derived from a theory in this chapter.
 

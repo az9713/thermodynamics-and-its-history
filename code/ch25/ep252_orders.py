@@ -154,6 +154,13 @@ for row, families in zip(table("| Family list | $n"), (meyer, narrow, wide), str
     assert got == [int(x) for x in row[1:4]] and f"{float(mean(families, c66)):.2f}" == row[4], (row, got)
     print(row[0], "pairs/number/row", got, "mean", mean(families, c66), "1865", count(families, c65))
 assert [count(f, c65) for f in (meyer, narrow, wide)] == [39, 48, 52]
+# only zinc and yttrium change number from 1865 to 1866; zinc alone moves the count
+n65, n66 = ({s: c[1] for c in cells for s in c[0]} for cells in (c65, c66))
+assert {s: (n65[s], n66[s]) for s in n66 if n65[s] != n66[s]} == {"Zn": (25, 24), "Y": (24, 25)}
+zinc = [(n, {("Zn",): 24}.get(n, k), i, j) for n, k, i, j in c65]
+assert [count(f, zinc) for f in (meyer, narrow, wide)] == [39, 54, 58]
+assert {n66[s] % 7 for s in "G Mg Ca Zn Sr Cd Ba".split()} == {3}
+assert sum((n65["Zn"] - n65[s]) % 7 == 0 for s in "G Mg Ca Sr Cd Ba".split()) == 0
 assert [by_row(f, c66) - count(f, c66) for f in (meyer, narrow, wide)] == [9, 15, 17]
 assert f"{58 / float(mean(wide, c66)):.1f}" == "4.3" and f"{54 / float(mean(narrow, c66)):.1f}" == "6.0"
 

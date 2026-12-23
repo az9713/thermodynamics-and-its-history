@@ -42,8 +42,8 @@ A letter can change its meaning from one section to another. The letters $A$ (at
 | $m$, $n$, $A_z$ | Numbers of atoms in an oxide; the candidate weight $zE$. |
 | $R$, $X$, $X'$, $Y$, $R'$, $R''$ | An element and its neighbors along the row and the group, as the print letters them. |
 | $w_-$, $w$, $w_+$, $\Delta^2w$, $\Delta^2_{\rm r}$, $\Delta^2_{\rm g}$ | Three successive numbers; second difference, also along the row and along the group. |
-| $f$, $g_c$, $c$, $t$, $x$, $h$, $M$, $\xi_\pm$, $a$, $b$, $A_-$, $A_+$, $v$ | Functions of position; curvature coefficient; position; spacing; bound on the second derivative; two positions and their weights; a middle value. |
-| $s$, $a$ | In (25.250), the weights of eka-silicon and eka-aluminum. |
+| $a$, $b$, $A_-$, $A_+$, $v$ | Two positions in a sequence and their weights; a middle value. |
+| $s$, $a$ | In (25.248), the weights of eka-silicon and eka-aluminum. |
 | $M$, $V$, $d$, $\mu$, $\nu$ | Formula weight; atomic or molecular volume; density relative to water; relative errors of weight and volume. |
 
 ### §25.6
@@ -63,6 +63,7 @@ A letter can change its meaning from one section to another. The letters $A$ (at
 | Symbols | Meaning in this section |
 |---|---|
 | $m_{\mathrm o}$, $m_{\mathrm s}$, $Q$, $u$ | Masses of oxide and sulfate; $80m_{\mathrm o}/(m_{\mathrm s}-m_{\mathrm o})$; mass that one unit of formula weight stands for. |
+| $m_{\mathrm O}$, $m_{\mathrm{Sc}}$ | Masses of oxygen and of scandium in a quantity of oxide. |
 | $a$, $b$, $f$, $Q_s$, $Q_y$ | Numbers of atoms in the oxide; share of scandia in a mixed earth; values of $Q$ for scandia and ytterbia. |
 | $d$, $D$, $M$, $m$, $V$, $\rho_{\rm air}$ | Density relative to water; vapor density relative to air; molecular weight; mass of chloride; volume of gas; density of air. |
 | $c_{\rm s}$, $c_{\rm i}$, $w_{\rm i}$, $w$, $k$, $t$ | Specific heats and mass fractions; mass fraction of beryllium in the chloride; number of beryllium atoms; temperature (°C). |
@@ -85,7 +86,7 @@ A letter can change its meaning from one section to another. The letters $A$ (at
 - **§25.5.** The Russian original of 1871 was not read. The first print of the German text was not compared sentence by sentence. The date of issue of the supplement volume was not found.
 - **§25.6.** The Russian paper of 1871 and Lecoq's later paper on the spectrum of gallium were not opened.
 - **§25.7.** The *Berichte* 11 (1878), pp. 381 and 872, *Chemical News* 51, Nilson's papers in *Berichte* 12 and *Comptes rendus* 91, and Cleve's memoir were not opened. The language of Cleve's letter to Mendeleev was not determined, and no source for the date of Nilson's death was opened.
-- **§25.8.** Winkler's second paper (*Journal für praktische Chemie* 36, 1887) and Newlands's print of 1864 were not opened for this section. The death dates of Lecoq, Nilson, Newlands and Odling were not checked.
+- **§25.8.** Newlands's print of 1864 was not opened for this section. Of Winkler's second paper (*Journal für praktische Chemie* 36, 1887), the pages on the potassium fluoride salt and the ethyl compound were read. For this section the death dates of Nilson, Newlands and Odling were not checked; Lecoq's is given in §25.6.
 
 ## Problems
 
@@ -97,7 +98,7 @@ A letter can change its meaning from one section to another. The letters $A$ (at
 
 **Problem 25.4. Descents and inversions (§25.4).** The sixth vertical series of the German table of 1869 reads, from the top, 180, 182, 186, 197.4, 198, 199, 200, 197, 210, 204, 207. Count its descents and its inversions. What is the smallest number of entries to remove so that no inversion remains?
 
-**Problem 25.5. Two group midpoints (§25.5).** With the weights of Table II, compute the group midpoint for calcium (between Be = 9.4 and Sr = 87) and for selenium (between S = 32 and Te = 125). What do the errors say about the steps?
+**Problem 25.5. Two group midpoints (§25.5).** The paper states a rule for properties and writes a mean of weights for selenium only; this book applies means to other weights. With the weights of Table II, compute the group midpoint for calcium (between Be = 9.4 and Sr = 87) and for selenium (between S = 32 and Te = 125). What do the errors say about the steps?
 
 **Problem 25.6. A second alum (§25.6).** A second worker ignites 2.0000 g of the gallium ammonium alum and obtains 0.3790 g of oxide. (a) Find $A$ by (25.306). (b) By how much does an error of 0.1 mg in the oxide change $A$? (c) The crystals lose water before they are weighed. Does $A$ come out higher or lower?
 
@@ -117,7 +118,7 @@ Row 1, column 1 to 2: $7+(-1)-0=6$.
 Row 1, column 2 to 3: $7+0-(-1)=8$.
 The cell in column 1 lies in one step only, because it has no left neighbor. So three steps change, and $49-3=46$ steps remain 7.
 
-**Solution 25.3.** Count the list from H as place 1. O is in place 7, S in place 14, Se in place 33 and Te in place 53. The spacings are $14-7=7$, $33-14=19$ and $53-33=20$. The halogens F, Cl, Br, I stand at places 8, 15, 34, 52, with spacings 7, 19 and 18. The two families agree at the first two steps. At the third, oxygen's spacing is one place more than 19 and the halogens' is one place less, because tellurium stands after iodine in the order of weight. With the two exchanged, both spacings would be 19.
+**Solution 25.3.** Count the list from H as place 1. O is in place 7, S in place 14, Se in place 33 and Te in place 53. The spacings are $14-7=7$, $33-14=19$ and $53-33=20$. The halogens F, Cl, Br, I stand at places 8, 15, 34, 52, with spacings 7, 19 and 18. The two families agree at the first two steps. At the third, oxygen's spacing is one place more than 19 and the halogens' is one place less, because tellurium stands after iodine in the order of weight. With the two exchanged, both spacings would be 19. That list would not be in the order of the printed weights 128 and 127.
 
 **Solution 25.4.** A descent is a fall between neighbors. The falls are 200 to 197 and 210 to 204: two descents. An inversion is any earlier entry that exceeds a later one. The entries 197.4, 198, 199 and 200 exceed the later 197: four inversions. The entry 210 exceeds the later 204 and 207: two inversions. No other pair is out of order, so there are six. Remove 197 and 210. The rest, 180, 182, 186, 197.4, 198, 199, 200, 204, 207, rises throughout. One removal cannot be enough, because the two descents share no entry.
 

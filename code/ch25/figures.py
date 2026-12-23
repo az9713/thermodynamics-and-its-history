@@ -378,7 +378,7 @@ def rule_errors():
     assert [v for _, v in lines] == [1.865, 1.0, 0.32]
     fig, (top, bottom) = figure(5.4, 2, sharex=True)
     for ax, result, title, color, marker in ((top, results[0], "mean of the two row neighbors, 27 cells", TEAL, "o"),
-                                             (bottom, results[1], "mean of four neighbors, 7 cells", TEXT, "D")):
+                                             (bottom, results[1], "four-neighbor mean of weights (this book), 7 cells", TEXT, "D")):
         stack = {}
         for error, symbol in sorted(result, key=lambda p: abs(p[0])):
             x = round(float(abs(error)) * 8) / 8
@@ -461,12 +461,12 @@ def scandium_q():
 def found_over_predicted():
     table = section("ep258_germanium")["table"]
     printed = printed_table(8, "| Quantity | Printed | Found |")
-    assert len(table) == len(printed) == 14
+    assert len(table) == len(printed) == 15
     labels = ["weight", "density, 1871 / May", "density, 1871 / Sept.", "density, 1875 / May",
               "density, 1875 / Sept.", "density, 1875 / washed", "weight", "oxide density", "weight",
-              "density", "oxide density", "chloride, boiling °C", "chloride, density", "chloride, volume"]
+              "density", "oxide density", "chloride, boiling °C", "chloride, density", "chloride, volume", "ethyl, boiling °C"]
     groups = (("Eka-aluminum: gallium", 0, 6, "o", ORANGE), ("Eka-boron: scandium", 6, 8, "s", TEXT),
-              ("Eka-silicon: germanium", 8, 14, "D", TEAL))
+              ("Eka-silicon: germanium", 8, 15, "D", TEAL))
     fig = plt.figure(figsize=(style.WIDTH, 8.6))
     ax = fig.add_axes((0.42, 0.37, 0.54, 0.60))
     ax.spines[["top", "right", "left"]].set_visible(False)
@@ -491,8 +491,8 @@ def found_over_predicted():
     assert all(0.76 < float(F(f) / F(p)) < 1.11 for _, p, f, _, _ in table)
     ax.set_xlabel("found divided by predicted")
     failed = [(r"vacancy at weight (100)", "a place at weight {}"), (r"Ec at (175)", "Ec, weight {}"),
-              (r"Dc at (220)", "Dc, weight {}"), (r"(EsAe₄)", "{}, an ethyl compound"),
-              (r"(K₂EsF₆)", "{}, a potassium fluoride salt"), (r"atomic weight (212)", "Dt of 1889, weight {}")]
+              (r"Dc at (220)", "Dc, weight {}"), (r"(EsAe₄)", "{}: density, not measured"),
+              (r"atomic weight (212)", "Dt of 1889, weight {}")]
     items = [template.format(said(8, pattern).group(1)) for pattern, template in failed]
     tellurium = said(8, r"tables of 1871 print (\d+)").group(1)
     fig.text(0.03, 0.285, "Not found or not tested by 1889", color=ORANGE, weight="bold", fontsize=11)

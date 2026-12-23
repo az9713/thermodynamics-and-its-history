@@ -15,19 +15,22 @@ Chapter 24 ended with a question: do the atomic weights put the elements in one 
 - §21.4: the choice between two atomic weights of mercury by specific heat, with equation (21.184) (§25.3), and Cannizzaro's numbers for lead (§25.1).
 - §21.5: the limits of the rule of atomic heats (§25.3).
 - §21.8: the congress at Karlsruhe in September 1860 (§25.3, §25.4).
+- §24.8: the calendar of the date 17 February 1869 (§25.3).
+
+One value comes from a later chapter: §25.1 takes from §38.1 Weber's printing of Regnault's specific heat of diamond.
 
 ### Status of the results
 
 | Result | Status | Section |
 |---|---|---|
 | Points of a helix on one generator differ by a multiple of 16; any two points lie on many helices | Proved, on the geometry stated | §25.1 |
-| Steps of 7 follow from writing numbers down columns of seven; the families of Newlands stand at multiples of 7 more often than random labels would | Proved; and a modern test under a stated null model | §25.2 |
+| Steps of 7 follow from writing numbers down columns of seven; in the table of Newlands, chemical families stand at multiples of 7 more often than random labels would | Proved; and a modern test under a stated null model | §25.2 |
 | The table of 1869 has recurrences and no period of seven places | Proved from the printed table | §25.3 |
 | Atomic volume against atomic weight chooses a weight for indium | A measured density, an equivalent and a curve drawn by judgment | §25.4 |
-| Weights, densities and formulas for three vacant places | Predictions by interpolation; no error printed. The errors of such rules on known cells are computed by this book | §25.5 |
+| Weights, densities and formulas for three vacant places | Predictions by interpolation; no error printed. The paper states a general rule for properties and writes a mean of weights for selenium only; the errors of rules for weights on known cells are computed by this book | §25.5 |
 | Density of gallium | Measured: 4.7, then 5.935 on a purer and larger sample | §25.6 |
 | Scandium, atomic weight 45 | Measured equivalent with a formula Sc₂O₃ argued from salts | §25.7 |
-| Germanium | Measured weight, chloride vapor density and oxide density, compared with 1871 | §25.8 |
+| Germanium | Measured weight, chloride vapor density, oxide density and boiling point of the ethyl compound, compared with 1871 | §25.8 |
 
 The periodic law of the nineteenth-century papers is an empirical regularity. It is not derived from a theory in this chapter.
 
@@ -189,7 +192,7 @@ In this book's translation: rubidium, when its character is raised from 85 to 87
 
 Since $85=5\cdot 16+5$ and $87=5\cdot16+7$, the change moves rubidium from generator 5 to generator 7, by the angle $\pi/4$, or $45^\circ$, and moves it $h/8$ along the axis. There it joins lithium, sodium, potassium and manganese, and 87 can pair with 88 as the odd and even neighbors, if strontium stands at 88; the page prints no number for strontium. The same addition states a second rule of choice: bodies that are different but related tend to form “des couples de termes consécutifs impairs et pairs” (“couples of consecutive odd and even terms”), and “J'ai eu aussi égard à cette tendance dans le choix des nombres” (“I have also had regard to this tendency in the choice of the numbers”). The page gives no analysis or density that favors 87 over 85.[^251-5][^251-12]
 
-**Which properties recur.** The pages name several, and not all of them along generators. Colors, in the classification of Ampère, bring out likenesses that recur from turn to turn: the fourth and thirteenth turns hold colored groups that he would call *chromides* and *irides*,; the first turn holds the gases of the atmosphere; and these turns are taken “de 3 en 3” (“three by three”). Through alignments, he wrote on the next page, one also sees arranged the properties “de fixité, de ductilité, de ténacité, d'élasticité” (of resistance to evaporation, ductility, toughness and elasticity). Around generator 12, where carbon stands, he placed all the bodies that turn iron to steel.[^251-13]
+**Which properties recur.** The pages name several, and not all of them along generators. Colors, in the classification of Ampère, bring out likenesses that recur from turn to turn: the fourth and thirteenth turns hold colored groups that he would call *chromides* and *irides*; the seventh holds another group marked by color; the first turn holds the gases of the atmosphere; and these turns are taken “de 3 en 3” (“three by three”). Through alignments, he wrote on the next page, one also sees arranged the properties “de fixité, de ductilité, de ténacité, d'élasticité” (of resistance to evaporation, ductility, toughness and elasticity). Around generator 12, where carbon stands, he placed all the bodies that turn iron to steel.[^251-13]
 
 
 <figure id="fig25-3" class="fig drawn">
@@ -370,7 +373,7 @@ G is glucinum, Bo boron, Ro rhodium and Di didymium. There are 56 numbered place
 
 The report states what the arrangement achieves: “the author finds that chlorine, bromine, iodine, and fluorine are thus brought into the same line”. Row 1 holds all four.[^252-2]
 
-The table of 1865 has the same layout with a few differences. Zinc there carries 25 and yttrium 24. Its last column reads, from the top: Pt & Ir 50, Tl 53, Pb 54, Th 56, Hg 52, Bi 55, Os 51. Cadmium's cell shows a symbol that looks like “Bd” in the scanned print. The later print gives no reason for the changes.[^252-8]
+The table of 1865 has the same layout with a few differences. Its author wrote that the elements stand in the order of their equivalents “with a few slight transpositions”. Zinc there carries 25 and yttrium 24. Its last column reads, from the top: Pt & Ir 50, Tl 53, Pb 54, Th 56, Hg 52, Bi 55, Os 51. Cadmium's cell shows a symbol that looks like “Bd” in the scanned print. The later print gives no reason for the changes.[^252-8]
 
 Take the difference of the numbers in neighboring cells of one row. There are 7 such steps in each of 7 rows, 49 in all. The following values are this book's subtraction.
 
@@ -413,7 +416,7 @@ The proposition says that a table numbered nearly in the order of its layout has
 
 *Check on the table of 1866.* Eight cells have a displacement. They form four exchanges: Cr with Ti (18 and 19), Ce & La with Zr (32 and 33), U with Sn (39 and 40), and Te with I (42 and 43). Each cell of these pairs lies in two steps, so the four exchanges touch $4\times4=16$ times. Two steps, those from column 5 to column 6 in rows 4 and 5, contain two exchanged cells each, with equal displacements $+1$ and $+1$ or $-1$ and $-1$. Those two remain 7. The other $16-4=12$ touches fall on 12 different steps, and $49-12=37$.
 
-*Check on the table of 1865.* Fifteen cells have a displacement: the eight above, Zn $+1$, Y $-1$, and in the last column Tl $+2$, Pb $+2$, Th $+3$, Hg $-2$ and Os $-5$. Equation (25.64) reproduces all 49 steps of the second increment table, and 30 of them have equal displacements.
+*Check on the table of 1865.* Fifteen cells have a displacement: the eight above, zinc and yttrium, and five in the last column. Equation (25.64) reproduces all 49 steps of the second increment table, and 30 of them join cells of equal displacement.
 
 The count of sevens therefore answers how few cells Newlands moved: 8 of 56 in 1866 and 15 in 1865. It does not test whether similar elements recur.
 
@@ -470,7 +473,7 @@ The last two columns give, for each set in the table of 1866, the pairs that dif
 
 <figure id="fig25-7" class="fig drawn">
 <a href="fig/newlands-permutations.svg"><img src="fig/newlands-permutations.svg" alt="A histogram of the count S over 100,000 random assignments. The counts lie between about 3 and 32, most near 13. A broken vertical line far to the right marks the value 58 of the printed table." width="600" height="487"></a>
-<figcaption><strong>Fig. 25.7.</strong> Modern reconstruction. The wide family list: the count S in 100,000 random assignments of the labels, with the seed of the section’s script, and the count 58 of the table of 1866. No drawing exceeded 32. </figcaption>
+<figcaption><strong>Fig. 25.7.</strong> Modern reconstruction. The wide family list: the count S in 100,000 random assignments of the labels, with a fixed seed, and the count 58 of the table of 1866. No drawing exceeded 32. </figcaption>
 </figure>
 The same count on the numbers of 1865 gives $S=39$, 48 and 52.
 
@@ -496,9 +499,9 @@ For Meyer's list, whose sets do not overlap, the chance that $S$ reaches 39 can 
 
 At $m=7$ the count is 4.3 times the mean for the wide list and 6.0 times for the narrow one. The divisor 14 also stands above its mean, and it is not independent evidence, since a multiple of 14 is a multiple of 7. Each of the other divisors gives a count below its mean.
 
-**What was chosen after seeing the table.** The wide and narrow lists were drawn up by this book with the table in view. Thirteen divisors were tried; multiplying a chance by 13 is a sufficient correction for that choice, and it leaves $4.0\times10^{-13}$ at $5\times10^{-12}$. The shared places follow Newlands's rule and count once. The four exchanges do not enter $S$ by number, because an exchange moved cells between rows and left each element its number. They do enter the count by row: there the narrow list gains $69-54=15$ pairs, the wide list 17 and Meyer's 9. The column “By row” therefore measures the arrangement after Newlands had adjusted it, and the column “By number” measures the order of the weights.
+**What was chosen after seeing the table.** The wide and narrow lists were drawn up by this book with the table in view. Thirteen divisors were tried; multiplying a chance by 13 is a sufficient correction for that choice, and it leaves $4.0\times10^{-13}$ at $5\times10^{-12}$. The shared places follow Newlands's rule and count once. The four exchanges do not enter $S$ by number, because an exchange moved cells between rows and left each element its number. One change of number does enter it. The table of 1865 numbers yttrium 24 and zinc 25; the table of 1866 numbers zinc 24 and yttrium 25, and the print gives no reason. At 24, zinc leaves the same remainder as beryllium, magnesium, calcium, strontium, cadmium and barium. The change raises $S$ from 48 to 54 for the narrow list and from 52 to 58 for the wide list, and leaves it at 39 for Meyer's list, which omits zinc. Newlands's list of July 1864, with 64 for yttrium and 65 for zinc, puts yttrium first.[^252-5] The exchanges do enter the count by row: there the narrow list gains $69-54=15$ pairs, the wide list 17 and Meyer's 9. The column “By row” therefore measures the arrangement after Newlands had adjusted it. The column “By number” measures the numbering of 1866, which follows the order of the weights except where Newlands changed it, as at zinc and yttrium on the weights of his list of July 1864.
 
-The conclusion is limited. With these lists, the null model fails: elements counted alike stand at distances divisible by 7 far more often than labels placed at random would, by the ratios 4.3 to 6.0 above. The test does not show why, and it does not show that seven remains the step further along the list.
+The conclusion is limited. The count describes a finished table. Its author chose the ordering quantity and the numbering after trying other schemes (subsection 7). It is not a test of a prediction made before the arrangement. With these lists, the null model fails: elements counted alike stand at distances divisible by 7 far more often than labels placed at random would, by the ratios 4.3 to 6.0 above. The test does not show why, and it does not show that seven remains the step further along the list.
 
 #### 6. Where the rule holds and where it fails
 
@@ -531,7 +534,7 @@ $$
 \tag{25.66}
 $$
 
-where the primes mark the new numbers. *Proof.* If both numbers are below $r$, neither changes; if both are at least $r$, both rise by one; if $r$ lies between, $b$ alone rises. ∎ A pair that straddles the new element therefore loses or gains divisibility by 7, while its difference of atomic weight stays what it was. On the table of 1866, one added element, by itself in no set, leaves the wide list's $S$ anywhere from 31 to 58, according to the place where it enters. These are this book's trials of all places.
+where the primes mark the new numbers. *Proof.* If both numbers are below $r$, neither changes; if both are at least $r$, both rise by one; if $r$ lies between, $b$ alone rises. ∎ A pair that straddles the new element therefore loses divisibility by 7 if its difference was a multiple of 7, and gains it if the difference was one less than a multiple of 7, while its difference of atomic weight stays what it was. On the table of 1866, one added element, by itself in no set, leaves the wide list's $S$ anywhere from 31 to 58, according to the place where it enters. These are this book's trials of all places.
 
 Newlands answered in a letter printed on 16 March. He allowed that new elements or revised weights might alter a difference of 7 to other figures, but was far from thinking that they would upset “for any length of time, the existence of a simple relation among the elements”.[^252-10] As an instance he gave indium: in August 1864 the difference between the numbers of phosphorus and arsenic had been 13 instead of 14, and since the determination of indium's atomic weight it was 14.[^252-10]
 
@@ -652,7 +655,7 @@ $$
 \tag{25.67}
 $$
 
-for iodine, bromine and chlorine. The two steps differ by 2.5, so the midpoint 81.25 of chlorine and iodine misses bromine by 1.25. With these statements Odling gives no weight for an element not yet found. A footnote on page 646 names H. Rose, Deville and Troost, for two determinations of the atomic weight of niobium, 195 and 173, whose mean is given as 184.[^252-15] His article ends by granting that some of the arithmetical relations are simply accidental, “but taken altogether, they are too numerous and decided not to depend upon some hitherto unrecognized general law.”[^252-16] That sentence is Foster's question answered by judgment, without a count.
+for iodine, bromine and chlorine. The two steps differ by 2.5, so the midpoint 81.25 of chlorine and iodine misses bromine by 1.25. With these statements Odling gives no weight for an element not yet found. A footnote on page 646 names H. Rose, Deville and Troost, for two determinations of the atomic weight of niobium, 195 and 173, whose mean is given as 184.[^252-15] On page 648 he also states that the atomic weight of a newly discovered element helps very little to decide its group and only shows its position within the group, because elements in analogous positions of different groups often have nearly equal weights.[^252-16] His article ends by granting that some of the arithmetical relations are simply accidental, “but taken altogether, they are too numerous and decided not to depend upon some hitherto unrecognized general law.”[^252-16] That sentence answers, by judgment and without a count, the kind of question that Foster asked in March 1866.
 
 
 <figure id="fig25-9" class="fig gallery">
@@ -705,9 +708,9 @@ $$
 \tag{25.68}
 $$
 
-The number 73.05 is this book's midpoint. Meyer prints the dash and the half-differences and no weight. The text on page 139 warns against using a pattern to change weights: “Es ist wohl nicht zu bezweifeln, dass eine bestimmte Gesetzmässigkeit in den Zahlenwerthen der Atomgewichte waltet.” (It is hardly to be doubted that a definite regularity governs the numerical values of the atomic weights.) It goes on that one is certainly not entitled to correct and alter the empirically found atomic weights arbitrarily for the sake of a supposed regularity, “ehe das Experiment genauer bestimmte Werthe an ihre Stelle gesetzt hat” (before experiment has put more exactly determined values in their place). Both translations are this book's.[^252-22]
+The number 73.05 is this book's midpoint. Meyer prints the dash and the half-differences and no weight. The text on page 139 warns against using a pattern to change weights: “Es ist wohl nicht zu bezweifeln, dass eine bestimmte Gesetzmässigkeit in den Zahlenwerthen der Atomgewichte waltet.” (It is hardly to be doubted that a definite regularity governs the numerical values of the atomic weights.) He goes on that it is rather unlikely that the regularity is as simple as it appears when the relatively small deviations in the differences are disregarded, and that part of the deviations may rightly come from wrongly determined atomic weights, though hardly all of them. The text then says that one is certainly not entitled to correct and alter the empirically found atomic weights arbitrarily for the sake of a supposed regularity, “ehe das Experiment genauer bestimmte Werthe an ihre Stelle gesetzt hat” (before experiment has put more exactly determined values in their place). Both translations are this book's.[^252-22]
 
-In July 1868 Meyer handed Adolf Remelé, in Eberswalde, a manuscript sheet with a fuller table. It was printed in 1895 from the manuscript. It brings the metals from chromium to mercury and platinum into one layout with the six groups, 52 element entries by this book's count, and keeps the dash between silicon and tin with 89.1/2 on each side.[^252-23] A note on the back of the sheet, which the editor of 1895 quotes and signs with Remelé's initials, recalls that on 29 May 1893 Meyer, seeing it again, regretted that he had not given “diese vollständigere Zusammenstellung” (this more complete compilation; this book's translation) to the public before Mendeleev's publications. It is a recollection written a quarter century after the handing over.[^252-24]
+A manuscript sheet by Meyer with a fuller table was printed in 1895.[^252-23] A note on its back states that Meyer handed it to Adolf Remelé, in Eberswalde, in July 1868.[^252-24] The sheet brings the metals from chromium to mercury and platinum into one layout with the six groups, 52 element entries by this book's count, and keeps the dash between silicon and tin with 89.1/2 on each side.[^252-23] The same note, which the editor of 1895 quotes and signs with Remelé's initials, recalls that on 29 May 1893 Meyer, seeing it again, regretted that he had not given “diese vollständigere Zusammenstellung” (this more complete compilation; this book's translation) to the public before Mendeleev's publications. It is a recollection written a quarter century after the handing over.[^252-24]
 
 #### 10. Four arrangements side by side
 
@@ -719,7 +722,7 @@ The following readings are this book's summary of the prints treated above.
 | Recurrence stated | 7 or 14 in number | 7 or a multiple | Near 16 and 48; 84.5 to 97 | Differences near 16, 46, 87–90 |
 | Empty places | Blanks in group table | None among the numbers | Marked „ | Dashes; Si to Sn split |
 | Weight offered for a missing element | 73 | None in the report | None | None; halves of 89.1 |
-| Entries out of weight order | I 41 before Te 42 is in order | 4 exchanges of cells | 4 falls in columns | 2 reversals in rows |
+| Entries out of weight order | None at I 41, Te 42 | 4 exchanges of cells; Zn numbered before Y | 4 falls in columns | 2 reversals in rows |
 
 In the numbered list of August 1864, iodine stands before tellurium, at 41 and 42, as the weights 127 and 129 require, and the group table places iodine with the halogens without comment. In 1866 the same numbering puts both elements in their families by exchanging two cells. The order of tellurium and iodine returns in §25.3.[^252-7][^252-6]
 
@@ -752,7 +755,7 @@ The author of the system was thirty-five years old, a professor of general chemi
 
 Dmitrii Ivanovich Mendeleev was born in Tobolsk, in western Siberia, on 27 January 1834 Old Style (8 February New Style), the last of seventeen children. His father, Ivan Pavlovich, born in 1783 as the son of a priest, had studied at the Main Pedagogical Institute in Petersburg and was director of the Tobolsk gymnasium. His mother, Maria Dmitrievna, born Kornileva in 1793, came from a family of Siberian merchants that had opened a printing press in Tobolsk in 1789.[^253-2]
 
-In the year of the son's birth a cataract took the father's sight, and with it the post. An operation in Moscow in 1837 restored the sight. The post did not come back, and the family had a small pension. It moved to the village of Aremzyanskoye, where the mother's brother, V. D. Kornilev, owned a small glass works, and Maria Dmitrievna took over its management. Mendeleev later wrote of those years: “Там на стеклянном заводе, управляемом моею матушкою, получились первые мои впечатления от природы, от людей и от промышленных дел” (this book's translation: “There, at the glass works managed by my mother, I received my first impressions of nature, of people and of industrial affairs”).[^253-3]
+In the year of the son's birth a cataract took the father's sight, and with it the post. The family moved that year to the village of Aremzyanskoye, where the mother's brother, V. D. Kornilev, owned a small glass works, and Maria Dmitrievna took over its management. An operation in Moscow in 1837 restored the sight. The post did not come back, and the family had a small pension. Mendeleev later wrote of those years: “Там на стеклянном заводе, управляемом моею матушкою, получились первые мои впечатления от природы, от людей и от промышленных дел” (this book's translation: “There, at the glass works managed by my mother, I received my first impressions of nature, of people and of industrial affairs”).[^253-3]
 
 The father died on 12 October 1847. The glass works burned on 27 June 1848, and its office buildings in December; it was not rebuilt. The son finished the gymnasium on 14 June 1849. In the middle of that year the mother left Siberia with him and his sister Elizaveta, first for Moscow, where she tried to get him admitted to the university, and in the spring of 1850 for Petersburg. There he entered the Main Pedagogical Institute, the father's old school, which trained teachers and was not the university. The inspector's report of 17 June 1850 gives the entrance marks: Russian 4, mathematics 3, physics 3½. He was entered as a student on 9 August. His mother died on 20 September.[^253-4]
 
@@ -767,7 +770,7 @@ His sister Elizaveta died in March 1852. He received the certificate of the inst
 </figure>
 #### 2. Heidelberg, Karlsruhe, a chair, 1859 to 1867
 
-In the spring of 1856 Mendeleev came back from Odessa to Petersburg for the examinations of the master's degree. He defended a dissertation on specific volumes on 9 September, was confirmed as master of chemistry on 10 October, and as docent of the university on 9 January 1857. In April 1859 he went abroad on a scientific mission. He reached Heidelberg on 22 May 1859, set up a laboratory of his own there in the summer, and left for home on 19 February 1861. The dates abroad in this part are New Style.[^253-7]
+In the spring of 1856 Mendeleev came back from Odessa to Petersburg for the examinations of the master's degree. He defended a dissertation on specific volumes on 9 September, was confirmed as master of chemistry on 10 October, and as privatdocent of the university in chemistry on 9 January 1857. In April 1859 he went abroad on a scientific mission. He reached Heidelberg on 22 May 1859, set up a laboratory of his own there in the summer, and left for home on 19 February 1861. The dates abroad in this part are New Style.[^253-7]
 
 From Heidelberg he went to the congress of chemists at Karlsruhe, 3 to 5 September 1860 (New Style), whose sessions §21.8 reports. He wrote a detailed letter about it to his teacher A. A. Voskresensky, which a Petersburg newspaper printed in November. Twenty-nine years later he recalled the congress in London: “I vividly remember the impression produced by his speeches”, the speeches being Cannizzaro's. This is a memory, set down in 1889, of an argument about atomic weights, and it speaks of no table. The letter of 1860 was not read for this section.[^253-8]
 
@@ -785,7 +788,7 @@ $$A=zE. \tag{25.121}$$
 
 This is a definition of $z$ once $A$ is known, and the difficulty is that an analysis supplies $E$ only. Two atomic weights in the ratio of two whole numbers reproduce the same analysis. The case worked in §21.4 is mercury. In the oxide of the divalent metal, 100 parts of mercury are joined to 8 of oxygen, so $E=100$; chemists had written $\mathrm{Hg}=100$, which is $z=1$, and Cannizzaro wrote 200, which is $z=2$. The specific heat of the free metal decides between them, since the two choices give products of weight and specific heat that differ by the factor 2 of equation (21.184), and only one of the two is near the products for bromine and iodine. Chapter 12 and §21.5 follow the rule of atomic heats and its limits.
 
-So each weight in a table of 1869 stands for a choice of $z$. Two years later Mendeleev named the means of making it: besides the equivalent, the heat capacity of the element or of its compounds, the vapor density of its compounds and the discovery of cases of isomorphism. On the next page he ranked the tests. Only two he called firm criteria: the vapor density of many compounds of the element, and criteria of a purely chemical kind, such as the forms of its oxides and its analogies with well-studied elements. Heat capacity and isomorphism he counted as aids. Section 25.5 applies the rule to elements for which the older choice gave no place.[^253-12]
+So each weight in a table of 1869 stands for a choice of $z$. Two years later Mendeleev named the means of making it for an element that forms few kinds of compound: besides the equivalent, the heat capacity of the element or of its compounds, the vapor density of its compounds and the discovery of cases of isomorphism. On the next page he ranked the tests. Only two he called firm criteria: the vapor density of many compounds of the element, and criteria of a purely chemical kind, such as the forms of its oxides and its analogies with well-studied elements. Heat capacity and isomorphism he counted as aids. Section 25.5 applies the rule to elements for which the older choice gave no place.[^253-12]
 
 Why should the weight, among all the numbers of an element, carry the system? The paper answers that the physical properties of a simple body change with its state, as graphite and diamond or ordinary and red phosphorus show, while something stays constant through the free state and the compounds. “Въ этомъ отношеніи по нынѣ извѣстно только одно числовое данное, это именно атомный вѣсъ, свойственный элементу”, it says, and a few lines later: “Атомный вѣсъ принадлежитъ не углю и алмазу, а углероду” (this book's translation: “In this respect only one numerical datum is known up to now, namely the atomic weight proper to the element”; “The atomic weight belongs not to charcoal and diamond but to carbon”).[^253-13]
 
@@ -833,7 +836,7 @@ Before the table the paper states what it takes the table to support, and uses t
 
 #### 5. The table of the paper
 
-On p. 69 the author offers “one of many” systems based on the weights, calls it only an attempt, and says that he sees it is not final. Page 70 prints it. It has six columns and nineteen lines. The tables below keep the six columns, in two halves, and number the lines; the column and line numbers are this book's. A blank is a blank in the print. Commas are decimal commas.[^253-18]
+On pp. 69–70 the author offers “one of many” systems based on the weights, calls it only an attempt, and says that he sees it is not final, but that in it, he thinks, his principle is already clearly seen to apply to all elements whose atomic weights are reliably known. Page 70 prints it. It has six columns and nineteen lines. The tables below keep the six columns, in two halves, and number the lines; the column and line numbers are this book's. A blank is a blank in the print. Commas are decimal commas.[^253-18]
 
 | Line | Col. 1 | Col. 2 | Col. 3 |
 |---:|---|---|---|
@@ -957,7 +960,7 @@ After the two short turns come two longer ones. They contain the elements from t
 
 One premise carries the weight of this result, and it is a chemical one. In places 3 to 16 the order by weight coincides with reading the second column downward and then the third, so line numbers return there because the two columns were set side by side. The empirical content is that each pair so placed on one line, Be with Mg, B with Al, and on to F with Cl, is alike in its compounds. That likeness was judged from the chemistry, and the table records the judgment; it does not test it.
 
-As a measured finding the claim has four parts. The measurement equation is (25.121). The data are the analyses and the choices of $z$ behind the 62 printed weights of the 63 symbols, and the pages read give no list of their sources. The inference is the recurrence just shown, together with the chemical likeness along the lines. For the uncertainty, the table prints no error for any weight: it marks doubt with a question mark, and the text says on p. 68 that some differences exceed what inexact determinations would explain, without saying how large that is.
+As a measured finding the claim has four parts. The measurement equation is (25.121). The data are the analyses and the choices of $z$ behind the 62 printed weights of the 63 symbols, and the pages read give no list of their sources. The inference is the recurrence just shown, together with the chemical likeness along the lines. For the uncertainty, the table prints no error for any weight: it marks doubt with a question mark, and the text says on p. 68 that the differences between the weights of analogous elements are not all equal, that their change shows some regularity, and that the change is much larger than inexact determinations could explain. It gives no size for that inexactness.
 
 
 <figure id="fig25-12" class="fig drawn">
@@ -970,7 +973,7 @@ The table puts tellurium, 128 with a question mark, on line 12 with oxygen, sulf
 
 $$A(\mathrm{Te})-A(\mathrm{I})=128-127=1. \tag{25.126}$$
 
-Three statements are in play. (P1) The lines gather elements of like chemistry, so tellurium belongs with selenium and iodine with bromine. (P2) Down a column the weight does not decrease; this is a rule of the arrangement, which the sixth column breaks at two other places. (P3) The weights are $A(\mathrm{Te})=128$ and $A(\mathrm{I})=127$.
+Three statements are in play. (P1) The lines gather elements of like chemistry, so tellurium stands on the line of selenium and iodine on the line of bromine, both in the column that follows Se and Br. (P2) Down a column the weight does not decrease; this is a rule of the arrangement, which the sixth column breaks at two other places. (P3) The weights are $A(\mathrm{Te})=128$ and $A(\mathrm{I})=127$.
 
 **Proposition.** P1, P2 and P3 cannot all hold in one table with these columns.
 
@@ -997,7 +1000,7 @@ The paper ends with eight numbered conclusions on pp. 76 and 77. The first reads
 | 5 | The size of the weight determines the character; so compounds of S and Te, or Cl and I, differ clearly though alike. | The size of the weight determines the character; no examples. | Rule |
 | 6 | Many unknown elements are to be expected, such as analogs of Al and Si with weights 65 to 75. | The same, “between 65 and 75”. | Prediction |
 | 7 | A weight may be corrected from analogies: Te not 128 but 123 to 126? | The same, without the question mark. | Correction |
-| 8 | Uranium proves to be an analog of boron and aluminum, confirmed by comparing their compounds. | “Certain characteristic properties of the elements can be foretold from their atomic weights.” | Claim of analogy |
+| 8 | Some analogies of elements are revealed by the size of their atomic weight; thus uranium proves to be an analog of boron and aluminum, confirmed by comparing their compounds. | “Certain characteristic properties of the elements can be foretold from their atomic weights.” | Claim of analogy |
 
 Item 3 of the lecture has barium and iron where the paper has boron and fluorine. The lecture is a later account, and for the wording of 1869 this section follows the print of 1869. Item 2 of the paper also says whose work made the attempt possible: earlier observers did not use the results of “Жерара, Реньо, Канницаро и др.” (Gerhardt, Regnault, Cannizzaro and others), who had established the true size of the atomic weights.[^253-22]
 
@@ -1007,8 +1010,8 @@ The paper closes with its aim, to draw attention to relations among the weights 
 
 
 <figure id="fig25-13" class="fig gallery">
-<a href="img/mendeleev-1869-sheet.jpg"><img src="img/mendeleev-1869-sheet.jpg" alt="The sheet “An attempt at a system of the elements” (title in Russian), with Mendeleev’s name in type at the foot. Weights increase down each column; question marks stand at doubtful weights and places. This reproduction has no date, and its source is not identified." width="1067" height="1312"></a>
-<figcaption><strong>Fig. 25.13.</strong> The sheet “An attempt at a system of the elements” (title in Russian), with Mendeleev’s name in type at the foot. Weights increase down each column; question marks stand at doubtful weights and places. This reproduction has no date, and its source is not identified. <a href="https://commons.wikimedia.org/wiki/File:1869-periodic-table.jpg">Wikimedia Commons</a></figcaption>
+<a href="img/mendeleev-1869-sheet.jpg"><img src="img/mendeleev-1869-sheet.jpg" alt="The sheet “An attempt at a system of the elements” (title in Russian), with Mendeleev’s name in type at the foot. Weights increase down most of each column; the order fails at Te and I and at two places in the last column. Question marks stand at doubtful weights and places; this sheet also has one at Bi = 210, which the table of the journal (p. 70) does not. This reproduction has no date, and its source is not identified." width="1067" height="1312"></a>
+<figcaption><strong>Fig. 25.13.</strong> The sheet “An attempt at a system of the elements” (title in Russian), with Mendeleev’s name in type at the foot. Weights increase down most of each column; the order fails at Te and I and at two places in the last column. Question marks stand at doubtful weights and places; this sheet also has one at Bi = 210, which the table of the journal (p. 70) does not. This reproduction has no date, and its source is not identified. <a href="https://commons.wikimedia.org/wiki/File:1869-periodic-table.jpg">Wikimedia Commons</a></figcaption>
 </figure>
 #### 9. The days of February and March
 
@@ -1022,7 +1025,7 @@ $$\begin{aligned}
 
 The first line answers a question left open in §24.8: the date of 17 February 1869 is Old Style.
 
-The sheet itself, headed “Опытъ системы элементовъ” and signed with Mendeleev's name in type, shows no date in the reproduction examined. In 1880 Mendeleev wrote that the first table that he published bears a date. He gave its French title, which begins *Essai d’une système*, and the *Berichte* print the date as “18. III. 1. 69”, a form that looks damaged.[^253-29] The date of 17 February used here comes from elsewhere. The chronicle of 1984 has Mendeleev ask on 15 February for ten days' leave from the 17th, to inspect cooperative cheese dairies in the Tver province; the leave was postponed. On the 17th, by its account, he drafted a first grouping of elements on the back of a letter about that journey, worked through the day, and sent a fair copy to the printer with notes for the compositors and the date “17 февраля 1869 г.”. These are the statements of historians who had the archive before them; this book has not seen the manuscript.[^253-24]
+The sheet itself, headed “Опытъ системы элементовъ” and signed with Mendeleev's name in type, shows no date in the reproduction examined. In 1880 Mendeleev wrote that the first table that he published bears a date. He gave its French title, which begins *Essai d’une système*, and the *Berichte* print the date as “18. III. 1. 69”.[^253-29] This book reads it as the year 1869 with the month III and the day 1 set between its two halves, that is, 1 March 1869. If that date is New Style, it is 17 February Old Style. The French sheet itself was not seen. The day 17 February also appears in the chronicle of 1984, which has Mendeleev ask on 15 February for ten days' leave from the 17th, to inspect cooperative cheese dairies in the Tver province; the leave was postponed. On the 17th, by its account, he drafted a first grouping of elements on the back of a letter about that journey, worked through the day, and sent a fair copy to the printer with notes for the compositors and the date “17 февраля 1869 г.”. These are the statements of historians who had the archive before them; this book has not seen the manuscript.[^253-24]
 
 In his list of writings of 1899 Mendeleev says that the sheet was sent to many scholars on 1 March 1869. The list, read here in a transcription, gives no calendar. The chronicle reads 1 March Old Style, which is 13 March New Style. A bill of the printer dated 28 March, for 150 Russian and 50 French copies, is reported by a recent historian; the bill was not seen.[^253-25]
 
@@ -1122,8 +1125,8 @@ The seventh conclusion deals with one of the seven. With a tellurium weight from
 
 
 <figure id="fig25-16" class="fig gallery">
-<a href="img/meyer-hornung-1883.jpg"><img src="img/meyer-hornung-1883.jpg" alt="Lothar Meyer, photograph by Wilhelm Hornung of Tübingen, dated on the mount 11 January 1883, about thirteen years after the paper of 1869." width="693" height="1033"></a>
-<figcaption><strong>Fig. 25.16.</strong> Lothar Meyer, photograph by Wilhelm Hornung of Tübingen, dated on the mount 11 January 1883, about thirteen years after the paper of 1869. <a href="https://commons.wikimedia.org/wiki/File:Lothar_Meyer_1883.jpg">Wikimedia Commons</a></figcaption>
+<a href="img/meyer-hornung-1883.jpg"><img src="img/meyer-hornung-1883.jpg" alt="Lothar Meyer, photograph by Wilhelm Hornung of Tübingen, dated on the mount 11 January 1883, about thirteen years after the paper signed December 1869 and printed in 1870." width="693" height="1033"></a>
+<figcaption><strong>Fig. 25.16.</strong> Lothar Meyer, photograph by Wilhelm Hornung of Tübingen, dated on the mount 11 January 1883, about thirteen years after the paper signed December 1869 and printed in 1870. <a href="https://commons.wikimedia.org/wiki/File:Lothar_Meyer_1883.jpg">Wikimedia Commons</a></figcaption>
 </figure>
 #### 3. Karlsruhe, December 1869
 
@@ -1133,8 +1136,8 @@ His paper "Die Natur der chemischen Elemente als Function ihrer Atomgewichte" ("
 
 
 <figure id="fig25-17" class="fig gallery">
-<a href="img/meyer-1870-k68-p10.jpg"><img src="img/meyer-1870-k68-p10.jpg" alt="Meyer’s paper of 1869, page 10 of the reprint of 1895. Near the foot of the text he writes that Mendeleev had recently shown how to obtain such an arrangement. The footnotes cite the abstract at page 405." width="2844" height="4502"></a>
-<figcaption><strong>Fig. 25.17.</strong> Meyer’s paper of 1869, page 10 of the reprint of 1895. Near the foot of the text he writes that Mendeleev had recently shown how to obtain such an arrangement. The footnotes cite the abstract at page 405. <a href="https://archive.org/details/dasnatrlichesys00seubgoog/page/n12/mode/1up">Internet Archive</a></figcaption>
+<a href="img/meyer-1870-k68-p10.jpg"><img src="img/meyer-1870-k68-p10.jpg" alt="Meyer’s paper signed December 1869 and printed in 1870, page 10 of the reprint of 1895. Near the foot of the text he writes that Mendeleev had recently shown how to obtain such an arrangement. The footnotes cite the abstract at page 405." width="2844" height="4502"></a>
+<figcaption><strong>Fig. 25.17.</strong> Meyer’s paper signed December 1869 and printed in 1870, page 10 of the reprint of 1895. Near the foot of the text he writes that Mendeleev had recently shown how to obtain such an arrangement. The footnotes cite the abstract at page 405. <a href="https://archive.org/details/dasnatrlichesys00seubgoog/page/n12/mode/1up">Internet Archive</a></figcaption>
 </figure>
 "Vor Kurzem hat Mendelejeff gezeigt, dass man eine solche Anordnung schon dadurch erhält, dass man die Atomgewichte aller Elemente ohne willkürliche Auswahl einfach nach der Grösse ihrer Zahlenwerthe in eine einzige Reihe ordnet, diese Reihe in Abschnitte zerlegt und diese in ungeänderter Folge an einander fügt. Die nachstehende Tabelle ist im Wesentlichen identisch mit der von Mendelejeff gegebenen."
 
@@ -1199,7 +1202,7 @@ Meyer then states where he has departed from the weights. A few elements with ne
 
 "das Tellur vor das Jod, das Osmium vor das Iridium und Platin und diese vor das Gold. Ob diese Umstellung der Reihenfolge der richtig bestimmten Atomgewichte entspricht, müssen spätere Untersuchungen lehren."
 
-"tellurium before iodine, osmium before iridium and platinum, and these before gold. Whether this rearrangement corresponds to the sequence of correctly determined atomic weights, later investigations must teach" (this book's translation). Applied to his printed numbers, definition (25.182) gives six inversions: Te above J in column VII, and Os above Ir, Os above Pt, Os above Au, Ir above Au and Pt above Au in column VIII. They are the pairs that his sentence names. Hg, at 199.8, now stands below gold at 196.2, and Bi, at 207.5, below Pb at 206.4. Three of the German table's inversions are absent: those at Hg and Au, Bi and Tl, and Bi and Pb. Meyer's weights would still make all three in the order of the abstract, since 199.8 exceeds 196.2 and 207.5 exceeds both 202.7 and 206.4. They are absent because he places Au before Hg, and Tl and Pb before Bi. In these places his table differs from the one that he called essentially identical with it. Two inversions are new, Os above Ir and above Pt, because he put osmium before the other two. He declares his reversals and leaves their resolution to measurement.[^254-7]
+"tellurium before iodine, osmium before iridium and platinum, and these before gold. Whether this rearrangement corresponds to the sequence of correctly determined atomic weights, later investigations must teach" (this book's translation). Applied to his printed numbers, definition (25.182) gives six inversions: Te above J in column VII, and Os above Ir, Os above Pt, Os above Au, Ir above Au and Pt above Au in column VIII. They are the pairs that his sentence names. Hg, at 199.8, now stands below gold at 196.2, and Bi, at 207.5, below Pb at 206.4. Three of the German table's inversions are absent: those at Hg and Au, Bi and Tl, and Bi and Pb. In the order of the abstract, Meyer's weights would still give all three inversions, since 199.8 exceeds 196.2 and 207.5 exceeds both 202.7 and 206.4. They are absent because he places Au before Hg, and Tl and Pb before Bi. In these places his table differs from the one that he called essentially identical with it. Two inversions are new, Os above Ir and above Pt, because he put osmium before the other two. He declares his reversals and leaves their resolution to measurement.[^254-7]
 
 He adds one remark to those that Mendeleev had made: the elements of columns IV, VI and VIII are often linked by isomorphism with those of the row before, as Ti and Zr with Si, V with P, Cr and Mo with S, Mn with Cl, Ag with Na, and Zn with Mg.[^254-7]
 
@@ -1397,15 +1400,15 @@ The second round was opened by a third person's statement. Remarks of Adolphe Wu
 
 "Diese Gesichtspunkte hat also Hr. Mendelejeff jedenfalls vor mir und wahrscheinlich überhaupt zuerst veröffentlicht, soweit nicht die Prioritätsansprüche des Hrn. Newlands, die ich bis jetzt nicht habe prüfen können, berechtigt sein sollten."
 
-"These points of view Mr. Mendeleev thus published in any case before me, and probably before anyone, so far as the priority claims of Mr. Newlands, which I have not yet been able to examine, are not justified" (this book's translation). He then named what he held to be his own. Mendeleev's table of 1869 was not one series in order of weight but three, caused, he said, by seven uncertain weights (Er, Y, In, Ce, La, Di, Th). His own table formed a single series, and his curve showed that the periodicity is double: some properties return only in the next period but one. On the sentence "essentially identical" he wrote that it was perhaps a little too polite, "aber jedenfalls besser, als hätte ich mir zuviel Verdienst zugeschrieben" (but in any case better than if I had ascribed too much merit to myself, this book's translation). He also granted what he had not done: at the time he lacked "die Kühnheit zu so weitgehenden Vermuthungen" (the boldness for such far-reaching conjectures, this book's translation), as Mendeleev had pronounced them with confidence. He complained that Mendeleev's long paper of 1871 had adopted nearly all his additions without naming him.[^254-15]
+"These points of view Mr. Mendeleev thus published in any case before me, and probably before anyone, so far as the priority claims of Mr. Newlands, which I have not yet been able to examine, are not justified" (this book's translation). He then named what he held to be his own. Mendeleev's table of 1869 was not one series in order of weight but three, caused, he said, by seven uncertain weights (Er, Y, In, Ce, La, Di, Th). His own table formed a single series, and his curve showed that the periodicity is double: some properties return only in the next period but one. On the sentence "essentially identical" he wrote that it was perhaps a little too polite, "aber jedenfalls besser, als hätte ich mir zuviel Verdienst zugeschrieben" (but in any case better than if I had ascribed too much merit to myself, this book's translation). He also granted what he had not done: at the time he lacked "die Kühnheit zu so weitgehenden Vermuthungen" (the boldness for such far-reaching conjectures, this book's translation), as Mendeleev had pronounced them with confidence. He complained that Mendeleev's long paper of 1871 had adopted nearly all his additions without naming him. In particular, he wrote, the difference between even and odd rows was his double periodicity, used without his name. He claimed the corrected weight of indium. He also rejected the verdict of 1871 on his book of 1864: its tables already showed an effort to order by weight and showed a regular change of valence, and a sentence of his had been broken off in the middle when it was quoted, which, he said, wholly distorted its sense. Yet he called the paper of 1871 justly famous and said that, even after his own share was subtracted, Mendeleev's merit remained very great.[^254-15]
 
-Meyer had sent Mendeleev an offprint. Mendeleev's answer is dated St. Petersburg, 4/16 April 1880, was received on 10 May and was printed in a German translation from the Russian by G. Wagner. He sent the society's library the issues of the Russian journal with his papers of 1869, translated passages from them, and pointed to his statement on atomic volumes made at Moscow in August 1869. He quoted a note of his own from 1870 that gave Meyer one point of priority: Meyer "hat jedoch zuerst ausgesprochen" (had, however, been the first to state, this book's translation) that by the regularity indium gets the weight 113 instead of 75. Mendeleev added that he had assumed it independently and that Bunsen had since confirmed it. His verdict was:[^254-16]
+Meyer had sent Mendeleev an offprint. Mendeleev's answer is dated St. Petersburg, 4/16 April 1880, was received on 10 May and was printed in a German translation from the Russian by G. Wagner. He sent the society's library the issues of the Russian journal with his papers of 1869, translated passages from them, and pointed to his statement on atomic volumes made at Moscow in August 1869. On indium he wrote that he had already suspected in August 1869 that its weight needed change, so that here too Meyer had not been ahead of him. He then reprinted a note of his own from 1870, which said that Meyer “hat jedoch zuerst ausgesprochen” (had, however, been the first to state, this book's translation) that by the regularity which Mendeleev had demonstrated indium gets the weight 113 instead of 75, and added that Mendeleev had assumed it independently and that Bunsen had since confirmed it. To the charge about the rows Mendeleev replied that his paper of March 1869 had already distinguished even from odd rows, and, he said, Meyer had cited it through the abstract. His verdict was:[^254-16]
 
 "1) dass ich im März und August 1869 allen den Ideen, welche auch bis auf heute die Grundlage des periodischen Gesetztes darstellen, Ausdruck gegeben habe, 2) dass Hr. L. Meyer vor mir das periodische Gesetz nicht im Sinne gehabt und nach mir nichts Neues hinzugefügt hat"
 
-"1) that in March and August 1869 I expressed all the ideas that to this day form the basis of the periodic law, 2) that Mr. L. Meyer did not have the periodic law in mind before me and has added nothing new after me" (this book's translation). He allowed that Newlands may have stated a similar law before him, "aber selbst dies kann ich nicht von Hrn. L. Meyer sagen" (but I cannot say even this of Mr. L. Meyer, this book's translation). His test for who created a scientific idea was that the person saw its practical side as well as its philosophical one and set it out so that everyone could be convinced. On the same page he gave his reasons for answering: Meyer's charge that he had borrowed something "ohne ihn zu nennen" (without naming him, this book's translation), and the offprint that Meyer had sent. He wrote: "Auf einen Brief hätte ich mit einem Brief geantwortet, auf die Abhandlung antworte ich mit einer Abhandlung, auf Tafeln mit Tafeln, auf 1870 mit 1869, auf December mit März und August" ("To a letter I would have answered with a letter; to the paper I answer with a paper, to tables with tables, to 1870 with 1869, to December with March and August", this book's translation). A further item by Meyer in the same volume is cited at page 2043.[^254-17]
+"1) that in March and August 1869 I expressed all the ideas that to this day form the basis of the periodic law, 2) that Mr. L. Meyer did not have the periodic law in mind before me and has added nothing new after me" (this book's translation). He went on: 3) Meyer had been the first of all German chemists to grasp the outward side of these ideas, 4) but had not penetrated the inner meaning of the system. He allowed that Newlands may have stated a similar law before him, "aber selbst dies kann ich nicht von Hrn. L. Meyer sagen" (but I cannot say even this of Mr. L. Meyer, this book's translation). His test for who created a scientific idea was that the person saw its practical side as well as its philosophical one and set it out so that everyone could be convinced. On the same page he gave his reasons for answering: Meyer's charge that he had borrowed something "ohne ihn zu nennen" (without naming him, this book's translation), and the offprint that Meyer had sent. He wrote: "Auf einen Brief hätte ich mit einem Brief geantwortet, auf die Abhandlung antworte ich mit einer Abhandlung, auf Tafeln mit Tafeln, auf 1870 mit 1869, auf December mit März und August" ("To a letter I would have answered with a letter; to the paper I answer with a paper, to tables with tables, to 1870 with 1869, to December with March and August", this book's translation). A further item by Meyer in the same volume, at page 2043, was not opened for this section.[^254-17]
 
-The dates of the prints give this sequence: Mendeleev's table and conclusions of 1869 came first, and Meyer's paper used the abstract of them. They also show two contributions in Meyer's paper that the abstract does not have, a single series with no break and a drawn curve of atomic volumes. Mendeleev answered that his texts of March and August 1869 already held both. His Moscow statement of August was not read for this section.
+The dates of the prints give this sequence: Mendeleev's table and conclusions of 1869 came first, and Meyer's paper used the abstract of them. Meyer's paper also shows a drawn curve of atomic volumes, which the abstract does not have, and a table in one unbroken series, which the abstract's table is not, although Meyer himself wrote in 1869 that Mendeleev had shown how a single series gives the arrangement. Mendeleev answered that his text of March 1869 already stated the single series and that his Moscow statement of August 1869 already dealt with the atomic volumes. In the pages read he claims no drawn curve. A note of early 1870, which he reprinted, said that Meyer's graph had made the conclusions clearer.[^254-16] His Moscow statement of August was not read for this section.
 
 ### Consequence
 
@@ -1438,7 +1441,7 @@ The paper carries two arrangements of the elements. Table I sets them in paralle
 
 The remarks under Table I warn the reader about the numbers. The weights are given in round figures, because neither the tenths nor in some cases the units are certain. A question mark before a symbol means that the place is not precisely settled, because the element is little studied. A question mark after a weight means that the equivalent is not exactly fixed. Some weights are altered by the law itself: “so steht beim Tellur in Uebereinstimmung mit dem periodischen Gesetze 125?, und nicht 128, nach *Berzelius* u. A.” (“so for tellurium, in agreement with the periodic law, 125? stands, and not 128, after Berzelius and others”; this book's translation).[^255-3]
 
-Table II is the one from which the rules of this section are computed. It is printed here in two halves, with decimal points for the printed commas and modern subscripts in the group formulas. A dash with a number is a vacancy with an assigned weight. An empty cell means that the table prints no weight there. A symbol in parentheses is a repeat: copper, silver and gold stand in group VIII and are printed again, in parentheses, in group I of the next row.[^255-2]
+Table II is the one from which the rules of this section are computed. It is printed here in two halves, with decimal points for the printed commas and modern subscripts in the group formulas. A dash with a number is a vacancy with an assigned weight. A dash without a number is printed so. An empty cell means that the table prints neither a weight nor a dash there. A symbol in parentheses is a repeat: copper, silver and gold stand in group VIII and are printed again, in parentheses, in group I of the next row.[^255-2]
 
 | Row | I R₂O | II RO | III R₂O₃ | IV RO₂ |
 |---|---|---|---|---|
@@ -1450,10 +1453,10 @@ Table II is the one from which the rules of this section are computed. It is pri
 | 6 | Rb = 85 | Sr = 87 | ?Yt = 88 | Zr = 90 |
 | 7 | (Ag = 108) | Cd = 112 | In = 113 | Sn = 118 |
 | 8 | Cs = 133 | Ba = 137 | ?Di = 138 | ?Ce = 140 |
-| 9 | (—) | | | |
-| 10 | | | ?Er = 178 | ?La = 180 |
+| 9 | (—) | — | — | — |
+| 10 | — | — | ?Er = 178 | ?La = 180 |
 | 11 | (Au = 199) | Hg = 200 | Tl = 204 | Pb = 207 |
-| 12 | | | | Th = 231 |
+| 12 | — | — | — | Th = 231 |
 
 The second half carries the same rows.
 
@@ -1466,11 +1469,11 @@ The second half carries the same rows.
 | 5 | As = 75 | Se = 78 | Br = 80 | |
 | 6 | Nb = 94 | Mo = 96 | — = 100 | Ru = 104, Rh = 104, Pd = 106, Ag = 108 |
 | 7 | Sb = 122 | Te = 125 | J = 127 | |
-| 8 | | | | |
-| 9 | | | | |
-| 10 | Ta = 182 | W = 184 | | Os = 195, Ir = 197, Pt = 198, Au = 199 |
-| 11 | Bi = 208 | | | |
-| 12 | | U = 240 | | |
+| 8 | — | — | — | —, —, —, — |
+| 9 | — | — | — | |
+| 10 | Ta = 182 | W = 184 | — | Os = 195, Ir = 197, Pt = 198, Au = 199 |
+| 11 | Bi = 208 | — | — | |
+| 12 | — | U = 240 | — | —, —, —, — |
 
 Below the group formulas the table also prints hydride formulas for four groups: RH⁴ for group IV, RH³ for group V, RH² for group VI and RH for group VII. J is iodine, and Yt, Di are the symbols of the time for yttrium and didymium. Tellurium stands here at 125 without the question mark that Table I carries.[^255-2]
 
@@ -1596,17 +1599,19 @@ The decisive measurement would have been the specific heat of metallic uranium. 
 
 Two entries depend on an equivalent other than the one then measured. For yttrium the weight 88 needs $E=29.3$, while Bunsen and Bahr gave 30,85, and $3\times30.85=92.55$. For erbium 178 needs $E=59.3$, against a determination of 56,3, and $3\times56.3=168.9$. The paper suggests that the lower figure for erbium may come from an admixture of yttrium.[^255-17] For lanthanum the page prints, for the group III reading, “44,5 = 138,3/3”. The arithmetic does not agree with itself: $138.3/3=46.1$ and $3\times44.5=133.5$. The page does not allow a decision about which figure was misprinted. The paper assigns didymium to group III and lanthanum to group IV, and says that conviction can come only from further work.[^255-18]
 
-#### 6. The rule of four neighbors, in the author's words
+#### 6. Four neighbors and their properties, in the author's words
 
 The paper states how a place determines properties. “Die Stellung eines Elementes R im System wird durch die Reihe und Gruppe, zu denen das Element R gehört, bestimmt, also durch die in derselben Reihe nebenanstehenden Elemente X und Y, sowie durch zwei Elemente aus derselben Gruppe mit nächst kleinerem (R′) und nächst grösserem (R″) Atomgewicht. Die Eigenschaften von R lassen sich aus den bekannten Eigenschaften von X, Y, R′, R″ bestimmen.” (“The position of an element R in the system is determined by the row and group to which R belongs, thus by the elements X and Y standing beside it in the same row, and by two elements of the same group, with the next smaller (R′) and next larger (R″) atomic weight. The properties of R can be determined from the known properties of X, Y, R′, R″”; this book's translation.)[^255-19]
 
-A scheme on the same page places R′ two rows above R and R″ two rows below it, so that X and Y are its left and right neighbors and R′, R″ its neighbors up and down in rows of the same parity. The page adds that R″ − R is about equal to R − R′, about 45.[^255-19] It then gives the rule for numbers:
+A scheme on the same page places R′ two rows above R and R″ two rows below it, so that X and Y are its left and right neighbors and R′, R″ its neighbors up and down in rows of the same parity. The page adds that R″ − R is about equal to R − R′, about 45.[^255-19] It then states a rule for properties and shows a weight as its example:
 
 “Folglich kann man zur Bestimmung der Eigenschaften entsprechender Verbindungen Proportionen ansetzen und die mittleren Werthe bestimmen; so sind eigentlich die Eigenschaften aller Elemente in inniger gegenseitiger Abhängigkeit. Das Verhältniss von R einerseits zu X und Y, sowie andererseits zu R′ und R″ nenne ich die Atomanalogie eines Elementes; so sind As und Br einerseits, und S, Te andererseits Atomanaloga von Se, dessen Atomgewicht den mittleren Werth $78=\left(\dfrac{75+80+32+125}{4}\right)$ besitzt”
 
 (“Consequently one can set up proportions and determine mean values to find the properties of corresponding compounds; so the properties of all elements are in fact in close mutual dependence. The relation of R on one side to X and Y, and on the other to R′ and R″, I call the atom-analogy of an element; thus As and Br on the one hand, and S, Te on the other are atom-analogs of Se, whose atomic weight has the mean value $78=\left(\dfrac{75+80+32+125}{4}\right)$”; this book's translation.)[^255-20]
 
-In the letters of the scheme it reads
+The sentence goes on: “dem entsprechend steht SeH² nach den Eigenschaften in der Mitte zwischen AsH³ — BrH — und SH² — TeH² u. s. w.” (“accordingly SeH², in its properties, stands in the middle between AsH³, BrH and SH², TeH², and so on”; this book's translation).[^255-20]
+
+The print writes a mean of weights for selenium only. This book writes that example in the letters of the scheme:
 
 $$A_R=\frac{X+Y+R'+R''}{4}.\tag{25.244}$$
 
@@ -1639,31 +1644,15 @@ $$\frac{X+Y+R'+R''}{4}-R=\tfrac14\left(\Delta^2_{\rm r}+\Delta^2_{\rm g}\right).
 
 The corollary has two cases of exactness. Equal steps in both directions make both terms zero. Unequal steps of opposite sign can cancel. The first is a regularity of the table. The second is an accident of the numbers.
 
-How large can the error be? Suppose the weights were samples, at equal spacing $h$, of a smooth function $f$ of position whose second derivative never exceeds $M$ in absolute value. Then
+Order in the table does not supply the shape of the sequence. Take two neighbors of a vacancy, at positions $a<b$ with weights $A_-<A_+$. A broken line through $(a,A_-)$, $((a+b)/2,v)$ and $(b,A_+)$ rises for every $v$ strictly between $A_-$ and $A_+$. Rising weights confine a vacant weight to the interval between its neighbors. The choice of the midpoint within that interval is an added assumption of regularity.
 
-$$\left|\frac{f(x-h)+f(x+h)}{2}-f(x)\right|\le\frac{h^2}{2}\,M.\tag{25.247}$$
+#### 8. Rules for weights, tried on known elements
 
-*Proof.* By Taylor's theorem with remainder, $f(x\pm h)=f(x)\pm hf'(x)+\tfrac12h^2f''(\xi_\pm)$ for some points $\xi_\pm$ between $x$ and $x\pm h$. Add the two lines and halve: the first derivatives cancel, and the excess over $f(x)$ is $\tfrac14h^2\,[f''(\xi_+)+f''(\xi_-)]$. Its size is at most $\tfrac12h^2M$. ∎
+The assumption can be tested without waiting for a discovery: hide one weight that the table prints, compute it from its neighbors, and compare. The pages read give one example of this kind, selenium on p. 67, and no count of errors. This test is this book's own.
 
-The bound has a gap that the table cannot close. It needs $M$, a limit on how fast the steps change between the known places, and the table gives weights only at places. No such function is given either. The following family shows how much freedom remains. Take two neighbors of a vacancy, at positions $a<b$ with weights $A_-<A_+$, and let $f$ be the straight line through them. For any number $c$,
+The premises of the count are these. The cells are those of groups I to VII in Table II. The parenthesized repeats are not counted, neither as tested cells nor as neighbors, group VIII is left out, and a dash is not a weight. A cell is tested when the neighbors that the rule needs are all present. The error is the computed value minus the printed one. A second count leaves out every cell in which the element or a neighbor is one that the law placed or whose weight it changed (Be, Te, U, Th, In, Yt, Di, Ce, La, Er), because such a weight was adjusted with the pattern in view.
 
-$$g_c(t)=f(t)+c\,(t-a)(t-b)\tag{25.248}$$
-
-passes through the same two points and takes the middle value $f(\tfrac{a+b}{2})-c\,(b-a)^2/4$.
-
-**Proposition.** The curve $g_c$ rises throughout $[a,b]$ if and only if $|c|\,(b-a)<(A_+-A_-)/(b-a)$, apart from the two boundary values of $c$. Its middle value then lies within $(A_+-A_-)/4$ of the midpoint.
-
-*Proof.* The slope is $g_c'(t)=\dfrac{A_+-A_-}{b-a}+c\,(2t-a-b)$, and $2t-a-b$ runs from $-(b-a)$ to $b-a$. The smallest slope is $(A_+-A_-)/(b-a)-|c|(b-a)$, positive under the stated condition. The middle value differs from the midpoint by $|c|(b-a)^2/4$, which is then less than $(A_+-A_-)/4$. ∎
-
-Rising weights alone allow even more. A broken line through $(a,A_-)$, $((a+b)/2,v)$ and $(b,A_+)$ rises for every $v$ strictly between $A_-$ and $A_+$. Order in the table confines a vacant weight to the interval between its neighbors. The choice of the midpoint within that interval is an added assumption of regularity.
-
-#### 8. The rules on elements already known
-
-The assumption can be tested without waiting for a discovery: hide one weight that the table prints, compute it from its neighbors, and compare. This test is this book's own. No such test is in the pages of the paper that were read.
-
-The premises of the count are these. The cells are those of groups I to VII in Table II. The parenthesized repeats are not counted, group VIII is left out, and a dash is not a weight. A cell is tested when the neighbors that the rule needs are all present. The error is the computed value minus the printed one. A second count leaves out every cell in which the element or a neighbor is one that the law placed or whose weight it changed (Be, Te, U, Th, In, Yt, Di, Ce, La, Er), because such a weight was adjusted with the pattern in view.
-
-Four rules are compared: the midpoint of the two row neighbors; the midpoint of the two group neighbors; the mean of the four; and the arithmetic proportion $R=R'+X-X'$ of part 6, with $X'$ the left neighbor of $R'$. The root mean square is the square root of the mean of the squared errors.
+Four rules are compared: the midpoint of the two row neighbors; the midpoint of the two group neighbors; the mean of the four, the form of the selenium example; and the arithmetic proportion $R=R'+X-X'$ of part 6, with $X'$ the left neighbor of $R'$. The root mean square is the square root of the mean of the squared errors.
 
 | Rule | Cells | Mean error | Root mean square | Largest |
 |---|---:|---:|---:|---:|
@@ -1681,23 +1670,14 @@ The same counts without the adjusted elements:
 | Four neighbors | 2 | too few for a spread |
 | Proportion | 9 | 1.30 |
 
-The sizes of the errors, in the full count, fall as follows.
+The row midpoint is the closest of the rules on these cells: its root mean square is 0.88 against 4.19 for the group midpoint, a ratio of about 4.8. Its largest miss is indium, where cadmium and tin give 115 against 113. The group midpoint is high on average, by 2.23, which by (25.245) means that on average the steps down a group grow: for calcium, beryllium at 9.4 and strontium at 87 give 48.2 against 40. That miss of 8.2 is its largest. The mean of four neighbors could be tested on 7 cells only, those of V, Cr, Se, Sr, Zr, Di and La. Its largest miss is lanthanum, at 182.75 against 180. The proportion, which needs three neighbors, has a root mean square of 1.07 on 15 cells: it is close to the row midpoint and about a quarter of the group figure.
 
-| Size of error | Row | Group | Four |
-|---|---:|---:|---:|
-| below 1 | 15 | 1 | 2 |
-| 1 to below 2 | 11 | 4 | 1 |
-| 2 to below 4 | 1 | 3 | 4 |
-| 4 and above | 0 | 7 | 0 |
-
-The row midpoint is the closest of the rules on these cells: its root mean square is 0.88 against 4.19 for the group midpoint, a ratio of about 4.8. Its largest miss is indium, where cadmium and tin give 115 against 113. The group midpoint is high on average, by 2.23, which by (25.245) means that on average the steps down a group grow: for calcium, beryllium at 9.4 and strontium at 87 give 48.2 against 40. Its largest miss is lanthanum, at 182.75 against 180. It could be tested on 7 cells only, those of V, Cr, Se, Sr, Zr, Di and La. The proportion, which needs three neighbors, has a root mean square of 1.07 on 15 cells: it is close to the row midpoint and about a quarter of the group figure.
-
-Three cautions belong to these numbers. The table's weights are rounded, so an error computed from them can differ from the error of unrounded weights; if each weight is within 0.5, the difference is at most 1. The cells share neighbors, so the errors are not independent samples, and the root mean square is a description of these cells and not a probability for a new one. And all the weights used here are those that the paper itself chose.
+Three cautions belong to these numbers. The table's weights are rounded, so an error computed from them can differ from the error of unrounded weights; if each weight is within 0.5, the difference is at most 1 for the two midpoints and the four-neighbor mean, and at most 2 for the proportion, which adds and subtracts four weights. The cells share neighbors, so the errors are not independent samples, and the root mean square is a description of these cells and not a probability for a new one. And all the weights used here are those that the paper itself chose.
 
 
 <figure id="fig25-23" class="fig drawn">
 <a href="fig/rule-errors.svg"><img src="fig/rule-errors.svg" alt="Two dot plots of the size of the error of a rule. For the mean of two row neighbors, most of 27 cells lie at 1 or below. For the mean of four neighbors, 7 cells spread from 0 to 2.75. Three broken lines mark the later errors for germanium, scandium and gallium." width="600" height="675"></a>
-<figcaption><strong>Fig. 25.23.</strong> Modern reconstruction. The errors of two rules on the cells of Table II whose neighbors have printed weights, rounded to the nearest eighth for stacking. The broken lines are the errors of the printed weights found later: germanium 0.32, scandium 1, gallium 1.865. </figcaption>
+<figcaption><strong>Fig. 25.23.</strong> Modern reconstruction. The errors of two rules on the cells of Table II whose neighbors have printed weights, rounded to the nearest eighth for stacking. The broken lines are the errors of the printed weights found later: germanium 0.32, scandium 1, gallium 1.865. A parenthesized repeat is not used as a neighbor. The paper states its rule of four neighbors for properties; the mean of weights is this book's use of its selenium example. </figcaption>
 </figure>
 #### 9. Eka-boron
 
@@ -1709,9 +1689,11 @@ The account of the third group begins as follows.
 
 (“Here there is only one unknown element in the third group, eka-boron, Eb. Since it follows K = 39, Ca = 40 and stands before Ti = 48, V = 51, its atomic weight will be about Eb = 44; the oxide must have the composition Eb²O³ and no very sharply marked properties; it will in all respects form the transition from CaO to TiO². In the salts EbX³ the equivalent of the metal will be about 15 = 44/3, so not inferior to the equivalents of the bases known so far, and between the equivalents of Mg = 12 and Ca = 20. To the same groups belong, as we saw in the preceding chapter, Yt = 88?, Di = 138? and Er = 178?, but the place of the last is still uncertain and the elements are too little studied, so the properties of Eb can be determined only by atom-analogy with the elements Ca and Ti of the fourth row”; this book's translation.)[^255-23]
 
-The last sentence limits the rule of four neighbors. The group neighbors of eka-boron are yttrium below and boron above, and yttrium is one of the doubtful elements, so the author uses the row alone. The print gives the position as the ground for 44 and no arithmetic. The midpoint of calcium and titanium is $(40+48)/2=44$, exactly the printed number.
+The last sentence limits the rule of four neighbors. The group neighbors of eka-boron are yttrium below and boron above, and yttrium is one of the doubtful elements, so the author uses the row alone. On p. 92, speaking of names, the author also says that the second typical row, which holds boron, does not stand in full atom-analogy to the fourth.[^255-23] The print gives the position as the ground for 44 and no arithmetic. The midpoint of calcium and titanium is $(40+48)/2=44$, exactly the printed number.
 
-The paper goes on to the properties. The oxide is to be a base stronger than alumina and weaker than magnesia; the sulfate less soluble than aluminum sulfate; the chloride EbCl³ a solid, decomposed by water, less volatile than aluminum chloride, and possibly detectable by the spectroscope. Its numbers are these: “Da das Volum von CaCl² = 49 ist und von TiCl⁴ = 109, so wird das Volum von EbCl³ ungefähr 78 und seine Dichte ungefähr 2,0 sein.” (“Since the volume of CaCl² is 49 and that of TiCl⁴ 109, the volume of EbCl³ will be about 78 and its density about 2,0”; this book's translation.) And: “Das spec. Gewicht des Oxyds wird ungefähr 3,5 sein, das Volum ungefähr 39, weil das Volum von K²O = 35, Cu²O² = 36, sowie Ti²O⁴ = 40, Cr²O⁶ = 72.” (“The specific gravity of the oxide will be about 3,5, the volume about 39, because the volume of K²O is 35, of Cu²O² 36, of Ti²O⁴ 40, of Cr²O⁶ 72”; this book's translation.)[^255-24] The series runs along row 4, where one would expect the calcium oxide Ca²O² and not Cu²O². The page does not decide whether the symbol is a misprint. The metal is to be light, not volatile and hard to melt, with a specific gravity of about 3,0, “wahrscheinlich höher” (“probably higher”), because its volume must be about 15: the volumes of the metals in the even rows fall steadily from the first group, potassium 50, calcium 25, titanium and vanadium about 9.[^255-25] Separation from yttrium, the paper warns, will be difficult and will rest on small differences of solubility.
+The paper goes on to the properties. The oxide is to be a base stronger than alumina and weaker than magnesia; the sulfate less soluble than aluminum sulfate; the chloride EbCl³ a solid, decomposed by water more easily than MgCl², and probably less volatile than aluminum chloride. The salts should still be volatile enough for the spectroscope to detect them. Its numbers are these: “Da das Volum von CaCl² = 49 ist und von TiCl⁴ = 109, so wird das Volum von EbCl³ ungefähr 78 und seine Dichte ungefähr 2,0 sein.” (“Since the volume of CaCl² is 49 and that of TiCl⁴ 109, the volume of EbCl³ will be about 78 and its density about 2,0”; this book's translation.) And: “Das spec. Gewicht des Oxyds wird ungefähr 3,5 sein, das Volum ungefähr 39, weil das Volum von K²O = 35, Cu²O² = 36, sowie Ti²O⁴ = 40, Cr²O⁶ = 72.” (“The specific gravity of the oxide will be about 3,5, the volume about 39, because the volume of K²O is 35, of Cu²O² 36, of Ti²O⁴ 40, of Cr²O⁶ 72”; this book's translation.)[^255-24] The series runs along row 4, where one would expect the calcium oxide Ca²O² and not Cu²O². The page does not decide whether the symbol is a misprint. The metal is to be light, not volatile and hard to melt, with a specific gravity of about 3,0, “wahrscheinlich höher” (“probably higher”), because its volume must be about 15: the volumes of the metals in the even rows fall steadily from the first group, potassium 50, calcium 25, titanium and vanadium about 9.[^255-25] If yttrium really is the next element of the group and accompanies eka-boron, the paper says, the two will be hard to separate, by small differences in the solubility of salts or in the basic strength of the oxides.[^255-23]
+
+The paper says more. There is to be one stable oxide, Eb²O³, insoluble in alkalis, and it is doubtful whether it will drive ammonia from sal ammoniac. The oxide is to be an infusible powder that dissolves with difficulty in acids after ignition, gives water an alkaline reaction and does not fully neutralize strong acids. The carbonate is to be insoluble in water and to fall as a basic salt. The salts are to be colorless and to give gelatinous precipitates with KHO, K²CO³ and HNa²PO⁴, and few are to crystallize well. With potassium sulfate the sulfate is to form an alum-like double salt, hardly isomorphous with alum. The volatility of the chloride is to depend on its molecular formula: EbCl³ would be volatile, Eb²Cl⁶ and larger molecules not. The metal is to decompose water only on heating and incompletely, and to dissolve in acids with release of hydrogen.[^255-23][^255-24]
 
 
 <figure id="fig25-24" class="fig gallery">
@@ -1734,17 +1716,17 @@ $$\begin{aligned}
 \mathrm{Eb}:&\quad \tfrac14(40+48+11+88)=46.75.
 \end{aligned}$$
 
-Treating Ea and Es as two unknowns in two equations, $4a=65+s+27.3+113$ and $4s=a+75+28+118$, gives $a=69.48$ and $s=72.62$. Against the printed numbers, eka-aluminum comes out 1.3 to 1.5 high and eka-boron 2.75 high; eka-silicon is within 0.62 of 72. The mean rule does not give the printed 68, 44 and 72 exactly, for any of the three.
+Treating Ea and Es as two unknowns in two equations, $4a=65+s+27.3+113$ and $4s=a+75+28+118$, gives $a=69.48$ and $s=72.62$. Against the printed numbers, eka-aluminum comes out 1.3 to 1.5 high and eka-boron 2.75 high; eka-silicon is within 0.62 of 72. This book's mean of weights does not give the printed 68, 44 and 72 exactly, for any of the three; the paper does not print that mean as a general rule for weights.
 
-The arithmetic proportions that the author allows come nearer. Rearranged, $X':X=R':R$ read as equal differences is
+The arithmetic proportions that the author allows for the end rows and end groups come nearer when this book applies them here. On p. 96 the paper itself writes a proportion for eka-silicon, Es : Ti = Zn : Ca = As : V, and uses it for the basic properties of EsO².[^255-27] Rearranged, $X':X=R':R$ read as equal differences is
 
-$$R=R'+X-X'.\tag{25.249}$$
+$$R=R'+X-X'.\tag{25.247}$$
 
-With row $n-2$, eka-aluminum has $R'=$ Al = 27.3, $X=$ Zn = 65 and $X'=$ Mg = 24, which gives 68.3. Eka-silicon has Si = 28, As = 75 and P = 31, which gives 72. Eka-boron has B = 11, with Ca = 40 and Be = 9.4 giving 41.6, or with Ti = 48 and C = 12 giving 47; their mean is 44.3. The same proportion taken with row $n+2$ gives 66 for Ea, 71 for Es, and 41 or 46 for Eb. The observation that the lower-row proportion lands near 68, 72 and 44 is this book's, and it was made with those three numbers in view. The print does not say by what arithmetic it reached them. Each of the two proportions for the pair also has a second form, through the other neighbor. Eka-aluminum taken through eka-silicon and Si gives $27.3+72-28=71.3$, and eka-silicon taken through eka-aluminum and Al gives $28+68-27.3=68.7$. The forms quoted above are the ones that lean on a known element, zinc for Ea and arsenic for Es. With several rules and forms to choose from, an agreement found afterwards is weak evidence about which rule was used.
+With row $n-2$, eka-aluminum has $R'=$ Al = 27.3, $X=$ Zn = 65 and $X'=$ Mg = 24, which gives 68.3. Eka-silicon has Si = 28, As = 75 and P = 31, which gives 72. Eka-boron has B = 11, with Ca = 40 and Be = 9.4 giving 41.6, or with Ti = 48 and C = 12 giving 47; their mean is 44.3. The same proportion taken with row $n+2$ gives 66 for Ea, 71 for Es, and 41 or 46 for Eb. The observation that the proportion with the row above lands near 68, 72 and 44 is this book's, and it was made with those three numbers in view. The print does not say by what arithmetic it reached them. With several rules and forms to choose from, an agreement found afterwards is weak evidence about which rule was used.
 
 The row midpoint is a further candidate. For two unknowns side by side it is a coupled system, $2a=65+s$ and $2s=a+75$, whose solution is
 
-$$a=\frac{205}{3}=68.33\ldots,\qquad s=\frac{215}{3}=71.66\ldots,\tag{25.250}$$
+$$a=\frac{205}{3}=68.33\ldots,\qquad s=\frac{215}{3}=71.66\ldots,\tag{25.248}$$
 
 and these round to 68 and 72. It is a direct reading of “between Zn = 65 and As = 75”, and it agrees with the rule that part 8 found closest on known cells. The same caution applies.
 
@@ -1753,16 +1735,18 @@ and these round to 68 and 72. It is a direct reading of “between Zn = 65 and A
 | Printed, 1871 | 44 | 68 | 72 |
 | Row midpoint (Ea, Es coupled) | 44 | 68.33 | 71.67 |
 | Group midpoint | 49.5 | 70.15 | 73 |
-| Four neighbors (Es, Ea printed) | 46.75 | 69.325 | 72.25 |
+| Four neighbors, mean of weights (Es, Ea printed) | 46.75 | 69.325 | 72.25 |
 | Proportion, row above | 44.3 | 68.3 | 72 |
 
-The second part of the account treats eka-silicon through its likeness to titanium. The metal is to come from the oxide or the double fluoride by sodium, a dark gray substance hard to melt. “Das spec. Gewicht des Oxyds wird gegen 4,7 sein, entsprechend dem Volum, welches nach den Volumen von SiO² und SnO² zu urtheilen ungefähr = 22 sein wird.” (“The specific gravity of the oxide will be about 4,7, corresponding to a volume which, to judge by the volumes of SiO² and SnO², will be about 22”; this book's translation.) The oxide is to be a weak acid, more distinct than TiO². Then the chloride: “Das Ekasiliciumchlorid EsCl⁴ wird dagegen eine bei 100° siedende (wahrscheinlich etwas niedriger) flüchtige Flüssigkeit sein, weil SiCl⁴ bei 57° und SnCl⁴ bei 115° sieden.” (“Eka-silicon chloride EsCl⁴, on the other hand, will be a volatile liquid boiling at 100° (probably somewhat lower), because SiCl⁴ boils at 57° and SnCl⁴ at 115°”; this book's translation.) The midpoint of 57 and 115 is 86, a number that this book computes and the print does not give. The paper gives a density of about 1,9 at 0° and a volume of 113, between the volumes 112 and 115 of the silicon and tin chlorides, and an ethyl compound boiling at 160° with a density of about 0,96.[^255-27]
+The second part of the account treats eka-silicon through its likeness to titanium. The metal is to come from the oxide or the double fluoride by sodium, a dark gray metal hard to melt. “Das spec. Gewicht des Oxyds wird gegen 4,7 sein, entsprechend dem Volum, welches nach den Volumen von SiO² und SnO² zu urtheilen ungefähr = 22 sein wird.” (“The specific gravity of the oxide will be about 4,7, corresponding to a volume which, to judge by the volumes of SiO² and SnO², will be about 22”; this book's translation.) The oxide is to be a weak acid, more distinct than TiO². Then the chloride: “Das Ekasiliciumchlorid EsCl⁴ wird dagegen eine bei 100° siedende (wahrscheinlich etwas niedriger) flüchtige Flüssigkeit sein, weil SiCl⁴ bei 57° und SnCl⁴ bei 115° sieden.” (“Eka-silicon chloride EsCl⁴, on the other hand, will be a volatile liquid boiling at 100° (probably somewhat lower), because SiCl⁴ boils at 57° and SnCl⁴ at 115°”; this book's translation.) The midpoint of 57 and 115 is 86, a number that this book computes and the print does not give. The paper gives a density of about 1,9 at 0° and a volume of 113, between the volumes 112 and 115 of the silicon and tin chlorides, and an ethyl compound boiling at 160° with a density of about 0,96.[^255-27]
+
+The paper says more. The metal is to decompose steam only with difficulty, to act weakly on acids and more on alkalis, and on ignition to pass into a powdery oxide, hard to melt, which is to stand close to TiO² in appearance and reactions. A hydrate of the oxide soluble in acids is expected, but its solution is to decompose easily and give an insoluble metahydrate. There are to be double fluorides such as K²EsF⁶, isomorphous with those of silicon, titanium, zirconium and tin, with a potassium salt more soluble than the silicon salt; a fluoride that is not a gas; and a chloride whose boiling point gives a practical means of separating the element from titanium, since TiCl⁴ boils at 136°. The element is to give volatile organometallic compounds such as EsAe⁴. The basic properties of EsO² are to be weaker still than in TiO² and SnO², but more distinct than in SiO². The author gives eka-aluminum no separate account, because the analogies point to its likeness to eka-boron.[^255-27]
 
 #### 11. From weight to volume to density
 
 Each density in these paragraphs is tied to a volume. The atomic or molecular volume is $V=M/d$, with $M$ the atomic or formula weight and $d$ the density on the water scale, as in (25.189). Hence
 
-$$d=\frac{M}{V}.\tag{25.251}$$
+$$d=\frac{M}{V}.\tag{25.249}$$
 
 Of the three quantities, two are independent. The paper takes $M$ from the place and $V$ from the volumes of the neighbors, and so $d$ follows. The words “oder die Volume” (“or the volumes”) in the quotation say the same: density and volume are one prediction in two forms. A later measurement of both on one specimen, with $M$ known, tests one number, not two. The quotients are this book's.
 
@@ -1782,7 +1766,7 @@ The volumes are themselves interpolations, and they are of unequal firmness. For
 
 The error of the density follows from the errors of the other two. If the true values are $M(1+\mu)$ and $V(1+\nu)$, with $\nu>-1$, then the true density is $d\,(1+\mu)/(1+\nu)$, and its relative departure from the predicted $d$ is
 
-$$\frac{1+\mu}{1+\nu}-1=\frac{\mu-\nu}{1+\nu}.\tag{25.252}$$
+$$\frac{1+\mu}{1+\nu}-1=\frac{\mu-\nu}{1+\nu}.\tag{25.250}$$
 
 So an error of the same relative size and sign in weight and volume leaves the density right. A finding that checks the density alone therefore checks neither the weight nor the volume separately.
 
@@ -1790,7 +1774,7 @@ So an error of the same relative size and sign in weight and volume leaves the d
 
 The three described elements are not the only numbered places. In the pages that follow, the paper lists further gaps: Ekacäsium Ec = 175, Dwicäsium Dc = 220, Ekaniobium En = 146, Ekatantal Et = 235, and analogs of manganese, Ekamangan Em = 100 and Trimangan Tm = 190. A footnote says that ruthenium and osmium may occupy the last two places, if their highest oxides are R²O⁷.[^255-29]
 
-A prediction that names properties can fail in more ways than one that names a weight. For the three described elements there are separate observables: the weight from an analysis with a settled formula, a density, the boiling point of a volatile compound. For the others the paper gives a weight and a likeness. The test of all of them waits for a specimen, and the paper says where one might be sought for eka-silicon: in minerals that hold titanium, zirconium and niobium. Mendeleev also searched his own titanium chloride and reported: “Doch hat ein von mir angestellter Versuch im TiCl⁴ keinen Gehalt von unter 135° siedenden Körpern gezeigt.” (“But an experiment that I made showed in TiCl⁴ no content of bodies boiling below 135°”; this book's translation.)[^255-30]
+A prediction that names properties can fail in more ways than one that names a weight. For the three described elements there are separate observables: the weight from an analysis with a settled formula, a density, the boiling point of a volatile compound. For the others the paper gives a weight and a likeness. The test of all of them waits for a specimen, and the paper says where one might be sought for eka-silicon: in minerals that hold titanium, zirconium and niobium, and, in a footnote, probably also in minerals that hold arsenic and tin. Mendeleev also searched his own titanium chloride and reported: “Doch hat ein von mir angestellter Versuch im TiCl⁴ keinen Gehalt von unter 135° siedenden Körpern gezeigt.” (“But an experiment that I made showed in TiCl⁴ no content of bodies boiling below 135°”; this book's translation.)[^255-30]
 
 The paper then notes that a whole row, the ninth, and nearly a whole long period after cerium at 140 are empty, and that this can hardly be chance. It asks whether the number of elements is limited.[^255-31]
 
@@ -1868,7 +1852,7 @@ The French note writes the symbol as El. The table puts its properties beside wh
 | Barium carbonate | Precipitates the oxide | Precipitates the salts (1875) |
 | How it would be found | Probably by spectrum analysis | By spectrum analysis (1875) |
 
-Some rows need care. The two alums in the table are different salts, so the row counts neither for nor against. The barium carbonate reaction and the behavior of the sulfide had been printed by Lecoq on 20 September, two months before the French list appeared, and Mendeleev named the former among his grounds for the identification. They are therefore not tests of a statement made in November. The German print of the 1871 paper does give the weight, the density, the volume, easy reduction and precipitation of the sulfide by ammonium sulfide (§25.5).[^256-9]
+Some rows need care. The two alums in the table are different salts, so the row counts neither for nor against. The barium carbonate reaction and the behavior of the sulfide had been printed by Lecoq on 20 September, two months before the French list appeared, and so had the solubility of the hydrate in ammonia. Mendeleev named all three among his grounds for the identification: precipitation by hydrogen sulfide before zinc, precipitation by barium carbonate, and solubility of the hydrate in ammonia, together with the degree of volatility. These rows are therefore not tests of a statement made in November. The German print of the 1871 paper does give the weight, the density, the volume, easy reduction and precipitation of the sulfide by ammonium sulfide (§25.5).[^256-9]
 
 The chloride row shows what the list asked an analyst to do. With chlorine at 35.5 and the formula ElCl₃, the metal's share of the mass is
 
@@ -1883,9 +1867,9 @@ which gives the 39 percent of the note, and the remaining 61 percent is chlorine
 </figure>
 Lecoq answered in the issue of 6 December. The number of 22 November had reached him while he was preparing his own dispatch. He wrote that he had long occupied himself with questions of classification, had left ideas in sealed packets, and on first seeing the spectrum had at once calculated the equivalent of gallium by a spectral law of his own. The note prints no number for that calculation. He then added: “Je dois dire également que j'ignorais la description faite par M. Mendeleeff des propriétés supposées de son métal hypothétique : j'ajouterai même que cette ignorance m'a probablement été favorable”. I must also say that I did not know the description that M. Mendeleev had given of the supposed properties of his hypothetical metal; I will even add that this ignorance was probably favorable to me (this book's translation).[^256-10]
 
-His reason was chemical. Had he taken the predictions as a whole to be true, he wrote, he would have looked for gallium “dans les précipités formés par l'ammoniaque, et non, comme je l'ai fait, dans les solutions ammoniacales”, in the precipitates formed by ammonia and not, as he had done, in the ammoniacal solutions. The hypothetical metal was to have properties halfway between those of aluminum and indium, and the oxides of those two are nearly insoluble in ammonia. His conclusion was that without the particular method of this research neither Mendeleev's theories nor his own would have led to gallium for a long time.[^256-10]
+His reason was chemical. Had he taken the predictions as a whole to be true, he wrote, he would have looked for gallium “dans les précipités formés par l'ammoniaque, et non, comme je l'ai fait, dans les solutions ammoniacales”, in the precipitates formed by ammonia and not, as he had done, in the ammoniacal solutions. The hypothetical metal was to have properties halfway between those of aluminum and indium, and the oxides of those two are nearly insoluble in ammonia. His conclusion was that without the particular method of this research neither Mendeleev's theories nor his own would have led to gallium for a long time.[^256-10] In the same passage he granted the theory its worth. He wrote of «le mérite incontestable des idées théoriques de M. Mendeleeff (idées auxquelles je suis très-disposé à me rallier)», the incontestable merit of M. Mendeleev's theoretical ideas, ideas that he was much inclined to accept (this book's translation).[^256-10]
 
-The argument can be written as a balance. Let $m_{\rm s}$ be the mass of gallium that goes into the ammoniacal solution and $m_{\rm p}$ the mass that stays in the precipitate, and suppose that none is lost, so that $m_{\rm s}+m_{\rm p}=m_{\rm total}$. A spectral line from the solution shows $m_{\rm s}>0$. It fixes neither the ratio $m_{\rm s}/m_{\rm p}$ nor the value of $m_{\rm p}$, which may be large. A searcher who expected aluminum-like behavior would have examined the precipitate, and how much gallium he would have found there depends on that unknown ratio. His own footnote says where the doubt lies: the spectral reaction was so sensitive and the quantities so small that he might have overrated how soluble the oxide is, relative to other oxides. His counterfactual is a statement about what he would have done. No experiment tests it.[^256-10]
+The argument can be written as a balance. Let $m_{\rm s}$ be the mass of gallium that goes into the ammoniacal solution and $m_{\rm p}$ the mass that stays in the precipitate, and suppose that none is lost, so that $m_{\rm s}+m_{\rm p}=m_{\rm total}$. A spectral line from the solution shows $m_{\rm s}>0$. It fixes neither the ratio $m_{\rm s}/m_{\rm p}$ nor the value of $m_{\rm p}$, which may be large. A searcher who expected aluminum-like behavior would have examined the precipitate, and how much gallium he would have found there depends on that ratio, for which the prints give no figure. The note of 6 December does say that the precipitate formed by ammonia redissolves in large part in an excess, and that repeating the operation on the rest soon brings all the gallium into the ammoniacal solution. A first precipitate therefore still holds some gallium. His own footnote says where the doubt lies: the spectral reaction was so sensitive and the quantities so small that he might have overrated how soluble the oxide is, relative to other oxides. His counterfactual is a statement about what he would have done. No experiment tests it.[^256-10]
 
 What the exchange does establish is the order of the public acts. Lecoq's observation and first reactions were printed on 20 September, Mendeleev's identification on 22 November, and Lecoq's statement of ignorance on 6 December. The density, on which the two would be compared, had not yet been measured.
 
@@ -1922,7 +1906,7 @@ The first compares a value at 15 °C with a mean at 0 °C. The other two set the
 
 #### 5. The half gram
 
-In the issue of 18 September 1876, 140 days later, Lecoq had a little more than half a gram of pure gallium. He returned to May. He now described that sample as 6 centigrams, where the May note has 64 milligrams, and he repeated the comparison with aluminum and indium, this time giving their mean as 4.8, or as much as 5.1. The provisional value, he wrote, had seemed to agree well enough “avec une théorie plaçant ce métal entre l'indium et l'aluminium”, with a theory that put the metal between indium and aluminum. Mendeleev's calculations for a hypothetical body that seemed to correspond to gallium had given 5.9.[^256-13]
+In the issue of 18 September 1876, 140 days later, Lecoq had a little more than half a gram of pure gallium. He returned to May. He now described that sample as 6 centigrams, where the May note has 64 milligrams, and he repeated the comparison with aluminum and indium, this time giving their mean as 4.8, or as much as 5.1. The provisional value, he wrote, had seemed to agree well enough “avec une théorie plaçant ce métal entre l'indium et l'aluminium”, with a theory that put the metal between indium and aluminum. Mendeleev's calculations for a hypothetical body that seemed to correspond to gallium, at least by several of its properties, had given 5.9.[^256-13]
 
 Then he offered a cause of error: “Peut-être mon premier métal contenait-il des vacuoles remplies d'air ou d'eau.” Perhaps his first metal had contained small cavities filled with air or water. He did not know whether other causes had acted as well. Afterwards he heated the metal strongly and let it solidify in a dry atmosphere. The densities then came out higher, but still spread from 5.5 to 6.2 as long as the test portions weighed no more than a few centigrams.[^256-13]
 
@@ -2014,7 +1998,7 @@ This book can bound the effect of rounding. The formula (25.306) increases with 
 
 The two routes are different measurements with different errors, so the premises of (25.305) fail and no standard error follows. The honest summary of the spread is that the two numbers differ by 0.334, or lie 0.167 on either side of their mean.
 
-Lecoq argued that the mean is better than either: small losses of matter during the two operations “modifieraient en sens inverse la valeur de l'équivalent. La moyenne en serait très-peu affectée.” They would shift the equivalent in opposite directions, and the mean would be very little affected. The first half of the argument can be proved. A loss of oxide from the alum crucible lowers $\beta$ and therefore lowers $A$; a loss of oxide in the metal route lowers $m_{\rm ox}$ and raises $A$. A tenth of a milligram of oxide moves the first result by 0.020 and the second by 0.045. But the same proof exposes a gap, and pointing it out is this book's step. If losses of oxide were the chief errors, the alum value would lie *below* the metal value, with the true weight between them. The print has the alum above the metal by 0.334. Something other than such losses is therefore needed to explain the pair. The same derivatives hold for any error in the oxide mass: an excess of fixed matter left in both residues would raise the alum value and lower the metal value, which is the printed order. The page does not decide whether that happened. The cancellation that Lecoq described does not cover the difference by losses, and with shifts of 0.020 and 0.045 for equal masses even the cancellation of equal losses would be partial.[^256-16]
+Lecoq argued that the mean is better than either: small losses of matter during the two operations “modifieraient en sens inverse la valeur de l'équivalent. La moyenne en serait très-peu affectée.” They would shift the equivalent in opposite directions, and the mean would be very little affected. The first half of the argument can be proved. A loss of oxide from the alum crucible lowers $\beta$ and therefore lowers $A$; a loss of oxide in the metal route lowers $m_{\rm ox}$ and raises $A$. A tenth of a milligram of oxide moves the first result by 0.020 and the second by 0.045. But the same proof exposes a gap, and pointing it out is this book's step. If losses of oxide were the chief errors, the alum value would lie *below* the metal value, with the true weight between them. The print has the alum above the metal by 0.334. Something other than such losses is therefore needed to explain the pair. The same derivatives hold for any error in the oxide mass: an excess of fixed matter left in both residues would raise the alum value and lower the metal value, which is the printed order. The page does not decide whether that happened. Losses therefore do not explain the difference of 0.334, and because equal masses lost shift the two results by 0.020 and 0.045, even equal losses would cancel in part only.[^256-16]
 
 The formula of the oxide was the premise on which both numbers hang. In December 1875 Lecoq had inferred Ga₂O₃ from a few crystals that he believed to be the alum but could not analyze. In 1878 he noted that the oxide formed or kept at red heat in air is the same as that in the alum, and called it a sesquioxide. If the oxide were GaO, the same weighings of metal would give $A$ equal to two thirds of 69.698.[^256-17]
 
@@ -2033,7 +2017,7 @@ Set out as found minus predicted, the comparison for the quantities that have nu
 
 The volume is this book's quotient $69.865/5.935$. The melting point has no predicted number, and the oxide density, the chloride analysis and the action of water at red heat have no finding in the pages read. Of the rows, the atomic weight has the largest relative difference.
 
-The table of the German text could have given a closer weight. The following is hindsight, made with the found value in hand. The four neighbors of eka-aluminum used in §25.5, zinc 65, predicted eka-silicon 72, aluminum 27.3 and indium 113, have the mean 69.325, which misses 69.865 by 0.540. The premise is the use of the predicted 72; with arsenic at 75 in its place the mean is 70.075. The plain mean of zinc and arsenic is 70, which misses by −0.135. Both rules computed here from the table's numbers lie closer than 68 does, and the order of closeness, 70, then 69.325, then 68, holds against 69.698 alone and against 70.032 alone. The printed number was a judgment made with several analogies, and it was not the closest number that those neighbors could give.[^256-19]
+The table of the German text could have given a closer weight. The following is hindsight, made with the found value in hand. The four neighbors of eka-aluminum used in §25.5, zinc 65, predicted eka-silicon 72, aluminum 27.3 and indium 113, have the mean 69.325, which misses 69.865 by 0.540. The paper of 1871 states its rule of four neighbors for properties and writes a mean of weights for selenium only; to take that mean for this weight is this book's step. The premise is the use of the predicted 72; with arsenic at 75 in its place the mean is 70.075. The plain mean of zinc and arsenic is 70, which misses by −0.135. Both rules computed here from the table's numbers lie closer than 68 does, and the order of closeness, 70, then 69.325, then 68, holds against 69.698 alone and against 70.032 alone. The printed number was a judgment made with several analogies, and it was not the closest number that those neighbors could give.[^256-19]
 
 ### Consequence
 
@@ -2106,7 +2090,7 @@ Nilson had enriched the new earth by heating the mixed nitrates so far that part
 | 20; 0.53 | 0.5129 | 0.8765 | 112.85 | 112.8493 |
 | 21; 0.35 | 0.3298 | 0.5791 | 105.83 | 105.8323 |
 
-All six printed values recompute. The two determinations on deposit 13 have mean 127.64 and standard error 0.020, if they are independent readings on one specimen. Pooling the six would mix chemical change with repeatability: the later deposits are different mixtures, and $Q$ falls by 21.8 from the first line to the last. Nilson compared the last value with 132 for ytterbia. It had fallen by 26 units, and he said that ytterbia was still in it.
+All six printed values recompute. The two determinations on deposit 13 have mean 127.64 and standard error 0.02, if they are independent readings on one specimen. Pooling the six would mix chemical change with repeatability: the later deposits are different mixtures, and $Q$ falls by 21.8 from the first line to the last. Nilson compared the last value with 132 for ytterbia. It had fallen by 26 units, and he said that ytterbia was still in it.
 
 The five-figure masses limit the last value narrowly. $Q$ rises with $m_{\mathrm o}$ and falls with $m_{\mathrm s}$. Give each mass a half unit of its last digit, 0.00005 g, pair the smallest oxide with the largest sulfate and then the reverse. The result lies between 105.773 and 105.891, a range of 0.12 against the 59.9 that separates this value from Cleve's.
 
@@ -2128,12 +2112,12 @@ In this book's translation: it remains therefore to admit that the earth scandia
 <a href="img/nilson-1879-p648.jpg"><img src="img/nilson-1879-p648.jpg" alt="Comptes rendus, 1879, page 648: Nilson’s argument for the formula ScO². Look for the place that he proposes, between tin and thorium, with a weight between 160 and 180." width="1407" height="1904"></a>
 <figcaption><strong>Fig. 25.35.</strong> Comptes rendus, 1879, page 648: Nilson’s argument for the formula ScO². Look for the place that he proposes, between tin and thorium, with a weight between 160 and 180. <a href="https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1879-03-24_88_12/page/n23/mode/1up">Internet Archive</a></figcaption>
 </figure>
-The limits 160 and 180 can be traced to his previous page. There he wrote that the weight, computed for $\mathrm{ScO}$, was below 90, because the purest earth still held some ytterbia. Because the spectral lines of that earth were very sharp, he added that the weight would not be «notablement inférieur au minimum qu'on a atteint pour le moment», notably below the minimum reached so far (this book's translation). For $\mathrm{ScO}$ that minimum is $A=Q-16=89.83$. For $\mathrm{ScO_2}$ it is twice as large:
+The limit 180 can be traced to his previous page. There he wrote that the weight, computed for $\mathrm{ScO}$, was below 90, because the purest earth still held some ytterbia. Because the spectral lines of that earth were very sharp, he added that the weight would not be «notablement inférieur au minimum qu'on a atteint pour le moment», notably below the minimum reached so far (this book's translation). For $\mathrm{ScO}$ that minimum is $A=Q-16=89.83$. For $\mathrm{ScO_2}$ it is twice as large:
 
 $$A=2\,(105.8323-16)=179.66 .
 \tag{25.364}$$
 
-The upper limit 180 is this number. A lower limit of 160 allows the weight for $\mathrm{ScO}$ to fall to 80, or $Q$ to 96. That is this book's reading of the two pages; Nilson prints no computation of 160. The weak premise is the one about the lines. Sharp lines of the new element show that it is there. They do not show that the powder consists mainly of it.
+The upper limit 180 is this number. A lower limit of 160 allows the weight for $\mathrm{ScO}$ to fall to 80, or $Q$ to 96. That is this book's reading of the two pages; Nilson prints no computation of 160. The reading has a difficulty: 80 is 11 percent below 89.8, although he wrote that the weight would not be notably below the minimum. The weak premise is the one about the lines. Sharp lines of the new element show that it is there. They do not show that the powder consists mainly of it.
 
 Two things separate Nilson's place from a vacancy near 45: the specimen and the formula. Equation (25.363) lets us change one at a time. Cleve's purer specimen, treated in the next subsection, has $Q=45.94$.
 
@@ -2245,7 +2229,7 @@ The Academy heard Cleve on Monday 18 August 1879, 147 days after Nilson's sessio
 | L'oxyde doit être infusible, et il doit, après la calcination, se dissoudre dans les acides, quoique avec difficulté.<br>*The oxide must be infusible, and after calcination must dissolve in acids, though with difficulty.* | L'oxyde calciné est une poudre infusible, qui se dissout avec difficulté dans les acides.<br>*The calcined oxide is an infusible powder, which dissolves with difficulty in acids.* |
 | La densité de l'oxyde est environ 3,5.<br>*The density of the oxide is about 3.5.* | La densité de l'oxyde est égale à 3,8.<br>*The density of the oxide is equal to 3.8.* |
 
-The formulas with Na⁴CO³ and HNa²SO² on the left stand so on the page and are evidently misprints for those on the right. Two rows answer a prediction with a different experiment. The double salt was predicted with potassium sulfate and answered with ammonium sulfate; Cleve's own potassium salt holds two units of $\mathrm{K_2SO_4}$ and does not have the composition of alum. A prediction about water acting on the anhydrous chloride is answered by heating a crystallized one.
+The formulas in the two columns stand so on the page. Mendeleev's German text has K²CO³ and HNa²PO⁴ where the left column prints Na⁴CO³ and HNa²SO². The right column's HNa²SO⁴ is a misprint too: Cleve's own p. 421 gives the sodium phosphate as HNa²PO⁴.[^257-10] Two rows answer a prediction with a different experiment. The double salt was predicted with potassium sulfate and answered with ammonium sulfate; Cleve's own potassium salt holds two units of $\mathrm{K_2SO_4}$ and does not have the composition of alum. A prediction about water acting on the anhydrous chloride is answered by heating a crystallized one.
 
 The two numbers compare as follows, with the prediction in the denominator:
 
@@ -2262,7 +2246,7 @@ $$\frac{136}{3.5}=38.9,\qquad\frac{138}{3.8}=36.3 ,
 
 so the oxide takes 6.5% less room than predicted. The atomic weight agreed better than the density. Cleve's text calls 3,8 approximate and his table calls it equal; neither place gives a temperature or an uncertainty.
 
-According to the chronicle, Cleve wrote to Mendeleev the next day. In the Russian rendering that the editors print, the letter says «Ваш элемент экабор выделен. Это — скандий», your element eka-boron has been isolated. It is scandium. A draft of the reply, dated 31 August Old Style (12 September New Style), says «если скандий — экабор», if scandium is eka-boron, and names eka-silicon as the vacancy that remains in the closely packed series. A draft shows what Mendeleev was prepared to write, not what was delivered. The editors also state that Nilson accepted Cleve's identification in 1880.[^257-11]
+According to the chronicle, Cleve wrote to Mendeleev the next day. In the Russian rendering that the editors print, the letter says «Ваш элемент экабор выделен. Это — скандий, открытый Нильсоном весной этого года», your element eka-boron has been isolated. It is scandium, discovered by Nilson in the spring of this year. A draft of the reply, dated 31 August Old Style (12 September New Style), says «если скандий — экабор», if scandium is eka-boron, and names eka-silicon as the vacancy that remains in the closely packed series. A draft shows what Mendeleev was prepared to write, not what was delivered. The editors also state that Nilson accepted Cleve's identification in 1880.[^257-11]
 
 In 1889 the Faraday Lecture spoke of «the discovery of scandium, which, in Nilson's hands, confirmed the existence of the eka-boron». Nilson found the element. In the pages read for this section, the identification with eka-boron is Cleve's.[^257-12]
 
@@ -2298,7 +2282,7 @@ This is the measurement equation. They measured $c=0{,}2471$ for the oxide betwe
 | IV | 0.4066 | 3.74 | 5.61 |
 | Mean | 0.4084 | 3.73 | 5.64 |
 
-The head of the third column is printed with a digit that looks like a zero; the values show that 9,2 is meant. In run III the product is 3.69, not 3.61, and the printed mean 3,73 follows the wrong entry: the mean specific heat times 9.2 is 3.76. The error is one of computation and does not change the conclusion. The four values have a standard error of 0.0029, or 0.040 in the atomic heat at 13.8; the authors print no uncertainty.
+The head of the third column is printed with a digit that looks like a zero; the values show that 9,2 is meant. In run III the product is 3.69, not 3.61, and the printed mean 3,73 follows the wrong entry: the mean specific heat times 9.2 is 3.76. The error is one of computation and does not change the conclusion. In run I the product with 13.8 is 5.67 from the printed specific heat, against 5.68 printed, a difference that rounding can explain. The four values have a standard error of 0.0029, or 0.040 in the atomic heat at 13.8; the authors print no uncertainty.
 
 The rule of Dulong and Petit puts the product of atomic weight and specific heat near 6 (Chapter 12). The measured heat gives 5.64 with 13.8 and 3.76 with 9.2. Nilson and Pettersson concluded that beryllium must be taken as an analog of aluminum, with Be = 13,8 and the oxide Be²O³, «conformément à l'opinion toujours soutenue par Berzelius», as Berzelius had always held (this book's translation). There is no place in the table for such an element: 13.8 falls between carbon 12 and nitrogen 14, and a trivalent metal does not belong there. The French note does not name the table. The chronicle's editors quote from the authors' German paper of 1878, in Russian, that their view of the atomic weight and chemical nature of the metal «противоречит так называемому периодическому закону», contradicts the so-called periodic law (this book's translation from the Russian; the German was not seen).[^257-14]
 
@@ -2329,7 +2313,7 @@ Equal volumes of gases at one temperature and pressure hold equal numbers of mol
 $$M=28.87\,D .
 \tag{25.374}$$
 
-The four hot runs give $M=81.7\pm1.1$. The note computed the densities for four formulas.
+The four hot runs give $M=81.7\pm1.1$. The note computed the densities for four formulas. Its values correspond to a divisor near 28.88, and with 28.87 they would be higher by up to 0.003.
 
 | Formula | Atomic weight of Be | $M$ | Computed $D$ |
 |---|---:|---:|---:|
@@ -2338,7 +2322,7 @@ The four hot runs give $M=81.7\pm1.1$. The note computed the densities for four 
 | BeCl₃ | 13.65 | 120 | 4.155 |
 | Be₂Cl₆ | 13.65 | 240 | 8.310 |
 
-The measured mean lies 0.060, or 1.6 standard errors, above the value for BeCl₂ and 1.32 below that for BeCl₃. The inference can be put so that no formula has to be guessed. The equivalent of beryllium, the weight joined to one atom of chlorine, is 4.55, so the mass fraction of the metal in the chloride is $w=4.55/(4.55+35.45)=0.11375$.
+The measured mean lies 0.061, or 1.6 standard errors, above the value for BeCl₂ and 1.32 below that for BeCl₃. The inference can be put so that no formula has to be guessed. The equivalent of beryllium, the weight joined to one atom of chlorine, is 4.55, so the mass fraction of the metal in the chloride is $w=4.55/(4.55+35.45)=0.11375$.
 
 **Proposition** (this book's form of the argument). Suppose that the vapor at the temperature used consists of molecules of one kind, that Avogadro's rule holds, that no chlorine has been split off, and that atoms are not divided. Then the atomic weight of beryllium is at most
 
@@ -2381,7 +2365,7 @@ Scandium filled a vacancy with an oxide, a set of salts and an atomic weight. Th
 
 ### Situation
 
-On Saturday 6 February 1886, by the chronicle of Mendeleev’s life printed in 1984, Clemens Winkler discovered germanium.[^258-1] Winkler, born in Freiberg on 26 December 1838, had been professor of chemistry at the Freiberg Mining Academy since 1873.[^258-2] The starting point was a mineral. A. Weisbach had described it under the name argyrodite, from a pit near Freiberg called Himmelsfürst Fundgrube, and Th. Richter had found silver and sulfur as its main constituents, with a little mercury.[^258-3]
+On Saturday 6 February 1886, by the chronicle of Mendeleev’s life printed in 1984, Clemens Winkler discovered germanium.[^258-1] He named it germanium. When Quesneville asked him in print to call it ekasilicium instead, Winkler refused, and compared his choice with the name gallium.[^258-45] Winkler, born in Freiberg on 26 December 1838, had been professor of chemistry at the Freiberg Mining Academy since 1873.[^258-2] The starting point was a mineral. A. Weisbach had described it under the name argyrodite, from a pit near Freiberg called Himmelsfürst Fundgrube, and Th. Richter had found silver and sulfur as its main constituents, with a little mercury.[^258-3]
 
 The analysis did not close. Winkler reports that eight analyses of the mineral left a shortfall of a constant size, 7 percent. An element that obeyed the ordinary analytical scheme would have been caught, so the missing part had to be one that did not.[^258-4] He later printed a composition, obtained while his method for the new element was still defective: silver 74.72 percent, germanium 6.93, sulfur 17.13, iron 0.66, zinc 0.22 and mercury 0.31, together 99.97. Without the germanium entry the other five give 93.04, which leaves 6.96 percent to be accounted for.[^258-5]
 
@@ -2405,7 +2389,7 @@ Winkler wrote in the other direction too. The chronicle summarizes a letter of 2
 
 The change came within three days. The chronicle records under 17 February Old Style, Monday 1 March New Style, a telegram in which Mendeleev thanked Winkler for the news “что германий есть экасилиций” (this book’s translation: “that germanium is eka-silicon”).[^258-10] On 7 March Old Style, at a meeting of the chemists of the Russian Physical and Chemical Society under his chairmanship, a letter of Winkler’s was read, and Mendeleev showed the specimens of argyrodite that Winkler had sent and declared that the new element had turned out to be eka-silicon.[^258-10]
 
-The commentary of the chronicle gives the reason for the doubt. A place between antimony and bismuth would mean an atomic weight of 160 to 165, and on the reported properties Mendeleev proposed that germanium might also be an eka-cadmium of weight 155.[^258-11] A place below silicon meant about 72. These readings differ by more than a factor of two in the one number that a chemist could go and determine. To write *eka-silicon* was therefore to accept a set of numerical commitments that had been in print since 1871 (§25.5). Winkler had to obtain that weight from material whose compounds had already defeated several methods of analysis.
+The commentary of the chronicle puts numbers on the doubt. A place between antimony and bismuth would mean an atomic weight of 160 to 165, and on the reported properties Mendeleev proposed that germanium might also be an eka-cadmium of weight 155.[^258-11] A place below silicon meant about 72. These readings differ by more than a factor of two in the one number that a chemist could go and determine. To write *eka-silicon* was therefore to accept a set of numerical commitments that had been in print since 1871 (§25.5). Winkler had to obtain that weight from material whose compounds had already defeated several methods of analysis.
 
 
 <figure id="fig25-42" class="fig gallery">
@@ -2563,7 +2547,7 @@ The word *confirmed* has been used so far without a rule. The following is this 
 
 Condition 3 bears on the formula. A weight is an equivalent times a small whole number, and the number depends on the formula chosen (§25.3). For germanium the number 4 rests on the vapor density of part 4, which used no prediction. For scandium the weight 45 rests on a formula that §25.7 discusses. Condition 3 is then met for the equivalent and is weaker for the weight.
 
-Condition 4 needs a measure of error for a rule. §25.5 examines the rules of the table of 1871. Two are used here, computed by this book from the weights printed in that table. The **four-neighbor mean** takes the average of the two row neighbors and the two group neighbors. Its root-mean-square error over the 7 cells where it can be applied is 1.94. The **arithmetic proportion** takes a weight two rows up in the same group and adds the step found in the group to the left, $R=R'+X-X'$, with $R'$ two rows above $R$, $X$ the left neighbor of $R$ and $X'$ the left neighbor of $R'$. Its error over 15 cells is 1.07. These are the counts of §25.5, and Mendeleev printed neither.
+Condition 4 needs a measure of error for a rule. The paper of 1871 states a general rule for properties from four neighbors and writes a mean of weights for one element, selenium (§25.5). The two rules for weights used here are this book’s, computed from the weights printed in its second table. The **four-neighbor mean** takes the average of the two row neighbors and the two group neighbors. Its root-mean-square error over the 7 cells where it can be applied is 1.94. The **arithmetic proportion** takes a weight two rows up in the same group and adds the step found in the group to the left, $R=R'+X-X'$, with $R'$ two rows above $R$, $X$ the left neighbor of $R$ and $X'$ the left neighbor of $R'$. Its error over 15 cells is 1.07. These are the counts of §25.5, and Mendeleev printed neither count.
 
 The next table lists the three weights. The column headed *print* is the number of 1871 minus the found weight, the other two are what each rule gives minus the found weight.
 
@@ -2595,25 +2579,26 @@ For the other properties no spread of a rule exists, so condition 4 cannot grade
 | GeCl₄ boiling point, °C | 100 | 86 | +14 | 43/50 |
 | GeCl₄ density | 1.9 (0°) | 1.887 (18°) | +0.013 | 1887/1900 |
 | GeCl₄ volume | 113 | 113.3 | −0.3 | 1133/1130 |
+| GeEt₄ boiling point, °C | 160 | about 160 (1887) | 0 | 1 |
 
-The volume 113 of the chloride follows from its density 1.9 and weight, so the last row is not a test separate from the density. In percent of the found value the weight errors are −2.7 for gallium, −2.2 for scandium and −0.44 for germanium. The first gallium density of 4.7 was measured on 64 milligrams and was later replaced (§25.6); it is listed because a finding can be revised, and condition 3 does not protect against that.
+The volume 113 of the chloride follows from its density 1.9 and weight, so the volume row is not a test separate from the density. In percent of the found value the weight errors are −2.7 for gallium, −2.2 for scandium and −0.44 for germanium. The first gallium density of 4.7 was measured on 64 milligrams and was later replaced (§25.6); it is listed because a finding can be revised, and condition 3 does not protect against that.
 
-The agreements have a limit that the table makes visible. The errors of the three printed weights, 0.3 to 1.9, are of the same order as the errors of simple rules on known elements, 1.07 and 1.94. The weights confirm that the weights change smoothly across the table. They do not confirm any one formula for the change, since several formulas fit about equally. The stronger evidence is of another kind: at one empty place, several independent properties, here weight, density of the metal, density of the oxide and volatility of the chloride, turned out near the printed numbers; and places left empty were filled.
+The agreements have a limit that the table makes visible. The errors of the three printed weights, 0.3 to 1.9, are of the same order as the errors of simple rules on known elements, 1.07 and 1.94. The weights confirm that the weights change smoothly across the table. They do not confirm any one formula for the change, since several formulas fit about equally. The stronger evidence is of another kind: at one empty place, several independent properties, here weight, density of the metal, density of the oxide, volatility of the chloride and, in 1887, boiling point of the ethyl compound, turned out near the printed numbers; and places left empty were filled.
 
 
 <figure id="fig25-45" class="fig drawn">
-<a href="fig/found-predicted.svg"><img src="fig/found-predicted.svg" alt="Found divided by predicted for 14 quantities of gallium, scandium and germanium. Most lie within 3 percent of 1. The two gallium densities of May lie near 0.8, the boiling point of germanium chloride at 0.86, and the scandium oxide density at 1.09. A list below names what was open or not confirmed." width="600" height="1075"></a>
-<figcaption><strong>Fig. 25.45.</strong> Modern reconstruction of the table of this section, with a list of the open and unconfirmed entries. The ratio of two Celsius temperatures depends on the zero of the scale, so the boiling point ratio measures less than the others. </figcaption>
+<a href="fig/found-predicted.svg"><img src="fig/found-predicted.svg" alt="Found divided by predicted for 15 quantities of gallium, scandium and germanium. Most lie within 3 percent of 1. The two gallium densities of May lie near 0.8, the boiling point of germanium chloride at 0.86, and the scandium oxide density at 1.09. A list below names what was open or not confirmed." width="600" height="1075"></a>
+<figcaption><strong>Fig. 25.45.</strong> Modern reconstruction of the table of this section, with a list of the open and unconfirmed entries. The ratio of two Celsius temperatures depends on the zero of the scale, so the two boiling point ratios measure less than the others. </figcaption>
 </figure>
 #### 7. What did not come
 
-Condition 5 asks for the failures and the open entries too. The paper of 1871 also gave names and numbers to places for which the pages of the Faraday Lecture read here report no discovery: the vacancy at weight 100, an element Ec at 175 and Dc at 220 (§25.5). The pages of Winkler’s paper read for this section report no test of the predicted ethyl compound EsAe₄, which was to boil at 160° with density about 0.96, or of the potassium fluoride salt K₂EsF₆.[^258-23] Mendeleev printed no number for the melting point of eka-aluminum, so gallium’s low melting point tests nothing numerical (§25.6). In 1889 he added a new prediction in a footnote, dvi-tellurium, Dt, with atomic weight 212, a gray metal of density about 9.3 that forms an oxide DtO₃, and wrote that he foresaw such elements “not with the same certitude as before”. It was open.[^258-27]
+Condition 5 asks for the failures and the open entries too. The paper of 1871 also gave names and numbers to places for which the pages of the Faraday Lecture read here report no discovery: the vacancy at weight 100, an element Ec at 175 and Dc at 220 (§25.5). Two further properties named in 1871 were the subject of Winkler’s second paper, of 1887. Mendeleev had predicted an ethyl compound EsAe₄ that would boil at 160° with a density of about 0.96.[^258-23] Winkler prepared germanium ethyl, Ge(C₂H₅)₄, and its boiling point “in der That, wie vorhergesagt, zu etwa 160° gefunden wurde” (this book’s translation: “was in fact found to be about 160°, as predicted”). He did not measure its density. Drops of the liquid rose very slowly in water, and from this he inferred that the value must be very near 0.96; the density prediction therefore stays without a measurement. The measured vapor density, 8.50, did not agree with the calculated 6.51, and he offered no explanation. Mendeleev had also predicted a potassium fluoride salt K₂EsF₆, more soluble than the silicon salt. Winkler prepared K₂GeF₆. One part of it dissolved in 173.98 parts of water at 18° and in 34.07 parts at 100°, and he wrote that the salt confirmed the prediction “in geradezu glänzender Weise” (this book’s translation: “in a positively brilliant way”). The pages read give no figure of his for the silicon salt beside it.[^258-44] Mendeleev printed no number for the melting point of eka-aluminum, so gallium’s low melting point tests nothing numerical (§25.6). In 1889 he added a new prediction in a footnote, dvi-tellurium, Dt, with atomic weight 212, a gray metal of density about 9.3 that forms an oxide DtO₃, and wrote that he foresaw such elements “not with the same certitude as before”. It was open.[^258-27]
 
 Tellurium was the case in which the law asked a known number to change. Mendeleev had proposed in 1869 that its weight be 123 to 126 (§25.3), and his tables of 1871 print 125. The reason was its place between antimony and iodine. Bohuslav Brauner published a study in the *Journal of the Chemical Society* of 1889 that tested it. Before him the accepted value was 128: Berzelius had found 128.9 and 128.3, and von Hauer 127.9. With the newer weights Sb = 119.96 and I = 126.86, Brauner wrote that one might expect about 123.5; the midpoint of the two is 123.41.[^258-28]
 
 Brauner’s own results did not agree with one another. Analysis of the tetrabromide gave Te = 127.64 from 34.59027 g of the salt and 33.37355 g of silver, between 127.57 and 127.71 over the runs. That is above his iodine of 126.86. Analyses of the dibromide gave less bromine than 127.64 requires, 54.658 to 55.14 percent against his calculated 55.62 (recomputed, 55.61), and pointed to 130 to 133. The syntheses of the dioxide and the sulfate had given 125 to 126.[^258-29] He concluded, in italics, “*Tellurium is not a simple substance*”, and expected that “pure, real tellurium” remained to be discovered, with probably three elements in the mixture.[^258-30] He kept the law and doubted the element. His syntheses agreed with the law’s demand and his tetrabromide did not. He kept both results and denied that the sample was one substance.
 
-The lecture that Mendeleev had written for London states the tellurium case in one sentence: Brauner “has shown that the true atomic weight of tellurium is lower than that of iodine, being near to 125”.[^258-31] The paper of the same volume reports 127.64 from the tetrabromide and 125 to 126 from the syntheses, and concludes that the sample was a mixture. The pages of the paper read here do not state that the weight of tellurium is near 125. It adds that some further results went to the Chemical Society on 6 June 1889, two days after the lecture.[^258-30] No document read for this section says what Mendeleev knew of the tetrabromide figure, although the chronicle records a letter from Brauner in March 1886 about difficulties with the atomic weight of tellurium.[^258-10] Under the definition above, the correction of tellurium was not confirmed by 1889. Later knowledge: the order of the elements is that of nuclear charge, which puts tellurium before iodine, and argon, reported in 1895 with a weight near 40, before potassium, as Chapter 32 reports (§32.6).
+The lecture that Mendeleev had written for London states the tellurium case in one sentence: Brauner “has shown that the true atomic weight of tellurium is lower than that of iodine, being near to 125”.[^258-31] The paper of the same volume reports 127.64 from the tetrabromide and 125 to 126 from the syntheses, and concludes that the sample was a mixture. The pages of the paper read here do not state that the weight of tellurium is near 125. The paper adds that some further results went to the Chemical Society on 6 June 1889, two days after the lecture.[^258-30] The chronicle records a letter from Brauner in March 1886 about difficulties with the atomic weight of tellurium.[^258-10] It also records that Mendeleev met Brauner on 2 June 1889, two days before the lecture, and that on 3 June the two were in the laboratories of Ramsay and Crookes.[^258-33] No document read for this section says whether they spoke of tellurium, or what Mendeleev knew of the tetrabromide figure. Under the definition above, the correction of tellurium was not confirmed by 1889. Later knowledge: the order of the elements is that of nuclear charge, which puts tellurium before iodine, and argon, reported in 1895 with a weight near 40, before potassium, as Chapter 32 reports (§32.6).
 
 
 <figure id="fig25-46" class="fig gallery">
@@ -2700,8 +2685,8 @@ A letter can change its meaning from one section to another. The letters $A$ (at
 | $m$, $n$, $A_z$ | Numbers of atoms in an oxide; the candidate weight $zE$. |
 | $R$, $X$, $X'$, $Y$, $R'$, $R''$ | An element and its neighbors along the row and the group, as the print letters them. |
 | $w_-$, $w$, $w_+$, $\Delta^2w$, $\Delta^2_{\rm r}$, $\Delta^2_{\rm g}$ | Three successive numbers; second difference, also along the row and along the group. |
-| $f$, $g_c$, $c$, $t$, $x$, $h$, $M$, $\xi_\pm$, $a$, $b$, $A_-$, $A_+$, $v$ | Functions of position; curvature coefficient; position; spacing; bound on the second derivative; two positions and their weights; a middle value. |
-| $s$, $a$ | In (25.250), the weights of eka-silicon and eka-aluminum. |
+| $a$, $b$, $A_-$, $A_+$, $v$ | Two positions in a sequence and their weights; a middle value. |
+| $s$, $a$ | In (25.248), the weights of eka-silicon and eka-aluminum. |
 | $M$, $V$, $d$, $\mu$, $\nu$ | Formula weight; atomic or molecular volume; density relative to water; relative errors of weight and volume. |
 
 ### §25.6
@@ -2721,6 +2706,7 @@ A letter can change its meaning from one section to another. The letters $A$ (at
 | Symbols | Meaning in this section |
 |---|---|
 | $m_{\mathrm o}$, $m_{\mathrm s}$, $Q$, $u$ | Masses of oxide and sulfate; $80m_{\mathrm o}/(m_{\mathrm s}-m_{\mathrm o})$; mass that one unit of formula weight stands for. |
+| $m_{\mathrm O}$, $m_{\mathrm{Sc}}$ | Masses of oxygen and of scandium in a quantity of oxide. |
 | $a$, $b$, $f$, $Q_s$, $Q_y$ | Numbers of atoms in the oxide; share of scandia in a mixed earth; values of $Q$ for scandia and ytterbia. |
 | $d$, $D$, $M$, $m$, $V$, $\rho_{\rm air}$ | Density relative to water; vapor density relative to air; molecular weight; mass of chloride; volume of gas; density of air. |
 | $c_{\rm s}$, $c_{\rm i}$, $w_{\rm i}$, $w$, $k$, $t$ | Specific heats and mass fractions; mass fraction of beryllium in the chloride; number of beryllium atoms; temperature (°C). |
@@ -2743,7 +2729,7 @@ A letter can change its meaning from one section to another. The letters $A$ (at
 - **§25.5.** The Russian original of 1871 was not read. The first print of the German text was not compared sentence by sentence. The date of issue of the supplement volume was not found.
 - **§25.6.** The Russian paper of 1871 and Lecoq's later paper on the spectrum of gallium were not opened.
 - **§25.7.** The *Berichte* 11 (1878), pp. 381 and 872, *Chemical News* 51, Nilson's papers in *Berichte* 12 and *Comptes rendus* 91, and Cleve's memoir were not opened. The language of Cleve's letter to Mendeleev was not determined, and no source for the date of Nilson's death was opened.
-- **§25.8.** Winkler's second paper (*Journal für praktische Chemie* 36, 1887) and Newlands's print of 1864 were not opened for this section. The death dates of Lecoq, Nilson, Newlands and Odling were not checked.
+- **§25.8.** Newlands's print of 1864 was not opened for this section. Of Winkler's second paper (*Journal für praktische Chemie* 36, 1887), the pages on the potassium fluoride salt and the ethyl compound were read. For this section the death dates of Nilson, Newlands and Odling were not checked; Lecoq's is given in §25.6.
 
 ## Problems
 
@@ -2755,7 +2741,7 @@ A letter can change its meaning from one section to another. The letters $A$ (at
 
 **Problem 25.4. Descents and inversions (§25.4).** The sixth vertical series of the German table of 1869 reads, from the top, 180, 182, 186, 197.4, 198, 199, 200, 197, 210, 204, 207. Count its descents and its inversions. What is the smallest number of entries to remove so that no inversion remains?
 
-**Problem 25.5. Two group midpoints (§25.5).** With the weights of Table II, compute the group midpoint for calcium (between Be = 9.4 and Sr = 87) and for selenium (between S = 32 and Te = 125). What do the errors say about the steps?
+**Problem 25.5. Two group midpoints (§25.5).** The paper states a rule for properties and writes a mean of weights for selenium only; this book applies means to other weights. With the weights of Table II, compute the group midpoint for calcium (between Be = 9.4 and Sr = 87) and for selenium (between S = 32 and Te = 125). What do the errors say about the steps?
 
 **Problem 25.6. A second alum (§25.6).** A second worker ignites 2.0000 g of the gallium ammonium alum and obtains 0.3790 g of oxide. (a) Find $A$ by (25.306). (b) By how much does an error of 0.1 mg in the oxide change $A$? (c) The crystals lose water before they are weighed. Does $A$ come out higher or lower?
 
@@ -2775,7 +2761,7 @@ Row 1, column 1 to 2: $7+(-1)-0=6$.
 Row 1, column 2 to 3: $7+0-(-1)=8$.
 The cell in column 1 lies in one step only, because it has no left neighbor. So three steps change, and $49-3=46$ steps remain 7.
 
-**Solution 25.3.** Count the list from H as place 1. O is in place 7, S in place 14, Se in place 33 and Te in place 53. The spacings are $14-7=7$, $33-14=19$ and $53-33=20$. The halogens F, Cl, Br, I stand at places 8, 15, 34, 52, with spacings 7, 19 and 18. The two families agree at the first two steps. At the third, oxygen's spacing is one place more than 19 and the halogens' is one place less, because tellurium stands after iodine in the order of weight. With the two exchanged, both spacings would be 19.
+**Solution 25.3.** Count the list from H as place 1. O is in place 7, S in place 14, Se in place 33 and Te in place 53. The spacings are $14-7=7$, $33-14=19$ and $53-33=20$. The halogens F, Cl, Br, I stand at places 8, 15, 34, 52, with spacings 7, 19 and 18. The two families agree at the first two steps. At the third, oxygen's spacing is one place more than 19 and the halogens' is one place less, because tellurium stands after iodine in the order of weight. With the two exchanged, both spacings would be 19. That list would not be in the order of the printed weights 128 and 127.
 
 **Solution 25.4.** A descent is a fall between neighbors. The falls are 200 to 197 and 210 to 204: two descents. An inversion is any earlier entry that exceeds a later one. The entries 197.4, 198, 199 and 200 exceed the later 197: four inversions. The entry 210 exceeds the later 204 and 207: two inversions. No other pair is out of order, so there are six. Remove 197 and 210. The rest, 180, 182, 186, 197.4, 198, 199, 200, 204, 207, rises throughout. One removal cannot be enough, because the two descents share no entry.
 
@@ -2833,15 +2819,15 @@ The cell in column 1 lies in one step only, because it has no left neighbor. So 
 
 [^252-1]: Type D, the author's later reprint. John A. R. Newlands, *On the Discovery of the Periodic Law* (London, 1884), “On Relations among the Equivalents”, headed as from *Chemical News* 7, p. 70, 7 February 1863; [pp. 1–2](https://archive.org/details/ondiscoveryperi00newlgoog/page/n13/mode/1up). The first printing was not found. That it was signed with initials is stated in Newlands's letter of 1864, reprinted [p. 6](https://archive.org/details/ondiscoveryperi00newlgoog/page/n18/mode/1up).
 [^252-2]: Type D. *Chemical News* 13, [p. 113](https://archive.org/details/chemicalnewsand48unkngoog/page/n123/mode/1up), 9 March 1866, “Chemical Society. Thursday, March 1”.
-[^252-3]: Type H, secondary. [*Oxford Dictionary of National Biography*, entry for Newlands](https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581443053), consulted as a summary: born 26 November 1837; consulting analyst from 1864; chief chemist in James Duncan's sugar refinery from 1868.
+[^252-3]: Type H, secondary. [*Oxford Dictionary of National Biography*, entry for Newlands](https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581443053), consulted as a summary: born 26 November 1837 in Southwark; consulting analyst from 1864; chief chemist in James Duncan's sugar refinery from 1868.
 [^252-4]: Type D, reprint. The same collection, [p. 9](https://archive.org/details/ondiscoveryperi00newlgoog/page/n21/mode/1up): “a slight alteration must be made, owing to the atomic weight of cæsium having been raised. The relations, then, will be thus”. The sums that follow include $2\,{\rm Li}+3\,{\rm K}={\rm Cs}$, $14+117=131$, and the same page takes the weight of cesium as 133.
-[^252-5]: Type D, reprint. The same collection, from *Chemical News* 10, p. 59, 30 July 1864, [pp. 5–7](https://archive.org/details/ondiscoveryperi00newlgoog/page/n17/mode/1up); the letter is signed 12 July on [p. 10](https://archive.org/details/ondiscoveryperi00newlgoog/page/n22/mode/1up). The words on eight: “in all the above differences the number eight occurs but once, and we never meet with a multiple of eight”.
+[^252-5]: Type D, reprint. The same collection, from *Chemical News* 10, p. 59, 30 July 1864, [pp. 5–7](https://archive.org/details/ondiscoveryperi00newlgoog/page/n17/mode/1up); the letter is signed 12 July on [p. 10](https://archive.org/details/ondiscoveryperi00newlgoog/page/n22/mode/1up). Page 7 has yttrium 64 and zinc 65. The words on eight: “in all the above differences the number eight occurs but once, and we never meet with a multiple of eight”.
 [^252-6]: Type D, reprint. The same letter, [p. 8](https://archive.org/details/ondiscoveryperi00newlgoog/page/n20/mode/1up): the table of groups, the sentences after it and the remarks on Group III; the sentence on indium is on [p. 10](https://archive.org/details/ondiscoveryperi00newlgoog/page/n22/mode/1up).
 [^252-7]: Type D, reprint. The same collection, from *Chemical News* 10, p. 94, 20 August 1864, [pp. 11–12](https://archive.org/details/ondiscoveryperi00newlgoog/page/n23/mode/1up). The reprint dates the letter 8 August 1864.
 [^252-8]: Type D. John A. R. Newlands, “On the Law of Octaves”, letter dated 8 August 1865, *Chemical News* 12, [p. 83](https://archive.org/details/chemicalnewsand00sgoog/page/n403/mode/1up), 18 August 1865. It has the note: “Where two elements happen to have the same equivalent, both are designated by the same number.”
 [^252-9]: Type D, a report in the third person. *Chemical News* 13, [p. 113](https://archive.org/details/chemicalnewsand48unkngoog/page/n123/mode/1up). The print gives the initials “G. F. Foster” and the titles “Professor” and “Dr.”.
 [^252-10]: Type D. John A. R. Newlands, “On the ‘Law of Octaves’”, letter dated 14 March, *Chemical News* 13, [p. 130](https://archive.org/details/chemicalnewsand48unkngoog/page/n140/mode/1up), 16 March 1866.
-[^252-11]: Type H, secondary. [*Oxford Dictionary of National Biography*, entry for Odling](https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581524035), consulted as a summary: born 5 September 1829; Guy's Hospital; demonstrator of chemistry there in 1850; Waynflete Professor at Oxford from 1872.
+[^252-11]: Type H, secondary. [*Oxford Dictionary of National Biography*, entry for Odling](https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/581524035), consulted as a summary: born 5 September 1829 in Southwark; Guy's Hospital; demonstrator of chemistry there in 1850; Waynflete Professor at Oxford from 1872.
 [^252-12]: Type D. William Odling, “On the Proportional Numbers of the Elements”, *Quarterly Journal of Science* 1 (October 1864), pp. 642–648; [p. 643](https://archive.org/details/sim_journal-of-science_1864-10_1_4/page/n56/mode/1up). Raised decimal points of the print are written here as points.
 [^252-13]: Type D. Odling, [p. 644](https://archive.org/details/sim_journal-of-science_1864-10_1_4/page/n57/mode/1up): both difference tables and both statements on intermediate elements.
 [^252-14]: Type D. Odling, [p. 645](https://archive.org/details/sim_journal-of-science_1864-10_1_4/page/n58/mode/1up).
@@ -2870,7 +2856,7 @@ The cell in column 1 lies in one step only, because it has no left neighbor. So 
 
 [^253-6]: Type H. Chronicle, pp. 31–34.
 
-[^253-7]: Type H. Chronicle, pp. 48–50, 59 and 73 (page images of pp. 48, 49, 59 and 73; p. 50 in the machine text of the scan).
+[^253-7]: Type H. Chronicle, pp. 48–50, 59 and 73 (page images of pp. 48, 49, 50, 59 and 73).
 
 [^253-8]: Type H for the journey and the letter: Chronicle, [p. 63](https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=64), which dates the letter 7 September and marks it New Style (other historians give the date as Old Style, and this book leaves it open), and cites *С.-Петербургскія вѣдомости*, 2 November 1860, no. 238. The letter was not read. Type R for the quotation: D. Mendeléeff, “The Periodic Law of the Chemical Elements”, *Journal of the Chemical Society* 55 (1889), pp. 634–656, [p. 636](https://archive.org/details/sim_journal-of-the-chemical-society-transactions_1889_55/page/n651/mode/1up).
 
@@ -2914,7 +2900,7 @@ The cell in column 1 lies in one step only, because it has no left neighbor. So 
 
 [^253-28]: Type D. “Соотношеніе”, footnote on p. 76, signed “5 Апрѣля 1869 года. Д. М.”, page image. The Chronicle, p. 110, places Savchenkov's remark at the meeting of 3 April.
 
-[^253-29]: Type D. D. Mendelejeff, *Berichte der deutschen chemischen Gesellschaft* 13 (1880), [p. 1797](https://zenodo.org/records/1425208), footnote 3, page image. The footnote writes “un système” as “une système” and “d’après” as “d’aprés”. It places the table at p. 406 of the *Zeitschrift für Chemie* of 1869; the table examined for §25.4 is on p. 405.
+[^253-29]: Type D. D. Mendelejeff, *Berichte der deutschen chemischen Gesellschaft* 13 (1880), [p. 1797](https://zenodo.org/records/1425208), footnote 3, page image. The footnote writes “un système” as “une système” and “d’après” as “d’aprés”; it prints “fractions” where the sense calls for “fonctions”. It places the table at p. 406 of the *Zeitschrift für Chemie* of 1869; the table examined for §25.4 is on p. 405.
 
 
 
@@ -2948,7 +2934,7 @@ The cell in column 1 lies in one step only, because it has no left neighbor. So 
 
 [^254-15]: Type D. L. Meyer, "Zur Geschichte der periodischen Atomistik", *Berichte* 13 (1880), pp. 259–265, [page images](https://zenodo.org/records/1425204): pp. 259, 261, 263, 265.
 
-[^254-16]: Type D. Mendelejeff, *Berichte* 13, [pp. 1796–1804](https://zenodo.org/records/1425208): p. 1796 (receipt, translator), p. 1797, p. 1800 footnote 1 (indium), p. 1803 (offprint), p. 1804 (date).
+[^254-16]: Type D. Mendelejeff, *Berichte* 13, [pp. 1796–1804](https://zenodo.org/records/1425208): p. 1796 (receipt, translator), p. 1797, p. 1798 footnotes 2 and 3 (single series, rows), p. 1800 footnote 1 (indium), p. 1801 footnote 2 (the graph), p. 1803 (offprint), p. 1804 (date).
 
 [^254-17]: Type D. Ibid., pp. 1801–1803; the quoted list is on p. 1801, with "Gesetztes" as printed. An item of Meyer at *Berichte* 13, p. 2043, is cited in Seubert's note in K68 (secondary, read in the machine text of the scan); the page was not opened.
 
@@ -2964,7 +2950,7 @@ The cell in column 1 lies in one step only, because it has no left neighbor. So 
 
 [^255-4]: Type D. Ibid., [p. 72](https://archive.org/details/dasnatrlichesys00seubgoog/page/n74/mode/1up) and [p. 73](https://archive.org/details/dasnatrlichesys00seubgoog/page/n75/mode/1up), page images. The footnote mark 59 after “Dampfdichte” is omitted from the quotation.
 
-[^255-5]: Type D. Ibid., [p. 74](https://archive.org/details/dasnatrlichesys00seubgoog/page/n76/mode/1up).
+[^255-5]: Type D. Ibid., [pp. 73](https://archive.org/details/dasnatrlichesys00seubgoog/page/n75/mode/1up) and [74](https://archive.org/details/dasnatrlichesys00seubgoog/page/n76/mode/1up).
 
 [^255-6]: Type D. Ibid., [p. 74](https://archive.org/details/dasnatrlichesys00seubgoog/page/n76/mode/1up) and [p. 75](https://archive.org/details/dasnatrlichesys00seubgoog/page/n77/mode/1up). On p. 74 the editor marks that for 76 the word “erste” should read “zweite”.
 
@@ -2994,7 +2980,7 @@ The cell in column 1 lies in one step only, because it has no left neighbor. So 
 
 [^255-19]: Type D. Ibid., [p. 66](https://archive.org/details/dasnatrlichesys00seubgoog/page/n68/mode/1up).
 
-[^255-20]: Type D. Ibid., [p. 67](https://archive.org/details/dasnatrlichesys00seubgoog/page/n69/mode/1up). The quotation omits a footnote mark after “S,”. The mean with 128 is this book's arithmetic.
+[^255-20]: Type D. Ibid., [p. 67](https://archive.org/details/dasnatrlichesys00seubgoog/page/n69/mode/1up). The quotation omits a footnote mark after “S,”. The reprint's editor notes that the first printing of 1871, p. 165, has Sn where the text has S. The mean with 128 is this book's arithmetic.
 
 [^255-21]: Type D. Ibid., [p. 91](https://archive.org/details/dasnatrlichesys00seubgoog/page/n93/mode/1up).
 
@@ -3012,9 +2998,9 @@ The cell in column 1 lies in one step only, because it has no left neighbor. So 
 
 [^255-28]: Type D. Ibid., pp. 94–96; the densities of Al and In are on pp. 75–76, [p. 76](https://archive.org/details/dasnatrlichesys00seubgoog/page/n78/mode/1up). The means and quotients are this book's arithmetic.
 
-[^255-29]: Type D. Ibid., [p. 98](https://archive.org/details/dasnatrlichesys00seubgoog/page/n100/mode/1up).
+[^255-29]: Type D. Ibid., [pp. 98](https://archive.org/details/dasnatrlichesys00seubgoog/page/n100/mode/1up) and [99](https://archive.org/details/dasnatrlichesys00seubgoog/page/n101/mode/1up).
 
-[^255-30]: Type D. Ibid., [p. 97](https://archive.org/details/dasnatrlichesys00seubgoog/page/n99/mode/1up).
+[^255-30]: Type D. Ibid., [p. 97](https://archive.org/details/dasnatrlichesys00seubgoog/page/n99/mode/1up) and, for the footnote on arsenic and tin, [p. 98](https://archive.org/details/dasnatrlichesys00seubgoog/page/n100/mode/1up).
 
 [^255-31]: Type D. Ibid., [p. 99](https://archive.org/details/dasnatrlichesys00seubgoog/page/n101/mode/1up).
 
@@ -3038,7 +3024,7 @@ The cell in column 1 lies in one step only, because it has no left neighbor. So 
 
 [^256-9]: Type D. Mendeleev's paper of 1871 in the German text, read in the reprint edited by Seubert (1895), [pp. 94–95](https://archive.org/details/dasnatrlichesys00seubgoog/page/n96/mode/1up).
 
-[^256-10]: Type D. Lecoq, *Comptes rendus* 81 (1875), [pp. 1104–1105](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1875-12-06_81_23/page/n40/mode/1up), with the footnote on p. 1105.
+[^256-10]: Type D. Lecoq, *Comptes rendus* 81 (1875), [pp. 1104–1105](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1875-12-06_81_23/page/n40/mode/1up), with the footnote on p. 1105. The behavior of the precipitate with ammonia is point 3 on [p. 1102](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1875-12-06_81_23/page/n38/mode/1up).
 
 [^256-11]: Type D. Lecoq, “Nouvelles recherches sur le gallium”, *Comptes rendus* 82 (1876), pp. 1036–1037, issue dated 1 May, [p. 1036](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1876-05-01_82_18/page/n29/mode/1up). The yield per metric ton is this book's quotient of 10 centigrams by 431 kilograms. The note of 6 March was opened at the same sitting, p. 1037.
 
@@ -3080,7 +3066,7 @@ The cell in column 1 lies in one step only, because it has no left neighbor. So 
 
 [^257-9]: Type D. The procedure: D. Mendelejeff, “Die periodische Gesetzmässigkeit der chemischen Elemente” (1871), in Lothar Meyer and D. Mendelejeff, *Das natürliche System der chemischen Elemente*, ed. K. Seubert, Ostwalds Klassiker 68 (1895), [p. 74](https://archive.org/details/dasnatrlichesys00seubgoog/page/n76/mode/1up): «Eine von diesen Zahlen, und zwar die Eⁿ, welche einer im System noch unbesetzten Stelle und zugleich den atomanalogen Verhältnissen des Elementes entspricht, drückt dessen wahres Atomgewicht aus.» (One of these numbers, namely the product Eⁿ that corresponds to a place still unoccupied in the system and also to the atom-analogies of the element, expresses its true atomic weight; this book's translation.) The table is [p. 56](https://archive.org/details/dasnatrlichesys00seubgoog/page/n58/mode/1up).
 
-[^257-10]: Type D. Cleve, pp. [421](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1879-08-18_89_7/page/n32/mode/1up) and [422](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1879-08-18_89_7/page/n33/mode/1up), page images. His footnote cites *Annalen der Chemie und Pharmacie*, Supplementband VIII, p. 133. The quoted words on the announcement are on p. 421.
+[^257-10]: Type D. Cleve, pp. [421](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1879-08-18_89_7/page/n32/mode/1up) and [422](https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1879-08-18_89_7/page/n33/mode/1up), page images. His footnote cites *Annalen der Chemie und Pharmacie*, Supplementband VIII, p. 133. The quoted words on the announcement and the sodium phosphate HNa²PO⁴ are on p. 421. Mendeleev's wording is in the German text of 1871, reprint of 1895, [p. 93](https://archive.org/details/dasnatrlichesys00seubgoog/page/n95/mode/1up).
 
 [^257-11]: Type D excerpts in a Type H account. *Letopis’*, [p. 191](https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=192) for the date of Cleve's letter, [p. 199](https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=200), commentary, for its words, the draft and the statement on Nilson in 1880. The language of Cleve's letter was not checked. Nilson's own publication of 1880 was not seen.
 
@@ -3166,7 +3152,7 @@ The cell in column 1 lies in one step only, because it has no left neighbor. So 
 
 [^258-32]: Type D. Mendeléeff, [p. 634](https://archive.org/details/sim_journal-of-the-chemical-society-transactions_1889_55/page/n649/mode/1up): “delivered before the Fellows of the Chemical Society in the Theatre of the Royal Institution, on Tuesday, June 4th, 1889.”
 
-[^258-33]: Type H. *Letopis’*, [p. 282](https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=283), entries “Июнь, *4” and “Июнь, *6”, and [p. 306](https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=307), footnote 12: “Лекция «Периодическая законность химических элементов» была прочитана Дж. Дьюаром *4 июня 1889 г.” (this book’s translation: “The lecture ‘The periodic regularity of the chemical elements’ was read by J. Dewar on 4 June 1889”).
+[^258-33]: Type H. *Letopis’*, [p. 282](https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=283), entries “Июнь, *2”, “Июнь, *3”, “Июнь, *4” and “Июнь, *6”, and [p. 306](https://imwerden.de/pdf/letopis_zhizni_i_deyatelnosti_mendeleeva_1984__ocr.pdf#page=307), footnote 12: “Лекция «Периодическая законность химических элементов» была прочитана Дж. Дьюаром *4 июня 1889 г.” (this book’s translation: “The lecture ‘The periodic regularity of the chemical elements’ was read by J. Dewar on 4 June 1889”).
 
 [^258-34]: Type R. Mendeléeff, [p. 638](https://archive.org/details/sim_journal-of-the-chemical-society-transactions_1889_55/page/n653/mode/1up).
 
@@ -3187,5 +3173,9 @@ The cell in column 1 lies in one step only, because it has no left neighbor. So 
 [^258-42]: Type H, secondary. [Annales des Mines, notice of A.-E. Béguyer de Chancourtois](https://www.annales.org/archives/x/chancourtois.html).
 
 [^258-43]: Type D. Winkler, [p. 227](https://archive.org/details/sim_journal-fuer-praktische-chemie-1834_1886_34/page/n236/mode/1up): “Ge = 72,32”, “4 J = 506,12”, sum “578,44”.
+
+[^258-44]: Type D. C. Winkler, “Mittheilungen über das Germanium”, *Journal für praktische Chemie*, second series, 36 (1887), pp. 199, 201, 206 and 207, [scan](https://opac.geologie.ac.at/ais312/dokumente/Winkler_1887_Germanium.pdf).
+
+[^258-45]: Type D. Winkler, [p. 184](https://archive.org/details/sim_journal-fuer-praktische-chemie-1834_1886_34/page/n193/mode/1up), with [p. 177](https://archive.org/details/sim_journal-fuer-praktische-chemie-1834_1886_34/page/n186/mode/1up).
 
 

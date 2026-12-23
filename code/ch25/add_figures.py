@@ -42,7 +42,7 @@ engine.ANCHORS = {
     "lecoq-1878-p942.jpg": "<#### 7. The atomic weight, April 1878",
     "nilson-1879-p647.jpg": "<#### 1. Two spectra in one field",
     "nilson-1879-p646.jpg": "<#### 3. Six weighings",
-    "nilson-1879-p648.jpg": "~The limits 160 and 180",
+    "nilson-1879-p648.jpg": "~The limit 180 can be",
     "cleve-1879-p420.jpg": "<#### 5. Cleve changes the specimen and the formula",
     "cleve-1879-p421.jpg": "<#### 7. One vacant place",
     "cleve-1879-p422.jpg": "<#### 7. One vacant place",
@@ -110,7 +110,7 @@ engine.DRAWN = {
         "Modern reconstruction of the numbers of 1 March 1866, set out by the remainder on division by 7, not by the columns of the printed table. Each shape marks one of seven family sets of this book. The heavy frames are the eight cells that Newlands moved off their place."),
     "newlands-permutations.svg": (2, "~The same count on the numbers of 1865",
         "A histogram of the count S over 100,000 random assignments. The counts lie between about 3 and 32, most near 13. A broken vertical line far to the right marks the value 58 of the printed table.",
-        "Modern reconstruction. The wide family list: the count S in 100,000 random assignments of the labels, with the seed of the section’s script, and the count 58 of the table of 1866. No drawing exceeded 32."),
+        "Modern reconstruction. The wide family list: the count S in 100,000 random assignments of the labels, with a fixed seed, and the count 58 of the table of 1866. No drawing exceeded 32."),
     "weight-order-1869.svg": (3, "<#### 7. Tellurium stands before iodine",
         "The 66 entries of the Russian table listed in order of weight in three columns, with the alkali metals, halogens and oxygen family marked by squares, triangles and circles. The three marks follow one another in groups. A detail shows iodine and tellurium in the two orders.",
         "Modern reconstruction. The entries of the Russian table of 1869 in order of weight, with the print’s symbols and weights; equal weights are ordered by line. Oxygen family, halogen and alkali metal follow one another, except at iodine and tellurium (detail)."),
@@ -122,7 +122,7 @@ engine.DRAWN = {
         "Modern reconstruction of groups I to VII of Table II; group VIII and the repeats in parentheses are left out. Two dots mark the cell whose four neighbors are framed."),
     "rule-errors.svg": (5, "<#### 9. Eka-boron",
         "Two dot plots of the size of the error of a rule. For the mean of two row neighbors, most of 27 cells lie at 1 or below. For the mean of four neighbors, 7 cells spread from 0 to 2.75. Three broken lines mark the later errors for germanium, scandium and gallium.",
-        "Modern reconstruction. The errors of two rules on the cells of Table II whose neighbors have printed weights, rounded to the nearest eighth for stacking. The broken lines are the errors of the printed weights found later: germanium 0.32, scandium 1, gallium 1.865."),
+        "Modern reconstruction. The errors of two rules on the cells of Table II whose neighbors have printed weights, rounded to the nearest eighth for stacking. The broken lines are the errors of the printed weights found later: germanium 0.32, scandium 1, gallium 1.865. A parenthesized repeat is not used as a neighbor. The paper states its rule of four neighbors for properties; the mean of weights is this book's use of its selenium example."),
     "gallium-density.svg": (6, "<#### 6. Two rules and one balance",
         "Density of gallium against date. In May 1876 the value is 4.7, near the line 4.8. In September 1876 the values 5.935 and 5.956 lie between the predicted lines 5.9 and 6.0.",
         "Modern reconstruction. The densities of May and September 1876 against three expectations: Lecoq’s mean of aluminum and indium, and Mendeleev’s two printed predictions. The values 5.935 and 5.956 differ by 0.021, so their marks overlap."),
@@ -130,8 +130,8 @@ engine.DRAWN = {
         "The quantity Q against the number of the decomposition. Six determinations fall from 127.6 at the thirteenth to 105.83 at the twenty-first, below a line at 132 for ytterbia and far above a line at 45.94 for Cleve’s scandia.",
         "Modern reconstruction. Nilson’s six values of Q = 80 m_o/(m_s − m_o) with the value for ytterbia and Cleve’s later value for pure scandia. The two values on decomposition 13 differ by 0.04 and overlap."),
     "found-predicted.svg": (8, "<#### 7. What did not come",
-        "Found divided by predicted for 14 quantities of gallium, scandium and germanium. Most lie within 3 percent of 1. The two gallium densities of May lie near 0.8, the boiling point of germanium chloride at 0.86, and the scandium oxide density at 1.09. A list below names what was open or not confirmed.",
-        "Modern reconstruction of the table of this section, with a list of the open and unconfirmed entries. The ratio of two Celsius temperatures depends on the zero of the scale, so the boiling point ratio measures less than the others."),
+        "Found divided by predicted for 15 quantities of gallium, scandium and germanium. Most lie within 3 percent of 1. The two gallium densities of May lie near 0.8, the boiling point of germanium chloride at 0.86, and the scandium oxide density at 1.09. A list below names what was open or not confirmed.",
+        "Modern reconstruction of the table of this section, with a list of the open and unconfirmed entries. The ratio of two Celsius temperatures depends on the zero of the scale, so the two boiling point ratios measure less than the others."),
 }
 
 engine.PLACEMENTS = engine.placements()

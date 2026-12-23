@@ -42,9 +42,10 @@ for x, y, printed in nilson:
     close(q, printed)
     qs.append(q)
     print('Nilson Q %.6f' % q)
-mean, se = stats([127.62, 127.66])
+mean, se = stats([float(qs[0]), float(qs[1])])
 close(mean, '127.64')
-close(se, '0.020')
+close(se, '0.02')
+close(100 * (1 - F(80) / (qs[-1] - 16)), '11')
 close(132 - F('105.83'), '26')
 q21 = qs[-1]
 close(q21 - 16, '89.83')
@@ -168,7 +169,9 @@ close(se, '0.038')
 close(28.87 * mean, '81.7')
 close(28.87 * se, '1.1')
 close(28.87 * 2.770, '80.0')
-close((mean - 80 / 28.87) / se, '1.6')
+close(2.831 - 2.770, '0.061')
+close(13.8 * heats[0], '5.67')
+close((mean - 2.770) / se, '1.6')
 close(2 / 0.06927, '28.87')
 close(4.55 + 35.45, '40.00')
 w = 4.55 / 40
@@ -177,6 +180,7 @@ for d, s in [(mean, '9.30'), (2.753, '9.04'), (2.926, '9.61'), (4.174, '13.71')]
     close(28.87 * d * w, s)
 for n, D in [(1, '1.385'), (2, '2.770'), (3, '4.155'), (6, '8.310')]:
     check(abs(40 * n / 28.88 - float(D)) < 0.002)
+    check(0 <= 40 * n / 28.87 - float(D) < 0.0035)
 check(abs(13.65 / w - 120) < 1e-9)
 close(4.155 / 1.5, '2.770')  # BeCl3 -> BeCl2 + Cl2/2 would give the same density
 check((80 + 160) / 2 == 120)
