@@ -1,183 +1,137 @@
-"""Place the verified source images and calculated figure in Chapter 27."""
+"""Place the source images and drawn figures in Chapter 27, with the Chapter 28 placement code.
 
-from argparse import ArgumentParser
-from collections import Counter, defaultdict
-from html import escape
+The images and their captions come from ch27/img/MANIFEST.md, one table under each "## 27.k" heading.
+"""
+
 from pathlib import Path
 import re
+from types import ModuleType
 
-from PIL import Image
+_path = Path(__file__).resolve().parents[1] / "ch28" / "add_figures.py"
+_source = _path.read_text(encoding="utf-8")
+for _old, _new in (('/ "ch28"', '/ "ch27"'), ("NUMBER = 28 ", "NUMBER = 27 "),
+                   ("PLACEMENTS = placements()", "PLACEMENTS = []")):
+    assert _old in _source, _old
+    _source = _source.replace(_old, _new)
+engine = ModuleType("figure_engine")
+engine.__file__ = str(_path)
+exec(compile(_source, str(_path), "exec"), engine.__dict__)
 
-
-CHAPTER = Path(__file__).resolve().parents[2] / "ch27"
-MANUSCRIPT = CHAPTER / "chapter27.md"
-SOURCE_ROW = re.compile(r"^([a-z0-9.-]+) \((\d+) × (\d+)\)$")
-LINK = re.compile(r"\[([^\]]+)\]\((https://(?:[^()\s]+|\([^()\s]*\))+)\)")
-FIGURE_BLOCK = re.compile(r'\n<figure id="fig27-\d+"[\s\S]*?</figure>\n')
-
-
-# A heading anchor goes before the heading. An @ goes after a numbered
-# equation, and a ! goes after a paragraph's closing note reference.
-PLACEMENTS = (
-    (1, "### Work", ("gibbs-portrait.jpg", "gibbs-graphical-1873.jpg")),
-    (1, "!271-4", ("gibbs-ts-diagram.jpg",)),
-    (1, "!271-7", ("gibbs-surface-fig3.jpg",)),
-    (2, "### Consequence", ("supporting-plane.png",)),
-    (2, "!272-5", ("gibbs-triple-projection.jpg",)),
-    (3, "### Work", ("maxwell-andrews-clay-1874.jpg",)),
-    (3, "#### Three contacts and the dimension of the drawing", ("maxwell-surface-legend.jpg", "maxwell-surface-26d.jpg")),
-    (3, "!273-10", ("bumstead-cast-account.jpg",)),
-    (4, "### Work", ("gibbs-equilibrium-opening.jpg",)),
-    (4, "!274-4", ("gibbs-transfer-1876.jpg",)),
-    (5, "!275-7", ("massieu-functions-1869.jpg",)),
-    (6, "### Work", ("gibbs-phase-rule.jpg",)),
-    (7, "!277-3", ("gibbs-mixing.jpg",)),
-    (8, "@27.422", ("gibbs-electrical.jpg",)),
-    (8, "### Consequence", ("helmholtz-cell-data-1882.jpg",)),
-)
-
-CAPTIONS = {
-    "gibbs-portrait.jpg": "Josiah Willard Gibbs. Undated portrait with a facsimile signature. The photographer is unidentified. The imprint names Meisenbach Riffarth & Co. and Wilhelm Engelmann. Courtesy of Science History Institute.",
-    "gibbs-graphical-1873.jpg": "Gibbs’s first paper of 1873 opens with the distinction between quantities of state and the work and heat of a change.",
-    "gibbs-ts-diagram.jpg": "Gibbs’s Figs. 3 and 4 (1873). Entropy increases to the right and absolute temperature upwards on linear, unnumbered scales. In Fig. 3 the circuit ABCD encloses the work of the cycle. The larger area ABFE measures the heat received.",
-    "gibbs-surface-fig3.jpg": "Gibbs’s Fig. 3 in his second paper of 1873. Energy increases upwards and entropy to the right, with no numerical graduations. AB measures available energy and AC capacity for entropy. The footnote discusses the meaning Maxwell gave to entropy.",
-    "supporting-plane.png": "Mathematical reconstruction from (27.66) in scaled units. Volume increases to the right in both panels. Above, entropy increases upwards. The contours measure energy above the supporting plane. The dashed line joins A and B at (s, v) = (2.5, 1) and (3.5, 3). Below, the energy gap increases upwards along this section. At the midpoint the homogeneous state has energy 48 and the equal mixture 47.",
-    "gibbs-triple-projection.jpg": "Gibbs’s Fig. 2 (1873). S, L and V project the solid, liquid and vapour contacts into a triangle. His volume–entropy convention on p. 330 has volume increasing to the right and entropy upwards. The projection is schematic, without numerical graduations.",
-    "maxwell-andrews-clay-1874.jpg": "At the top, Maxwell tells Andrews about the clay model and the missing heat data for carbon dioxide. The editors of Andrews’s papers (1889) place this letter in November 1874 on the preceding page. A separate extract from 1876 follows.",
-    "maxwell-surface-legend.jpg": "The key to Maxwell’s Fig. 26d distinguishes equal pressures and temperatures, the node-couple branches and the spinodes.",
-    "maxwell-surface-26d.jpg": "The imagined substance in the fourth edition of Theory of Heat (1875). From O, volume runs up and right, entropy down and right, and energy vertically down the page. The axes are schematic. C marks the liquid–gas critical point.",
-    "bumstead-cast-account.jpg": "Bumstead’s account (1906) places the sending of a cast to Gibbs very shortly before Maxwell’s death. It gives neither a dispatch nor a receipt date.",
-    "gibbs-equilibrium-opening.jpg": "The Clausius epigraph opens the first part of Gibbs’s Equilibrium. The two tests follow on p. 109. Gibbs later dated publication of this part to June 1876.",
-    "gibbs-transfer-1876.jpg": "Gibbs’s first part (1876). The change from (11) to (12) allows the quantities of the constituents to vary independently. The upper paragraph states the approximation of neglecting the interfaces.",
-    "massieu-functions-1869.jpg": "Massieu’s communication of 18 October 1869. Equation (5) defines the differential of the characteristic function of temperature and volume. The factor A converts mechanical work to heat units.",
-    "gibbs-phase-rule.jpg": "Gibbs’s count of independent variations in coexistent phases (1876). Each phase contributes one condition on the shared quantities. The count requires independent conditions at a regular intersection.",
-    "gibbs-mixing.jpg": "Gibbs’s calculation for different gases initially occupying equal volumes (1876). The result at the foot of the page is proportional to the logarithm of two.",
-    "gibbs-electrical.jpg": "Gibbs’s electrical comparison (1878). In (697) the pressure work appears separately. At constant temperature and pressure, with gravity neglected, (699) uses the derivative of ζ, which includes the pressure–volume term.",
-    "helmholtz-cell-data-1882.jpg": "Helmholtz’s Berlin paper, read on 2 February 1882. The lower paragraph compares Clark’s value with the results for two zinc salt preparations. The ratio 1 to 4.2 gives the heat released relative to the electrical work for the concentrated case.",
+# The captions are the last cells of the manifest rows.
+engine.CAPTIONS = {}
+# "Heading": after that line. "<Heading": before it. "~words": before the one paragraph that begins so.
+engine.ANCHORS = {
+    "gibbs-portrait.jpg": "<### Situation",
+    "yale-old-brick-row-1879.jpg": "~The son entered Yale College",
+    "new-haven-view-1879.jpg": "~Gibbs had been a member of the Connecticut Academy",
+    "gibbs-graphical-1873.jpg": "### Work",
+    "gibbs-ts-diagram.jpg": "<#### 4. The factor between two areas",
+    "gibbs-fig1-circuit-1873.jpg": "~So the ratio of area to work",
+    "maxwell-fig24-1871.jpg": "~**Maxwell's figure.**",
+    "gibbs-triple-projection.jpg": "<#### 8. Where the two contacts meet",
+    "gibbs-surface-fig3.jpg": "<#### 9. What the distance to the surface measures",
+    "maxwell-andrews-clay-1874.jpg": "<### Work",
+    "maxwell-surface-legend.jpg": "#### 6. What the drawing shows at the critical point",
+    "maxwell-surface-26d.jpg": "#### 6. What the drawing shows at the critical point",
+    "bumstead-cast-account.jpg": "<### Consequence",
+    "gibbs-equilibrium-opening.jpg": "<### Work",
+    "gibbs-two-tests-1876.jpg": "~With $U$ for his $\\epsilon$",
+    "gibbs-transfer-1876.jpg": "#### 4. A quantity for each component",
+    "gibbs-conditions-p119.jpg": "<#### 5. Everything may cross",
+    "massieu-functions-1869.jpg": "<#### The author of the two functions",
+    "gibbs-massieu-note-p142.jpg": "<### Work",
+    "gibbs-phase-rule.jpg": "~Two lumps of ice",
+    "gibbs-triad-p153.jpg": "~The next page gives an example",
+    "guthrie-1875-p59.jpg": "~Which count applies?",
+    "rayleigh-1875-p311.jpg": "<#### 7. Work that could be gained",
+    "gibbs-rayleigh-note-p220.jpg": "~So the printed memoir names Rayleigh",
+    "gibbs-mixing.jpg": "<#### 6. Which fraction belongs inside the logarithm?",
+    "gibbs-mixing-p228.jpg": "#### 8. One gas on both sides",
+    "gibbs-mixing-p229.jpg": "~The increase does not shrink",
+    "gibbs-cells-p510.jpg": "### Consequence",
+    "gibbs-electrical.jpg": "<#### 2. A cell that is not perfect",
+    "helmholtz-cell-data-1882.jpg": "~**The inference.** For the most co",
 }
 
+# An anchor "~words" means: before the one paragraph that begins with these words.
+_position = engine.position
 
-def manifest():
-    records = {}
-    for line in (CHAPTER / "img" / "MANIFEST.md").read_text(encoding="utf-8").splitlines():
-        if not line.startswith("|"):
+
+def position(section, anchor):
+    if anchor and anchor.startswith("~"):
+        hits = [m.start() for m in re.finditer(rf"^{re.escape(anchor[1:])}", section, re.M)]
+        return hits[0] if len(hits) == 1 else None
+    return _position(section, anchor)
+
+
+engine.position = position
+
+NAME = engine.NAME
+# The manifest's link labels name archive files; the reader gets the name of the collection.
+HOSTS = (("archive.org/", "Internet Archive"), ("commons.wikimedia.org/", "Wikimedia Commons"),
+         ("loc.gov/", "Library of Congress"), ("digilib.bbaw.de/", "BBAW digital library"),
+         ("digital.sciencehistory.org/", "Science History Institute"))
+
+
+def manifest(folder=None):
+    """The Chapter 27 manifest: one table for each "## 27.k" heading, the caption in the last cell."""
+    records, section = {}, 0
+    path = (folder or engine.CHAPTER) / "img" / "MANIFEST.md"
+    for line in path.read_text(encoding="utf-8").splitlines() if path.exists() else []:
+        if line.startswith("## "):
+            head = re.match(r"## 27\.([1-8])$", line.strip())
+            section = int(head[1]) if head else 0
+        cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
+        if not section or not line.startswith("|") or not (match := NAME.match(cells[0])):
             continue
-        file, *cells = (cell.strip() for cell in line.strip("|").split("|"))
-        if match := SOURCE_ROW.fullmatch(file):
-            assert len(cells) == 4, file
-            name, width, height = match.groups()
-            links = [(label.replace("*", ""), url) for label, url in LINK.findall(cells[1])]
-            assert links and name not in records, name
-            records[name] = (CAPTIONS[name], tuple(links), int(width), int(height))
+        name = match[1]
+        if not (path.parent / name).is_file():
+            continue
+        links = tuple((next((word for host, word in HOSTS if host in url), label), url)
+                      for label, url in engine.LINK.findall(line))
+        assert links and name not in records, f"missing source link or duplicate: {name}"
+        records[name] = (cells[-1], links, section)
     return records
 
 
-def validate(records):
-    historical = {path.name for path in (CHAPTER / "img").iterdir() if path.name != "MANIFEST.md"}
-    drawn = {path.name for path in (CHAPTER / "fig").glob("*.png")}
-    assigned = Counter(name for _, _, names in PLACEMENTS for name in names)
-    assert len(records) == 16 and drawn == {"supporting-plane.png"}
-    assert set(records) == historical and not historical.intersection(drawn)
-    assert assigned == Counter(historical | drawn)
-    assert set(CAPTIONS) == set(assigned)
-    for name, (_, _, width, height) in records.items():
-        with Image.open(CHAPTER / "img" / name) as image:
-            assert image.size == (width, height), name
-            image.verify()
-    for name in drawn:
-        with Image.open(CHAPTER / "fig" / name) as image:
-            image.verify()
-    return len(drawn)
+engine.manifest = manifest
 
+# name: (section, anchor, alternative text, caption)
+engine.DRAWN = {
+    "cell-two-diagrams.svg": (1, "~In the entropy–temperature diagram the cycle",
+        "Above, a curved four-sided loop ABCD in the volume and pressure plane. Below, the same loop as a rectangle in the entropy and temperature plane. Isotherms are solid and isentropes dashed. Both areas are 0.5.",
+        "Modern reconstruction. One cycle of an ideal gas in scaled units (gas constant 1, heat capacity at constant volume 3/2), between T = 1 and 1.5 and between S = 0 and 1, drawn twice. The curved cell and the rectangle have the same area, 0.5."),
+    "supporting-plane.svg": (2, "~**A midpoint.** At $(s,v)=(3,2)$",
+        "Energy against volume along the line s = 2 + v/2. The curve of homogeneous states rises from 47 at v = 1 to 48 at v = 2 and falls back to 47 at v = 3. A dashed level line at 47 joins the two contacts. A point at v = 5/4 lies above this line.",
+        "Modern reconstruction. The surface (27.77) cut along s = 2 + v/2, where the supporting plane has the constant value 47. The homogeneous state at (s, v) = (21/8, 5/4) has the energy 47 + 49/256. A mixture with weight 7/8 on (5/2, 1) and 1/8 on (7/2, 3) has the same entropy and volume and the energy 47."),
+    "grazing-ray.svg": (3, "<#### 4. From slope lines to contacts",
+        "Two views of a curved profile of the model. Above, the model is level and two parallel rays fall at 26.57 degrees; the lower ray touches the profile at one point, with shadow on one side and light on the other. Below, the model is tilted and the rays are level.",
+        "Modern reconstruction. The profile s = 5/2 of the model (27.127), with 1 cm for one unit of v and 0.05 cm for one unit of u. A ray at 26.57° grazes it where the pressure is 10 (above). Lowering the large-volume end by the same angle does this with the sun on the horizon (below)."),
+    "two-criteria.svg": (4, "~Take the state on A with",
+        "Entropy against energy: a solid curve A from the origin and a dashed curve B two units higher. No point of B lies at entropy 1. At energy 1 an arrow goes up from A at entropy 1 to B at entropy 3.",
+        "Modern reconstruction of the two families of states (27.186). The state (1, 1) on A passes the energy test, since B never has the entropy 1. It fails the entropy test, since B has the entropy 3 at the same energy."),
+    "tangent-intercept.svg": (5, "<#### 7. Which test holds when the temperature is held?",
+        "Above, a rising curve U of S with a dashed tangent of slope 22 that meets the vertical axis at minus 19. Below, a falling curve F of T with the point (22, minus 19) and its dashed tangent of slope minus 4.",
+        "Modern reconstruction. The constructed surface (27.77) at fixed volume v = 2. Above: the tangent to U at S = 4 has the slope T = 22 and meets the axis at F = −19. Below: that intercept, for each temperature, is F(T); its slope is minus the entropy."),
+    "water-lines.svg": (6, "~The inference: from successive differences",
+        "Above, vapor pressure minus a straight line, against temperature, for ice (squares) and water (circles); the two curves cross near minus 0.36 degrees, where a dashed line for ice and water rises steeply. Below, the ice pressure minus the water pressure, which passes through zero at the same point.",
+        "Modern reconstruction. The values of Table 27.6a joined by straight lines. Above, the line 4.600 + 0.34 t millimeters (t in degrees Celsius) is taken from both pressures, so that the two curves can be told apart; the stable part of each vapor line is solid and the other part dotted. The values cross at −0.36 °C, the difference of 0.010 mm at 0 °C being left in them. The third line, of ice with water, shows its direction only."),
+    "common-tangent.svg": (6, "~Gibbs has a section",
+        "Above, a curve with two minima and a dashed horizontal line touching both; two squares mark the spinodal points. Below, in the plane of x and w, a solid coexistence curve and a dashed spinodal curve meet at the lowest point, x = 1/2 and w = 2.",
+        "Modern reconstruction of the model (27.329). Above: g/RT for w = 5/2, with the common tangent (circles) and the spinodal points (squares). Below: the coexisting fractions and the spinodal fractions for each w; the two curves meet at the critical point."),
+    "two-walls.svg": (7, "~The premises are these. Such walls",
+        "Three positions of a fixed vessel A and a sliding vessel B. When they coincide, both gases share one volume. Half drawn out, there is gas 1 alone, the mixture, and gas 2 alone. Fully drawn out, the two gases are apart.",
+        "Modern reconstruction of the arrangement of this heading. The pressures under each part are those on the walls there. On vessel B they add to p₂ − (p₁ + p₂) + p₁ = 0, so drawing it out takes no work."),
+    "mixing-entropy.svg": (7, "~**A small admixture.**",
+        "A symmetric arch that rises from zero at x = 0 to its greatest value at x = 1/2 and falls to zero at x = 1. A point at x = 1/3 is marked with the value 0.6365.",
+        "Modern reconstruction. The entropy of mixing of two ideal gases per mole of mixture, −x log x − (1 − x) log(1 − x). One mole with two moles gives 0.6365; equal amounts give log 2, the greatest value."),
+    "favre-cells.svg": (8, "~**The measurement equation** is the energy",
+        "Three bars for each of six cells: decrease of energy, electrical work and heat received. The heat bar is positive for the Grove cell with seven equivalents of water, the cadmium cell and one zinc series, and negative for the other three.",
+        "Modern reconstruction as a chart of Favre's numbers as Gibbs prints them. The three cells with a printed work of the atmosphere (290 calories) are the last three; that term is not drawn."),
+}
 
-def figure(number, names, records):
-    images, captions = [], []
-    for name in names:
-        if name in records:
-            alt, links, width, height = records[name]
-            path = f"img/{name}"
-            dimensions = f' width="{width}" height="{height}"'
-        else:
-            alt, links = CAPTIONS[name], ()
-            path = f"fig/{name}"
-            with Image.open(CHAPTER / path) as drawn:
-                dimensions = f' width="{drawn.width}" height="{drawn.height}"'
-        images.append(f'<a href="{path}"><img src="{path}" alt="{escape(alt)}"{dimensions}></a>')
-        sources = " ".join(f'<a href="{escape(url, quote=True)}" style="display:inline">{escape(label)}</a>.'
-                           for label, url in links)
-        captions.append(f"{escape(CAPTIONS[name])} {sources}".rstrip())
-    # Only a scan group needs the inherited side-by-side gallery CSS.
-    group = ' class="fig gallery"' if len(names) > 1 or names[0] in records else ' class="fig drawn"'
-    return (f'\n<figure id="fig27-{number}"{group}>\n'
-            + "\n".join(images)
-            + f'\n<figcaption><strong>Fig. 27.{number}.</strong> {" ".join(captions)}</figcaption>\n</figure>\n')
-
-
-def find_position(section, anchor):
-    if anchor.startswith("@"):
-        pattern = rf"\\tag\{{{re.escape(anchor[1:])}\}}[^$]*\$\$[ \t]*\n"
-        matches = list(re.finditer(pattern, section))
-        assert len(matches) == 1, (anchor, len(matches))
-        return matches[0].end()
-    if anchor.startswith("!"):
-        pattern = rf"^[^\n]+\[\^{re.escape(anchor[1:])}\][ \t]*\n"
-        matches = list(re.finditer(pattern, section, re.M))
-        assert len(matches) == 1, (anchor, len(matches))
-        return matches[0].end()
-    matches = list(re.finditer(rf"^{re.escape(anchor)}[ \t]*$", section, re.M))
-    assert len(matches) == 1, (anchor, len(matches))
-    return matches[0].start()
-
-
-def place(text, records):
-    # The journal renamed this issue. Both PDFs have identical bytes and page anchors.
-    old = "https://acshist.scs.illinois.edu/bulletin_open_access/FullIssues/Vol27-2.pdf#"
-    current = old.replace("Vol27-2", "bhc2002v027f2")
-    original = FIGURE_BLOCK.sub("", text).replace(old, current)
-    episodes = list(re.finditer(r"^## 27\.([1-8])\b", original, re.M))
-    assert [match[1] for match in episodes] == list("12345678")
-    end = re.search(r"^## Symbols used in individual sections$", original, re.M)
-    assert end and end.start() > episodes[-1].start()
-    boundaries = [match.start() for match in episodes] + [end.start()]
-    insertions = defaultdict(list)
-    for number, (episode, anchor, names) in enumerate(PLACEMENTS, 1):
-        start, stop = boundaries[episode - 1:episode + 1]
-        try:
-            position = start + find_position(original[start:stop], anchor)
-        except AssertionError as error:
-            raise ValueError(f"Episode 27.{episode} placement marker is not unique: {anchor}") from error
-        insertions[position].append(figure(number, names, records))
-
-    result = original
-    for position in sorted(insertions, reverse=True):
-        result = result[:position] + "".join(insertions[position]) + result[position:]
-    assert FIGURE_BLOCK.sub("", result) == original
-    assert Counter(re.findall(r'<img src="img/([^"]+)"', result)) == Counter(records.keys())
-    assert result.count('<img src="fig/supporting-plane.png"') == 1
-    return result
-
-
-def main():
-    parser = ArgumentParser(description=__doc__)
-    mode = parser.add_mutually_exclusive_group()
-    mode.add_argument("--prepare", action="store_true", help="validate images without opening the manuscript")
-    mode.add_argument("--check", action="store_true", help="check existing placements without writing")
-    mode.add_argument("--preview", type=Path, help="verify insertion in an assembled preview without writing")
-    args = parser.parse_args()
-
-    records = manifest()
-    drawn = validate(records)
-    if not args.prepare:
-        target = args.preview or MANUSCRIPT
-        text = target.read_text(encoding="utf-8")
-        new = place(text, records)
-        assert place(new, records) == new, "figure placement must be idempotent"
-        if args.check:
-            assert new == text, "chapter figures need placement"
-        elif not args.preview and new != text:
-            target.write_text(new, encoding="utf-8", newline="\n")
-    print(f"{len(records)} source images, {drawn} calculated figure, {len(PLACEMENTS)} placements: PASS")
-
+engine.PLACEMENTS = engine.placements()
+globals().update({name: value for name, value in vars(engine).items() if not name.startswith("__")})
 
 if __name__ == "__main__":
-    main()
+    engine.main()

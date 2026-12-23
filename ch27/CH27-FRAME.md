@@ -6,48 +6,68 @@
 
 **Places.** New Haven, Cambridge, Belfast, Paris, Berlin and Leipzig.
 
-**Persons.** Josiah Willard Gibbs (1839–1903), James Clerk Maxwell, François Massieu, Hermann von Helmholtz and Wilhelm Ostwald.[^270-1]
+**Persons.** Josiah Willard Gibbs (1839–1903), James Clerk Maxwell, François Massieu, Lord Rayleigh, Hermann von Helmholtz and Wilhelm Ostwald.[^270-1]
 
 ### The question
 
 What decides equilibrium when several phases may exchange heat, volume and matter?
 
-For one substance the previous chapter obtained a coexistence pressure by comparing two free energies. Gibbs drew the same kind of problem as a plane touching an energy surface. A plane touching twice carries not only equal slopes but also a common height at the origin. A phase can then grow at the expense of another without changing the total energy to first order. When a mixture contains several independent substances, the directions in which the phases exchange these substances add new tests. In the later papers a solution, a solid and a vapour can each impose a condition on the same collection of intensives.[^270-2]
+For one substance the previous chapter obtained a coexistence pressure by comparing two free energies. Gibbs drew the same kind of problem as a plane touching an energy surface. A plane that touches twice carries equal slopes and also a common height at the origin, so that matter can pass from one phase to the other without changing the total energy to first order. When a mixture contains several independent substances, each substance that the phases can exchange adds a test of its own. The same question later reaches a reaction, a mixture of gases and an electric cell.[^270-2]
 
 ### Results used from earlier chapters
 
-Chapter 18 gives the first-law differential on a homogeneous equilibrium branch. Section 26.3 distinguishes local stability from phase coexistence, and §26.7 obtains the free-energy supporting line and the equal-area condition for a pure substance at fixed temperature. This chapter uses those constructions, with the assumptions on equilibrium states, smooth branches and negligible interfacial contributions made explicit.
+| Result | Where | Used in |
+|---|---|---|
+| The relation between the slope of a coexistence line, the latent heat and the change of volume. | (17.62) and (17.64), §17.4 | §§27.2, 27.3 and 27.6 |
+| The first and second laws for a homogeneous body, and entropy. | §§18.7 and 18.10 | §§27.1 and 27.4 |
+| Local stability as distinct from coexistence of phases. | (26.122), §26.3 | §§27.2 and 27.4 |
+| The van der Waals fluid. | §26.5 | §27.2 |
+| The common tangent of a free-energy curve and the equal-area rule. | §26.7 | §§27.2, 27.3 and 27.6 |
+| The conditions at a critical point. | (26.243), §26.5 | §27.2 |
+
+The assumptions on equilibrium states, smooth branches and neglected surfaces are stated again where they are used.
 
 ### Results
 
-| Result | Status | Episode |
+| Result | Status | Section |
 |---|---|---|
-| Differential $dU=T\,dS-p\,dV$ at fixed composition and amount; its local reciprocal relations. | Exact on smooth homogeneous branches in independent state coordinates. | 27.1 |
-| Equal slopes and intercept give the common energy plane. A globally supporting plane identifies equilibrium mixtures. | Exact for bulk phase separation using additive mass, volume, entropy and energy. | 27.2–27.3 |
-| $dU=T\,dS-p\,dV+\sum_i\mu_i\,dm_i$ and equality of the intensives for unconstrained exchange. | Definitions of the derivatives and first-order consequences of the extremum principle. | 27.4–27.5 |
-| $n+2-r$ degrees of freedom for $n$ independent components and $r$ phases. | Regular local count under the stated constraints and independence of the phase relations. | 27.6 |
-| $\Delta S=-R\sum_i n_i\log x_i$ for separately identifiable ideal gas components initially at common temperature and pressure. | Exact consequence of the stipulated ideal model with the stated species variables. | 27.7 |
+| $dU=T\,dS-p\,dV$ at fixed composition and amount; the four reciprocal relations; equal work and heat areas in a diagram. | Exact on smooth homogeneous states in independent state coordinates. | 27.1 |
+| The least energy of all mixtures; a plane that lies nowhere above the surface gives the equilibrium mixtures; the critical point. | Exact for bulk phases with additive mass, volume, entropy and energy. A least value is reached if the set of states is closed and bounded. | 27.2 |
+| Contacts of the plane appear on a solid model as the edge of light and shade. | A geometrical theorem for a smooth surface. | 27.3 |
+| Equal temperature, pressure and potentials for free exchange; the conditions for walls, absent components, reactions and new phases; second-order stability. | Necessary or sufficient as each theorem states, without surface energy. | 27.4 |
+| $U=TS-pV+\sum_i\mu_im_i$, the potentials $F$, $H$, $G$, the Gibbs–Duhem and Gibbs–Helmholtz relations. | Exact where the derivatives exist. | 27.5 |
+| $n+2-r$ free variables for $n$ independent components and $r$ phases. | A local count under independence of the phase relations. | 27.6 |
+| $\Delta S=-R\sum_in_i\log x_i$ for different ideal gases that mix at a common temperature and pressure. | Exact in the ideal model. The pair of selective walls is this book’s arrangement. | 27.7 |
+| $E\,dq=-dF$ at fixed temperature and volume, $-dG$ at fixed temperature and pressure; the heat of a reversible cell from the slope of $E$ with temperature. | For a reversible cell. | 27.8 |
 
 ### Notation and units
 
 | Symbol | Meaning | Use |
 |---|---|---|
-| $U,S,V$ | Energy, entropy and volume of the system | J, J/K and m³. Gibbs writes $\epsilon,\eta,v$. |
-| $u,s,v$ | Energy, entropy and volume per unit mass | J/kg, J/(kg K) and m³/kg in pure-substance figures. A worked scaled example is explicitly dimensionless. |
-| $T,p$ | Absolute temperature and pressure | K and Pa in modern formulas. Historical letter $t$ in Gibbs denotes absolute temperature. |
-| $m_i,n_i,x_i$ | Mass and amount of component $i$, and a fraction | kg, mol and dimensionless. $x_i$ is a phase mass fraction in §27.3 and a species mole fraction in §27.7. |
-| $F,G,H$ | Helmholtz energy $U-TS$, Gibbs energy $U-TS+pV$, enthalpy $U+pV$ | J. In pure-substance derivations $a,g,h$ denote the per-mass forms. Historical names and signs are cited in context. |
-| $\mu_i$ | Chemical potential in the stated amount coordinate | J/kg with Gibbs’s mass coordinate, J/mol with moles. Do not substitute one without converting the coordinate. |
-| $n,r$ | Number of independent components, number of phases | Dimensionless counts in the phase rule. $n_i$ in the mixing section denotes amount. |
-| $R$ | Molar gas constant | J/(mol K). Specific gas constants are labeled by component. |
-| $Q,E$ | Reversible heat entering the system, and electromotive force | J and V. State sign of work and charge before using the cell equations. |
-| $d,\delta,\Delta$ | Differential, virtual variation or path increment, and finite change | The form of the increment is specified alongside each balance. |
+| $U,S,V$ | Energy, entropy and volume of a system | J, J/K and m³. Gibbs writes $\epsilon,\eta,v$. |
+| $u,s,v,e$ | Energy, entropy and volume per unit mass or per unit volume; energy of a homogeneous state | J/kg, J/(kg K) and m³/kg per unit mass. §27.4 states where the quantities are per unit volume. A constructed example is dimensionless. |
+| $T,p,t$ | Absolute temperature and pressure | K and Pa. Gibbs writes $t$ for the absolute temperature; Massieu’s centigrade $t$ is marked in §27.5. |
+| $X,Y$ | A state given by its extensive or per-mass variables | Each section names the variables. |
+| $f$ | Least energy of all mixtures with a given mean, from §27.2 | J/kg. It is not a free energy. |
+| $F,G,H$ | Free energy $U-TS$, Gibbs energy $U-TS+pV$, enthalpy $U+pV$ | J. The names of 1869, 1876 and 1882 are given in §§27.5 and 27.8. In §27.1 the equation that Gibbs prints has $H$ for heat. |
+| $Q,W$ | Heat and work | J. The direction is stated with each balance. |
+| $m_i,n_i$ | Mass and amount of component $i$ | kg and mol. |
+| $\mu_i$ | Chemical potential | J/kg with mass as the amount, as Gibbs has it; J/mol with moles. |
+| $\mu_i^{\rm mol}$ | Potential per mole, $M_i\mu_i$ | J/mol. |
+| $\nu_j$, $\xi$ | Coefficients of a reaction, positive for products; its extent | Pure numbers; mol, or a mass where §27.6 says so. |
+| $N_{\rm s}$, $R_{\rm r}$ | Number of chemical species; number of independent reactions | $R$ alone is the gas constant. Gibbs’s $r$ on pp. 123–124 is a number of relations, on p. 152 the number of phases. |
+| $M_i,M_j$ | Molar mass | kg/mol. Gibbs’s constants $M_i$ appear in quotations, with a note. |
+| $n,r$ | Number of independent components; number of phases | Counts. In §27.7, $n$ is a total amount in moles. |
+| $x,x_i$ | A fraction, a coordinate | Each section states which. In §27.7, $x_i$ is a mole fraction. |
+| $R$ | Molar gas constant | J/(mol K). Gibbs’s determinants $R_k$ in §27.4 are another thing. |
+| $\lambda,\alpha,\beta,\gamma$ | Fractions, factors and labels | Each section states which. |
+| $d,\delta,\Delta$ | Differential, variation, finite change | |
 
 ### Notes of the chapter head
 
-[^270-1]: Type R/H. H. A. Bumstead, biographical sketch in Gibbs, *The Scientific Papers*, vol. I (1906), [p. xiv](https://archive.org/download/bub_gb_-neYVEbAm4oC/bub_gb_-neYVEbAm4oC.pdf#page=16), and the [Yale finding aid for Gibbs’s papers](https://ead-pdfs.library.yale.edu/584.pdf#page=4). The life and correspondence evidence is given with the particular episodes.
+[^270-1]: Type R/H. H. A. Bumstead, biographical sketch in Gibbs, *The Scientific Papers*, vol. I (1906), [p. xiv](https://archive.org/download/bub_gb_-neYVEbAm4oC/bub_gb_-neYVEbAm4oC.pdf#page=16), and the [Yale finding aid for Gibbs’s papers](https://ead-pdfs.library.yale.edu/584.pdf#page=4). The life and correspondence evidence is given with the particular sections.
 
-[^270-2]: Type D. Gibbs, *Transactions of the Connecticut Academy* II (1873), [pp. 382–386](https://archive.org/download/transactionsconn02conn/transactionsconn02conn.pdf#page=408), and III, [p. 108](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=128), [pp. 141–143](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=161), [pp. 152–153](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=172). Original page images. The results in the table use this book’s notation and are proved in the episodes indicated.
+[^270-2]: Type D. Gibbs, *Transactions of the Connecticut Academy* II (1873), [pp. 382–386](https://archive.org/download/transactionsconn02conn/transactionsconn02conn.pdf#page=408), and III, [p. 108](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=128), [pp. 141–143](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=161), [pp. 152–153](https://archive.org/download/transactionsconn03conn/transactionsconn03conn.pdf#page=172). Original page images. The results in the table use this book’s notation and are proved in the sections indicated.
 
 # Part 2. Reserved equation and note ranges
 
