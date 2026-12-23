@@ -5,6 +5,8 @@ This file gives the current state and the next step. It does not repeat the evid
 
 **START HERE (2026-12-22): all 39 chapters are written, reviewed and repaired (last commit of Chapter 39: `3e68549`).** The markers "START HERE" further down are history. Next step: wait for the user's answer to one question: must the older chapters be repaired too (phone layout of 1 to 24, internal names in the visible text, a start page for the 39 chapters)? Do not start this without a yes. Not verified in 39: Langevin's arrest in 1940; *Europhysics News* and the exhibit of the Brussels university library not opened; Solvay's life facts read through a search service.
 
+**History of the project:** `DEVELOPMENT-JOURNEY.md` (2026-12-22) tells the whole development from the first prompt, without personal data.
+
 ## The book in three sentences
 
 - One book on heat, steam and atoms, from 1660 to 1911 (first main result: Boyle 1662). No title yet.
