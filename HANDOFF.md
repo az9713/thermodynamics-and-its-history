@@ -28,7 +28,7 @@ This file gives the current state and the next step. It does not repeat the evid
 - `figures.py` of both chapters changes internal ids and last digits in some SVG files at each run: restore them with git when no drawing changed.
 - Not opened: Wheeler 1952, Osterweis 1949, Harman III, Massieu's memoir of 1876; the full lists are under "Not found" in each `END-MATTER.md`.
 
-**History of the project:** `DEVELOPMENT-JOURNEY.md` (2026-12-22) tells the whole development from the first prompt, without personal data.
+**History of the project:** `DEVELOPMENT-JOURNEY.md` (2026-12-22, extended 2026-12-23) tells the whole development from the first prompt, without personal data.
 
 ## The book in three sentences
 

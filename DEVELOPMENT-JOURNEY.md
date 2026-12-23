@@ -1,16 +1,18 @@
 # Development Journey — "Heat, steam and atoms, 1660 to 1911", a 39-chapter history and textbook made with agents
 
-**Dates:** 2026-12-09, 07:48 to 2026-12-22, 14:23 (local time; the first prompt and the last book commit)
+**Dates:** 2026-12-09, 07:48 to 2026-12-23, 10:50 (local time; the first prompt and the request for this version)
 **Deliverable:** `ch01/chapter01.html` to `ch39/chapter39.html` in this private repository. The book has no title and no start page.
 **Brief:** the first prompt, word for word, with one local path removed:
 
 > "read everything in [an earlier textbook project]. then propose 20 book topics that exceed the scope of the [earlier] project. need not be science and can span multiple domains."
 
-**Last book commit:** `d4e0b84` (Chapter 39). **Last handoff commit:** `5cd5357`.
+**Last book commit:** `244dee8` (Chapter 26, 2026-12-23). **Last handoff commit before this version:** `359a142`.
+
+**Versions.** The first version was written on 2026-12-22 and covered the work up to 14:23 that day. This version adds section 7 (the rewrite of Chapters 25 to 27 and of the git history) and brings sections 8 and 9 up to date. Sections 1 to 6 describe the work up to 2026-12-22, and their counts are of that date. Commit numbers are those of the rewritten history.
 
 **Personal data.** Names of private persons, account names, email addresses, home-folder paths, session links and unrelated projects are left out of this document. "The owner" is the person who directed the work. Quotations of the owner are word for word, except for text in square brackets.
 
-**Sources of this document.** The work took 20 Claude Code sessions with content and one Codex session. Almost all of it is older than the context in which this document was written, so the document is a reconstruction. A script extracted each owner message, each main-session reply, each tool error and each token count from the session transcripts. These were read with the git history (732 commits), `HANDOFF.md`, `PIPELINE.md`, `BOOK-DESIGN.md`, `BOOK-SPEC.md` and the review files. Sections 1 to 3 rest on a nearly full reading of the early replies. Sections 4 to 6 rest partly on shortened extracts and keyword searches of the three largest sessions. The transcripts of the 709 subagents were counted, not read.
+**Sources of this document.** The work took 20 Claude Code sessions with content and one Codex session. Almost all of it is older than the context in which this document was written, so the document is a reconstruction. A script extracted each owner message, each main-session reply, each tool error and each token count from the session transcripts. These were read with the git history (732 commits), `HANDOFF.md`, `PIPELINE.md`, `BOOK-DESIGN.md`, `BOOK-SPEC.md` and the review files. Sections 1 to 3 rest on a nearly full reading of the early replies. Sections 4 to 6 rest partly on shortened extracts and keyword searches of the three largest sessions. The transcripts of the 709 subagents were counted, not read. Section 7 has a closer source: the later part was written from the live session, the earlier part from its extracted messages, the review and repair files, and git.
 
 ---
 
@@ -199,45 +201,138 @@ The owner chose the speed at each point: "you can spin up more agents to paralle
 
 **Fragility:** `figures.py` changes internal ids in at least one SVG file on each run. The online link test depends on sites that answer differently from day to day. Two scripts must never run again, because they remove later corrections: `code/ch35/step6-checks/gibbs/assemble_and_check.py` and `code/ch29/ch29_copy_step6.py` with force.
 
-## 7. Verification
+## 7. The last day — three rewrites and a clean history
+
+### 7.1 Why finished chapters were written again
+
+On the evening of 2026-12-22 all 39 chapters existed. Three of them, 25 to 27, had been written in about two hours by another tool. They had a mean of 19,968 words, against 52,154 for Chapters 28 to 39. The owner wrote: "please rewrite chapters 25, 27".
+
+I read this as these two chapters only, and I told the owner that Chapter 26 had the same short form. The next morning the owner wrote: "fix the ch35 citation, then rewrite chapter 26. rewrite git history. spin up as many agents as needed to parallelize the tasks."
+
+The sections and subjects stayed the same. The aim was the depth of Chapters 28 to 39, not a number of words.
+
+| Chapter | Words before / now | Equations | Notes | Pictures and drawings | Time of the work |
+|---|---|---|---|---|---|
+| 25 | 22,950 / 65,222 | 51 / 77 | 58 / 206 | 30 / 46 | 12-22, 22:40 to 12-23, 01:38 |
+| 26 | 20,230 / 65,749 | 63 / 165 | 60 / 225 | 22 / 45 | 12-23, 07:35 to 10:31 |
+| 27 | 16,725 / 56,928 | 61 / 199 | 60 / 192 | 17 / 40 | 12-22, 22:40 to 12-23, 01:45 |
+
+Words are counted for the whole file, with LaTeX, notes and figure text.
+
+### 7.2 The method
+
+Each chapter had the same steps: a plan that compares the old text with the sources, eight writers in parallel (one for each section), one agent for the pictures, one for the assembly, four or five reviewers, and one repair pass by two agents. The 58 agents were 47 on Sonnet and 11 on Opus. Opus was used for plans, two sections of Chapter 26 with difficult proofs, the assembly and proof reviews of Chapter 26, and its repair.
+
+**Frozen equations.** Later chapters cite eight equations of Chapter 27 and two of Chapter 26 by number. The writers had to keep the number and content of these. A script (`tag_check.py`) tested this, and the checks of the later chapters ran again after each rebuild.
+
+**Old scripts that must stay.** Chapters 27 to 39 load functions from the check scripts of Chapter 26. The new end matter has another format, which the old script cannot read. The old script stays unchanged, and a new one, `code/ch26/checks.py`, checks the new chapter.
+
+### 7.3 What the rewrite found
+
+The old text was not only short. It also had errors:
+
+- **26.6** said that the result of Andrews's nitrogen test was open. Andrews's results had been printed in 1875 and 1886.
+- **26.1** used five wrong digits, in four rows, from an old copy of Andrews's tables of 1869. For example, the copy had 80.96 where the print has 80.90. A pressure plot used wrong values. The data file was corrected and the plot was drawn again.
+- **26.4** wrongly suggested that van der Waals's factor of four came from a fault in his averaging. The factor is correct at low density for each distribution of speeds. The new text proves this.
+- **Chapter 35** cited (27.361) for the entropy of mixing. The correct number is (27.363). The rewrite of Chapter 27 brought this to light.
+
+The plans also had errors, and the writers corrected them. One plan gave a correction to Andrews's pressure gauge, but the table of Natterer that it cited has the opposite sign. The text states this conflict.
+
+### 7.4 The reviews
+
+| Chapter | Reviews | Blocking | Smaller |
+|---|---|---|---|
+| 25 | 5 | 15 | 53 |
+| 26 | 4 | 10 | 51 |
+| 27 | 4 | 6 | 40 |
+
+An item is blocking if a reader would learn something false, or if a proof has a gap. Examples:
+
+- 25.8 said that two predictions about germanium had not been tested. Winkler had tested both and printed the results in 1887. The writer had not opened that paper.
+- 26.8 gave this book the credit for an equation that van der Waals had printed.
+- 26.5 mixed two units of pressure in one sentence. The printed numbers would give 100° and 169°, not the stated 11° and 64°.
+- 27.6 had a second proof of the phase rule that did not show that the counted conditions are independent.
+
+All blocking items were repaired. The repair agents tested each item first. They declined two smaller items of Chapter 25.
+
+### 7.5 The git history
+
+The files and the old commits held home-folder paths, a first name, an email address and private links. A trial on a copy came first.
+
+1. The files of the current version were cleaned: 308 Python files and 214 text files (`faf35a3`). For Python, a script asserted that each changed string gave the same value as before.
+2. All agents had to stop, because the rewrite changes each commit number.
+3. A full backup of the old history was made and verified (466 MB, outside the repository).
+4. A script wrote clean versions of 975 old file contents, and `git filter-repo` put them in a clone.
+5. The result was compared with the original: 764 commits in both, and the same files in the newest commit.
+6. A scan of 7,002 file versions found no personal data. The only matches of the search words were names of historical persons.
+7. The new history was pushed with `--force-with-lease`. The upload took between 6 and 10 minutes.
+8. The files cite commits by number. 288 citations in 57 files, and three in the findings report, were changed to the new numbers.
+
+**What this does not do.** GitHub still returned an old commit when it was asked for by its number. GitHub Support can delete such commits on request. The backup and the local `.git` folder also hold the old data. The account name stays visible in the author field.
+
+### 7.6 What went wrong on the last day
+
+1. **A refused site, reached by another way.** The site of the Dutch Academy of Sciences (`dwc.knaw.nl`) refused a request (403). An agent then took two items from that site through a search tool. The rule is not to go around a refusal. The items were not used, and the writers and reviewers were told not to use that site. The chapter says that the Dutch print of 1880 was not opened.
+2. **The assembly agent waited for a message that it had not seen.** A message to a busy agent arrives only when its turn ends. I had sent "all sections are final" while the agent worked. It finished its turn and reported that it needed this confirmation. Rule learned: put the condition for the next step in the first instruction, not in a later message.
+3. **The plan changed after the writers had started.** The two halves of the plan for Chapter 26 did not agree, so five writers received changes. At least one of them had to change a finished section.
+4. **"Complete" was again not final.** Two review files of Chapter 26 changed after they were marked complete and the repair had started: one item was withdrawn, and four were added. The repair agents had to read the files again.
+5. **A false alarm that I made myself.** The last page check failed with a broken image. I had run the script that writes the drawings at the same time as the page check. The page check passed when it ran alone. Rule learned: run checks in parallel only if none of them writes.
+6. **The cleaning script broke a link.** It replaced a private address inside a link of the findings report with plain words. I saw this in the list of changes and corrected it before the commit.
+7. **Slow scripts.** The first scan of all file versions used a search pattern whose time grew with the square of the text length, and I stopped it. The first trial of the history rewrite ended at my own time limit of 110 seconds. The final version prepares the clean contents first, in parallel (31 seconds), and rewrites the commits after that (12 seconds).
+8. **I had to correct a report to the owner.** I had written that the old text of 27.7 was wrong to call a comparison "Modern". That was only partly true, and I said so in the next report.
+9. **The handoff said too much.** It stated that the old data was removed and that nothing was open. The advisor pointed out that my own test contradicted this. The three places that still hold the old data are now listed in it (`359a142`).
+
+### 7.7 Human decisions on the last day
+
+The owner decided on the rewrites, on the history, and on the end of the project: "commit and push everything to repo. we need to close this project". Because of the word "everything", I set aside an earlier rule and also committed eight leftover working files from the main folder. The owner also reduced the number of agents: "At a good time, please change the number of agents to 5." No agent was working at that time, so this limit is a rule for later work.
+
+## 8. Verification
 
 **Checked by observed effect**
 
-- For Chapters 28 to 39: assembly, chapter checks, link checks, tag checks, solutions, section scripts, and the page at 1400, 768 and 390 px. All printed PASS after the last rebuild of each chapter.
-- For Chapters 1 to 27: each repair record states that its scripts and `render_check` passed. On 2026-12-21 a separate render test of all 27 pages found no MathJax error and no broken image.
-- Online links were requested for Chapters 28 to 39. Chapter 39: 76 of 79 answer. Chapter 38: 84 of 97; the other 13 are refusals of doi.org (7) and loc.gov (6).
+- For Chapters 25 to 39: assembly, chapter checks, link checks, tag checks, solutions, section scripts, and the page at 1400, 768 and 390 px. All printed PASS after the last rebuild of each chapter. On 2026-12-23 the text checks of Chapters 25 to 39 ran again. Chapter 33 fails in two places: one note has no type label, and one symbol is not declared. It failed in the same places before that day.
+- For Chapters 1 to 24: each repair record states that its scripts and `render_check` passed. On 2026-12-21 a separate render test of the 27 pages that existed then found no MathJax error and no broken image.
+- On 2026-12-23, 139 check scripts ran in parallel after the files were cleaned. 136 passed. The other three also failed in the version before the cleaning.
+- The new history was checked with a new copy from GitHub: the number of commits, the author address, the commit messages and the files of the newest version.
+- Online links were requested for Chapters 26 and 28 to 39. Chapter 26: 135 of 139 answer; one refused (403) and three gave no answer in time. Chapter 39: 76 of 79 answer. Chapter 38: 84 of 97; the other 13 are refusals of doi.org (7) and loc.gov (6).
 
 **Not checked**
 
 - No repair pass had a second review, and no chapter was scored again after its repair. The target profile `P4 E4 L4 T3 W4 O4 S4` is a design target, not a measured result.
-- The owner approved Chapters 1, 2 and 17 in writing and wrote "done reading" for Chapter 3. No record shows that a person has read Chapters 4 to 16 or 18 to 39.
+- The owner approved Chapters 1, 2 and 17 in writing and wrote "done reading" for Chapter 3. No record shows that a person has read Chapters 4 to 16 or 18 to 39, and this includes the new Chapters 25 to 27.
 - Writer and reviewer were often the same model, in different agents.
+- In Chapter 26, one history reviewer read parts 5 to 11 of Section 26.7 only with a word search. The proof reviewer covered the whole section.
 - Langevin's arrest in 1940 was not confirmed again (403). Lindemann's later life (38.7) rests on English Wikipedia only. Solvay's life facts were read through a search service. One article and one library exhibit for Chapter 39 were not opened.
 
-**Measured size (2026-12-22, by script)**
+**Measured size (by script)**
+
+| Quantity | 2026-12-22 | 2026-12-23 |
+|---|---|---|
+| Chapters | 39 | 39 |
+| Words in `chapterNN.md`, with LaTeX and notes | 2,642,759 | 2,770,753 |
+| Mean, Chapters 1 to 24 | 81,542 | 81,542 |
+| Mean, Chapters 25 to 27 | 19,968 | 62,633 |
+| Mean, Chapters 28 to 39 | 52,154 | 52,154 |
+| Numbered equations (`\tag`) | 3,048 | 3,314 |
+| Notes | 5,803 | 6,248 |
+| Image elements in the pages | 1,242 | 1,304 |
+| Python files in git | 1,731 | 1,736 |
+
+**Measured cost (from the usage records of the Claude transcripts, up to 2026-12-23, 10:50; Codex is not included; some session time went to unrelated tasks)**
 
 | Quantity | Value |
 |---|---|
-| Chapters | 39 |
-| Words in `chapterNN.md`, with LaTeX and notes | 2,642,759 |
-| Mean, Chapters 1 to 24 / 25 to 27 / 28 to 39 | 81,542 / 19,968 / 52,154 |
-| Numbered equations (`\tag`) | 3,048 |
-| Notes | 5,803 |
-| Image elements in the pages | 1,242 |
-
-**Measured cost (from the usage records of the Claude transcripts; Codex is not included; some session time went to unrelated tasks)**
-
-| Quantity | Value |
-|---|---|
-| Output tokens | about 80.1 million: 77.1 million by subagents, 3.0 million by the main sessions |
-| Share of Sonnet in the output | about 86 percent |
-| Cache-read tokens | about 14.7 billion |
+| Subagent transcripts | 767, of which 58 after the first version of this document |
+| Output tokens | about 84.0 million: 80.8 million by subagents, 3.2 million by the main sessions |
+| Output tokens of the last part (section 7) | about 3.9 million |
+| Share of Sonnet in the output | about 85 percent |
+| Cache-read tokens | about 15.4 billion |
 
 A price is not given, because the work ran on a subscription and no invoice was read. The records can be lower than the true output if a stream stopped early.
 
-## 8. Where things stand
+## 9. Where things stand
 
-**Complete:** all 39 chapters are written, reviewed once and repaired once, and pushed to the private repository. GitHub Pages is off, so there is no public link.
+**Complete:** all 39 chapters are written, reviewed and repaired, and pushed to the private repository. The owner closed the project on 2026-12-23. GitHub Pages is off, so there is no public link.
 
 **Unfinished, with the reason**
 
@@ -246,15 +341,16 @@ A price is not given, because the work ran on a subscription and no invoice was 
 | Phone layout of Chapters 1 to 24 | Found on 2026-12-21. A tested CSS repair corrected the width but moved inline formulas off the text line | The owner's yes |
 | Internal working names in visible text of older chapters (file names, ledger ids) | The rule for reader text came later | The owner's yes |
 | Start page for 39 chapters; title of the book | Never requested; the title is the owner's decision | The owner |
-| Short form of Chapters 25 to 27: 4.1 times fewer words than Chapters 1 to 24, with an equal mean of numbered equations (58 against 59) | Written in about two hours by another tool. Fewer words do not prove a missing step, and nobody has tested this | A decision to extend or keep them |
 | "per cent" in 57 lines of Chapter 29 | Spelling rule fixed after the build | The next rebuild |
+| Wide formulas of Chapter 28; two check faults of Chapter 33 | Found after these chapters were finished | The owner's yes |
+| Old commits on GitHub | They open for a person who has access and knows the number | A request to GitHub Support |
 | Relationship map | Shows the wrong Papin dates | A new version |
 | Einstein letters in archived copies | Waits for an answer; treated as "no" | The owner |
-| Eight leftover files at the repository root; the findings report | Never committed; not deleted without a request | The owner |
+| Eight leftover files in the main folder | Now in git. As far as I know, no chapter needs them | The owner: keep or delete |
 
 The book can be read without these items. The phone layout affects 24 of 39 chapters.
 
-**Knowledge kept elsewhere:** `HANDOFF.md` (state and rebuild recipe), `PIPELINE.md` (stages for Chapters 4 to 39), `BOOK-DESIGN.md` and `BOOK-SPEC.md` (rubric and contract), `chNN/FIXES*.md` (each repair with its reason). The assistant's memory files hold six working rules for this book: one step at a time, no Fable for subagents, review at chapter end, length and images, relay helper reports, prefer Sonnet or Haiku.
+**Knowledge kept elsewhere:** `HANDOFF.md` (state and rebuild recipe), `PIPELINE.md` (stages for Chapters 4 to 39), `BOOK-DESIGN.md` and `BOOK-SPEC.md` (rubric and contract), `chNN/FIXES*.md` (each repair with its reason). The assistant's memory files hold seven working rules for this book: one step at a time, no Fable for subagents, review at chapter end, length and images, relay helper reports, prefer Sonnet or Haiku, at most five agents.
 
 **What I would do differently, from the evidence above**
 
@@ -263,3 +359,5 @@ The book can be read without these items. The phone layout affects 24 of 39 chap
 3. Put the research folder in git from the first day.
 4. Give each agent its own scratch folder and an owner line from the first parallel run.
 5. Keep `HANDOFF.md` to the present state and move its history to another file.
+6. Use a no-reply address and paths without the home folder from the first commit. This makes a rewrite of the history unnecessary.
+7. Give a reviewer's file to the repair agent only after the reviewer has stopped.
