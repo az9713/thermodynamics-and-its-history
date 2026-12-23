@@ -350,7 +350,7 @@ A price is not given, because the work ran on a subscription and no invoice was 
 
 The book can be read without these items. The phone layout affects 24 of 39 chapters.
 
-**Knowledge kept elsewhere:** `HANDOFF.md` (state and rebuild recipe), `PIPELINE.md` (stages for Chapters 4 to 39), `BOOK-DESIGN.md` and `BOOK-SPEC.md` (rubric and contract), `chNN/FIXES*.md` (each repair with its reason). The assistant's memory files hold seven working rules for this book: one step at a time, no Fable for subagents, review at chapter end, length and images, relay helper reports, prefer Sonnet or Haiku, at most five agents.
+**Knowledge kept elsewhere:** `HANDOFF.md` (present state and rebuild recipe; rewritten on 2026-12-23 as a short file), `HANDOFF-HISTORY.md` (all old states), `PIPELINE.md` (stages for Chapters 4 to 39), `BOOK-DESIGN.md` and `BOOK-SPEC.md` (rubric and contract), `chNN/FIXES*.md` (each repair with its reason). The assistant's memory files hold seven working rules for this book: one step at a time, no Fable for subagents, review at chapter end, length and images, relay helper reports, prefer Sonnet or Haiku, at most five agents.
 
 **What I would do differently, from the evidence above**
 

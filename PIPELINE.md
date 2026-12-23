@@ -5,7 +5,7 @@ It repeats the method of chapter 3. Each agent prompt names a stage of this file
 
 ## Rules for every agent
 
-1. Read `ROOT/HANDOFF.md` lines 1 to 75 (the rules of the book), then the stage below. Do not spawn subagents.
+1. Read `ROOT/HANDOFF.md` (it has the rules of the book), then the stage below. Do not spawn subagents.
 2. Write only the files that your stage names. Never edit another chapter's files. Never run any `assemble.py --force`.
 3. Models: the main session gives each agent sonnet or haiku. Never Fable.
 4. Shell: if Git Bash fails, use PowerShell. Edit UTF-8 files only with Python (`python -X utf8`), never with PowerShell Get-Content/Set-Content.
