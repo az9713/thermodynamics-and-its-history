@@ -262,8 +262,8 @@ figcaption{font-size:.88em;color:#94a3b8;text-align:left;margin-top:.5rem;line-h
 </blockquote>
 <p>He writes three relations with unit factors, sets the factors to one by the choice of units, and eliminates \(dW\) and \(dH\). In his letters (here \(H\) is his heat received, not the enthalpy of later sections) the chain is<sup id="fnref:271-10"><a class="footnote-ref" href="#fn:271-10">12</a></sup></p>
 \[\begin{aligned}
-d\epsilon&amp;=dH-dW,&amp; dW&amp;=p\,dv,&amp; dH&amp;=t\,d\eta,\\
-&amp;&amp;d\epsilon&amp;=t\,d\eta-p\,dv .
+d\epsilon&amp;=dH-dW,\\ dW&amp;=p\,dv,\\ dH&amp;=t\,d\eta,\\
+d\epsilon&amp;=t\,d\eta-p\,dv .
 \end{aligned}\tag{27.1}\]
 <p>The quantities \(v,p,t,\epsilon,\eta\) are fixed by the state. Gibbs adds that the state of a fluid body “is capable of two independent variations”, so that three equations connect the five quantities, different for different substances. If \(\epsilon\) is written as a function of \(v\) and \(\eta\), its two partial derivatives are \(-p\) and \(t\).<sup id="fnref2:271-10"><a class="footnote-ref" href="#fn:271-10">12</a></sup></p>
 <p>A footnote says that (b) and (c), the relations for \(d\epsilon\) and \(d\eta\), may be taken as definitions of these differentials, and that the existence of functions of the state with such differentials “may easily be deduced from the first and second laws of thermodynamics”.<sup id="fnref3:271-10"><a class="footnote-ref" href="#fn:271-10">12</a></sup></p>
@@ -276,12 +276,19 @@ d\epsilon&amp;=dH-dW,&amp; dW&amp;=p\,dv,&amp; dH&amp;=t\,d\eta,\\
 <li>Energy is conserved, \(dU=\delta Q-\delta W\).</li>
 </ol>
 <p>Then along each path in the region \(dU=T\,dS-p\,dV\). Since \(U\) is differentiable, also \(dU=U_S\,dS+U_V\,dV\), where a subscript denotes a partial derivative. Paths can be chosen with \(dV=0\), and others with \(dS=0\). Comparison of the two forms on each family gives</p>
-\[dU=T\,dS-p\,dV,\qquad T=\left(\frac{\partial U}{\partial S}\right)_V,\qquad p=-\left(\frac{\partial U}{\partial V}\right)_S .\tag{27.2}\]
+\[\begin{gathered}
+dU=T\,dS-p\,dV,\\
+T=\left(\frac{\partial U}{\partial S}\right)_V,\\
+p=-\left(\frac{\partial U}{\partial V}\right)_S .
+\end{gathered}\tag{27.2}\]
 <p>The independence of the two variations is what turns the coefficients into partial derivatives. These are slopes of the surface \(U(S,V)\): the temperature is its slope along the entropy, and the pressure is the negative of its slope along the volume.</p>
 <h4 id="2-states-have-differentials-changes-have-heat-and-work">2. States have differentials, changes have heat and work</h4>
 <p>Equation (27.2) compares neighboring equilibrium states. The heat and the work belong to a change, and an irreversible change between the same two states has other values of them. Gibbs notes on p. 311 that \(W\) and \(H\) are not functions of the state but depend on the whole series of states passed through.<sup id="fnref:271-11"><a class="footnote-ref" href="#fn:271-11">13</a></sup></p>
 <p>A counterexample of this book fixes the point. Let an ideal gas in a rigid, insulated vessel expand into an equal empty volume. No heat enters and no work is done on the outside, so \(\Delta U=0\), and for an ideal gas the final temperature equals the initial one. The entropy still rises. In Gibbs's notation for a perfect gas, \(pv=at\) and \(\epsilon=ct\) with constants \(a\) and \(c\), the change in the letters of this book is</p>
-\[Q=0,\quad W=0,\quad \Delta U=0,\qquad \Delta S=a\log 2=0.693\,a&gt;0 .\tag{27.3}\]
+\[\begin{gathered}
+Q=0,\quad W=0,\quad \Delta U=0,\\
+\Delta S=a\log 2=0.693\,a&gt;0 .
+\end{gathered}\tag{27.3}\]
 <p>A reversible isothermal expansion joins the same two end states. Along it \(\int T\,dS=\int p\,dV=aT\log 2\). The integrals of \(T\,dS\) and \(p\,dV\) belong to that reversible path. The free expansion has \(Q=0\), not \(aT\log2\), while the difference \(\Delta S\), a function of the two states, is the same.</p>
 <h4 id="3-the-carnot-cell">3. The Carnot cell</h4>
 <p>Take two isotherms at \(T\) and \(T+\Delta T\) and two isentropes (lines of constant \(S\)) at \(S\) and \(S+\Delta S\), all inside the region. A reversible engine goes around the four-sided loop. On the hot isotherm it receives \((T+\Delta T)\Delta S\), on the cold one it receives \(-T\Delta S\), and on the isentropes no heat. The energy returns to its initial value, so the work of the cycle equals the net heat,</p>
@@ -305,21 +312,34 @@ d\epsilon&amp;=dH-dW,&amp; dW&amp;=p\,dv,&amp; dH&amp;=t\,d\eta,\\
 <figcaption><strong>Fig. 27.7.</strong> Gibbs’s Fig. 1 (1873, p. 313). Lines of equal volume and lines of equal pressure cut the area of a circuit into small four-sided cells. Gibbs compares each cell with the work it stands for. <a href="https://archive.org/download/transactionsconn02conn/transactionsconn02conn.pdf#page=339">Internet Archive</a></figcaption>
 </figure>
 <p>So the ratio of area to work has one value, \(\gamma\), for a small circuit of any shape at a given place. He calls \(\gamma\) “the scale on which work and heat are represented by areas”. A small circuit of area \(\delta A\) does the work \(\delta W=\delta H=\delta A/\gamma\), and for a finite circuit he sums these over the enclosed area. In a footnote he writes \(1/\gamma\) through the coordinates, with the sign of an area fixed by \(A=\int y\,dx\):<sup id="fnref:271-14"><a class="footnote-ref" href="#fn:271-14">16</a></sup></p>
-\[\frac1\gamma=\frac{dv}{dx}\cdot\frac{dp}{dy}-\frac{dp}{dx}\cdot\frac{dv}{dy}
-=\frac{d\eta}{dx}\cdot\frac{dt}{dy}-\frac{dt}{dx}\cdot\frac{d\eta}{dy} .\tag{27.5}\]
+\[\begin{aligned}
+\frac1\gamma&amp;=\frac{dv}{dx}\cdot\frac{dp}{dy}-\frac{dp}{dx}\cdot\frac{dv}{dy}\\
+&amp;=\frac{d\eta}{dx}\cdot\frac{dt}{dy}-\frac{dt}{dx}\cdot\frac{d\eta}{dy} .
+\end{aligned}\tag{27.5}\]
 <p><strong>The gap.</strong> The argument covers the circuit by small quadrilaterals “approximately” and gives no bound on the error at the boundary or inside them.</p>
 <p><strong>Modern proof (this book's step).</strong> Let \(\Gamma\) be an open region of the \((x,y)\) plane. Let \(V,S\) have continuous second derivatives on \(\Gamma\) and \(p,T\) continuous first derivatives. Let \(C\) be a simple closed curve, made of finitely many smooth pieces, whose interior \(\Omega\) lies in \(\Gamma\). Gibbs's sign convention \(A=\oint y\,dx\) makes the area positive when \(C\) is run clockwise, with \(x\) to the right and \(y\) upward. In that sense Green's theorem reads \(\oint_C(M\,dx+N\,dy)=\iint_\Omega(\partial_yM-\partial_xN)\,dx\,dy\), the reverse of the usual counterclockwise form. The work is</p>
-\[W(C)=\oint_C p\,dV=\oint_C\bigl(pV_x\,dx+pV_y\,dy\bigr).\tag{27.6}\]
+\[\begin{gathered}
+W(C)=\oint_C p\,dV\\
+=\oint_C\bigl(pV_x\,dx+pV_y\,dy\bigr).
+\end{gathered}\tag{27.6}\]
 <p>Apply the theorem with \(M=pV_x\) and \(N=pV_y\). The terms \(p\,V_{xy}\) and \(p\,V_{yx}\) cancel. The heat \(\oint T\,dS\) is treated in the same way. Write \(\partial(a,b)/\partial(x,y)=a_xb_y-a_yb_x\) for the Jacobian determinant of two functions. Then</p>
-\[W(C)=\iint_\Omega\frac{\partial(V,p)}{\partial(x,y)}\,dx\,dy,\qquad
-Q(C)=\iint_\Omega\frac{\partial(S,T)}{\partial(x,y)}\,dx\,dy .\tag{27.7}\]
+\[\begin{gathered}
+W(C)=\iint_\Omega\frac{\partial(V,p)}{\partial(x,y)}\,dx\,dy,\\
+Q(C)=\iint_\Omega\frac{\partial(S,T)}{\partial(x,y)}\,dx\,dy .
+\end{gathered}\tag{27.7}\]
 <p>Energy is a function of the state, so \(W(C)=Q(C)\) for every circuit, in particular for every small circle in \(\Gamma\). If the two continuous integrands differed at a point, their difference would keep one sign on a disk around it, and the integrals over that disk would differ. Hence, at every point,</p>
-\[\mathcal J(x,y)\equiv\frac{\partial(V,p)}{\partial(x,y)}=\frac{\partial(S,T)}{\partial(x,y)},\qquad
-W(C)=Q(C)=\iint_\Omega\mathcal J\,dx\,dy .\tag{27.8}\]
+\[\begin{gathered}
+\mathcal J(x,y)\equiv\frac{\partial(V,p)}{\partial(x,y)}\\
+=\frac{\partial(S,T)}{\partial(x,y)},\\
+W(C)=Q(C)=\iint_\Omega\mathcal J\,dx\,dy .
+\end{gathered}\tag{27.8}\]
 <p>This is (27.5): \(\mathcal J=1/\gamma\). The proof replaces the covering by quadrilaterals with a theorem that has no remainder term.</p>
 <p>Where \(\mathcal J=0\), the scale \(\gamma\) has no finite value: a region of the page on which \(\mathcal J\) vanishes carries circuits of positive area and zero work. Where \(\mathcal J&lt;0\), a clockwise circuit does negative work. Where \(\mathcal J\) changes sign, a large circuit can enclose area and do zero work because the two parts cancel.</p>
 <p><strong>An example of this book.</strong> Take \(X=V\) and \(Y=p^2\) with \(p&gt;0\), a nonlinear axis, in units in which the numbers are pure. Then \(p=\sqrt Y\) and \(\mathcal J=1/(2\sqrt Y)\). The rectangle \(3\le X\le5\), \(4\le Y\le9\) has page area \(10\), while its work is</p>
-\[W=\int_3^5 dX\int_4^9\frac{dY}{2\sqrt Y}=(5-3)(3-2)=2 .\tag{27.9}\]
+\[\begin{gathered}
+W=\int_3^5 dX\int_4^9\frac{dY}{2\sqrt Y}\\
+=(5-3)(3-2)=2 .
+\end{gathered}\tag{27.9}\]
 <p>A rectangle of the same page area between \(Y=16\) and \(Y=21\) carries \(2(\sqrt{21}-4)=1.17\). With \(X=-V\) instead, the determinant changes sign, and a clockwise circuit on the page does the work \(-2\) on the rectangle \(-5\le X\le-3\).</p>
 <h4 id="5-when-is-the-scale-constant">5. When is the scale constant?</h4>
 <p><strong>Theorem (this book's step).</strong> Under the premises of the proof under heading 4, let \(\kappa\ne0\) be a constant. Every circuit in \(\Gamma\) does the work \(\kappa\) times its oriented area if and only if \(\mathcal J=\kappa\) on \(\Gamma\).</p>
@@ -329,33 +349,44 @@ W(C)=Q(C)=\iint_\Omega\mathcal J\,dx\,dy .\tag{27.8}\]
 <p>“There is an obvious advantage in the use of diagrams of constant scale, in which the work and heat are represented simply by areas. Such diagrams may of course be produced by an infinity of different methods, as there is no limit to the ways of deforming a plane figure without altering the magnitude of its elements.”</p>
 </blockquote>
 <p>He names two as especially important, the ordinary one and the entropy–temperature one. This book writes a third: take any function \(f\) with a continuous derivative and shear the ordinary diagram,</p>
-\[x=V,\quad y=p+f(V):\qquad V_x=1,\ V_y=0,\ p_y=1,\qquad\mathcal J=1 .\tag{27.10}\]
+\[\begin{gathered}
+x=V,\quad y=p+f(V):\\
+V_x=1,\ V_y=0,\ p_y=1,\\
+\mathcal J=1 .
+\end{gathered}\tag{27.10}\]
 <p><strong>This book's step: a triple state.</strong> Take a substance that has a triple state. In a diagram of constant scale the triple states cannot fill a region of the page with positive area. In the triple state, solid, liquid and gas are present at one temperature and one pressure, and the volume and the entropy vary with the amounts of the three. Suppose that in some diagram the points of a region of positive area all stand for triple states. On any circuit in that region \(p\) is constant, so \(\oint p\,dV=0\). Hence \(\mathcal J=0\) there, against \(\mathcal J=\kappa\ne0\). In the volume–pressure diagram the states of the triple region with one volume fall on one point. Bumstead makes the same remark about diagrams of constant scale, and about water with its maximum of density.<sup id="fnref:271-16"><a class="footnote-ref" href="#fn:271-16">18</a></sup></p>
 <p><strong>The volume–entropy diagram.</strong> Put \(x=V\), \(y=S\). The determinant \(\partial(V,p)/\partial(V,S)\) is \(p_S\) at fixed \(V\), so by (27.2)</p>
 \[\mathcal J=\left(\frac{\partial p}{\partial S}\right)_V=-\frac{\partial^2U}{\partial V\,\partial S}.\tag{27.11}\]
 <p>This is the case of Gibbs's footnote with \(d^2\epsilon/dv\,d\eta\). For his perfect gas the fundamental equation is \(\log\epsilon=\eta/c-(a/c)\log v\). Differentiation gives</p>
-\[U=V^{-a/c}e^{S/c},\qquad p=\frac{a\,U}{c\,V},\qquad\mathcal J=\frac pc .\tag{27.12}\]
+\[\begin{gathered}
+U=V^{-a/c}e^{S/c},\qquad p=\frac{a\,U}{c\,V},\\
+\mathcal J=\frac pc .
+\end{gathered}\tag{27.12}\]
 <p>The scale varies with the pressure. With \(a=1\) and \(c=3/2\) (a monatomic gas in units with \(R=1\) and one mole), the unit square \(1\le V\le2\), \(0\le S\le1\) carries the work \(0.351\), and the unit square \(2\le V\le3\), \(0\le S\le1\) carries \(0.141\). Both have page area \(1\).</p>
 <p>Gibbs gives this diagram most of his attention all the same. It “presents certain characteristics which entitle it to a somewhat detailed consideration, and for some purposes give it substantial advantages over any other method”. In Bumstead's account the chief reason is that volume and entropy are proportional to the quantity of substance, and pressure and temperature are not, so that coexisting states are shown with clarity.<sup id="fnref:271-17"><a class="footnote-ref" href="#fn:271-17">19</a></sup></p>
 <h4 id="6-four-ways-to-keep-a-variable-fixed">6. Four ways to keep a variable fixed</h4>
 <p>Four functions of the state, the energy and three sums built from it, have each a natural pair of variables:</p>
-\[U,\qquad H=U+pV,\qquad F=U-TS,\qquad G=U-TS+pV .\tag{27.13}\]
+\[\begin{gathered}
+U,\qquad H=U+pV,\\
+F=U-TS,\\
+G=U-TS+pV .
+\end{gathered}\tag{27.13}\]
 <p>The letters and names \(H\) (enthalpy), \(F\) (Helmholtz energy) and \(G\) (Gibbs energy) are later than the paper of 1873. The product rule with (27.2) gives</p>
 \[\begin{aligned}
-dU&amp;=T\,dS-p\,dV,&amp; dH&amp;=T\,dS+V\,dp,\\
-dF&amp;=-S\,dT-p\,dV,&amp; dG&amp;=-S\,dT+V\,dp .
+dU&amp;=T\,dS-p\,dV,\\ dH&amp;=T\,dS+V\,dp,\\
+dF&amp;=-S\,dT-p\,dV,\\ dG&amp;=-S\,dT+V\,dp .
 \end{aligned}\tag{27.14}\]
 <p><strong>Premise.</strong> Each pair must be a set of coordinates for the states. Sufficient for this near a state is, for \((S,V)\), the premise already made; for \((T,V)\), \(U_{SS}\ne0\); for \((S,p)\), \(U_{VV}\ne0\); for \((T,p)\), \(U_{SS}U_{VV}-U_{SV}^2\ne0\). The inverse function theorem then makes the new variables and the old ones differentiable functions of each other, and each of the four functions has continuous second derivatives in its pair, because its first derivatives are the coefficients in (27.14).</p>
 <p>The mixed second derivatives of each function are equal. Taken one by one,</p>
 \[\begin{aligned}
-U:&amp;\quad\frac{\partial}{\partial V}U_S=\frac{\partial}{\partial S}U_V
-&amp;&amp;\Rightarrow&amp;\left(\frac{\partial T}{\partial V}\right)_S&amp;=-\left(\frac{\partial p}{\partial S}\right)_V,\\
-H:&amp;\quad\frac{\partial}{\partial p}H_S=\frac{\partial}{\partial S}H_p
-&amp;&amp;\Rightarrow&amp;\left(\frac{\partial T}{\partial p}\right)_S&amp;=\left(\frac{\partial V}{\partial S}\right)_p,\\
-F:&amp;\quad\frac{\partial}{\partial V}F_T=\frac{\partial}{\partial T}F_V
-&amp;&amp;\Rightarrow&amp;\left(\frac{\partial S}{\partial V}\right)_T&amp;=\left(\frac{\partial p}{\partial T}\right)_V,\\
-G:&amp;\quad\frac{\partial}{\partial p}G_T=\frac{\partial}{\partial T}G_p
-&amp;&amp;\Rightarrow&amp;\left(\frac{\partial S}{\partial p}\right)_T&amp;=-\left(\frac{\partial V}{\partial T}\right)_p .
+&amp;U:\quad\frac{\partial}{\partial V}U_S=\frac{\partial}{\partial S}U_V\\
+&amp;\quad\Rightarrow\left(\frac{\partial T}{\partial V}\right)_S=-\left(\frac{\partial p}{\partial S}\right)_V,\\
+&amp;H:\quad\frac{\partial}{\partial p}H_S=\frac{\partial}{\partial S}H_p\\
+&amp;\quad\Rightarrow\left(\frac{\partial T}{\partial p}\right)_S=\left(\frac{\partial V}{\partial S}\right)_p,\\
+&amp;F:\quad\frac{\partial}{\partial V}F_T=\frac{\partial}{\partial T}F_V\\
+&amp;\quad\Rightarrow\left(\frac{\partial S}{\partial V}\right)_T=\left(\frac{\partial p}{\partial T}\right)_V,\\
+&amp;G:\quad\frac{\partial}{\partial p}G_T=\frac{\partial}{\partial T}G_p\\
+&amp;\quad\Rightarrow\left(\frac{\partial S}{\partial p}\right)_T=-\left(\frac{\partial V}{\partial T}\right)_p .
 \end{aligned}\tag{27.15}\]
 <p>In the second line \(H_S=T\) and \(H_p=V\). In the third \(F_T=-S\) and \(F_V=-p\), and in the fourth \(G_T=-S\) and \(G_p=V\). The pair \((T,p)\) fails on a range of states in which two phases coexist, since there \(p\) is fixed by \(T\) while the volume varies.</p>
 <h4 id="7-one-statement-in-four-forms">7. One statement in four forms</h4>
@@ -363,10 +394,18 @@ G:&amp;\quad\frac{\partial}{\partial p}G_T=\frac{\partial}{\partial T}G_p
 \[\frac{\partial(T,S)}{\partial(p,V)}=1 .\tag{27.16}\]
 <p>The order matters: \(\partial(S,T)/\partial(V,p)\) and \(\partial(T,S)/\partial(p,V)\) are equal, since each is obtained from the other by exchanging both rows and both columns. Each of the four relations of (27.15) is (27.8) read in one pair of coordinates:</p>
 \[\begin{aligned}
-(x,y)=(S,V):&amp;&amp; \frac{\partial(S,T)}{\partial(S,V)}&amp;=T_V,&amp; \frac{\partial(V,p)}{\partial(S,V)}&amp;=-p_S,\\
-(x,y)=(S,p):&amp;&amp; \frac{\partial(S,T)}{\partial(S,p)}&amp;=T_p,&amp; \frac{\partial(V,p)}{\partial(S,p)}&amp;=V_S,\\
-(x,y)=(T,V):&amp;&amp; \frac{\partial(S,T)}{\partial(T,V)}&amp;=-S_V,&amp; \frac{\partial(V,p)}{\partial(T,V)}&amp;=-p_T,\\
-(x,y)=(T,p):&amp;&amp; \frac{\partial(S,T)}{\partial(T,p)}&amp;=-S_p,&amp; \frac{\partial(V,p)}{\partial(T,p)}&amp;=V_T .
+&amp;(x,y)=(S,V):\\
+&amp;\quad\frac{\partial(S,T)}{\partial(S,V)}=T_V,\\
+&amp;\quad\frac{\partial(V,p)}{\partial(S,V)}=-p_S,\\
+&amp;(x,y)=(S,p):\\
+&amp;\quad\frac{\partial(S,T)}{\partial(S,p)}=T_p,\\
+&amp;\quad\frac{\partial(V,p)}{\partial(S,p)}=V_S,\\
+&amp;(x,y)=(T,V):\\
+&amp;\quad\frac{\partial(S,T)}{\partial(T,V)}=-S_V,\\
+&amp;\quad\frac{\partial(V,p)}{\partial(T,V)}=-p_T,\\
+&amp;(x,y)=(T,p):\\
+&amp;\quad\frac{\partial(S,T)}{\partial(T,p)}=-S_p,\\
+&amp;\quad\frac{\partial(V,p)}{\partial(T,p)}=V_T .
 \end{aligned}\tag{27.17}\]
 <p>Setting the two sides equal in each line gives the four relations.</p>
 <figure id="fig27-8" class="fig gallery">
@@ -382,7 +421,10 @@ G:&amp;\quad\frac{\partial}{\partial p}G_T=\frac{\partial}{\partial T}G_p
 <li>Keep \(AB\) and slide \(CD\) along \(\phi_2\) until it starts at \(N\). Then keep \(AN\) and slide the opposite side to the vertical through \(B\): \(AN\cdot An\).</li>
 </ol>
 <p>Hence</p>
-\[AK\cdot Ak=AL\cdot Al=AM\cdot Am=AN\cdot An=1 .\tag{27.18}\]
+\[\begin{gathered}
+AK\cdot Ak=AL\cdot Al=AM\cdot Am\\
+=AN\cdot An=1 .
+\end{gathered}\tag{27.18}\]
 <p>Maxwell reads each length as a measured change. Because the heat step is \(T\), a change “when heat \(T\) is added” is a change per unit of \(S\). The words rise and fall in the two middle columns follow the directions of his figure.</p>
 <table>
 <thead>
@@ -445,17 +487,24 @@ G:&amp;\quad\frac{\partial}{\partial p}G_T=\frac{\partial}{\partial T}G_p
 <p>Gibbs reads this as mechanics. For two states, the point that represents the body “will be at the center of gravity of masses proportioned to the masses of the parts of the body in the two different states and placed at the points of the primitive surface which represent these two states”. He calls the sheet of homogeneous states the <em>primitive surface</em>. The center of gravity of two points lies on the chord that joins them. For three states it lies in the triangle that has them as corners.<sup id="fnref:272-4"><a class="footnote-ref" href="#fn:272-4">26</a></sup></p>
 <h4 id="2-two-states-in-contact">2. Two states in contact</h4>
 <p><strong>Gibbs's argument.</strong> Two states that can stay in contact have one pressure and one temperature. Along the chord that joins them these two quantities are constant, so “a single plane can be tangent to the derived surface throughout this line and at each end of the line tangent to the primitive surface”. The <em>derived surface</em> is the set of points that stand for mixtures. In a footnote he turns the common plane into equations. The two tangent planes must be parallel, and they must “cut the axis of ε at the same point”:<sup id="fnref:272-5"><a class="footnote-ref" href="#fn:272-5">27</a></sup></p>
-\[p'=p'',\qquad t'=t'',\qquad
-\epsilon'-t'\eta'+p'v'=\epsilon''-t''\eta''+p''v'' .\tag{27.62}\]
+\[\begin{gathered}
+p'=p'',\qquad t'=t'',\\
+\epsilon'-t'\eta'+p'v'\\
+{}=\epsilon''-t''\eta''+p''v'' .
+\end{gathered}\tag{27.62}\]
 <p>The accents mark the two states, and Gibbs's \(t\) is the absolute temperature. For three states in contact he writes the same three quantities equal across all three. Equal temperature and pressure make the two tangent planes parallel. They are two of the three conditions; planes that are “parallel but not identical”, as Gibbs puts it on a later page, fail the third.</p>
 <p><strong>The gap</strong> is that the argument starts from two states known to coexist and reads off a plane. It does not derive the three conditions from a principle of least energy. Gibbs announces the converse for a later page.</p>
 <p><strong>Modern derivation (this book's step).</strong> Premises: the two states are interior points of smooth sheets \(u_1,u_2\), both fractions \(1-x\) and \(x\) are positive, and the body's energy is stationary at fixed totals \((s,v)\). Introduce multipliers \(T_0\) for the entropy and \(-p_0\) for the volume. The expression whose variations vanish is</p>
 \[\begin{aligned}
-L={}&amp;(1-x)u_1(s_1,v_1)+xu_2(s_2,v_2)\\
-&amp;-T_0\,[(1-x)s_1+xs_2-s]+p_0\,[(1-x)v_1+xv_2-v].
+L={}&amp;(1-x)u_1(s_1,v_1)\\ &amp;+xu_2(s_2,v_2)\\
+&amp;-T_0\,[(1-x)s_1+xs_2-s]\\
+&amp;+p_0\,[(1-x)v_1+xv_2-v].
 \end{aligned}\tag{27.63}\]
 <p>The derivative in \(s_1\) is \((1-x)(u_{1,s}-T_0)\) and that in \(s_2\) is \(x(u_{2,s}-T_0)\). Both weights are positive, so \(u_{1,s}=u_{2,s}=T_0\). The derivatives in \(v_1\) and \(v_2\) give in the same way \(u_{1,v}=u_{2,v}=-p_0\). The derivative in \(x\) gives the third condition,</p>
-\[u_1-T_0s_1+p_0v_1=u_2-T_0s_2+p_0v_2 .\tag{27.64}\]
+\[\begin{gathered}
+u_1-T_0s_1+p_0v_1\\
+=u_2-T_0s_2+p_0v_2 .
+\end{gathered}\tag{27.64}\]
 <p>The left side is the height at which the tangent plane at the first state meets the energy axis. So (27.64) is Gibbs's third equation. If one fraction is zero, the division by it is not allowed, and an inequality for the appearance of the absent state takes the place of the equation. Section 27.4 treats that case.</p>
 <p><strong>The slope of the coexistence line.</strong> Gibbs lets the temperature vary and conceives the plane as “rolling upon the primitive surface, while tangent to it in two points”. From a turn of the plane through a small angle about the line joining the contacts he reads, with \(r\) the heat of vaporization,<sup id="fnref:272-6"><a class="footnote-ref" href="#fn:272-6">28</a></sup></p>
 \[\frac{dp}{dt}=\frac{\eta''-\eta'}{v''-v'}=\frac{r}{t\,(v''-v')} .\tag{27.65}\]
@@ -464,7 +513,10 @@ L={}&amp;(1-x)u_1(s_1,v_1)+xu_2(s_2,v_2)\\
 <p>A plane that touches twice can still pass above other states. The question of what a body does at given totals needs a comparison with every mixture.</p>
 <p><strong>Gibbs's version.</strong> For one substance he builds the set of mixtures by geometry: the plane triangle of three states in contact, the ruled surfaces swept by the rolling plane, and the parts of the primitive surface where no mixture lies lower. Together they make one sheet, which he describes on p. 398. <strong>The gap:</strong> he asserts the form of this sheet. He does not prove that no mixture of any number of states lies below it, or that a least value is reached. The modern treatment, this book's step here and in part 4, starts from the mixtures.<sup id="fnref:272-8"><a class="footnote-ref" href="#fn:272-8">30</a></sup></p>
 <p><strong>Definition (modern).</strong> Let \(C\) be the set of mean coordinates \(X\) that mixtures can have. It is the convex hull of the coordinates of the homogeneous states. For \(X\) in \(C\) put</p>
-\[f(X)=\inf\Big\{\sum_k\lambda_ke_k:\ \sum_k\lambda_kX_k=X\Big\},\tag{27.66}\]
+\[\begin{gathered}
+f(X)=\inf\Big\{\sum_k\lambda_ke_k:\ \\
+\sum_k\lambda_kX_k=X\Big\},
+\end{gathered}\tag{27.66}\]
 <p>the infimum over all mixtures with that mean. It is an <em>infimum</em>, the greatest lower bound: whether some mixture has exactly this energy is a separate question. Here \(f\) is not the free energy that §26.7 wrote with the same letter.</p>
 <p><strong>Theorem (modern; lower convex envelope).</strong> Premises: \(X\) lies in a space of any finite number \(d\) of dimensions, \(\mathsf A\) is any set of homogeneous states, and some affine function \(\ell_0(X)=a+b\cdot X\) lies nowhere above them, \(e\ge\ell_0(X)\). Then \(f\) is finite on \(C\), lies nowhere above a homogeneous state, is convex, and is the greatest convex function on \(C\) with that property.</p>
 <ol>
@@ -476,7 +528,10 @@ L={}&amp;(1-x)u_1(s_1,v_1)+xu_2(s_2,v_2)\\
 <p><strong>The entropy form.</strong> One may instead fix the energy and volume and ask for the greatest entropy. Take the states as points \((u,v,s)\) and suppose that an affine function of \((u,v)\) lies nowhere below \(s\). Then the supremum \(\sigma(U,V)\) of the mixtures' entropy at mean energy \(U\) and volume \(V\) is the least concave function lying nowhere below the states. The proof is the theorem applied to \(-s\).</p>
 <p><strong>When do the two tests agree?</strong> Gibbs writes that, “as \(t\) is necessarily positive”, the lower sheet in energy has one value of \(\eta\) for given \(v\) and \(\epsilon\). The gap: a positive temperature on each sheet of homogeneous states does not make \(f\) increase with \(s\). Take, at one volume, a sheet with \(u=10+s\) for \(0\le s\le1\) and another with \(u=s-2\) for \(2\le s\le3\). Both have \(T=1\), yet the least energy is at most 0 at \(s=2\) and equals 10 at \(s=0\). A premise on the envelope is needed.<sup id="fnref:272-7"><a class="footnote-ref" href="#fn:272-7">29</a></sup></p>
 <p><strong>Theorem (this book's step).</strong> Premise: \(f\) is strictly increasing in \(s\) along each line of constant \(v\) in \(C\), which is how \(T&gt;0\) reads for the envelope. Define</p>
-\[\sigma_f(U,V)=\sup\{S:\ (S,V)\in C,\ f(S,V)\le U\}.\tag{27.67}\]
+\[\begin{gathered}
+\sigma_f(U,V)=\sup\{S:\ (S,V)\in C,\ \\
+f(S,V)\le U\}.
+\end{gathered}\tag{27.67}\]
 <p>Where it is finite, \(\sigma_f\) is concave, and \(\sigma_f(f(S,V),V)=S\). For concavity take two points \((U_0,V_0)\) and \((U_1,V_1)\) and any \(S_0,S_1\) admitted by (27.67) at them. The weighted mean \((S_\theta,V_\theta)\) lies in \(C\), and convexity gives \(f(S_\theta,V_\theta)\le U_\theta\). So \(\sigma_f(U_\theta,V_\theta)\ge S_\theta\). Taking the suprema over \(S_0\) and \(S_1\) gives concavity. For the second claim, \(S\) is admitted at \(U=f(S,V)\), and a larger \(S\) would have a larger \(f\). ∎</p>
 <p>So the graph of \(f\), read with entropy as the height, is the graph of a concave function. A mixture of least energy at given \((S,V)\) is also one of greatest entropy at given \((U,V)\), with \(U=f(S,V)\): a mixture with more entropy at that \(U\) and \(V\) would contradict the strict increase. Section 27.4 compares the energy and entropy criteria for systems with several substances.</p>
 <h4 id="4-how-many-states-and-is-the-least-value-reached">4. How many states, and is the least value reached?</h4>
@@ -489,7 +544,10 @@ L={}&amp;(1-x)u_1(s_1,v_1)+xu_2(s_2,v_2)\\
 <p><strong>Theorem (modern).</strong> Premise: the set \(\mathsf A\) is closed and bounded. A sufficient case is a finite number of sheets, each a continuous \(u\) on a closed and bounded set of \((s,v)\). Then at each \(X\) in \(C\) some mixture of at most three states has the energy \(f(X)\).</p>
 <p><em>Proof.</em> By the lemma, \(f(X)\) is the infimum over mixtures of three states, counting repeated states and zero fractions. The data \((\lambda_1,\lambda_2,\lambda_3)\) and the three states with \(\sum\lambda_kX_k=X\) form a set that is closed, bounded and not empty. The energy \(\sum\lambda_ke_k\) is a continuous function on it, and therefore takes its least value. ∎</p>
 <p><strong>An example without attainment.</strong> The premise cannot simply be dropped. Let \(s\) and \(v\) be scaled, dimensionless numbers, take the plane \(\ell=20s-10v+7\), and define on \(1&lt;v&lt;13/4\), so that \(v=1\) is left out,</p>
-\[u=\ell+\Big[s-2-\frac v2\Big]^2+(v-1)(v-2)^2(v-3)^2 .\tag{27.69}\]
+\[\begin{gathered}
+u=\ell+\Big[s-2-\frac v2\Big]^2\\
+{}+(v-1)(v-2)^2(v-3)^2 .
+\end{gathered}\tag{27.69}\]
 <p>Both terms added to \(\ell\) are zero or positive, so \(u\ge\ell\), with equality at \(v=2\) and \(v=3\) on the line \(s=2+v/2\). Seek the least energy at \(v=3/2\), \(s=11/4\). Mix a state at \(v=1+\varepsilon\), with fraction \(1/[2(1-\varepsilon)]\), and the state at \(v=2\), both on that line. The mean is right, and the energy exceeds \(\ell\) by</p>
 \[\frac{\varepsilon(1-\varepsilon)(2-\varepsilon)^2}{2}\ \longrightarrow\ 0\quad(\varepsilon\to0).\]
 <p>So \(f=\ell\) there. But an energy equal to \(\ell\) requires every state in the mixture to sit at \(v=2\) or \(v=3\), and no such mixture has the mean volume \(3/2\). The infimum is approached and not attained. A gas may occupy an unbounded range of volumes, so the theorem does not cover it without a separate argument.</p>
@@ -498,7 +556,10 @@ L={}&amp;(1-x)u_1(s_1,v_1)+xu_2(s_2,v_2)\\
 \[\sum_k\lambda_ke_k\ \ge\ \ell(X) .\tag{27.70}\]
 <p>Hence a mixture whose states all lie <em>in</em> the plane has the least energy for its mean. This is a comparison with the whole surface. Two tangent planes that merely coincide give (27.64); they give (27.70) only if the rest of the surface lies above.</p>
 <p><strong>Converse (this book's step).</strong> Premises: the lower bound of the envelope theorem; the mean \(X\) lies in the interior of \(C\); and some mixture with fractions \(\lambda_k&gt;0\) has the energy \(f(X)\). Then there is an affine \(\ell\) such that</p>
-\[\ell\le f\ \text{on }C,\qquad \ell(X_k)=e_k\ \text{ for each state of the mixture}.\tag{27.71}\]
+\[\begin{gathered}
+\ell\le f\ \text{on }C,\qquad \ell(X_k)=e_k\ \\
+\text{ for each state of the mixture}.
+\end{gathered}\tag{27.71}\]
 <p>The proof is written for the two variables \((s,v)\); in \(d\) variables it holds with a cube and its \(2^d\) corners in place of the square.</p>
 <p><em>Proof.</em> (i) \(f\) is continuous at \(X\). Take a square with center \(X\) inside \(C\), and let \(M\) be the largest value of \(f\) at its four corners. By convexity \(f\le M\) on the square. Let \(Y=X+th\) with \(X+h\) on the boundary of the square and \(0\le t\le1\). Convexity gives \(f(Y)\le f(X)+t\,[M-f(X)]\). Since \(X=[Y+t(X-h)]/(1+t)\), it also gives \((1+t)f(X)\le f(Y)+tM\), that is \(f(Y)\ge f(X)-t\,[M-f(X)]\).</p>
 <p>(ii) Let \(E\) be the set of points \((Y,g)\) with \(Y\) in \(C\) and \(g\ge f(Y)\). It is convex. Put \(P=(X,f(X))\) and \(P_n=(X,f(X)-1/n)\). By (i), \(P_n\) is not in the closure of \(E\). Let \(Q_n\) be the point of the closure nearest to \(P_n\), and \(N_n\) the unit vector from \(Q_n\) toward \(P_n\). For each \(W\) in \(E\) the segment from \(Q_n\) to \(W\) stays in the closure. Its points are no nearer to \(P_n\) than \(Q_n\) is, so \(N_n\cdot(W-Q_n)\le0\). Also \(|Q_n-P|\le2/n\). A subsequence of the unit vectors \(N_n\) has a limit \(N=(\alpha,\gamma)\), and \(N\cdot(W-P)\le0\) on \(E\).</p>
@@ -512,29 +573,45 @@ L={}&amp;(1-x)u_1(s_1,v_1)+xu_2(s_2,v_2)\\
 <p>Each side is the vertical distance of a point from the fixed plane of slopes \(T\) and \(-P\) through the origin. That distance does not increase. So, taking the plane tangent at the body's state: “if the form of the surface be such that it falls above the tangent plane except at the single point of contact, the equilibrium is necessarily stable”; if part of the surface falls below, it is unstable; if the surface meets the plane at more points without crossing it, the equilibrium is neutral.<sup id="fnref2:272-9"><a class="footnote-ref" href="#fn:272-9">31</a></sup> <strong>The gap:</strong> the inequality limits the changes that can occur. It does not show that a change does occur, or that the body reaches the lowest distance. Section 27.5 states the inequality at fixed \(T\) and \(p\) in modern form. In this section, a state \(X\) of a sheet is <em>stable</em> if \(u(X)=f(X)\), a statement about energies of mixtures and not about rates.</p>
 <p>Gibbs then separates two ranges of the test. A surface can curve upward in both principal directions at a point and still fall below the tangent plane somewhere else. Then the equilibrium, “although unstable in regard to <em>discontinuous</em> changes of state is stable in regard to <em>continuous</em> changes”. His example is liquid water heated above its boiling point at the given pressure.<sup id="fnref:272-10"><a class="footnote-ref" href="#fn:272-10">32</a></sup></p>
 <p><strong>The test near a point.</strong> Premise: \(u\) has continuous second derivatives near an interior state \(X\) of a sheet. Let \(\Lambda_u\) be the matrix of these derivatives. Since \(u_s=T\) and \(u_v=-p\),</p>
-\[\Lambda_u=\begin{pmatrix}u_{ss}&amp;u_{sv}\\u_{sv}&amp;u_{vv}\end{pmatrix}
-=\begin{pmatrix}(\partial T/\partial s)_v&amp;(\partial T/\partial v)_s\\
--(\partial p/\partial s)_v&amp;-(\partial p/\partial v)_s\end{pmatrix}.\tag{27.73}\]
+\[\begin{aligned}
+\Lambda_u&amp;=\begin{pmatrix}u_{ss}&amp;u_{sv}\\u_{sv}&amp;u_{vv}\end{pmatrix}\\
+&amp;=\begin{pmatrix}(\partial T/\partial s)_v&amp;(\partial T/\partial v)_s\\
+-(\partial p/\partial s)_v&amp;-(\partial p/\partial v)_s\end{pmatrix}.
+\end{aligned}\tag{27.73}\]
 <p>The two off-diagonal entries are equal by the first reciprocal relation of §27.1. By Taylor's theorem the height of the surface above its tangent plane at \(X+h\) is \(\tfrac12h^{\mathsf T}\Lambda_uh\) plus a remainder that is small compared with \(|h|^2\).</p>
 <p><strong>Theorem.</strong> The form \(h^{\mathsf T}\Lambda_uh\) is positive for every \(h\ne0\) if and only if</p>
-\[u_{ss}&gt;0\quad\text{and}\quad \det\Lambda_u=u_{ss}u_{vv}-u_{sv}^2&gt;0 .\tag{27.74}\]
+\[\begin{gathered}
+u_{ss}&gt;0\quad\text{and}\quad \\
+\det\Lambda_u=u_{ss}u_{vv}-u_{sv}^2&gt;0 .
+\end{gathered}\tag{27.74}\]
 <p><em>Proof.</em> For \(u_{ss}\ne0\) and \(h=(x,y)\), completing the square gives \(h^{\mathsf T}\Lambda_uh=u_{ss}(x+u_{sv}y/u_{ss})^2+(\det\Lambda_u/u_{ss})\,y^2\). So (27.74) is sufficient. Conversely, a positive form takes the positive value \(u_{ss}\) at \(h=(1,0)\), and at \(h=(-u_{sv}/u_{ss},1)\) the value \(\det\Lambda_u/u_{ss}\). ∎</p>
 <p>If (27.74) holds, the surface lies above its tangent plane at every other point of some neighborhood. If \(h^{\mathsf T}\Lambda_uh&lt;0\) for one direction, then the mean of \(u(X+th)\) and \(u(X-th)\) is below \(u(X)\) for small \(t&gt;0\): two neighboring states in equal masses beat the single state, and \(f(X)&lt;u(X)\). If \(\det\Lambda_u=0\) and no direction is negative, the second derivatives do not decide. With \(x,y\) the two offsets, the heights \(x^2+y^4\), \(x^2-y^4\) and \(x^2+y^3\) above a tangent plane have the same \(\Lambda_u\) and give a minimum in the first case and not in the other two.</p>
 <p><strong>Heat capacities.</strong> Under (27.74) and \(T&gt;0\), let \(c_v\) and \(c_p\) be the heat capacities per unit mass at fixed volume and pressure. Since \((\partial T/\partial s)_v=u_{ss}\), we have \(c_v=T(\partial s/\partial T)_v=T/u_{ss}\). At fixed pressure \(u_{sv}\,ds+u_{vv}\,dv=0\), where \(u_{vv}&gt;0\) follows from (27.74). Then \(dT=u_{ss}\,ds+u_{sv}\,dv=(\det\Lambda_u/u_{vv})\,ds\). Hence</p>
-\[c_v=\frac{T}{u_{ss}}&gt;0,\qquad c_p=\frac{Tu_{vv}}{\det\Lambda_u},\qquad
-c_p-c_v=\frac{T\,u_{sv}^2}{u_{ss}\det\Lambda_u}\ge0 .\tag{27.75}\]
+\[\begin{gathered}
+c_v=\frac{T}{u_{ss}}&gt;0,\qquad c_p=\frac{Tu_{vv}}{\det\Lambda_u},\\
+c_p-c_v=\frac{T\,u_{sv}^2}{u_{ss}\det\Lambda_u}\ge0 .
+\end{gathered}\tag{27.75}\]
 <p>Equality holds when \(u_{sv}=0\).</p>
 <p><strong>Fixed temperature.</strong> Suppose only \(u_{ss}&gt;0\). Then \(u_s(s,v)=T\) can be solved near the state for \(s=s(T,v)\). Put \(a(T,v)=u(s(T,v),v)-Ts(T,v)\). Differentiation at fixed \(T\) cancels the terms in \((\partial s/\partial v)_T\) and gives \(a_v=u_v=-p\). A second differentiation gives</p>
-\[a_{vv}=-\Big(\frac{\partial p}{\partial v}\Big)_T=u_{vv}-\frac{u_{sv}^2}{u_{ss}}=\frac{\det\Lambda_u}{u_{ss}} .\tag{27.76}\]
+\[\begin{gathered}
+a_{vv}=-\Big(\frac{\partial p}{\partial v}\Big)_T\\
+=u_{vv}-\frac{u_{sv}^2}{u_{ss}}=\frac{\det\Lambda_u}{u_{ss}} .
+\end{gathered}\tag{27.76}\]
 <p>So (27.74) says that \(c_v&gt;0\) and that pressure falls when volume grows at fixed temperature. The second is the test (26.122) of §26.3.</p>
 <h4 id="7-a-surface-with-two-contacts-computed">7. A surface with two contacts, computed</h4>
 <p><strong>A constructed example.</strong> In scaled, dimensionless numbers let \(q(v)=(v-1)^2(v-3)^2\), \(y=s-2-v/2\), and</p>
-\[u=20s-10v+7+y^2+q(v),\qquad \tfrac12\le v\le\tfrac72,\quad |y|\le1 .\tag{27.77}\]
+\[\begin{gathered}
+u=20s-10v+7+y^2+q(v),\\
+\tfrac12\le v\le\tfrac72,\quad |y|\le1 .
+\end{gathered}\tag{27.77}\]
 <p>No material was fitted. The temperature \(u_s=20+2y\) lies between 18 and 22, and the set is closed and bounded, so the least energy is attained. It can be written down. Let \(q^{**}(v)\) be zero for \(1\le v\le3\) and equal to \(q(v)\) outside. Then</p>
 \[f=20s-10v+7+y^2+q^{**}(v).\tag{27.78}\]
 <p>To check this, note that the change from \((s,v)\) to \((y,v)\) is affine and keeps convexity; \(y^2\) is convex; and \(q^{**}\) has a continuous derivative that does not decrease, since \(q'(1)=q'(3)=0\) and \(q''=12(v-2)^2-4&gt;0\) for \(|v-2|\ge1\). So the right side of (27.78) is convex and nowhere above \(u\). It is also reached: for \(1\le v\le3\), the states at volumes 1 and 3 with the same \(y\), in fractions \((3-v)/2\) and \((v-1)/2\), have the right means. By the envelope theorem it is \(f\).</p>
 <p><strong>The rolling plane.</strong> For each \(y\) the states at \(v=1\) and \(v=3\) are a pair of contacts, with \((s,v)=(5/2+y,1)\) and \((7/2+y,3)\). Both have</p>
-\[T=20+2y,\qquad p=10+y,\qquad \Delta s=1,\qquad \Delta v=2 .\]
+\[\begin{gathered}
+T=20+2y,\qquad p=10+y,\\
+\Delta s=1,\qquad \Delta v=2 .
+\end{gathered}\]
 <p>As \(y\) runs from \(-1\) to 1 the plane rolls on two curves, and the flat part of the graph of \(f\) is swept by the tie lines. The coexistence line is \(p=T/2\). Its slope \(1/2\) equals \(\Delta s/\Delta v\), as (27.65) demands. The heat taken up in passing from the first contact to the second is \(T\,\Delta s=20+2y\).</p>
 <figure id="fig27-9" class="fig drawn">
 <a href="fig/supporting-plane.svg"><img src="fig/supporting-plane.svg" alt="Energy against volume along the line s = 2 + v/2. The curve of homogeneous states rises from 47 at v = 1 to 48 at v = 2 and falls back to 47 at v = 3. A dashed level line at 47 joins the two contacts. A point at v = 5/4 lies above this line." width="600" height="700"></a>
@@ -543,7 +620,10 @@ c_p-c_v=\frac{T\,u_{sv}^2}{u_{ss}\det\Lambda_u}\ge0 .\tag{27.75}\]
 <p><strong>A midpoint.</strong> At \((s,v)=(3,2)\), where \(y=0\), the homogeneous state has \(u=48\). Equal masses of the two contacts have the same total entropy and volume and the energy \(f=47\).</p>
 <p><strong>Two tests, two answers.</strong> The second derivatives are \(u_{ss}=2\), \(u_{sv}=-1\), \(u_{vv}=1/2+q''(v)\), so \(\det\Lambda_u=2q''(v)\). At \(v=1,2,3\) it equals \(16,-8,16\). The local test fails for \(|v-2|&lt;1/\sqrt3\). Between each contact volume and that range lies a band where the local test passes and the state is still not stable. Take \((s,v)=(21/8,5/4)\), where \(y=0\). Here \(q''=11/4\) and \(\det\Lambda_u=11/2&gt;0\). Yet a mixture of the contacts at \(y=0\) with fraction \(1/8\) in the state at \(v=3\) has the same totals and lower energy by \(q(5/4)=49/256\). Its pressure is 10, against \(139/16\) for the single state.</p>
 <p><strong>The isotherm.</strong> At \(T=20\), the least value of \(u-20s\) at fixed \(v\) is at \(y=0\), so</p>
-\[a(20,v)=-10v+7+q(v),\qquad p(20,v)=10-q'(v).\tag{27.79}\]
+\[\begin{gathered}
+a(20,v)=-10v+7+q(v),\\
+p(20,v)=10-q'(v).
+\end{gathered}\tag{27.79}\]
 <p>The integral of \(p-10\) from \(v=1\) to \(v=3\) is \(-[q(3)-q(1)]=0\). These are the equal areas of §26.7, here with contacts that are known from the supporting plane, with no path imagined through unstable states.<sup id="fnref:272-11"><a class="footnote-ref" href="#fn:272-11">33</a></sup></p>
 <figure id="fig27-10" class="fig gallery">
 <a href="img/gibbs-triple-projection.jpg"><img src="img/gibbs-triple-projection.jpg" alt="Gibbs’s Fig. 2 (1873, p. 394). S, L and V are the solid, liquid and vapor contacts of one tangent plane, projected on the plane of volume and entropy. The triangle between them holds the mixtures of the three." width="934" height="1659"></a>
@@ -558,10 +638,16 @@ c_p-c_v=\frac{T\,u_{sv}^2}{u_{ss}\det\Lambda_u}\ge0 .\tag{27.75}\]
 \[\Lambda_u\omega=0,\qquad \partial_\omega^3u=0\qquad\text{at }X^* .\tag{27.80}\]
 <p><em>Proof.</em> Let \(h_n=|X_n''-X_n'|\) and \(\omega_n=(X_n''-X_n')/h_n\). A subsequence of the \(\omega_n\) tends to a unit vector \(\omega\). The gradient is the same at both ends, so \(0=\int_0^{h_n}\Lambda_u(X_n'+t\omega_n)\,\omega_n\,dt\). Divide by \(h_n\) and let \(n\to\infty\): \(\Lambda_u\omega=0\) at \(X^*\). Next put \(\varphi_n(t)=u(X_n'+t\omega_n)-\ell_n(X_n'+t\omega_n)\). It has a double zero at \(t=0\) and at \(t=h_n\). Rolle's theorem gives a point \(c\) between them with \(\varphi_n'(c)=0\). So \(\varphi_n'\) has three zeros, \(0,c,h_n\); hence \(\varphi_n''\) has two and \(\varphi_n'''\) at least one. The plane does not contribute to third derivatives. So \(\partial_{\omega_n}^3u\) vanishes at some point of the chord, and by continuity \(\partial_\omega^3u=0\) at \(X^*\). ∎</p>
 <p><strong>Gibbs's conditions.</strong> Add the premise \(u_{ss}&gt;0\) at \(X^*\). From \(\Lambda_u\omega=0\), \(\omega\) is proportional to \((-u_{sv}/u_{ss},1)\), and \(\det\Lambda_u=0\). The first component is \((\partial s/\partial v)_T\), so \(\omega\) points along the isotherm \(s=\varsigma(v)\). Differentiate \(u_s(\varsigma,v)=T\) twice:</p>
-\[u_{ss}\varsigma'+u_{sv}=0,\qquad
-u_{sss}\varsigma'^2+2u_{ssv}\varsigma'+u_{svv}+u_{ss}\varsigma''=0 .\]
+\[\begin{gathered}
+u_{ss}\varsigma'+u_{sv}=0,\\
+u_{sss}\varsigma'^2+2u_{ssv}\varsigma'+u_{svv}\\
+{}+u_{ss}\varsigma''=0 .
+\end{gathered}\]
 <p>Now differentiate \(a_{vv}=u_{vv}+u_{sv}\varsigma'\) along the isotherm and add \(\varsigma'\) times the second equation. The terms in \(\varsigma''\) carry the factor \(u_{ss}\varsigma'+u_{sv}=0\), and what remains is</p>
-\[a_{vvv}=u_{vvv}+3u_{svv}\varsigma'+3u_{ssv}\varsigma'^2+u_{sss}\varsigma'^3 .\tag{27.81}\]
+\[\begin{gathered}
+a_{vvv}=u_{vvv}+3u_{svv}\varsigma'\\
+{}+3u_{ssv}\varsigma'^2+u_{sss}\varsigma'^3 .
+\end{gathered}\tag{27.81}\]
 <p>This is the third derivative of \(u\) in the direction \((\varsigma',1)\). With (27.76), (27.80) therefore says that at the critical point</p>
 \[\Big(\frac{\partial p}{\partial v}\Big)_T=0,\qquad
 \Big(\frac{\partial^2p}{\partial v^2}\Big)_T=0 .\tag{27.82}\]
@@ -608,7 +694,10 @@ u_{sss}\varsigma'^2+2u_{ssv}\varsigma'+u_{svv}+u_{ss}\varsigma''=0 .\]
 <p><strong>Modern proof (this book's step).</strong> Premises for the work bound: the body is in a rigid case; no heat passes in from outside or out; the final state is a mixture of homogeneous states at rest; \(f\) increases with \(s\); and the second law gives \(S_{\rm final}\ge S_A\). The work delivered is \(W=U_A-U_{\rm final}\), and \(U_{\rm final}\ge f(S_{\rm final},V_A)\ge f(S_A,V_A)\). Hence</p>
 \[W\ \le\ U_A-f(S_A,V_A)=AB .\tag{27.83}\]
 <p>The bound is reached if a reversible process leads to a mixture of least energy at \((S_A,V_A)\). Gibbs states this as an assumption about the initial state. For the second question, no work and no heat give \(U_{\rm final}=U_A\), so \(f(S_{\rm final},V_A)\le U_A\), and by (27.67)</p>
-\[S_{\rm final}-S_A\ \le\ \sigma_f(U_A,V_A)-S_A=AC .\tag{27.84}\]
+\[\begin{gathered}
+S_{\rm final}-S_A\\
+{}\ \le\ \sigma_f(U_A,V_A)-S_A=AC .
+\end{gathered}\tag{27.84}\]
 <p>If the states of this volume reach entropies larger than \(S_A\), both lengths vanish together. Where \(f\) is differentiable in \(s\) and takes the value \(U_A\) at \(S_A+AC\), they are tied by the temperatures of the surface at \(B\) and \(C\). Indeed \(AB=f(S_A+AC,V_A)-f(S_A,V_A)\), and convexity places this difference between the two tangent estimates:</p>
 \[T_B\ \le\ \frac{AB}{AC}\ \le\ T_C .\tag{27.85}\]
 <p>On (27.77), the homogeneous state at \((3,2)\) with \(U_A=48\) has available energy \(48-47=1\). Its capacity for entropy solves \(47+20z+z^2=48\), so \(z=\sqrt{101}-10\approx0.04988\). The ratio 20.05 lies between \(T_B=20\) and \(T_C=20+2z\approx20.10\).</p>
@@ -645,8 +734,10 @@ u_{sss}\varsigma'^2+2u_{ssv}\varsigma'+u_{svv}+u_{ss}\varsigma''=0 .\]
 <h4 id="1-turning-the-energy-axis-over">1. Turning the energy axis over</h4>
 <p>In the fourth edition of his <em>Theory of Heat</em>, of 1875, Maxwell introduced the surface with Gibbs’s name and cited the Connecticut volume. He measured the volume toward the east, the entropy toward the north, and the energy <em>downward</em>.<sup id="fnref2:273-3"><a class="footnote-ref" href="#fn:273-3">44</a></sup></p>
 <p>Let \(u,s,v\) be the energy, entropy and volume per unit mass. Let \(z\) point upward, with equal unit factors on the three axes for the moment, so that \(z=-u\). A plane \(u=Ts-pv+g\) with the slopes of temperature \(T\) and pressure \(p\) has the intercept \(g=u-Ts+pv\). In the drawing it is the plane \(z=z_{\rm tan}\), and</p>
-\[z_{\rm tan}=-Ts+pv-g,\qquad
-u\ge Ts-pv+g\ \Longleftrightarrow\ z\le z_{\rm tan}.\tag{27.121}\]
+\[\begin{gathered}
+z_{\rm tan}=-Ts+pv-g,\\
+u\ge Ts-pv+g\ \Longleftrightarrow\ z\le z_{\rm tan}.
+\end{gathered}\tag{27.121}\]
 <p>The test of support of §27.2 therefore turns over with the axis. A plane that lies below the energy surface in the usual plot lies above Maxwell’s model. A mixture that has less energy than the homogeneous state of the same \(s\) and \(v\) sits <em>higher</em> on the table.</p>
 <p>Maxwell also gave a construction for reading both slopes at once. Draw the normal to the tangent plane through the origin, and let it cut the horizontal plane at unit height. The point of intersection has the pressure as its westward coordinate and the temperature as its northward coordinate. In the present letters, with the coordinates in the order \((v,s,z)\), the tangent plane of (27.121) has the upward normal</p>
 \[\mathbf n=(-p,\;T,\;1).\tag{27.122}\]
@@ -654,8 +745,11 @@ u\ge Ts-pv+g\ \Longleftrightarrow\ z\le z_{\rm tan}.\tag{27.121}\]
 <h4 id="2-which-numbers-does-the-surface-need">2. Which numbers does the surface need?</h4>
 <p>A surface is a set of points \((v,s,u)\). Pressure, volume and temperature are what a compression tube gives, as in Andrews’s isotherms of chapter 26. Two of the three coordinates, \(s\) and \(u\), are not read on any instrument.</p>
 <p><strong>Exact on a smooth homogeneous branch; this book’s step.</strong> Take \(T\) and \(v\) as variables, and write \(c_v\) for the specific heat at constant volume. The reciprocal relation \((\partial s/\partial v)_T=(\partial p/\partial T)_v\) of §27.1 and the differential \(du=T\,ds-p\,dv\) give</p>
-\[ds=\frac{c_v}{T}\,dT+\left(\frac{\partial p}{\partial T}\right)_{v}dv,\qquad
-du=c_v\,dT+\left[T\left(\frac{\partial p}{\partial T}\right)_{v}-p\right]dv.\tag{27.123}\]
+\[\begin{gathered}
+ds=\frac{c_v}{T}\,dT+\left(\frac{\partial p}{\partial T}\right)_{v}dv,\\
+du=c_v\,dT\\
+{}+\left[T\left(\frac{\partial p}{\partial T}\right)_{v}-p\right]dv.
+\end{gathered}\tag{27.123}\]
 <p>So one needs \(p(v,T)\) over the whole region, and \(c_v\) along one line of changing temperature in it. The constants of integration shift the surface and do not change its shape; Maxwell remarked that the position of the plane of zero energy is arbitrary. Where two states cannot be joined through homogeneous states, as in the passage from solid to fluid in this model, a further number is needed: the jump \(\Delta s=L/T\) with the latent heat \(L\). The jump of energy then follows from \(\Delta u=T\Delta s-p\Delta v\). For a coexistence line that has been measured, together with both volumes, Clapeyron’s relation of chapter 17 gives \(L=T\,\Delta v\,dp/dT\).</p>
 <p>Maxwell’s list of what was missing for carbon dioxide in November 1874 has the specific heats of liquid and solid and the latent heats of fusion and of evaporation. In his book of the next year he said of the three sheets that join two states that the liquid–gas sheet had been thoroughly explored, and that the two sheets which reach the solid had been investigated experimentally only a short distance from the place where all three states meet.<sup id="fnref:273-1"><a class="footnote-ref" href="#fn:273-1">42</a></sup><sup id="fnref:273-5"><a class="footnote-ref" href="#fn:273-5">46</a></sup></p>
 <p>A letter to Andrews of 15 July 1875 states the consequence. It is known here through a quotation in a modern book, taken from an edition of Maxwell’s letters:</p>
@@ -678,11 +772,17 @@ d_v=0,\ d_s\ne0:&amp;\qquad T=-\frac{d_z}{d_s}.
 \end{aligned}\tag{27.125}\]
 <p>One position of the sun and model thus selects one value of one slope. All points where the boundary runs have that value, on whatever sheet of the surface they lie.</p>
 <p>A pressure of so many pascals has no angle until the scales of the model are fixed. Let one unit of \(v\), \(s\) and \(u\) occupy the lengths \(\kappa_v\), \(\kappa_s\) and \(\kappa_u\) on the model, so that the three model coordinates are \(\kappa_v v\), \(\kappa_s s\) and \(-\kappa_u u\). The slopes of the tangent plane in lengths are \(\kappa_up/\kappa_v\) toward the east and \(-\kappa_uT/\kappa_s\) toward the north. The angles that the rays must make with the two lines are \(\alpha_p\) and \(\alpha_T\), with</p>
-\[\tan\alpha_p=\frac{\kappa_u}{\kappa_v}\,p,\qquad
-\tan\alpha_T=\frac{\kappa_u}{\kappa_s}\,T.\tag{27.126}\]
+\[\begin{gathered}
+\tan\alpha_p=\frac{\kappa_u}{\kappa_v}\,p,\\
+\tan\alpha_T=\frac{\kappa_u}{\kappa_s}\,T.
+\end{gathered}\tag{27.126}\]
 <p>Both right sides are pure numbers. The angle depends on the sun and on how the model is held. If the sun stands at the elevation \(\beta\) above the horizon on the large-volume side, a positive pressure is traced by lowering the large-volume end of the model through \(\alpha_p-\beta\). With the sun on the horizon the tilt is \(\alpha_p\) itself. For temperature, with the sun on the small-entropy side at the same elevation, the large-entropy end is <em>raised</em> through \(\alpha_T-\beta\). The two signs differ because \(u\) falls with volume and rises with entropy. A negative result means a tilt the other way.</p>
 <p><strong>Constructed example.</strong> Take the constructed surface (27.77) of §27.2, in scaled units,</p>
-\[u(s,v)=20s-10v+7+\left(s-2-\frac v2\right)^2+(v-1)^2(v-3)^2,\tag{27.127}\]
+\[\begin{gathered}
+u(s,v)=20s-10v+7\\
+{}+\left(s-2-\frac v2\right)^2\\
+{}+(v-1)^2(v-3)^2,
+\end{gathered}\tag{27.127}\]
 <p>and let \(\kappa_v=\kappa_s=1\ {\rm cm}\) and \(\kappa_u=0.05\ {\rm cm}\) per unit. Its two contacts have \(p=10\) and \(T=20\). The rays must make \(\alpha_p=26.57^\circ\) with the volume line and \(\alpha_T=45^\circ\) with the entropy line.</p>
 <p>Differentiation gives \(T=20+2(s-2-v/2)\) and \(p=10+(s-2-v/2)-4(v-1)(v-2)(v-3)\). The line \(T=20\) is therefore \(s=2+v/2\), and the line \(p=10\) is \(s=2+v/2+4(v-1)(v-2)(v-3)\). The two lines cross three times, at \(v=1,2,3\). All three states have the same temperature and pressure. Their intercepts \(g=u-Ts+pv\) are \(7,8,7\). The first and third lie on one tangent plane; the middle one lies on a parallel plane, one unit of energy away. Light finds equal slopes. It does not find a common plane.</p>
 <figure id="fig27-13" class="fig drawn">
@@ -696,9 +796,15 @@ d_v=0,\ d_s\ne0:&amp;\qquad T=-\frac{d_z}{d_s}.
 </blockquote>
 <p>The grease marks the model at the points of contact. In the drawing’s orientation the glass lies on top. A rigid flat sheet that rests on two points and crosses the model nowhere is a common tangent plane at smooth points, and it has passed the test of support for every part of the model that it extends over. The method needs the solid and the sheet. It uses no lines of light.<sup id="fnref:273-9"><a class="footnote-ref" href="#fn:273-9">50</a></sup></p>
 <p>The lines of light lead to the same pairs by a second route, which is <strong>this book’s step</strong>. A plane touches a smooth surface at two points \(a\) and \(b\) exactly when</p>
-\[T_a=T_b,\qquad p_a=p_b,\qquad g_a=g_b.\tag{27.128}\]
+\[\begin{gathered}
+T_a=T_b,\qquad p_a=p_b,\\
+g_a=g_b.
+\end{gathered}\tag{27.128}\]
 <p>The first two conditions make the planes parallel, and the third makes them one. Suppose \(a\) and \(b\) are joined on the surface by a line of constant temperature \(T\), along which \(v\) can serve as the variable. This premise holds for liquid and gas around the critical point. It does not hold for two phases with no continuous passage between them. Fix a trial pressure \(p_*\) and follow \(g=u-Ts+p_*v\) along the line. There \(du=T\,ds-p\,dv\), so \(dg=(p_*-p)\,dv\) and</p>
-\[g_b-g_a=\int_{v_a}^{v_b}\bigl(p_*-p(v)\bigr)\,dv,\qquad p(v_a)=p(v_b)=p_* .\tag{27.129}\]
+\[\begin{gathered}
+g_b-g_a=\int_{v_a}^{v_b}\bigl(p_*-p(v)\bigr)\,dv,\\
+p(v_a)=p(v_b)=p_* .
+\end{gathered}\tag{27.129}\]
 <p>The intercepts agree when the area between the pressure curve and the horizontal line \(p_*\) cancels. This is the equal-area rule of §26.7, reached now from the model: the light traces the line of constant temperature, the crossing lines of the other family give \(p(v)\) along it, and the rule picks the pair.</p>
 <p><strong>Existence and uniqueness for one loop.</strong> Let \(p(v)\) fall to a minimum, rise to a maximum and fall again, and let both falling branches extend far enough to reach every pressure between the two extremes. For \(p_*\) between them call the outer roots \(v_1&lt;v_3\) and set \(J(p_*)=\int_{v_1}^{v_3}(p-p_*)\,dv\). The integrand vanishes at both limits, so the motion of the limits contributes nothing, and</p>
 \[\frac{dJ}{dp_*}=-(v_3-v_1)&lt;0.\tag{27.130}\]
@@ -712,7 +818,8 @@ d_v=0,\ d_s\ne0:&amp;\qquad T=-\frac{d_z}{d_s}.
 <p>The statement gives the point for given masses. For given \(s\) and \(v\), can the masses be found, and are they unique?</p>
 <p>Let \((s_i,v_i,u_i)\), \(i=1,2,3\), be contacts of one plane \(u=Ts-pv+g\), and let \(x_i\) be the mass fractions. Energy, entropy and volume of the parts add, and surface energy between the parts is left out. Then</p>
 \[\begin{gathered}
-x_i\ge0,\qquad(\bar s,\bar v,\bar u)=\sum_{i=1}^{3}x_i\,(s_i,v_i,u_i),\\
+x_i\ge0,\\
+(\bar s,\bar v,\bar u)=\sum_{i=1}^{3}x_i\,(s_i,v_i,u_i),\\
 \bar u=T\bar s-p\bar v+g.
 \end{gathered}\tag{27.131}\]
 <p>The second line follows because each contact satisfies the plane and \(\sum_ix_i=1\). If the plane supports all homogeneous states, no other mixture with the same \(\bar s,\bar v\) has less energy. The first line is, together with \(\sum_ix_i=1\), a linear system:</p>
@@ -720,7 +827,10 @@ x_i\ge0,\qquad(\bar s,\bar v,\bar u)=\sum_{i=1}^{3}x_i\,(s_i,v_i,u_i),\\
 \begin{pmatrix}x_1\\x_2\\x_3\end{pmatrix}
 =\begin{pmatrix}1\\\bar s\\\bar v\end{pmatrix}.\tag{27.132}\]
 <p><strong>Exact.</strong> Call the determinant \(A_{123}\). It equals \((s_2-s_1)(v_3-v_1)-(s_3-s_1)(v_2-v_1)\), which is twice the signed area of the triangle of the three contacts in the \((s,v)\) plane. Let \(P=(\bar s,\bar v)\), and let \(A_{P23}\) be the same determinant with \(P\) in the place of the first contact, and similarly for the others. If \(A_{123}\ne0\), Cramer’s rule gives</p>
-\[x_1=\frac{A_{P23}}{A_{123}},\qquad x_2=\frac{A_{1P3}}{A_{123}},\qquad x_3=\frac{A_{12P}}{A_{123}}.\tag{27.133}\]
+\[\begin{gathered}
+x_1=\frac{A_{P23}}{A_{123}},\qquad x_2=\frac{A_{1P3}}{A_{123}},\\
+x_3=\frac{A_{12P}}{A_{123}}.
+\end{gathered}\tag{27.133}\]
 <p>Each fraction is a ratio of areas. All three are positive inside the triangle. One is zero on the opposite edge, where only two states are present. One is negative outside, and then no mixture of these three states has the given \(s\) and \(v\).</p>
 <p><strong>Three contacts on a line.</strong> If \(A_{123}=0\) and the three points are distinct, one lies on the segment between two others, say \((s_3,v_3)=(1-\lambda)(s_1,v_1)+\lambda(s_2,v_2)\) with \(0&lt;\lambda&lt;1\). A solution exists only for \(P\) on the line. When \((x_1,x_2,x_3)\) is one solution, so is</p>
 \[\bigl(x_1+(1-\lambda)t,\;x_2+\lambda t,\;x_3-t\bigr)\tag{27.134}\]
@@ -794,13 +904,12 @@ x_i\ge0,\qquad(\bar s,\bar v,\bar u)=\sum_{i=1}^{3}x_i\,(s_i,v_i,u_i),\\
 \tag{27.181}\]
 <p>Here \(\delta\) is a first-order variation: terms of higher order in the size of the change are dropped. To sort equilibria by stability Gibbs keeps those terms and writes \(\Delta\). In modern wording his three kinds are<sup id="fnref:274-6"><a class="footnote-ref" href="#fn:274-6">70</a></sup></p>
 \[\begin{aligned}
-\text{stable:}\quad&amp;(\Delta S)_U&lt;0\ \text{for each change};\\
-\text{neutral:}\quad&amp;(\Delta S)_U\le0\ \text{for each},\\
+\text{stable:}\quad&amp;(\Delta S)_U&lt;0\ \\&amp;\text{for each change};\\
+\text{neutral:}\quad&amp;(\Delta S)_U\le0\ \\&amp;\text{for each},\\
 &amp;\text{with }=0\ \text{for some};\\
 \text{unstable:}\quad&amp;(\delta S)_U\le0,\\
-&amp;\text{but }(\Delta S)_U&gt;0\ \text{for some}.
-\end{aligned}
-\tag{27.182}\]
+&amp;\text{but }(\Delta S)_U&gt;0\ \\&amp;\text{for some}.
+\end{aligned}\tag{27.182}\]
 <p>In Gibbs's usage an unstable state is therefore still a state of equilibrium: it passes the first-order test and fails the complete one.</p>
 <p>The word “possible” carries part of the content. A change that moves matter through a finite distance is excluded, even if infinitesimal changes of some variables describe it: two separate lumps of one substance, with no path between them, cannot trade mass. Excluded too are changes that passive forces prevent. Friction between pressed solids is Gibbs's first example, and the resistance that keeps one form of a substance from turning into another is a further one. Forces that merely slow a change, such as viscosity, do not count. He separates the two kinds of rest:<sup id="fnref:274-7"><a class="footnote-ref" href="#fn:274-7">71</a></sup></p>
 <blockquote>
@@ -821,10 +930,13 @@ x_i\ge0,\qquad(\bar s,\bar v,\bar u)=\sum_{i=1}^{3}x_i\,(s_i,v_i,u_i),\\
 <p><strong>Theorem (complete changes).</strong> Under (E1)–(E3), \(z_0\) has the greatest entropy among states of energy \(U_0\) if and only if it has the least energy among states of entropy \(S_0\).</p>
 <p><strong>Proof.</strong> Both directions are proved by contradiction:</p>
 \[\begin{aligned}
-U(z)=U_0,\ S(z)&gt;S_0\ &amp;\Longrightarrow\ \exists q:\ S(z(q))=S_0,\ U(z(q))&lt;U_0;\\
-S(z)=S_0,\ U(z)&lt;U_0\ &amp;\Longrightarrow\ \exists q:\ U(z(q))=U_0,\ S(z(q))&gt;S_0.
-\end{aligned}
-\tag{27.184}\]
+&amp;U(z)=U_0,\ S(z)&gt;S_0\ \\
+&amp;\Longrightarrow\ \exists q:\ S(z(q))=S_0,\ \\
+&amp;\qquad U(z(q))&lt;U_0;\\[2pt]
+&amp;S(z)=S_0,\ U(z)&lt;U_0\ \\
+&amp;\Longrightarrow\ \exists q:\ U(z(q))=U_0,\ \\
+&amp;\qquad S(z(q))&gt;S_0.
+\end{aligned}\tag{27.184}\]
 <p>In the first line (E3) supplies a \(q\) with \(S=S_0\). That entropy is lower than \(S(z)\), so by (E2) the energy there is lower than \(U_0\). The second line is the same with the two quantities exchanged. So a state that breaks one test yields a state that breaks the other. \(\square\)</p>
 <p>The same two lines show that another state with \(U=U_0\) and \(S=S_0\) is a tie in both tests, which carries Gibbs's distinction between stable and neutral across.</p>
 <p><strong>The first-order form</strong> needs derivatives. Let \(z(\lambda,q)\), with \(\lambda\ge0\) the size of a variation and \(q\) the heat then added, have continuously differentiable \(U\) and \(S\), with \(\partial U/\partial q=1\) and \(\partial S/\partial q=1/T\), \(T&gt;0\). Suppose the variation itself keeps the energy, \(U(\lambda,0)=U_0\). Because \(\partial S/\partial q\) is not zero, the implicit function theorem gives a \(q(\lambda)\) with \(S(\lambda,q(\lambda))=S_0\). Differentiate both functions at \(\lambda=0\):</p>
@@ -838,8 +950,10 @@ S(z)=S_0,\ U(z)&lt;U_0\ &amp;\Longrightarrow\ \exists q:\ U(z(q))=U_0,\ S(z(q))&
 \tag{27.185}\]
 <p>and each inequality in (27.181) implies the other. With \(T&lt;0\) the sign would turn, so the positive temperature is a premise. The heat transfer is a device for comparing states; the isolated system itself receives no heat.</p>
 <p><strong>A case where (E3) fails</strong> (a model of this book, in chosen units of energy and entropy). Let a system have two families of states with no path between them,</p>
-\[\text{A:}\ S=\sqrt U,\qquad\text{B:}\ S=2+\sqrt U,\qquad U\ge0 .
-\tag{27.186}\]
+\[\begin{gathered}
+\text{A:}\ S=\sqrt U,\qquad\text{B:}\ S=2+\sqrt U,\\
+U\ge0 .
+\end{gathered}\tag{27.186}\]
 <figure id="fig27-19" class="fig drawn">
 <a href="fig/two-criteria.svg"><img src="fig/two-criteria.svg" alt="Entropy against energy: a solid curve A from the origin and a dashed curve B two units higher. No point of B lies at entropy 1. At energy 1 an arrow goes up from A at entropy 1 to B at entropy 3." width="600" height="650"></a>
 <figcaption><strong>Fig. 27.19.</strong> Modern reconstruction of the two families of states (27.186). The state (1, 1) on A passes the energy test, since B never has the entropy 1. It fails the entropy test, since B has the entropy 3 at the same energy. </figcaption>
@@ -862,8 +976,10 @@ S(z)=S_0,\ U(z)&lt;U_0\ &amp;\Longrightarrow\ \exists q:\ U(z(q))=U_0,\ S(z(q))&
 </ul>
 <p><strong>Theorem (sufficiency).</strong> If \(S(z_0)&gt;S(z)\) for every other state \(z\) of the same energy, then under (P1) each motion that starts at \(z_0\) stays at \(z_0\).</p>
 <p><strong>Proof.</strong></p>
-\[S(z(\tau))\ge S(z_0)\quad\Longrightarrow\quad z(\tau)=z_0 .
-\tag{27.187}\]
+\[\begin{gathered}
+S(z(\tau))\ge S(z_0)\\
+\quad\Longrightarrow\quad z(\tau)=z_0 .
+\end{gathered}\tag{27.187}\]
 <p>The inequality is (P1), and the implication is the strictness of the maximum. \(\square\)</p>
 <p>With ties the theorem gives less: a motion that starts at a state of greatest entropy stays in the set of states of greatest entropy, and no more follows from (P1). Let that set be a circle of states of equal \(U\) and \(S\), and let a state travel round it at constant speed. (P1) holds and nothing rests. To exclude this one needs a further premise about the substance, which is the place of Gibbs's second argument.</p>
 <p><strong>Theorem (stability).</strong> Let the states of energy \(U_0\) form a closed and bounded set, let \(S\) be continuous on it, and let \(z_0\) be the strict maximum. Then for each neighborhood \(N\) of \(z_0\) there is an \(\varepsilon&gt;0\) with</p>
@@ -890,10 +1006,10 @@ x(\tau)=\frac{x_0}{1-3x_0\tau}.
 </figure>
 
 <p><strong>Gibbs's equations.</strong> Take a homogeneous part, uniform in composition and in physical state. With fixed matter, \(dU=T\,dS-p\,dV\), the work of expansion counted as positive. With variable matter, \(U\) is a function of \(S\), \(V\) and the quantities \(m_1,\ldots,m_n\) of the substances of which the part is composed, and his equation (12) reads<sup id="fnref:274-10"><a class="footnote-ref" href="#fn:274-10">74</a></sup></p>
-\[dU=T\,dS-p\,dV+\sum_{i=1}^n\mu_i\,dm_i,
-\qquad
+\[\begin{gathered}
+dU=T\,dS-p\,dV+\sum_{i=1}^n\mu_i\,dm_i,\\
 \mu_i=\left(\frac{\partial U}{\partial m_i}\right)_{S,V,m_{j\ne i}} .
-\tag{27.190}\]
+\end{gathered}\tag{27.190}\]
 <p>The premises are a smooth function \(U(S,V,m_1,\ldots,m_n)\) for each part, additive over parts, with the energy and entropy of the dividing surfaces neglected. Gibbs states the last one and thereby sets capillarity aside. He calls \(\mu_i\) the <em>potential</em> for the substance. His later definition puts it in words:<sup id="fnref:274-11"><a class="footnote-ref" href="#fn:274-11">75</a></sup></p>
 <blockquote>
 <p>“If to any homogeneous mass we suppose an infinitesimal quantity of any substance to be added, the mass remaining homogeneous and its entropy and volume remaining unchanged, the increase of the energy of the mass divided by the quantity of the substance added is the potential for that substance in the mass considered.”</p>
@@ -912,47 +1028,59 @@ x(\tau)=\frac{x_0}{1-3x_0\tau}.
 </figure>
 <h4 id="5-everything-may-cross">5. Everything may cross</h4>
 <p>Let \(k\) homogeneous parts fill a rigid envelope that lets neither matter nor heat through. Gibbs uses the energy form. Equilibrium requires<sup id="fnref:274-13"><a class="footnote-ref" href="#fn:274-13">77</a></sup></p>
-\[\sum_{a=1}^{k}\Big(T_a\,\delta S_a-p_a\,\delta V_a+\sum_{i}\mu_{ia}\,\delta m_{ia}\Big)\ge0
-\tag{27.192}\]
+\[\begin{gathered}
+\sum_{a=1}^{k}\Big(T_a\,\delta S_a-p_a\,\delta V_a\\
+{}+\sum_{i}\mu_{ia}\,\delta m_{ia}\Big)\ge0
+\end{gathered}\tag{27.192}\]
 <p>for all variations that respect</p>
-\[\sum_a\delta S_a=0,\qquad\sum_a\delta V_a=0,\qquad
+\[\begin{gathered}
+\sum_a\delta S_a=0,\qquad\sum_a\delta V_a=0,\\
 \sum_a\delta m_{ia}=0\quad(i=1,\ldots,n).
-\tag{27.193}\]
+\end{gathered}\tag{27.193}\]
 <p>At first every substance is an actual component of every part, and there is no other condition. “For this it is evidently necessary and sufficient that”</p>
 \[\begin{aligned}
 T_1&amp;=T_2=\cdots=T_k,\\
 p_1&amp;=p_2=\cdots=p_k,\\
-\mu_{i1}&amp;=\mu_{i2}=\cdots=\mu_{ik}\qquad(i=1,\ldots,n).
-\end{aligned}
-\tag{27.194}\]
+\mu_{i1}&amp;=\mu_{i2}=\cdots=\mu_{ik}\\ &amp;\qquad(i=1,\ldots,n).
+\end{aligned}\tag{27.194}\]
 <p>In words, on the same page: “<em>The potential for each component substance must be constant throughout the whole mass.</em>”</p>
 <p><strong>The gap</strong> is the word “evidently”, which covers two premises: which pairs of parts can exchange which quantity, and that the exchanges can be made one at a time.</p>
 <p><strong>Theorem.</strong> For each quantity (entropy, volume, each \(m_i\)) let certain pairs of parts exchange it in either direction, independently of everything else; let each two parts be joined by a chain of such pairs; and let every possible variation be a sum of pair exchanges. Then (27.192) holds for all possible variations if and only if (27.194) holds.</p>
 <p><strong>Proof of necessity.</strong> Move \(h\) of the entropy from part \(b\) to part \(a\) and change nothing else. Then</p>
-\[(T_a-T_b)\,h\ge0\quad\text{for both signs of }h,
-\tag{27.195}\]
+\[\begin{gathered}
+(T_a-T_b)\,h\ge0\\
+\quad\text{for both signs of }h,
+\end{gathered}\tag{27.195}\]
 <p>so \(T_a=T_b\). The chain of pairs carries the equality to all parts. Volume gives \((p_b-p_a)\,h\ge0\) and mass \(i\) gives \((\mu_{ia}-\mu_{ib})\,h\ge0\). \(\square\)</p>
 <p><strong>Proof of sufficiency.</strong> With common values \(T\), \(p\), \(\mu_i^*\), the left side of (27.192) is \(T\sum_a\delta S_a-p\sum_a\delta V_a+\sum_i\mu_i^*\sum_a\delta m_{ia}\), and each sum vanishes by (27.193). \(\square\)</p>
 <p>The entropy form gives the same conditions. Solve (27.190) for \(dS\) in each part and add:</p>
-\[(\delta S)_{U,V,m}=\sum_a\left(\frac{\delta U_a}{T_a}+\frac{p_a}{T_a}\,\delta V_a-\sum_i\frac{\mu_{ia}}{T_a}\,\delta m_{ia}\right).
-\tag{27.196}\]
+\[\begin{gathered}
+(\delta S)_{U,V,m}\\
+{}=\sum_a\Big(\frac{\delta U_a}{T_a}+\frac{p_a}{T_a}\,\delta V_a\\
+{}-\sum_i\frac{\mu_{ia}}{T_a}\,\delta m_{ia}\Big).
+\end{gathered}\tag{27.196}\]
 <p>With the totals of \(U\), \(V\) and \(m_i\) fixed, exchanges in pairs require equal \(1/T_a\), then equal \(p_a/T_a\) and \(\mu_{ia}/T_a\), hence (27.194). For instance, energy moved from a part at \(310\ {\rm K}\) to one at \(300\ {\rm K}\) changes the entropy by \(1/300-1/310&gt;0\) per joule.</p>
 <p><strong>One direction only.</strong> Now let substance \(i\) be only a possible component of some parts, so that \(\delta m_{ia}\ge0\) there. Gibbs's conclusion is<sup id="fnref:274-14"><a class="footnote-ref" href="#fn:274-14">78</a></sup></p>
 <blockquote>
 <p>“<em>The potential for each of the component substances must have a constant value in all parts of the given mass of which that substance is an actual component, and have a value not less than this in all parts of which it is a possible component.</em>”</p>
 </blockquote>
 <p><strong>Theorem.</strong> Let \(\mathcal A\) be the set of parts, not empty, that hold substance \(i\) as an actual component, and \(\mathcal P\) the set where it is possible only. Then \(\sum_a\mu_{ia}\,\delta m_{ia}\ge0\) for all admissible transfers if and only if there is a number \(\mu_i^*\) with</p>
-\[\mu_{ia}=\mu_i^*\ \ (a\in\mathcal A),\qquad
+\[\begin{gathered}
+\mu_{ia}=\mu_i^*\ \ (a\in\mathcal A),\\
 \mu_{ia}\ge\mu_i^*\ \ (a\in\mathcal P).
-\tag{27.197}\]
+\end{gathered}\tag{27.197}\]
 <p><strong>Proof.</strong> Necessity: transfers between two parts of \(\mathcal A\) go both ways, so their potentials are a common \(\mu_i^*\). A transfer \(h\ge0\) from a part of \(\mathcal A\) to a part \(b\) of \(\mathcal P\) requires \((\mu_{ib}-\mu_i^*)h\ge0\). Sufficiency: because \(\sum_a\delta m_{ia}=0\),</p>
-\[\sum_a\mu_{ia}\,\delta m_{ia}=\sum_a(\mu_{ia}-\mu_i^*)\,\delta m_{ia}
-=\sum_{a\in\mathcal P}(\mu_{ia}-\mu_i^*)\,\delta m_{ia}\ge0 .\qquad\square\]
+\[\begin{aligned}
+&amp;\sum_a\mu_{ia}\,\delta m_{ia}\\ &amp;=\sum_a(\mu_{ia}-\mu_i^*)\,\delta m_{ia}\\
+&amp;=\sum_{a\in\mathcal P}(\mu_{ia}-\mu_i^*)\,\delta m_{ia}\ge0 .\qquad\square
+\end{aligned}\]
 <p>In a numerical case, let the potential be \(7\ {\rm kJ/kg}\) in a part that lacks the substance and \(5\ {\rm kJ/kg}\) in a part that holds it, both at \(300\ {\rm K}\). Adding \(5\ {\rm g}\) to the first costs \(10\ {\rm J}\) to first order at fixed entropy, and changes the entropy by \(-1/30\ {\rm J/K}\) at fixed energy.<sup id="fnref:274-15"><a class="footnote-ref" href="#fn:274-15">79</a></sup> The inequality depends on the finite one-sided derivative. The ideal gas potential of §27.7 falls without limit as the amount goes to zero; such a gas is not absent from any part it can enter.</p>
 <p><strong>No crossing.</strong> A partition that passes no matter removes the terms \(\delta m\) for transfer across it, and with them the equality of potentials. If it can move but conducts no heat, the entropies of the two sides are held separately as in (27.183), and what remains is equality of pressure. If two changes are tied, so that one cannot occur without the other, the condition is on the sum of their coefficients and not on each.</p>
 <p><strong>A wall that passes some substances.</strong> Gibbs treats two fluid masses divided by a diaphragm that can bear a difference of pressure and lets through some components, his indices \(h\), and not others. His equations of condition fix the sum of the two entropies and not each one, so that heat can pass through the diaphragm. With the volumes fixed, (27.192) gives<sup id="fnref:274-16"><a class="footnote-ref" href="#fn:274-16">80</a></sup></p>
-\[T'=T'',\qquad\mu_h'=\mu_h''\quad\text{for each substance that passes},
-\tag{27.198}\]
+\[\begin{gathered}
+T'=T'',\qquad\mu_h'=\mu_h''\\
+\quad\text{for each substance that passes},
+\end{gathered}\tag{27.198}\]
 <p>where each passing substance is an actual component on both sides. Neither \(p'=p''\) nor equality of the other potentials follows. If substances pass only together, in the proportions \(a_1:a_2:\cdots\), the condition is one equation, \(\sum_ia_i\mu_i'=\sum_ia_i\mu_i''\). §29.6 meets this wall as the source of osmotic pressure.</p>
 <p>Gibbs also gives the direction of passage. Let each mass stay uniform while finite or small changes \(\Delta\) take place. The heat received cannot exceed \(T'\Delta S'+T''\Delta S''\). Subtracting (27.190), integrated along the change, from that energy balance, with \(\Delta m_i'=-\Delta m_i''\), leaves<sup id="fnref2:274-16"><a class="footnote-ref" href="#fn:274-16">80</a></sup></p>
 \[\sum_i(\mu_i''-\mu_i')\,\Delta m_i''\le0
@@ -992,20 +1120,26 @@ p_1&amp;=p_2=\cdots=p_k,\\
 <p>with the least potential over the parts for the absent product. The reaction does not start. It again rests on a finite one-sided derivative.</p>
 <p><strong>A reaction that is blocked.</strong> Condition (i) is about the system in its actual circumstances and not about chemical formulas. For water vapor with free hydrogen and oxygen at ordinary temperatures Gibbs writes that “water is to be treated as an independent substance, and no necessary relation will subsist between the potential for water and the potentials for hydrogen and oxygen.”<sup id="fnref:274-19"><a class="footnote-ref" href="#fn:274-19">83</a></sup> A catalyst that removes the resistance adds an equation and removes a component.</p>
 <p><strong>The same condition read through the elements</strong> (modern). Let \(A_{je}\) be the number of atoms of element \(e\) in species \(j\), and let the reactions span all rearrangements, that is, all vectors \(\nu\) with \(\sum_j\nu_jA_{je}=0\). A vector of molar potentials is orthogonal to all such \(\nu\) exactly when it is a combination of the columns of \(A\):</p>
-\[\sum_j\nu_j\mu_j=0\ \text{for all rearrangements}\quad\Longleftrightarrow\quad
-\mu_j=\sum_eA_{je}\lambda_e .
-\tag{27.205}\]
+\[\begin{gathered}
+\sum_j\nu_j\mu_j\\
+=0\ \text{for all rearrangements}\\
+\Longleftrightarrow\quad\mu_j=\sum_eA_{je}\lambda_e .
+\end{gathered}\tag{27.205}\]
 <p>This is the statement of linear algebra that the orthogonal complement of the kernel of a matrix's transpose is its range. Each element gets a potential \(\lambda_e\), and the potential of a species is the sum over its atoms. Among C, O₂, CO and CO₂ there are four species, two elements and \(4-2=2\) independent reactions.</p>
 <h4 id="7-a-phase-that-is-not-there-yet">7. A phase that is not there yet</h4>
 <p>The variations so far change the parts that exist. A vapor at equilibrium with a solution might still lower its energy by forming a drop of something new. Gibbs calls such additions <em>new parts</em>. They begin infinitely small, and each must satisfy his (52). With the assumption that a small new mass behaves like a portion of a large one, (52) becomes his (53), a test on any large homogeneous body \(b\) that could be formed from the substances. With the constants \(\mu_i^*\) of heading 5 and heading 8, define<sup id="fnref:274-20"><a class="footnote-ref" href="#fn:274-20">84</a></sup></p>
-\[\Phi(b)=U_b-T\,S_b+p\,V_b-\sum_i\mu_i^*\,m_{ib},
-\qquad\text{the test: }\Phi(b)\ge0 .
-\tag{27.206}\]
+\[\begin{gathered}
+\Phi(b)=U_b-T\,S_b+p\,V_b\\
+{}-\sum_i\mu_i^*\,m_{ib},\\
+\text{the test: }\Phi(b)\ge0 .
+\end{gathered}\tag{27.206}\]
 <p><strong>The existing parts give zero.</strong> Each satisfies Gibbs's equation (55), \(U=TS-pV+\sum_i\mu_im_i\), which §27.5 derives as (27.241b). So \(\Phi=0\) on each existing part whose potentials are the \(\mu_i^*\).<sup id="fnref:274-21"><a class="footnote-ref" href="#fn:274-21">85</a></sup></p>
 <p><strong>Theorem (sufficiency).</strong> Assume that energy, entropy, volume and masses of any assemblage are the sums over homogeneous bodies, with no surface terms; that there are constants \(T,p,\mu_i^*\) with \(\Phi=0\) on each existing part; and that \(\Phi(b)\ge0\) for every homogeneous body. Then no assemblage with the same total \(S\), \(V\) and \(m_i\) has less energy than the existing one.</p>
 <p><strong>Proof</strong> (this book's step). Add \(\Phi\ge0\) over the bodies \(b\) of the trial assemblage, and write \(U,S,V,m_i\) for the totals of the existing one, which the trial shares:</p>
-\[\sum_bU_b\ \ge\ T\,S-p\,V+\sum_i\mu_i^*m_i\ =\ U .
-\tag{27.207}\]
+\[\begin{gathered}
+\sum_bU_b\ \ge\ T\,S-p\,V\\
+{}+\sum_i\mu_i^*m_i\ =\ U .
+\end{gathered}\tag{27.207}\]
 <p>The equality on the right is \(\Phi=0\) added over the existing parts. \(\square\)</p>
 <p>This is the supporting plane of §27.2 with one slope for each independent substance. The changes compared are complete changes of any size, so the energy test is passed in its strongest form, and Theorem (complete changes) of heading 2 turns it into the entropy test under (E1)–(E3).</p>
 <p><strong>Gibbs's route and its gap.</strong> He proves sufficiency by showing that if (52) fails for some new part, then (53) fails for some homogeneous body. He fills a fixed volume with more and more of the small masses, argues from a reversible process that \(\Phi\) per unit volume cannot fall without limit, and concludes:<sup id="fnref:274-22"><a class="footnote-ref" href="#fn:274-22">86</a></sup> “it is certain that the least possible value of (57) per unit of volume, and that a negative value, will be realized by a mass having a certain homogeneity.” His (57) is \(\Phi\). That a least value is attained is asserted. §27.2 gave an energy function whose infimum over mixtures is not attained. The inequality (27.207) needs no minimizing body.</p>
@@ -1020,9 +1154,11 @@ p_1&amp;=p_2=\cdots=p_k,\\
 \tag{27.208}\]
 <p>negative for small \(\lambda\). \(\square\)</p>
 <p>So in a world without surfaces (53) is necessary as well. With a surface the sum is no longer linear in \(\lambda\). As a model, let a compact new body of relative size \(\lambda\) carry a surface energy \(\sigma\lambda^{2/3}\) with \(\sigma&gt;0\), proportional to its area:</p>
-\[\delta U=\lambda\,\Phi+\sigma\lambda^{2/3}&gt;0
-\quad\text{for}\quad0&lt;\lambda&lt;\left(\frac{\sigma}{-\Phi}\right)^{3},\qquad\Phi&lt;0 .
-\tag{27.209}\]
+\[\begin{gathered}
+\delta U=\lambda\,\Phi+\sigma\lambda^{2/3}&gt;0\\
+\quad\text{for}\quad0&lt;\lambda&lt;\left(\frac{\sigma}{-\Phi}\right)^{3},\\
+\Phi&lt;0 .
+\end{gathered}\tag{27.209}\]
 <p>With \(\Phi=-2\) and \(\sigma=1\) in chosen units, every body with \(\lambda&lt;1/8\) raises the energy and every larger one lowers it. That is the shape of Gibbs's “practically unstable”. The model sets aside the other terms that he names for small masses.</p>
 <h4 id="8-constants-for-the-whole-mass">8. Constants for the whole mass</h4>
 <p>Heading 5 found \(T\), \(p\) and the potentials from the existing parts. A substance may be an actual component of none of them. Gibbs therefore treats the whole problem again with multipliers, and states the result:<sup id="fnref:274-25"><a class="footnote-ref" href="#fn:274-25">89</a></sup></p>
@@ -1050,19 +1186,21 @@ p_1&amp;=p_2=\cdots=p_k,\\
 <p>“[<em>T</em>]<em>he stability of any phase in regard to continuous changes depends upon the same conditions in regard to the second and higher differential coefficients of the density of energy regarded as a function of the density of entropy and the densities of the several components, which would make the density of energy a minimum, if the necessary conditions in regard to the first differential coefficients were fulfilled.</em>”</p>
 </blockquote>
 <p><strong>Why densities.</strong> Let \(y=(s,\rho_1,\ldots,\rho_n)\) be entropy and masses per unit volume, and \(e(y)\) the energy per unit volume, twice continuously differentiable. Let \(\Lambda\) be its matrix of second derivatives, of size \(n+1\). The energy \(U(S,V,m)\) has a matrix of size \(n+2\), and that one is singular in every phase: the first derivatives do not change when the sample is enlarged, so</p>
-\[\left(\frac{\partial^2U}{\partial X_A\,\partial X_B}\right)X_B=0,\qquad X=(S,V,m_1,\ldots,m_n),
-\tag{27.212}\]
+\[\begin{gathered}
+\left(\frac{\partial^2U}{\partial X_A\,\partial X_B}\right)X_B=0,\\
+X=(S,V,m_1,\ldots,m_n),
+\end{gathered}\tag{27.212}\]
 <p>summed over \(B\). Holding the volume fixed removes this direction.</p>
 <p><strong>Theorem (second-order test).</strong> (a) If \(\Lambda\) is positive definite on a convex region \(\Gamma\) of densities, then a volume with densities \(y\in \Gamma\) has less energy than any division of it into finitely many parts with densities in \(\Gamma\) and the same totals, unless all parts have the density \(y\). (b) Let \(y\) be an interior point of the region where \(e\) is defined, so that every density can be varied with both signs. If some direction \(w\) has \(w^{\sf T}\Lambda w&lt;0\), a division lowers the energy.</p>
 <p><strong>Proof.</strong> (a) A positive definite matrix of second derivatives makes \(e\) strictly convex on \(\Gamma\). With volume fractions \(f_a\) and \(\sum_af_ay_a=y\),</p>
 \[\sum_af_a\,e(y_a)\ \ge\ e(y),
 \tag{27.213}\]
 <p>with equality only if all \(y_a=y\). (b) Cut the volume \(V\) in halves with densities \(y\pm\varepsilon w\). The totals are unchanged and</p>
-\[\begin{aligned}
-\Delta U&amp;=\tfrac{V}{2}\big[e(y+\varepsilon w)+e(y-\varepsilon w)-2e(y)\big]\\
-&amp;=\tfrac{V\varepsilon^2}{2}\,w^{\sf T}\Lambda w+o(\varepsilon^2)&lt;0.\qquad\square
-\end{aligned}
-\tag{27.214}\]
+\[\begin{gathered}
+\Delta U=\tfrac{V}{2}\big[e(y+\varepsilon w)\\
+{}+e(y-\varepsilon w)-2e(y)\big]\\
+=\tfrac{V\varepsilon^2}{2}\,w^{\sf T}\Lambda w+o(\varepsilon^2)&lt;0.\qquad\square
+\end{gathered}\tag{27.214}\]
 <p>So \(\Lambda\ge0\) (no negative direction) is necessary and \(\Lambda&gt;0\) near the phase is sufficient, within the bulk model. When \(\Lambda\) has a zero direction and no negative one, second derivatives decide nothing: \(e=y^4\) and \(e=-y^4\) agree to second order at zero.</p>
 <p><strong>Gibbs's differences.</strong> Strict convexity implies that the gradient and the displacement of any two phases have a positive scalar product. That is his (171), at fixed volume:<sup id="fnref:274-28"><a class="footnote-ref" href="#fn:274-28">92</a></sup></p>
 \[\Delta T\,\Delta s+\sum_i\Delta\mu_i\,\Delta\rho_i&gt;0 .
@@ -1073,17 +1211,21 @@ p_1&amp;=p_2=\cdots=p_k,\\
 <p><strong>Proof.</strong> Write the matrix of size \(k+1\) as \(\Lambda_k\) bordered by a column \(b\) and a corner \(c\), and assume \(\Lambda_k\) positive definite. For a vector \((u,w)\),</p>
 \[\begin{gathered}
 u'=u+\Lambda_k^{-1}bw,\\
-(u,w)\,\Lambda_{k+1}\,(u,w)^{\sf T}=u'^{\sf T}\Lambda_k\,u'+\Delta_{k+1}w^2,\\
-\Delta_{k+1}=c-b^{\sf T}\Lambda_k^{-1}b=R_{k+1}/R_k .
-\end{gathered}
-\tag{27.216}\]
+(u,w)\,\Lambda_{k+1}\,(u,w)^{\sf T}\\
+{}=u'^{\sf T}\Lambda_k\,u'+\Delta_{k+1}w^2,\\
+\Delta_{k+1}=c-b^{\sf T}\Lambda_k^{-1}b\\
+{}=R_{k+1}/R_k .
+\end{gathered}\tag{27.216}\]
 <p>The determinant identity \(R_{k+1}=R_k\Delta_{k+1}\) follows from the same change of variables, which has determinant 1. So \(\Lambda_{k+1}\) is positive definite if and only if \(\Lambda_k\) is and \(R_{k+1}/R_k&gt;0\); induction from \(R_1\) proves the equivalence. Holding the first \(k\) conjugates fixed means \(\Lambda_k\,du+b\,dw=0\), whence</p>
-\[d\left(\frac{\partial e}{\partial y_{k+1}}\right)=b^{\sf T}du+c\,dw=\Delta_{k+1}\,dw .\qquad\square
-\tag{27.217}\]
+\[\begin{gathered}
+d\left(\frac{\partial e}{\partial y_{k+1}}\right)=b^{\sf T}du+c\,dw\\
+=\Delta_{k+1}\,dw .\qquad\square
+\end{gathered}\tag{27.217}\]
 <p>The first condition is the heat capacity. Since \(\partial e/\partial s=T\) and \(C_V=TV\,(\partial s/\partial T)_\rho\),</p>
-\[R_1=\frac{\partial^2e}{\partial s^2}=\frac{TV}{C_V}&gt;0
+\[\begin{gathered}
+R_1=\frac{\partial^2e}{\partial s^2}=\frac{TV}{C_V}&gt;0\\
 \quad\Longleftrightarrow\quad C_V&gt;0\qquad(T&gt;0).
-\tag{27.218}\]
+\end{gathered}\tag{27.218}\]
 <p><strong>A misprint that matters.</strong> The first print gives (168) and (169) with densities held fixed where potentials are meant, and the errata on p. 248 correct them: in (168) “for \(m_1\) read \(\mu_1\)”, and in (169) likewise for \(m_1,\ldots,m_{n-1}\).<sup id="fnref:274-30"><a class="footnote-ref" href="#fn:274-30">94</a></sup> As first printed, each condition after (166) holds the temperature and the other quantities of substance fixed. That tests each substance together with the entropy and no two substances against each other. The matrix</p>
 \[\Lambda=\begin{pmatrix}1&amp;0&amp;0\\0&amp;1&amp;2\\0&amp;2&amp;1\end{pmatrix},\qquad R_1=1,\ R_2=1,\ R_3=-3,\]
 <p>passes the test as first printed, since all its diagonal entries are positive and the entropy couples to nothing. It is indefinite: \((0,1,-1)\) gives \(-2\). The corrected conditions catch it at \(R_3\).</p>
@@ -1092,14 +1234,18 @@ u'=u+\Lambda_k^{-1}bw,\\
 <p><strong>Proof.</strong> A principal submatrix of such an \(\Lambda\) has no negative eigenvalue, so its determinant is nonnegative. Conversely, for \(\varepsilon&gt;0\) the determinant of any principal submatrix of \(\Lambda+\varepsilon I\), of size \(N\), is \(\varepsilon^N\) plus powers of \(\varepsilon\) times sums of principal minors of \(\Lambda\). It is positive. By the leading-minor theorem \(\Lambda+\varepsilon I\) is positive definite; let \(\varepsilon\to0\). \(\square\)</p>
 <p><strong>The limit of stability.</strong> It separates stable from unstable phases. Gibbs gives its equation as \(R_{n+1}=0\), and says that if one of the derivatives of the kind \(R_{n+1}/R_n\) vanishes there, “all such will in general have the same value”.<sup id="fnref:274-31"><a class="footnote-ref" href="#fn:274-31">95</a></sup> The words “in general” can be made exact.</p>
 <p><strong>Theorem.</strong> Let \(\Lambda\) have no negative direction and exactly one zero direction \(w\). Let \(({\rm adj}\,\Lambda)_{ii}\) be the minor obtained by erasing row and column \(i\). Then there is a number \(c&gt;0\) with</p>
-\[{\rm adj}\,\Lambda=c\,w\,w^{\sf T},\qquad ({\rm adj}\,\Lambda)_{ii}=c\,w_i^2,
-\tag{27.219}\]
+\[\begin{gathered}
+{\rm adj}\,\Lambda=c\,w\,w^{\sf T},\\
+({\rm adj}\,\Lambda)_{ii}=c\,w_i^2,
+\end{gathered}\tag{27.219}\]
 <p>so that for every \(i\) with \(w_i\ne0\) the derivative of \(\partial e/\partial y_i\) with the other conjugates fixed, \(\det \Lambda/({\rm adj}\,\Lambda)_{ii}\), is zero.</p>
 <p><strong>Proof.</strong> Here \({\rm adj}\,\Lambda\) is the matrix of cofactors, with \(\Lambda\,{\rm adj}\,\Lambda=(\det \Lambda)I=0\). Its columns lie along \(w\), and it is symmetric, so it equals \(c\,ww^{\sf T}\). It is not zero because \(\Lambda\) has rank \(n\), and its diagonal entries are principal minors, so \(c&gt;0\). If \(w_i\ne0\), the block without \(i\) is positive definite and (27.216), with \(i\) placed last, gives \(\det \Lambda/({\rm adj}\,\Lambda)_{ii}=0\). \(\square\)</p>
 <p>“In general” means \(w_i\ne0\). If a component of \(w\) vanishes, the corresponding quantity need not level off: for \(e=\tfrac12y_1^2\) in two variables, with matrix diagonal \(1,0\), \(\partial e/\partial y_1=y_1\) still grows at the rate 1. A vanishing determinant does not by itself say whether the phase is stable; that takes higher terms, as at the critical point of §27.2.</p>
 <p><strong>Heat alone, in numbers.</strong> Two portions at a common temperature \(T\), with fixed volumes and masses, exchange the energy \(q\). With constant heat capacities \(C_A,C_B\),</p>
-\[\Delta S_{\rm total}=-\frac{q^2}{2T^2}\left(\frac1{C_A}+\frac1{C_B}\right)+o(q^2).
-\tag{27.220}\]
+\[\begin{gathered}
+\Delta S_{\rm total}\\
+=-\frac{q^2}{2T^2}\left(\frac1{C_A}+\frac1{C_B}\right)+o(q^2).
+\end{gathered}\tag{27.220}\]
 <p>The first-order term vanishes by the equality of temperatures, and the second is negative because both capacities are positive. For \(C_A=200\ {\rm J/K}\), \(C_B=300\ {\rm J/K}\), \(T=300\ {\rm K}\) and \(q=10\ {\rm J}\) it is \(-1/216000\ {\rm J/K}\).<sup id="fnref2:274-15"><a class="footnote-ref" href="#fn:274-15">79</a></sup></p>
 <h3 id="consequence_3">Consequence</h3>
 <p>The criterion of p. 109 now reads as a list. Parts that can exchange heat, volume and a substance in both directions have equal \(T\), \(p\) and potential. One-way exchange gives an inequality. A wall that passes some substances equalizes their potentials and leaves the pressures free. A permitted reaction adds \(\sum_j\nu_j\mu_j=0\); a blocked one adds nothing. A new body is excluded when \(\Phi\ge0\), and a phase resists small changes when the matrix of \(e\) is positive definite.</p>
@@ -1147,7 +1293,11 @@ u'=u+\Lambda_k^{-1}bw,\\
 <p><strong>Gibbs's argument.</strong> Take his differential of the energy, his equation (86), which in our letters is \(dU=T\,dS-p\,dV+\sum_i\mu_i\,dm_i\), with \(\mu_i\) the potential of component \(i\) in (27.190). “If we integrate (86), supposing the quantity of the compound substance considered to vary from zero to any finite value, its nature and state remaining unchanged”, he writes, the coefficients stay fixed and the integral is \(U=TS-pV+\sum_i\mu_im_i\), his equation (93).<sup id="fnref:275-9"><a class="footnote-ref" href="#fn:275-9">108</a></sup></p>
 <p><strong>The gap.</strong> The path of integration starts at a sample of zero mass, where a temperature and a potential have no meaning, and the constancy of the coefficients along the path is used without proof.</p>
 <p><strong>The modern proof, this book's step.</strong> Suppose that \(U\) is differentiable on a set of states that contains \(\lambda X\) together with \(X\). Differentiate (27.241) with respect to any entry \(X_k\). The left side gives \(\lambda\,(\partial U/\partial X_k)(\lambda X)\) and the right side gives \(\lambda\,(\partial U/\partial X_k)(X)\). Cancel \(\lambda\):</p>
-\[T(\lambda X)=T(X),\qquad p(\lambda X)=p(X),\qquad \mu_i(\lambda X)=\mu_i(X).\tag{27.241a}\]
+\[\begin{gathered}
+T(\lambda X)=T(X),\\
+p(\lambda X)=p(X),\\
+\mu_i(\lambda X)=\mu_i(X).
+\end{gathered}\tag{27.241a}\]
 <p>The intensive quantities are constant along the ray of enlargement. Now differentiate (27.241) with respect to \(\lambda\) and set \(\lambda=1\). The chain rule gives \(\sum_kX_k\,\partial U/\partial X_k=U\), which is Euler's identity for a function of this kind:</p>
 \[U=TS-pV+\sum_i\mu_i m_i .\tag{27.241b}\]
 <p>No state of zero mass appears. The premise (27.241) is where the physics sits. A drop of liquid has a surface whose area grows as \(\lambda^{2/3}\) and not as \(\lambda\). A surface energy therefore spoils (27.241), and a term for it must be added to (27.241b). Gibbs treats surfaces later in his paper, and this section does not.</p>
@@ -1155,9 +1305,9 @@ u'=u+\Lambda_k^{-1}bw,\\
 <p><strong>Status: exact identities.</strong> In his equations (87) to (92) Gibbs introduces three new quantities, \(\psi=\varepsilon-t\eta\), \(\chi=\varepsilon+pv\) and \(\zeta=\varepsilon-t\eta+pv\). We call them by modern names, the Helmholtz energy \(F\), the enthalpy \(H\) and the Gibbs energy \(G\). The name “free energy” is Helmholtz's, of 1882, and §27.8 takes it up. For \(\chi\) Gibbs himself proposed a name. After showing that at constant pressure the increase of \(\chi\) is the heat received, he wrote that it “may therefore be called the <em>heat function for constant pressure</em> (just as the energy might be called the heat function for constant volume)”. The words “enthalpy” and “Gibbs energy” are later.<sup id="fnref:275-10"><a class="footnote-ref" href="#fn:275-10">109</a></sup></p>
 <p>Write \(B\) for the material term \(\sum_i\mu_i\,dm_i\). In \(dU=T\,dS-p\,dV+B\), subtracting \(d(TS)=T\,dS+S\,dT\) removes the entropy differential and leaves \(-S\,dT\). Adding \(d(pV)=p\,dV+V\,dp\) removes the volume differential and leaves \(V\,dp\). Apply each operation separately and then both together:</p>
 \[\begin{aligned}
-F&amp;=U-TS,&amp;dF&amp;=-S\,dT-p\,dV+B,\\
-H&amp;=U+pV,&amp;dH&amp;=T\,dS+V\,dp+B,\\
-G&amp;=U-TS+pV,&amp;dG&amp;=-S\,dT+V\,dp+B .
+F&amp;=U-TS,\\ dF&amp;=-S\,dT-p\,dV+B,\\
+H&amp;=U+pV,\\ dH&amp;=T\,dS+V\,dp+B,\\
+G&amp;=U-TS+pV,\\ dG&amp;=-S\,dT+V\,dp+B .
 \end{aligned}\tag{27.242}\]
 <p>There is a check here on the first printing. In the differential of \(\psi\), his equation (88) on p. 142, the second material term is printed as \(m_2\,dm_2\). Subtracting \(d(TS)\) changes the thermal term alone, so the material term must still be \(\mu_2\,dm_2\). The units confirm it: \(\mu_2\,dm_2\) is an energy and \(m_2\,dm_2\) is a mass squared. The reprint of 1906 has \(\mu_2\,dm_2\).<sup id="fnref:275-11"><a class="footnote-ref" href="#fn:275-11">110</a></sup></p>
 <h4 id="3-is-anything-lost">3. Is anything lost?</h4>
@@ -1166,19 +1316,24 @@ G&amp;=U-TS+pV,&amp;dG&amp;=-S\,dT+V\,dp+B .
 <p><strong>The modern proof, this book's step: the Legendre transform and its inverse.</strong> The masses are fixed and not written. Instead of solving \(U_S=T\) for \(S\), define</p>
 \[F(T,V)=\inf_S\,\bigl[U(S,V)-TS\bigr].\tag{27.242a}\]
 <p>The symbol inf means the greatest lower bound, the value that the bracket comes as close to as one likes without going below it. This definition needs no derivative. The operation is now called a Legendre transformation, up to sign conventions. The claim is that, if \(U\) is a convex function of \(S\) on an open interval, then for every \(S\) in the interval</p>
-\[U(S,V)=\sup_T\,\bigl[F(T,V)+TS\bigr],\tag{27.242b}\]
+\[\begin{gathered}
+U(S,V)\\
+=\sup_T\,\bigl[F(T,V)+TS\bigr],
+\end{gathered}\tag{27.242b}\]
 <p>where sup is the least upper bound. Proof. By (27.242a), \(F(T,V)\le U(S,V)-TS\) for every \(T\) and every \(S\), so the right side of (27.242b) cannot exceed \(U\). For the other direction fix a state \(S_0\). Convexity means that the slope \([U(S,V)-U(S_0,V)]/(S-S_0)\) does not decrease as \(S\) grows. Every slope taken from the left of \(S_0\) is therefore no larger than every slope taken from the right, and a number \(T_0\) lies between them. It gives a supporting line, \(U(S,V)\ge U(S_0,V)+T_0(S-S_0)\) for all \(S\) in the interval. So the infimum in (27.242a) at \(T=T_0\) is reached at \(S_0\), \(F(T_0,V)=U(S_0,V)-T_0S_0\), and the supremum in (27.242b) reaches \(U(S_0,V)\). ∎</p>
 <p>So nothing is lost: from \(F\) one gets \(U\) back, at every entropy of the interval, with a corner in \(U\) allowed.</p>
 <p>Two further facts follow. First, \(F\) is the infimum of functions \(U(S,V)-TS\) that are each linear in \(T\). An infimum of linear functions is concave, so \(F\) is a concave function of \(T\). Second, suppose that \(U\) is twice continuously differentiable in \(S\) with \(U_{SS}&gt;0\), and that \(T=U_S\) has the solution \(S^*(T)\). The inverse function theorem makes \(S^*\) differentiable with \(dS^*/dT=1/U_{SS}\). In \(F=U(S^*,V)-TS^*\) the terms with \(dS^*/dT\) cancel, so \(F_T=-S^*\), and one more derivative gives</p>
 \[F_{TT}=-\frac1{U_{SS}} .\tag{27.242c}\]
 <p>Since \(U_{SS}=(\partial T/\partial S)_V=T/C_V\), with \(C_V\) the heat capacity at fixed volume, (27.242c) says \(F_{TT}=-C_V/T\). A positive heat capacity is the same statement as convexity of \(U\) in \(S\) and concavity of \(F\) in \(T\).</p>
 <p><strong>When a change of variables is possible.</strong> At fixed masses let \(U\) be twice continuously differentiable. To replace \(S\) by \(T=U_S\) with \(V\) fixed, \(U_{SS}\ne0\) suffices for a smooth local inverse. To replace \(V\) by \(p=-U_V\) at fixed \(S\), \(U_{VV}\ne0\) suffices. For both replacements together the test is</p>
-\[\frac{\partial(T,p)}{\partial(S,V)}
-=\det\begin{pmatrix}
+\[\begin{aligned}
+&amp;\frac{\partial(T,p)}{\partial(S,V)}\\
+&amp;=\det\begin{pmatrix}
 U_{SS}&amp;U_{SV}\\
 -U_{VS}&amp;-U_{VV}
-\end{pmatrix}
-=U_{SV}^2-U_{SS}U_{VV}\ne0 .\tag{27.243}\]
+\end{pmatrix}\\
+&amp;=U_{SV}^2-U_{SS}U_{VV}\ne0 .
+\end{aligned}\tag{27.243}\]
 <p>Within such a branch each coefficient in (27.242) is a partial derivative with the other variables of that function held fixed:</p>
 \[\begin{aligned}
 S&amp;=-F_T,&amp;p&amp;=-F_V,\\
@@ -1188,14 +1343,17 @@ S&amp;=-G_T,&amp;V&amp;=G_p,
 <p>where \(F=F(T,V,\mathbf m)\), \(H=H(S,p,\mathbf m)\) and \(G=G(T,p,\mathbf m)\). In particular \(U=G-TG_T-pG_p\). This is a local statement. Two distant branches can have the same \(T\) and \(p\).</p>
 <p><strong>What is lost without convexity.</strong> The right side of (27.242b) is built from straight lines that lie below the function: for each slope \(T\), \(F(T,V)\) is the highest intercept such a line can have. The supremum is therefore the upper boundary of all those lines. For a function of one variable on an open interval, with at least one straight line below it, this boundary is the envelope \(f\) of §27.2, the least energy of mixtures with a given mean. The reason is short. The envelope is convex and does not exceed the function; each line below the function also lies below the envelope, because a mixture of points above a line stays above it; and at each interior point the envelope, being convex, has a supporting line. A convex function is returned unchanged. A function with a hump comes back with the hump replaced by a straight segment.</p>
 <p>The constructed surface (27.77) of §27.2 shows it. In scaled units it is \(u(s,v)=20s-10v+7+[s-(2+v/2)]^2+q(v)\), with \(q(v)=(v-1)^2(v-3)^2\). It is convex in \(s\), so the transform in \(s\) loses nothing:</p>
-\[F(T,v)=(20-T)\Bigl(2+\frac v2\Bigr)-\frac{(T-20)^2}4-10v+7+q(v)\]
+\[\begin{gathered}
+F(T,v)=(20-T)\Bigl(2+\frac v2\Bigr)\\
+{}-\frac{(T-20)^2}4-10v+7+q(v)
+\end{gathered}\]
 <p>for \(18\le T\le22\), the temperatures of the surface. At \(T=20\) this is \(F=7-10v+q(v)\), which is not convex in \(v\): at \(v=2\) it is \(-12\), and the straight line between its values \(-3\) at \(v=1\) and \(-23\) at \(v=3\) passes through \(-13\). Now transform the volume too, \(G(T,p)=\min_v\,[F(T,v)+pv]\). At \(T=20\) and \(p=10\) the minimum is \(7\) and is reached at both \(v=1\) and \(v=3\). Going back, \(\sup_p[G(20,p)-pv]\) for \(1\le v\le3\) cannot be less than \(7-10v\), the value from \(p=10\). It cannot be more, since \(G(20,p)\) is at most the matching mixture of \(F+pv\) at \(v=1\) and at \(v=3\), which is \(7-10v+pv\). So the double transform returns \(7-10v\) on the whole interval. The whole hump, its unstable middle with \(-12\) at \(v=2\) and its two metastable sides, is gone. What remains is the straight segment along which two phases mix.</p>
 <p><strong>Coexistence seen from \(T\) and \(p\).</strong> For \(m\) kilograms of water and steam at a point of the boiling curve, \(g_l=g_v\), where \(g\) is the Gibbs energy per kilogram of each branch. Then \(G=m_lg_l+m_vg_v=m\,g\) does not depend on how the mass is divided, while the volume \(m_lv_l+m_vv_g\) and the entropy do. This is the opening question in the language of \(G\). The information is in the corners. Suppose that the two branches are smooth near the curve, and that the stable state has \(G=m\min(g_l,g_v)\). Below the boiling pressure the vapor branch is lower, above it the liquid branch, so that</p>
 \[\begin{aligned}
-\left(\frac{\partial (G/m)}{\partial p}\right)_{T}&amp;=
-\begin{cases}v_g&amp;\text{just below the boiling pressure,}\\ v_l&amp;\text{just above it,}\end{cases}\\[4pt]
-\left(\frac{\partial (G/m)}{\partial T}\right)_{p}&amp;=
-\begin{cases}-s_l&amp;\text{just below the boiling temperature,}\\ -s_g&amp;\text{just above it,}\end{cases}
+&amp;\left(\frac{\partial (G/m)}{\partial p}\right)_{T}\\
+&amp;{}=\begin{cases}v_g&amp;\\\quad\text{just below the boiling pressure,}\\ v_l&amp;\\\quad\text{just above it,}\end{cases}\\[4pt]
+&amp;\left(\frac{\partial (G/m)}{\partial T}\right)_{p}\\
+&amp;{}=\begin{cases}-s_l&amp;\\\quad\text{just below the boiling temperature,}\\ -s_g&amp;\\\quad\text{just above it,}\end{cases}
 \end{aligned}\]
 <p>with \(s_l,s_g\) the specific entropies. The two slopes give the two ends of the coexistence segment, and every volume between them belongs to one mixture. The function \(G(T,p)\) keeps the end points and the latent heat \(T(s_g-s_l)\) per kilogram. The fraction \(x\) is not a function of \(T\) and \(p\), and needs the volume or the entropy. On the constructed surface the corners are slopes \(3\) and \(1\) in \(p\), and \(-5/2\) and \(-7/2\) in \(T\).</p>
 <p><strong>What is not a fundamental equation?</strong> Gibbs adds a footnote. Compare an equation among \(\varepsilon,\eta,v\) and the masses with one among \(\varepsilon,t,v\) and the masses. Since \(t\) is a derivative of the energy, “the second equation may evidently be derived from the first. But the first equation cannot be derived from the second”.<sup id="fnref:275-13"><a class="footnote-ref" href="#fn:275-13">112</a></sup></p>
@@ -1214,30 +1372,40 @@ S&amp;=-G_T,&amp;V&amp;=G_p,
 <p>in joules per mole. Chapters that count in moles write \(\mu_i\) for this quantity.</p>
 <p><strong>Volume and entropy per added unit.</strong> The potential is one of several <em>partial quantities</em>. At fixed \(T\) and \(p\) define the partial volume and the partial entropy per kilogram of component \(i\). Suppose that \(G\) is twice continuously differentiable, so that the order of differentiation does not matter. Then \(\partial^2G/\partial m_i\,\partial p\) and \(\partial^2G/\partial p\,\partial m_i\) agree, and likewise for \(T\):</p>
 \[\begin{gathered}
-\bar V_i=\left(\frac{\partial V}{\partial m_i}\right)_{T,p}
-=\left(\frac{\partial\mu_i}{\partial p}\right)_{T},\qquad
-\bar S_i=\left(\frac{\partial S}{\partial m_i}\right)_{T,p}
+\bar V_i=\left(\frac{\partial V}{\partial m_i}\right)_{T,p}\\
+=\left(\frac{\partial\mu_i}{\partial p}\right)_{T},\\
+\bar S_i=\left(\frac{\partial S}{\partial m_i}\right)_{T,p}\\
 =-\left(\frac{\partial\mu_i}{\partial T}\right)_{p},\\
-V=\sum_im_i\bar V_i,\qquad S=\sum_im_i\bar S_i,
+V=\sum_im_i\bar V_i,\\
+S=\sum_im_i\bar S_i,
 \end{gathered}\tag{27.244b}\]
 <p>with the masses held fixed in the derivatives of \(\mu_i\). The two sums are Euler's identity again: at fixed \(T\) and \(p\), doubling every mass doubles \(V\) and \(S\). Dissolving a little salt in much water adds \(\bar V_{\rm salt}\) per kilogram of salt to the volume. This is not in general the volume of a kilogram of crystals, and nothing above requires it to be positive.</p>
 <h4 id="5-one-relation-too-many-for-free-potentials">5. One relation too many for free potentials</h4>
 <p><strong>Status: exact for a homogeneous bulk phase.</strong> Write \(C=\sum_i\mu_im_i\). Putting (27.241b) into the three definitions gives Gibbs's equations (94) to (96) in our letters:</p>
-\[F=-pV+C,\qquad H=TS+C,\qquad G=C .\tag{27.245}\]
+\[\begin{gathered}
+F=-pV+C,\qquad\\
+H=TS+C,\qquad\\
+G=C .
+\end{gathered}\tag{27.245}\]
 <p>For one substance of mass \(m\), \(G/m=\mu=u-Ts+pv\), with lower-case letters per unit mass. This is the intercept of the tangent plane of §27.2. For a solution it is the whole sum that gives \(G\).</p>
 <p>Now differentiate \(G=C\) completely. It gives \(dG=B+\sum_im_i\,d\mu_i\). But (27.242) says \(dG=-S\,dT+V\,dp+B\). Subtract:</p>
 \[S\,dT-V\,dp+\sum_i m_i\,d\mu_i=0 .\tag{27.246}\]
 <p>This is Gibbs's equation (97), obtained by him in the same way, from “the most general” differentiation of (93). It is now called the Gibbs–Duhem relation, a later name. The \(n+2\) intensive quantities \(T,p,\mu_1,\ldots,\mu_n\) cannot be chosen independently.<sup id="fnref:275-15"><a class="footnote-ref" href="#fn:275-15">114</a></sup></p>
 <p><strong>A second proof, for fixed \(T\) and \(p\).</strong> It shows where the term in the masses comes from. By (27.241a), at fixed \(T\) and \(p\) each \(\mu_i\) is unchanged when all masses are multiplied by \(\lambda\): it is a function of degree zero. Differentiating \(\mu_i(T,p,\lambda\mathbf m)=\mu_i(T,p,\mathbf m)\) at \(\lambda=1\) gives \(\sum_jm_j\,\partial\mu_i/\partial m_j=0\). The second derivatives of \(G\) are symmetric, \(\partial\mu_i/\partial m_j=\partial\mu_j/\partial m_i\). Hence \(\sum_jm_j\,\partial\mu_j/\partial m_i=0\) for every \(i\), which is \(\sum_jm_j\,d\mu_j=0\) for any change of composition at fixed \(T\) and \(p\). This proof needs \(G\) twice continuously differentiable, which Gibbs's does not.</p>
 <p><strong>One potential from the other.</strong> Take a solution of water, component 1, and salt, component 2, with \(z=m_2/(m_1+m_2)\) the mass fraction of salt. At fixed \(T,p\) the relation reads \((1-z)\,d\mu_1+z\,d\mu_2=0\). Suppose that \(\mu_2\) has a continuous derivative in \(z\) on an interval of one homogeneous phase that contains \(z_0\) and \(z&lt;1\). Then</p>
-\[\mu_1(z)=\mu_1(z_0)-\int_{z_0}^{z}\frac{z'}{1-z'}\,\frac{d\mu_2}{dz'}\,dz' .\tag{27.246a}\]
+\[\begin{gathered}
+\mu_1(z)=\mu_1(z_0)\\
+{}-\int_{z_0}^{z}\frac{z'}{1-z'}\,\frac{d\mu_2}{dz'}\,dz' .
+\end{gathered}\tag{27.246a}\]
 <p>A measurement of the salt's potential over a range of concentrations gives the water's potential over the same range, up to the constant \(\mu_1(z_0)\). An increase in the potential of one component goes with a decrease in that of the other. The two changes are in the inverse ratio of the masses, \(d\mu_1/d\mu_2=-m_2/m_1\). The same integral is taken for dilute solutions in §30.2.</p>
 <p><strong>The relation solved for the pressure.</strong> Divide (27.246) by \(V\):</p>
 \[dp=\frac SV\,dT+\sum_i\frac{m_i}V\,d\mu_i .\tag{27.247}\]
 <p>The first printing ends this formula, Gibbs's (98), with a second equality, “\(=0\)”. That would make every variation isobaric. A counterexample is a pure phase compressed at constant temperature: (27.246) gives \(d\mu=(V/m)\,dp\), and a small positive rise of pressure is allowed. The reprint of 1906 drops the final equality. Its editors say that they made some corrections “without comment”, and the page does not show who made these two.<sup id="fnref:275-16"><a class="footnote-ref" href="#fn:275-16">115</a></sup></p>
 <p><strong>Why a pressure can be a fundamental equation.</strong> Gibbs concludes that there is a relation among \(t,p,\mu_1,\ldots,\mu_n\) which, “if known, will enable us to find in terms of these quantities all the ratios of the \(n+2\) quantities \(\eta,v,m_1,m_2\ldots m_n\).” Wherever \((T,\mu_1,\ldots,\mu_n)\) can serve as independent coordinates, (27.247) gives \(p_T=S/V\) and \(p_{\mu_i}=m_i/V\). Divide (27.241b) by \(V\) to recover the last density:</p>
-\[\frac SV=p_T,\qquad\frac{m_i}V=p_{\mu_i},\qquad
-\frac UV=T\,p_T-p+\sum_i\mu_i\,p_{\mu_i} .\tag{27.248}\]
+\[\begin{gathered}
+\frac SV=p_T,\qquad\frac{m_i}V=p_{\mu_i},\\
+\frac UV=T\,p_T-p+\sum_i\mu_i\,p_{\mu_i} .
+\end{gathered}\tag{27.248}\]
 <p>The function \(p(T,\mu_1,\ldots,\mu_n)\) gives all the extensive quantities per unit volume. One further datum, the volume of the sample, restores their scale.</p>
 <h4 id="6-massieus-two-functions-for-one-kilogram">6. Massieu's two functions for one kilogram</h4>
 <p>We can now check the translation that Gibbs supplied in his footnote. The notation has a trap: Massieu's \(\psi\) is not Gibbs's \(\psi\). Massieu's has the dimensions of an entropy, and the subscript M marks it here. His kilogram has a fixed composition. He measured \(U\) in heat units, so that work \(p\,dv\) enters as \(Ap\,dv\) with \(A=1/424\). Here \(v\) is the volume of the kilogram, \(t\) the centigrade temperature and \(T=273+t\) his absolute temperature, so that \(dT=dt\).<sup id="fnref:275-17"><a class="footnote-ref" href="#fn:275-17">116</a></sup></p>
@@ -1245,12 +1413,16 @@ V=\sum_im_i\bar V_i,\qquad S=\sum_im_i\bar S_i,
 \[\frac{U_{tv}}T=\frac{U_{vt}}T-\frac{U_v}{T^2}
 +\partial_t\!\left(\frac{Ap}{T}\right) .\tag{27.249}\]
 <p>Cancel the mixed derivatives of \(U\). What remains says \(\partial_t(Ap/T)=\partial_v(U/T^2)\). This is the condition for the following expression to be an exact differential, locally:</p>
-\[d\psi_{\rm M}=\frac{U}{T^2}\,dt+\frac{Ap}{T}\,dv,\qquad
-\psi_{\rm M}=S-\frac UT .\tag{27.250}\]
+\[\begin{gathered}
+d\psi_{\rm M}=\frac{U}{T^2}\,dt+\frac{Ap}{T}\,dv,\\
+\psi_{\rm M}=S-\frac UT .
+\end{gathered}\tag{27.250}\]
 <p>The second equality is the form of the November note, and it follows from \(d(S-U/T)=dS-dU/T+U\,dt/T^2\). From \(\psi_{\rm M}\) one gets back \(U=T^2(\psi_{\rm M})_t\), \(Ap=T(\psi_{\rm M})_v\) and \(S=\psi_{\rm M}+T(\psi_{\rm M})_t\), with the zeros chosen consistently. The gap that remains is the one of part 3: the equality of mixed derivatives gives a potential on a region without holes on which \(t,v\) determine the state.</p>
 <p>For his second pair of variables, \(t,p\), Massieu put \(U'=U+Apv\). Then \(T\,dS=dU'-Av\,dp\), and</p>
-\[d\psi'_{\rm M}=\frac{U'}{T^2}\,dt-\frac{Av}{T}\,dp,\qquad
-\psi'_{\rm M}=S-\frac{U'}T .\tag{27.251}\]
+\[\begin{gathered}
+d\psi'_{\rm M}=\frac{U'}{T^2}\,dt-\frac{Av}{T}\,dp,\\
+\psi'_{\rm M}=S-\frac{U'}T .
+\end{gathered}\tag{27.251}\]
 <p>Thus \(U'=T^2(\psi'_{\rm M})_t\) at fixed pressure and \(Av=-T(\psi'_{\rm M})_p\) at fixed temperature. In common units for heat and work, \(A=1\), and (27.250) and (27.251) say</p>
 \[\psi_{\rm M}=-\frac FT,\qquad
 \psi'_{\rm M}=-\frac GT .\tag{27.252}\]
@@ -1262,8 +1434,8 @@ V=\sum_im_i\bar V_i,\qquad S=\sum_im_i\bar S_i,
 <p>These two relations are now called the Gibbs–Helmholtz relations, a later name. Their content was in print in 1869: the October extract gives \(U=T^2\,\partial\psi_{\rm M}/\partial t\) and, for the second function, a differential whose coefficient of \(dt\) is \(U'/T^2\). In chemistry the relation is used for differences: applied to products and to reactants and subtracted, (27.252b) gives \(\partial(\Delta G/T)/\partial T=-\Delta H/T^2\), so heats of reaction tell how \(\Delta G/T\) changes with temperature.</p>
 <p><strong>A check with Massieu's gas.</strong> Let \(k\) and \(k'\) be the constant heat capacities of the kilogram at fixed pressure and at fixed volume. Massieu uses these letters in this order. Choose \(U=S=0\) at \(T_0,v_0\). In the November note he takes the gas to the volume \(v\) at constant pressure, reaching the temperature \(\Theta=T_0v/v_0\) by the law of ideal expansion, and then brings it to \(T\) at fixed \(v\). Integrating the reversible heat divided by the temperature along the two legs gives<sup id="fnref:275-18"><a class="footnote-ref" href="#fn:275-18">117</a></sup></p>
 \[\begin{aligned}
-S&amp;=k\log(\Theta/T_0)+k'\log(T/\Theta)\\
- &amp;=k'\log(T/T_0)+(k-k')\log(v/v_0).
+S&amp;=k\log(\Theta/T_0)\\ &amp;\quad{}+k'\log(T/\Theta)\\
+&amp;=k'\log(T/T_0)\\ &amp;\quad{}+(k-k')\log(v/v_0).
 \end{aligned}\tag{27.253}\]
 <p>The gas has \(U=k'(T-T_0)\). Subtracting \(U/T\) adds \(-k'+k'T_0/T\) to (27.253). Differentiating the result at fixed volume and multiplying by \(T^2\) returns \(k'(T-T_0)\), as required. The volume derivative multiplied by \(T\) gives \(Ap=(k-k')T/v\). Consequently \(\psi_{\rm M}-\psi'_{\rm M}=Apv/T=k-k'\) at the same state. Massieu remarks that, constants apart, the two functions are equal only if \(Apv/T\) is a constant, “ce qui n’a lieu que pour les gaz” (which happens only for gases).<sup id="fnref:275-19"><a class="footnote-ref" href="#fn:275-19">118</a></sup></p>
 <p><strong>Steam, and a word in the print.</strong> On p. 860 two successive paragraphs begin “Pour les vapeurs surchauffées” (for superheated vapors). The first says that \(p\) and \(t\) are tied to each other, so that there is no reason to take them as independent variables or to look for a function \(\psi'\). The second takes \(p\) and \(t\) as independent and gives a \(\psi'\). Both cannot hold for one kind of vapor. Reading the first paragraph as <em>saturated</em> fits: it follows the formula for saturated vapors, at saturation the pressure is fixed once the temperature is given, and a change of the vapor fraction changes the volume while \(p\) and \(t\) stay, which is the opening question of this section. After the liquid is gone, the vapor can be heated further at the same pressure. The change of word is this book's inference. The October print reads “surchauffées” both times.<sup id="fnref:275-20"><a class="footnote-ref" href="#fn:275-20">119</a></sup></p>
@@ -1283,18 +1455,30 @@ S&amp;=k\log(\Theta/T_0)+k'\log(T/\Theta)\\
 <p><strong>The modern proof, this book's step.</strong> Let \(U(S,X)\) be twice continuously differentiable, with \(X\) the variables of arrangement, and \(U_{SS}&gt;0\). Then \(T=U_S\) can be solved, locally, for a differentiable \(S(T,X)\), and \(F(T,X)=U-TS\) at \(T=U_S\), and \(dF=dU-T\,dS-S\,dT\). Since \(dU=U_S\,dS+U_X\,dX=T\,dS+U_X\,dX\), this leaves \(dF=-S\,dT+U_X\,dX\). So \(F_X\) at fixed \(T\) equals \(U_X\) at fixed \(S\): the first variations \((\delta F)_T\) and \((\delta U)_S\) along the same \(\delta X\) are the same number. ∎</p>
 <p>At the end of p. 147 Gibbs does the same for the temperature and the pressure together. For a mass of uniform temperature and pressure he writes \(\zeta=\varepsilon-t\eta+pv\) and the condition \((\delta\zeta)_{t,p}\ge0\), his (117), that is \((\delta G)_{T,p}\ge0\), and says that its equivalence with (2) follows by considerations like those used for (111).<sup id="fnref:275-23"><a class="footnote-ref" href="#fn:275-23">122</a></sup></p>
 <p><strong>A real change in contact with a bath. Status: a consequence of the second law under five stated conditions.</strong> Gibbs's proof compares conditions of equilibrium. One can also ask what an actual, irreversible change can do. Take a closed sample. It exchanges heat with an ideal bath at \(T_0&gt;0\), a body so large that its temperature stays put and its own changes are reversible. It is under a constant external pressure \(p_0\). Its beginning and end states are both at \(T_0\) and \(p_0\), with something inside that has changed, such as a phase or a composition. Expansion is the only work. The first law gives the heat that the sample receives, \(Q=\Delta U+p_0\Delta V\). The bath loses it, so the entropy of sample and bath together changes by</p>
-\[\Delta S_{\rm total}=\Delta S-\frac{\Delta U+p_0\Delta V}{T_0}\ge0 .\tag{27.253c}\]
+\[\begin{gathered}
+\Delta S_{\rm total}\\
+=\Delta S-\frac{\Delta U+p_0\Delta V}{T_0}\ge0 .
+\end{gathered}\tag{27.253c}\]
 <p>The inequality is the second law. Multiply by \(-T_0\):</p>
-\[-T_0\Delta S_{\rm total}
-=\Delta U+p_0\Delta V-T_0\Delta S=\Delta G\le0 .\tag{27.254}\]
+\[\begin{gathered}
+-T_0\Delta S_{\rm total}\\
+=\Delta U+p_0\Delta V-T_0\Delta S\\
+=\Delta G\le0 .
+\end{gathered}\tag{27.254}\]
 <p>The middle member equals \(\Delta G\) because the end states are at \(T_0\) and \(p_0\). In between, the sample may be far from any uniform temperature or pressure. So under these conditions \(G\) cannot rise.</p>
 <p>A chosen set of numbers, not a measurement, shows the size. One kilogram of a supercooled liquid freezes at \(T_0=263.15\) K and ordinary pressure. Suppose its latent heat is \(334\) kJ, its melting point \(T_m=273.15\) K, and the two phases have equal heat capacities, so that \(\Delta H=-334\) kJ and \(\Delta S=\Delta H/T_m\). Then \(\Delta S=-1222.8\) J/K. The bath receives \(334\) kJ and gains \(1269.2\) J/K. The total is \(+46.5\) J/K, and \(\Delta G=-12.2\) kJ, which is \(-T_0\) times it. The entropy of the sample falls, and \(G\) falls too.</p>
 <p>The same argument with a rigid vessel, \(\Delta V=0\), and no other work needs no external pressure. The end states are at \(T_0\) and the same volume, and</p>
-\[\Delta F=-T_0\Delta S_{\rm total}\le0\qquad(T=T_0,\ V\ \text{fixed}).\tag{27.255}\]
+\[\begin{gathered}
+\Delta F=-T_0\Delta S_{\rm total}\le0\\
+(T=T_0,\ V\ \text{fixed}).
+\end{gathered}\tag{27.255}\]
 <p><strong>Is a minimum enough? Status: sufficient under the same conditions.</strong> Let \(X\) be a state at \(T_0,p_0\) whose \(G\) is not larger than that of any state \(Y\) that the constraints allow at \(T_0,p_0\). Then for a change from \(X\) to any such \(Y\), (27.254) read as an identity gives</p>
-\[G(Y)\ge G(X)\ \text{ for all allowed }Y
+\[\begin{gathered}
+G(Y)\ge G(X)\ \text{ for all allowed }Y\\
 \quad\Longrightarrow\quad
-\Delta S_{\rm total}(X\to Y)=-\frac{G(Y)-G(X)}{T_0}\le0 .\tag{27.256}\]
+\Delta S_{\rm total}(X\to Y)\\
+{}=-\frac{G(Y)-G(X)}{T_0}\le0 .
+\end{gathered}\tag{27.256}\]
 <p>An irreversible change raises the total entropy. So no irreversible change leads from \(X\) to another allowed state: a minimum of \(G\) is sufficient for equilibrium. The reverse needs one more premise, the one already named in §27.4. If some allowed \(Y\) has \(G(Y)&lt;G(X)\), the second law permits the change and does not by itself make it happen. A mixture of hydrogen and oxygen can stay unchanged for a long time. Necessity holds if a permitted change that raises the total entropy does occur.</p>
 <p>Three statements should be kept apart. Gibbs's variation proof says that two tests of equilibrium pick the same states. The bath argument (27.254) says what a real change may do. The minimum (27.256) is a test that is sufficient as it stands. Gibbs has a bath construction of his own, in a footnote on stability at p. 159: to study a fluid held at constant temperature, at constant pressure, or both, “we have only to suppose that there is enclosed in the same envelop with the given fluid another body (which cannot combine with the fluid)” whose fundamental equation is \(\varepsilon=T\eta\), \(\varepsilon=-Pv\) or \(\varepsilon=T\eta-Pv\), and to apply the criteria for an isolated system to the whole. That extra body is a bath that keeps \(T\) or \(P\) fixed.<sup id="fnref:275-24"><a class="footnote-ref" href="#fn:275-24">123</a></sup></p>
 <h4 id="8-a-reaction-at-fixed-temperature-and-pressure">8. A reaction at fixed temperature and pressure</h4>
@@ -1339,11 +1523,14 @@ W_\alpha&amp;=(s_\alpha,-v_\alpha,z_{1\alpha},\ldots,z_{n\alpha}).
 <p><strong>Theorem (this book's step).</strong> Assume that each phase has a smooth Gibbs energy per unit mass \(g_\alpha(T,p,z_1,\ldots,z_{n-1})\), with \(z_n\) equal to one minus the other fractions. Assume that the matrix of second derivatives of \(g_\alpha\) in the composition variables is invertible at the state considered. Assume that a common state exists and that the \(r\) rows \(W_\alpha\) there are linearly independent. Then the common states near it form a smooth set of dimension \(n+2-r\).</p>
 <p><em>Proof.</em> From \(G=mg\), with \(m\) the mass of the phase, the potentials satisfy \(\mu_i-\mu_n=\partial g/\partial z_i\) for \(i&lt;n\), and \(\mu_n=g-\sum_{i&lt;n}z_i\,\partial g/\partial z_i\). Call the differences \(\Delta_i=\mu_i-\mu_n\). Because the matrix of second derivatives is invertible, the equations \(\partial g/\partial z_i=\Delta_i\) can be solved for the fractions as smooth functions of \((T,p,\Delta)\). Insert them into \(\chi=g-\sum_{i&lt;n}z_i\Delta_i\). Differentiating, the terms in \(dz_i\) cancel, and \(d\chi=-s\,dT+v\,dp-\sum_{i&lt;n}z_i\,d\Delta_i\). The phase can therefore have the shared values \(y\) exactly when</p>
 \[\begin{aligned}
-\Theta_\alpha(y)&amp;=\mu_n-\chi_\alpha(T,p,\mu_1-\mu_n,\ldots,\mu_{n-1}-\mu_n)=0,\\
+\Theta_\alpha(y)&amp;=\mu_n-\chi_\alpha(T,p,\mu_1-\mu_n,\\ &amp;\qquad\ldots,\mu_{n-1}-\mu_n)=0,\\
 \nabla\Theta_\alpha&amp;=W_\alpha .
 \end{aligned}\tag{27.303}\]
 <p>For the gradient: the derivative of \(\Theta_\alpha\) in \(T\) is \(s_\alpha\), in \(p\) it is \(-v_\alpha\), in \(\mu_i\) with \(i&lt;n\) it is \(z_{i\alpha}\), and in \(\mu_n\) it is \(1-\sum_{i&lt;n}z_{i\alpha}=z_{n\alpha}\). So each phase occupies a hypersurface in the space of the shared quantities, and the row of (27.302) is its normal. Coexistence is the intersection of \(r\) hypersurfaces. If their normals are independent, the implicit function theorem solves the \(r\) equations for \(r\) of the \(n+2\) quantities in terms of the rest. Hence</p>
-\[D=n+2-\operatorname{rank}W=n+2-r.\qquad\blacksquare\tag{27.304}\]
+\[\begin{gathered}
+D=n+2-\operatorname{rank}W\\
+=n+2-r.\qquad\blacksquare
+\end{gathered}\tag{27.304}\]
 <p>Here \(W\) is the matrix of the \(r\) rows, and its <em>rank</em> is the number of independent rows. The theorem is local. It does not say that a common state exists, and it does not say that the \(r\) phases are stable against the formation of another. §27.4 gives the test for that, \(\Phi(b)\ge0\) in (27.206).</p>
 <h4 id="2-a-count-with-every-composition-in-view">2. A count with every composition in view</h4>
 <p>The same number follows without using potentials as variables. Take as unknowns \(T\), \(p\) and the \(n-1\) independent fractions of each phase, a column \(\mathbf z_\alpha\). That makes \(2+r(n-1)\) unknowns. Every component has the same potential in every phase, so match each phase after phase 1 with phase 1:</p>
@@ -1355,7 +1542,10 @@ i=1,\ldots,n,&amp;\qquad\alpha=2,\ldots,r.
 <p><strong>The two conditions are one (this book's step).</strong> A change \((dT,dp,d\mathbf z_1,\ldots,d\mathbf z_r)\) satisfies \(J\,d=0\) exactly when every phase shows the same \(d\mu_i\). Then \(dy=(dT,dp,d\mu_1,\ldots,d\mu_n)\) is one common column, and (27.302) for each phase gives \(W\,dy=0\). Conversely, take any \(dy\) with \(W\,dy=0\). Its entries \(dT\), \(dp\) and \(d\mu_i-d\mu_n\) fix each \(d\mathbf z_\alpha\), because the matrix of second derivatives is invertible, and the row \(W_\alpha\) then fixes \(d\mu_n\) at the given value. So the solutions of \(J\,d=0\) and of \(W\,dy=0\) correspond one to one. Their dimension is \(n+2-\operatorname{rank}W\). Subtracting it from the number of unknowns,</p>
 \[\operatorname{rank}J=n(r-1)-r+\operatorname{rank}W.\tag{27.306}\]
 <p>Therefore \(J\) has independent rows exactly when the rows of \(W\) are independent. In that case</p>
-\[D=2+r(n-1)-n(r-1)=n+2-r.\tag{27.307}\]
+\[\begin{gathered}
+D=2+r(n-1)-n(r-1)\\
+=n+2-r.
+\end{gathered}\tag{27.307}\]
 <p>The amounts of the phases appear nowhere in either count. At a given boiling temperature and its pressure, liquid can be turned into vapor without changing the state of either. The fraction of the mass that is vapor is fixed by something else, such as the total volume.</p>
 <h4 id="3-a-crystal-has-no-water-in-it">3. A crystal has no water in it</h4>
 <p>A salt solution contains water and salt. A crystal of the pure salt contains no water, and the theorem as stated does not cover it. Gibbs returns to this on page 153: when the bodies do not have the same components, \(n\) is the number for the bodies “taken as a whole”, and the number of free variations is still \(n+2-r\).<sup id="fnref:276-3"><a class="footnote-ref" href="#fn:276-3">127</a></sup></p>
@@ -1367,7 +1557,7 @@ i=1,\ldots,n,&amp;\qquad\alpha=2,\ldots,r.
 <p><em>Second proof.</em> Count unknowns and equalities as in heading 2, now with different components in different phases. In each phase choose one component that it holds as its reference. The composition variables of phase \(\alpha\) are the fractions of its other \(n_\alpha-1\) components, so the unknowns number \(2+\sum_\alpha(n_\alpha-1)=2+\sum_\alpha n_\alpha-r\). A phase with one component has no composition variable. A component present in \(k_i\) phases gives \(k_i-1\) equalities, and \(\sum_i(k_i-1)=\sum_\alpha n_\alpha-n\). The second number may be subtracted from the first only if the linearized equalities are independent. The next paragraph shows that they are.</p>
 <p>A change of the unknowns solves the linearized equalities exactly when all phases that hold component \(i\) show the same \(d\mu_i\). Each component is held somewhere, so each solution gives one column \(dy=(dT,dp,d\mu_1,\ldots,d\mu_n)\), and (27.302) for each phase gives \(W\,dy=0\). The column determines the solution. In phase \(\alpha\), with the potential of its reference component marked \(\rm ref\), the entries \(dT\), \(dp\) and \(d\mu_i-d\mu_{\rm ref}\) fix the composition changes, because the matrix of second derivatives of \(g_\alpha\) is invertible. Conversely, take any \(dy\) with \(W\,dy=0\) and choose the composition changes of each phase in this way. The changes \(d\mu_i^\alpha\) of that phase's potentials then have \(d\mu_i^\alpha-d\mu_{\rm ref}^\alpha=d\mu_i-d\mu_{\rm ref}\). Both \(d\mu^\alpha\) and \(d\mu\) satisfy the row \(W_\alpha\) with the same \(dT\) and \(dp\), and the fractions add to one, so subtraction gives \(d\mu_{\rm ref}^\alpha=d\mu_{\rm ref}\). The solutions therefore correspond one to one to the columns with \(W\,dy=0\). There are \(n+2-r\) independent ones, because the \(r\) rows of \(W\) are independent. The number of independent equalities is the number of unknowns less this, \((2+\sum_\alpha n_\alpha-r)-(n+2-r)=\sum_\alpha n_\alpha-n\). That is the number of equalities, so they are independent. Hence</p>
 \[\begin{aligned}
-D&amp;=\Big(2+\sum_\alpha n_\alpha-r\Big)-\Big(\sum_\alpha n_\alpha-n\Big)\\
+D&amp;=\Big(2+\sum_\alpha n_\alpha-r\Big)\\ &amp;\quad{}-\Big(\sum_\alpha n_\alpha-n\Big)\\
 &amp;=n+2-r.
 \end{aligned}\tag{27.309}\]
 <p>Each absent component removes one variable and one equality together. In place of the equality there is an inequality, proved in §27.4 as (27.197): the potential of the component in a phase that lacks it is not lower than its common value. A strict inequality holds on a whole neighborhood, so it removes no freedom.</p>
@@ -1379,9 +1569,15 @@ D&amp;=\Big(2+\sum_\alpha n_\alpha-r\Big)-\Big(\sum_\alpha n_\alpha-n\Big)\\
 \[D=n+2-r,\qquad n=N_{\rm s}-R_{\rm r},\tag{27.311}\]
 <p>when these reduced rows are independent and the premises of heading 1 hold for the phases described by these \(n\) components. The premise is that nothing else ties the compositions. A further tie, for example a gas made only by the splitting of water, so that hydrogen and oxygen keep the proportion of water, is one more condition and lowers \(D\) by one.</p>
 <p>One such reaction can be seen directly. Let a compound form from water and salt in the fixed mass fractions \(q\) and \(1-q\). Forming a mass \(d\xi\) of it at fixed \(T\) and \(p\) changes \(G\) by</p>
-\[\big[\mu_{\rm compound}-q\,\mu_{\rm water}-(1-q)\,\mu_{\rm salt}\big]\,d\xi.\tag{27.312}\]
+\[\begin{gathered}
+\big[\mu_{\rm compound}-q\,\mu_{\rm water}\\
+{}-(1-q)\,\mu_{\rm salt}\big]\,d\xi.
+\end{gathered}\tag{27.312}\]
 <p>Equilibrium in both directions makes the bracket zero. A third potential has entered, and it has brought its own equation. Gibbs states this in general: if \(n+h\) potentials are needed to describe the phases, there are also \(h\) relations between them, of the same form as the relations between the units of the substances. With \(r\) phase conditions,</p>
-\[D=(n+h+2)-h-r=n+2-r.\tag{27.313}\]
+\[\begin{gathered}
+D=(n+h+2)-h-r\\
+=n+2-r.
+\end{gathered}\tag{27.313}\]
 <p>For water vapor, hydrogen and oxygen the relation in Gibbs's mass units is</p>
 \[9\,\mu_{\rm water}=\mu_{\rm H}+8\,\mu_{\rm O},\tag{27.314}\]
 <p>where the potentials are per unit mass and 9 parts of water by mass hold 1 part of hydrogen and 8 of oxygen. It may be written only if the reaction can proceed. At ordinary temperatures it does not, and §27.4 gives the words of Gibbs that water is then an independent substance. Take liquid water and a gas of the three species. With the reaction blocked, \(n=3\), \(r=2\) and \(D=3\): temperature, pressure and the amount of hydrogen relative to oxygen can all be chosen. With the reaction running, \(n=2\) and \(D=2\). A catalyst, by removing the resistance, changes the count although it adds no component to the list of species.<sup id="fnref:276-5"><a class="footnote-ref" href="#fn:276-5">129</a></sup></p>
@@ -1394,7 +1590,7 @@ D&amp;=\Big(2+\sum_\alpha n_\alpha-r\Big)-\Big(\sum_\alpha n_\alpha-n\Big)\\
 <p><strong>A model that can be computed.</strong> Measure temperature, pressure and potential in chosen units, and write \(\tau=T-T_*\) and \(\pi=p-p_*\) about a reference state. Take three branches, linear in \(\tau\) and \(\pi\):</p>
 \[\begin{aligned}
 \mu^\alpha&amp;=\mu_*-s_\alpha\tau+v_\alpha\pi,\\
-(s_a,v_a)&amp;=(1,1),\quad(s_b,v_b)=(2,3),\\
+(s_a,v_a)&amp;=(1,1),\\ (s_b,v_b)&amp;=(2,3),\\
 (s_c,v_c)&amp;=(4,4).
 \end{aligned}\tag{27.315}\]
 <p>Setting \(\mu^a=\mu^b\) gives \(\tau-2\pi=0\), a line of slope</p>
@@ -1403,10 +1599,10 @@ D&amp;=\Big(2+\sum_\alpha n_\alpha-r\Big)-\Big(\sum_\alpha n_\alpha-n\Big)\\
 \[\det\begin{pmatrix}1&amp;-2\\3&amp;-3\end{pmatrix}=3\ne0.\tag{27.317}\]
 <p>Which half of the line \(a\)–\(b\) survives when \(c\) is admitted? On \(\pi=\tau/2\) one finds \(\mu^c-\mu^a=-3\tau/2\). For \(\tau&gt;0\) the third branch has the lower potential and the pair \(a,b\) is unstable by the test (27.206) of §27.4. For \(\tau&lt;0\) the pair survives.</p>
 <p><strong>The slope of a line, from the rows.</strong> Gibbs next takes \(n+1\) phases, for which \(D=1\), and asks for the relation between \(dp\) and \(dT\). Eliminating the \(n\) changes \(d\mu_i\) from the \(n+1\) rows (27.302) by Cramer's rule gives his equation (129),<sup id="fnref:276-7"><a class="footnote-ref" href="#fn:276-7">131</a></sup></p>
-\[\begin{aligned}
-&amp;\det\begin{pmatrix}v'&amp;m'_1&amp;\cdots&amp;m'_n\\ \vdots&amp;\vdots&amp;&amp;\vdots\\ v^{(n+1)}&amp;m_1^{(n+1)}&amp;\cdots&amp;m_n^{(n+1)}\end{pmatrix}dp\\
-&amp;\quad=\det\begin{pmatrix}\eta'&amp;m'_1&amp;\cdots&amp;m'_n\\ \vdots&amp;\vdots&amp;&amp;\vdots\\ \eta^{(n+1)}&amp;m_1^{(n+1)}&amp;\cdots&amp;m_n^{(n+1)}\end{pmatrix}dt.
-\end{aligned}\tag{27.318}\]
+\[\begin{gathered}
+\det\left(\begin{smallmatrix}v'&amp;m'_1&amp;\cdots&amp;m'_n\\ \vdots&amp;\vdots&amp;&amp;\vdots\\ v^{(n+1)}&amp;m_1^{(n+1)}&amp;\cdots&amp;m_n^{(n+1)}\end{smallmatrix}\right)dp\\
+{}=\det\left(\begin{smallmatrix}\eta'&amp;m'_1&amp;\cdots&amp;m'_n\\ \vdots&amp;\vdots&amp;&amp;\vdots\\ \eta^{(n+1)}&amp;m_1^{(n+1)}&amp;\cdots&amp;m_n^{(n+1)}\end{smallmatrix}\right)dt.
+\end{gathered}\tag{27.318}\]
 <p>Here the accents number the phases, \(\eta\), \(v\) and \(m_i\) are the entropy, volume and component masses of a sample of each, and \(t\) is Gibbs's letter for absolute temperature. The relation fixes a slope if the determinant on the left is not zero. For \(n=1\) and unit masses it reads, with \(L\) the heat absorbed in passing from the phase with one accent to the phase with two,</p>
 \[\frac{dp}{dT}=\frac{s''-s'}{v''-v'}=\frac{L}{T\,(v''-v')}.\tag{27.319}\]
 <p>This is Gibbs's (131), where the heat is called \(Q\). It is the vapor relation (17.62) of chapter 17, where Clapeyron's unknown function of temperature stands in the place that \(T\) takes here. Two rows give it.</p>
@@ -1462,7 +1658,10 @@ D&amp;=\Big(2+\sum_\alpha n_\alpha-r\Big)-\Big(\sum_\alpha n_\alpha-n\Big)\\
 <p>The line of ice with water is the third one. Thomson draws it with the freezing temperature falling as the pressure rises, a negative slope, and he says that he exaggerates the fall so that it can be seen.<sup id="fnref2:276-8"><a class="footnote-ref" href="#fn:276-8">132</a></sup> Table 27.6a gives no point of this line, so a drawing of the three lines from these numbers can show its direction and not its scale.</p>
 <h4 id="6-water-and-salt">6. Water and salt</h4>
 <p>For two components, \(D=4-r\). One phase leaves three free variables, two phases leave two. In the words used for later reference: two components and three phases leave one free variable. Four phases leave none:</p>
-\[D=3,\,2,\,1,\,0\quad\text{for}\quad r=1,2,3,4\qquad(n=2).\tag{27.321}\]
+\[\begin{gathered}
+D=3,\,2,\,1,\,0\quad\text{for}\quad r=1,2,3,4\\
+(n=2).
+\end{gathered}\tag{27.321}\]
 <p>Gibbs's vessel with two kinds of crystal is the case \(r=4\). Frederick Guthrie described one such system in a paper on salt solutions to the Physical Society of London, which the <em>Philosophical Magazine</em> printed in May 1876. He cooled solutions of common salt in a test tube and noted the temperature at which a solid began to separate. Table 27.6b is a selection from his Table XVI.<sup id="fnref:276-10"><a class="footnote-ref" href="#fn:276-10">134</a></sup></p>
 <p><em>Table 27.6b. Solutions of sodium chloride in water: temperature at which a solid forms (Guthrie, Table XVI).</em></p>
 <table>
@@ -1531,7 +1730,10 @@ D&amp;=\Big(2+\sum_\alpha n_\alpha-r\Big)-\Big(\sum_\alpha n_\alpha-n\Big)\\
 <p>“it follows that for constant temperature the pressure is in general a maximum or a minimum when the composition of the two phases is identical. In like manner, the temperature of the two coexistent phases is in general a maximum or a minimum, for constant pressure, when the composition of the two phases is identical.”</p>
 </blockquote>
 <p><strong>The proof for the stationary value.</strong> Let the phases carry one and two accents, let \(z\) be the mass fraction of component 1, and put \(\delta=\mu_1-\mu_2\). Subtract the two rows (27.302). The terms in \(d\mu_2\) cancel, since each row's fractions sum to one, and</p>
-\[(s''-s')\,dT-(v''-v')\,dp+(z''-z')\,d\delta=0.\tag{27.322}\]
+\[\begin{gathered}
+(s''-s')\,dT-(v''-v')\,dp\\
+{}+(z''-z')\,d\delta=0.
+\end{gathered}\tag{27.322}\]
 <p>At a state where \(z'=z''\) the last term vanishes. So, at fixed \(T\),</p>
 \[(v''-v')\,dp=0.\tag{27.323}\]
 <p>If \(v''\ne v'\) then \(dp=0\): the pressure is stationary along the line of coexisting pairs. The premise \(v''\ne v'\) also makes the two rows independent. At fixed \(p\) the same equation gives \(dT=0\) if \(s''\ne s'\).</p>
@@ -1542,18 +1744,24 @@ D&amp;=\Big(2+\sum_\alpha n_\alpha-r\Big)-\Big(\sum_\alpha n_\alpha-n\Big)\\
 <h4 id="8-a-solution-that-separates">8. A solution that separates</h4>
 <p>The line pair \(a\), \(b\) of (27.316) left one free variable. Two components give the same two phases one more. Let \(z\) be the mass fraction of water and take, for a model,</p>
 \[\begin{aligned}
-g_\alpha(T,p,z)&amp;=\mu_*-s_\alpha\tau+v_\alpha\pi+2\,(z-b_\alpha)^2,\\
+g_\alpha(T,p,z)&amp;=\mu_*-s_\alpha\tau+v_\alpha\pi\\ &amp;\quad{}+2\,(z-b_\alpha)^2,\\
 b_a&amp;=\tfrac14,\qquad b_b=\tfrac34,
 \end{aligned}\tag{27.325}\]
 <p>with \((s_\alpha,v_\alpha)\) as in (27.315). The potentials follow from \(G=(m_1+m_2)\,g\):</p>
-\[\mu_1=g+(1-z)\,g_z,\qquad\mu_2=g-z\,g_z.\tag{27.326}\]
+\[\begin{gathered}
+\mu_1=g+(1-z)\,g_z,\\
+\mu_2=g-z\,g_z.
+\end{gathered}\tag{27.326}\]
 <p>At \(\tau=\pi=0\) both curves have their minimum at height \(\mu_*\), at \(z_a=\tfrac14\) and \(z_b=\tfrac34\), so one horizontal line touches both and all four potentials equal \(\mu_*\). The last two columns of \(W\) are</p>
 \[\det\begin{pmatrix}1/4&amp;3/4\\3/4&amp;1/4\end{pmatrix}=-\frac12,\tag{27.327}\]
 <p>so the rows are independent and \(D=2\). By the second count, the two differences of potentials have, in the order \((T,p,z_a,z_b)\), the derivative matrix</p>
 \[J=\begin{pmatrix}1&amp;-2&amp;3&amp;-1\\1&amp;-2&amp;-1&amp;3\end{pmatrix}.\tag{27.328}\]
 <p>Its last two columns have determinant 8. So \(T\) and \(p\) can both be chosen, and the compositions follow: \(dz_a=dz_b=-(dT-2\,dp)/2\). Raising the temperature at fixed pressure lowers both water fractions.</p>
 <p><strong>Where the two phases become one.</strong> The model above assumes two separate functions. A single function can also give two phases, and then they can merge. Take a model later than the memoir, a binary liquid with, per mole,</p>
-\[\frac{g}{RT}=x\ln x+(1-x)\ln(1-x)+w\,x(1-x),\tag{27.329}\]
+\[\begin{gathered}
+\frac{g}{RT}=x\ln x+(1-x)\ln(1-x)\\
+{}+w\,x(1-x),
+\end{gathered}\tag{27.329}\]
 <p>where \(x\) is a mole fraction, \(R\) the gas constant and \(w\) a number of the model; the larger it is, the more the energy favors separating the two substances. The linear terms in \(x\) are omitted, since they do not change which states share a tangent. A phase is stable against small changes of composition where \(g\) curves upward. The boundary, now called the <em>spinodal</em>, is where the second derivative vanishes:</p>
 \[\frac{1}{x(1-x)}=2w.\tag{27.330}\]
 <p>For \(w&lt;2\) there is no solution, since \(1/[x(1-x)]\ge4\). For \(w=5/2\) the spinodal fractions are \(x=0.276393\) and \(0.723607\). Coexisting fractions come from the common tangent of §26.7. Here \(g(x)=g(1-x)\), so the tangent is horizontal, and it touches at \(x=0.144794\) and \(0.855206\). These lie outside the spinodal: between a coexisting fraction and the nearer spinodal fraction a uniform liquid is stable against small changes and unstable against separating. As \(w\) falls toward 2 the four fractions close on \(x=\tfrac12\).</p>
@@ -1563,7 +1771,10 @@ b_a&amp;=\tfrac14,\qquad b_b=\tfrac34,
 </figure>
 <p>Gibbs has a section “Critical Phases”. He cites Andrews for the critical state of one substance, defines a critical phase in general as “one at which the distinction between coexistent phases vanishes”, and concludes that “a critical phase is capable of \(n-1\) independent variations.” His argument: two coexisting phases have \(n\) independent variations; holding \(n-1\) quantities constant gives a series of pairs that ends in a critical phase; changing those \(n-1\) values slightly gives a neighboring series with its own end.<sup id="fnref:276-13"><a class="footnote-ref" href="#fn:276-13">137</a></sup> The gap is that the argument assumes that the neighboring series exists and that its end moves smoothly.</p>
 <p><strong>Proof for two components (this book's step).</strong> Let \(g(T,p,x)\) be smooth. At a critical phase the second and third derivatives in \(x\) vanish,</p>
-\[g_{xx}=0,\qquad g_{xxx}=0,\qquad\text{with }g_{xxxx}&gt;0.\tag{27.331}\]
+\[\begin{gathered}
+g_{xx}=0,\qquad g_{xxx}=0,\\
+\text{with }g_{xxxx}&gt;0.
+\end{gathered}\tag{27.331}\]
 <p>These correspond to Gibbs's conditions (200) to (202), which he writes in other variables; the correspondence is not proved here. He warns that the form he chose may fail in special cases. They are two equations for three unknowns \(T,p,x\). The derivative of the pair has, in its \(x\) column, the entries \(g_{xxx}=0\) and \(g_{xxxx}&gt;0\). If \(g_{xx}\) also changes to first order with \(T\) or with \(p\), the two rows are independent, and by the implicit function theorem the critical phases form a curve: \(3-2=1=n-1\) free variable. ∎</p>
 <p>In the model, \(g_{xxx}=0\) gives \(x=\tfrac12\) and \(g_{xx}=0\) then gives \(w=2\), with \(g_{xxxx}/RT=32\). If \(w\) is a smooth function of \(T\) and \(p\) whose first derivatives do not both vanish, the states with \(w(T,p)=2\) form a curve in the \((T,p)\) plane. The symmetry of the model holds the critical composition at \(\tfrac12\); in a general mixture it moves along the curve.</p>
 <h4 id="9-what-a-zero-determinant-leaves-open">9. What a zero determinant leaves open</h4>
@@ -1587,16 +1798,26 @@ b_a&amp;=\tfrac14,\qquad b_b=\tfrac34,
 <h3 id="work_6">Work</h3>
 <h4 id="1-the-formula-as-gibbs-prints-it">1. The formula as Gibbs prints it</h4>
 <p><strong>Printed.</strong> Gibbs writes \(\eta\) for entropy, \(t\) for absolute temperature and \(v\) for volume. A subscript marks the component: \(m_i\) is its mass, \(a_i\) its gas constant per unit mass, \(c_i\) its specific heat at fixed volume per unit mass, taken as constant, and \(H_i\) a constant of integration. In SI units \(a_i\) and \(c_i\) are in J/(kg K). His equation (278), in the sum sign of today, is<sup id="fnref:277-2"><a class="footnote-ref" href="#fn:277-2">140</a></sup></p>
-\[\eta=\sum_i m_i\left[H_i+c_i\log t+a_i\log(v/m_i)\right].\tag{27.361}\]
+\[\eta=\sum_i m_i\left[\begin{gathered}
+H_i+c_i\log t\\
+{}+a_i\log(v/m_i)
+\end{gathered}\right].\tag{27.361}\]
 <p>Each component enters with the whole volume \(v\). The logarithms of quantities with dimensions are taken in fixed reference units, and \(H_i\) depends on the choice. A difference of entropy between two states of the same masses does not depend on it. The next three headings show where the formula comes from, and which premise makes it a sum.</p>
 <h4 id="2-one-gas">2. One gas</h4>
 <p><strong>Gibbs's argument.</strong> For a unit mass of an ideal gas of one kind, Gibbs assumes two laws with constants \(a\) and \(c\): \(pv=at\) and \(d\epsilon=c\,dt\), where \(\epsilon\) is the energy. The second integrates to \(\epsilon=ct+E\). He inserts \(t\) and \(p\) into \(d\epsilon=t\,d\eta-p\,dv\), integrates once more, and obtains a relation between \(\epsilon\), \(\eta\), \(v\) and \(m\) (his (255)). From it follow the other forms of the same fundamental equation (§27.5).<sup id="fnref:277-3"><a class="footnote-ref" href="#fn:277-3">141</a></sup></p>
 <p>In the notation of this chapter, for a mass \(m_i\) in a volume \(v\): \(U_i=m_i(c_it+E_i)\) and \(p_i=m_ia_it/v\). At fixed mass \(t\,dS_i=dU_i+p_i\,dv\), so</p>
 \[dS_i=m_i\left(c_i\frac{dt}{t}+a_i\frac{dv}{v}\right).\tag{27.361a}\]
 <p>Integration gives the term of (27.361) with index \(i\). Then \(F_i=U_i-tS_i\), and the derivative of \(F_i\) with respect to \(m_i\) at fixed \(t\) and \(v\) is the chemical potential, per unit mass:</p>
-\[\begin{aligned}\mu_i=E_i+t\Big(&amp;c_i+a_i-H_i\\&amp;-c_i\log t+a_i\log\frac{m_i}{v}\Big).\end{aligned}\tag{27.361b}\]
+\[\begin{aligned}
+\mu_i=E_i+t\Big(&amp;c_i+a_i-H_i\\
+&amp;-c_i\log t\\&amp;+a_i\log\frac{m_i}{v}\Big).
+\end{aligned}\tag{27.361b}\]
 <p>Solve (27.361b) for the density \(m_i/v\) and multiply by \(a_it\). The pressure of the gas is then a function of \(t\) and \(\mu_i\) alone:</p>
-\[\begin{aligned}p_i(t,\mu_i)={}&amp;a_i\,t^{(c_i+a_i)/a_i}\\&amp;\times\exp\!\left(\frac{H_i-c_i-a_i}{a_i}+\frac{\mu_i-E_i}{a_it}\right).\end{aligned}\tag{27.361c}\]
+\[\begin{aligned}
+p_i(t,\mu_i)={}&amp;a_i\,t^{(c_i+a_i)/a_i}\\
+&amp;\times\exp\!\Big(\frac{H_i-c_i-a_i}{a_i}\\
+&amp;\qquad{}+\frac{\mu_i-E_i}{a_it}\Big).
+\end{aligned}\tag{27.361c}\]
 <p>This is Gibbs's (270). By §27.5 a pressure known as a function of temperature and potentials is a fundamental equation: its derivatives give \(S/v=\partial p/\partial t\) and \(m_i/v=\partial p/\partial\mu_i\). The mixture can therefore be settled by one statement about its pressure.</p>
 <h4 id="3-each-gas-as-if-it-were-alone">3. Each gas as if it were alone</h4>
 <p><strong>The premise.</strong> Gibbs starts from vapors. He calls it “a rule which admits of a very general and in many cases very exact experimental verification” that the pressure of a gas mixture in equilibrium with several liquids or solids, each yielding its gas, is the sum of the pressures that they yield separately at the same temperature, chemical action excluded. Neglecting small effects on the potentials, he restates the rule:<sup id="fnref:277-4"><a class="footnote-ref" href="#fn:277-4">142</a></sup></p>
@@ -1607,7 +1828,10 @@ b_a&amp;=\tfrac14,\qquad b_b=\tfrac34,
 \[p(t,\mu_1,\mu_2,\ldots)=\sum_i p_i(t,\mu_i).\tag{27.361d}\]
 <p>For ideal gases, insert (27.361c). That is Gibbs's (273), and he is explicit about its standing: “It will be legitimate to assume this equation provisionally as the fundamental equation defining an ideal gas-mixture, and afterwards to justify the suitableness of such a definition by the properties which may be deduced from it.”<sup id="fnref:277-5"><a class="footnote-ref" href="#fn:277-5">143</a></sup></p>
 <p><strong>The consequences.</strong> Differentiate (27.361d). The derivative with respect to \(\mu_i\) touches one term, so \(m_i/v=\partial p_i/\partial\mu_i\). The mass of gas \(i\) per volume is the same in the mixture as in the separate gas with that \(t\) and \(\mu_i\). For ideal gases \(m_i/v=p_i/(a_it)\), which gives back (27.361b) (his (275) and (276)) and Dalton's sum \(p=\sum_im_ia_it/v\) (his (277)). The derivative with respect to \(t\) gives \(S=\sum_iv\,\partial p_i/\partial t=\sum_iS_i\), which for ideal gases is (27.361), his (278). Finally \(F=-pv+\sum_im_i\mu_i\), so</p>
-\[F(t,v,m_1,m_2,\ldots)=\sum_iF_i(t,v,m_i).\tag{27.361e}\]
+\[\begin{gathered}
+F(t,v,m_1,m_2,\ldots)\\
+=\sum_iF_i(t,v,m_i).
+\end{gathered}\tag{27.361e}\]
 <p>Here each \(F_i\) belongs to the mass \(m_i\) alone in the whole volume \(v\). For ideal gases this is Gibbs's (279). The energy, the enthalpy and the Gibbs energy are then sums too (his (282) and (283)). Gibbs reads the result so: between the quantity, potential, temperature, volume and the parts of \(p\), \(S\), \(F\), \(U\), \(H\), \(G\) assigned to a component, “the same relations shall subsist as if that component existed separately. It is in this sense that we should understand the law of Dalton, that every gas is as a vacuum to every other gas.” These relations, he adds, need no ideal gases.<sup id="fnref:277-6"><a class="footnote-ref" href="#fn:277-6">144</a></sup></p>
 <p><strong>The gap.</strong> The rule with equal potentials is a premise drawn from experience. It does not follow from the laws of thermodynamics, and additivity of the entropy is as well founded as that premise and no better.</p>
 <p><strong>The converse.</strong> Gibbs also runs the argument backward. Suppose (27.361e) holds, with each \(F_i\) taken at the temperature and volume of the mixture. The derivative with respect to \(m_i\) shows that \(\mu_i\) in the mixture equals the potential of the separate gas. The derivatives with respect to \(t\) and \(v\) then give \(S=\sum_iS_i\) and \(p=\sum_ip_i\).<sup id="fnref:277-7"><a class="footnote-ref" href="#fn:277-7">145</a></sup> So (27.361d) and (27.361e) are two forms of one premise.</p>
@@ -1621,16 +1845,28 @@ b_a&amp;=\tfrac14,\qquad b_b=\tfrac34,
 <p>By (27.198) a wall that passes gas 1 and is in equilibrium has the same temperature and the same \(\mu_1\) on its two sides, while the pressures may differ. So the pure gas beyond such a wall is Gibbs's gas “by itself”, and the premise on the wall states his rule in terms of a force. The wall of \(B\) that passes gas 1 has the mixture, of pressure \(p_{\rm mix}\), on one face and gas 1 alone, of pressure \(p_1\), on the other. The premise says \(p_{\rm mix}-p_1=p_2\). Along the direction of motion, the far end wall of \(B\) is pushed outward by gas 2 alone with \(p_2\), and the two faces of the other wall give</p>
 \[p_2-(p_1+p_2)+p_1=0 .\tag{27.361f}\]
 <p>The total force on \(B\) is zero at each position, and \(A\) does not move. Drawn slowly in contact with a heat reservoir at temperature \(T\), the vessel therefore takes no work. In a reversible isothermal change the work done on a system is its change of free energy. Hence, at each \(T\),</p>
-\[W=0,\qquad F_{\rm mix}(T,V)=F_1(T,V)+F_2(T,V).\tag{27.361g}\]
+\[\begin{gathered}
+W=0,\\
+F_{\rm mix}(T,V)\\
+=F_1(T,V)+F_2(T,V).
+\end{gathered}\tag{27.361g}\]
 <p>Because (27.361g) holds at each temperature in an interval, it may be differentiated. With \(S=-(\partial F/\partial T)_V\) and \(U=F+TS\),</p>
-\[S_{\rm mix}=S_1+S_2,\qquad U_{\rm mix}=U_1+U_2.\tag{27.361h}\]
+\[\begin{gathered}
+S_{\rm mix}=S_1+S_2,\\
+U_{\rm mix}=U_1+U_2.
+\end{gathered}\tag{27.361h}\]
 <p>No separate premise on the energy was needed. The walls are a strong premise, and the argument does not supply them. Later, in 1891, Planck used walls that pass one gas to prove the additive entropy. He noted that for a few pairs of gases such walls exist nearly enough, as glowing platinum passes hydrogen and not oxygen, and gave a reason for carrying the result to other pairs (§31.1).</p>
 <h4 id="5-the-partition-comes-out">5. The partition comes out</h4>
 <p><strong>Exact within the ideal model.</strong> Before the removal, gas \(i\) fills its own portion \(v_i\) at the common temperature \(T\) and pressure \(p\). Apply (27.361) to each portion. After the removal each gas has the volume \(V=\sum_iv_i\), and (27.361) applies once, to the mixture. Suppose first that the temperature is unchanged. The terms with \(H_i\), \(\log T\) and \(\log m_i\) cancel in the difference, and</p>
-\[\Delta S=\sum_i m_i a_i\log\frac{V/m_i}{v_i/m_i}
-=\sum_i m_i a_i\log\frac{V}{v_i}.\tag{27.362}\]
+\[\begin{aligned}
+\Delta S&amp;=\sum_i m_i a_i\log\frac{V/m_i}{v_i/m_i}\\
+&amp;=\sum_i m_i a_i\log\frac{V}{v_i}.
+\end{aligned}\tag{27.362}\]
 <p><strong>The end temperature.</strong> A rigid, thermally isolated vessel receives no heat and delivers no work, so \(U\) is the same at the end as at the start. By (27.361h), or by Gibbs's (283), the final energy is the sum of \(m_i(c_iT_f+E_i)\). Therefore</p>
-\[(T_f-T)\sum_im_ic_i=0,\qquad T_f=T\quad\text{if}\quad\sum_im_ic_i&gt;0 .\tag{27.362a}\]
+\[\begin{gathered}
+(T_f-T)\sum_im_ic_i=0,\\
+T_f=T\quad\text{if}\quad\sum_im_ic_i&gt;0 .
+\end{gathered}\tag{27.362a}\]
 <p>Gibbs argues the same way: when bodies are combined without exchange of work or heat with others, the energy of the result is the sum of their energies, and for ideal gas mixtures with a common initial temperature this can hold when “the temperature of the resultant gas-mixture is also the same”.<sup id="fnref:277-8"><a class="footnote-ref" href="#fn:277-8">146</a></sup></p>
 <p><strong>The end pressure.</strong> Each portion obeyed \(pv_i=m_ia_iT\). Sum over \(i\) and use (27.361d):</p>
 \[p_f=\frac{T}{V}\sum_im_ia_i=p .\tag{27.362b}\]
@@ -1641,14 +1877,20 @@ b_a&amp;=\tfrac14,\qquad b_b=\tfrac34,
 </figure>
 <h4 id="6-which-fraction-belongs-inside-the-logarithm">6. Which fraction belongs inside the logarithm?</h4>
 <p>Write \(n_i\) for the amount of gas \(i\) in moles, so that \(m_ia_i=n_iR\), with \(R\) the molar gas constant. At equal \(T\) and \(p\) the portions are in proportion to the amounts: \(v_i/V=n_i/\sum_jn_j=x_i\), the mole fraction. Gibbs counts molecules instead. He writes \(r_i\) for the number of molecules of gas \(i\) and sets \(r_i=Cm_ia_i\) with one constant \(C\) for all gases, so that \(v_i/V=r_i/\sum_jr_j\). Put \(M=\sum_ir_i\) (this book's shorthand; it is not a molar mass). Then (27.362) becomes his equation (298):<sup id="fnref:277-9"><a class="footnote-ref" href="#fn:277-9">147</a></sup></p>
-\[\Delta S=\frac1C\left(M\log M-\sum_i r_i\log r_i\right)
-=-R\sum_i n_i\log x_i .\tag{27.363}\]
+\[\begin{gathered}
+\Delta S\\
+=\frac1C\left(M\log M-\sum_i r_i\log r_i\right)\\
+=-R\sum_i n_i\log x_i .
+\end{gathered}\tag{27.363}\]
 <p>The premises are: ideal gases of constant specific heats, the additivity of heading 3, different gases in the different portions, and equal initial \(T\) and \(p\).</p>
 <p>The specific properties of the gases have dropped out. Gibbs rests this on molecular theory: “There is perhaps no fact in the molecular theory of gases so well established as that the number of molecules in a given volume at a given temperature and pressure is the same for every kind of gas when in a state to which the laws of ideal gases apply.”<sup id="fnref2:277-9"><a class="footnote-ref" href="#fn:277-9">147</a></sup></p>
 <p><strong>How large can it be?</strong> For \(k\) different gases and \(n=\sum_in_i\) moles in all,</p>
 \[0\le\Delta S\le Rn\log k .\tag{27.363a}\]
 <p><em>Proof (this book's step).</em> Put \(s(x)=-\sum_ix_i\log x_i\), with a term of value zero for \(x_i=0\), so that \(\Delta S=Rn\,s(x)\). No term is negative, since \(0\le x_i\le1\). For the upper bound, the function \(-x\log x\) is continuous on \(0\le x\le1\) and has the second derivative \(-1/x&lt;0\) inside. So \(s\) is concave: for two compositions \(x\) and \(y\) and \(0\le\lambda\le1\),</p>
-\[s\big(\lambda x+(1-\lambda)y\big)\ge\lambda\,s(x)+(1-\lambda)\,s(y).\tag{27.363b}\]
+\[\begin{gathered}
+s\big(\lambda x+(1-\lambda)y\big)\\
+\ge\lambda\,s(x)+(1-\lambda)\,s(y).
+\end{gathered}\tag{27.363b}\]
 <p>Permute the \(k\) fractions of a composition cyclically. This gives \(k\) compositions with the same value of \(s\), and their average has every fraction equal to \(1/k\). Concavity applied to the average gives \(s(1/k,\ldots,1/k)\ge s(x)\). The left side is \(\log k\). The concavity is strict, so equality needs the \(k\) permuted compositions to coincide, that is, equal amounts.</p>
 <figure id="fig27-32" class="fig drawn">
 <a href="fig/mixing-entropy.svg"><img src="fig/mixing-entropy.svg" alt="A symmetric arch that rises from zero at x = 0 to its greatest value at x = 1/2 and falls to zero at x = 1. A point at x = 1/3 is marked with the value 0.6365." width="600" height="600"></a>
@@ -1656,7 +1898,10 @@ b_a&amp;=\tfrac14,\qquad b_b=\tfrac34,
 </figure>
 <p><strong>A small admixture.</strong> As the amount of one gas goes to zero at fixed total amount, its own term goes to zero. Put \(x=e^{-y}\). Then \(-x\log x=ye^{-y}\), and \(e^y\ge y^2/2\) for \(y&gt;0\) gives \(ye^{-y}\le2/y\), which goes to zero as \(y\) grows.</p>
 <p><strong>Numbers.</strong> Two gases, one mole each, in equal volumes give \(\Delta S=2R\log2=11.526\) J/K. One mole of one gas and two moles of another, in volumes in the ratio 1 : 2, end with partial pressures \(p/3\) and \(2p/3\), and</p>
-\[\frac{\Delta S}{R(1\,\mathrm{mol})}=\log 3+2\log(3/2)=\log(27/4)\simeq1.90954 .\tag{27.364}\]
+\[\begin{aligned}
+\frac{\Delta S}{R(1\,\mathrm{mol})}&amp;=\log 3+2\log(3/2)\\
+&amp;=\log(27/4)\simeq1.90954 .
+\end{aligned}\tag{27.364}\]
 <p>That is 15.877 J/K, or 0.6365 \(R\) per mole of mixture, against the maximum \(\log2=0.6931\) for two gases.</p>
 <p><strong>The other functions.</strong> At fixed \(T\) and \(p\) the same model gives \(\Delta U=0\) and \(\Delta V=0\), hence \(\Delta H=0\), and therefore \(\Delta G=-T\,\Delta S\). These three statements need the ideal model. A real pair of gases or liquids may change its volume and exchange heat on mixing.</p>
 <figure id="fig27-33" class="fig gallery">
@@ -1699,9 +1944,13 @@ b_a&amp;=\tfrac14,\qquad b_b=\tfrac34,
 </figure>
 
 <p>Now let the two portions hold the same gas. At equal \(T\) and \(p\) they have the same volume per unit mass, \(v_1/m_1=v_2/m_2=V/(m_1+m_2)\). There is now one component, so (27.361) has one term, with one \(H\), \(c\) and \(a\). Use it for the final mass \(m_1+m_2\) in \(V\), and for each initial portion:</p>
-\[\begin{aligned}\Delta S={}&amp;(m_1+m_2)\Big[H+c\log T+a\log\frac{V}{m_1+m_2}\Big]\\&amp;-\sum_{j=1,2}m_j\Big[H+c\log T+a\log\frac{v_j}{m_j}\Big]\\={}&amp;0.\end{aligned}\tag{27.367}\]
+\[\begin{aligned}
+\Delta S={}&amp;(m_1+m_2)\Big[H+c\log T\\ &amp;\quad{}+a\log\frac{V}{m_1+m_2}\Big]\\
+&amp;-\sum_{j=1,2}m_j\Big[H+c\log T\\ &amp;\quad{}+a\log\frac{v_j}{m_j}\Big]\\
+={}&amp;0.
+\end{aligned}\tag{27.367}\]
 <p>It would be a mistake to use (27.362) here. That formula gives each portion its own component, which is free to have its own mass in the whole volume. Set side by side for equal initial volumes, the two cases are</p>
-\[\Delta S=\begin{cases}(pV/T)\log2&amp;\text{two different gases},\\0&amp;\text{one gas}.\end{cases}\tag{27.368}\]
+\[\Delta S=\begin{cases}(pV/T)\log2&amp;\\\quad\text{two different gases},\\0&amp;\\\quad\text{one gas}.\end{cases}\tag{27.368}\]
 <p>The upper line is Gibbs's (297). He remarks on it that the value “does not depend upon the kinds of gas which are concerned”, provided that they are different, and then turns to the lower line:<sup id="fnref:277-16"><a class="footnote-ref" href="#fn:277-16">154</a></sup></p>
 <blockquote>
 <p>“When we say that when two different gases mix by diffusion, as we have supposed, the energy of the whole remains constant, and the entropy receives a certain increase, we mean that the gases could be separated and brought to the same volume and temperature which they had at first by means of certain changes in external bodies, for example, by the passage of a certain amount of heat from a warmer to a colder body. But when we say that when two gas-masses of the same kind are mixed under similar circumstances there is no change of energy or entropy, we do not mean that the gases which have been mixed can be separated without change to external bodies. On the contrary, the separation of the gases is entirely impossible. We call the energy and entropy of the gas-masses when mixed the same as when they were unmixed, because we do not recognize any difference in the substance of the two masses. So when gases of different kinds are mixed, if we ask what changes in external bodies are necessary to bring the system to its original state, we do not mean a state in which each particle shall occupy more or less exactly the same position as at some previous epoch, but only a state which shall be undistinguishable from the previous one in its sensible properties. It is to states of systems thus incompletely defined that the problems of thermodynamics relate.”</p>
@@ -1756,12 +2005,19 @@ E\,dq&amp;=-dF &amp;&amp;(T,V\text{ fixed}).
 <p><strong>Exact for any cell between end states at the bath temperature.</strong> The premises are: the cell exchanges heat with one bath at temperature \(T\); it starts and ends in equilibrium at \(T\); the external pressure \(p\) is constant; gravity is neglected; and the electrical work and the work of expansion are the work terms. Let \(Q\) be the heat received and \(W_{\rm el}=E_{\rm a}q\) the electrical work actually delivered while the charge \(q\) passes, with \(E_{\rm a}\) the actual mean voltage between the terminals. Then \(\Delta U=Q-W_{\rm el}-p\,\Delta V\). The entropy of cell and bath together cannot decrease (§27.4), so</p>
 \[Q\le T\,\Delta S .\tag{27.422a}\]
 <p>Substituting \(Q\) from the energy balance gives \(W_{\rm el}\le-(\Delta U-T\,\Delta S+p\,\Delta V)\). That is,</p>
-\[E_{\rm a}\,q\le-\Delta G\quad(T,p),\qquad E_{\rm a}\,q\le-\Delta F\quad(T,V).\tag{27.422b}\]
+\[\begin{gathered}
+E_{\rm a}\,q\le-\Delta G\quad(T,p),\\
+E_{\rm a}\,q\le-\Delta F\quad(T,V).
+\end{gathered}\tag{27.422b}\]
 <p>The second statement follows in the same way for a rigid enclosure. These are Gibbs's (696), (698) and (700) for finite passages of charge. To turn them into statements about voltages one more premise is needed: the passage is so small that the reversible voltage \(E=-\Delta G/q\) is the same at its start and its end. An inequality cannot be divided by a charge without regard to its sign. If the cell delivers current, \(q&gt;0\); if an outside source charges it, \(q&lt;0\). Hence</p>
-\[\begin{aligned}
-E_{\rm a}&amp;\le E &amp;&amp;(q&gt;0,\ \text{the cell delivers current}),\\
-E_{\rm a}&amp;\ge E &amp;&amp;(q&lt;0,\ \text{the cell is charged}).
-\end{aligned}\tag{27.422c}\]
+\[\begin{gathered}
+E_{\rm a}\le E\\
+(q&gt;0,\ \\
+\text{the cell delivers current}),\\[4pt]
+E_{\rm a}\ge E\\
+(q&lt;0,\ \\
+\text{the cell is charged}).
+\end{gathered}\tag{27.422c}\]
 <p>A working cell gives less than its reversible voltage, and charging it costs more. Gibbs put the same two sides in words in 1887, for the decomposition of water: the reversible value “would be a limit below which the electromotive force required in an actual cell used electrolytically could not fall, and above which the electromotive force of any such cell used to produce a current (as in a Grove's gas battery) could not reach.” The inequalities fix a side. They give no value for the gap, which depends on the resistance and on the other irreversible processes of the particular cell.<sup id="fnref:278-6"><a class="footnote-ref" href="#fn:278-6">162</a></sup></p>
 <h4 id="3-four-arguments-against-the-simple-rule">3. Four arguments against the simple rule</h4>
 <p>The simple rule sets the electrical work equal to the decrease of energy, with a correction for the work of the atmosphere at most. In (27.421) this amounts to \(T\,dS=0\). Gibbs begins p. 510 by saying that the heat terms are often neglected in cells held at constant temperature, and continues: “It does not appear that this assumption is justified by any sufficient reason. In fact, it is easy to find a case in which the electromotive force is determined entirely by the term \(t\,d\eta/de\) in (694), all the other terms in the second member of the equation vanishing.” Equation (694) is (693) solved for \(E\). What follows is a series of cases. Four of them are taken here, each with what it assumes.<sup id="fnref:278-7"><a class="footnote-ref" href="#fn:278-7">163</a></sup></p>
@@ -1777,8 +2033,10 @@ E_{\rm a}&amp;\ge E &amp;&amp;(q&lt;0,\ \text{the cell is charged}).
 <p>where \(Q_\theta=34{,}000\) calories is the heat of combustion. The remainder, about 3,400 calories, appears as heat in the cell or its surroundings. The computation is Carnot's: heat \(Q_\theta\) taken at \(T_2=2773\) K can deliver at most \(Q_\theta(1-T_1/T_2)\) when the rest goes to \(T_1=277\) K. Gibbs adds that 2500 °C is, according to all indications, far too high an estimate, so that the reversible voltage of water is considerably less than nine tenths of the value that the simple rule gives. He had stated the general point before the example: “the phenomena of chemical combination do not in general seem to indicate any possibility of obtaining from the combination of substances by any process whatever an amount of mechanical work which is equivalent to the heat produced by the direct union of the substances.”<sup id="fnref2:278-9"><a class="footnote-ref" href="#fn:278-9">165</a></sup></p>
 <p><strong>No jump at a melting point.</strong> The fourth argument is the sharpest test of the rule, because it uses a single metal as ion and electrode. Let the temperature be at the melting point of the metal. A small change of temperature decides whether the metal is deposited as solid or as liquid. The energy change of the cell then differs by the heat of melting. A rule that reads the voltage from the energy alone predicts a jump. Gibbs says that experiment shows none, and that with the entropy term there ought to be none, since the energy and \(t\) times the entropy differ by the same amount.<sup id="fnref:278-10"><a class="footnote-ref" href="#fn:278-10">166</a></sup></p>
 <p>This book's step, in the potentials of §27.6: at the melting temperature \(T_{\rm m}\) and the given pressure, solid and liquid metal have equal chemical potentials. The two reactions of the cell, ending in solid or in liquid metal, therefore have the same \(\Delta G\), and the same \(E\). Their slopes differ. Let \(L\) be the heat of melting of the amount of metal that goes with the charge \(q\), let \(E_{\rm s}\) and \(E_{\rm l}\) be the voltages for deposition as solid and as liquid, and use \(\partial G/\partial T=-S\):</p>
-\[E_{\rm s}(T_{\rm m})=E_{\rm l}(T_{\rm m}),\qquad
-\left|\frac{dE_{\rm s}}{dT}-\frac{dE_{\rm l}}{dT}\right|_{T_{\rm m}}=\frac{L}{q\,T_{\rm m}} .\tag{27.422g}\]
+\[\begin{gathered}
+E_{\rm s}(T_{\rm m})=E_{\rm l}(T_{\rm m}),\\
+\left|\frac{dE_{\rm s}}{dT}-\frac{dE_{\rm l}}{dT}\right|_{T_{\rm m}}=\frac{L}{q\,T_{\rm m}} .
+\end{gathered}\tag{27.422g}\]
 <p>So the curve of voltage against temperature is predicted to have a corner at \(T_{\rm m}\) and no step. Gibbs's footnote supplies the measurement, by Raoult, on a bismuth electrode in a solution of bismuth phosphate in phosphoric acid. The measurement equation is the comparison of the voltage above and below melting. The data as printed: bismuth absorbs 885 calories per equivalent of 70 kg in melting, and a Daniell cell yields about 24,000 calories of electrical work per equivalent, so that the simple rule predicts a step of 0.037 of a Daniell cell. Raoult saw no sudden change, and a change of temperature from about fifteen degrees above to about fifteen degrees below the melting point altered the voltage by 0.002 of a Daniell cell, about one eighteenth of the predicted step. The inference is that the step is absent. Gibbs prints no uncertainty. Experiments on lead and tin, he says, gave similar results.<sup id="fnref2:278-10"><a class="footnote-ref" href="#fn:278-10">166</a></sup></p>
 <p>Two further cases on pp. 511 and 512 lead to the same conclusion. One concerns cells whose two electrodes dip into a salt solution of unequal strength; it comes back below. In the other, one electrode is zinc and the other zinc dissolved in mercury. Heat is absorbed when zinc dissolves in mercury, so the energy rises when zinc goes over. Yet, Gibbs argues, the electromotive force cannot act in the direction that would carry zinc from the amalgam back to the pure zinc: that zinc could then be dissolved again directly, and the round would give work without limit from the heat of a bath at one temperature.<sup id="fnref:278-11"><a class="footnote-ref" href="#fn:278-11">167</a></sup></p>
 <h4 id="4-what-favres-calorimeter-said">4. What Favre's calorimeter said</h4>
@@ -1868,8 +2126,10 @@ E_{\rm a}&amp;\ge E &amp;&amp;(q&lt;0,\ \text{the cell is charged}).
 <p>Then on p. 33 he names the function: “Ich schlage deshalb vor, diese Grösse die freie Energie des Körpersystems zu nennen” (“I therefore propose to call this quantity the free energy of the system of bodies”, this book's translation). The rest, \(U-\mathfrak F=J\vartheta S\), is the bound energy, the work equivalent of the heat that would have to be put in at temperature \(\vartheta\) to produce the entropy \(S\). One function of temperature and parameters now gives the work, the entropy and the energy.<sup id="fnref:278-17"><a class="footnote-ref" href="#fn:278-17">173</a></sup></p>
 <p><strong>The gap</strong> is in link 1. Writing the work as \(\sum_aP_a\,dx_a\), with no term in \(d\vartheta\), assumes that a change of temperature with fixed parameters does no work. The print of 1882 does not say so. Take a gas and choose its pressure as the parameter: heating it at fixed pressure does the work \(p\,dV\), and then \((\partial F/\partial T)_p=-S-p\,(\partial V/\partial T)_p\), not \(-S\). With the volume as parameter the premise holds. A later addition to the text, as printed in Planck's edition of 1902, states the restriction: the theorems hold only if the parameters are chosen so that at constant parameters “Aenderung der Temperatur mit keiner Arbeitsleistung verbunden ist” (“no work is done in a change of temperature”, this book's translation).<sup id="fnref:278-18"><a class="footnote-ref" href="#fn:278-18">174</a></sup></p>
 <p><strong>Exact for a smooth reversible family of states, with that restriction.</strong> This book's step, in modern units: let \(U\) and \(S\) be smooth functions of \(T&gt;0\) and the \(x_a\), let the reversible heat be \(T\,dS\) and the delivered work \(\sum_aP_a\,dx_a\). Then \(dU=T\,dS-\sum_aP_a\,dx_a\), and differentiating \(F=U-TS\) gives</p>
-\[dF=-S\,dT-\sum_a P_a\,dx_a,\qquad
-U=F-T\left(\frac{\partial F}{\partial T}\right)_{\{x_a\}}.\tag{27.423}\]
+\[\begin{gathered}
+dF=-S\,dT-\sum_a P_a\,dx_a,\qquad\\
+U=F-T\left(\frac{\partial F}{\partial T}\right)_{\{x_a\}}.
+\end{gathered}\tag{27.423}\]
 <p>The second formula is \(U=F+TS\) with \(-S\) replaced by the temperature derivative. For a gas with \(x=V\) and \(P=p\) the first is the relation for \(F\) in (27.242).</p>
 <p>The heat capacity at fixed parameters is \(C_x=(\partial U/\partial T)_x\). Differentiating the second formula of (27.423) gives</p>
 \[C_x=-T\left(\frac{\partial^2F}{\partial T^2}\right)_{x} .\tag{27.423a}\]
@@ -1884,7 +2144,10 @@ U=F-T\left(\frac{\partial F}{\partial T}\right)_{\{x_a\}}.\tag{27.423}\]
 <p><strong>Exact for a reversible cell.</strong> A cell whose voltage rises with temperature takes heat from its bath while it delivers current. A cell whose voltage falls gives heat off. No calorimeter appears on the right side: two readings of a voltage at two temperatures give an estimate of the reversible heat for each unit of charge. Helmholtz states the experimental reason on p. 25. The reversible heat is mostly small, and in a strongly working cell it would be hard to find among the much larger heat of the resistance, which grows with the square of the current. “Dagegen lässt sich viel leichter und mit grosser Schärfe ermitteln, ob die elektromotorische Kraft eines constanten galvanischen Elements mit steigender Temperatur ab- oder zunimmt” (“It can on the other hand be determined much more easily, and sharply, whether the electromotive force of a constant galvanic element falls or rises with rising temperature”, this book's translation).<sup id="fnref:278-22"><a class="footnote-ref" href="#fn:278-22">178</a></sup></p>
 <p>At constant pressure the same relation holds with \(G\) in place of \(F\). Gibbs derived it in a letter to Oliver Lodge, the secretary of the Electrolysis Committee of the British Association, dated New Haven, 21 November 1887. It is a derivation from after Helmholtz's paper, and Gibbs says that its method differs from his. Gibbs writes \(E\) for \(V'-V''\), the negative of the electromotive force of this book. His equation (8) is \(E=\epsilon''-\epsilon'-t(\eta''-\eta')+p(v''-v')\), with one accent for the values before the unit of charge passes and two for those after it. He lets the temperature vary at constant pressure. Each of the two states obeys \(d\epsilon=t\,d\eta-p\,dv\), and all terms cancel except (10), \(dE=(\eta'-\eta'')\,dt\). The reversible heat \(Q\) received while the charge passes is \(t(\eta''-\eta')\). Hence his (11), \(dE/dt=-Q/t\), “which is Helmholtz's equation.”<sup id="fnref:278-23"><a class="footnote-ref" href="#fn:278-23">179</a></sup></p>
 <p>With the sign of this book, \(E\to-E\), (11) reads \(dE/dT=Q/T\). In the notation used here,</p>
-\[\frac{\delta Q_{\rm rev}}{E\,dq}=\frac{T}{E}\left(\frac{\partial E}{\partial T}\right)_{p},\qquad E=-\left(\frac{\partial G}{\partial q}\right)_{T,p}.\tag{27.424a}\]
+\[\begin{gathered}
+\frac{\delta Q_{\rm rev}}{E\,dq}=\frac{T}{E}\left(\frac{\partial E}{\partial T}\right)_{p},\\
+E=-\left(\frac{\partial G}{\partial q}\right)_{T,p}.
+\end{gathered}\tag{27.424a}\]
 <p>This is (27.424) at constant pressure instead of constant volume. Gibbs states the limit of the result in the same letter. The equations are not to be applied to real cells except so far as they approach reversible action. The equations for the voltage itself give limits for real cells when the equality signs are replaced by inequalities, but “we cannot get anything by differentiating an inequality”: the letter shows that the side of (11) that is greater in an irreversible cell is not determined. Helmholtz's proof, he says, indicates nothing either unless the condition of reversibility is fulfilled.<sup id="fnref2:278-23"><a class="footnote-ref" href="#fn:278-23">179</a></sup></p>
 <p>For the energy, \(U=F+TS\) gives at constant temperature \(\partial U/\partial q=-E+T\,\partial S/\partial q\), so by (27.423b)</p>
 \[\left(\frac{\partial U}{\partial q}\right)_T=-E+T\left(\frac{\partial E}{\partial T}\right)_q .\tag{27.424b}\]
@@ -1901,7 +2164,10 @@ U=F-T\left(\frac{\partial F}{\partial T}\right)_{\{x_a\}}.\tag{27.423}\]
 <figcaption><strong>Fig. 27.40.</strong> Helmholtz’s paper of 2 February 1882 (Sitzungsberichte of the Berlin Academy, p. 26). The lower paragraph sets Clark’s 0.06 percent beside Helmholtz’s own 0.08 percent with powdered zinc salt and 0.03 percent in strongly diluted solution. The ratio 1 to 4.2 is the heat released against the electrical work in the concentrated case. <a href="https://digilib.bbaw.de/digitallibrary/digilib.html?fn=%2Fsilo10%2FBibliothek.tiff%2F10-sitz%2F1882-1%2Ftif%2F&amp;pn=41">BBAW digital library</a></figcaption>
 </figure>
 <p><strong>The inference.</strong> For the most concentrated case Helmholtz states that the work given off as heat is to the work that reappears as electromotive force “wie” \(\vartheta\,\partial p/\partial\vartheta:p=1:4.2\). The left side is negative, since the voltage falls, while \(1:4.2\) is positive: the formula as printed lacks a minus sign for the heat that is given off. The temperature is not stated on the page. Planck's note of 1902 supplies \(\vartheta=273+25=298\), and then<sup id="fnref:278-25"><a class="footnote-ref" href="#fn:278-25">181</a></sup></p>
-\[298\times\frac{0.08}{100}=0.2384=\frac{1}{4.194630\ldots}\simeq\frac{1}{4.2}.\tag{27.425}\]
+\[\begin{gathered}
+298\times\frac{0.08}{100}=0.2384\\
+=\frac{1}{4.194630\ldots}\simeq\frac{1}{4.2}.
+\end{gathered}\tag{27.425}\]
 <p>So the concentrated cell gives off as heat about 24 parts for each 100 parts of electrical work. The same temperature gives, by this book's computation, ratios of 0.1788 for Clark's 0.06 percent and 0.0894 for the dilute preparation. Helmholtz offers a reason for the large value: in the concentrated case the zinc sulfate newly formed by the current cannot dissolve, its latent heat of solution is not used up, and more heat appears in the cell although the electromotive force is weaker.<sup id="fnref3:278-24"><a class="footnote-ref" href="#fn:278-24">180</a></sup></p>
 <p>By (27.424b) the energy of this cell falls, per unit charge, by \(1.2384\,E\). Reading the decrease of energy from the voltage alone would make it too small by 19.25 percent.</p>
 <p><strong>The uncertainty.</strong> The print gives none. A bound follows from the digits under one assumption, that 0.08 was rounded to the nearest 0.01 percent. With 298 held fixed the magnitude of the ratio then lies between</p>
