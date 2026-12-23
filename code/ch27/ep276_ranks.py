@@ -89,7 +89,7 @@ def absent_and_reactions():
     assert W.det().expand() != 0
     assert sp.Matrix([vapor, crystal, solution, crystal]).rank() == 3
     assert sp.Matrix([vapor, crystal, solution]).rank() == 3
-    print("27.309: salt vessel rank 4 (four phases), 3 (three phases or repeated crystal)")
+    print("27.308: salt vessel rank 4 (four phases), 3 (three phases or repeated crystal)")
     plus = W[:3, :].row_join(sp.zeros(3, 1))
     enlarged = sp.Matrix.vstack(plus, sp.Matrix([[sd, -vd, 0, 0, 1]]), sp.Matrix([[0, 0, -q, q - 1, 1]]))
     reduced = sp.Matrix.vstack(W[:3, :], sp.Matrix([[sd, -vd, q, 1 - q]]))
@@ -102,7 +102,7 @@ def absent_and_reactions():
     assert masses.nullspace() and (masses * sp.Matrix([1, 1, 1]))[0] == 0
     for reactions, D in ((0, 3), (1, 2)):
         assert (3 - reactions) + 2 - 2 == D
-    print("27.312-316: compound elimination; water/hydrogen/oxygen D = 3 blocked, 2 free")
+    print("27.310-314: compound elimination; water/hydrogen/oxygen D = 3 blocked, 2 free")
 
 
 def pure():
@@ -123,7 +123,7 @@ def pure():
     lhs = rows[:, [1, 2, 3]].det()
     rhs = rows[:, [0, 2, 3]].det()
     zero(sol[dp] * lhs - rhs * dt)
-    print("27.317-320: line slope 1/2, three slopes", slopes, "; determinant formula for n=2")
+    print("27.315-318: line slope 1/2, three slopes", slopes, "; determinant formula for n=2")
 
 
 def water():
@@ -171,7 +171,7 @@ def equal_composition():
         g1zz, g2zz = 4, 2 * curv2
         assert second == sp.Rational(g1zz * (g1zz - g2zz), 2 * g2zz)   # Delta v = 2
         assert (half + d / (2 * curv2) - z1).subs(d, 0) == 0
-        print("27.323-326: curvatures", g1zz, g2zz, "p(x) =", p_of_x, "second derivative", second)
+        print("27.322-324: curvatures", g1zz, g2zz, "p(x) =", p_of_x, "second derivative", second)
     # equal curvatures at the common point, different third derivative: inflection
     x2 = sp.Symbol("x2")
     cube = 1
@@ -200,7 +200,7 @@ def binary():
     assert sp.Matrix(rows)[:, 2:].det() == -half
     shift = {za: b[0] - tau / 2 + pi, zb: b[1] - tau / 2 + pi}
     zero(*(mus[0] - mus[1]).subs(shift))
-    print("27.327-330: minors -1/2 and 8")
+    print("27.325-328: minors -1/2 and 8")
 
 
 def regular():

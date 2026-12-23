@@ -110,10 +110,31 @@ def clark_and_helmholtz():
     assert round(100 * float(heat["0.08"] / -change), 2) == 19.25
 
 
+def inequality_corner_and_gap():
+    # (27.422c): E_a q <= E q (the reversible work); the side depends on the sign of q
+    E, q = 1.0, 2.0
+    assert 0.9 * q <= E * q and 1.1 * (-q) <= E * (-q) and not 0.9 * (-q) <= E * (-q)
+    # (27.422g): deposition as solid or liquid; G_l - G_s = L (1 - T/Tm) for the metal that goes with q
+    T, Tm, L, q = sp.symbols("T T_m L q", positive=True)
+    Es = sp.Function("Es")(T)
+    El = Es - L * (1 - T / Tm) / q                        # the liquid lies higher, so less work is gained
+    assert sp.simplify((El - Es).subs(T, Tm)) == 0
+    assert sp.simplify(sp.Abs(sp.diff(Es - El, T).subs(T, Tm)) - L / (q * Tm)) == 0
+    # gap in Helmholtz's chain: with the pressure as parameter of an ideal gas, dF/dT is not -S
+    p, n, c = sp.symbols("p n c", positive=True)
+    V = n * T / p
+    S = c * sp.log(T) - n * sp.log(p)
+    U = c * T - n * T
+    F = U - T * S
+    assert sp.simplify(sp.diff(F, T) - (-S - p * sp.diff(V, T))) == 0
+    assert 1051 - (-674) == 1725 and Fr("0.08") / Fr("0.03") > 2
+
+
 if __name__ == "__main__":
     free_energy_identities()
     lodge_letter()
     favre_rows()
     arguments()
     clark_and_helmholtz()
+    inequality_corner_and_gap()
     print("PASS")
