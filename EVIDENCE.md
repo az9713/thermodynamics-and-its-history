@@ -113104,3 +113104,665 @@ All read as page images unless stated. G3 PDF page = printed + 20. Reprint of 19
 
 #### Not opened
 Favre; Raoult; Moser; Sainte-Claire Deville; Clark; British Association Reports 1886 and 1888; Z. physik. Chem. 3; Wheeler; Rayleigh's letters of 1892 (Klein p. 45 only); title leaf of 1892; German originals of Ostwald's letters.
+
+
+# PART 47. Late reports for the rewrite of chapter 26
+
+Source reports of 23 December 2026. Headings are moved two levels down; nothing else is changed except home-folder paths.
+
+
+## Report 47.1. `late-waals.md`
+
+STATUS: COMPLETE
+
+### Late report: van der Waals, Rijke, Kamerlingh Onnes
+
+#### 1. Van der Waals
+
+Sources and access:
+- **BWN**: H.A.M. Snelders, "Waals [sr.], Johannes Diderik van der", *Biografisch Woordenboek van Nederland* 1 (1979), [web](https://resources.huygens.knaw.nl/bwn1880-2000/lemmata/bwn1/waalssr). H. Web text read through a search tool; direct request from this machine got no connection.
+- **Kox**: A.J. Kox in *Van Stevin tot Lorentz* (1990) pp. 156-167, [dbnl](https://www.dbnl.org/tekst/kox_001vans01_01/kox_001vans01_01_0014.php). H, web page. In copyright: quote briefly. Based partly on the Van der Waals Archive in Amsterdam (note on p. 167).
+- **Album**: [UvA Album Academicum](https://albumacademicum.uva.nl/id/id001141). H (register), web page.
+- **NP1910**: *Les Prix Nobel en 1910* (Stockholm 1911), in the combined scan [lesprixnobel1908nobe](https://archive.org/details/lesprixnobel1908nobe), file `_bw.pdf`. D, page images and machine text; German quotations in 1.2, 1.7 and 1.10 compared with images at 130 dpi. The nobelprize.org biography is a later edited form of the prize biography; the nobelprize.org lecture PDF is the 1967 English translation (type R).
+
+##### 1.1 Birth, parents
+- BWN: "(Leiden 23-11-1837 - Amsterdam 8-3-1923). Zoon van Jacobus van der Waals, timmerman, en Elisabeth van den Burg." (Son of Jacobus van der Waals, carpenter.) 
+- Kox p. 156-157: "Hij was de oudste van de acht kinderen van Jacobus van der Waals en Elisabeth van den Berg. Hoewel de ouders, over wie niet veel bekend is, financieel niet in staat waren hun zoon de middelbare school te laten doorlopen, volgde hij wel voortgezet onderwijs" (The eldest of eight children; the parents, of whom little is known, could not pay for secondary school.)
+- **Conflict**: mother "van den Burg" (BWN, Nobel biography) against "van den Berg" (Kox). Use "Burg" or omit. A document of birth was not opened. The father's work rests on BWN (H).
+
+##### 1.2 Teacher posts and study
+- Kox p. 157: MULO after primary school; teaching certificates 1856-1861, the last the head teacher's; assistant teacher in those years; then lectures in mathematics, physics and astronomy at Leiden; director of an evening school in The Hague before Deventer.
+- BWN: studied at Leiden in free time "(1862-1865)"; "In 1864 werd Van der Waals leraar aan de HBS te Deventer. In 1866 bekleedde hij een zelfde functie aan een HBS in Den Haag, later die van directeur."
+- NP1910 biography, p. 49 (image): "besuchte da die Universität von 1862—1865. Im letztgenannten Jahre wurde er Lehrer der Physik in Deventer und 1866 im Haag an der »Hoogere Burgerschool»." (Studied there 1862-1865; in the last-named year teacher of physics at Deventer, 1866 in The Hague.)
+- Kox p. 157: married September 1865, then settled in Deventer; The Hague 1866, after a failed application to the Rotterdam gymnasium; deputy director seven years later; director 1877 at 3500 guilders a year.
+- **Conflict**: Deventer from 1864 (BWN, *Gedenkboek*, the nobelprize.org biography) or 1865 (NP1910, Kox). Appointment document not opened. "1864/65" or "by 1865".
+- Kox p. 157 quotes Rijke's recommendation of 1865: "de meest afdoende blijken heeft gegeven van uitstekenden aanleg en buitengewonen ijver" (has given the most convincing proofs of excellent aptitude and extraordinary diligence), and F. Kaiser, 1866: "ongewoone bekwaamheid" (uncommon ability). D quoted in H; letters not seen.
+
+##### 1.3 The classical-language rule, the doctorate
+- Kox p. 157: "Ondanks zijn grote bekwaamheden en het bezit van de middelbare akten mocht Van der Waals nog altijd geen academische examens afleggen. De vereiste kennis van Grieks en Latijn ontbrak hem. Pas na een wijziging van de wet op het hoger onderwijs werd het mogelijk dispensatie voor deze vakken te verkrijgen." (He lacked the required Greek and Latin; only a change of the higher education law made dispensation possible.) The minister granted it; candidate examination magna cum laude March 1871; doctoral examination December 1871; doctorate 1873. H.
+- Doctorate 14 June 1873, Leiden (Album; *Gedenkboek*; BWN, promotor P.L. Rijke). Thesis title page and preface: see the earlier lives report.
+
+##### 1.4 Wife and children
+- BWN: "Gehuwd sinds 27-9-1865 met Anna Magdalena Smit. Uit dit huwelijk werden 1 zoon en 3 dochters geboren."
+- Kox p. 159-160: she died in 1881, aged 34 (18 at the marriage); eldest, Anna Madeleine, 15, took over care; others 8 to 14. "Jarenlang bleven de gordijnen in de voorkamer van zijn huis aan de P.C. Hooftstraat gesloten. Hoewel hij zijn werk voortzette, was hem de lust om iets te publiceren vergaan. Pas in 1890 volgde na lang aandringen door Kamerlingh Onnes weer een publikatie." (For years the curtains of the front room stayed closed; he went on working but had lost the wish to publish; only in 1890, after long urging by Kamerlingh Onnes, came a publication.) H.
+- The date of her death (day) was not found. **Conflict**: nobelprize.org biography has the marriage in 1864; BWN and Kox have 1865 (BWN gives the day). Take 27 Sept. 1865.
+- **Caution**: "no publication 1881-1890" does not fit the 1889 Academy communication (1.9) read literally; do not print an interval.
+- Daughter Jacqueline, a poet, died a year before her father (Kox p. 160).
+
+##### 1.5 Amsterdam, inaugural lecture, retirement
+- Appointed ordinary professor 12 Sept. 1877 (*Gedenkboek* 1632-1932, 1932, [dbnl PDF](https://www.dbnl.org/tekst/brug015gede01_01/brug015gede01_01.pdf), H; text read through a search tool; the PDF downloaded from dbnl would not open here, so no page number). Took office 15 Oct. 1877; lecture 25 Oct. 1877: "Het doel der wetenschappelijke beoefening der natuurkunde geschetst" (The aim of the scientific practice of physics, sketched) (Album; BWN). The lecture itself: not opened. Dutch Wikipedia has 12 Dec. 1877: do not use.
+- Salary 5000 guilders (Kox p. 157). Sole teacher of physics until 1891 (W.H. Julius) (Kox p. 158; BWN).
+- Service ended 29 April 1908 (Album), for age 70 (*Gedenkboek*); successor his son J.D. jr. (BWN, Kox).
+
+##### 1.6 Academy
+- Ordinary member 1875; vice-chairman 1888; secretary of the physics section 1896-1912 (BWN, H). A document of 1875 was not opened. Kox p. 158-159 puts his election "soon after" the 1877 appointment: **conflict** with 1875; BWN gives the year, keep 1875.
+
+##### 1.7 Onnes (documents and quotations of documents)
+- Kox p. 158 quotes Onnes to van der Waals, 1919: the two had been friends for almost forty years, "welk een heerlijken schat van mijn leven die vriendschap geworden is" (what a splendid treasure of my life that friendship has become). D quoted in H; letter not seen.
+- Kox p. 158 quotes Onnes, *De Telegraaf*, 11 March 1923: "De denkbeelden van Van der Waals zijn in het laboratorium in Leiden steeds beschouwd als een tooverstaf om experimenteel nauwkeurigheidswerk te wekken." (In the Leiden laboratory the ideas of van der Waals were always regarded as a magic wand for calling up experimental precision work.) The nobelprize.org biography cites the same image as written by Onnes "in 1910" [sic]: **conflict of date**; newspaper not opened.
+- Onnes, Nobel banquet speech, 1913, *Les Prix Nobel en 1913* p. 48 ([scan](https://archive.org/details/lesprixnobel1913nobe), leaf 52 of `_bw.pdf`, image, D, German as printed): "Eine ganz besondere Freude bringt dieser Tag meinem hochverehrten Freunde van der Waals. Wie ich es als ein Glück empfand, ihm mitzuteilen, dass das Helium nach seiner Lehre verflüssigt war, weiss ich, dass dieser Tag ihn mit Freude erfüllt." (This day brings a very special joy to my honoured friend van der Waals. As I felt it a happiness to tell him that helium had been liquefied according to his teaching, I know that this day fills him with joy.)
+- Onnes, Nobel lecture, 11 Dec. 1913, same volume, own pagination p. 1 (leaf 105, image): "Was den Leydener Arbeiten aber von Anfang an einen eigenen Charakter gegeben hat ist, dass ich mich habe führen lassen durch die van der Waals'schen Theorien insbesondere durch das Gesetz der übereinstimmenden Zustände, welches zu jener Zeit gerade von van der Waals abgeleitet worden war." (What gave the Leiden work its own character from the start was that I let myself be led by van der Waals's theories, especially the law of corresponding states, then just derived.)
+- Same lecture p. 17 (leaf 129, image): "Ihre Oberfläche stand scharf wie eine Messerkante gegen das Glas. / Recht glücklich war ich kondensiertes Helium meinem hochverehrten Freunde van der Waals zeigen zu können, dessen Theorie bei der Verflüssigung der Gase bis zu Ende Führerin geblieben war." (Its surface stood sharp as a knife edge against the glass. I was very happy to be able to show condensed helium to my honoured friend van der Waals, whose theory had remained the guide to the end in the liquefaction of gases.) There also: boiling point "4°,25 K.", critical temperature estimated 5° K, critical pressure between 2 and 3 atm. The date of the showing is not given (not necessarily 10 July 1908). R.
+
+##### 1.8 The 1880 law of corresponding states
+- D. van Delft, *Freezing Physics* (History of Science and Scholarship in the Netherlands 10), H, [PDF](https://dwc.knaw.nl/wp-content/HSSN/2007-10-Van%20Delft-Freezing%20Physics.pdf): brief presentation at the Academy's September meeting 1880; his note 37 names the "Proces-verbaal" of Saturday 25 September and Saturday 27 November 1880. Minutes not opened. Read only as search-tool text: see the access note at the end.
+- The search text of the KNAW PDF shows first a cover title, "Onderzoekingen omtrent de overeenstemmende eigenschappen der toestands-vergelijkingen der verschillende stoffen" (Amsterdam, Johannes Müller, 1880), then the paper title below; same access caveat.
+- First full print: "Onderzoekingen omtrent de overeenstemmende eigenschappen der normale verzadigden-damp- en vloeistoflijnen voor de verschillende stoffen en omtrent een wijziging in den vorm dier lijnen bij mengsels", *Verhandelingen Kon. Akad. v. Wetensch.* 20 (1880), no. 5 (van Delft; Sengers bibliography). (Researches on the corresponding properties of the normal saturated-vapour and liquid lines of different substances, and on a change of the form of these lines in mixtures.) Signed "Amsterdam, Augustus 1880" and September 1880 in the search-tool text. Companion: "Over de coëfficiënten van uitzetting en van samendrukking in overeenstemmende toestanden der verschillende vloeistoffen", no. 6 (November 1880), opening "In een der Akademie in hare vergadering van September jl. medegedeeld onderzoek" (in a study communicated to the Academy at its meeting last September). Page images not seen.
+- van Delft gives *Verslagen en Mededeelingen* 2nd series 15 (1880) 33-37 in his note 36; which of the communications this is was not checked.
+- **Conflict**: BWN names "Bijdrage tot de kennis van de wet der overeenstemmende toestanden" (1881) as the place of derivation. It is not the 1880 first print.
+
+##### 1.9 Translations, mixtures
+- German: J.D. van der Waals, *Die Continuität des gasförmigen und flüssigen Zustandes*, "Aus dem Holländischen übersetzt und mit Zusätzen versehen von Dr. Friedrich Roth", Leipzig, Barth, 1881, [scan](https://archive.org/details/diecontinuittde00waalgoog). D, title page and prefaces seen as images (low resolution). The author's preface is reprinted with a marked addition; Roth writes that E. Wiedemann prompted the translation and that the author went through it again.
+- English: "The Continuity of the Liquid and Gaseous States of Matter", *Physical Memoirs* (Physical Society of London) vol. 1, part 3, pp. 333 ff., [scan](https://archive.org/details/physicalmemoirss1188unse) (leaf 345; library metadata dates the part 1890). Made from the German: the footnote on p. 452 is by "the German Translator"; chapters XII and XIII are the 1880 papers. D, images. Title page of part 3 not in the scan.
+- **Conflict**: NP1910 p. 49 says the English version by R. Threlfall and J.F. Adair was issued by the Physical Society in **1888**; BWN and the archive metadata say 1890. Threlfall and Adair's names were not found in the machine text of the scan. J.T. Bottomley, letter "Prof. Van der Waals on the Continuity of the Liquid and Gaseous States", *Nature* 43 (5 March 1891) pp. 415-416 ([item](https://archive.org/details/paper-doi-10_1038_043415b0), D, machine text), calls the translation "recently published by the Physical Society": this supports 1890. It names no translator in the part read. French: Dommer and Pomey, 1894 (NP1910; not opened).
+- **Priority attack, for the writers** (same letter): "neither the idea nor the proof of continuity is in any sense whatever due to him. In their ultimate form they are due to Andrews and James Thomson". Bottomley objects that the essay gives no reference to Andrews's Bakerian Lecture of 1869. He quotes the English author's preface: the theory "led me to establish the connection between the gaseous and liquid condition, the existence of which, as I afterwards learned, had already been suspected by others." D, machine text; check the page image before quoting. Whether a reply was printed was not searched.
+- Mixtures: NP1910 p. 49: "»Théorie moléculaire d'une substance composée de deux matières différentes», veröffentlicht in den Archives Neerlandaises von 1890". BWN: read to the Academy 23 Feb. 1889 (*Verslagen* 1889), extended French text in *Archives Néerlandaises* 1891. *Gedenkboek* and Kox: 1891. A 1901 paper by van der Waals in the *Archives* ([volume](https://archive.org/details/archivesnerland241901laha), leaf 342 ff., machine text) cites his molecular theory as "Arch. Néerl., (1), 24, 1, 1890" (OCR prints the series mark poorly). **Conflict** 1890/1891: the title page of tome 24 was not opened. Safe wording: "presented to the Academy in 1889, printed at length in the Archives Néerlandaises (1890/91)".
+
+##### 1.10 Nobel Prize 1910
+- "Nobel-Vortrag vor der königl. schwedischen Akademie der Wissenschaften in Stockholm am 12 Dezember 1910 gehalten", NP1910, own pagination pp. 1 ff. (leaves 559-572). Original German print: D for what was said in 1910; what it says about the years before 1873 (Clausius) is a recollection, R.
+- p. 1 (image): "1:0 Der erste Anstoss zu dieser meiner Lebensarbeit kam mir, als ich nach meinen Universitätsstudien Kenntnis nahm von einer Arbeit von Clausius (1857) über die Art der Bewegung, welche wir Wärme nennen." (The first impulse to this work of my life came when, after my university studies, I came to know a work of Clausius (1857) on the kind of motion we call heat.) 
+- p. 1-2: "Die Arbeit von Clausius war mir eine Offenbarung" (a revelation).
+- p. 13 (image): "Und als ich, wie schon in meiner Schrift von 1873 geschah, ihre Anzahl in einem Grammol bestimmte, ihre Dimensionen und die Art ihrer Wirkung, da wurde ich wohl in meiner Meinung gestärkt, aber doch kam mir öfters die innere Frage: ist doch am Ende ein Molekül nicht ein Hirngespinst, und ist die ganze Molekulartheorie nicht ein Hirngespinst?" (When, as already in 1873, I determined their number per gram-mole, their dimensions and the kind of their action, I was strengthened in my view, yet often the inner question came: is a molecule after all not a phantom, and the whole molecular theory not a phantom?)
+- p. 3 (leaf 561, image): "Eigentlich verfolgt mich diese Frage fortwährend, ich werde sie nie los, sie verfolgt mich sogar bis in meine Träume." (This question pursues me continually, I never get rid of it, it pursues me even into my dreams.) Kox p. 166 omits "bis".
+- Kox p. 159 quotes his letter from Stockholm to his three daughters: "Maandag de groote dag. Te 2 uuren voordracht, waarvan ik nog al wat overgeslagen heb, om niet te lang te worden." (Monday the great day. At 2 the lecture, of which I skipped a fair amount so as not to be too long.) He travelled with his son. D quoted in H.
+- A portrait with signature faces the biography (leaf 524, image): candidate picture, print of 1911.
+
+##### 1.11 Death
+- 8 March 1923, Amsterdam (BWN, Album, *Gedenkboek*). Buried 12 March, Nieuwe Oosterbegraafplaats (Kox p. 160).
+
+
+#### 2. Rijke
+
+H.A.M. Snelders, "Rijke, Petrus Leonardus", *BWN* 3 (1989), [web](https://resources.huygens.knaw.nl/bwn1880-2000/lemmata/bwn3/rijke). H; text read through a search tool.
+
+Pieter Leonard (Petrus Leonardus) Rijke, born Hemmen 11 July 1812, son of a minister; studied natural sciences at Leiden from 1830, doctorate 30 June 1836 (on the origin of voltaic electricity, under P.J. Uijlenbroek); professor of physics at the Athenaeum of Maastricht from 1835; at Leiden extraordinary 1845, ordinary 1854; set up a physics laboratory and a large instrument collection; mainly experiments on electricity, also the sounding open tube with heated gauze (1859); emeritus 1882; died Leiden 7 April 1899. BWN: "Een van zijn belangrijkste leerlingen was H.A. Lorentz." (One of his most important pupils was H.A. Lorentz.)
+
+Part in the doctorate: promotor (BWN, van der Waals entry: "Promotor was zijn natuurkundehoogleraar P.L. Rijke"); thanked in the thesis preface (earlier report); recommended van der Waals in 1865 (1.2). Not found: any account of Rijke shaping the thesis subject or method.
+
+
+#### 3. Kamerlingh Onnes
+
+Source (all rows): H. Kamerlingh Onnes, "The liquefaction of helium", Communication N°. 108, KNAW Amsterdam, *Proceedings of the Section of Sciences* XI (1908) pp. 168-185, [scan](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=192). PDF page = printed page + 24 for pp. 168-184; p. 185 is PDF 215 (plates lie between). Type D (contemporary translation; square brackets mark additions made in the translation, p. 168). Language of the quotations: English as printed (no translation needed). The Dutch Verslagen text was not opened. Access: page images checked for pp. 171, 180, 184, 185; other pages read in the machine text of the scan. Pages 178, 179, 181, 182 were also checked as images (times, volumes, pressures and the Flim quotation of 3.2-3.4 agree).
+
+##### 3.1 Prediction from isotherms and corresponding states
+- p. 168 (PDF 192): "As a first step on the road towards the liquefaction of helium the theory of van der Waals indicated the determination of its isotherms, particularly for the temperatures which are to be attained by means of liquid hydrogen. From the isotherms the critical quantities may be calculated, as van der Waals did in his Dissertation among others for the permanent gases of Faraday, which had not yet been made liquid then, either by first determining a and b, or by applying the law of the corresponding states."
+- p. 168: then, by Comm. 23 (1896), the conditions of liquefaction are found from another gas "with the same number of atoms in the molecule" in a corresponding apparatus and process.
+- p. 170: "The determination of isotherms of helium was not accomplished before 1907."
+- p. 171 (image): "when last year (Comm. N°. 102a) the isotherms began to indicate 5° K to 6° K for the critical temperature, an amount which according to later calculations [...] might have been put slightly higher (e. g. 0,5°)". The degree sign after 0,5 is faint. Same page: Dewar had estimated 8° K from charcoal absorption; Olszewski put it "below 2°".
+- p. 171: doubt, because the lowest isotherms gave a lower value than the higher ones, so "there was ample room for fear that helium should deviate from the law of the corresponding states".
+- What the law was used for: transfer of liquefaction conditions from hydrogen (pp. 168-169, 172); scale of the liquefier, from the lower b (p. 172); estimate of the critical pressure "at 7 or 5 atms., according as b was put at a third or half that of hydrogen", so 100 atm in the coil was enough (p. 173); duration and quantity of liquid hydrogen (p. 174: "It was again the law of corresponding states which directed us").
+- p. 175: the last points of the -259° isotherm, computed shortly before the run, showed the Boyle point "somewhat above" the lowest preliminary cooling temperature.
+- p. 175: Dewar's vacuum glasses, hydrogen liquefaction, charcoal, "together with the theory of van der Waals, have had an important share in the liquefaction of helium."
+
+##### 3.2 The run, 10 July 1908
+| Time | Event | Page |
+|---|---|---|
+| 9 July | liquid air raised to 75 liters; apparatus checked, exhausted, filled | 179 |
+| 10 July 5.45 a.m. | preparation of liquid hydrogen begins; 20 liters ready at 1.30 p.m. | 179 |
+| 1.30 p.m. | cooling and filling of the protecting liquid-air glasses | 179 |
+| 2.30 | cooling of graduated glass and hydrogen refrigerator | 179 |
+| 3 o'clock | refrigerator at -180° | 179 |
+| 4.20 p.m. | filling with liquid hydrogen; helium put into circulation | 180 |
+| 5.20 p.m. | hydrogen evaporating at 6 cm (15° K, pp. 175-177) | 180 |
+| 5.35-6.35 p.m. | helium pressure raised from 80 to 100 atm | 180 |
+| 6.35 | accelerated expansion, 95 to 40 atm; thermometer falls below hydrogen temperature; later once "roughly 6° K" | 180 |
+| (no time) | circulation pressure lowered to 75 atm; thermometer constant below 5° K; Prof. Schreinemakers present: "as if the thermometer was placed in a liquid" | 180 |
+| (no time) | liquid level seen to hollow and rise, persisting down to 8 atm | 181 |
+| 7.30 p.m. | surface seen by reflected light, "pierced by the two wires of the thermoelement"; "It stood out sharply defined like the edge of a knife against the glass wall."; Prof. Kuenen arrives | 181 |
+| (no time) | 60 cm³ of liquid left when the gasholder was exhausted | 181 |
+| 8.30 | about 10 cm³ left; no solid at 2.3 cm pressure; below 1 cm probably, 7 mm "not unlikely" | 181-182 |
+| 9.40 | a few cm³ left; work stopped | 182 |
+
+The apparatus stayed transparent "to the end of the experiment, after 5 hours" (p. 178).
+
+##### 3.3 Amounts and gas
+- p. 174: experiment possible "with a quantity of 200 liters" of pure helium; "[160 liters] kept in reserve" (p. 170 footnote gives the same two figures). Circulation at most 1400 liters of gas per hour (pp. 173-174). Footnote p. 174: the helium "passed the valve 20 times before liquefaction was observed".
+- p. 170: helium from monazite sand, obtained through the Office of Commercial Intelligence at Amsterdam under his brother "Mr. O. Kamerlingh Onnes".
+- p. 181: density of the gas 2.01 (checked during the run). pp. 182-183: hydrogen impurity of the order of 0.004-0.008 per cent, "very imperfect" comparisons.
+
+##### 3.4 Helpers
+- Flim, p. 182: "In particular I wish to express my great indebtedness to Mr. G. J. Flim, who not only assisted me as chief of the technical department of the cryogenic laboratory in leading the operations, but has also superintended the construction of the apparatus according to my direction, and rendered me the most intelligent help in both respects."
+- pp. 178 (image): O. Kesselring, glassblower; chemistry: J. Waterman, J. G. Jurling, W. Meyer-Cluwen, H. Filippo Jzn, "Chem. Docts." (as printed), who collaborated with Flim.
+- p. 184: control experiments: Dr. W. H. Keesom and H. Filippo Jzn.
+
+##### 3.5 Boiling point and correction
+- p. 184 (image): "For the boiling-point we found 4°.3 on the helium thermometer of constant volume at 1 atm. pressure at about 20°K. This temperature is still to be corrected to the absolute scale by the aid of the equation of state of helium. The correction may amount to some tenths of degrees if a increases at lower temperatures, so that the boiling-point may perhaps be rounded off to 4°.5 K."
+- pp. 184-185: density of the liquid 0.15; b "about 0.0007 provisionally" from the low liquid density (higher than the isotherms at -252°.72 and -258°.82 give; no isotherm figure is printed there); the next sentence says "The value of b which follows from the liquid state is about double the value of b which was expected [viz. 0,0005]". The page prints both 0.0007 and "about double" 0,0005 and does not reconcile them (0.0007/0.0005 = 1.4): quote, do not combine; critical pressure "in the neighbourhood of 2 or 3 atms."; then "a critical temperature which is not much higher than 5° K., and a critical pressure which is not much higher than 2,3 atms." All preliminary (p. 185).
+- p. 183: thermometer test at oxygen's boiling point gave 89° K for 90° K.
+
+##### 3.6 Relation to van der Waals (document)
+- p. 185 (image): "We may only still mention here a preliminary value of a, viz. 0.00005. When in 1873 van der Waals in his Dissertation considered whether hydrogen would have an a, it was only after a long deliberation that he arrived at the conclusion that this must exist, even though it should be very small. It may be presumed that matter will always have attraction, was his argument, and as chance would have it these words were repeated by him in reference to helium some days before the liquefaction of helium (These Proc. June 1908). The a found now denotes the smallest degree of this attraction of matter, which still manifests itself with remarkable clearness also in helium in its liquefaction."
+- Friendship: see 1.7 (Onnes letter of 1919 and newspaper notice of 1923, both quoted by Kox).
+
+
+#### 4. Not opened, not found, access
+
+- **Refused**: `dwc.knaw.nl/wp-content/berkelbio/60.vanderwaals.pdf` (the KNAW biography) answered 403. It was not fetched by another route. After that I made no direct request to dwc.knaw.nl. Items 1.8 (van Delft; KNAW PDF of the 1880 text) come from text that the web search tool returned for dwc.knaw.nl addresses; the assembler should decide whether to use them. The earlier lives report cites the refused biography.
+- **Not opened**: inaugural lecture 1877; Academy minutes 1875 and 1880; *Verslagen* 1880 and 1889; *Archives Néerlandaises* mixtures paper; French translation; *De Telegraaf* 1923; Kipnis, Yavelov and Rowlinson (1996) and Rowlinson (1988).
+- **Not found**: day of the wife's death; a document of birth or marriage.
+- **Entry to Leiden**: no document. The dates 1862-1865 rest on BWN and NP1910. A search of archive.org titles for the Leiden *Album Studiosorum* found no Leiden volume.
+- **BWN direct retry**: no connection again (code 000).
+- **Not searched**: e-rara, NNBW.
+
+
+## Report 47.2. `late-andrews.md`
+
+STATUS: COMPLETE
+
+### Chapter 26 late sources: Andrews, James Thomson, forerunners, air correction
+
+Types: D = document of the time; R = later recollection; H = historian. Access: "page image" = read on the scanned page; "machine text" = OCR, not checked on the image (do not print as a quotation before a check).
+Memoir = P. G. Tait and A. Crum Brown, "Memoir", in The Scientific Papers of the late Thomas Andrews (1889), https://archive.org/details/cu31924012212019 . Roman page p is at leaf n(p+9): /page/n19 = p. x.
+
+#### 1. Thomas Andrews
+
+##### Youth and study (Memoir: H, with quoted D letters)
+- p. ix (machine text): born Belfast, 19 Dec 1813, 3 Donegall Square, eldest of six children of Thomas John Andrews, linen merchant, and Elizabeth, daughter of James Stevenson. No conflict with the lives report on the father's name. Belfast Academy, then Academical Institution (mathematics under James Thomson senior). Left his father's office in 1828 to study chemistry under Thomas Thomson at Glasgow (pp. ix-x).
+- p. x (page image): Dr M'Donnell, letter of 1 Nov 1828, reported: "a modest, silent boy, who had a great capacity for general knowledge, and who wished to study chemistry profoundly, not merely as being connected with his professional business, but as a great branch of human knowledge." Session 1828-9; Meikleham certified that "he distinguished himself for ability." "while only fifteen, Andrews published his first scientific paper, \"On the Action of the Blowpipe on Flame.\""
+- p. x (page image): summer 1830, by sea to Bordeaux, then to Paris.
+- pp. x-xiii (machine text): in Dumas's laboratory; letter of 21 Oct 1830: "I return at this moment from the laboratory of M. Dumas, where I have spent the morning, and in which he has permitted me to work." Attended the Hopital de la Pitie; fever sent him home. Then four years at Trinity College Dublin.
+- pp. xiv-xvii (machine text): p. xvii: "On the 25th April, 1835, Andrews obtained the Diploma of the Royal College of Surgeons of Edinburgh, and on the 1st August of the same year the degree of M.D. of the University of Edinburgh. His thesis was entitled 'On the Circulation and the Properties of the Blood.'" Then physician in Belfast and first professor of chemistry at the Royal Belfast Academical Institution for about ten years.
+- Note: the medical degree is Edinburgh, 1835, not Dublin.
+
+##### Family, Queen's College, ozone (machine text)
+- p. xx (from OCR running heads): "In 1842 Dr. Andrews married Jane Hardie, daughter of Major Walker, formerly of the 42nd Highlanders".
+- Early 1845 told of the wish to name him Vice-President of the new Northern College (Queen's College Belfast); colleges opened 1849.
+- pp. xxvii-xxviii: ozone. He had found the volume increase on destroying ozone by heat before he asked Tait to join; joint work to early 1860 (Phil. Trans.). "Andrews then, almost immediately, commenced preliminary experiments on the compression of gases. Tait worked with Andrews at this new subject also, until he resigned his Chair in Belfast, in summer 1860." The first pressure method (electrolysis of water in closed vessels) "had to be abandoned in consequence of the explosions". So the compression work began in 1860, before the 1861 note.
+
+##### Course of the work, assistants, instrument maker
+- 1861 first notice: British Association Report 1861, p. 76 (see ch26-coexistence.md). 1863 Miller note: below.
+- p. lii (page image): "had the coarser metallic parts constructed under his own eye by a remarkably skilful mechanic; and himself made and calibrated the glass portions, purified with great care and skill the gas to be operated on, and finally fitted up the whole with unwearying patience."
+- p. lviii (page image): sources for a planned apparatus name "Some MS. notes and small sketches by Professor James Thomson, who was consulted about details of the apparatus; some statements by Mr. Taylor, the laboratory assistant".
+- Cumine: named in the 1869 paper p. 578 (coexistence report). Second mention, Proc. R. Soc. 23 (1875), p. 514 = Memoir reprint p. 384 (machine text): "working drawings of the apparatus were prepared by Mr. J. Cumine, whose services I am glad to have again this opportunity of acknowledging". That apparatus was not built (screw packing failed with mercury).
+- pp. xxx-xxxi (end of quotation on p. xxxi, page image), to Mrs Andrews on the 1869 work: "I really begin to think that Dame Nature has at last been kind to me, and rewarded me with a discovery of a higher order than I ever expected to make."
+- p. xxxi (page image): 1875, Rijke got one of the pressure apparatus for Leyden; M. Janssen, a student, worked in Andrews's laboratory. 1874: Maxwell's attention was called to the mixtures work.
+- p. xxxv (page image): the authors saw him heat sealed tubes, half full of liquid carbonic acid or ether, "in the flame of a Bunsen lamp till the liquid entirely disappeared".
+
+##### Death (p. xxxv, page image; start on p. xxxiv)
+- "from the 2nd October was confined to bed." "died most peacefully on the 26th November, surrounded by his family. His grave is in the Borough Cemetery, Belfast, where a granite obelisk now marks the spot."
+- "Mrs. Andrews survives her husband, with three daughters and two sons. The elder son is Major in the Devonshire Regiment, and the younger a member of the Irish Bar."
+- Retirement (machine text): resigned 10 Oct 1879; lived at Fort William Park, Belfast; declined a knighthood 1880.
+
+##### The note in Miller, 1863 (D, page image)
+W. A. Miller, Elements of Chemistry, Part I, Chemical Physics, 3rd ed. (advertisement dated August 1863), pp. 328-329: https://archive.org/details/elementschemist12millgoog/page/n350/mode/1up and /n351 .
+"Andrews has recently observed, that on partially liquefying carbonic acid by pressure alone, in his apparatus, and gradually raising at the same time the temperature to 88°, the surface of [p. 329] demarcation between the liquid and gas became fainter, lost its curvature, and at last disappeared. The space was then occupied by a homogeneous fluid, which exhibited, when the pressure was suddenly diminished or the temperature slightly lowered, a peculiar appearance of moving or flickering striæ throughout its entire mass. At temperatures above 88°, no apparent liquefaction of carbonic acid or separation into two distinct forms of matter could be effected, even when a pressure of 300 or 400 atmospheres was applied. Nitrous oxide gave analogous results.*"
+Footnote: "* Information by letter from Dr. Andrews." The degrees are Fahrenheit (Andrews 1869 writes "88° Fahr.").
+- Conflict of wording: the 1869 quotation and the Memoir p. 337 version differ slightly from Miller's print (no "in his apparatus" in 1869; p. 337 uses the present tense; p. 337 gives Miller p. 329).
+- Do not use the 4th edition (it prints a Celsius figure).
+
+##### Second Bakerian Lecture, 1876, "On the Gaseous State of Matter" (D, machine text; Memoir reprint No. XLIX, pp. 418ff; Phil. Trans. 1876, part 2, p. 421)
+- Page numbers below are pages of the 1889 reprint.
+- Apparatus essentially as before; greatest pressure 500 atmospheres.
+- Mercury does not absorb air or CO2: 43.94 against 44.00 atm after 5 days; liquefaction pressure at 8.41 C was 43.92 atm (November) and 43.95 atm (1 January).
+- p. 426: "It is with regret that I am still unable to give the true pressures which correspond to the indications of the air-manometer."
+- p. 427: "In the absence of precise data, I have not attempted in this paper to correct the indications of the air-manometer so as to reduce them to true pressures. We shall see hereafter that up to 250 atmospheres there is good reason for believing that the deviations of the air-manometer from true pressures are not considerable, or such as to interfere with any general conclusions."
+- The later argument for 250 atm that this sentence promises was NOT FOUND by text search. p. 428 (machine text): Regnault measured compressibility "at 3°" up to 27 atmospheres (on p. 427-428).
+- Isothermals at 6.5, 64, 100 C, compared with 31.1, 35.5, 48.1 C of 1869. Text search found no new determination of the critical temperature (not read page by page). No mixtures in this lecture: they are in the 1875 preliminary notice (No. XLVII) and the posthumous No. L (1886), Memoir pp. liii-liv.
+- Comptes rendus, 9 Aug 1875, quoted in Memoir p. lviii (page image): "Dans toutes ces expériences, les pressions ont été mesurées au moyen du manomètre à air ou à hydrogène. Ces indications doivent sans doute subir des corrections importantes ; de nouvelles expériences sont en préparation pour mesurer directement au moyen d'une colonne de mercure les effets de la compression sur les gaz ; elles permettront de pousser la pression jusqu'à 500 et 1000 atmosphères." (All pressures were measured with the air or hydrogen manometer. The readings must no doubt receive important corrections; new experiments with a mercury column are in preparation, up to 500 and 1000 atmospheres.)
+
+#### 2. James Thomson
+
+Source: Collected Papers (1912), ed. Larmor and J. Thomson, https://archive.org/details/collectedpapersi00thomrich . Biographical sketch and Bottomley's obituary on roman pages (H/R). All machine text.
+
+##### Life (not already in LIVES.md)
+- p. xlvii (from OCR running heads): "married in Lurgan Church on December 28th, 1853" (Elizabeth Hancock); chair of Civil Engineering, Queen's College Belfast, 1857; three children; also engineer to the Belfast Water Commissioners.
+- between pp. xlix and lxiv (machine text): autumn 1861 insomnia, Andrews took his classes; summer 1870 daughter severely ill; 1872 Rankine died and William urged him to apply; Glasgow 1873 (George Fuller succeeded him at Belfast).
+- LL.D. Glasgow 1870, Dublin 1878; FRS 1877.
+- Obituary pp. xcvii-xcviii: "In 1888 his sight unfortunately began to fail"; resigned after session 1888-89. "In a single week Professor Thomson, his wife, and youngest daughter were all attacked with cold, which was quickly followed by inflammation of the lungs"; "Professor Thomson's death took place on the 8th of May, 1892." The daughter survived him three days, Mrs Thomson seven.
+
+##### The reflex curve
+- p. 276 (page image), editors' note before item 44 ("The Transition from the Liquid to the Gaseous State in Matter. (Unpublished notes.)"): "the idea of connecting the liquid with the gaseous state, by a continuous inflexional curve of transition, at temperatures below Andrews' critical point, originated with Prof. James Thomson. Very little had been published beyond the mere suggestion until the matter was taken up in detail in 1873 by van der Waals".
+- p. 276 (page image), second editors' note: the first small model is marked "Model cut out between June 6 and June 9, 1862"; "the other one, with a horn to represent the unstable region, is marked as \"Cut 9th May 1869.\"" A larger copy of the first was exhibited at South Kensington in 1876; Andrews showed the model at a Royal Institution lecture in 1871 (his Scientific Papers p. 340).
+- So a solid model on carbonic acid existed in 1862, seven years before the 1869 paper; the unstable "horn" is dated 1869.
+- p. 279 (page image), Proc. R. Soc., 16 Nov 1871 (item 45, from p. 278): "Now it will be my chief object in the present paper to state and support a view which has occurred to me, according to which it appears probable that, although there be a practical breach of continuity in crossing the line of boiling-points from liquid to gas or from gas to liquid, there may exist, in the nature of things, a theoretical continuity across this breach having some real and true significance."
+- p. 281 (page image): the reflex curve a b f e d c is drawn dotted on curves taken from Andrews's diagram; support from boiling by bumping. Superheating experiments of Donny and Dufour are cited (machine text).
+- Publication dates and models 1870-1872: see ch26-coexistence.md.
+
+##### Letters with Andrews
+- Printed: Andrews to J. Thomson, 5 Feb, 15 Apr, 16 Apr 1874 (pp. lxxi-lxxiii; see lives report). 16 April: "I am deep in the Dutch paper, and also fully occupied with my own results which I believe will turn out more important than I supposed. But I miss you sadly".
+- Letters of 1869-1873 on the reflex curve: NOT FOUND in the Collected Papers text. Also NOT FOUND in the Andrews Memoir (every OCR hit for "Thomson" looked at in a list; no such letter).
+
+##### William Thomson's part
+- On the reflex curve itself: NOT FOUND.
+- On the triple-point work (p. 309, page image): "In the month of last October (October, 1872) I explained to my brother, Sir William Thomson, the nature of that contemplated quantitative calculation"; William "noticed that the desired quantitative relation could be obtained very directly and easily from a simple formula".
+- "Both James Thomson and his brother took the keenest interest in Andrews' work" (p. lix, H).
+- June 1876, South Kensington loan exhibition: "the model surface to illustrate Dr Andrews' experiments on carbonic acid" (p. lxxiv).
+
+#### 3. Forerunners
+
+##### Cagniard de la Tour (D, page image)
+Scans: t. 21 https://archive.org/details/s3id13207890 ; t. 22 https://archive.org/details/s3id13207900 . His degrees are Reaumur (C = 1.25 x R).
+
+(a) "Exposé de quelques résultats obtenus par l'action combinée de la chaleur et de la compression sur certains liquides, tels que l'eau, l'alcool, l'éther sulfurique et l'essence de pétrole rectifiée. Par M. le Baron Cagniard de La Tour." Annales de chimie et de physique 21 (1822), pp. 127-132, dated "Paris, le 12 août 1822" (/page/n130/mode/1up).
+- p. 127: "En y réfléchissant, il m'est venu à la pensée que la dilatation d'un liquide volatil avait nécessairement une limite au-delà de laquelle ce liquide devait, malgré la compression, passer à l'état de vapeur, pour peu que la capacité de l'appareil permît à la matière liquide de s'étendre au-delà de son maximum de dilatation." (A volatile liquid's expansion must have a limit beyond which, in spite of compression, it passes to vapour, if the vessel lets it expand past that maximum.)
+- Method: thick gun-barrel digester with a flint ball; then glass tubes. p. 128: the ball "semblait bondir à chaque percussion, comme s'il n'avait plus existé de liquide dans le canon". "La même expérience répétée avec de l'eau n'a pu réussir qu'imparfaitement à cause de la haute température qu'il a fallu employer".
+- pp. 128-129, alcohol in a glass tube about 2/5 full: "Le liquide, après être parvenu à-peu-près au double de son volume primitif, a disparu complètement, et s'est converti en une vapeur tellement transparente que le tube semblait être tout-à-fait vide; mais en le laissant refroidir un moment, il s'y est formé un nuage très-épais, après lequel la liqueur a reparu dans son premier état." (At about twice its first volume the liquid vanished into a vapour so transparent that the tube seemed empty; on cooling a thick cloud formed, then the liquid came back.)
+
+(b) "Supplément au Mémoire de M. Cagniard de la Tour, imprimé page 127 de ce Cahier des Annales", t. 21, pp. 178ff (/page/n181/mode/1up).
+- pp. 179-180, ether: air column 528 mm reduced to 14 mm, "ce qui indiquerait une pression de 37 à 38 atmosphères". p. 180: "à cet état de vaporisation, il exerce une presssion de 37 à 38 atmosphères" (triple s in the print).
+- p. 180, alcohol of 36 degrees: column 476 mm to 4 mm, "une pression de 119 atmosphères", in a space a little under three times the first volume.
+- p. 181: "l'éther exigeait pour cette réduction 160 degrés de chaleur, et l'alcool 207." (200 C and 258.75 C.)
+- p. 182 (machine text): water with a little sodium carbonate vaporised completely "à une température peu différente de celle du zinc fondant ... dans un espace à-peu-près quadruple de son volume primitif" (near the melting point of zinc, in about four times its volume). No pressure for water.
+
+(c) "Nouvelle Note de M. Cagniard de Latour, sur les Effets qu'on obtient par l'application simultanée de la chaleur et de la compression à certains liquides", t. 22 (1823), pp. 410ff (/page/n411/mode/1up).
+- p. 411 table, ether (7 parts liquid, 20 parts vapour space): 80 R, 5.6 atm; 150 R, marked "Etat de vapeur", 37.5 atm; 260 R, 130.9 atm.
+- p. 414: "Dans la première expérience, l'éther a passé à l'état de vapeur à 150 degrés, et a produit une pression de 37 atmosphères."
+- p. 414: "Le sulfure de carbone, qui est à-peu-près aussi volatil que l'éther, n'a passé cependant à l'état de vapeur qu'à 220 degrés avec une pression d'environ 78 atmosphères".
+- CONFLICT: ether vaporises at 160 R in the 1822 supplement, 150 R in the 1823 note (200 C against 187.5 C).
+- p. 413 table, carbon disulphide (8 parts liquid, 20 vapour; page image): 210 R, 66.5 atm; then the label "État de vapeur."; then 220 R, 77.8 atm. The label and the p. 414 remark agree on 220 R. CONFLICT: Miller 1863 p. 328 (table in F) puts the "disappeared" mark on 66.5 atm, 504.5 F (= 210 R), one row early.
+
+##### Faraday 1845 (D)
+"On the Liquefaction and Solidification of Bodies generally existing as Gases", Phil. Trans. 135, pp. 155-177; received 19 Dec 1844, read 9 Jan 1845. https://archive.org/details/s3id13528810 (p. 155 = /page/n176, p. 171 = /page/n192).
+- p. 155 (page image): he renewed the work because of the molecular constitution of gases, "which may be expected, according to the indications given by the experiments of M. Cagniard de la Tour, to pass by some simple law into their liquid state", and "the hope of seeing nitrogen, oxygen, and hydrogen, either as liquid or solid bodies".
+- p. 171 (page image): no liquefaction in the solid carbonic acid bath in vacuo: hydrogen at 27 atm, oxygen 27, nitrogen 50, nitric oxide 50, carbonic oxide 40, coal gas 32.
+- p. 171 (page image): "M. Cagniard de la Tour has shown that at a certain temperature, a liquid, under sufficient pressure, becomes clear transparent vapour or gas, having the same bulk as the liquid. At this temperature, or one a little higher, it is not likely that any increase of pressure, except perhaps one exceedingly great, would convert the gas into a liquid. Now the temperature of 166° below 0°, low as it is, is probably above this point of temperature for hydrogen, and perhaps for nitrogen and oxygen". (Degrees Fahrenheit.)
+- p. 166 (page image): "I am inclined to think that at about 90° Cagniard de la Tour's state comes on with carbonic acid. From Thilorier's data we may obtain the specific gravity of the liquid and the vapour over it at the temperature of 86° Fahr., and the former is little more than twice that of the latter; hence a few degrees more of temperature would bring them together". (90 F = 32.2 C.) Same page: his vapour pressure of carbonic acid at 32 F is 38.50 atm; he cites Thilorier 73 atm at 86 F.
+- pp. 176-177 (machine text): ether takes up the state between 37 and 38 atm; more volatile bodies bear higher pressure without it.
+- pp. 157-158 (machine text): the Cagniard de la Tour condition "which comes on with liquids at a certain heat, may have its point of temperature for some of the bodies to be experimented with, as oxygen, hydrogen, nitrogen, &c., below that belonging to the bath of carbonic acid and ether; and, in that case, no pressure which any apparatus could bear would be able to bring them into the liquid or solid state."
+- p. 157 (machine text) defines his gauge atmospheres: an air gauge, "ten or twenty atmospheres" means air compressed to 1/10 or 1/20 of its bulk.
+
+##### Faraday 1823 (D, machine text)
+"On fluid Chlorine", Phil. Trans. 113, pp. 160ff, read 13 March 1823; "On the condensation of several gases into liquids", pp. 189ff, read 10 April 1823. https://archive.org/details/s3id13528590
+- p. 189: "I had the honour, a few weeks since, of submitting to the Royal Society a paper on the reduction of chlorine to the liquid state." (The OCR prints "X" for "I"; check the image.)
+- p. 193 (machine text): carbonic acid "vapour exerted a pressure of 36 atmospheres at a temperature of 32°" (F; OCR "320"). He reports that its tubes produced more, and more powerful, explosions than the other substances.
+
+##### Faraday's letter to Whewell, 1844
+NOT FOUND. Text search for "Cagniard" found nothing in Bence Jones, Life and Letters of Faraday, vol. 2 (archive.org lifelettersoffar02joneuoft) or in Todhunter, William Whewell, vol. 2 (williamwhewelld03whewgoog). Machine text only; the books were not read.
+
+##### Thilorier 1835 (D, web transcription, read through a search excerpt and the Wikisource Page view; the printed page was not seen)
+"Propriétés de l'acide carbonique liquide", read 5 October 1835, Comptes rendus 1, pp. 163ff: https://fr.wikisource.org/wiki/Comptes_rendus_de_l%E2%80%99Acad%C3%A9mie_des_sciences/Tome_1%2C_1835/5_octobre . Also Annales de chimie et de physique 60, pp. 427-431: NOT OPENED (no scan of volume 60 found on archive.org).
+- "Ce gaz liquéfié présente le fait étrange et paradoxal d'un liquide plus dilatable que les gaz eux-mêmes ; de 0° à +30° centigrades, son volume s'augmente de 20 à 29 [...] sa dilatation est quatre fois plus grande que celle de l'air, qui de 0° à +30° centigrades, ne se serait dilaté que de 30/267, tandis que la dilatation de l'acide carbonique liquide, ramenée à la même échelle, est de 116/267." (This liquefied gas is a liquid more expansible than gases: from 0 to 30 C its volume goes from 20 to 29, four times the expansion of air.)
+- "De 0° centigrade à +30°, la pression de la vapeur fournie par le gaz liquéfié s'élève de 36 atmosphères à 73". Also: "à +30° centigrades" the pressure computed from the vapour density would be 130 atm, the manometer shows 73. Liquid specific gravity 0.90 at -20 C, 0.83 at 0 C, 0.60 at +30 C. A tube two thirds full of liquid at 0 C is entirely full at +30 C ("à cette température le tube se trouve en entier rempli par le liquide").
+
+##### Natterer 1855 (D, page image)
+"Gasverdichtungs-Versuche; von Dr. J. Natterer", Poggendorffs Annalen 94, pp. 436ff (from Wien. Sitzungsber. 1854, 12, p. 199). https://archive.org/details/bub_gb_wR4AAAAAMAAJ/page/n470/mode/1up
+- p. 436: the experiments "haben es beinahe zur Gewifsheit gemacht, dafs man durch die blofse Anwendung des mechanischen Druckes kaum das gewünschte Ziel [...] je erreichen wird" (it is nearly certain that pressure alone will hardly ever turn the permanent gases liquid or solid).
+- p. 445, table "Atmosphärische Luft" (/page/n481), volumes of air at 1 atm held / pressure in atm: 46/46, 56/56, 66/66, 76/76, 86/86, 96/96, 106/107, 116/118, 156/162, 206/217, up to 726/2790.
+- No temperature is printed with the table. Friction of the pressure pin is about 10 atm (p. 439, machine text) and Natterer claims no sharp accuracy (p. 437, machine text).
+- CONFLICT OF SIGN: his 106 volumes need 107 atm, so by this table the air gauge reads LOW by about 1 percent (pv/p1v1 = 1.009). Amagat's falling pv says it reads HIGH (below). Rows 46 to 96 show no deviation at all, which the 10 atm friction can hide. Andrews's sentence "one atmosphere when the pressure attains 107 atmospheres" gives no sign.
+
+#### 4. The air manometer
+
+##### What Andrews says
+- 1869, pp. 579-580 (machine text): he does not reduce the air-gauge readings to true pressure; deviation "corresponds, according to the experiments of REGNAULT, to an apparent error of a little more than one-fourth of an atmosphere at a pressure of twenty atmospheres, and according to those of NATTERER, to an approximate error of one atmosphere when the pressure attains 107 atmospheres. These data are manifestly insufficient". Also the capillary's change of capacity under pressure is not known.
+- 1875 and 1876: see section 1 (still no correction; 1876 judges the deviation not considerable up to 250 atm).
+
+##### Amagat 1880 (D, page image)
+"Mémoire sur la compressibilité des gaz à des pressions élevées", Annales de chimie et de physique (5) 19 (March 1880). Table "Air", p. 375: https://archive.org/details/s696id13665350/page/n374/mode/1up . pv in his own units:
+| atm | 31.67 | 45.92 | 59.53 | 73.03 | 84.21 | 94.94 | 110.82 |
+|---|---|---|---|---|---|---|---|
+| pv | 26968 | 26908 | 26791 | 26789 | 26778 | 26792 | 26840 |
+- Temperature: for nitrogen he states about 22 C (75-430 atm) and 15 C (24-75 atm), p. 370 (machine text). No separate statement for air was found.
+- The table starts at 31.67 atm, so it gives no ratio to 1 atm by itself.
+- Regnault's own memoir: NOT OPENED. Amagat 1893: NOT OPENED (no scan found by the archive.org search).
+
+##### Correction with uncertainty (our estimate; no source prints it)
+True pressure = Z x gauge reading, Z = pv(p)/pv(1 atm). Natterer is left out (conflict of sign, friction). The sign (Z < 1) comes from Amagat's falling pv.
+1. Z at 20 atm = 1 - 0.25/20 = 0.987 (size of Regnault's deviation as quoted by Andrews).
+2. Z at 31.67 atm: between 0.980 (linear from 1 atm) and 0.988 (no further fall).
+3. Amagat ratios pv(p)/pv(31.67): 0.998 at 46, 0.993 at 60-95, 0.995 at 111 atm.
+4. So Z = 0.973 to 0.986 from 46 to 111 atm.
+Recommended: Z = 0.980 +/- 0.007. The gauge reads high by 1.4 to 2.7 percent: a reading of 75 atm means 73.5 +/- 0.5 atm. Not included: capillary deformation; air-tube temperature 8.63-16.23 C against Amagat's 15 C (expected small; not calculated). NOT checked against a modern equation of state for air.
+
+##### Critical temperature: Andrews 30.92 C against later values
+- Andrews 1869, p. 583: 30.92 C (coexistence report).
+- Amagat, Comptes rendus 114 (16 May 1892), paper from p. 1093, values on p. 1096 (D, page image): "T = 31°,35, H = 72atm,9, D = 0,464." https://archive.org/details/comptes-rendus-hebdomadaires-academie-des-sciences_1892-05-16_114_20/page/n7/mode/1up . A follow-up is in the issue of 7 June 1892 (machine text, not quoted).
+- Today (web page): 304.18 K = 31.03 C (Suehiro, Nakajima et al. 1996, uncertainty 0.04 K), listed at https://webbook.nist.gov/cgi/cbook.cgi?ID=C124389&Units=SI&Mask=4 .
+- Andrews is 0.11 C below the 1996 value and 0.43 C below Amagat.
+
+
+## Report 47.3. `late-science.md`
+
+STATUS: COMPLETE
+
+### Chapter 26, late source research: Clausius, Horstmann, Mendeleev, Maxwell, Regnault
+
+#### 1. Clausius 1870, Bonn, the war, the word, the English translation
+
+**The word (D, page image).** Annalen 141 (1870) p. 125, https://archive.org/details/sim_annalen-der-physik_1870_141_9 (scan copy: claude/s/ch26/equation/c125.jpg): "Wir wollen daher den Mittelwerth, welchen diese Größe während der stationären Bewegung des Systems hat, nach dem lateinischen Worte vis, die Kraft, das Virial des Systems nennen." = We therefore call the mean value of this quantity during the stationary motion, after the Latin word vis, force, the virial of the system. Theorem, same page, italic: "Die mittlere lebendige Kraft des Systems ist gleich seinem Virial." ("lebendige Kraft" here is the sum of m v²/2.)
+
+**English translation (D, page image).** "XVI. On a Mechanical Theorem applicable to Heat. By R. Clausius", Philosophical Magazine, ser. 4, vol. 40 (1870), from p. 122. https://archive.org/details/londonedinburghd440lond (p. 122 = /page/n135). Footnote, exact: "Translated from a separate impression communicated by the Author, having been read before the Niederrheinischen Gesellschaft für Natur- und Heilkunde, on June 13, 1870." No translator's name on p. 122; end of article not searched for one. English wording, p. 124 (machine text): "We will therefore give to the mean value which this magnitude has during the stationary motion of the system the name of Virial of the system, from the Latin word vis (force)." Theorem: "The mean vis viva of the system is equal to its virial."
+
+**Sitzungsberichte of the society, Jahrg. 1870, June: not opened.** Internet Archive search by title gave two items; the one with text (sitzungsbericht00westgoog) contains 1904 sittings. So no record of who else spoke or attended on 13 June 1870.
+
+**The later longer paper (D, page image of the head).** R. Clausius, "Ueber die Zurückführung des zweiten Hauptsatzes der mechanischen Wärmetheorie auf allgemeine mechanische Principien", Annalen 142 (1871), from p. 433, https://archive.org/details/sim_annalen-der-physik_1871_142_3 (leaf 96). Line under the title: "Aus d. Schriften d. Niederrhein. Gesells. f. Natur- u. Heilkunde vom Hrn. Verf. übersandt." It opens by restating the theorem of June 1870 and uses the virial toward the second law. Riecke lists it as 1870, 29 pp.
+Choice to check by the writer: other later papers on the virial itself, known only from Riecke's list (machine text), **not opened**: "Ueber einen neuen mechanischen Satz in Bezug auf stationäre Bewegungen" (1873, 25 pp.); "Ueber verschiedene Formen des Virials" (Poggendorff Jubelband, 1874, 13 pp.); "Ueber den Satz vom mittleren Ergal und seine Anwendung auf die Molecularbewegungen der Gase" (Ergänzungsband VII).
+
+**Bonn and the war (R, page image).** E. Riecke, "Rudolf Clausius. Rede gehalten am 1. December 1888", Abhandlungen Göttingen 35, https://archive.org/details/per_abhandlungen-der-koniglichen-gesellschaft-der_1889_35 . Würzburg 1867, Bonn 1869 (p. 30, machine text): "1869 nach Bonn, welchem er trotz lockender Anerbietungen von Strassburg und Göttingen treu geblieben ist."
+p. 31 (image, /page/leaf559): "Im Jahre 1870 liess er sich nicht abhalten, auf den Kriegsschauplatz zu gehen. Als Führer eines Nothhelferkorps der Bonner Studirenden entfaltete er Dank der Selbständigkeit seines Wesens und der Bestimmtheit seines Auftretens eine segensreiche Thätigkeit. Den grossen Entscheidungsschlachten bei Mars La Tour und Gravelotte wohnte er persönlich bei Verwundete vom Schlachtfelde schaffend und ihre Leiden lindernd. Leider brachte er selbst eine ernstere Verletzung des Knies in die Heimath zurück, an deren Folgen er jahrelang litt."
+= In 1870 he did not let himself be held back from going to the theatre of war. As leader of a volunteer first-aid corps of Bonn students he did beneficial work. He was present at the decisive battles of Mars-la-Tour and Gravelotte, carrying wounded from the field and easing their suffering. He brought home a serious knee injury, from whose effects he suffered for years.
+Notes: the print does not say "wounded" or give how the knee was hurt. The two battles (August 1870) are after the lecture of 13 June; this dating of the battles is general knowledge, not from the page.
+
+#### 2. Clausius 1880
+
+Source (D, page images): R. Clausius, "Ueber das Verhalten der Kohlensäure in Bezug auf Druck, Volumen und Temperatur", Annalen der Physik und Chemie, Neue Folge 9 (1880), pp. 337-357. https://archive.org/details/sim_annalen-der-physik_1880_9_3 (image URL https://archive.org/download/sim_annalen-der-physik_1880_9_3/page/nN_w1000.jpg ; N = page - 337 up to p. 349, N = page - 335 from p. 355). Head, p. 337 (image): "(Vorgetragen auf der 52. Versammlung deutscher Naturforscher und Aerzte am 19. Sept. 1879.)" = lectured at the 52nd meeting of German naturalists and physicians on 19 Sept. 1879.
+
+**Equal-area rule: yes, stated with his own argument.** p. 355 (image): Maxwell, Theory of Heat p. 125, early editions: "nun sagt Maxwell, diejenige Lage der Geraden, bei der diese Differenz ein Maximum sei, sei die richtige. In der vierten Auflage seines Buches aber ist diese Stelle geändert und die Lage der horizontalen Geraden unbestimmt gelassen. Man muss daher wohl annehmen, dass Maxwell seine frühere Ansicht über diesen Punkt später wieder aufgegeben hat." = Maxwell says the right line is the one for which the energy difference of the end states is a maximum; the 4th edition changes the passage and leaves the line undetermined; one must assume Maxwell gave up the view. Then he quotes van der Waals p. 121 and says the question "darf ... als eine noch offene angesehen werden" (may be seen as still open) and offers his own answer.
+
+p. 356 (image): reversible cycle abcde and back along ea; integral of dQ/T = 0 at constant T, so integral of dQ = 0 and the external work cancels. "Diese beiden Flächenräume müssen somit, um für die Gesammtarbeit den Werth Null zu geben, unter einander gleich sein." = These two areas must therefore be equal to each other, so that the total work is zero.
+
+p. 357 (image), spaced type: "Der Druck des gesättigten Dampfes ist so gross, dass die äussere Arbeit, welche bei der Verdampfung geleistet wird, gleich derjenigen ist, welche geleistet werden würde, wenn der Stoff bei derselben Volumenzunahme homogen bliebe." = The pressure of saturated vapour is such that the external work done in evaporation equals that which would be done if the substance stayed homogeneous for the same increase of volume. Same page: James Thomson's drawn curve at 13,1° does not satisfy the condition (areas abca and cdec "augenscheinlich ungleich", evidently unequal). The curve from equation (7) "entspricht der obigen Bedingung mit hinlänglicher Genauigkeit" (satisfies it with sufficient accuracy).
+
+**CONFLICT / trap:** Clausius names Maxwell only for the energy-maximum statement of the book (and, p. 341 (image), for exchanging the axes of Andrews's figure). He does not name Maxwell's lecture of 1875 or Maxwell's equal areas in pp. 354-357 (images 355-357, machine text for 354; a search of the machine text of the article found no other Maxwell passage on the rule). The chapter says van der Waals 1880 credits "Maxwell and Clausius"; both statements can stand.
+
+**His equation**, p. 348, eq. (7) (image):
+
+p = R·T/(v − α) − c / (T (v + β)²)
+
+"worin R, c, α und β Constante sind". For CO2, pressure in atmospheres, unit volume = volume at 1 atm and freezing point, eq. (8): R = 1,00682/T0 = 0,003688; c = 2,0935; α = 0,000843; β = 0,000977. In kg/m² and m³ for 1 kg, eq. (9): R = 19,273; c = 5533; α = 0,000426; β = 0,000494. p. 349 (image): compared with Andrews at 6,5°, 64°, 100° (newer) and 13,1°, 31,1°, 48,1° (older).
+p. 344 and p. 345 (images): he writes van der Waals's equation from thesis p. 56 with a = 0,00874, b = 0,0023, and finds that it does not agree with Andrews's 1876 series even with changed constants.
+
+#### 3. Horstmann 1873
+
+Source (D, page images pp. 198, 199; rest in machine text): A. Horstmann, "Theorie der Dissociation", Annalen der Chemie und Pharmacie 170 (1873), from p. 192. https://archive.org/details/justusliebigsan01unkngoog , p. P = /page/n(P+416). Head p. 192: received 11 October 1873 (machine text reads "1878", an OCR error; the earlier report has 1873).
+p. 198 (image): "Ist T die absolute Temperatur und Z die Disgregation des Systemes".
+p. 199 (image): "Ist u das Volum eines Moleculargewichtes desselben, so findet man nach Clausius:" Z3 = Z'3 + AR lg(u/u0), "worin Z'3 die Disgregation derselben Gasmenge, wenn sie auf das Normalvolum u0 gebracht ist, R die Constante des G.—M. Gesetzes, auf ein Molecularvolum bezogen, und A das calorische Aequivalent der Arbeit bedeuten. Wenn also p der Druck des Gases ist, so hat man up = RT;"
+= If u is the volume of one molecular weight of the gas, then after Clausius ... where R is the constant of the Gay-Lussac–Mariotte law referred to one molecular volume and A the heat equivalent of work. So with p the pressure, up = RT.
+**Value of the constant:** no numerical value of R found on pp. 198-199 (image) or in the machine text of the article. Do not attribute a number to Horstmann.
+
+#### 4a. Mendeleev: funding, aim, helpers, September 1874
+
+**NEW: German report printed in 1874 (D, page images of p. 1454 (head), p. 1455 and p. 1456; the closing date is machine text).** A. Kuhlberg, "Sitzung der russischen chemischen Gesellschaft vom 12./24. September 1874", dated at the end St Petersburg 25 September 1874, Berichte der deutschen chemischen Gesellschaft 7 (1874), pp. 1454-1456, no. 418. https://archive.org/details/berichte-der-deutschen-chemischen-gesellschaft-vol-7-part-2 (p. 1455 = /page/leaf508). This replaces "later transcripts only" in the earlier report for the Chemical Society session.
+p. 1455: "Hr. D. Mendelejeff erläutert eine allgemeine Formel für Gase, die auf Grund der beiden Gesetze von Mariotte, Gay-Lussac und Avogadro abgeleitet wird."
+= Mr D. Mendeleev explains a general formula for gases, derived from the two laws of Mariotte, Gay-Lussac and Avogadro. ("beiden" = two, with three names, as printed.)
+Formula as printed: Y = M(C + F) / (P . V . Ai). The numerator letter reads F on the image; the legend defines M, T, P, V, Ai, C, Y and no F, so T is meant (inference, likely misprint). "M die Masse (das Gewicht in Milligrammes), T die Temperatur, P der Druck (im Metermaass der Quecksilbersäule), V das Volumen (in Litern), Ai das Moleculargewicht (H = 1 ...)", mean value for mixtures, air Ai = 28,836; C = 1/α "nähert sich" 273; Y "nähert sich dem Werthe 16000". He calls it "vollständiger und allgemeiner als die bekannte Formel Clapeyrons PV = K(C + T)" (more complete and more general than Clapeyron's known formula). He says Regnault observations that depart from Mariotte and Gay-Lussac show that the combination of the two can still hold.
+Second form: M = PV/(62(273 + T)) . Ai, "nur M ist in Kilogrammen ausgedrückt" (only M is in kilograms).
+p. 1455-1456: Mendeleev also answers H. Siljeström (Pogg. Ann. April and May 1874) on the compression of rarefied air, against his own work with Kirpichev ("Kirpitscheff"), citing Berichte 1874 p. 486 (not opened). Mendeleev's own article on Siljeström is Berichte 7, no. 390 (machine text only).
+The Physical Society session of 17/29 September 1874 is not in this report: first print not opened.
+
+**Aim and funder, his own words (D for the statement, R for the past years; page images).** D. de Mendeleef, "Mendeleef's Researches on Mariotte's Law", Nature 15, https://archive.org/details/paper-doi-10_1038_015455b0 (pp. 455-457) and https://dbc.wroc.pl/Content/14890/PDF/16745.pdf#page=14 (pp. 498-500).
+- p. 455: "Special reasons which I have explained in the Russian Journal of Artillery (August, 1872), urged me to undertake new researches on this law." (that article: not opened)
+- p. 499-500: "My aim is to be able to furnish some experimental data which will permit of judging of the form of that function. This work requires many new processes, measuring apparatus of a high degree of precision, many varied arrangements as well as experienced assistants. That idea has secured me the protection of His Imperial Highness the Grand Duke Constantine and the support of the Imperial Russian Technical Society."
+  "That function" = the extra terms in p and a in the second member of apv = 845(273 + t)m.
+- The print gives no sum of money and no year of the grant.
+**Helpers (same letter):** Kirpitcheff (p. 456: "Michel Kirpitcheff, whose death is a sensible loss to Russian science"; spelled Kirpitchoff on p. 498), Hemilian (pp. 456, 498), Mlle. Goutkovsky (p. 457, capillary depression of mercury), M. Bogusski (p. 499), M. Kaiander (p. 500), M. Brauer, "our engineer" (p. 456, cathetometer telescopes).
+**His dates:** reasons printed 1872; first air experiments under 1 atm 1873 (p. 456); report to the Russian Chemical Society 1874, printed in the Bulletin of the St Petersburg Academy (p. 456); p. 498: "employed in this work more than three years without interruption"; book "On the Elasticity of Gases" only in Russian, "not having means sufficient to publish a translation" (p. 498).
+**Book of 1875:** not opened in this session (only Gallica is known; excluded for pictures; the earlier report has cropped fragments through a later host).
+
+#### 4b. Belfast, British Association, August 1874
+
+Source (D, machine text only, no page image checked): Report of the Forty-Fourth Meeting of the British Association (Belfast, 1874), https://archive.org/details/in.ernet.dli.2015.86045 .
+- President of the Association for 1874-75: Professor J. Tyndall. Andrews was a Vice-President of the Association (list "Officers and Council, 1874-75"). **Andrews was president of neither in 1874.** On the question "president of the chemical section or later of the Association": in 1874 Section B (Chemistry) President was Professor A. Crum Brown. (The list of section presidents shows Andrews presiding over Section B in 1871, Edinburgh. A later presidency of the Association (1876): the report that would show it was not opened.)
+- Section A (Mathematics and Physics): President Rev. Professor J. H. Jellett; J. Clerk Maxwell one of the Vice-Presidents. Section G (Mechanical Science): President Professor James Thomson.
+- Section A, under "Heat": "On the Latent Heat of Gases, By J. Dewar" (machine text, abstract follows the title; not read in full). James Thomson's listed paper near the Down geology papers is on the jointed prismatic structure of the Giant's Causeway, not on gases.
+- On gases and liquids, Section A: "Professor T. Andrews on Experiments at High Pressures": **title only**, no abstract found; in the machine text the heading is followed at once by the next title (p. near 22). Maxwell's listed paper is on the application of Kirchhoff's rules (electric circuits). Andrews also gave a gas-analysis note (gas from below the silt bed in Belfast) and an aspirator in Section B.
+- Van der Waals: not found in the machine text of the volume ("Waals" no hit). A discussion between Maxwell, Andrews and James Thomson: not found in the report.
+
+#### 5. Maxwell 1874 and 1875 on van der Waals
+
+**"Foremost" (D, page image).** J. Clerk-Maxwell, Nature 10, 15 October 1874, **p. 478**, right column, https://archive.org/download/paper-doi-10_1038_010477a0/paper-doi-10_1038_010477a0.pdf : "M. Van der Waals, in entering on this very difficult inquiry, has shown his appreciation of its importance in the present state of science; many of his investigations are conducted in an extremely original and clear manner; and he is continually throwing out new and suggestive ideas; so that there can be no doubt that his name will soon be among the foremost in molecular science." Next sentence: "He does not, however, seem to be equally familiar, as yet, with all parts of the subject, so that in some places, where he has borrowed results from Clausius and others, he has applied them in a manner which appears to me erroneous." Reprint: Scientific Papers II, p. 409 (machine text; it spells "shewn").
+
+**"Low-Dutch" (D, page image).** Maxwell, "On the Dynamical Evidence of the Molecular Constitution of Bodies", Nature 11, 4 March 1875, **p. 359**, https://archive.org/download/paper-doi-10_1038_011357a0/paper-doi-10_1038_011357a0.pdf : "The molecular theory of the continuity of the liquid and gaseous states forms the subject of an exceedingly ingenious thesis by Mr. Johannes Diderik van der Waals, a graduate of Leyden. There are certain points in which I think he has fallen into mathematical errors, and his final result is certainly not a complete expression for the interaction of real molecules, but his attack on this difficult question is so able and so brave, that it cannot fail to give a notable impulse to molecular science. It has certainly directed the attention of more than one inquirer to the study of the Low-Dutch language in which it is written." Reprint: Scientific Papers II, p. 426 (spells "Diderick"). Note: the words are "the study of the Low-Dutch language", not "learning" it.
+The same page has the equal-area sentence: the line B F "cuts off equal areas from the curve above and below".
+
+**The b correction and the factor.** The printed calculation found is the one in the 1874 review, p. 480 (SP II pp. 413-414): van der Waals's b is "four times the volume of the molecules"; Maxwell objects that in Clausius's theorem p and V are not "subject to correction" and gives pV = (1/3)Σ(m v²){1 - 2 log(1 - 8ρ/σ + 17ρ²/σ² - &c.)} (formula as in the earlier report ch26-equation.md, image checked there). He writes: "The form of this equation is quite different from that of M. Van der Waals, though it indicates the effect of the impulsive force in increasing the pressure". He prints no derivation and names no factor of his own.
+**A later calculation by Maxwell: not found** in the machine text of Scientific Papers II (every "Waals" hit read: review, 1875 lecture, "Atom", "Capillary Action"). Scientific Letters and Papers III (loan only) and later editions of Theory of Heat: not opened. Do not write that Maxwell later gave a different factor.
+
+#### Added to 5: earlier Maxwell mention, Nature, 18 June 1874 (D, page images)
+
+J. Clerk Maxwell, "Plateau on Soap-Bubbles" (review), Nature 10 (18 June 1874), pp. 119-121; the passage is on p. 120. https://archive.org/details/paper-doi-10_1038_010119a0
+
+"M. van der Waals, whose academic thesis, \"Over de Continuiteit van den Gas- en Vloeistoftoestand,\"* is a most valuable contribution to molecular physics, has attempted to calculate approximately the thickness of the stratum within which this continuous change of energy is accomplished, and finds it for water about 0·0000003 millimetre." Footnote: "Leiden, A. W. Sijthoff, 1873."
+
+This is about four months before the review of 15 October 1874. It is the earliest Maxwell mention found in this research; no wider search for an earlier one was made. Reprint: Scientific Papers II p. 396 (machine text).
+
+#### 6. Regnault data in the thesis (pp. 60-75)
+
+Thesis: https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf (PDF page = printed + 12; page images pp. 64, 73-75 checked; others text layer).
+**The print of Regnault:** van der Waals cites "Mém. de l'Acad." XXI (pp. 110, 112, 115, 116, 180, 182, 394) and XXVI (p. 571). XXI is the 1847 volume (Clausius 1880 p. 337 footnote: "Regnault, Mém. de l'Acad. des sciences. 21. 1847.", machine text). XXVI p. 571 is used for air.
+
+**CO2, p. 64 (image):** α_p of CO2 at 1 atm "= 0,0036856 1) en α_p = 0,003695 2)", footnotes "Mém. XXI, pag. 112" and "Mém. XXI, pag. 182". With unit pressure 1 m of mercury and unit volume that of 1 kg at 0° under it, a comes out: at 0,758 m a = 0,0099 and 0,0125 (two methods); at 0,901 a = 0,0103; 1,742: 0,013; 3,589: 0,015. (These a values are van der Waals's, from Regnault's α_p.)
+p. 65 (machine text): he cannot explain the large differences, and states that a = 0,0115 will explain the whole behaviour of CO2.
+p. 74, § 46 (image): from "een reeks onderzoekingen van regnault over α_v bij zeer verschillende drukkingen" (a series of Regnault's investigations on α_v at very different pressures) he takes a = 0,0115 "en dus" b = 0,003 as most probable. No page reference and no table of CO2 α_v values on p. 74. The small table at the top of p. 74 (α_p 3665...3709; α_v 3670...3724) belongs to the air discussion at t = 100°, **not CO2**.
+p. 75 (image): Regnault's CO2 observations reach at most 27 atmospheres; Andrews above 110 atmospheres (already in the earlier report). Andrews cited from "Pogg. Ann. Erganzungsband V, Stück I, pag. 64".
+
+Also p. 121 (text layer): CO2 saturation pressure from "regnault (Mém. de l'Acad. XXVI, pag. 623)", 36 atmospheres.
+
+**Regnault's own print: not opened.** Internet Archive searches that returned results found no copy of Mémoires XXI (one first search returned an error). It was not checked whether tome I of the "Relation des expériences" (1847) is the same print. the one "Relation des expériences" scan there (relationdesexpr00regngoog) is a different volume (it cites "tome II"; the two CO2 coefficients were not found on CO2 pages in its machine text). Gallica not used.
+
+#### Added to 4a: formulas in Nature p. 499 (image)
+
+"that of Boyle and Marriotte, pv = const.; that of Gay Lussac, v_t = v0(1 + αt); and that of Ampère and Gerland av/m = const. (a being the molecular weight, and m the mass)", then "apv = 845 (273 + t) m", "where a is the atomic weight (H = 1), p the pressure in kilograms per square metre, v the volume in cubic metres, m the weight in kilograms, t the centigrade temperature. This is, however, only a first approximation."
+
+#### Limits of this report
+
+- Horstmann: pp. 192-210 were viewed on page images; no numerical value of R is printed there. Receipt date p. 192: "(Eingelaufen den 11. October 1873.)"; end p. 210: "Heidelberg, September 1873."
+- Riecke p. 30 states that the personal account follows Clausius's son (R, machine text). Conflict: Riecke dates the long virial paper 1870; Annalen 142 is 1871.
+- Verhandlungen of the Westphalian society, vol. 27 (1870): not found on the Internet Archive.
+- Where German is transcribed "Größe" the print may have "Gröſse". "Gerland" in Nature p. 499 is as printed.
+
+- A refusal (HTTP 403) came from biodiversitylibrary.org and babel.hathitrust.org. No further request went to either.
+- Not opened: Sitzungsberichte 1870; Clausius's later virial papers of 1873, 1874, Ergänzungsband VII; Russian 1874 first prints; Mendeleev's book of 1875; Artillery Journal 1872; Regnault Mém. XXI; Maxwell, Scientific Letters III.
+
+STATUS: COMPLETE
+
+
+## Report 47.4. `late-261.md`
+
+STATUS: COMPLETE
+### Section 26.1: sources opened for this draft
+
+Access: IMG = page image read; MT = machine or web text.
+
+| What | Page and link | Access |
+|---|---|---|
+| Andrews 1869 (dates, apparatus, purity, formulas, tables I-VI and appendix, quotations) | pp. 575-590, https://www3.nd.edu/~powers/ame.20231/andrews1869.pdf | IMG |
+| Four misreadings in code/ch26/step6-checks/coexistence/andrews1869.csv (not edited; ep261 script corrects them): I row 2 delta_inverse 48.75 -> 48.76; I row 48.89 epsilon_inverse 80.96 -> 80.90; II row 1 delta_inverse 48.76 -> 46.70, epsilon_inverse 67.25 -> 67.26; V row 1 56.90 -> 56.80. figures.py and the table in chapter26.md carry the same errors. | pp. 581, 582, 585 | IMG |
+| Miller 1863 quotation | pp. 328-329, https://archive.org/details/elementschemist12millgoog/page/n350/mode/1up | IMG |
+| Andrews 1875 liquefaction pressures (air manometer) | Scientific Papers p. 385, https://archive.org/details/cu31924012212019/page/n470/mode/1up | IMG |
+| Proposed mercury-column apparatus, 1875 | Scientific Papers pp. 384-385 (leaves n469-n470) | p. 385 IMG, p. 384 MT |
+| Letter to Mrs. Andrews; Cumine and glass work | Memoir pp. xxxi, lii | IMG (xxxi), MT (lii) |
+| Life dates, resignation, death | Memoir pp. ix-xxviii and late-andrews.md | MT (secondary) |
+| Cagniard 1822 quotation and temperatures; 1823 note | Annales 21 pp. 127-129, 181; 22 p. 414 | IMG |
+| Faraday 1845 quotations and estimate of 90 F | Phil. Trans. 135 pp. 155, 166, 171 | IMG |
+| Thilorier 1835 (paraphrase only) | Comptes rendus 1, Wikisource | MT |
+| Natterer 1855 table. Sign: 106 volumes need 107 atm, so the true pressure is HIGHER than the air reading (Z = 1.009). late-andrews.md prints Z = 0.991 in one place and the plan uses the opposite sign. | Pogg. Ann. 94 p. 445 | IMG |
+| Amagat 1880 air table | Annales (5) 19 p. 375 | IMG |
+| Mendeleev 1861 definition | p. 11 | IMG |
+| Mendeleev 1861 numbers | pp. 5-8 | carried from the present section; earlier image check, not reread |
+| Saturation densities and pressures, Tc, rho_c | NIST WebBook fluid page C124389 (Span and Wagner 1996) | web data |
+| Critical temperature later values | Amagat CR 114 p. 1096; NIST listing of Suehiro et al. 1996 | late-andrews.md |
+
+Not used: dwc.knaw.nl; Gallica pictures.
+
+
+## Report 47.5. `late-262.md`
+
+STATUS: COMPLETE
+
+### Section 26.2, source work (2026-12-23)
+
+All pages below were read as page images.
+
+| Source | Pages | Link | What was read |
+|---|---|---|---|
+| Clausius, Annalen 141 (1870) | 124-130 | https://archive.org/details/sim_annalen-der-physik_1870_141_9 (leaf = p + 17) | cache files equation/c124-c130.jpg. Long s: "dafs", "läfst", "Gröfse" in print; the section writes ss. p. 126 prints "X dx + X dy + Z dz". |
+| Phil. Mag. ser. 4, 40 (1870) | 122, 124 | https://archive.org/details/londonedinburghd440lond (n135, n137) | footnote on the origin of the translation; theorem wording; p. 124 prints "Ydy" in the work equation. |
+| Riecke, Abh. Göttingen 35 | 30, 31 | https://archive.org/details/per_abhandlungen-der-koniglichen-gesellschaft-der_1889_35 (n558, n559) | Zürich, marriage 1859, Würzburg 1867, Bonn 1869; war 1870 and knee. |
+| Clausius, Annalen 142 (1871) | 433 | https://archive.org/details/sim_annalen-der-physik_1871_142_3 (n96) | title and opening; footnote cites the Bonn Sitzungsberichte of June 1870. |
+| Van der Waals, thesis 1873 | 3, 8, 9, 10 (PDF 15, 20-22) | https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf | purpose of the theorem; pairs; Green derivation with footnote (Beer, p. 15); pyramids; equations (9), (10). |
+| Nature 4 (10 Aug 1871) | 291 | cache file coexistence/jt_baas.pdf, PDF page 11 | report of James Thomson's Edinburgh paper of 3 Aug 1871. |
+
+Not opened: Sitzungsberichte of the Bonn society 1870; a source for the dates of Mars-la-Tour and Gravelotte (the section states none).
+
+
+## Report 47.6. `late-263.md`
+
+### Late source work, section 26.3 (2026-12-23)
+
+Access "image" = page image read by the writer of 26.3 on this date. Cache: claude/s/ch26/ (late-263/ holds the new pages).
+
+| Source | Pages | Access | Link |
+|---|---|---|---|
+| J. Thomson, Proc. R. Soc. 20 (1871), first print: received 4 July, read 16 Nov 1871, communicated by Andrews; figure on p. 4 | 1-8 | image | archive.org/details/proceedingso20187172roya/page/n18 to n25 (p = n - 17) |
+| Collected Papers (1912): models and editors | 276, 277 | image | archive.org/details/collectedpapersi00thomrich n385, n386 (leaf = p + 109) |
+| Same: notes of June 1862, note of 29 March 1868 (p. 327), note of 10 May 1869 | 321-325, 327, 329 | image | n430 to n438 (leaf = p + 109) |
+| Same: Edinburgh paper, triple point | 286, 287, 289 | image | n398 to n401 |
+| Nature 4 (10 Aug 1871), Section A | 291 | image | dbc.wroc.pl/Content/3106/PDF/3173.pdf#page=11 |
+| Van der Waals, thesis (1873) | 80, 81, 93 | image | PDF pages 92, 93, 105 |
+| Mendeleev, Annalen 141 (1870) | 618, 620-626 | image | leaf = p - 481 |
+| Same: Perry's account and Purser's speech | pp. li (machine text), lii, lix (image) | image | n56, n57, n64 |
+| Andrews, Phil. Trans. 159 (1869), 76 atm at 31 degrees | 587 | image | cache coexistence/andrews_13.jpg |
+| NIST WebBook critical temperatures: water 647 +- 2 K, diethyl ether 467 +- 2 K | - | web page text | webbook.nist.gov, ID C7732185 and C60297 |
+
+Findings: the first print of 1871 is open (the plan and the old section had only the 1912 reprint). The footnote on p. 3 is dated 28 July 1871.
+Not opened: Maxwell, Theory of Heat (1871), p. 125; British Association volume 1871, p. 30; Donny 1846; Dufour 1861; the Russian paper of 1860.
+
+
+## Report 47.7. `late-264.md`
+
+### Source work for section 26.4 (2026-12-23)
+
+#### 1. The thesis of 1873, page access
+
+Link: `https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=<p+12>` (preface V-VI = PDF 9-10, title = PDF 7).
+
+- Read as page images: title, V, VI, 1-3, 9-17, 19-26, 48-57, 100-106, 128.
+- Machine text of the scan only: 4-8, 18, 27-34, 46-47, 97-99, 126-127.
+- P. 21 (image): inside a convex mass the column is pulled with K + H/b. P. 22 (image): normal sections, K + (H/2)(1/R + 1/R1). P. 25 (image): 2 pi (x/b) psi(x) for the matter between tangent plane and sphere.
+- P. 57 (image): "Dat a niet van t afhangt, is volgens de beteekenis zeker. Ten minste zoo we die attractie niet de vreemde eigenschap willen toekennen, om een temperatuursfunctie te zijn. Maar omtrent b zijn we in dit opzicht niet zoo zeker." He neglects a possible expansion of the molecules with temperature.
+
+#### 2. Nobel lecture, 12 December 1910, page images
+
+*Les Prix Nobel en 1910*, own page numbers of the lecture. Scan: https://archive.org/details/lesprixnobel1908nobe (leaf = p. + 558).
+
+- P. 1: "Der erste Anstoss zu dieser meiner Lebensarbeit kam mir, als ich nach meinen Universitätsstudien Kenntnis nahm von einer Arbeit von CLAUSIUS (1857) über die Art der Bewegung, welche wir Wärme nennen."
+- P. 2: "Die Arbeit von CLAUSIUS war mir eine Offenbarung".
+- Pp. 2-3: "Ich hatte ursprünglich erwartet, dass einfach das Totalvolumen mit dem Gesamtvolumen der Moleküle verringert werden müsse, um das Volumen zu finden, das für die Bewegung übrig bleibt. Aber eine nähere Untersuchung zeigte mir bald, dass die Sache doch nicht so einfach ist. Zu meinem Erstaunen erkannte ich, dass die Grösse, womit das Volumen vermindert werden muss, veränderlich ist." This agrees with thesis pp. 48-49.
+- P. 3: on the law of the decrease of b: "Immer wieder frage ich mich selbst, gibt es einen bessern Weg? Eigentlich verfolgt mich diese Frage fortwährend, ich werde sie nie los, sie verfolgt mich sogar bis in meine Träume."
+- P. 13: he says that he determined the number of molecules "in einem Grammol" in the print of 1873. Thesis p. 105 gives a number for a cubic millimeter. Do not copy the lecture's wording into a claim about 1873.
+
+#### 3. Boltzmann, *Vorlesungen über Gastheorie*, II (1898), page images
+
+Scan: https://archive.org/details/vorlesungenber02bolt. Page address of the image: `https://archive.org/download/vorlesungenber02bolt/page/n<p+15>/mode/1up`.
+
+- P. 151, eq. (154), and p. 152, eq. (156): p + a/v^2 = (rT/v)(1 + b/v + 5b^2/(8v^2)). This is the source for the coefficient 5/8.
+- P. 154-155: "Uebrigens hat van der Waals mit seiner Formel einen so glücklichen Griff gethan, dass es Mühe kosten wird, durch die subtilsten Erwägungen eine Formel zu erhalten, die wesentlich brauchbarer wäre, als die von van der Waals gewissermaassen durch Inspiration gefundene."
+- P. 165: the terms of order b/v by the method of the collision virial were computed "zuerst" by H. A. Lorentz (Wied. Ann. 12, pp. 127 and 660, 1881); the terms of order b^2/v^2 by Jäger (Wien. Sitzungsber. II, 105, p. 15, 16 January 1896) and van der Waals (Amsterdam Academy, 31 October 1896); Jäger's value agrees with Boltzmann's, van der Waals's does not. This is Boltzmann's statement; the papers named were not opened.
+
+#### 4. Not opened
+
+Lorentz 1881; Jäger 1896; van der Waals 1896; Laplace, supplement to Book X; Quincke, Pogg. Ann. 137; Rijke's letter of 1865 (read in Kox p. 157).
+
+
+## Report 47.8. `late-265.md`
+
+STATUS: COMPLETE
+
+### Source work of section 26.5 (pages read on images, 2026-12-23)
+
+Thesis (T73): Leiden PDF, printed page + 12 = PDF page. https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf
+Images read at 90 to 100 dpi from the cached copy: printed pp. 57-59, 62-70, 73-82, 84, 86-90, 92, 96-99, 107-113, 117, 118, 121.
+Nobel lecture, English edition: https://www.nobelprize.org/uploads/2018/06/waals-lecture.pdf , pp. 256-258 (PDF pp. 3-5), images.
+
+#### Findings that correct or extend the plan
+
+- Critical temperature with a = 0.00874, b = 0.0023: 32.42 (alpha = 1/273), 32.44 (0.00366), 32.36 (0.00367), 32.27 (0.00368). Print 32.5 (p. 86).
+- Turning maxima 43.473 and 33.564 atm need alpha = 0.00366, not 1/273.
+- P. 57 to 63: as planned. P. 62 table uses the coefficient 0.0037438.
+- P. 70: the printed pressures 8.509, 15.694, 20.905 and the factor 2.87 give a ratio 1.1682, print 1.1673; a volume ratio near 2.861 would give it, not 2.868. No temperature printed; 3.3 degrees reproduces the pressures.
+- P. 86: a = 0.00835 printed, recomputed 0.0083; 191 atm (recomputed 190.5).
+- P. 87: short form 63.3 printed (recomputed 63.2), exact 63.5 printed (63.6).
+- P. 88: ether a = 0.027, b = 0.005 printed; formulas give 0.0338, 0.0058.
+- P. 89: CO2 liquid at p = 0, about -16 degrees; water 325 printed, 305 recomputed.
+- P. 90: a = 0.002812, b = 0.001976 (air).
+- P. 92: critical pressure of air 14.5 atm printed, 26.7 from the same constants.
+- P. 97: alcohol K = 2330 or 2050; CS2 2975.
+- P. 82: the printed roots at p = 0 carry a factor a^2 under the root sign that does not belong.
+- P. 96: K of air at the critical volume 24 atm printed; a/(3b)^2 = 80.0.
+- P. 99: alcohol 2070 at 13.1 degrees omits the factor 1 + alpha t.
+- P. 108: the thesis says that Joule and Thomson found cooling in all gases, hydrogen included. Not checked against their paper; his own formula with a = 0 gives warming.
+
+#### Not opened
+
+Regnault, Memoires XXI and XXVI; Cailletet, Les Mondes 1870; Joule and Thomson; Cagniard de la Tour; Maxwell, Theory of Heat; British Association 1871; Sydney Young.
+
+
+## Report 47.9. `late-266.md`
+
+### Section 26.6: source work of the writer
+
+STATUS: COMPLETE
+
+1. Andrews to James Thomson, 15 and 16 April 1874: page images read (archive.org collectedpapersi00thomrich, leaves n77, n78 = pp. lxxii-lxxiii).
+2. Maxwell's nitrogen condition can be tested with volumes only. Andrews 1869 p. 581 (image): liquefaction begins at 13.1 C with l = 220.3 on the scale 17000 = gas at 0 C, 760 mm, so saturated vapor density = 77.2 such units. Andrews 1886 (Scientific Papers No. L, pp. 461-464, images) Table II at 7.5 C, theta = 0.00272, share of CO2 3/7.05: 156 units, no liquid. Factor 2.0. This comparison is the book's own.
+3. Page images read for: Nature 10 pp. 477-480; Nature 11 p. 359; Nature 15 pp. 455-456, 498-500; Berichte 7 p. 1455; Horstmann p. 199; Mendeleev section 20 table (reproduction); Andrews Memoir pp. liv-lv; Andrews 1875 pp. 385, 392; Andrews 1886 pp. 457-471; Larmor pp. lxxi-lxxiii; Nobel lecture p. 256 (pp. 255 text layer).
+4. Machine text only: British Association report 1874; Horstmann p. 192.
+5. ch26/ep261.md, Table I: it prints 80.96 where the 1869 p. 581 image reads 1/80.90 (17000 x 1.048433 / 220.3 = 80.906), and 48.75 where the image appears to read 1/48.76. Not edited.
+
+
+## Report 47.10. `late-267.md`
+
+### Late source notes for 26.7 (2026-12-23)
+
+Access: IMAGE = page image viewed; MT = machine text of the scan.
+
+| Source | Page | Finding | Access |
+|---|---|---|---|
+| Maxwell, Nature 11, 4 March 1875, https://archive.org/details/paper-doi-10_1038_011357a0 | 357-359 | title, footnote "Feb. 18", figure letters A-G, the cycle, Gibbs | IMAGE |
+| Maxwell, Theory of Heat, 1871, https://archive.org/details/B-001-003-070 | 125-126 (PDF 146-147) | energy rule: the line where the difference of intrinsic energy is greatest | IMAGE |
+| same | 183-188 | no demonstration of the energy rule found | MT |
+| Theory of Heat, third edition 1872, https://archive.org/details/bub_gb_Z23vxaOhW0sC (leaf n140) | 125 | energy rule already replaced by the theory of exchanges | IMAGE |
+| Theory of Heat, fourth edition 1875, https://archive.org/details/theory-of-heat (PDF 142) | 125 | same text as 1872 | IMAGE |
+| Theory of Heat, 1877 printing | 125 | same text; "equal area" not found in the book | MT |
+| Van der Waals, thesis 1873, Leiden PDF (printed + 12) | 76, 82-83, 120-125 | constants; Donny, drops, -16 deg; the search for the line; his reason for doubt is the shape of the liquid surface | IMAGE |
+| Clausius, Ann. Phys. Chem. N.F. 9 (1880), https://archive.org/details/sim_annalen-der-physik_1880_9_3 (337 = n0, 348 = n11, 353 = n18 ... 357 = n22) | 337, 348, 353-357 | date of the talk; formula (7), constants (8); path "zum Theil labil" (354); editions of Maxwell (355); cycle (356); rule and table (357). The lecture of 1875 is not named on 353-357 | IMAGE |
+| Van der Waals, Die Continuitaet, transl. Roth, Leipzig 1881, https://archive.org/details/diecontinuittde00waalgoog (PDF = printed + 13) | 92 footnote, 125 | equal areas first stated by Maxwell; both proofs "nicht ueber jeden Zweifel erhoben"; derivation from Gibbs possible | IMAGE |
+| Andrews 1875 in Scientific Papers (1889), https://archive.org/details/cu31924012212019 (385 = n470, 386 = n471) | 384-386 | (384 = n469) corrections to true pressures not applied; seven pressures of liquefaction, air manometer; compressed air in Regnault's reservoir | IMAGE |
+| Lekner, Am. J. Phys. 50 (1982) 161-163, doi 10.1119/1.12877, copy at https://www.fuw.edu.pl/~pzdybel/lekner1982.pdf | 161-163 | closed form (7), (11)-(14); credits Gibbs through Donnan and Haas I (1936) p. 41, also Benson and Copeland 1955, Rowlinson 1958 | IMAGE |
+
+Not opened: second edition of Theory of Heat; Donny; Regnault's Memoires xxvi, 618 and 623; Donnan and Haas; the source of the 17 atm at -25.5 deg. No site refused a request.
+
+
+## Report 47.11. `late-268.md`
+
+### Section 26.8: source work of 2026-12-23
+
+Access: "image" = page image read; "machine text" = text of the scan.
+
+#### Van der Waals, papers of 1880 in the English translation
+*Physical Memoirs* 1, part 3, chapter XII, pp. 452-463, https://archive.org/details/physicalmemoirss1188unse (leaf n = printed page + 11). D (translation of the German translation).
+- Images: pp. 452-455, 457, 458, 460, 461, 462. Machine text: pp. 456, 459, 463.
+- p. 452: translator's footnote: chapters XII and XIII are the papers published in the Transactions of the Academy, Amsterdam, 1880.
+- p. 453: same curve for all bodies; found "after studying Gibb's Thermodynamic Surface"; valid only above 2b.
+- p. 454: reduced isothermal, "the 'specific' has disappeared". p. 455: two propositions.
+- pp. 456-457: Clausius's equation reduced with volume (v + beta): same vapor-pressure relation. Checked in the script; holds.
+- pp. 458-462: test on vapor pressures. Numbers that do not recompute: water ratios (printed 10.3, 10.2, 10, 9.8, 9.6; recomputed 10.43 to 9.53, six values); water temperatures of the first set about 1.8 K below the stated fractions; CO2 boiling example uses 73 atm (384 mm) against 72 atm over the table of p. 460.
+
+#### Kamerlingh Onnes, Communication 108 (scan of Proc. 11)
+PDF page = printed + 24 (185 = 215). Images read: pp. 168-177, 179-185. Not opened: p. 178 (only through late-waals.md).
+
+#### Nobel lectures
+- Van der Waals 1910, German, *Les Prix Nobel en 1910*, https://archive.org/details/lesprixnobel1908nobe: pp. 4-6 = leaves 562-564 (images). p. 6 prints 3/sqrt(2) b_g = 2,125 b_g (root: 2.121). The "(3/2)" of the English PDF is a fault of its text, not of the German print.
+- English edition pp. 256, 258, 264 (images), p. 263 (machine text).
+- Onnes 1913, *Les Prix Nobel en 1913*, lecture pp. 1 and 17, leaves 105 and 129 (images from late-waals).
+
+#### Other
+- Thesis 1873 p. 92 (image): the two Dutch sentences on the attraction of hydrogen.
+- Clausius 1880 p. 348 (image): equation (7) and constants (8).
+- Maxwell, *Nature* 11, p. 359 (image): equal areas and Gibbs on one page.
+- Kox (dbnl page, machine text of the web page): curtains quotation, p. 160.
+
+#### Not used, not opened
+- Dutch print of 1880 and everything at dwc.knaw.nl (not permitted). Therefore no "het specifieke, is weggevallen" and no month "September 1880".
+- Young, Dewar, Olszewski, Sajotschewsky, Faraday, Regnault papers; later helium constants; van der Waals June 1908.
