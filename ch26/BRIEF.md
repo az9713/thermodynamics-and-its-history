@@ -2,11 +2,13 @@
 
 The first version of this chapter was short. The rewrite brings it to the depth of Chapters 25 and 27 to 39. Section numbers, subjects and order stay.
 
-Read first, in this order: `CH26-PLAN.md`, last part "Rewrite of 2026-12-23": the page rules, your section in full, then overlaps, symbols, traps, source work and faults; then `ch26/CH26-FRAME.md` (symbols), your section in `ch26/chapter26.md` (the present reader text), then the rows of the reports that the plan names. The reports are `.ignore/step6/ch26/ch26-equation.md`, `ch26-coexistence.md`, `ch26-mendeleev.md`, `ch26-lives.md`. New reports of the rewrite: `.ignore/step6/ch26/late-waals.md`, `late-andrews.md`, `late-science.md`. Where the plan and a report differ, follow the plan. Defects that the reviews found (`ch26/REVIEW-A.md`, `REVIEW-B.md`, `FIXES.md`) must not return.
+Read first, in this order: `CH26-PLAN.md`, sections 1 to 10 for the background, then the plan of the rewrite in `CH26-REWRITE-A.md` (26.1 to 26.4 and page rules) or `CH26-REWRITE-B.md` (26.5 to 26.8, overlaps of the whole chapter): the page rules, your section in full, overlaps, symbols, traps, drawings and faults; then `ch26/CH26-FRAME.md` (symbols), your section in `ch26/chapter26.md` (the present reader text), then the rows of the reports that the plan names. The reports are `.ignore/step6/ch26/ch26-equation.md`, `ch26-coexistence.md`, `ch26-mendeleev.md`, `ch26-lives.md`. New reports of the rewrite: `.ignore/step6/ch26/late-waals.md`, `late-andrews.md`, `late-science.md`. Where the plan and a report differ, follow the plan. Defects that the reviews found (`ch26/REVIEW-A.md`, `REVIEW-B.md`, `FIXES.md`) must not return.
 
 The scans are in the temporary folder `claude/s/ch26/`; the plan has the file and the page offset of each source. If a page is gone, open it at the link of the report. If a site refuses a request, or a book is only on loan, do not go around it. No Gallica pictures.
 
 Source work of your section in the plan is yours. Write what you found, with page, link and access (image or machine text), in `.ignore/step6/ch26/late-26k.md`. If you cannot open a source, leave the claim out and say so in your report. Do not edit the reports of others.
+
+**Not permitted as a source:** text from `dwc.knaw.nl` (the site refused a request), also when a search tool shows it; this includes van Delft, *Freezing Physics*, and the scan of the 1880 treatise. Name the gap or use another source. Text from other sites that was read through a search tool may be used for life facts only, as "secondary, read through a search service", never as a word-for-word quotation. A value marked EST in the plan needs a source, or the text calls it an assumed value. A quotation marked MT needs the page image.
 
 ## What later chapters cite
 
