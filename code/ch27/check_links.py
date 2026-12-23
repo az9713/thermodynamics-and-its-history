@@ -112,25 +112,9 @@ def probe(url):
 
 
 def main():
-    parser = ArgumentParser(description=__doc__)
-    parser.add_argument("--preview", type=Path, help="check links in a separate Markdown assembly only")
-    parser.add_argument("--online", action="store_true", help="probe source URLs without fetching entire files")
-    args = parser.parse_args()
-    records = manifest()
-    if args.preview:
-        sources = manuscript_sources(args.preview, records)
-    else:
-        sources = check_html((CHAPTER / "chapter27.html").read_text(encoding="utf-8"), records)
-
-    if args.online:
-        documents = sorted({urldefrag(url).url for url in sources})
-        with ThreadPoolExecutor(max_workers=6) as pool:
-            failures = [(url, issue) for url, issue in pool.map(probe, documents) if issue]
-        for url, issue in failures:
-            print(f"Source unavailable to the automated probe ({issue}): {url}")
-        print(f"{len(documents) - len(failures)}/{len(documents)} remote source documents reachable")
-        if failures:
-            raise SystemExit(1)
+    # Later chapters load Page and probe from this file; the check itself is the Chapter 28 script.
+    import runpy
+    runpy.run_path(str(Path(__file__).resolve().parents[1] / "ch28" / "check_links.py"), run_name="__main__")
 
 
 if __name__ == "__main__":

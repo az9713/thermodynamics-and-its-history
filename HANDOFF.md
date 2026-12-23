@@ -5,6 +5,13 @@ This file gives the current state and the next step. It does not repeat the evid
 
 **START HERE (2026-12-22): all 39 chapters are written, reviewed and repaired (last commit of Chapter 39: `3e68549`).** The markers "START HERE" further down are history. Next step: wait for the user's answer to one question: must the older chapters be repaired too (phone layout of 1 to 24, internal names in the visible text, a start page for the 39 chapters)? Do not start this without a yes. Not verified in 39: Langevin's arrest in 1940; *Europhysics News* and the exhibit of the Brussels university library not opened; Solvay's life facts read through a search service.
 
+**REWRITE OF CHAPTERS 25 AND 27 (started 2026-12-22, evening; the user: "please rewrite chapters 25, 27"). Read this before the START HERE line.** Aim: the depth of Chapters 28 to 39, same sections and subjects. Chapter 26 is not part of the request.
+
+- Plan of 25: `CH25-PLAN.md` section 11; rules for the writers: `ch25/BRIEF.md`. Eight writers (sonnet), one for each section, write `ch25/ep25k.md`, `code/ch25/ep25k_*.py` and `.ignore/step6/ch25/late-25k.md`. The reader text `ch25/chapter25.md` stays the old one until the assembly.
+- Plan of 27: `CH27-PLAN.md`, last part "Rewrite of 2026-12-22". Eight equations keep number and content because Chapters 29, 35 and 38 cite them: (27.242), (27.244), (27.245), (27.254), (27.361), (27.363), (27.423), (27.424). `code/ch27/tag_check.py` tests this.
+- Do not change or delete `code/ch25/build_html.py`, `xref_check.py`, `symbol_scan.py`, or `INSPECT`, `Page` and `probe` in `code/ch27/`: later chapters load them.
+- After the sections: head and `END-MATTER.md` new, late reports into `EVIDENCE.md`, images, assembly, reviews A and B by new agents, one repair pass, then `chapter_checks.py` of 26, 28 to 32, 35, 38 and 39.
+
 **History of the project:** `DEVELOPMENT-JOURNEY.md` (2026-12-22) tells the whole development from the first prompt, without personal data.
 
 ## The book in three sentences

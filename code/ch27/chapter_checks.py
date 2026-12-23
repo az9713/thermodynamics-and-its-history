@@ -1,19 +1,10 @@
-"""Verify Chapter 27's reading manuscript using the book's chapter checks."""
+"""Chapter 27 checks: code/ch34/chapter_checks.py with the chapter number 27."""
 
 from pathlib import Path
-import runpy
-import sys
 
-
-def main():
-    code = Path(__file__).resolve().parents[1]
-    checks = runpy.run_path(str(code / "ch26" / "chapter_checks.py"))
-    source = Path(sys.argv[1]) if len(sys.argv) > 1 else code.parent / "ch27/chapter27.md"
-    text = source.read_text(encoding="utf-8")
-    assert not any(ord(character) < 32 and character not in "\n\t" for character in text)
-    checks["check_structure"](text, 27)
-    checks["check_symbols"](text, 27)
-
-
-if __name__ == "__main__":
-    main()
+_source = (Path(__file__).resolve().parents[1] / "ch34" / "chapter_checks.py").read_text(encoding="utf-8")
+for _old, _new in ((r"|\bL34-[A-Z]?\d+|\bREPORT 40\b", r"|\bL-L27-[A-Z]?\d+|\bREPORT 31\b"),
+                   ('BASE["main"](34)', 'BASE["main"](27)')):
+    assert _old in _source, _old
+    _source = _source.replace(_old, _new)
+exec(compile(_source, __file__, "exec"))
