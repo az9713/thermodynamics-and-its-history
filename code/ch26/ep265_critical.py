@@ -323,6 +323,20 @@ def check_band_and_problem():
     out = [(8 * a * 0.76 / (27 * B * (1 + a * 0.76) * (1 - B)) - 1) / 0.00366 for a in (0.0107, 0.0127)]
     print(f"t_c at fixed b for a=.0107, .0127: {out[0]:.1f}, {out[1]:.1f}")
     assert [round(t) for t in out] == [11, 64]
+    assert [round(a * 0.76, 5) for a in (0.0107, 0.0127)] == [0.00813, 0.00965]
+    # one row in detail: thermal term and attraction term against their difference
+    assert abs(92.021 / 45.915 - 2.004) < 1e-3 and abs(46.107 / 45.915 - 1.004) < 1e-3
+    # a from the two pressure coefficients at 0.758 m, with the volume of the equation of p. 66
+    v = 1 / 0.758
+    for _ in range(60):
+        v = 0.003 + 1.0115 * 0.997 / (0.758 + 0.0115 / v**2)
+    found = [round((c / 0.00366 - 1) * 0.758 * v**2, 4) for c in (0.0036856, 0.003695)]
+    print("a recomputed at 0.758 m:", found)
+    assert found == [0.0093, 0.0127]
+    # p_0 v^2 of carbonic acid at 0 degrees falls with v down to v = 2b and then rises
+    pv2 = lambda v: 1.00646 * v**2 / (v - B) - 0.00874
+    grid = [B * (1.05 + k * 1e-3) for k in range(9000)]
+    assert abs(min(grid, key=pv2) - 2 * B) < 2e-3 * B and pv2(2 * B) > 0
     r = sorted(np.roots([6.4, -9, 3]).real)
     print(f"problem: volumes at p=0, T_r=0.8: {r[0]:.4f} {r[1]:.4f}")
     g = [(3 * v - 1) ** 2 / (4 * v**3) for v in r]

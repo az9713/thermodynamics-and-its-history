@@ -2,9 +2,9 @@
 
 ## Chapter 26. The continuity of gas and liquid
 
-**Years.** 1822, 1861–1863, 1869–1877, 1879–1881, 1908 and 1910.
+**Years.** 1822, 1861–1863, 1869–1877, 1879–1881, 1886, 1908, 1910 and 1913.
 
-**Places.** Belfast, London, Bonn, Heidelberg, St Petersburg, Leiden and Amsterdam.
+**Places.** Belfast, Edinburgh, London, Bonn, Heidelberg, St Petersburg, Leiden and Amsterdam.
 
 **Persons.** Thomas Andrews (1813–1885), James Thomson (1822–1892), Rudolf Clausius (1822–1888), Dmitri Mendeleev (1834–1907), Johannes Diderik van der Waals (1837–1923), August Horstmann (1842–1929), James Clerk Maxwell (1831–1879) and Heike Kamerlingh Onnes (1853–1926).[^260-1]
 

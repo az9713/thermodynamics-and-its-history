@@ -56,6 +56,9 @@ def table():
     hi = 89.5785 * 273.155 / 1.52
     near(lo, 16097.1, 0.05)
     near(hi, 16097.9, 0.05)
+    near((hi - lo) / 2, 0.4, 0.05)
+    near(MMHG_M / 16098, 8.28, 5e-3)
+    near(MMHG_M / 15939, 8.36, 5e-3)
     near(sum(r[3] for r in ROWS.values()) / 6, 16042, 0.5)
     assert max(r1, key=r1.get) == "CO2" and min(r2, key=r2.get) == "CO2"
     near(0.209 * 32 + 0.791 * 28, 28.836, 1e-9)
@@ -97,6 +100,11 @@ def hard_spheres():
         near(17 * (e - 4 / 17) ** 2 + 1 / 17, 1 - 8 * e + 17 * e * e, 1e-12)
     top = 1 + 2 * log(17)
     near(top, 6.666, 5e-4)
+    # The pressure is proportional to e * Z_maxwell(e); its greatest value lies at 0.260.
+    p = [i / 1e4 * Z_maxwell(i / 1e4) for i in range(5001)]
+    i = max(range(3500), key=p.__getitem__)
+    near(i / 1e4, 0.260, 5e-4)
+    assert p[3000] < p[2800] < p[i]
     near(Z_maxwell(4 / 17), top, 1e-12)
     assert max(Z_maxwell(i / 1000) for i in range(1001)) <= top + 1e-12
     d, V, N = 1.0, 1e6, 100

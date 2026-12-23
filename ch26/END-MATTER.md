@@ -29,7 +29,8 @@ The units are those of the list at the head of the chapter unless a row or the t
 | $L_i,U_i$; $k,\kappa$ | Bounds on position and speed; degree of a homogeneous potential; strength of an inverse-square attraction. |
 | $A(s),A$; $\omega,\chi,e$ | Amplitude; angular frequency; angle in the ellipse and its eccentricity. |
 | $\varphi$; $U_{\rm ext}$ | Clausius's letter for the force of a pair; energy of outer forces. |
-| $\mathbf n,dA,dF,N$ | Outward normal, element of the wall, force on it; in Clausius's proof $N$ is also a normal. |
+| $\mathbf n,dA$; $N,ds,dk$ | Outward normal, element of the wall; in the proofs of van der Waals, pressure, element of area and element of volume. |
+| $a$; $A,B$; $\ell$; $\Phi$; $\mathbf d_{ij}$; $\mathbf a$; $s_a,\mathbf J_{ia}$ | In part 5, semimajor axis of an ellipse, and constants of a pair potential; length of a block of time; integral of $\varphi$; vector from molecule $i$ to molecule $j$; a shift of the origin; time and impulse of a collision. |
 | $w,F,L$ | Speed of one particle between two walls, force of the wall, distance of the walls. |
 | $\beta$; $Q$; $\mathbf x$; $\psi,\Theta$ | $1/(k_{\rm B}T)$; integral over all configurations; positions in units of $V^{1/3}$; Gibbs's quantity of §35.2 and $k_{\rm B}T$. |
 | $G(r)$ | Ratio of the number of pairs at distance $r$ to the number in a uniform distribution. |
@@ -59,11 +60,11 @@ The units are those of the list at the head of the chapter unless a row or the t
 | $w(r)$; $d$; $b_1$ | Attractive part of $u(r)$; diameter of a molecule; volume of all molecules, $b=4b_1$. |
 | $p_{\rm m},\alpha,\beta$ | Molecular pressure; $a/N_A^2$; $1/(k_{\rm B}T)$. In $1+\alpha t$ the letter $\alpha$ is the coefficient of expansion. |
 | $h,A,y,V_y,q(y),e$ | Thickness and area of a film; depth; volume in a sheet; pull of a sheet; an error. |
-| $D,f,\Pi(f),\psi(z)$; $\mathcal R$ | Density of continuous matter; distance; its energy functions; radius of curvature. |
+| $D,f,\Pi(f),\psi(z)$; $\bar f$; $\mathcal R,\vartheta$ | Density of continuous matter; distance; its energy functions; mean range; radius of curvature and angle about the normal. |
 | $\ell,\ell_1,\ell_2,\ell_3$; $\lambda$ | Mean paths; lost share of a path. |
-| $\mathbf g,g_{\rm n},\hat{\mathbf c},\mu$; $\mathbf V_1$ | Relative velocity, its normal part, direction of the contact, a cosine; velocity of a molecule. |
+| $\mathbf g,g_{\rm n},\hat{\mathbf c},\mu$; $\mathbf V,\mathbf V_1$ | Relative velocity, its normal part, direction of the contact, a cosine; velocity of a molecule. The letter $V$ without bold type is the volume. |
 | $G(r)$; $Q_N$; $B,C$ | Pair distribution as in §26.2; integral over all configurations; $B=C/2$, with $C$ the integral of one inserted molecule. |
-| $f_j,f_{\rm m}$; $u_*,\rho_0,M,k,P,E,K'$ | The function $1-e^{-\beta u}$ and its bound; constants, an index, a product and an error term of Theorem 5. |
+| $f_j,f_{\rm m}$; $u_*,\rho_0,M,k,P,E,K'$ | The function $e^{-\beta u}-1$ for molecule $j$ and the bound of its size; depth of the attraction, its range, greatest number of neighbors, number of neighbors, mean number of pairs closer than $2\rho_0$, error term and constant of Theorem 5. |
 | $\mathsf f,\Lambda$ | Free energy per unit volume; a length that depends on the temperature. |
 | $q$; $n$ | The ratio $b/v$; molecules per unit volume in (26.192). |
 | $F,F_{\rm att}$; $\mathbf F$ | Free energy and its part from the attraction; a force. |
@@ -82,6 +83,8 @@ The units are those of the list at the head of the chapter unless a row or the t
 | $K,\beta,C_0$ | In the comparison with capillarity: molecular pressure, compressibility and a constant. |
 | $Q,q$ | Heat. |
 | $F(v),g(v),G(u,s),u,s$; $A$ | Auxiliary functions and variables of proofs; factor from work to heat. |
+| $t_1,t_2$; $t_1,t,p_1,p$ | In part 3, critical temperature and highest temperature of the liquid at zero pressure, in Celsius; in part 8, temperatures and pressures before and after the plug. |
+| $f(\theta)$ | A factor that makes $f\,\delta Q$ exact, not the free energy. |
 
 ### §26.6
 
@@ -95,6 +98,7 @@ The units are those of the list at the head of the chapter unless a row or the t
 | $\phi_{ij}$; $b_*$ | Attraction of a pair; the covolume that (26.311) defines. |
 | $i,j$ | Labels of gases or of molecules. |
 | $\sigma,\rho,\eta,v_{\rm s}$; $c$ | Maxwell's densities of the molecules and of the medium, their ratio $\rho/\sigma$, volume of one sphere; an unknown coefficient. |
+| $Z_{\rm M}$; $p_i,V_i$ | The ratio $pV/(Nk_{\rm B}T)$ from Maxwell's two printed terms; pressure and volume of one gas of a mixture. |
 | $m_c,\rho_*$; $\theta,x$; $\delta,\delta_*$ | Mass of carbonic acid and density of saturated vapor; Andrews's reduced volume and share of carbonic acid; densities in units of the gas at 0 °C and 760 mm. |
 
 ### §26.7
@@ -117,7 +121,7 @@ The units are those of the list at the head of the chapter unless a row or the t
 
 | Symbols | Meaning in this section |
 |---|---|
-| $\epsilon,m$ | Van der Waals's letters of 1880 for $p/p_c$ and $T/T_c$. |
+| $\epsilon,m,n$; $\phi(m)$ | Van der Waals's letters of 1880 for $p/p_c$, $T/T_c$ and the reduced volume; in part 4, the common relation $\epsilon=\phi(m)$ of the vapor pressures. |
 | $\theta$; $\Psi,\Pi$; $\lambda,\kappa$ | $RT$; the common formula and its form without units; factors of a change of units. |
 | $x,\tau,x_c,\tau_c$ | $v/b$ and $bRT/a$ with their critical values. |
 | $\alpha,\beta,\gamma,c$; $w,w_r$ | Clausius's constants, $\gamma=\alpha+\beta$; $v+\beta$ and its reduced value. |
@@ -128,14 +132,14 @@ The units are those of the list at the head of the chapter unless a row or the t
 
 ## Not found
 
-- **Andrews (§26.1).** The three single readings behind 30.92 degrees are not printed. Thilorier's paper was read in a web transcription, and the scan of the lecture of 1876, the lines on Andrews's retirement and death and the letter to Mrs. Andrews in machine text; the letter has no date. Regnault's memoir on the compression of air, Amagat's memoir of 1893 and the article of Span and Wagner were not opened; the modern values are those of the NIST WebBook. The interval for the true pressure rests on an assumption that the text states.
+- **Andrews (§26.1).** The three single readings behind 30.92 degrees are not printed. Thilorier's paper was read in a web transcription; the scan of the lecture of 1876 and the lines on Andrews's retirement and death were read in machine text. The letter to Mrs. Andrews is printed without a date. Regnault's memoir on the compression of air, Amagat's memoir of 1893 and the article of Span and Wagner were not opened; the modern values are those of the NIST WebBook. The interval for the true pressure rests on an assumption that the text states.
 - **Clausius (§26.2).** The minutes of the Bonn society for June 1870 were not opened, so nothing is said of the hearers. His later papers on the virial, of 1873 and 1874, were not opened, and the paper in volume 142 of the *Annalen* was read on one page.
-- **James Thomson (§26.3).** Page 125 of Maxwell's *Theory of Heat* of 1871 and the volume of the British Association for 1871 are cited through the thesis. The papers of Donny and Dufour are cited through Thomson. Facts of Thomson's life were read in machine text. The Russian paper of 1860 and the report of Andrews's discourse of 2 June 1871 were not opened. No letter between Andrews and Thomson on the reflex curve was found.
+- **James Thomson (§26.3).** Page 125 of Maxwell's *Theory of Heat* of 1871 and the volume of the British Association for 1871 are cited through the thesis. The papers of Donny and Dufour are cited through Thomson. Facts of Thomson's life were read in machine text. The Russian paper of 1860 was not opened. No letter between Andrews and Thomson on the reflex curve was found.
 - **The thesis (§26.4).** Laplace's volume, Quincke's papers, Lorentz's paper of 1881 and Rijke's letter of 1865 were not opened. The coefficient $\frac58$ is cited from Boltzmann and not proved here. Two biographies disagree on the year in which van der Waals began at Deventer, 1864 or 1865.
 - **The numbers of the thesis (§26.5).** The prints of Regnault, Cailletet, Joule and Thomson, William Thomson and Young were not opened for this section; their numbers are given as van der Waals prints them. The temperature of the ninth series of his table is inferred. No measured law for the approach to the critical point is given.
-- **Mendeleev, Horstmann, Maxwell and Andrews in 1874 (§26.6).** The first Russian prints of September 1874 and the article in the *Journal of Artillery* were not opened, and the book of 1875 is known here from a reproduction of one page. The volume of the British Association and one page of Horstmann were read in machine text. Pages 383–384, 386–387 and 389–391 of Andrews's *Scientific Papers* were not opened. How Maxwell obtained his logarithm is not known, and no later calculation of his on this point was found.
+- **Mendeleev, Horstmann, Maxwell and Andrews in 1874 (§26.6).** The first Russian prints of September 1874 and the article in the *Journal of Artillery* were not opened, and the book of 1875 is known here from a reproduction of one page. The volume of the British Association and one page of Horstmann were read in machine text. Pages 383, 387 and 389–391 of Andrews's *Scientific Papers* were not opened. How Maxwell obtained his logarithm is not known, and no later calculation of his on this point was found.
 - **The horizontal line (§26.7).** The second edition of *Theory of Heat*, Donny's paper, Regnault's page and the edition of Gibbs's lecture notes were not opened. The thesis names no source for the 17 atmospheres at −25°.5. Whether Clausius knew Maxwell's lecture in 1879 was not established.
-- **Amsterdam and Leiden (§26.8).** The Dutch print of 1880 and the German text of 1881 were not opened; the papers were read in the English translation. The papers of Young, Dewar, Olszewski and Sajotschewsky and what van der Waals said in June 1908 are known through the prints cited. No later measured critical values of helium are given. The catalogs disagree on the year of the photograph of van der Waals and Onnes.
+- **Amsterdam and Leiden (§26.8).** The Dutch print of 1880 and the German text of 1881 were not opened; the papers were read in the English translation. The papers of Young, Dewar, Olszewski and Sajotschewsky and what van der Waals said in June 1908 are known through the prints cited. No later measured critical values of helium are given. Three sources give three different years for the photograph of van der Waals and Onnes.
 
 ## Problems
 
@@ -151,7 +155,7 @@ Each problem states its data and assumptions. Where a problem takes a relation f
 
 **Problem 26.5. A liquid without pressure (§26.5).** Use the van der Waals equation in critical units. (a) At which temperatures does it have a volume with $p_r=0$ on a falling part of the isotherm? (b) Find this volume at $T_r=0.8$.
 
-**Problem 26.6. Where the comparison begins to say something (§26.6).** In Andrews's mixture of 3 volumes of carbonic acid and 4.05 of nitrogen at 7°.5, the reduced volume $\theta$ was 0.00691 at 108.7 atmospheres and 0.00495 at 144.0. (a) At which $\theta$ does the mixture hold as much carbonic acid in unit volume as the pure saturated vapor at 13°.1? (b) From which of the two readings on does the comparison with the pure gas have force?
+**Problem 26.6. Where the comparison begins to say something (§26.6).** In Andrews's mixture of 3 volumes of carbonic acid and 4.05 of nitrogen at 7°.5, the reduced volume $\theta$ was 0.00691 at 108.7 atmospheres and 0.00495 at 144.0. (a) At which $\theta$ does the mixture hold as much carbonic acid in unit volume as the pure saturated vapor at 13°.1 (use (26.317) and (26.318))? (b) From which of the two readings on does the comparison with the pure gas have force?
 
 **Problem 26.7. A vessel at $T_r=0.9$ (§26.7).** One mole of the van der Waals fluid is at $T_r=0.9$; the data are in part 5 of §26.7. (a) The vessel has the volume $V_r=1.5$. Find the share of the vapor and the volume that the liquid fills. (b) A homogeneous vapor at the same temperature has the pressure $p_r=0.70$. Is it stable, metastable or unstable? (c) Find $y=\frac12\log[(v_g-b)/(v_l-b)]$ and from it the heat of vaporization.
 
@@ -183,7 +187,7 @@ Without a spring $FL=2\langle K\rangle$ remains, the case of (26.71b) for two pa
 
 $$f+p^*x=\frac{x^4}4-\frac{x^2}2 .$$
 
-(a) The slope of the isotherm is $p_v=1-3x_0^2=1-1.47=-0.47$. It is negative, so by (26.122c) a small equal split raises the free energy and lowers the total entropy. (b) The shares $x$ and $1-x$ at $1$ and $-1$ must keep the mean: $2x-1=0.7$, so they are 0.85 and 0.15. The uniform state has $0.060025-0.245=-0.184975$, and each part has $-0.25$. The term $p^*x$ has the same mean before and after. The free energy falls by 0.065025 per mole, in the units of the invented isotherm, and the total entropy rises by this amount divided by $T$. The uniform state is stable against small changes and not the most stable one.
+(a) The slope of the isotherm is $p_v=1-3x_0^2=1-1.47=-0.47$. It is negative, so by (26.122c) a small equal split raises the free energy and lowers the total entropy. (b) The shares $\sigma$ and $1-\sigma$ at $1$ and $-1$ must keep the mean: $2\sigma-1=0.7$, so they are 0.85 and 0.15. The uniform state has $0.060025-0.245=-0.184975$, and each part has $-0.25$. The term $p^*x$ has the same mean before and after. The free energy falls by 0.065025 per mole, in the units of the invented isotherm, and the total entropy rises by this amount divided by $T$. The uniform state is stable against small changes and not the most stable one.
 
 **Solution 26.4.** (a) The core gives $b=\frac{2\pi}3N_Ad^3$. The attraction is $w=-\varepsilon$ in the shell, and (26.187) gives
 
@@ -220,7 +224,7 @@ $$y=\frac12\log\frac{6.04653}{0.81021}=1.0050 .$$
 
 With $RT_c=\frac83p_cv_c$ the heat is $L=2RTy=\frac{16}3\times0.9\times1.0050\,p_cv_c=4.824\,p_cv_c$, the value of the table in §26.7.
 
-**Solution 26.8.** (a) Put $x=v/b$, $\tau=bRT/a$. Then
+**Solution 26.8.** (a) The difference $v-b$ requires that $b$ is a volume per mole. The exponent $a/(RTv)$ must be a pure number, so $a$ is an energy times a volume, which is a pressure times a volume squared, per mole squared. No other constant occurs. Put $x=v/b$, $\tau=bRT/a$. Then
 
 $$p=\frac a{b^2}\,\Pi(x,\tau),\qquad\Pi=\frac{\tau}{x-1}\,e^{-1/(\tau x)} .$$
 

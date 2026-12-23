@@ -1,8 +1,8 @@
 ## Chapter 26. The continuity of gas and liquid
 
-**Years.** 1822, 1861–1863, 1869–1877, 1879–1881, 1908 and 1910.
+**Years.** 1822, 1861–1863, 1869–1877, 1879–1881, 1886, 1908, 1910 and 1913.
 
-**Places.** Belfast, London, Bonn, Heidelberg, St Petersburg, Leiden and Amsterdam.
+**Places.** Belfast, Edinburgh, London, Bonn, Heidelberg, St Petersburg, Leiden and Amsterdam.
 
 **Persons.** Thomas Andrews (1813–1885), James Thomson (1822–1892), Rudolf Clausius (1822–1888), Dmitri Mendeleev (1834–1907), Johannes Diderik van der Waals (1837–1923), August Horstmann (1842–1929), James Clerk Maxwell (1831–1879) and Heike Kamerlingh Onnes (1853–1926).[^260-1]
 
@@ -93,7 +93,7 @@ Three statements are packed into the passage, and they differ in kind. The surfa
 
 The apparatus had a local maker. A footnote of the lecture says: “The first apparatus was constructed for me by Mr. J. Cumine, of Belfast, to whose rare mechanical skill and valuable suggestions I have been greatly indebted in the whole course of this difficult investigation.” The memoir written after Andrews's death says that he had the coarser metal parts made under his own eye by a skillful mechanic, and that he made and calibrated the glass parts himself.[^261-5]
 
-The observation pleased him. The memoir prints from a letter to Mrs. Andrews about this work: “I really begin to think that Dame Nature has at last been kind to me, and rewarded me with a discovery of a higher order than I ever expected to make.”[^261-6]
+The memoir prints, directly after its lines on the lecture of 1869, a remark on that work from a letter to Mrs. Andrews: “I really begin to think that Dame Nature has at last been kind to me, and rewarded me with a discovery of a higher order than I ever expected to make.”[^261-6]
 
 #### 2. Liquids that vanished upward
 
@@ -347,7 +347,7 @@ Andrews kept after the problem. In 1875 he wrote that he had proposed to the Roy
 
 #### 6. Thirteen degrees: a line that should be flat
 
-At 13.09 degrees the reading on the air manometer rises from 48.89 to 49.15 while $l$ falls from 220.3 to 92.7. Liquid and vapor are both present. For a pure substance the pressure of such a mixture depends on the temperature alone, so the line should be flat. The lecture words the point with a slip: “According to theory no change of volume ought to have occurred.” The volume changed by more than half. What theory forbids is a change of *pressure*, and the sentence that follows explains it by the trace of air. On p. 582 Andrews reasons that air making up 1/500 of the gas is spread through 500 times the space it would fill alone. At 50 atmospheres it occupies ten times the space it would fill at one atmosphere, so its own pressure is 1/10 atmosphere. Halving the space during liquefaction raises the total by 1/10. “The actual results obtained by experiment approximate to this calculation.”[^261-22]
+At 13.09 degrees the reading on the air manometer rises from 48.89 to 49.15 while $l$ falls from 220.3 to 92.7. The volume 220.3 at the start of liquefaction is not a direct reading. Andrews could not fix this point by direct observation. He observed the volume of the gas 0.2 or 0.3 degree higher and calculated its contraction on cooling (p. 581). Liquid and vapor are both present. For a pure substance the pressure of such a mixture depends on the temperature alone, so the line should be flat. The lecture words the point with a slip: “According to theory no change of volume ought to have occurred.” The volume changed by more than half. What theory forbids is a change of *pressure*, and the sentence that follows explains it by the trace of air. On p. 582 Andrews reasons that air making up 1/500 of the gas is spread through 500 times the space it would fill alone. At 50 atmospheres it occupies ten times the space it would fill at one atmosphere, so its own pressure is 1/10 atmosphere. Halving the space during liquefaction raises the total by 1/10. “The actual results obtained by experiment approximate to this calculation.”[^261-22]
 
 **The calculation repeated (this book's step).** *Premises:* the air makes up a fraction $y$ of the volume at one atmosphere; it is an ideal gas; it stays in the vapor space and none dissolves in the liquid; the partial pressure of the carbon dioxide vapor stays at its starting value and adds to that of the air; the liquid fills a volume proportional to its amount, with $l=37.8$ when all is liquid. At the start, $l_{\rm s}=220.3$, the sample is all vapor and $1/\epsilon_{\rm s}=80.90$. Let $x=(l-37.8)/(l_{\rm s}-37.8)$ be the fraction of the starting vapor space that remains. The air, which would fill $yV_1$ at $p_0$ if alone ($V_1$ the sample's volume at $p_0$), fills $x\epsilon_{\rm s}V_1$. Its partial pressure is $p_0y/(x\epsilon_{\rm s})$, and therefore
 
@@ -368,7 +368,7 @@ With $y=1/500$ the coefficient $y/\epsilon_{\rm s}$ is 0.162 atmosphere, against
 | 52.0 | 0.078 | 49.45 | 50.81 | 49.85 |
 | 46.3 | 0.047 | 49.63 | 52.20 | 50.55 |
 
-At $l=92.7$ the observed rise of 0.26 lies between the two predictions, 0.19 and 0.38. At $l=168.2$ the observed rise of 0.11 is larger than both, 0.03 and 0.06. In the last three rows both predictions are too large, by a factor that grows to 4.5 at $y=1/500$. There the premise that no air dissolves fails, as Andrews says: the air “resisted for some time absorption by the liquid, but on raising the pressure to 50·4 atmospheres it was entirely absorbed”, on the air manometer's scale. His inference was that with pure carbonic acid the curve would have been straight and parallel to the lines of equal pressure. That is an inference about an experiment not made; the measured curve has a slope.[^261-22]
+At $l=92.7$ the observed rise of 0.26 lies between the two predictions, 0.19 and 0.38. At $l=168.2$ the observed rise of 0.11 is larger than both, 0.03 and 0.06, and at $l=125.5$ the observed 0.19 is larger than 0.09 and 0.17. In the last three rows both predictions are too large, by a factor that grows to 4.5 at $y=1/500$. There the premise that no air dissolves fails, as Andrews says: the air “resisted for some time absorption by the liquid, but on raising the pressure to 50·4 atmospheres it was entirely absorbed”, on the air manometer's scale. His inference was that with pure carbonic acid the curve would have been straight and parallel to the lines of equal pressure. That is an inference about an experiment not made; the measured curve has a slope.[^261-22]
 
 
 <figure id="fig26-4" class="fig drawn">
@@ -409,7 +409,7 @@ The smallest quotient of neighboring rows in each series, in atmospheres of the 
 | 35.5 | 12.2 |
 | 48.1 | 35.0 |
 
-The rows of one series differ in temperature, from 31.03 to 31.22 degrees in the third, so the premise of one temperature holds only to that extent. The bounds separate the series at 21.5 degrees, where neighboring rows leave room for slopes no larger than 0.57, from that at 31.1, where the flattest pair gives 2.71. They do not prove that the curve at 31.1 has no flat piece. The evidence for that is optical: Andrews looked and saw no surface and no two parts in the tube.
+The rows of one series differ in temperature, from 31.03 to 31.22 degrees in the third, so the premise of one temperature holds only to that extent. At 21.5 degrees the curve has, by (26.11), a slope of 0.57 somewhere between two neighboring rows. At 31.1 degrees there is a slope of at least 2.71 somewhere between each two neighboring rows. These numbers do not prove that the curve at 31.1 has no flat piece. Andrews's evidence is of two kinds. He saw no surface and no two parts in the tube. He also reports of the fall of volume that “a steady increase of pressure is required to carry it through” (p. 585),[^261-23] and, for temperatures a little above 31 degrees, that additional pressure was always required for a further diminution of volume (p. 587).[^261-28] The printed rows are too widely spaced to show this last statement by themselves.
 
 
 <figure id="fig26-6" class="fig drawn">
@@ -430,7 +430,7 @@ $$
 
 A surface is in the tube exactly when $0<\varphi<1$.
 
-(i) If $\bar\rho>\rho_c$, there is one temperature $T^*<T_c$ at which the surface reaches the top and the tube is full of liquid,
+(i) If $\bar\rho>\rho_c$, there is one temperature $T^*$ between $T_0$ and $T_c$ at which the surface reaches the top and the tube is full of liquid,
 
 $$
 \begin{aligned}
@@ -439,11 +439,11 @@ $$
 \end{aligned}\tag{26.13}
 $$
 
-(ii) If $\bar\rho<\rho_c$, there is one $T^*<T_c$, given by the second equation, at which the surface reaches the bottom.
+(ii) If $\bar\rho<\rho_c$, there is one $T^*$ between $T_0$ and $T_c$, given by the second equation, at which the surface reaches the bottom.
 
-(iii) If $\bar\rho=\rho_c$, there are two phases at every $T<T_c$. If in addition the midpoint $(\rho_l+\rho_v)/2$ approaches $\rho_c$ faster than the difference $\rho_l-\rho_v$ vanishes, then $\varphi\to\tfrac12$: the surface is still near the middle when it disappears.
+(iii) If $\bar\rho=\rho_c$, there are two phases for every $T$ in $[T_0,T_c)$. If in addition the midpoint $(\rho_l+\rho_v)/2$ approaches $\rho_c$ faster than the difference $\rho_l-\rho_v$ vanishes, then $\varphi\to\tfrac12$: the surface is still near the middle when it disappears.
 
-*Proof.* (i) For every $T<T_c$ one has $\rho_v<\rho_c<\bar\rho$, so the numerator of (26.12) is positive. At $T_0$, $\rho_l>\bar\rho$. As $T\to T_c$, $\rho_l$ approaches $\rho_c<\bar\rho$. A continuous, strictly falling function that starts above $\bar\rho$ and ends below it takes the value $\bar\rho$ at exactly one point (intermediate value theorem and monotony). There $\varphi=1$, and below it $\varphi<1$. Above it $\bar\rho>\rho_l$, which no value of $\varphi$ between 0 and 1 can satisfy, so the tube holds one phase. (ii) The same argument applies with $\rho_v$ rising to $\rho_c>\bar\rho$. (iii) Here $\rho_v<\bar\rho<\rho_l$ for all $T<T_c$. Subtracting one half from (26.12) gives
+*Proof.* (i) For every $T$ in $[T_0,T_c)$ one has $\rho_v<\rho_c<\bar\rho$, so the numerator of (26.12) is positive. At $T_0$, $\rho_l>\bar\rho$. As $T\to T_c$, $\rho_l$ approaches $\rho_c<\bar\rho$. A continuous, strictly falling function that starts above $\bar\rho$ and ends below it takes the value $\bar\rho$ at exactly one point (intermediate value theorem and monotony). There $\varphi=1$, and below it $\varphi<1$. Above it $\bar\rho>\rho_l$, which no value of $\varphi$ between 0 and 1 can satisfy, so the tube holds one phase. (ii) The same argument applies with $\rho_v$ rising to $\rho_c>\bar\rho$. (iii) Here $\rho_v<\bar\rho<\rho_l$ for every $T$ in $[T_0,T_c)$. Subtracting one half from (26.12) gives
 
 $$
 \varphi-\frac12=\frac{\rho_c-\frac12(\rho_l+\rho_v)}{\rho_l-\rho_v},\tag{26.14}
@@ -464,7 +464,7 @@ So a filling with $\bar\rho\ne\rho_c$ loses its surface below $T_c$, never above
 
 The same numbers explain Thilorier's tube. Two thirds full of liquid at 0 degrees, with vapor above, it has a mean density of 650.8 kg/m³, above $\rho_c$. The liquid density falls to that value between 25.39 and 28.30 degrees, so the tube is full of liquid before 30, as case (i) requires. For an exactly critical filling the computed $\varphi$ is 0.494 at 30 degrees, and the offset of the midpoint from $\rho_c$, divided by $\rho_l-\rho_v$, falls from 0.054 at 0 degrees to 0.026 at 21.46 and 0.0065 at 30.
 
-Andrews's tube was not sealed at a fixed volume. The screw changed $\bar\rho$ while the temperature stayed put, and he reports that it “is easy so to adjust the pressure that one-half of the tube shall be filled with uncondensed gas and one-half with the condensed liquid.” He could therefore have searched for the filling that keeps the surface longest. The lecture does not say what positions of the screw the three trials used or how much the three values differed. Two readings of 30.92 are open. Either it is the temperature above which no filling shows a surface, or it is the temperature at which the surface left in the fillings used. The theorem says in which direction the second would err. Later determinations are higher: 31.35 degrees by Amagat in 1892, 31.03 by Suehiro and coworkers in 1996, and 30.98 in the equation of Span and Wagner, above Andrews by 0.43, 0.11 and 0.06 degrees. The last gap is about what a 10 percent error in filling produces. It is also within reach of other causes, among them the air in the gas and his thermometer, graduated on an arbitrary scale. The print does not separate them.[^261-25]
+Andrews's tube was not sealed at a fixed volume. The screw changed $\bar\rho$ while the temperature stayed put, and he reports that it “is easy so to adjust the pressure that one-half of the tube shall be filled with uncondensed gas and one-half with the condensed liquid.” He could therefore have searched for the filling that keeps the surface longest. The lecture does not say what positions of the screw the three trials used or how much the three values differed. Two readings of 30.92 are open. Either it is the temperature above which no filling shows a surface, or it is the temperature at which the surface left in the fillings used. The theorem says in which direction the second would err. Later determinations are higher: 31.35 degrees by Amagat in 1892, 31.03 by Suehiro and coworkers in 1996, and 30.98 in the equation of Span and Wagner, above Andrews by 0.43, 0.11 and 0.06 degrees. The last gap is about what a 10 percent error in filling produces. It is also within reach of other causes, among them the air in the gas and his thermometer, graduated on an arbitrary scale, although he reports that the four thermometers of the set agreed with one another with insignificant differences (p. 578).[^261-11] The print does not separate these causes.[^261-25]
 
 #### 9. Mendeleev's tube
 
@@ -537,7 +537,7 @@ The words in use differed in what they named. Cagniard's was a change observed i
 
 ### Consequence
 
-The disappearance of a surface measures the temperature at which the difference between two coexisting densities has, in that tube and filling, ceased to be visible. It equals the temperature of the substance only for a filling at the critical density, and errs low otherwise. The pressure attached to it in 1869 is the reading of an air manometer, high by a few percent in the comparison made in part 5, and reproducible to about a tenth of an atmosphere. The curve at 13 degrees slopes because of 1/500 of air. The absence of a flat piece at 31 degrees is established by eye, and the readings bound but do not exclude one. What survives each of these limits is the path of part 10: by changing two controls in turn, one substance in one tube goes from gas to liquid with no surface at any stage.
+The disappearance of a surface in a closed tube marks the temperature at which the tube stops holding two phases. For a filling at the critical density this is the critical temperature, where the two densities become equal. For every other filling the surface reaches an end of the tube at a lower temperature, while the two densities still differ, and the reading, taken for the critical temperature, errs low. The pressure attached to it in 1869 is the reading of an air manometer, high by a few percent in the comparison made in part 5, and reproducible to about a tenth of an atmosphere. Andrews ascribed the slope of the curve at 13 degrees to the air in the gas, 1/500 to 1/1000 of it; the calculation of part 6 gives a rise of the right order, and it does not reproduce the readings row by row. The absence of a flat piece at 31 degrees rests on what Andrews saw and on his report that the pressure had to rise steadily as the volume fell; the printed readings bound but do not exclude a flat piece. What survives each of these limits is the path of part 10: by changing two controls in turn, one substance in one tube goes from gas to liquid with no surface at any stage.
 
 Andrews's table of 1869 has both states press on the same screw through the same water, and the gauge does not ask which of them is on the other side. He resigned his chair on 10 October 1879 and died in November 1885. The question that his tube leaves is mechanical: if gas and liquid are stages of one condition, one relation should connect the pressure on the wall with what the molecules do, whatever the state. The next section derives it.[^261-30]
 
@@ -675,7 +675,7 @@ The two means are about $0.091\,C$ and $0.409\,C$. Their difference is the endpo
 
 Theorem B bounds the difference of the two averages. It says nothing on whether either average settles. The following constructed example shows that it need not.
 
-**Example (this book's).** Let a particle of mass $m$ move on a line with $x(s)=A(s)\cos\omega s$, where $s$ is measured in a fixed unit of time. Let $A=1$ for $0\le s<2$ and for $4^n\le s<2\cdot4^n$ with $n\ge1$. Let $A=2$ for $2\cdot4^n\le s<4^{n+1}$ with $n\ge0$. At the start of each new block, let $A$ pass from the old value to the new one during one unit of time, along a curve with continuous second derivative. The force $F(s)=m\ddot x(s)$ is then continuous and bounded, and so are $x$ and $\dot x$. The force is prescribed as a function of time. The example says nothing about an isolated system with forces that depend on position.
+**Example (this book's).** Let a particle of mass $m$ move on a line with $x(s)=A(s)\cos\omega s$, where $s$ is measured in a fixed unit of time. Let $A=1$ for $0\le s<2$ and for $4^n\le s<2\cdot4^n$ with $n\ge1$. Let $A=2$ for $2\cdot4^n\le s<4^{n+1}$ with $n\ge0$. At the start of each new block, let $A$ pass from the old value to the new one during one unit of time, along one fixed curve with continuous second derivative, the same in every block and mirrored where $A$ falls. The force $F(s)=m\ddot x(s)$ is then continuous and bounded, and so are $x$ and $\dot x$. The force is prescribed as a function of time. The example says nothing about an isolated system with forces that depend on position.
 
 $$
 \begin{gathered}
@@ -686,7 +686,7 @@ $$
 
 *Proof.* On a block with constant $A$, $\dot x=-A\omega\sin\omega s$. The integral of $\tfrac12m\dot x^2$ over a length $\ell$ is $\tfrac14mA^2\omega^2\ell$ plus a remainder of bounded size. Up to time $\tau$ the number of blocks grows as the logarithm of $\tau$. The remainders and the joining intervals therefore add at most a multiple of $\log\tau$, which vanishes after division by $\tau$. It remains to weigh the two amplitudes by the time each one holds. At $\tau=4^N$ the blocks with $A=2$ have the total length $\sum_{n<N}2\cdot4^n=2(4^N-1)/3$, so their share tends to $2/3$. The mean tends to $m\omega^2\left(\tfrac13\cdot\tfrac14+\tfrac23\cdot1\right)=\tfrac34m\omega^2$. At $\tau=2\cdot4^N$ the blocks with $A=2$ have the same total length, now in a window twice as long as $4^N$, so their share tends to $1/3$. The mean tends to $m\omega^2\left(\tfrac23\cdot\tfrac14+\tfrac13\cdot1\right)=\tfrac12m\omega^2$. ∎
 
-The running mean of $K$ swings between these two values for ever. By Theorem B(b) the virial differs from it by a term that vanishes, so the virial swings in the same way. The theorem of Clausius remains true of each window. “The mean” of an irregular motion needs a further premise: that the limit exists. From here on a mean written without a window carries that premise.
+The running mean of $K$ swings between these two values for ever. By Theorem B(b) the virial differs from it by a term that vanishes, so the virial swings in the same way. The identity (26.64), with its endpoint term, remains true of each window. “The mean” of an irregular motion needs a further premise: that the limit exists. From here on a mean written without a window carries that premise.
 
 
 <figure id="fig26-9" class="fig drawn">
@@ -844,7 +844,7 @@ $$
 
 as Theorem B(a) requires. The mean force on a wall is $p=mw^2/L$, so $pL=2K$. In one dimension the wall term is $-pL$, the analog of $-3pV$.
 
-**The pressure relation.** Combine Theorem D, Theorem E and (26.64). Premises: forces between pairs are central and additive; the wall force is as in Theorem E; the means exist; $\dot I(\tau)/\tau\to0$. Then
+**The pressure relation.** Combine Theorem D, Theorem E and (26.64). Premises: forces between pairs are central and additive; the wall force is as in Theorem E; no other forces act, and weight is neglected; the means exist; $\dot I(\tau)/\tau\to0$. Then
 
 $$
 \begin{aligned}
@@ -951,7 +951,7 @@ In 1871 the *Annalen* printed a paper in which Clausius starts from the theorem 
 
 ### Consequence
 
-The wall term of (26.72) is the pressure that Andrews's apparatus measured, and it holds for a gas, a liquid and a mixture of the two. The rest of the equation is a sum over pairs, and its mean depends on how the molecules are placed. The theorem does not say which arrangements a substance takes at a given temperature and pressure, and it does not say whether a homogeneous fluid can exist between the liquid and the gas. In 1871 James Thomson of Belfast put in print a continuation of Andrews's curve through that region. The next section reads it.[^262-16]
+The pressure $p$ in the wall term of (26.72) is the quantity that Andrews's air manometer indicated approximately. The relation holds for a gas, a liquid and a mixture of the two, if the pressure on the wall is uniform. The rest of the equation is a sum over pairs, and its mean depends on how the molecules are placed. The theorem does not say which arrangements a substance takes at a given temperature and pressure, and it does not say whether a homogeneous fluid can exist between the liquid and the gas. In 1871 James Thomson of Belfast put in print a continuation of Andrews's curve through that region. The next section reads it.[^262-16]
 
 ## 26.3 Belfast, 1862, to Edinburgh, 1871. The part of the curve that no one can hold
 
@@ -978,11 +978,11 @@ John Purser, who held the chair of mathematics there, later spoke of Thomson's �
 
 The notes of 1862 begin from that engineer's habit of thinking in surfaces. The note dated 9 June opens: “Having now cut out in wood a curved surface to exhibit, and to aid the further consideration of my view of, the relation between liquids and their gases”. The curves that Thomson drew on it that day are not isotherms. Each is a curve of one constant pressure, with temperature along the horizontal axis and volume along the vertical one. For a pressure low enough to permit boiling, the liquid branch and the vapor branch are joined in his drawing by a vertical segment, the boiling itself. He asked whether the curves might also “have a fold over themselves as shown by dotted curved junctions”.[^263-3]
 
-The fold has a physical reading that he worked out. Heat a liquid at constant pressure along such a curve. First the temperature and the volume rise together. Then, if the fold were real, the temperature would have to *fall* while the volume went on rising, and afterwards both would rise again into the vapor. He did not claim that an experimenter could follow this course: “If the dotted curves $a_1a_1$, &c. have a real existence, I suppose they will represent possible but *unstable* states of the fluid:— states which perhaps men cannot bring into occurrence”.[^263-4]
+The fold has a physical reading that he worked out. Heat a liquid at constant pressure along such a curve. First the temperature and the volume rise together. Then, if the fold were real, the temperature would have to *fall* while the volume went on rising, and afterwards both would rise again into the vapor. He left open whether an experimenter could follow this course: “If the dotted curves $a_1a_1$, &c. have a real existence, I suppose they will represent possible but *unstable* states of the fluid:— states which perhaps men cannot bring into occurrence: unless perhaps in some extreme or special circumstances.”[^263-4]
 
 One part of the dotted line he thought accessible. Water can be heated above its boiling point without boiling, and then it boils with a jolt. So the liquid branch does not have to stop where boiling usually begins. He asked whether, in the same way, steam could be cooled below its condensing point without condensing. He thought this had probably not been properly examined, and he sketched a test. Boil water in a glass flask until the steam has driven out the air, seal the neck, warm the flask in a bath at 220 °F (104.4 °C) so that no liquid is left, and then let the bath cool while watching a thermometer inside. A sudden rise of the reading would show the instant at which condensation began, after the steam had gone past its condensing point. The note proposes the experiment; it does not report a result.[^263-5]
 
-His reason for the fold was geometric. On the curves of high pressure there is a point of steepest slope. From one pressure to the next lower one the tangent there turns further toward the vertical, until it stands at $90^\circ$. He wrote that “it would seem probable that the angle would go on increasing beyond $90^\circ$”.[^263-5]
+His reason for the fold was geometric, and it rested on what Andrews had measured up to then. It seemed probable to him, “so far as I can judge from Dr Andrews's experiments hitherto made”, that each curve of high pressure has a point of steepest slope, and that from one pressure to the next lower one the tangent there turns further toward the vertical, until it stands at $90^\circ$. He wrote that “it would seem probable that the angle would go on increasing beyond $90^\circ$”.[^263-5]
 
 
 <figure id="fig26-12" class="fig gallery">
@@ -1012,7 +1012,7 @@ In print, Thomson described how to make such a model. Set the isotherms in paral
 
 #### 3. Edinburgh and London, 1871
 
-On 2 June 1871 Andrews had returned to the continuity of the gaseous and liquid states in a discourse at the Royal Institution, at which, according to the editors of 1912, he showed Thomson's model.[^263-27] On Thursday 3 August Thomson spoke to the mathematical and physical section of the British Association. The account printed in *Nature* a week later says that he showed a theoretical continuity across the boiling points “by supposing there to be conditions partly stable and practically attainable, and partly unstable, corresponding to curved reflex junctions of the curves shown by Dr. Andrews”. The same talk dealt with the point at which solid, liquid and gas can be together in contact; “This point of pressure and temperature he designates as *the triple point*”.[^263-10]
+On 2 June 1871 Andrews had returned to the continuity of the gaseous and liquid states in a discourse at the Royal Institution. A solid model constructed by Thomson “was exhibited at the lecture”.[^263-27] On Thursday 3 August Thomson spoke to the mathematical and physical section of the British Association. The account printed in *Nature* a week later says that he showed a theoretical continuity across the boiling points “by supposing there to be conditions partly stable and practically attainable, and partly unstable, corresponding to curved reflex junctions of the curves shown by Dr. Andrews”. The same talk dealt with the point at which solid, liquid and gas can be together in contact; “This point of pressure and temperature he designates as *the triple point*”.[^263-10]
 
 The written paper had reached the Royal Society on 4 July, communicated by Andrews, and was read on 16 November. It states its aim with a hedge: “it appears probable that, although there be a practical breach of continuity in crossing the line of boiling-points from liquid to gas or from gas to liquid, there may exist, in the nature of things, a theoretical continuity across this breach having some real and true significance.” It continues that the courses of this theoretical continuity must pass through states “in unstable equilibrium for any fluid matter theoretically conceived as homogeneously distributed”.[^263-11]
 
@@ -1144,13 +1144,13 @@ The middle volume is unstable. Both outer volumes pass the test of Theorem 1, ye
 
 <figure id="fig26-15" class="fig drawn">
 <a href="fig/three-loads.svg"><img src="fig/three-loads.svg" alt="Above, the isotherm at 0.9 of the critical temperature with three horizontal loads. Below, g against volume for each load, with two minima and one maximum." width="600" height="825"></a>
-<figcaption><strong>Fig. 26.15.</strong> Modern reconstruction. One isotherm, three loads. Each crossing above is a stationary point of g below. At the middle load the two minima are level. </figcaption>
+<figcaption><strong>Fig. 26.15.</strong> Modern reconstruction. The isotherm of the van der Waals equation at 0.9 of the critical temperature (§26.5), not the invented one of the example, with three loads. Each crossing above is a stationary point of g below. At the middle load the two minima are level. </figcaption>
 </figure>
 #### 7. A rigid vessel does not help
 
 The test of Theorem 1 lets the whole volume change against a load. A reader may ask whether the rising part could be held in a rigid vessel, where the total volume cannot change. It cannot, because the body need not stay homogeneous.
 
-**Theorem 2** (this book's step). Put two moles of the substance, in the state $v_0$, into a rigid vessel of volume $2v_0$ in the bath. *Premises:* 1 to 3, 5 and 7, with no load and no work; the two halves can take different volumes $v_0+\delta$ and $v_0-\delta$ per mole, each half homogeneous; the surface between them costs no energy and no entropy. If $p_v(v_0,T)>0$, the uniform state is unstable.
+**Theorem 2** (this book's step). Put two moles of the substance, in the state $v_0$, into a rigid vessel of volume $2v_0$ in the bath. *Premises:* 1 to 3, 5 and 7, with no load and no work; the two halves can take different volumes $v_0+\delta$ and $v_0-\delta$ per mole, each half homogeneous and at the bath temperature $T$; the surface between them costs no energy and no entropy. If $p_v(v_0,T)>0$, the uniform state is unstable.
 
 *Proof.* The total entropy is now $-[f(v_0+\delta,T)+f(v_0-\delta,T)]/T$ plus a constant. Taylor's formula with remainder, applied to each term, gives $\tfrac12[f_{vv}(\xi_1)+f_{vv}(\xi_2)]\,\delta^2$ for the change of the bracket, with $\xi_1,\xi_2$ between $v_0$ and $v_0\pm\delta$. Since $f_{vv}=-p_v$,
 
@@ -1169,7 +1169,7 @@ The theorem proves instability where $p_v>0$. It does not prove that a state wit
 
 A state that passes the local test while another state of the same totals has more entropy is now called *metastable*. Thomson's $a b$ and $c d$ are of this kind: the superheated water of Donny and Dufour, and a vapor compressed beyond its condensing pressure. Theorem 1 explains why such states can last, and why the circumstances that Thomson listed, impurities and the surface of the vessel, can end them without changing the isotherm itself: a disturbance that is large enough reaches beyond the neighborhood in which the state is the best one.
 
-The state of higher entropy is usually a mixture of two phases at one pressure. Let $x$ be the fraction of the amount that is gas, $0\le x\le1$, and let $v_l$ and $v_g$ be the volumes per mole of liquid and gas. Neglect the surface between them. Volume, energy and entropy then add, and per mole
+At a fixed total volume the state of higher entropy is often a mixture of two phases at one pressure. Under a constant load it is one of the two phases alone, except at the load at which both can be present. Let $x$ be the fraction of the amount that is gas, $0\le x\le1$, and let $v_l$ and $v_g$ be the volumes per mole of liquid and gas. Neglect the surface between them. Volume, energy and entropy then add, and per mole
 
 $$\begin{aligned}
 v&=(1-x)\,v_l+x\,v_g,\\
@@ -1301,15 +1301,15 @@ Van der Waals was thirty-five. He was born in Leiden on 23 November 1837, the el
 
 
 <figure id="fig26-20" class="fig gallery">
-<a href="img/waals-young.png"><img src="img/waals-young.png" alt="Van der Waals as a younger man. The photographer is unknown and the sources disagree on the year." width="200" height="302"></a>
-<figcaption><strong>Fig. 26.20.</strong> Van der Waals as a younger man. The photographer is unknown and the sources disagree on the year. <a href="https://commons.wikimedia.org/wiki/File:Heike_Kamerlingh_Onnes_-_10_-_Johannes_Diderik_van_der_Waals_(1837-1923),_around_35_years_old.png">Wikimedia Commons</a></figcaption>
+<a href="img/waals-young.png"><img src="img/waals-young.png" alt="Van der Waals as a younger man. Wikimedia Commons describes him as around 35 years old and dates the picture about 1882, when he was 44 or 45; the two statements do not agree. The photographer is unknown." width="200" height="302"></a>
+<figcaption><strong>Fig. 26.20.</strong> Van der Waals as a younger man. Wikimedia Commons describes him as around 35 years old and dates the picture about 1882, when he was 44 or 45; the two statements do not agree. The photographer is unknown. <a href="https://commons.wikimedia.org/wiki/File:Heike_Kamerlingh_Onnes_-_10_-_Johannes_Diderik_van_der_Waals_(1837-1923),_around_35_years_old.png">Wikimedia Commons</a></figcaption>
 </figure>
 Aptitude did not open the examinations. They required Greek and Latin: “De vereiste kennis van Grieks en Latijn ontbrak hem”, writes his biographer Kox, he lacked the required knowledge of Greek and Latin. After a change of the law a minister could grant a dispensation, and van der Waals received one. He passed the candidate's examination in March 1871 and the doctoral examination in December of that year. The thesis followed eighteen months later, with Rijke as promotor. Its preface thanks “U, Hooggeleerde RIJKE, Hooggeachte Promotor! wiens onderwijs liefde voor de Physica in mij wist te wekken”, whose teaching knew how to wake in me a love of physics.[^264-4]
 
 
 <figure id="fig26-21" class="fig gallery">
-<a href="img/leiden-laboratory-1859.jpg"><img src="img/leiden-laboratory-1859.jpg" alt="The laboratory building at the Steenschuur, Leiden, shortly after 1859. The physics department had the right wing." width="400" height="307"></a>
-<figcaption><strong>Fig. 26.21.</strong> The laboratory building at the Steenschuur, Leiden, shortly after 1859. The physics department had the right wing. <a href="https://commons.wikimedia.org/wiki/File:Heike_Kamerlingh_Onnes_-_19_-_The_laboratory_at_the_Steenschuur_in_Leiden,_the_Netherlands,_shortly_after_completion_in_1859_The_physics_department_resided_in_the_right_wing.png">Wikimedia Commons</a></figcaption>
+<a href="img/leiden-laboratory-1859.jpg"><img src="img/leiden-laboratory-1859.jpg" alt="The laboratory building at the Steenschuur, Leiden. Wikimedia Commons describes the picture as taken shortly after the completion of the building in 1859." width="400" height="307"></a>
+<figcaption><strong>Fig. 26.21.</strong> The laboratory building at the Steenschuur, Leiden. Wikimedia Commons describes the picture as taken shortly after the completion of the building in 1859. <a href="https://commons.wikimedia.org/wiki/File:Heike_Kamerlingh_Onnes_-_19_-_The_laboratory_at_the_Steenschuur_in_Leiden,_the_Netherlands,_shortly_after_completion_in_1859_The_physics_department_resided_in_the_right_wing.png">Wikimedia Commons</a></figcaption>
 </figure>
 There are two accounts of where the work began, thirty-seven years apart. The preface of 1873 names Laplace's pressure. The Nobel lecture of 12 December 1910 names another print: “Der erste Anstoss zu dieser meiner Lebensarbeit kam mir, als ich nach meinen Universitätsstudien Kenntnis nahm von einer Arbeit von CLAUSIUS (1857) über die Art der Bewegung, welche wir Wärme nennen.” The first impulse to this my life's work came to me when, after my university studies, I took notice of a work of Clausius (1857) on the kind of motion that we call heat. The two do not exclude each other. The first is a statement of the time about the choice of a subject, the second a memory about a life. The thesis uses both men: Clausius for the mechanics, Laplace for the attraction.[^264-5]
 
@@ -1409,7 +1409,7 @@ H_{\rm L}&=2\pi D^2\int_0^\infty z\,\psi\,dz\\
 
 where $D$ is the mass in a unit of volume.
 
-**Theorem 2.** Premises: continuous matter of uniform density $D$, also at the surface; $\Pi\ge0$, with $\int_0^\infty f^4\Pi\,df$ finite; radii of curvature large against the range of $\Pi$. A column of the same matter, of unit section and longer than the range, stands normal to the surface. (a) Outside a flat body it is pulled toward the body with the force $K_{\rm L}$. (b) Outside a ball of radius $\mathcal R$ the force is $K_{\rm L}-H_{\rm L}/\mathcal R$. (c) Inside a convex body with principal radii $\mathcal R_1,\mathcal R_2$ the column is pulled inward with $K_{\rm L}+\frac12H_{\rm L}(1/\mathcal R_1+1/\mathcal R_2)$. In (b) and (c) terms of higher order in the inverse radii are left out.
+**Theorem 2.** Premises: continuous matter of uniform density $D$, also at the surface; $\Pi\ge0$, with $\int_0^\infty f^2\Pi\,df$ and $\int_0^\infty f^4\Pi\,df$ finite; radii of curvature large against the range of $\Pi$. A column of the same matter, of unit section and longer than the range, stands normal to the surface. (a) Outside a flat body it is pulled toward the body with the force $K_{\rm L}$. (b) Outside a ball of radius $\mathcal R$ the force is $K_{\rm L}-H_{\rm L}/\mathcal R$. (c) Inside a convex body with principal radii $\mathcal R_1,\mathcal R_2$ the column is pulled inward with $K_{\rm L}+\frac12H_{\rm L}(1/\mathcal R_1+1/\mathcal R_2)$. In (b) and (c) terms of higher order in the inverse radii are left out.
 
 *Proof.* (a) Put a unit mass at the height $z$ over a flat body. The sphere of radius $f>z$ about it has the area $2\pi f(f-z)$ inside the body. The energy lost is $2\pi D\int_z^\infty f(f-z)\Pi\,df$. Its negative derivative in $z$ is the attraction, $2\pi D\int_z^\infty f\Pi\,df=2\pi D\,\psi(z)$; the lower limit adds nothing because $f-z=0$ there. The column has the mass $D\,dz$ in $dz$. Integration gives $2\pi D^2\int_0^\infty\psi\,dz$. Exchange of the order of integration, allowed because $\Pi\ge0$, gives the second form of $K_{\rm L}$ in (26.182e) and in the same way that of $H_{\rm L}$ in (26.182f).
 
@@ -1501,20 +1501,20 @@ The sixth chapter closes with a short argument. Pressure is proportional to the 
 
 **The gap.** The path was computed between molecules, and the pressure is made at the wall. That one shortens as the other grows is an assumption. The virial theorem lets us test it, for collisions are forces too, and (26.182) has a place for them.
 
-**Theorem 4 (this book's step).** Premises: those of Theorem 3 for every molecule; equal masses $m$; elastic impacts along the line of centers; the wall theorem (26.71) of §26.2. Then
+**Theorem 4 (this book's step).** Premises: those of Theorem 3 for every molecule; $\mathbf V$ is the velocity of a molecule, $V$ the volume; equal masses $m$; elastic impacts along the line of centers; the wall theorem (26.71) of §26.2. Then
 
-$$\frac{p}{\varrho\cdot\frac13m\langle V^2\rangle}=1+\tfrac23\pi\varrho d^3+O(\varrho^2) .$$
+$$\frac{p}{\varrho\cdot\frac13m\langle|\mathbf V|^2\rangle}=1+\tfrac23\pi\varrho d^3+O(\varrho^2) .$$
 
 *Proof.* At an impact the normal component $g_{\rm n}=\mathbf g\cdot\hat{\mathbf c}$ of the relative velocity is reversed. The impulse on each molecule is $mg_{\rm n}$, outward, at the distance $d$. Its contribution to $\sum r_{ij}\phi$, integrated over the time of the impact, is
 
 $$\int r_{12}\,\phi\,dt=-\,m\,d\,g_{\rm n} .\tag{26.182m}$$
 
-In unit volume and unit time there are $\frac12\varrho^2d^2\langle g_{\rm n}\rangle d\hat{\mathbf c}$ impacts, the half because each pair is counted once. The moments add to $-\frac12\varrho^2md^3\int\langle g_{\rm n}^2\rangle d\hat{\mathbf c}$ over the hemisphere $g_{\rm n}>0$. The angular integral is $\frac{2\pi}3\langle g^2\rangle$, and $\langle g^2\rangle=2\langle V^2\rangle$ because the velocities are independent with mean zero. Insert this in (26.182), with $\langle K\rangle=\frac12Nm\langle V^2\rangle$, and divide by $\frac32V$:
+In unit volume and unit time there are $\frac12\varrho^2d^2\langle g_{\rm n}\rangle d\hat{\mathbf c}$ impacts, the half because each pair is counted once. The moments add to $-\frac12\varrho^2md^3\int\langle g_{\rm n}^2\rangle d\hat{\mathbf c}$ over the hemisphere $g_{\rm n}>0$. The angular integral is $\frac{2\pi}3\langle g^2\rangle$, and $\langle g^2\rangle=2\langle|\mathbf V|^2\rangle$ because the velocities are independent with mean zero. Insert this in (26.182), with $\langle K\rangle=\frac12Nm\langle|\mathbf V|^2\rangle$, and divide by $\frac32V$:
 
 $$\begin{aligned}
-p&=\tfrac13\varrho m\langle V^2\rangle\\
-&\quad+\tfrac13\cdot\tfrac{2\pi}3\varrho^2md^3\langle V^2\rangle\\
-&=\tfrac13\varrho m\langle V^2\rangle\Bigl(1+\frac{4b_1}V\Bigr) .
+p&=\tfrac13\varrho m\langle|\mathbf V|^2\rangle\\
+&\quad+\tfrac13\cdot\tfrac{2\pi}3\varrho^2md^3\langle|\mathbf V|^2\rangle\\
+&=\tfrac13\varrho m\langle|\mathbf V|^2\rangle\Bigl(1+\frac{4b_1}V\Bigr) .
 \end{aligned}\tag{26.182n}$$
 
 ∎
@@ -1620,7 +1620,7 @@ $$\begin{aligned}
 &+O\bigl(\varrho_2^2(\varrho_2-\varrho_1)\bigr).
 \end{aligned}$$
 
-Divide by $\varrho_2-\varrho_1$ and let $\varrho_2\to\varrho_1$. This gives $\beta\mathsf f'=\ln\varrho\Lambda^3+C\varrho+O(\varrho^2)$; no error term has been differentiated. With $\varrho_1\to0$ it gives $\beta\mathsf f=\varrho(\ln\varrho\Lambda^3-1)+\frac12C\varrho^2+O(\varrho^3)$. Since $F=V\mathsf f(N/V)$, $p=\varrho\mathsf f'-\mathsf f$, and
+Divide by $\varrho_2-\varrho_1$ and let $\varrho_2\to\varrho_1$. This gives $\beta\mathsf f'=\ln\varrho\Lambda^3+C\varrho+O(\varrho^2)$; no error term has been differentiated. An empty box has $F_0=0$, and the sum of (26.185c) can start at $N=0$, so $\mathsf f(\varrho_1)\to0$ as $\varrho_1\to0$. In this limit the integral gives $\beta\mathsf f=\varrho(\ln\varrho\Lambda^3-1)+\frac12C\varrho^2+O(\varrho^3)$. Since $F=V\mathsf f(N/V)$, $p=\varrho\mathsf f'-\mathsf f$, and
 
 $$\begin{gathered}
 \begin{aligned}\frac p{k_{\rm B}T}={}&\varrho+C\varrho^2-\tfrac12C\varrho^2\\
@@ -1648,7 +1648,7 @@ a=-\tfrac12N_{\rm A}^2\int_{r>d}w(r)\,d^3\mathbf r,\\
 B_2(T)\simeq b-\frac a{RT} .
 \end{gathered}\tag{26.187}$$
 
-The sign $\simeq$ stands for terms of order $(\beta w)^2$. Their size can be computed. For $w=-\varepsilon(d/r)^6$, with the cutoff taken to infinity, (26.187) reads $B_2/b=1-\beta\varepsilon$. At $\beta\varepsilon=0.1$ the integral gives 0.8983 against 0.9; at $0.5$, 0.4538 against 0.5; at $1$, $-0.207$ against 0. When the well is as deep as $k_{\rm B}T$, the attraction is stronger than the formula says, and the constant $a$ does acquire the “strange property” of depending on temperature.
+The sign $\simeq$ stands for terms of order $(\beta w)^2$. Their size can be computed. For $w=-\varepsilon(d/r)^6$, with the cutoff taken to infinity in the formula (26.185), a limit that Theorem 5 does not cover, (26.187) reads $B_2/b=1-\beta\varepsilon$. At $\beta\varepsilon=0.1$ the integral gives 0.8983 against 0.9; at $0.5$, 0.4538 against 0.5; at $1$, $-0.207$ against 0. When the well is as deep as $k_{\rm B}T$, the attraction is stronger than the formula says, and the constant $a$ does acquire the “strange property” of depending on temperature.
 
 **Corollary: what the equation contains.** Expand the molar form of (26.183) for $v>b$:
 
@@ -1696,9 +1696,9 @@ $$d=\frac{2b\,\ell}{v-b} .\tag{26.191}$$
 
 The data for air are $\ell=0{,}00007$ mm at 15° and one atmosphere, which he takes from Maxwell, and $b=0{,}00197\,v$. The inference is $d$ of about 0,000 000 28 mm; we recompute $0.276\times10^{-6}$ mm. For ether he finds 0,000 000 40 and for alcohol 0,000 000 27 mm.[^264-20]
 
-The two lengths have the same order, and the wrong sequence. “Dat wij *s* zelfs grooter vinden dan *x*₁, is zeker verrassend”, that we find $s$ even greater than $x_1$ is certainly surprising. How can the reach of the attraction be shorter than the distance of the centers at contact? He concludes that the attraction at contact far exceeds that at other distances, so that $x_1$ is not to be taken as a mean value and the film is to be treated as one indivisible layer.[^264-20]
+The two lengths have the same order, and the wrong sequence. “Dat wij *s* zelfs grooter vinden dan *x*₁, is zeker verrassend”, that we find $s$ even greater than $x_1$ is certainly surprising. How can the reach of the attraction be shorter than the distance of the centers at contact? He answers that this is not of necessity a contradiction, since the line that joins two colliding centers is only by exception normal to the surface. He concludes that the radius of the sphere of attraction can be set equal to that distance, that the attraction at contact far exceeds the attraction at other distances, so that $x_1$ is not to be taken as a mean value, and that the film is to be treated as one indivisible layer.[^264-20]
 
-Equation (26.182g) takes the surprise away. This is our reading, not his. The quotient $x_1$ is not a range; it is half of a mean range. Suppose that the attraction is felt at contact alone. If pairs closer than $d$ are left out, the prediction is $x_1=\frac12d$. If the force acts at the distance $d$ and Laplace's integrals are carried through the core, it is $x_1=\frac38d$. In both cases $x_1$ is smaller than $d$, as he found. The measured quotients are larger than both predictions:
+Equation (26.182g) gives another answer. This is our reading, not his. The quotient $x_1$ is not a range; it is half of a mean range. Suppose that the attraction is felt at contact alone. If pairs closer than $d$ are left out, the prediction is $x_1=\frac12d$. If the force acts at the distance $d$ and Laplace's integrals are carried through the core, it is $x_1=\frac38d$. In both cases $x_1$ is smaller than $d$, as he found. The measured quotients are larger than both predictions:
 
 | | $x_1/d$ | against $\frac12d$ | against $\frac38d$ |
 |---|---|---|---|
@@ -1749,7 +1749,7 @@ By 14 June 1873, the date on the title page of his thesis, Johannes Diderik van 
 <a href="img/waals-1873-plate.jpg"><img src="img/waals-1873-plate.jpg" alt="The folding plate of the thesis. The figures have different status: some are measured curves, some constructions; Figs. 7 and 8 are taken from Maxwell." width="3150" height="1510"></a>
 <figcaption><strong>Fig. 26.25.</strong> The folding plate of the thesis. The figures have different status: some are measured curves, some constructions; Figs. 7 and 8 are taken from Maxwell. <a href="https://www.e-rara.ch/zut/download/pdf/24374531#page=150">ETH Library, e-rara</a></figcaption>
 </figure>
-One page of the thesis shows what was at stake in two numbers. With constants taken from Regnault's gas and converted to Andrews's units, van der Waals found that the substance has one exceptional temperature, $32^\circ.5$. Andrews had observed $30^\circ.9$. The question of this section is what the calculation can carry: two constants are fixed on a gas between one and a few atmospheres; what do they say about the same substance at the point where gas and liquid are one?[^265-2]
+One page of the thesis shows what was at stake in two numbers. With constants taken from Regnault's gas and converted to Andrews's units, van der Waals found that the substance has one exceptional temperature, $32^\circ.5$. Andrews had observed $30^\circ.9$. The question of this section is what the calculation can carry: two constants are fixed on a gas between about one and 27 atmospheres; what do they say about the same substance at the point where gas and liquid are one?[^265-2]
 
 ### Work
 
@@ -1866,7 +1866,7 @@ p&=\frac{a(v-2b)}{v^3}.
 
 The pressure on this curve is greatest where its derivative $2a(3b-v)/v^4$ vanishes, at $v=3b$. So the curve has its summit at the critical point. Volumes inside it have $P'>0$ and fail the test of local stability (26.122) of §26.3; the later name for the curve is spinodal. It is not the border between liquid and gas in equilibrium, which lies outside it and waits for §26.7.
 
-Van der Waals worked with this curve in numbers. For carbonic acid at 13.1 °C he found the two turning volumes to be about 0.0085 and 0.0056, and at 21.45 °C about 0.008 and 0.006, in units of the volume at 0 °C and one atmosphere. With the constants of part 5 and $\alpha=0.00366$ this book finds 0.0096 and 0.0053, and 0.0088 and 0.0056. He wrote that they are approximate. He also wrote that at 31 °C the roots no longer exist. With his constants they exist up to $32.4$ °C, at 31.1 °C as 0.0075 and 0.0064; on that page he used the measured critical temperature instead of his own.[^265-6]
+Van der Waals worked with this curve in numbers. For carbonic acid at 13.1 °C he found the two turning volumes to be about 0.0085 and 0.0056, and at 21.45 °C about 0.008 and 0.006, in units of the volume at 0 °C and one atmosphere. With the constants of part 5 and $\alpha=0.00366$ this book finds 0.0096 and 0.0053, and 0.0088 and 0.0056. He wrote that they are approximate. He also wrote that for the isotherm of 31 degrees the two roots do not exist. With his constants they exist up to $32.4$ °C, at 31.1 °C as 0.0075 and 0.0064. The page does not say where the 31 degrees come from.[^265-6]
 
 On the lower branch, $v<2b$, the pressure in (26.248) is negative. A liquid can there be locally stable while it is pulled apart. Van der Waals asked for the highest temperature at which the liquid can exist without any external pressure. Put $p=0$ in the equation: $RTv^2=a(v-b)$. This quadratic in $v$ has a real root exactly if $a^2\ge4abRT$. So
 
@@ -1893,7 +1893,7 @@ At least if we do not wish to ascribe to that attraction the strange property of
 
 $$\alpha_p=\frac{p_t-p_0}{p_0t}=\left\{1+\frac{a}{p_0v^2}\right\}\alpha .\tag{26.250}$$
 
-Two predictions follow, and $b$ appears in neither. The pressure is linear in the temperature at fixed volume, so $\alpha_p$ does not depend on the temperature. And $\alpha_p$ exceeds $\alpha$ by an amount that grows with the density.[^265-9]
+Two predictions follow, and $b$ appears in neither. The pressure is linear in the temperature at fixed volume, so $\alpha_p$ does not depend on the temperature. And $\alpha_p$ exceeds $\alpha$ by an amount that grows with the density, as long as $v>2b$ and $p_0>0$.[^265-9]
 
 **A contradiction.** Regnault had found that air thermometers filled with different gases, carbonic acid among them, agree to above 300°, provided each gas is given its own coefficient. One gas did not: a thermometer of sulfur dioxide that agreed with the air thermometer at 0° and near 100° read steadily lower above 100°, because its coefficient fell with rising temperature. This contradicts the first prediction. Van der Waals reported his reaction:
 
@@ -1903,7 +1903,7 @@ I cannot deny that this behavior of sulfur dioxide at first filled me with some 
 
 **Which coefficient is $\alpha$.** For hydrogen $a$ is too small to notice, he argued, so $\alpha_p$ of hydrogen may be taken for $\alpha$. Regnault had found the same coefficient for hydrogen at initial pressures of 1 and 4 atmospheres, the only gas for which this was so. Van der Waals took $\alpha=0.00366$, with the remark that the experiments of Regnault and Magnus did not agree perfectly.[^265-12]
 
-**Route one: the pressure coefficient.** His units here are a pressure of 1 m of mercury and the volume of one kilogram of the gas at 0° under it. For carbonic acid at 0.758 m, the two coefficients that Regnault had obtained by two methods, 0.0036856 and 0.003695, give $a=0.0099$ and $0.0125$. At 0.901, 1.742 and 3.589 m he found $a=0.0103$, 0.013 and 0.015. He wrote that he did not know to what these large differences were due. For sulfur dioxide, two densities gave $a=0.040$ and $0.039$. For air, the coefficients at 3.655, 2.144 and 1.692 m gave $a=0.0037$, 0.0038 and 0.0033, while the two at 1.678 and 0.76 m gave 0.0025 and 0.0017. He chose 0.0037 for air, and noted that a change in the sixth decimal of a coefficient moves $a$ by that much.[^265-13]
+**Route one: the pressure coefficient.** His units here are a pressure of 1 m of mercury and the volume of one kilogram of the gas at 0° under it. For carbonic acid at 0.758 m, the two coefficients that Regnault had obtained by two methods, 0.0036856 and 0.003695, give $a=0.0099$ and $0.0125$. With $\alpha=0.00366$ and the constants adopted below, this book finds 0.0093 and 0.0127; the page does not show the calculation. At 0.901, 1.742 and 3.589 m he found $a=0.0103$, 0.013 and 0.015. He wrote that he did not know to what these large differences were due. For sulfur dioxide, two densities gave $a=0.040$ and $0.039$. For air, the coefficients at 3.655, 2.144 and 1.692 m gave $a=0.0037$, 0.0038 and 0.0033, while the two at 1.678 and 0.76 m gave 0.0025 and 0.0017. He chose 0.0037 for air, and noted that a change in the sixth decimal of a coefficient moves $a$ by that much.[^265-13]
 
 **Route two: compression.** At constant temperature the equation can be written $pv=C-a/v+ab/v^2+bp$. Regnault had summarized the compression of air by an empirical series in $(1-v)/v$. Matching the terms of lowest order gives $a-b\approx0.0011$, and with $a=0.0037$ this yields $b=0.0026$. The match is not complete: Regnault's second coefficient requires a product $ab$ of 0.0000194, and the product of these constants is about half of that. Van der Waals said so. For hydrogen, with $a$ put to zero, pairs of Regnault's readings give $b=0.00065$, with single values from 0.0005 to 0.0008 and a mean of 0.00069 over many observations. That $b$ raises $pv$ with pressure, against the law of Boyle in the direction opposite to other gases. Van der Waals used the case against the idea of an ideal gas, which would need molecules that occupy no space, and recalled that Regnault had called hydrogen ironically a “gaz plus que parfait”, a more than perfect gas.[^265-14]
 
@@ -1986,7 +1986,7 @@ with $v$ and $t$ from Andrews and $p$ from the air manometer. A reading taken wh
 
 **The inference he drew.** Above a volume of 0.0046, which is $2b$, he treated $b$ as the same at a given temperature. It runs from 0.00234 to 0.0027 there, and he would not decide whether its slightly larger value at high temperature was real. Below 0.0046 it falls, and it falls at every temperature toward smaller volumes. He had expected this on theoretical grounds. What surprised him was the agreement at equal volumes across temperatures: the variable $b$ is not an arbitrary quantity, he concluded, but belongs to the volume. The liquid and the gas, he wrote, are described by the same $a$ and $b$. At the highest densities $a/v^2$ exceeds a thousand atmospheres; at $v=0.0020527$ it is about 2070.[^265-20]
 
-**One row in detail.** At 13.2° Andrews had compressed the gas to $1/76.16$ of the volume it would have at that temperature under one atmosphere. Van der Waals took $\alpha=0.00368$ here and obtained $v=(1+0.00368\times13.2)/76.16=0.013767$. Then $v-b=0.01148$ and $(1+a)(1-b)(1+\alpha t)=1.0552$, so that the thermal term is 91.9 atm and $a/v^2$ is 46 atm, leaving 45.9 atm on the wall. The air in the other tube, at 10.8° and compressed to $1/47.5$, gives 46.2 atm by the air formula. Carried with more digits, the two terms are $92.021$ and $46.107$ atm, and the difference is $45.915$ atm. The agreement of 45.9 with 46.2 tests a difference of two numbers that are each near twice as large as their difference or larger. A change $\Delta v$ moves $a/v^2$ by the relative amount $-2\Delta v/v$, and a change $\Delta b$ moves the thermal term by about $C\,\Delta b/(v-b)^2$, for $|\Delta b|\ll v-b$. Near the liquid volumes the second denominator is small, and both sensitivities are large.[^265-21]
+**One row in detail.** At 13.2° Andrews had compressed the gas to $1/76.16$ of the volume it would have at that temperature under one atmosphere. Van der Waals took $\alpha=0.00368$ here and obtained $v=(1+0.00368\times13.2)/76.16=0.013767$. Then $v-b=0.01148$ and $(1+a)(1-b)(1+\alpha t)=1.0552$, so that the thermal term is 91.9 atm and $a/v^2$ is 46 atm, leaving 45.9 atm on the wall. The air in the other tube, at 10.8° and compressed to $1/47.5$, gives 46.2 atm by the air formula. Carried with more digits, the two terms are $92.021$ and $46.107$ atm, and the difference is $45.915$ atm. The agreement of 45.9 with 46.2 tests the difference of two calculated numbers. The thermal term is twice as large as the difference, and the attraction term is about equal to it. An error of 1 percent in the thermal term alone changes the pressure by 2 percent. A change $\Delta v$ moves $a/v^2$ by the relative amount $-2\Delta v/v$, and a change $\Delta b$ moves the thermal term by about $C\,\Delta b/(v-b)^2$, for $|\Delta b|\ll v-b$. Near the liquid volumes the second denominator is small, and both sensitivities are large.[^265-21]
 
 A discrepancy stands on his pages. In part 1 of his discussion of the figure he takes the vapor volume at 13.1° to be 0.012333, “according to the preceding table”, and the table prints 0.012933; the liquid volume 0.0022647 agrees. The first reads as a slip of one digit, and the table's value fits the other rows.[^265-22]
 
@@ -2000,7 +2000,7 @@ With $\alpha=0.00366$ the result is $t_c=32.44^\circ$, and the thesis prints $32
 
 The size of that factor follows by differentiation. From (26.253), $\Delta t=8\,\Delta(a/b)/[27\,\alpha(1+a)(1-b)]$, which is $80\,\Delta(a/b)$. In relative terms, $\Delta t\approx 306\,\Delta(a/b)/(a/b)$ degrees: an error of one part in a hundred in $a/b$ moves the critical temperature by about 3°. He also ran the formula backward. From Andrews's $30.9^\circ$ and $a=0.00874$ one recovers $b=0.0023$.[^265-24]
 
-Andrews's own number came from three trial readings that he did not list. Its scatter is not recorded, so the comparison of 32.4 with 30.9 has no error bar on the measured side. On the calculated side the constants of part 4 are loose: at fixed $b=0.0023$, the values of $a$ from 0.0107 to 0.0127 would move $t_c$ from about $11^\circ$ to $64^\circ$. Since $a$ and $b$ were fitted together this is not an error bar, but it shows that an agreement within $1.5^\circ$ is closer than the fit can guarantee.[^265-25]
+Andrews's own number came from three trial readings that he did not list. Its scatter is not recorded, so the comparison of 32.4 with 30.9 has no error bar on the measured side. On the calculated side the constants of part 4 are loose. The values of $a$ from 0.0107 to 0.0127 found there become 0.00813 to 0.00965 in the unit of this part, after multiplication by 0.76. At fixed $b=0.0023$ they would move $t_c$ from about $11^\circ$ to $64^\circ$. Since $a$ and $b$ were fitted together this is not an error bar, but it shows that an agreement within $1.5^\circ$ is closer than the fit can guarantee.[^265-25]
 
 
 <figure id="fig26-27" class="fig gallery">
@@ -2037,7 +2037,7 @@ $$
 
 *Proof (this book's step).* Premises: $b(v)$ is twice differentiable, $v>b$, and $db/dv<1$. Put $w=v-b$, $b'=db/dv$. The first condition is $-RT(1-b')/w^2+2a/v^3=0$, so $a=RT(1-b')v^3/(2w^2)$. The second is $2RT(1-b')^2/w^3+RT\,b''/w^2-6a/v^4=0$. Insert $a$: the last term is $3RT(1-b')/(w^2v)$. Divide the second condition by $2RT(1-b')/(w^2v)$, which is positive. ∎
 
-With $b'=b''=0$ equation (26.255) returns $v=3b$. With an approximate formula for $b$, van der Waals found $v_c$ near $2.2\,b_g$, with $b_g$ the value of $b$ at large volume. In the same lecture he gave $(3/\sqrt2)\,b_g$; the print shows $2.125\,b_g$, and $3/\sqrt2=2.121$. The formulas for $T_c$ and $p_c$, he reported with surprise, stay as they were, and the critical ratio $pv/RT$ becomes $3/(8\sqrt2)=1/3.77$, the value that Sydney Young had measured. These are statements of the lecture; this section does not prove that the constants stay. Young's measurement was not read for it.[^265-30]
+With $b'=b''=0$ equation (26.255) returns $v=3b$. With an approximate formula for $b$, van der Waals found $v_c$ near $2.2\,b_g$, with $b_g$ the value of $b$ at large volume. In the same lecture he gave $(3/\sqrt2)\,b_g=2.125\,b_g$, where $3/\sqrt2=2.121$. The formulas for $T_c$ and $p_c$, he reported with surprise, stay as they were, and the critical ratio $pv/RT$ becomes $3/(8\sqrt2)=1/3.77$, the value that Sydney Young had measured. These are statements of the lecture; this section does not prove that the constants stay. Young's measurement was not read for it.[^265-30]
 
 #### 7. The minimum of $pv$, and gases that nobody had liquefied
 
@@ -2134,7 +2134,7 @@ Part of the border lies where a liquid is no longer the stable state. It meets t
 
 $$K^2=\frac{C_0(1+\alpha t)}{v\beta}.\tag{26.261}$$
 
-He said himself that the dropping of the two derivatives is a double error. With $C_0=302$ and $\beta=0.000111$ it gives about 1400 atmospheres for ether (recomputed 1416). For alcohol at $13.1^\circ$ he printed 2070, and 2120 at $0^\circ$; with the factor $1+\alpha t$ the formula gives 2121 at $13.1^\circ$, and without it 2072, so the printed 2070 omits the factor. For water he found 5000 and for mercury 22,500. The near agreement with the other values he called possibly accidental. This formula, and the meaning of $K$ in (26.182b) of §26.4, give the size of the attraction; they do not test it.[^265-39]
+He said himself that the dropping of the two derivatives is a double error. The volume $v$ is that of one kilogram in liters. For ether at $0^\circ$, with $C_0=302$, $v=1/0.7365$ and $\beta=0.000111$, it gives about 1400 atmospheres (recomputed 1416). For alcohol at $13.1^\circ$, with $C_0=486$, $v=1.0137/0.8095$ and $\beta=0.0000904$, he printed 2070, and 2120 at $0^\circ$; with the factor $1+\alpha t$ the formula gives 2121 at $13.1^\circ$, and without it 2072, so the printed 2070 omits the factor. For water he found 5000 and for mercury 22,500. The near agreement with the other values he called possibly accidental. This formula, and the meaning of $K$ in (26.182b) of §26.4, give the size of the attraction; they do not test it.[^265-39]
 
 **Which temperature is it?** The equation is written with a temperature read from a gas thermometer. In §76 van der Waals connects it with William Thomson's definition of 1854, which makes the temperature of a body proportional to the heat that it takes in or gives out in a reversible isothermal change. Let $dQ$ be the heat taken in at constant temperature when the volume grows by $dv$. The internal and external work give $dQ=A\,(p+a/v^2)\,dv=A\,C(1+\alpha t)\,dv/(v-b)$, so $dQ$ is proportional to $1+\alpha t$ and $\oint dQ/(1+\alpha t)=0$ follows for a closed cycle. He added that this does not depend on the particular form of the internal work.[^265-40]
 
@@ -2176,13 +2176,13 @@ $$p_r-1=-\tfrac32\varphi^3+O(\varphi^4).\tag{26.265}$$
 
 $$-\Big(\frac{\partial p_r}{\partial v_r}\Big)_{v_r=1}=6\tau .\tag{26.266}$$
 
-So for $\tau>0$ the compressibility at the critical volume is $1/(6\tau)$ in reduced units and grows without bound.
+So for $\tau>0$ the compressibility at the critical volume is $1/(6\tau)$ in reduced units and grows without bound as $\tau\to0$.
 
 None of the three uses anything about molecules. *General form.* Let $p(v,T)$ be a smooth pressure with a point where $p_v=p_{vv}=0$, $p_{vvv}<0$ and $p_{vT}<0$. Then the expansion there is $p=p_c+p_T\tau+p_{vT}\tau\,\varphi+\tfrac16p_{vvv}\varphi^3+\cdots$, with $\tau,\varphi$ now the differences of temperature and volume. The same three arguments give a turning border with $\varphi^2\approx-2p_{vT}\tau/p_{vvv}$, a critical isotherm cubic in $\varphi$, and $-p_v\approx-p_{vT}\tau$. The exponents 1/2, 3 and $-1$ follow from smoothness and the signs, not from attraction or covolume. Real fluids are found to differ from them near the critical point; this section gives no measured value. The volumes of the coexisting liquid and vapor, which need the rule for the horizontal line, are left to §26.7.
 
 ### Consequence
 
-The calculation gives one number that the thesis could confront directly and another that it could not: $32.4^\circ$ against $30.9^\circ$, and 61 against 70 atmospheres. It gives a ratio of 3/8 that the measurements do not reproduce. It gives no rule for the pressure at which liquid and vapor stand together. Below the critical temperature a horizontal pressure line cuts the isotherm three times, and van der Waals said at the end of the thesis that he had found no property of saturated vapor to show “waar die lijn door de isotherme zal moeten getrokken worden”, where that line must be drawn through the isotherm. He had first asked whether the summit of the calculated curve gave the pressure of saturation. It does not. At $0^\circ$ the greatest pressure of the loop is 43 atmospheres, while Regnault's saturation pressure is 36; at $-25.5^\circ$ the two are 34 and 17. With $\alpha=0.00366$ the two maxima recompute as 43.47 and 33.56 atmospheres. These numbers rule out the maximum and leave the line open.[^265-41]
+The calculation gives one number that the thesis could confront directly and another that it could not: $32.4^\circ$ against $30.9^\circ$, and 61 against 70 atmospheres. It gives a ratio of 3/8 that the measurements do not reproduce. It gives no rule for the pressure at which liquid and vapor stand together. Below the critical temperature a horizontal line at a positive pressure between the two turning pressures cuts the isotherm three times, and van der Waals said at the end of the thesis that he had found no property of saturated vapor to show “waar die lijn door de isotherme zal moeten getrokken worden”, where that line must be drawn through the isotherm. He had first asked whether the summit of the calculated curve gave the pressure of saturation. It does not. At $0^\circ$ the greatest pressure of the loop is 43 atmospheres, while Regnault's saturation pressure is 36; at $-25.5^\circ$ the two are 34 and 17. With $\alpha=0.00366$ the two maxima recompute as 43.47 and 33.56 atmospheres. These numbers rule out the maximum and leave the line open.[^265-41]
 
 A fit with three roots still leaves the level of the horizontal segment open. The next section follows the calculation and its vocabulary into the correspondence and the review.
 
@@ -2190,7 +2190,7 @@ A fit with three roots still leaves the level of the horizontal segment open. Th
 
 ### Situation
 
-On Thursday 5 February 1874 Thomas Andrews wrote from Queen's College, Belfast, to James Thomson. The *Glasgow Herald* had brought him a notice of Thomson's Watt lecture at Greenock. He was glad that the experiments had succeeded and that Bottomley had been able to show the liquefaction of carbonic acid to his natural philosophy class. Below his signature stood a postscript: “Bessy and I are hard at work on Diderik van der Waals!”[^266-1]
+On Thursday 5 February 1874 Thomas Andrews wrote from Queen's College, Belfast, to James Thomson. The *Glasgow Herald* had brought him a notice of Thomson's Watt lecture at Greenock. He was glad that the experiments had succeeded and that Bottomley had been able to show the liquefaction of carbonic acid to the natural philosophy class. Below his signature stood a postscript: “Bessy and I are hard at work on Diderik van der Waals!”[^266-1]
 
 
 <figure id="fig26-29" class="fig gallery">
@@ -2224,7 +2224,7 @@ $$\begin{aligned}
 
 The left side tends to 1 for every pair exactly if $A_iG_i=A_jG_j$ for every pair. ∎
 
-The theorem shows where the content lies. The gas law alone gives each gas its own constant $G_i$. The statement that one common constant exists is Avogadro's statement in another form, and it enters here as a premise. §10.4 has its history. Neither premise is exact at a finite pressure, so no measurement at one atmosphere will give one number for all gases.
+The theorem shows where the content lies. The gas law alone gives each gas its own constant $G_i$. The statement that one common constant exists is Avogadro's statement in another form, and it enters here as a premise. §10.4 has its history. The first premise speaks only of the limit. At a finite pressure $pv_i$ differs from $G_iT$ by an amount that depends on the gas, also when the second premise holds exactly. Measurements at one atmosphere are therefore not expected to give one number for all gases.
 
 The number $R$ belongs to a chosen amount, the mass $A_i$ in the unit of mass, which holds the same number of molecules for every gas. Three different constants have been written with the letter $R$ in this chapter and its sources.
 
@@ -2294,7 +2294,7 @@ The modern value is 8.314, a later number. The three writings in one table:
 | Year | Constant as printed | Value in J mol⁻¹ K⁻¹ | Units taken from |
 |---|---|---|---|
 | 1874 | 62, beside the temperature | 8.266 | the same print |
-| 1875 | 15939 to 16098, beside the volume | 8.28 to 8.37 | the print of 1874 (inference) |
+| 1875 | 15939 to 16098, beside the volume | 8.28 to 8.36 | the print of 1874 (inference) |
 | 1877 | 845, beside the temperature | 8.287 | the same print |
 
 The letter of 1877 also shows what Mendeleev was after. He had set out reasons for new experiments in the *Journal of Artillery* in August 1872. He writes that until 1872 there had been no accurate researches on the compressibility of gases below the pressure of the atmosphere. The work had the protection of the Grand Duke Constantine and the support of the Imperial Russian Technical Society. Among those who worked with him he names Michel Kirpitcheff, “whose death is a sensible loss to Russian science”, Hemilian and Bogusski. The book itself appeared in Russian, he says, because he had not the means to publish a translation.[^266-9]
@@ -2308,7 +2308,7 @@ K_0&=\frac{89.578\times273.15}{2\times0.76}\\
 &=16097.52,
 \end{aligned}\tag{26.307}$$
 
-printed as 16098. The other five rows recompute to within 3 units of the print. If $M$ is rounded to its last digit and $C_0$ to its last digit, the quotient lies between 16097.1 and 16097.9, so the row carries four reliable figures at best; the print gives no uncertainty of the measurement.
+printed as 16098. The other five rows recompute to within 3 units of the print. If $M$ is rounded to its last digit and $C_0$ to its last digit, the quotient lies between 16097.1 and 16097.9, so rounding alone leaves an uncertainty of about 0.4 in 16097.5. The print gives no uncertainty of the measurement, which can be larger.
 
 Two conversions are needed, because the six rows do not use one temperature scale. The first is the one of the formula itself, $R^{(1)}=133322/K_0$. The second is $pV/nT$ at 0 °C with the same $T=273.15$ K for every gas, $R^{(2)}=R^{(1)}C_0/273.15$. It is what a single thermometer scale gives.
 
@@ -2421,6 +2421,8 @@ The third term can be compared as well. By (26.189) of §26.4 hard spheres have 
 | constant $b$ | 1.042 | 1.250 | 1.667 |
 | $1+4\eta+10\eta^2$ | 1.041 | 1.225 | 1.500 |
 
+Write $Z_{\rm M}$ for the ratio $Z$ that Maxwell's two printed terms give. Then
+
 $$
 \begin{gathered}
 1-8\eta+17\eta^2\\
@@ -2435,9 +2437,9 @@ $$
 <a href="fig/covolume-functions.svg"><img src="fig/covolume-functions.svg" alt="Three curves against the share of filled volume; the logarithm is the steepest." width="600" height="612"></a>
 <figcaption><strong>Fig. 26.32.</strong> Modern reconstruction. Maxwell's two-term logarithm, a constant b, and the first-order line of slope 4. </figcaption>
 </figure>
-The second display shows a property of the two-term formula. Its argument is positive for every $\eta$, so it never gives an unlimited pressure; it rises to 6.67 and then falls. A pressure of hard spheres cannot fall as they are packed closer, so the formula must not be used that far. The last row of the table is the first three terms of a series and not its sum.
+The second display shows a property of the two-term formula. Its argument is positive for every $\eta$, so it never gives an unlimited pressure. $Z_{\rm M}$ rises to 6.67 and then falls. The pressure is proportional to $\eta Z_{\rm M}$, and it falls from $\eta=0.260$ on. At a fixed temperature the pressure of a uniform fluid in stable equilibrium cannot fall as the fluid is packed closer, by §26.3, so the formula must not be used that far. The last row of the table is the first three terms of a series and not its sum.
 
-Maxwell says of his own formula that its form “is quite different from that of M. Van der Waals, though it indicates the effect of the impulsive force in increasing the pressure”, and that a full discussion of the attraction “would carry us into considerable difficulties”. He closes by saying that to van der Waals alone “are due the suggestions which led me to examine the theory of virial more carefully”.[^266-15] [^266-16]
+Maxwell says of his own formula that its form “is quite different from that of M. Van der Waals, though it indicates the effect of the impulsive force in increasing the pressure”, and that a full discussion of the attraction “would carry us into considerable difficulties”. Near the end he says that to van der Waals alone “are due the suggestions which led me to examine the theory of virial more carefully”.[^266-15] [^266-16]
 
 The higher terms stayed hard. In his Nobel lecture of 1910 van der Waals named Korteweg, Lorentz, Boltzmann, Jeans, Van Laar, his son and Kohnstamm as having worked since on the law by which $b$ changes with the volume. Of the question whether there is a better way he said, in the English edition, that “it is with me even in my dreams.”[^266-17]
 
@@ -2502,7 +2504,7 @@ With less nitrogen liquid did appear. With 13.9 percent, it appeared at 3°.5 an
 <a href="img/andrews-mixture-p468.jpg"><img src="img/andrews-mixture-p468.jpg" alt="Andrews, p. 468: for a mixture with nitrogen, the pressures at which the liquid appears and reappears. Manometer pressures." width="1410" height="2400"></a>
 <figcaption><strong>Fig. 26.34.</strong> Andrews, p. 468: for a mixture with nitrogen, the pressures at which the liquid appears and reappears. Manometer pressures. <a href="https://archive.org/details/cu31924012212019/page/n553/mode/1up">Internet Archive</a></figcaption>
 </figure>
-At 13°.2 the share of carbonic acid, 0.774 of the whole, times the pressure of first liquid gives a nominal 70.9 atmospheres, against 48.89 for the pure gas at 13°.1. This nominal pressure uses the law of addition and Boyle's law at 92 atmospheres, and compares readings of two gauges, so the difference measures no density. Andrews drew four conclusions, of which the first two are: the law of mixtures “as enunciated by Dalton” is widely departed from at high pressures and is probably strictly true only for perfect gases; and “the critical point of temperature is lowered by admixture with a permanent gas.” The third concerns a change of volume when the two gases diffuse into one another.[^266-26]
+At 13°.2 the share of carbonic acid, 0.774 of the whole, times the pressure of first liquid gives a nominal 70.9 atmospheres, against 48.89 for the pure gas at 13°.1. This nominal pressure uses the law of addition and Boyle's law at 92 atmospheres, and compares readings of two gauges, so the difference measures no density. Andrews drew four conclusions, of which the first two are: in mixtures of nitrogen and carbonic acid the law of mixtures, “as enunciated by Dalton”, is widely departed from at high pressures, and it is probably strictly true only for gases in the “so-called perfect state”; and “the critical point of temperature is lowered by admixture with a permanent gas.” The third concerns a change of volume when the two gases diffuse into one another.[^266-26]
 
 So the premise of Theorem 26.6-B, which serves air at one atmosphere, fails for carbonic acid and nitrogen near the critical temperature of the one.
 
@@ -2516,7 +2518,7 @@ On Thursday 18 February 1875 Maxwell lectured to the Chemical Society. Of the th
 
 ### Situation
 
-In June 1873 van der Waals had an equation that gives three volumes for one pressure, and a problem that it did not solve. A liquid and its vapor in a closed vessel show one pressure at each temperature. On the drawing this is a horizontal line that cuts the curve three times. Every horizontal line between the lowest and the highest pressure of the loop does the same. The thesis says on p. 121 what is missing:
+In June 1873 van der Waals had an equation that gives three volumes for one pressure, and a problem that it did not solve. A liquid and its vapor in a closed vessel show one pressure at each temperature. On the drawing this is a horizontal line that cuts the curve three times. Every horizontal line at a positive pressure between the lowest and the highest pressure of the loop does the same. The thesis says on p. 121 what is missing:
 
 > “Maar het is mij niet mogen gelukken in een der eigenschappen van de verzadigde dampen een kenmerk te vinden, waardoor opgemaakt zou kunnen worden, waar die lijn door de isotherme zal moeten getrokken worden.”[^267-1]
 
@@ -2542,7 +2544,7 @@ The first candidate for the vapor pressure was the top of the loop, $p_2$. Van d
 
 In this book's translation: thus, for example, for carbonic acid at 0 degrees the maximum pressure of the isotherm is equal to 43 atmospheres, while the tension of the saturated vapor was found by Regnault equal to 36 atmospheres. At −25°.5 the two numbers are 34 and 17 atmospheres. He concluded that the line is not the tangent at the highest point. It is a secant that meets the curve in three points.[^267-1]
 
-The next page doubts the whole attempt. A strong doubt had arisen, he wrote, whether the vapor pressure can be found from considerations “alleen aan de isothermische lijn ontleend”, taken from the isothermal line alone. The reason that he gives is a fact about surfaces. William Thomson had shown that the vapor pressure over a concave surface of a liquid is smaller, and over a convex surface larger, than over a flat one. The pressure then depends on something that the isotherm does not contain.[^267-3]
+The next page doubts the whole attempt. A strong doubt had arisen, he wrote, whether the vapor pressure can be found from considerations “alleen aan de isothermische lijn ontleend”, taken from the isothermal line alone. The reason that he stresses is a fact about surfaces. William Thomson had shown that the vapor pressure over a concave surface of a liquid is smaller, and over a convex surface larger, than over a flat one. The pressure then depends on something that the isotherm does not contain.[^267-3]
 
 He took another way for low pressures. The mechanical theory of heat gives $r/u=AT\,dp/dt$, where $r$ is the heat of vaporization, $u$ the increase of volume and $A$ the factor from work to heat; it is Clausius's relation (17.64). For a thin vapor he put $u$ equal to the volume of a perfect gas, and he took $r=606{,}5-0{,}695\,t$ for water from Regnault. Integration from 0°, where the pressure is 4,525 mm of mercury, gives his formula
 
@@ -2671,7 +2673,7 @@ Add $p_s(v_g-v_l)$ and set the sum equal to zero. The areas are equal at every $
 
 The integral in (26.367) runs over the unstable volumes too, but there it is only a number computed from a formula. What the cycle assumed can now be said without an impossible path. It assumed that one function $\varphi$ of the temperature serves for the liquid and for the vapor. The pressures of the stable states cannot show whether this is so. Two substances with the same $P$ have different vapor pressures if $c_{v,g}-c_{v,l}$ differs, so that (26.366) gives them different $\delta$. In this sense, which is not the reason that he printed, the doubt of van der Waals was right. The isotherm alone does not fix the line.
 
-**How much depends on it.** Take a made example with $\delta=\kappa\,(1-T/T_c)^3p_cv_c$ and choose $\kappa=4.938$, so that at $0.9\,T_c$ the liquid has the larger $c_v$, by exactly $R$. Then $\delta=0.00494\,p_cv_c$ at that temperature, and the solution of (26.367) moves from $0.64700\,p_c$ to $0.64419\,p_c$, by $-0.43$ percent. Because $\delta$, $\delta'$ and $\delta''$ vanish at $T_c$, the correction is of smaller order than $(T_c-T)^2$ near the critical point.
+**How much depends on it.** Take a made example with $\delta=\kappa\,(1-T/T_c)^3p_cv_c$ and choose $\kappa=4.938$, so that at $0.9\,T_c$ the liquid has the larger $c_v$, by exactly $R$. Then $\delta=0.00494\,p_cv_c$ at that temperature, and the solution of (26.367) moves from $0.64700\,p_c$ to $0.64419\,p_c$, by $-0.43$ percent. To first order the pressure moves by $-\delta/(v_g-v_l)$, by (26.371). In this example $\delta$ is of the order $(T_c-T)^3$, and part 10 shows that $v_g-v_l$ is of the order $(T_c-T)^{1/2}$. The correction is then of the order $(T_c-T)^{5/2}$ near the critical point. In general $\delta$, $\delta'$ and $\delta''$ vanish at $T_c$, because $f$ is twice continuously differentiable there. This makes the correction smaller in order than $(T_c-T)^{3/2}$, and no more is proved here.
 
 **The premise used from here on.** One function $\varphi$ holds for the whole fluid,
 
@@ -3021,8 +3023,8 @@ By 1880 van der Waals had an equation for one fluid at a time. Each substance ca
 #### 1. A teacher becomes a professor
 
 <figure id="fig26-40" class="fig gallery">
-<a href="img/amsterdam-university-c1875.jpg"><img src="img/amsterdam-university-c1875.jpg" alt="Courtyard of the university building at the Oudemanhuispoort, Amsterdam, about 1875. Photograph by A. T. Rooswinkel." width="2034" height="1332"></a>
-<figcaption><strong>Fig. 26.40.</strong> Courtyard of the university building at the Oudemanhuispoort, Amsterdam, about 1875. Photograph by A. T. Rooswinkel. <a href="https://commons.wikimedia.org/wiki/File:A_T_Rooswinkel,_Afb_010005001357.jpg">Wikimedia Commons</a></figcaption>
+<a href="img/amsterdam-university-c1875.jpg"><img src="img/amsterdam-university-c1875.jpg" alt="Courtyard of the later university building at the Oudemanhuispoort, Amsterdam, about 1875. The city&#x27;s Athenaeum became a university in 1877. Photograph by A. T. Rooswinkel." width="2034" height="1332"></a>
+<figcaption><strong>Fig. 26.40.</strong> Courtyard of the later university building at the Oudemanhuispoort, Amsterdam, about 1875. The city's Athenaeum became a university in 1877. Photograph by A. T. Rooswinkel. <a href="https://commons.wikimedia.org/wiki/File:A_T_Rooswinkel,_Afb_010005001357.jpg">Wikimedia Commons</a></figcaption>
 </figure>
 
 Van der Waals took his doctorate at Leiden on 14 June 1873, the date of §26.4. He was then on the staff of a secondary school in The Hague and became its director in 1877. He had married Anna Magdalena Smit on 27 September 1865. The Royal Academy made him a member in 1875. In 1877 he was appointed professor at Amsterdam, at a salary of 5000 guilders, and he gave his inaugural lecture on 25 October 1877. He was the only teacher of physics there until 1891.[^268-2]
@@ -3031,7 +3033,7 @@ His wife died in 1881, aged 34. The historian A. J. Kox writes: “Jarenlang ble
 
 #### 2. The constants disappear
 
-The translated editions of the dissertation carry the two papers of 1880 as its twelfth and thirteenth chapters. A translator's footnote says so, and the quotations here are from the English print, which was made from the German one. Chapter XII states what he had long expected. For bodies whose molecules move independently, the boundary curve “must have the same equation for all bodies, but with different constants for different bodies. And these constants could only be those we denote by $a$ and $b$.”[^268-5] He had tried repeatedly to find that equation with the equal areas of §26.7, and he writes that he first succeeded “after studying Gibb’s Thermodynamic Surface” (the print's spelling of the name). He had not published the result. The calculation was wearisome, the final equation complex, and the equation of state, he wrote, “holds only for volumes greater than $2b$”, while the best vapor-pressure measurements lay far from the critical point.[^268-5]
+The translated editions of the dissertation carry the two papers of 1880 as its twelfth and thirteenth chapters. A translator's footnote says so, and the quotations here are from the English print, which was made from the German one. Chapter XII states what he had long expected. For bodies that are not subject to peculiar conditions such as dissociation, and whose molecules may therefore be supposed to move independently, the boundary curve “must have the same equation for all bodies, but with different constants for different bodies. And these constants could only be those we denote by $a$ and $b$.”[^268-5] He had tried repeatedly to find that equation with the equal areas of §26.7, and he writes that he first succeeded “after studying Gibb’s Thermodynamic Surface” (the print's spelling of the name). He had not published the result. The calculation was wearisome, the final equation complex, and the equation of state, he wrote, “holds only for volumes greater than $2b$”, while the best vapor-pressure measurements lay far from the critical point.[^268-5]
 
 The way out was to stop asking for the equation of the boundary and to ask only whether it is the same for all bodies. Take the critical values (26.244) of §26.5 as units,
 
@@ -3115,9 +3117,9 @@ Part of the law survives all the same, and van der Waals showed how. Measure vol
 
 $$p_r=\frac{8T_r}{3w_r-1}-\frac{3}{T_r\,w_r^2},\tag{26.426}$$
 
-free of $\alpha$, $\beta$ and $c$. In the translation he concludes that the reduced boundary curves of Clausius's equation are “similar, though not coincident, when the volume is expressed as a multiple of $b+\beta$”, his $b$ being Clausius's $\alpha$.[^268-10] Equation (26.426) shows what is common within the Clausius family: since it is $1/T_r$ times the van der Waals pressure at temperature $T_r^2$, its vapor pressure is $p_{s,r}(T_r)=\pi(T_r^2)/T_r$, where $\pi(t)$ is the reduced vapor pressure of (26.423) at $T_r=t$. At $T_r=0.85$ this is $0.277$ against $0.504$ for van der Waals. The two-constant premise of Theorem 26.8-A is thus sufficient and not necessary for a common vapor-pressure curve: a third constant that only shifts the zero of the volume leaves that curve common.
+free of $\alpha$, $\beta$ and $c$. Van der Waals prints this equation, with $\epsilon$, $m$ and $n$ for $p_r$, $T_r$ and $w_r$. With the equal areas he finds again that the reduced vapor pressure and the values of $n$ for liquid and vapor depend on $m$ alone. In the translation he concludes that the reduced boundary curves “for all bodies are similar, though not coincident, when the volume is expressed as a multiple of $b+\beta$”, his $b$ being Clausius's $\alpha$.[^268-10] In that unit the volume is $v/\gamma=3w_r-\beta/\gamma$. The curves agree in $w_r$, and in $v/\gamma$ they are shifted by $\beta/\gamma$, which can differ from body to body. This explanation is this book's, and so is the next formula. Since (26.426) is $1/T_r$ times the van der Waals pressure at temperature $T_r^2$, the common vapor pressure is $p_{s,r}(T_r)=\pi(T_r^2)/T_r$, where $\pi(t)$ is the reduced vapor pressure of (26.423) at $T_r=t$. At $T_r=0.85$ this is $0.277$ against $0.504$ for van der Waals. The two-constant premise of Theorem 26.8-A is thus sufficient and not necessary for a common vapor-pressure curve: a third constant that only shifts the zero of the volume leaves that curve common.
 
-The two equations also differ at the critical point in a measurable way. Along the critical volume, $w_r=1$, (26.426) gives $p_r=4T_r-3/T_r$ and $(T/p)(dp/dT)=4+3=7$. Equation (26.422) gives $4T_r-3$ and the value $4$. In 1910 van der Waals gave Sydney Young's experiments as yielding for $(T/p)(dp/dT)-1$ a number little different from 6. Clausius's value of 6 and his own value of 3 are to be compared with that.[^268-11]
+The two equations also differ at the critical point in a measurable way. Along the critical volume, $w_r=1$, (26.426) gives $p_r=4T_r-3/T_r$ and $(T/p)(dp/dT)=4+3=7$. Equation (26.422) gives $4T_r-3$ and the value $4$. In 1910 van der Waals gave Sydney Young's experiments as yielding for $(T/p)(dp/dT)-1$ a number little different from 6. Clausius's value of 6 and his own value of 3 are to be compared with that. Van der Waals added that, in his view, the value does not come from a change of $a$ with temperature, as in Clausius's form, but only from the change of $b$ with volume.[^268-11]
 
 #### 4. What real substances do
 
@@ -3177,7 +3179,7 @@ The quantities of helium were small. The apparatus needed $200$ liters of pure g
 <figcaption><strong>Fig. 26.41.</strong> The helium apparatus as published in the report of 1908 (Plate I). <a href="https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=209">Wikimedia Commons</a></figcaption>
 </figure>
 
-The evening before, the stock of liquid air had been raised to $75$ liters and the apparatus checked, exhausted and filled. The compressed helium passed through a series of coolers, among them tubes in liquid air, tubes cooled by returning hydrogen and helium, a tube of charcoal to hold traces of air, and a tube in liquid hydrogen boiling under $6$ cm of mercury, where it reached $15$ K. Two thermoelements meant to show the level of that hydrogen were defective on 10 July. It then entered the regenerator coil, wound fourfold like Hampson's apparatus for air, and expanded through a cock. The cold gas returned around the coil and cooled the gas still on its way in, so that each pass started lower than the last.[^268-25]
+After the stock of liquid air had been raised to $75$ liters on 9 July, the apparatus was checked, exhausted and filled. The compressed helium passed through a series of coolers, among them tubes in liquid air, tubes cooled by returning hydrogen and helium, a tube of charcoal to hold traces of air, and a tube in liquid hydrogen boiling under $6$ cm of mercury, where it reached $15$ K. Two thermoelements meant to show the level of that hydrogen were defective on 10 July. It then entered the regenerator coil, wound fourfold like Hampson's apparatus for air, and expanded through a cock. The cold gas returned around the coil and cooled the gas still on its way in, so that each pass started lower than the last.[^268-25]
 
 | Time | Event |
 |---|---|
@@ -3207,7 +3209,7 @@ At first the fall of the helium thermometer below the cock was so slight that th
 </figure>
 Professor Kuenen arrived at this moment and was struck that the liquid looked as if it were almost at its critical temperature. Onnes compared it with the meniscus of carbonic acid in a tube of Cagniard de la Tour, here $5$ cm wide, beside the hydrogen in the neighboring glasses.[^268-27]
 
-When the surface had sunk so far that $60$ cm³ remained, with considerably more already drawn off, the gas from that portion was collected separately. The liquid left in the vessel did not solidify when pumped to $2.3$ cm of mercury, and he thought it not unlikely that $7$ mm had been reached. At 9.40 work stopped. Onnes wrote that “the utmost had also been demanded from my assistants”, and thanked G. J. Flim, who “not only assisted me as chief of the technical department of the cryogenic laboratory in leading the operations, but has also superintended the construction of the apparatus according to my direction”.[^268-28] A plate of the paper shows the arrangement. A photograph shows van der Waals and Onnes beside the apparatus at Leiden; three archives date it 1908, 1909 and 1911, so it cannot date anything.[^268-29]
+When the surface had sunk so far that $60$ cm³ remained, with considerably more already drawn off, the gas from that portion was collected separately. The liquid left in the vessel did not solidify when pumped to $2.3$ cm of mercury, and he thought it not unlikely that $7$ mm had been reached. At 9.40 work stopped. Onnes wrote that “the utmost had also been demanded from my assistants”, and thanked G. J. Flim, who “not only assisted me as chief of the technical department of the cryogenic laboratory in leading the operations, but has also superintended the construction of the apparatus according to my direction”.[^268-28] A plate of the paper shows the arrangement. A photograph shows van der Waals and Onnes beside the apparatus at Leiden; three sources date it 1908, 1909 and 1911, so it cannot date anything.[^268-29]
 
 #### 7. What was measured, and what was inferred
 
@@ -3217,7 +3219,8 @@ When the surface had sunk so far that $60$ cm³ remained, with considerably more
 | Thermometer at boiling point | reading | 4.3 | instrument check: 89 K for oxygen's 90 K |
 | Boiling point | inferred | perhaps 4.5 K | correction of some tenths |
 | Liquid density | stated | 0.15 | none printed |
-| $b$ from the liquid | inferred | about 0.0007 | “provisionally” |
+| $b$, printed figure | inferred | about 0.0007 | “provisionally”; liquid or isotherms, the sentence is ambiguous |
+| $b$ from the liquid | inferred | “about double” 0.0005 | none printed |
 | $p_c$ | inferred | 2 or 3 atm | “probably” |
 | $T_c$, $p_c$ | inferred | not much above 5 K, “2,3 atms” | all preliminary |
 | $a$ | inferred | 0.00005 | preliminary |
@@ -3234,16 +3237,18 @@ The reading takes $Z_{\rm ref}/Z=1$. The equation of state of helium gives the c
 
 $$v=\frac{4.02}{22\,410\times0.15}=0.00120$$
 
-of the normal volume. Assume $T_r=4.5/5.3=0.85$. Then (26.423) gives $v_l=1.66\,b$, so that $b=0.00072$, close to his $0.0007$. With $4.3/5.2$ the result is $0.00074$. He does not print this calculation. The model at $T_r=0.85$ also gives a ratio of vapor to liquid volume of $5.7$, where Onnes gives densities of vapor and liquid at the boiling point as about $1$ to $11$.[^268-32]
+of the normal volume. Assume $T_r=4.5/5.3=0.85$. Then (26.423) gives $v_l=1.66\,b$, so that $b=0.00072$. With $4.3/5.2$ the result is $0.00074$. He does not print this calculation. The model at $T_r=0.85$ also gives a ratio of vapor to liquid volume of $5.7$, where Onnes gives densities of vapor and liquid at the boiling point as about $1$ to $11$.[^268-32]
 
-**The two states do not agree.** He notes that the $b$ of the liquid is higher than the isotherms of $-252.72$ and $-258.82$ °C give, and “about double” the expected $0.0005$; the ratio of the printed figures is $1.4$.[^268-33] Likewise, with $a=0.00005$, the formula $T_c=8a\cdot273/(27b)$ gives
+**The two states do not agree.** He writes that the liquid gives a considerably higher $b$ than the isotherms of $-252.72$ and $-258.82$ °C, and that the value from the liquid is “about double” the expected $0.0005$. He prints one provisional figure, about $0.0007$. His sentence can be read as giving it for the liquid or for the isotherms, and this book draws no conclusion on that point.[^268-33] Twice $0.0005$ is $0.001$. With $a=0.00005$, the formulas $T_c=8a\cdot273/(27b)$ and $p_c=a/(27b^2)$ give for the two numbers
 
 $$\begin{gathered}
-T_c=5.8\ \text{K for }b=0.0007,\\
-T_c=8.1\ \text{K for }b=0.0005,
+b=0.0007:\\
+T_c=5.8\ \text{K},\quad p_c=3.8\ \text{atm},\\
+b=0.001:\\
+T_c=4.0\ \text{K},\quad p_c=1.9\ \text{atm}.
 \end{gathered}\tag{26.429}$$
 
-and $p_c=a/(27b^2)$ gives $3.8$ atm for $b=0.0007$, against his “not much higher than 2,3 atms.” So no single pair of constants in this model reproduces all of $a$, $b$, $T_c$ and $p_c$ as printed. The paper itself says that these quantities must be measured further before definite conclusions may be drawn.[^268-33] The unit of $a$ and $b$ is not restated on the page, and this book has taken it to be the normal volume with pressure in atmospheres.
+His critical temperature, not much above 5 K, and his critical pressure of 2 or 3 atm lie between the two results. This comparison does not depend on the state to which the $0.0007$ belongs. An assumed $b=0.0008$ would give 5.1 K and 2.9 atm. The paper itself says that these quantities must be measured further before definite conclusions may be drawn.[^268-33] The unit of $a$ and $b$ is not restated on the page, and this book has taken it to be the normal volume with pressure in atmospheres.
 
 #### 8. Later: one energy and one length
 
@@ -3282,7 +3287,7 @@ Van der Waals said in 1910 that at the start of his studies he had felt almost a
 
 In 1873 van der Waals had faced the same question for hydrogen, whose $a$ he could not detect: “Dat de constante $a$ van waterstof niet merkbaar is, zal voorzeker niet beteekenen, dat ze werkelijk niet bestaat. Stof zal wel altijd aantrekking vertoonen moeten.” (“That the constant $a$ of hydrogen is not noticeable will surely not mean that it really does not exist. Matter must always show attraction”; this book's translation.)[^268-35] Onnes closes his paper with that passage. He writes that van der Waals repeated the words about helium “some days before the liquefaction of helium”, and that the value $a=0.00005$ “now denotes the smallest degree of this attraction of matter, which still manifests itself with remarkable clearness also in helium in its liquefaction.”[^268-36]
 
-In 1910 van der Waals named the law of corresponding states as a contributing factor in Dewar's method of liquefying hydrogen and, more, in Onnes's method of liquefying helium.[^268-37] Onnes said in his own Nobel lecture of 11 December 1913 that what gave the Leiden work its own character from the start was that he let himself be guided by the theories of van der Waals. He also said there how happy he was to have been able to show condensed helium to his honored friend van der Waals, “dessen Theorie bei der Verflüssigung der Gase bis zu Ende Führerin geblieben war” (“whose theory had remained the guide to the end in the liquefaction of gases”; this book's translation). The lecture gives no date for that showing.[^268-38]
+In 1910 van der Waals named the law of corresponding states as a contributing factor in Dewar's method of liquefying hydrogen and, more, in Onnes's method of liquefying helium.[^268-37] Onnes said in his own Nobel lecture of 11 December 1913 that what gave the Leiden work its own character from the start was that he let himself be guided by the theories of van der Waals, in particular by the law of corresponding states. He also said there how happy he was to have been able to show condensed helium to his honored friend van der Waals, “dessen Theorie bei der Verflüssigung der Gase bis zu Ende Führerin geblieben war” (“whose theory had remained the guide to the end in the liquefaction of gases”; this book's translation). The lecture gives no date for that showing.[^268-38]
 
 
 <figure id="fig26-45" class="fig gallery">
@@ -3332,7 +3337,8 @@ The units are those of the list at the head of the chapter unless a row or the t
 | $L_i,U_i$; $k,\kappa$ | Bounds on position and speed; degree of a homogeneous potential; strength of an inverse-square attraction. |
 | $A(s),A$; $\omega,\chi,e$ | Amplitude; angular frequency; angle in the ellipse and its eccentricity. |
 | $\varphi$; $U_{\rm ext}$ | Clausius's letter for the force of a pair; energy of outer forces. |
-| $\mathbf n,dA,dF,N$ | Outward normal, element of the wall, force on it; in Clausius's proof $N$ is also a normal. |
+| $\mathbf n,dA$; $N,ds,dk$ | Outward normal, element of the wall; in the proofs of van der Waals, pressure, element of area and element of volume. |
+| $a$; $A,B$; $\ell$; $\Phi$; $\mathbf d_{ij}$; $\mathbf a$; $s_a,\mathbf J_{ia}$ | In part 5, semimajor axis of an ellipse, and constants of a pair potential; length of a block of time; integral of $\varphi$; vector from molecule $i$ to molecule $j$; a shift of the origin; time and impulse of a collision. |
 | $w,F,L$ | Speed of one particle between two walls, force of the wall, distance of the walls. |
 | $\beta$; $Q$; $\mathbf x$; $\psi,\Theta$ | $1/(k_{\rm B}T)$; integral over all configurations; positions in units of $V^{1/3}$; Gibbs's quantity of §35.2 and $k_{\rm B}T$. |
 | $G(r)$ | Ratio of the number of pairs at distance $r$ to the number in a uniform distribution. |
@@ -3362,11 +3368,11 @@ The units are those of the list at the head of the chapter unless a row or the t
 | $w(r)$; $d$; $b_1$ | Attractive part of $u(r)$; diameter of a molecule; volume of all molecules, $b=4b_1$. |
 | $p_{\rm m},\alpha,\beta$ | Molecular pressure; $a/N_A^2$; $1/(k_{\rm B}T)$. In $1+\alpha t$ the letter $\alpha$ is the coefficient of expansion. |
 | $h,A,y,V_y,q(y),e$ | Thickness and area of a film; depth; volume in a sheet; pull of a sheet; an error. |
-| $D,f,\Pi(f),\psi(z)$; $\mathcal R$ | Density of continuous matter; distance; its energy functions; radius of curvature. |
+| $D,f,\Pi(f),\psi(z)$; $\bar f$; $\mathcal R,\vartheta$ | Density of continuous matter; distance; its energy functions; mean range; radius of curvature and angle about the normal. |
 | $\ell,\ell_1,\ell_2,\ell_3$; $\lambda$ | Mean paths; lost share of a path. |
-| $\mathbf g,g_{\rm n},\hat{\mathbf c},\mu$; $\mathbf V_1$ | Relative velocity, its normal part, direction of the contact, a cosine; velocity of a molecule. |
+| $\mathbf g,g_{\rm n},\hat{\mathbf c},\mu$; $\mathbf V,\mathbf V_1$ | Relative velocity, its normal part, direction of the contact, a cosine; velocity of a molecule. The letter $V$ without bold type is the volume. |
 | $G(r)$; $Q_N$; $B,C$ | Pair distribution as in §26.2; integral over all configurations; $B=C/2$, with $C$ the integral of one inserted molecule. |
-| $f_j,f_{\rm m}$; $u_*,\rho_0,M,k,P,E,K'$ | The function $1-e^{-\beta u}$ and its bound; constants, an index, a product and an error term of Theorem 5. |
+| $f_j,f_{\rm m}$; $u_*,\rho_0,M,k,P,E,K'$ | The function $e^{-\beta u}-1$ for molecule $j$ and the bound of its size; depth of the attraction, its range, greatest number of neighbors, number of neighbors, mean number of pairs closer than $2\rho_0$, error term and constant of Theorem 5. |
 | $\mathsf f,\Lambda$ | Free energy per unit volume; a length that depends on the temperature. |
 | $q$; $n$ | The ratio $b/v$; molecules per unit volume in (26.192). |
 | $F,F_{\rm att}$; $\mathbf F$ | Free energy and its part from the attraction; a force. |
@@ -3385,6 +3391,8 @@ The units are those of the list at the head of the chapter unless a row or the t
 | $K,\beta,C_0$ | In the comparison with capillarity: molecular pressure, compressibility and a constant. |
 | $Q,q$ | Heat. |
 | $F(v),g(v),G(u,s),u,s$; $A$ | Auxiliary functions and variables of proofs; factor from work to heat. |
+| $t_1,t_2$; $t_1,t,p_1,p$ | In part 3, critical temperature and highest temperature of the liquid at zero pressure, in Celsius; in part 8, temperatures and pressures before and after the plug. |
+| $f(\theta)$ | A factor that makes $f\,\delta Q$ exact, not the free energy. |
 
 ### §26.6
 
@@ -3398,6 +3406,7 @@ The units are those of the list at the head of the chapter unless a row or the t
 | $\phi_{ij}$; $b_*$ | Attraction of a pair; the covolume that (26.311) defines. |
 | $i,j$ | Labels of gases or of molecules. |
 | $\sigma,\rho,\eta,v_{\rm s}$; $c$ | Maxwell's densities of the molecules and of the medium, their ratio $\rho/\sigma$, volume of one sphere; an unknown coefficient. |
+| $Z_{\rm M}$; $p_i,V_i$ | The ratio $pV/(Nk_{\rm B}T)$ from Maxwell's two printed terms; pressure and volume of one gas of a mixture. |
 | $m_c,\rho_*$; $\theta,x$; $\delta,\delta_*$ | Mass of carbonic acid and density of saturated vapor; Andrews's reduced volume and share of carbonic acid; densities in units of the gas at 0 °C and 760 mm. |
 
 ### §26.7
@@ -3420,7 +3429,7 @@ The units are those of the list at the head of the chapter unless a row or the t
 
 | Symbols | Meaning in this section |
 |---|---|
-| $\epsilon,m$ | Van der Waals's letters of 1880 for $p/p_c$ and $T/T_c$. |
+| $\epsilon,m,n$; $\phi(m)$ | Van der Waals's letters of 1880 for $p/p_c$, $T/T_c$ and the reduced volume; in part 4, the common relation $\epsilon=\phi(m)$ of the vapor pressures. |
 | $\theta$; $\Psi,\Pi$; $\lambda,\kappa$ | $RT$; the common formula and its form without units; factors of a change of units. |
 | $x,\tau,x_c,\tau_c$ | $v/b$ and $bRT/a$ with their critical values. |
 | $\alpha,\beta,\gamma,c$; $w,w_r$ | Clausius's constants, $\gamma=\alpha+\beta$; $v+\beta$ and its reduced value. |
@@ -3431,14 +3440,14 @@ The units are those of the list at the head of the chapter unless a row or the t
 
 ## Not found
 
-- **Andrews (§26.1).** The three single readings behind 30.92 degrees are not printed. Thilorier's paper was read in a web transcription, and the scan of the lecture of 1876, the lines on Andrews's retirement and death and the letter to Mrs. Andrews in machine text; the letter has no date. Regnault's memoir on the compression of air, Amagat's memoir of 1893 and the article of Span and Wagner were not opened; the modern values are those of the NIST WebBook. The interval for the true pressure rests on an assumption that the text states.
+- **Andrews (§26.1).** The three single readings behind 30.92 degrees are not printed. Thilorier's paper was read in a web transcription; the scan of the lecture of 1876 and the lines on Andrews's retirement and death were read in machine text. The letter to Mrs. Andrews is printed without a date. Regnault's memoir on the compression of air, Amagat's memoir of 1893 and the article of Span and Wagner were not opened; the modern values are those of the NIST WebBook. The interval for the true pressure rests on an assumption that the text states.
 - **Clausius (§26.2).** The minutes of the Bonn society for June 1870 were not opened, so nothing is said of the hearers. His later papers on the virial, of 1873 and 1874, were not opened, and the paper in volume 142 of the *Annalen* was read on one page.
-- **James Thomson (§26.3).** Page 125 of Maxwell's *Theory of Heat* of 1871 and the volume of the British Association for 1871 are cited through the thesis. The papers of Donny and Dufour are cited through Thomson. Facts of Thomson's life were read in machine text. The Russian paper of 1860 and the report of Andrews's discourse of 2 June 1871 were not opened. No letter between Andrews and Thomson on the reflex curve was found.
+- **James Thomson (§26.3).** Page 125 of Maxwell's *Theory of Heat* of 1871 and the volume of the British Association for 1871 are cited through the thesis. The papers of Donny and Dufour are cited through Thomson. Facts of Thomson's life were read in machine text. The Russian paper of 1860 was not opened. No letter between Andrews and Thomson on the reflex curve was found.
 - **The thesis (§26.4).** Laplace's volume, Quincke's papers, Lorentz's paper of 1881 and Rijke's letter of 1865 were not opened. The coefficient $\frac58$ is cited from Boltzmann and not proved here. Two biographies disagree on the year in which van der Waals began at Deventer, 1864 or 1865.
 - **The numbers of the thesis (§26.5).** The prints of Regnault, Cailletet, Joule and Thomson, William Thomson and Young were not opened for this section; their numbers are given as van der Waals prints them. The temperature of the ninth series of his table is inferred. No measured law for the approach to the critical point is given.
-- **Mendeleev, Horstmann, Maxwell and Andrews in 1874 (§26.6).** The first Russian prints of September 1874 and the article in the *Journal of Artillery* were not opened, and the book of 1875 is known here from a reproduction of one page. The volume of the British Association and one page of Horstmann were read in machine text. Pages 383–384, 386–387 and 389–391 of Andrews's *Scientific Papers* were not opened. How Maxwell obtained his logarithm is not known, and no later calculation of his on this point was found.
+- **Mendeleev, Horstmann, Maxwell and Andrews in 1874 (§26.6).** The first Russian prints of September 1874 and the article in the *Journal of Artillery* were not opened, and the book of 1875 is known here from a reproduction of one page. The volume of the British Association and one page of Horstmann were read in machine text. Pages 383, 387 and 389–391 of Andrews's *Scientific Papers* were not opened. How Maxwell obtained his logarithm is not known, and no later calculation of his on this point was found.
 - **The horizontal line (§26.7).** The second edition of *Theory of Heat*, Donny's paper, Regnault's page and the edition of Gibbs's lecture notes were not opened. The thesis names no source for the 17 atmospheres at −25°.5. Whether Clausius knew Maxwell's lecture in 1879 was not established.
-- **Amsterdam and Leiden (§26.8).** The Dutch print of 1880 and the German text of 1881 were not opened; the papers were read in the English translation. The papers of Young, Dewar, Olszewski and Sajotschewsky and what van der Waals said in June 1908 are known through the prints cited. No later measured critical values of helium are given. The catalogs disagree on the year of the photograph of van der Waals and Onnes.
+- **Amsterdam and Leiden (§26.8).** The Dutch print of 1880 and the German text of 1881 were not opened; the papers were read in the English translation. The papers of Young, Dewar, Olszewski and Sajotschewsky and what van der Waals said in June 1908 are known through the prints cited. No later measured critical values of helium are given. Three sources give three different years for the photograph of van der Waals and Onnes.
 
 ## Problems
 
@@ -3454,7 +3463,7 @@ Each problem states its data and assumptions. Where a problem takes a relation f
 
 **Problem 26.5. A liquid without pressure (§26.5).** Use the van der Waals equation in critical units. (a) At which temperatures does it have a volume with $p_r=0$ on a falling part of the isotherm? (b) Find this volume at $T_r=0.8$.
 
-**Problem 26.6. Where the comparison begins to say something (§26.6).** In Andrews's mixture of 3 volumes of carbonic acid and 4.05 of nitrogen at 7°.5, the reduced volume $\theta$ was 0.00691 at 108.7 atmospheres and 0.00495 at 144.0. (a) At which $\theta$ does the mixture hold as much carbonic acid in unit volume as the pure saturated vapor at 13°.1? (b) From which of the two readings on does the comparison with the pure gas have force?
+**Problem 26.6. Where the comparison begins to say something (§26.6).** In Andrews's mixture of 3 volumes of carbonic acid and 4.05 of nitrogen at 7°.5, the reduced volume $\theta$ was 0.00691 at 108.7 atmospheres and 0.00495 at 144.0. (a) At which $\theta$ does the mixture hold as much carbonic acid in unit volume as the pure saturated vapor at 13°.1 (use (26.317) and (26.318))? (b) From which of the two readings on does the comparison with the pure gas have force?
 
 **Problem 26.7. A vessel at $T_r=0.9$ (§26.7).** One mole of the van der Waals fluid is at $T_r=0.9$; the data are in part 5 of §26.7. (a) The vessel has the volume $V_r=1.5$. Find the share of the vapor and the volume that the liquid fills. (b) A homogeneous vapor at the same temperature has the pressure $p_r=0.70$. Is it stable, metastable or unstable? (c) Find $y=\frac12\log[(v_g-b)/(v_l-b)]$ and from it the heat of vaporization.
 
@@ -3486,7 +3495,7 @@ Without a spring $FL=2\langle K\rangle$ remains, the case of (26.71b) for two pa
 
 $$f+p^*x=\frac{x^4}4-\frac{x^2}2 .$$
 
-(a) The slope of the isotherm is $p_v=1-3x_0^2=1-1.47=-0.47$. It is negative, so by (26.122c) a small equal split raises the free energy and lowers the total entropy. (b) The shares $x$ and $1-x$ at $1$ and $-1$ must keep the mean: $2x-1=0.7$, so they are 0.85 and 0.15. The uniform state has $0.060025-0.245=-0.184975$, and each part has $-0.25$. The term $p^*x$ has the same mean before and after. The free energy falls by 0.065025 per mole, in the units of the invented isotherm, and the total entropy rises by this amount divided by $T$. The uniform state is stable against small changes and not the most stable one.
+(a) The slope of the isotherm is $p_v=1-3x_0^2=1-1.47=-0.47$. It is negative, so by (26.122c) a small equal split raises the free energy and lowers the total entropy. (b) The shares $\sigma$ and $1-\sigma$ at $1$ and $-1$ must keep the mean: $2\sigma-1=0.7$, so they are 0.85 and 0.15. The uniform state has $0.060025-0.245=-0.184975$, and each part has $-0.25$. The term $p^*x$ has the same mean before and after. The free energy falls by 0.065025 per mole, in the units of the invented isotherm, and the total entropy rises by this amount divided by $T$. The uniform state is stable against small changes and not the most stable one.
 
 **Solution 26.4.** (a) The core gives $b=\frac{2\pi}3N_Ad^3$. The attraction is $w=-\varepsilon$ in the shell, and (26.187) gives
 
@@ -3523,7 +3532,7 @@ $$y=\frac12\log\frac{6.04653}{0.81021}=1.0050 .$$
 
 With $RT_c=\frac83p_cv_c$ the heat is $L=2RTy=\frac{16}3\times0.9\times1.0050\,p_cv_c=4.824\,p_cv_c$, the value of the table in §26.7.
 
-**Solution 26.8.** (a) Put $x=v/b$, $\tau=bRT/a$. Then
+**Solution 26.8.** (a) The difference $v-b$ requires that $b$ is a volume per mole. The exponent $a/(RTv)$ must be a pure number, so $a$ is an energy times a volume, which is a pressure times a volume squared, per mole squared. No other constant occurs. Put $x=v/b$, $\tau=bRT/a$. Then
 
 $$p=\frac a{b^2}\,\Pi(x,\tau),\qquad\Pi=\frac{\tau}{x-1}\,e^{-1/(\tau x)} .$$
 
@@ -3556,7 +3565,7 @@ The van der Waals equation has $\frac38=0.375$. Two families can each have a law
 
 [^261-5]: Type D for the footnote: Andrews, [p. 578](https://www3.nd.edu/~powers/ame.20231/andrews1869.pdf#page=4). Type H for the mechanic and the glass: “Memoir”, [p. lii](https://archive.org/details/cu31924012212019/page/n61/mode/1up), read in the machine text of the scan.
 
-[^261-6]: Type D, secondary: a letter to Mrs. Andrews as printed in the “Memoir”, [p. xxxi](https://archive.org/details/cu31924012212019/page/n40/mode/1up). The extract is printed without a date that was read for this book.
+[^261-6]: Type D, secondary: a letter to Mrs. Andrews as printed in the “Memoir”, [p. xxx](https://archive.org/details/cu31924012212019/page/n39/mode/1up) and [p. xxxi](https://archive.org/details/cu31924012212019/page/n40/mode/1up), page images. The memoir introduces it with “referring to the above”, after its lines on the Bakerian Lecture, and prints no date.
 
 [^261-7]: Type D. Cagniard de la Tour, “Exposé de quelques résultats obtenus par l'action combinée de la chaleur et de la compression sur certains liquides”, *Annales de chimie et de physique* 21 (1822), [pp. 127–132](https://archive.org/details/s3id13207890/page/n130/mode/1up); question on p. 127, tubes on pp. 128–129.
 
@@ -3566,7 +3575,7 @@ The van der Waals equation has $\frac38=0.375$. Two families can each have a law
 
 [^261-10]: Type D, read in a web transcription; the printed page was not seen. Thilorier, “Propriétés de l'acide carbonique liquide”, *Comptes rendus* 1 (1835), [sitting of 5 October](https://fr.wikisource.org/wiki/Comptes_rendus_de_l%E2%80%99Acad%C3%A9mie_des_sciences/Tome_1%2C_1835/5_octobre). Paraphrase only.
 
-[^261-11]: Type D. Andrews, [pp. 576–578](https://www3.nd.edu/~powers/ame.20231/andrews1869.pdf#page=2) and plate LXIII; temperatures of the water jackets and the reading limit on p. 578.
+[^261-11]: Type D. Andrews, [pp. 576–578](https://www3.nd.edu/~powers/ame.20231/andrews1869.pdf#page=2) and plate LXIII; temperatures of the water jackets, the reading limit and the set of four thermometers on [p. 578](https://www3.nd.edu/~powers/ame.20231/andrews1869.pdf#page=4).
 
 [^261-12]: Type D. Andrews, [p. 576](https://www3.nd.edu/~powers/ame.20231/andrews1869.pdf#page=2).
 
@@ -3693,7 +3702,7 @@ The van der Waals equation has $\frac38=0.375$. Two families can each have a law
 [^263-25]: Type D. Mendelejeff, [p. 624](https://archive.org/details/sim_annalen-der-physik_1870_141_12/page/n143/mode/1up) and [p. 626](https://archive.org/details/sim_annalen-der-physik_1870_141_12/page/n145/mode/1up), page images.
 [^263-26]: Type R, then H for the life facts. *Collected Papers*, biographical sketch: Perry's words (first printed in *Industries*, 13 May 1892), pp. li–[lii](https://archive.org/details/collectedpapersi00thomrich/page/n57/mode/1up); Purser's speech (*Belfast News Letter*, 8 January 1902), [p. lix](https://archive.org/details/collectedpapersi00thomrich/page/n64/mode/1up). Page images of pp. lii and lix; p. li read in the machine text of the scan. The dates of 1888 and 1892: the obituary in the same volume, machine text.
 
-[^263-27]: Type H. For the discourse of 2 June 1871 see the [contemporary report](https://www.nature.com/articles/004186a0), *Nature* 4, pp. 186–188. The model: *Collected Papers*, [p. 276](https://archive.org/details/collectedpapersi00thomrich/page/n385/mode/1up).
+[^263-27]: Type D. Andrews, “On the Gaseous and Liquid States of Matter”, Royal Institution of Great Britain, 2 June 1871, in *Scientific Papers* (1889), [p. 333](https://archive.org/details/cu31924012212019/page/n418/mode/1up) and, for the model, the footnote on [p. 340](https://archive.org/details/cu31924012212019/page/n425/mode/1up). Page images.
 
 [^263-28]: Type D. Thomas Andrews, “On the Continuity of the Gaseous and Liquid States of Matter”, *Philosophical Transactions* 159 (1869), p. 587, page image. See §26.1.
 
@@ -3707,7 +3716,7 @@ The van der Waals equation has $\frac38=0.375$. Two families can each have a law
 
 [^264-4]: Type H for the examinations: Kox, [p. 157](https://www.dbnl.org/tekst/kox_001vans01_01/kox_001vans01_01_0014.php). Type D for the preface: van der Waals 1873, [p. VI](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=10). Translations by this book.
 
-[^264-5]: Type R for the lecture. J. D. van der Waals, “Nobel-Vortrag”, *Les Prix Nobel en 1910*, [p. 1](https://archive.org/details/lesprixnobel1908nobe) of the lecture (leaf 559 of the scan, a combined volume; page 1 is leaf 559, page 2 leaf 560, and so on). Translation by this book. Type D for the preface: van der Waals 1873, [p. V](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=9).
+[^264-5]: Type R for the lecture. J. D. van der Waals, “Nobel-Vortrag”, *Les Prix Nobel en 1910*, [p. 1](https://archive.org/details/lesprixnobel1908nobe/page/n558/mode/1up) of the lecture (leaf 559 of the scan, a combined volume; page 2 is leaf 560, and so on). Translation by this book. Type D for the preface: van der Waals 1873, [p. V](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=9).
 
 [^264-6]: Type D. Van der Waals 1873, [pp. 1–3](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=13); the quotations are on [p. 3](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=15), which cites Clausius in Poggendorff's *Annalen* 141, p. 124. Translations by this book.
 
@@ -3721,11 +3730,11 @@ The van der Waals equation has $\frac38=0.375$. Two families can each have a law
 
 [^264-11]: Type D. Van der Waals 1873, [pp. 100–101](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=112), for the table, Quincke's distance and the atmosphere of $10^4$ mg on a square millimeter; [p. 26](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=38) for 16,4 mg. The value 8,2 mg per millimeter for the tension of a water film on p. 26 is $80.4$ mN/m. The quotients are recomputed by this book.
 
-[^264-12]: Type D. Van der Waals 1873, [p. 15](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=27), and [pp. 48–49](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=60). Type R for 1910: “Nobel-Vortrag”, [pp. 2–3](https://archive.org/details/lesprixnobel1908nobe). Translations by this book.
+[^264-12]: Type D. Van der Waals 1873, [p. 15](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=27), and [pp. 48–49](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=60). Type R for 1910: “Nobel-Vortrag”, [pp. 2–3](https://archive.org/details/lesprixnobel1908nobe/page/n559/mode/1up). Translations by this book.
 
 [^264-13]: Type D. Van der Waals 1873, [pp. 50–52](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=62): $\ell_1$ on p. 50, $\ell_2$ and the quotation on [p. 51](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=63), $\ell_3$ on [p. 52](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=64). The thesis writes $\lambda$ for the mean distance of the molecules, with $n\lambda^3$ equal to the volume; here $\lambda$ is the lost fraction.
 
-[^264-14]: Type D. Van der Waals 1873, [p. 52](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=64). Type R: “Nobel-Vortrag”, [p. 3](https://archive.org/details/lesprixnobel1908nobe), said of the law by which $b$ decreases. Translations by this book.
+[^264-14]: Type D. Van der Waals 1873, [p. 52](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=64). Type R: “Nobel-Vortrag”, [p. 3](https://archive.org/details/lesprixnobel1908nobe/page/n560/mode/1up), said of the law by which $b$ decreases. Translations by this book.
 
 [^264-15]: Type D. Van der Waals 1873, [p. 52](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=64), equation (β), and [p. 53](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=65). The thesis uses the mark (β) for another equation on p. 36 too.
 
@@ -3739,7 +3748,7 @@ The van der Waals equation has $\frac38=0.375$. Two families can each have a law
 
 [^264-20]: Type D. Van der Waals 1873, [pp. 101–103](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=113). Maxwell's path is cited there from the *Philosophical Magazine* 20, p. 31. The remarks on surprise and approximation are on [p. 103](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=115). Translations and recomputed values by this book.
 
-[^264-21]: Type D. Van der Waals 1873, [pp. 104–106](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=116). The thesis cites Stoney from the *Philosophical Magazine* 36, p. 139; the number itself stands there on p. 141 (§23.2). In 1910 van der Waals said that he had found the number of molecules “in einem Grammol” in 1873 (“Nobel-Vortrag”, [p. 13](https://archive.org/details/lesprixnobel1908nobe), type R); the thesis gives it for a cubic millimeter. Translation by this book.
+[^264-21]: Type D. Van der Waals 1873, [pp. 104–106](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=116). The thesis cites Stoney from the *Philosophical Magazine* 36, p. 139; the number itself stands there on p. 141 (§23.2). In 1910 van der Waals said that he had found the number of molecules “in einem Grammol” in 1873 (“Nobel-Vortrag”, [p. 13](https://archive.org/details/lesprixnobel1908nobe/page/n570/mode/1up), type R); the thesis gives it for a cubic millimeter. Translation by this book.
 
 [^264-22]: Type D. Van der Waals 1873, [p. 128](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=140). The sentences on the path, the solidity of the roads and the leap are paraphrased except where quoted. Translations by this book.
 
@@ -3801,9 +3810,9 @@ The van der Waals equation has $\frac38=0.375$. Two families can each have a law
 
 [^265-28]: Type D. Thesis, [pp. 87–89](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=99), images of pp. 87 and 88, § 56, citing *Annales de chimie et de physique* XXI, pp. 127 and 178, and XXII, pp. 411–413. Cagniard de la Tour's memoirs were not opened for this section.
 
-[^265-29]: Type R. J. D. van der Waals, [“The equation of state for gases and liquids”](https://www.nobelprize.org/uploads/2018/06/waals-lecture.pdf#page=3), lecture of 12 December 1910, p. 256 of the English edition. Read in the English edition only.
+[^265-29]: Type R. J. D. van der Waals, [“The equation of state for gases and liquids”](https://www.nobelprize.org/uploads/2018/06/waals-lecture.pdf#page=3), lecture of 12 December 1910, p. 256 of the English edition. §26.8 quotes the German text of the same sentence.
 
-[^265-30]: Type R. The same, [pp. 257–258](https://www.nobelprize.org/uploads/2018/06/waals-lecture.pdf#page=4). Young's value is as van der Waals reports it.
+[^265-30]: Type R. The same, [pp. 257–258](https://www.nobelprize.org/uploads/2018/06/waals-lecture.pdf#page=4). Young's value is as van der Waals reports it. The English page shows the fraction of the critical volume without the root sign; the German text, [*Les Prix Nobel en 1910*](https://archive.org/details/lesprixnobel1908nobe), lecture p. 6, prints $\frac{3}{\sqrt2}b_g=2{,}125\,b_g$.
 
 [^265-31]: Type D. Thesis, [p. 89](https://www.lorentz.leidenuniv.nl/IL-publications/dissertations/sources/vanderWaals_1873.pdf#page=101), § 58, image, citing Cailletet, *Les Mondes* (1870), p. 236, which was not opened for this section.
 
@@ -3859,7 +3868,7 @@ The van der Waals equation has $\frac38=0.375$. Two families can each have a law
 
 [^266-15]: Type D. Same review, p. 480, the formula and the remarks after it.
 
-[^266-16]: Type D. Same review, p. 480, end.
+[^266-16]: Type D. Same review, p. 480, right column.
 
 [^266-17]: Type R. J. D. van der Waals, Nobel lecture, 12 December 1910, English edition, [pp. 255–256](https://www.nobelprize.org/uploads/2018/06/waals-lecture.pdf#page=2).
 
@@ -3939,7 +3948,7 @@ The van der Waals equation has $\frac38=0.375$. Two families can each have a law
 
 [^268-9]: Type D. R. Clausius, “Ueber das Verhalten der Kohlensäure in Bezug auf Druck, Volumen und Temperatur”, *Annalen der Physik und Chemie* N.F. 9 (1880), [p. 348, equations (7)–(8)](https://archive.org/details/sim_annalen-der-physik_1880_9_3/page/n11/mode/1up): $R=0{,}003688$, $c=2{,}0935$, $\alpha=0{,}000843$, $\beta=0{,}000977$. The critical values and the freezing point $1.00682/R=273.0$ K are computed from these.
 
-[^268-10]: Type D. Van der Waals, translated, [pp. 456–457](https://archive.org/details/physicalmemoirss1188unse/page/n467/mode/1up). The page does not say with what the curves fail to coincide. The equation (26.426) and the relation for the vapor pressure are this book's.
+[^268-10]: Type D. Van der Waals, translated, [pp. 456–457](https://archive.org/details/physicalmemoirss1188unse/page/n467/mode/1up). Page 456 prints the critical values, (26.426) with $n$ for $w_r$, and the condition of equal areas; p. 457 draws the conclusions. The page says that the curves are similar and not coincident, and does not explain the difference.
 
 [^268-11]: Type R for the recollection, D for the print of 1911. J. D. van der Waals, Nobel lecture of 12 December 1910, in [*Les Prix Nobel en 1910*](https://archive.org/details/lesprixnobel1908nobe), lecture pp. 5–6 (leaves 563–564 of the combined scan). Young's papers were not opened.
 
@@ -3947,7 +3956,7 @@ The van der Waals equation has $\frac38=0.375$. Two families can each have a law
 
 [^268-13]: Type D. [Pp. 461–462](https://archive.org/details/physicalmemoirss1188unse/page/n472/mode/1up).
 
-[^268-14]: Type D. *Les Prix Nobel en 1910*, [lecture p. 4](https://archive.org/details/lesprixnobel1908nobe) (leaf 562), which also names Wiedemann. The English edition prints the lecture with the same sense at [p. 256](https://www.nobelprize.org/uploads/2018/06/waals-lecture.pdf#page=3).
+[^268-14]: Type R. *Les Prix Nobel en 1910*, [lecture p. 4](https://archive.org/details/lesprixnobel1908nobe) (leaf 562), which also names Wiedemann. The English edition prints the lecture with the same sense at [p. 256](https://www.nobelprize.org/uploads/2018/06/waals-lecture.pdf#page=3).
 
 [^268-15]: Type D. Onnes, [p. 168, §1](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=192), contemporary English translation, with additions of the translation in square brackets.
 
@@ -3985,7 +3994,7 @@ The van der Waals equation has $\frac38=0.375$. Two families can each have a law
 
 [^268-32]: Type D. Onnes, [pp. 181, 184–185](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=208). The molar volume and the arithmetic are this book's.
 
-[^268-33]: Type D. Onnes, [pp. 184–185](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=208). P. 184 has “2 or 3 atms.”, p. 185 “2,3 atms.”; the page does not say whether the comma separates two values or marks a decimal.
+[^268-33]: Type D. Onnes, [pp. 184–185](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=208). P. 184 has “2 or 3 atms.”, p. 185 “2,3 atms.”; the page does not say whether the comma separates two values or marks a decimal. The sentence on p. 184 says that the density of the liquid “gives also a considerably higher value of $b$ than can be derived from the isotherms” at the two temperatures, “now that the points mentioned in § 1 have been determined, viz. about 0.0007 provisionally.” If the figure belongs to the liquid, it is $1.4$ times $0.0005$, where the next sentence has “about double”. If it belongs to the isotherms, no figure for the liquid is printed. The page does not decide.
 
 [^268-34]: Type R. Nobel lecture, English edition of 1967, [p. 265](https://www.nobelprize.org/uploads/2018/06/waals-lecture.pdf#page=12).
 
@@ -3995,7 +4004,7 @@ The van der Waals equation has $\frac38=0.375$. Two families can each have a law
 
 [^268-37]: Type R. Nobel lecture, English edition of 1967, [p. 264](https://www.nobelprize.org/uploads/2018/06/waals-lecture.pdf#page=11).
 
-[^268-38]: Type R. H. Kamerlingh Onnes, Nobel lecture of 11 December 1913, in [*Les Prix Nobel en 1913*](https://archive.org/details/lesprixnobel1913nobe), lecture pp. 1 and 17 (leaves 105 and 129).
+[^268-38]: Type R. H. Kamerlingh Onnes, Nobel lecture of 11 December 1913, in [*Les Prix Nobel en 1913*](https://archive.org/details/lesprixnobel1913nobe), lecture pp. 1–2 and 17 (leaves 105, 106 and 129).
 
 [^268-39]: Type H. [Album Academicum](https://albumacademicum.uva.nl/id/id001141); Kox, [p. 160](https://www.dbnl.org/tekst/kox_001vans01_01/kox_001vans01_01_0014.php).
 

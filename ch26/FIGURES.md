@@ -57,7 +57,7 @@ Also drawn: the Andrews readings and the equal areas.
 
 **Text alternative.** Above, the isotherm at 0.9 of the critical temperature with three horizontal loads. Below, g against volume for each load, with two minima and one maximum.
 
-**Caption.** Modern reconstruction. One isotherm, three loads. Each crossing above is a stationary point of g below. At the middle load the two minima are level.
+**Caption.** Modern reconstruction. The isotherm of the van der Waals equation at 0.9 of the critical temperature (§26.5), not the invented one of the example, with three loads. Each crossing above is a stationary point of g below. At the middle load the two minima are level.
 
 **Data.** Reduced van der Waals equation at T_r = 0.9. Plan number: D4.
 
@@ -159,9 +159,9 @@ Also drawn: the Andrews readings and the equal areas.
 
 | File | Anchor | Caption | Source |
 |---|---|---|---|
-| [waals-young.png](img/waals-young.png) | ~Aptitude did not open the examinations | Van der Waals as a younger man. The photographer is unknown and the sources disagree on the year. | [Commons](https://commons.wikimedia.org/wiki/File:Heike_Kamerlingh_Onnes_-_10_-_Johannes_Diderik_van_der_Waals_(1837-1923),_around_35_years_old.png) |
+| [waals-young.png](img/waals-young.png) | ~Aptitude did not open the examinations | Van der Waals as a younger man. Wikimedia Commons describes him as around 35 years old and dates the picture about 1882, when he was 44 or 45; the two statements do not agree. The photographer is unknown. | [Commons](https://commons.wikimedia.org/wiki/File:Heike_Kamerlingh_Onnes_-_10_-_Johannes_Diderik_van_der_Waals_(1837-1923),_around_35_years_old.png) |
 | [waals-1873-title.jpg](img/waals-1873-title.jpg) | ~The preface does not begin with continuity | Title page of the thesis, with the date and hour of the defense, 14 June 1873. | [ETH Rar 24694, e-rara PDF p. 6](https://www.e-rara.ch/zut/download/pdf/24374531#page=6) |
-| [leiden-laboratory-1859.jpg](img/leiden-laboratory-1859.jpg) | ~There are two accounts of where the work began | The laboratory building at the Steenschuur, Leiden, shortly after 1859. The physics department had the right wing. | [Commons](https://commons.wikimedia.org/wiki/File:Heike_Kamerlingh_Onnes_-_19_-_The_laboratory_at_the_Steenschuur_in_Leiden,_the_Netherlands,_shortly_after_completion_in_1859_The_physics_department_resided_in_the_right_wing.png) |
+| [leiden-laboratory-1859.jpg](img/leiden-laboratory-1859.jpg) | ~There are two accounts of where the work began | The laboratory building at the Steenschuur, Leiden. Wikimedia Commons describes the picture as taken shortly after the completion of the building in 1859. | [Commons](https://commons.wikimedia.org/wiki/File:Heike_Kamerlingh_Onnes_-_19_-_The_laboratory_at_the_Steenschuur_in_Leiden,_the_Netherlands,_shortly_after_completion_in_1859_The_physics_department_resided_in_the_right_wing.png) |
 | [leiden-academiegebouw.jpg](img/leiden-academiegebouw.jpg) | #### 12. A thesis in Dutch | The Academy building of Leiden University, lithograph of about 1865–1875. | [Rijksmuseum RP-F-F01127-CD](https://id.rijksmuseum.nl/200336854) |
 | [waals-1873-equation.jpg](img/waals-1873-equation.jpg) | ~His $v$ is the volume of a fixed quantity | Thesis p. 56: equation (δ) in the notation of the author. | [ETH Rar 24694, e-rara PDF p. 69](https://www.e-rara.ch/zut/download/pdf/24374531#page=69) |
 
@@ -193,7 +193,7 @@ Also drawn: the Andrews readings and the equal areas.
 
 | File | Anchor | Caption | Source |
 |---|---|---|---|
-| [amsterdam-university-c1875.jpg](img/amsterdam-university-c1875.jpg) | #### 1. A teacher becomes a professor | Courtyard of the university building at the Oudemanhuispoort, Amsterdam, about 1875. Photograph by A. T. Rooswinkel. | [Commons](https://commons.wikimedia.org/wiki/File:A_T_Rooswinkel,_Afb_010005001357.jpg) |
+| [amsterdam-university-c1875.jpg](img/amsterdam-university-c1875.jpg) | #### 1. A teacher becomes a professor | Courtyard of the later university building at the Oudemanhuispoort, Amsterdam, about 1875. The city's Athenaeum became a university in 1877. Photograph by A. T. Rooswinkel. | [Commons](https://commons.wikimedia.org/wiki/File:A_T_Rooswinkel,_Afb_010005001357.jpg) |
 | [onnes-1908-apparatus.jpg](img/onnes-1908-apparatus.jpg) | #### 6. Friday 10 July 1908 | The helium apparatus as published in the report of 1908 (Plate I). | [Proceedings XI, PDF p. 209](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=209) |
 | [onnes-1908-plate3.jpg](img/onnes-1908-plate3.jpg) | ~At first the fall of the helium thermometer | Plate III of the report: the liquefier in section. | [*Proceedings* XI, PDF p. 213](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=213) |
 | [onnes-1908-p181.jpg](img/onnes-1908-p181.jpg) | ~Professor Kuenen arrived at this moment | The report, p. 181: the surface of the liquid "stood out sharply defined like the edge of a knife". | [*Proceedings* XI, PDF p. 205](https://upload.wikimedia.org/wikipedia/commons/e/ec/Proceedings_of_the_section_of_sciences_%28IA_proceedingsofsec111koni%29.pdf#page=205) |

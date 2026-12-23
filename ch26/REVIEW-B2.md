@@ -1,6 +1,6 @@
 STATUS: COMPLETE
 Verdict: not ready. Two blocking items (7: equation (26.426) is van der Waals's, not this book's; 9: Onnes's b = 0.0007 is the isotherm value, not the liquid value). Fix both, then the text of 26.5 to 26.8 is sound on the sources checked.
-Blocking: 2. Non-blocking: 11.
+Blocking: 2. Non-blocking: 15.
 
 # Chapter 26, Sections 26.5 to 26.8, head and "Not found": review B2 (history and sources)
 
@@ -25,7 +25,7 @@ Checked against page images: Thomson letters of 1874 (Larmor, Collected Papers p
 
 **3. Non-blocking.** ep266.md:5; chapter26.md:2193.
 Wrong: "to his natural philosophy class". The letter has "to the Nat. Phil. Class"; the class was not Bottomley's.
-Replacement: "... and that Bottomley had been able to show the liquefaction of carbonic acid to the natural philosophy class."
+Replacement: "He was glad that the experiments had succeeded and that Bottomley had been able to show the liquefaction of carbonic acid to the natural philosophy class."
 
 **4. Non-blocking.** ep266.md:232; chapter26.md:2440.
 Wrong: "He closes by saying". The review does not close there; a paragraph on capillarity and on Bosscha's observation of tobacco smoke follows (p. 480).
@@ -52,21 +52,23 @@ Not checked: second edition of Theory of Heat, pp. 183 to 188 of the first editi
 Checked against page images: Physical Memoirs 1, pp. 452 to 462. The quotations, data, worked examples and ratios of the 1880 tests agree with the print.
 
 **7. Blocking.** ep268.md:284 (note 268-10), text at ep268.md:99; chapter26.md:3942, text at 3114.
-Wrong: "The equation (26.426) and the relation for the vapor pressure are this book's." Van der Waals printed equation (26.426). p. 456 puts p = εp₁, T = mT₁, v = n(v₁+β) − β and gets (ε + 3/(mn²))(3n − 1) = 8m, which is (26.426) with n = w_r. p. 457 then states the equal areas and the three reduced propositions for it. A reader would credit van der Waals's result to this book.
+Wrong: "The equation (26.426) and the relation for the vapor pressure are this book's." Van der Waals printed equation (26.426). p. 456 puts p = εp₁, T = mT₁, v = n(v₁+β) − β and gets (ε + 3/(mn²))(3n − 1) = 8m, which is (26.426) with n = w_r. The equal areas for it follow at the foot of p. 456, and the reduced propositions on p. 457. A reader would credit van der Waals's result to this book.
 The same note says "The page does not say with what the curves fail to coincide." p. 457 says it: "the reduced border-curves for all bodies are similar, though not coincident". The curves of all bodies coincide in n; in the volume as a multiple of b + β they differ by a shift that depends on β.
 Replacement of note 268-10 after the page link: "Equation (26.426) is printed on p. 456 with n for w_r. On p. 457 the curves of all bodies are called similar, not coincident, when the volume is a multiple of b + β; they coincide in n, and differ in v/(b+β) by a shift that depends on β (this book's explanation). The relation for the vapor pressure in terms of π is this book's."
 Replacement in the text, "In the translation he concludes that ...": "In the translation he prints (26.426) and concludes that the reduced boundary curves of all bodies under Clausius's equation are “similar, though not coincident, when the volume is expressed as a multiple of $b+\beta$”, his $b$ being Clausius's $\alpha$.[^268-10]"
 
 **8. Non-blocking.** ep268.md:19; chapter26.md:3034.
 Incomplete premise: p. 453 has "bodies which are not subject to peculiar conditions, such as dissociation, and the molecules of which therefore may be supposed to move independently".
-Replacement: "For bodies that are not subject to dissociation and the like, and whose molecules may therefore be supposed to move independently, the boundary curve ..."
+Replacement: "For bodies that are not subject to dissociation and the like, and whose molecules may therefore be supposed to move independently, the boundary curve “must have the same equation for all bodies, but with different constants for different bodies. And these constants could only be those we denote by $a$ and $b$.”[^268-5]"
 
 **9. Blocking.** ep268.md:190, 207, 209 to 218; chapter26.md:3220, 3237, 3239 to 3248.
-Wrong: the text gives Onnes's b = 0.0007 as the value from the liquid. p. 184 reads: the low density "gives also a considerably higher value of b than can be derived from the isotherms at — 252°.72 and — 258°.82 now that the points mentioned in § 1 have been determined, viz. about 0.0007 provisionally. The value of b which follows from the liquid state is about double the value of b which was expected [viz. 0,0005]". So 0.0007 is the isotherm value, and the liquid value is about 0.001. (With the other reading, 0.0007 would be "about double" 0.0005.) The ratio 1.4, "close to his 0.0007" and "no single pair of constants reproduces all" rest on the wrong reading. With a = 0.00005, b = 0.0008 gives T_c = 5.1 K and p_c = 2.9 atm, inside his statements.
-Replacement, table row: "| $b$ from the isotherms | inferred | about 0.0007 | “provisionally” |" and a new row "| $b$ from the liquid | inferred | about twice the expected 0.0005 | none printed |".
-Replacement, density paragraph, from "so that": "so that $b=0.00072$. With $4.3/5.2$ the result is $0.00074$. He does not print this calculation, and his own value from the liquid is higher, about $0.001$." (The last sentence of the paragraph on the ratio 5.7 stays.)
+Wrong: the text gives Onnes's b = 0.0007 as the value from the liquid. p. 184 reads: the low density "gives also a considerably higher value of b than can be derived from the isotherms at — 252°.72 and — 258°.82 now that the points mentioned in § 1 have been determined, viz. about 0.0007 provisionally. The value of b which follows from the liquid state is about double the value of b which was expected [viz. 0,0005], and was assumed in the calculations ...".
+The first sentence is ambiguous alone: "viz. about 0.0007" can name the liquid value or the isotherm value. Two checks favor the isotherm value. (1) 0.0007 is 1.4 times 0.0005, which is not "about double". (2) p. 184 says that "from the high value of b" follows p_c = 2 or 3 atm. By (26.427), with T_c of 5 to 6 K, b = 0.001 gives 2.3 to 2.7 atm; b = 0.0007 gives 3.3 to 3.9 atm. 2 to 3 atm needs b of 0.0008 to 0.0014. So the "high value" is about 0.001, not 0.0007. The ratio 1.4, "close to his 0.0007" and "no single pair of constants reproduces all" rest on the other reading. With a = 0.00005, b = 0.0008 gives T_c = 5.1 K and p_c = 2.9 atm, inside his statements.
+The replacements below give this book's reading and say so. Onnes prints no figure 0.001.
+Replacement, table row: "| $b$ from the isotherms | inferred | about 0.0007 | “provisionally” |" and a new row "| $b$ from the liquid | inferred | “about double” the expected 0.0005, that is about 0.001 (this book) | none printed |".
+Replacement, density paragraph, from "so that": "so that $b=0.00072$. With $4.3/5.2$ the result is $0.00074$. He does not print this calculation. His own value from the liquid is higher: “about double” the expected $0.0005$, which this book reads as about $0.001$; the $0.0007$ that he prints is read here as the value from the isotherms." (The last sentence of the paragraph on the ratio 5.7 stays.)
 Replacement, the paragraph "The two states do not agree" with (26.429):
-"**The two states do not agree.** He notes that the liquid gives a considerably higher $b$ than the isotherms of $-252.72$ and $-258.82$ °C, which give about $0.0007$ provisionally; the liquid value is “about double” the expected $0.0005$, that is about $0.001$.[^268-33] With $a=0.00005$, the formulas $T_c=8a\cdot273/(27b)$ and $p_c=a/(27b^2)$ give
+"**The two states do not agree.** He notes that the liquid gives a considerably higher $b$ than the isotherms of $-252.72$ and $-258.82$ °C give. This book reads his figure of about $0.0007$, “provisionally”, as the isotherm value, and the liquid value, “about double” the expected $0.0005$, as about $0.001$.[^268-33] With $a=0.00005$, the formulas $T_c=8a\cdot273/(27b)$ and $p_c=a/(27b^2)$ give
 $$\begin{gathered}T_c=5.8\ \text{K},\ p_c=3.8\ \text{atm for }b=0.0007,\\T_c=4.0\ \text{K},\ p_c=1.9\ \text{atm for }b=0.001.\end{gathered}\tag{26.429}$$
 His critical temperature, not much above 5 K, and his pressure of 2 or 3 atm lie between the two. The paper itself says that these quantities must be measured further before definite conclusions may be drawn.[^268-33] The unit of $a$ and $b$ is not restated on the page, and this book has taken it to be the normal volume with pressure in atmospheres."
 Note 268-33 stays.
@@ -77,7 +79,7 @@ Replacement: "Clausius's value of 6 and his own value of 3 are to be compared wi
 
 **11. Non-blocking.** ep268.md:250; chapter26.md:3285.
 Omitted: p. 1 of the 1913 lecture names "insbesondere durch das Gesetz der übereinstimmenden Zustände", which is the subject of this section.
-Replacement: "... that he let himself be guided by the theories of van der Waals, in particular by the law of corresponding states."
+Replacement: "Onnes said in his own Nobel lecture of 11 December 1913 that what gave the Leiden work its own character from the start was that he let himself be guided by the theories of van der Waals, in particular by the law of corresponding states."
 
 Also checked in 26.8 and in agreement: Onnes Communication 108, pp. 168 to 185 (every quotation, the times of 10 July, the figures of the table except item 9); Nobel lectures 1910 (German pp. 4 to 6, English pp. 262 to 265) and 1913 (pp. 1, 17); Kox (machine text); thesis p. 92. Not checked: the three web pages that date the photograph, the Album Academicum, Snelders.
 
@@ -92,3 +94,27 @@ Replacement: "Pages 383, 387 and 389–391 of Andrews's *Scientific Papers* were
 **13. Non-blocking.** ep268.md:180; chapter26.md:3210.
 Wrong: "three archives date it". The sources in note 268-29 are one laboratory archive, a university history page and a library article.
 Replacement: "three sources date it 1908, 1909 and 1911, so it cannot date anything."
+
+**14. Non-blocking.** ep268.md:292; chapter26.md:3950.
+Wrong: note 268-14 marks the Nobel lecture of 1910 on van der Waals's own earlier expectation as Type D. It is a recollection, and note 265-29 marks the same passage as Type R.
+Replacement: "[^268-14]: Type R." followed by the rest of the note unchanged.
+
+**15. Non-blocking.** ep268.md:160; chapter26.md:3180.
+Wrong: "The evening before". p. 179 says only "on July 9th".
+Replacement: "On 9 July the stock of liquid air had been raised to $75$ liters and the apparatus checked, exhausted and filled."
+
+**16. Non-blocking.** FIGURES.md:196; chapter26.md:3025.
+The caption says "the university building" about 1875. The Athenaeum became the university in September 1877 (Kox, the source of note 268-2). The Stadsarchief record was not opened.
+Replacement: "Fig. 26.40. Courtyard of the building at the Oudemanhuispoort, a building of the University of Amsterdam, photographed about 1875, before the university was founded in 1877. Photograph by A. T. Rooswinkel."
+
+**17. Non-blocking.** CH26-FRAME.md:5 and 7; chapter26.md:3 and 5.
+The head omits years and a place that the chapter uses: the Andrews paper of 1886, Onnes's lecture of 1913, and Edinburgh in the title of §26.3.
+Replacement: "**Years.** 1822, 1861–1863, 1869–1877, 1879–1881, 1886, 1908, 1910 and 1913." and "**Places.** Belfast, Edinburgh, London, Bonn, Heidelberg, St Petersburg, Leiden and Amsterdam."
+
+## Scope of this review
+
+Also checked: thesis p. 96 (the page prints 24 atm for air, the constants give a/(3b)^2 = 80; the text states both numbers); thesis p. 86 (prints both 32°,5 and t = 30,9, as Fig. 26.27 says); Andrews's table of seven pressures against p. 385; the Maxwell quotation "by means of a model" (Nature 11 p. 359); US spelling in the reader text from §26.5 on, by a word list (British forms only inside quotations).
+Sections 26.5 to 26.8 do not cite a paper of Andrews of 1876; the nitrogen test is cited from 1875 and 1886. The 1876 lecture belongs to §26.1, which is not mine.
+Not checked: ep267.md parts 5 to 11 were read through a keyword filter only, apart from the items above; the computed tables and formulas are left to the science review. FIGURES.md captions were not compared (the captions in chapter26.md were). Image rights were read in MANIFEST.md, not re-verified at the sources. No page of dwc.knaw.nl was opened.
+
+STATUS: COMPLETE

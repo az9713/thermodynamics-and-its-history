@@ -125,6 +125,12 @@ def example():
     moved = saturation(T, delta)
     print("kappa, delta, moved pressure, percent:", kappa, delta, moved, 100 * (moved / p - 1))
     assert (round(delta, 6), round(moved, 5), round(100 * (moved / p - 1), 2)) == (0.004938, 0.64419, -0.43)
+    # near the critical point the shift is -delta/(v_g - v_l), of the order t^(5/2)
+    shift = [saturation(1 - t, kappa * t**3) - saturation(1 - t) for t in (0.02, 0.005)]
+    power = log(shift[0] / shift[1]) / log(4)
+    print("shift near the critical point:", shift, "power", power)
+    close(power, 2.5, 0.05)
+    close(shift[1] / (-kappa * 0.005**3 / (4 * 0.005**0.5)), 1, 0.05)
 
 
 def tables():

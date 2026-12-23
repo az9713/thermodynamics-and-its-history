@@ -148,7 +148,7 @@ def check_trace_air():
         print(f"trace of air: l {l}: x {x:.3f}, y=1/500 {computed[0]:.2f}, y=1/1000 {computed[1]:.2f}")
     compare(eps_inverse / 500, 0.162, 3)
     compare((52.20 - 48.89) / (49.63 - 48.89), 4.5, 1)
-    for x, targets in [(0.715, (0.06, 0.03)), (0.301, (0.38, 0.19))]:
+    for x, targets in [(0.715, (0.06, 0.03)), (0.481, (0.17, 0.09)), (0.301, (0.38, 0.19))]:
         assert tuple(round(eps_inverse * y * (1 / x - 1), 2) for y in (1 / 500, 1 / 1000)) == targets
 
 

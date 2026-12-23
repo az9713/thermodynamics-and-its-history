@@ -127,6 +127,8 @@ def clausius():
             v = w * 3 * g2 - be2
             val = (R * t * Tc2 / (v - al2) - c / (t * Tc2 * (v + be2) ** 2)) / pc2
             near(val, 8 * t / (3 * w - 1) - 3 / (t * w**2), 1e-9)
+    # volume in units of gamma = alpha + beta: 3 w_r minus the shift beta/gamma
+    near((vc + 0.001) / g, 3 * (vc + 0.001 + be) / (vc + be) - be / g, 1e-9)
     # in v_r = v/vc the law differs between beta = 0 and alpha = 0
     w_of = lambda vr, al2, be2: (vr * (3 * al2 + 2 * be2) + be2) / (3 * (al2 + be2))
     red = lambda w, t: 8 * t / (3 * w - 1) - 3 / (t * w**2)
@@ -188,10 +190,10 @@ def leiden():
     near(15 / 5.3, 2.83, 5e-3)
     Tc = lambda a, b: 8 * 273 * a / (27 * b)
     near(Tc(5e-5, 7e-4), 5.78, 5e-3)
-    near(Tc(5e-5, 5e-4), 8.09, 5e-3)
-    near(5e-5 / (27 * 7e-4**2), 3.78, 5e-3)
-    near(math.sqrt(5e-5 / (27 * 2.3)), 0.00090, 5e-6)
-    near(5 / (2184 * 2.3), 0.00100, 5e-6)
+    near(Tc(5e-5, 1e-3), 4.04, 5e-3)
+    near(Tc(5e-5, 8e-4), 5.06, 5e-3)
+    for b, p in ((7e-4, 3.78), (8e-4, 2.89), (1e-3, 1.85)):
+        near(5e-5 / (27 * b**2), p, 5e-3)
     near(0.0007 / 0.0005, 1.4, 1e-12)
     v = 2 * 2.01 / (22410 * 0.15)
     near(v, 0.00120, 5e-6)
