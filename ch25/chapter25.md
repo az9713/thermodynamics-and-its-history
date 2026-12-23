@@ -111,8 +111,8 @@ Let the radius be $r>0$ and the rise in one turn, the *pitch*, be $h>0$. Choose 
 
 $$
 \begin{aligned}
-p&=16 \quad\text{on the hydrogen scale},\qquad
-\theta(s)=\frac{2\pi s}{p},\qquad y(s)=\frac{hs}{p}.
+p&=16 \quad\text{on the hydrogen scale},\\
+\theta(s)&=\frac{2\pi s}{p},\qquad y(s)=\frac{hs}{p}.
 \end{aligned}
 \tag{25.1}
 $$
@@ -120,8 +120,10 @@ $$
 **Proposition.** Two points of the helix lie on one generator if and only if their numbers differ by a whole multiple of 16:
 
 $$
-\theta(s_2)\equiv\theta(s_1)\pmod{2\pi}
-\quad\Longleftrightarrow\quad s_2-s_1\in 16\mathbb Z .
+\begin{aligned}
+&\theta(s_2)\equiv\theta(s_1)\pmod{2\pi}\\
+&\Longleftrightarrow\quad s_2-s_1\in 16\mathbb Z .
+\end{aligned}
 \tag{25.2}
 $$
 
@@ -171,8 +173,10 @@ Of the twelve bodies that the rule covers, nine fall on the stated generator exa
 The measure of nearness used here is the *angular distance* between two points, the smaller of the two arcs of the circle that separate their columns. Removing whole turns from the difference of the numbers gives
 
 $$
-\min_{n\in\mathbb Z}\bigl|\theta(s_2)-\theta(s_1)-2\pi n\bigr|
-=\frac{2\pi}{16}\min_{n\in\mathbb Z}\bigl|s_2-s_1-16n\bigr| .
+\begin{aligned}
+&\min_{n\in\mathbb Z}\bigl|\theta(s_2)-\theta(s_1)-2\pi n\bigr|\\
+&=\frac{2\pi}{16}\min_{n\in\mathbb Z}\bigl|s_2-s_1-16n\bigr| .
+\end{aligned}
 \tag{25.4}
 $$
 
@@ -208,7 +212,10 @@ The pages give the coefficients and the names and leave out the unit of the slop
 **Proposition (this book's step).** Let $\kappa\neq 0$ be an integer. The helix of slope $\kappa$ through the point numbered $s_0$ meets the principal helix at whole numbers exactly in
 
 $$
-s=s_0+\kappa k,\qquad (\kappa-1)\,k\equiv 0\pmod{16},\quad k\in\mathbb Z .
+\begin{aligned}
+&s=s_0+\kappa k,\\
+&(\kappa-1)\,k\equiv 0\pmod{16},\quad k\in\mathbb Z .
+\end{aligned}
 \tag{25.5}
 $$
 
@@ -299,7 +306,12 @@ To put elements in the order of their weights, a chemist first needs one scale o
 That letter, as Newlands reprinted it in 1884, writes the alkali metals as sums of two of them, with lithium 7 and potassium 39:[^252-1]
 
 $$
-7+39=2(23),\qquad 7+2(39)=85,\qquad 7+3(39)=124,\qquad 7+4(39)=163 .
+\begin{aligned}
+7+39&=2(23),\\
+7+2(39)&=85,\\
+7+3(39)&=124,\\
+7+4(39)&=163 .
+\end{aligned}
 \tag{25.61}
 $$
 
@@ -318,8 +330,11 @@ The same letter then prints a table of ten groups. In the group of carbon, silic
 Let $A$ be the missing weight, with silicon 28 and tin 118. Equal gaps mean that the missing weight exceeds the lower one by as much as the upper one exceeds it:
 
 $$
-A-28=118-A\quad\Longrightarrow\quad A=\frac{28+118}{2}=73,
-\qquad \frac{28+73}{2}=50.5 .
+\begin{aligned}
+&A-28=118-A\\
+&\Longrightarrow\quad A=\frac{28+118}{2}=73,\\
+&\frac{28+73}{2}=50.5 .
+\end{aligned}
 \tag{25.62}
 $$
 
@@ -395,8 +410,10 @@ In 1866, 37 of the 49 steps are exactly 7, 6 are 6 and 6 are 8. In 1865, 30 are 
 
 $$
 \begin{aligned}
-k^{0}_{i,j}&=7(j-1)+i, \qquad d_{i,j}=k_{i,j}-k^{0}_{i,j},\\
-\Delta k_{i,j}&=k_{i,j+1}-k_{i,j}\qquad (j=1,\ldots,7).
+k^{0}_{i,j}&=7(j-1)+i, \\
+d_{i,j}&=k_{i,j}-k^{0}_{i,j},\\
+\Delta k_{i,j}&=k_{i,j+1}-k_{i,j}\\
+&\qquad (j=1,\ldots,7).
 \end{aligned}
 \tag{25.63}
 $$
@@ -436,8 +453,10 @@ The count must not use the layout. Use the printed numbers alone. Fix a list of 
 **Proposition.** Under the null model the chance that a given pair differs by a multiple of 7, and the mean value $\langle S\rangle$ of $S$, are
 
 $$
-\frac{7\binom{8}{2}}{\binom{56}{2}}=\frac{196}{1540}=\frac{7}{55},
-\qquad \langle S\rangle=\frac{7}{55}\,n_{\rm same}.
+\begin{aligned}
+\frac{7\binom{8}{2}}{\binom{56}{2}}&=\frac{196}{1540}=\frac{7}{55},\\
+\langle S\rangle&=\frac{7}{55}\,n_{\rm same}.
+\end{aligned}
 \tag{25.65}
 $$
 
@@ -530,7 +549,10 @@ Dr. Gladstone raised two points. One concerned the metals in the last column, be
 The second point has an exact form. Let a new element take the number $r$, so that every old number $n\ge r$ becomes $n+1$. For two old numbers $a<b$,
 
 $$
-(b'-a')=(b-a)+\begin{cases}1, & a<r\le b,\\ 0, & \text{otherwise},\end{cases}
+\begin{aligned}
+(b'-a')&=(b-a)\\
+&\quad{}+\begin{cases}1, & a<r\le b,\\ 0, & \text{otherwise},\end{cases}
+\end{aligned}
 \tag{25.66}
 $$
 
@@ -651,7 +673,11 @@ These ten run from 15 to 17, with a mean of 16.1.
 The three tables lead Odling to two statements about elements not yet known. Of the first table he says that about half of its pairs are the outer terms of known triplets, and that the discovery of intermediates for some or all of the other pairs “is not by any means improbable”. Of the second he says: “At present there seems no reason to anticipate the existence of an intermediate term between any one of these pairs of elements.”[^252-13] A long difference can hold two steps, as
 
 $$
-127-35.5=(127-80)+(80-35.5)=47+44.5=91.5
+\begin{aligned}
+&127-35.5\\
+&=(127-80)+(80-35.5)\\
+&=47+44.5=91.5
+\end{aligned}
 \tag{25.67}
 $$
 
@@ -703,8 +729,12 @@ The 22 differences between successive entries follow from the printed weights. T
 Between silicon and tin the column has a dash, and the interval is printed as two equal halves. On those numbers,
 
 $$
-117.6-28.5=89.1,\qquad \frac{89.1}{2}=44.55,\qquad
-28.5+44.55=117.6-44.55=73.05 .
+\begin{aligned}
+117.6-28.5&=89.1,\\
+\frac{89.1}{2}&=44.55,\\
+28.5+44.55&=117.6-44.55\\
+&=73.05 .
+\end{aligned}
 \tag{25.68}
 $$
 
@@ -887,9 +917,12 @@ On pp. 69–70 the author offers “one of many” systems based on the weights,
 The six columns hold 2, 7, 12, 19, 15 and 11 entries. Their sum is the first of three counts:
 
 $$\begin{aligned}
-\text{entries}&=2+7+12+19+15+11=66,\\
-\text{entries with a symbol}&=66-4=62,\\
-\text{symbols}&=62+1=63.
+&\text{entries}\\
+&=2+7+12+19\\
+&\quad{}+15+11=66,\\
+&\text{entries with a symbol}\\
+&=66-4=62,\\
+&\text{symbols}=62+1=63.
 \end{aligned}\tag{25.124}$$
 
 The four entries without a symbol carry the weights 45, 68, 70 and 180, and the entry Ni = Co carries two symbols. There are ten question marks: these four, three before a symbol (Er, Yt, In) and three after a weight (Au, Te, Th). Section 25.4 compares the German print, which differs in a few places, among them a question mark on bismuth.
@@ -948,7 +981,9 @@ A list with a period $T$ and at least $T+2$ entries has a recurrence, since the 
 
 The alkali metals measure how far the list is from a period, in places and in weight. The halogens F, Cl, Br, I stand beside them for comparison. A step is from one member of the family to the next.
 
-$$\begin{matrix}
+$$
+\scriptsize
+\begin{matrix}
  \text{step} & 1 & 2 & 3 & 4\\ \hline
 \text{alkali, places} & 7 & 7 & 19 & 19\\
 \text{alkali, weight} & 16 & 16 & 46.4 & 47.6\\
@@ -981,7 +1016,10 @@ Three statements are in play. (P1) The lines gather elements of like chemistry, 
 
 The argument does not say which statement to give up. One could keep the weights and the order and put tellurium among the halogens and iodine with sulfur, against their compounds. One could keep the weights and the families and let order by weight fail at one place. The paper kept the families and, for this pair, the order, and asked for another number. P1 and P2 together confine it to
 
-$$A(\mathrm{Sb})=122\ \le A(\mathrm{Te})\le\ A(\mathrm I)=127. \tag{25.127}$$
+$$\begin{aligned}
+A(\mathrm{Sb})=122\ &\le A(\mathrm{Te})\\
+&\le\ A(\mathrm I)=127.
+\end{aligned}\tag{25.127}$$
 
 The paper gives two intervals inside this one: 126—124 beside the six groups, and in conclusion 7 “пай Те долженъ быть не 128, а 123—126?” (this book's translation: “the weight of Te should be not 128 but 123—126?”), with a question mark. The German abstract prints the conclusion without the question mark. So similarity had priority over the printed number, and the author expected the number to change. A table made this way can be wrong in a way that a balance can show. Sections 25.5 and 25.8 follow what became of the number.[^253-21]
 
@@ -1018,9 +1056,12 @@ The paper closes with its aim, to draw attention to relations among the weights 
 Russian dates of the period are in the Julian calendar (Old Style), which in the nineteenth century runs 12 days behind the Gregorian (New Style):
 
 $$\begin{aligned}
-17\ \text{Feb OS}&= 1\ \text{Mar NS (Monday)},\\
-6\ \text{Mar OS}&= 18\ \text{Mar NS (Thursday)},\\
-5\ \text{Apr OS}&= 17\ \text{Apr NS (Saturday)}.
+&17\ \text{Feb OS}\\
+&= 1\ \text{Mar NS (Monday)},\\
+&6\ \text{Mar OS}\\
+&= 18\ \text{Mar NS (Thursday)},\\
+&5\ \text{Apr OS}\\
+&= 17\ \text{Apr NS (Saturday)}.
 \end{aligned}\tag{25.128}$$
 
 The first line answers a question left open in §24.8: the date of 17 February 1869 is Old Style.
@@ -1079,7 +1120,10 @@ The text changes more than the table. Its first conclusion reads: "Die nach der 
 
 The second conclusion says that analogous elements have either agreeing weights (Pt, Ir, Os) or weights that increase by equal amounts (K, Rb, Cs). The Russian text adds that earlier observers missed this regularity because they did not use the conclusions of Gerhardt, Regnault, Cannizzaro and others. That sentence is not in the German. For the alkali metals the printed weights give
 
-$$85.4-39=46.4,\qquad 133-85.4=47.6. \tag{25.181}$$
+$$\begin{aligned}
+85.4-39&=46.4,\\
+133-85.4&=47.6.
+\end{aligned}\tag{25.181}$$
 
 The two steps differ by 1.2. "Equal" holds to about one part in 40 of the step.[^254-3]
 
@@ -1213,35 +1257,35 @@ Below his table Meyer prints three statements on differences along the rows. Fro
 The first group has nine:
 
 $$\begin{aligned}
-\mathrm{Li{\to}Na}&\ 15.98 &\qquad \mathrm{Be{\to}Mg}&\ 14.6 \\
-\mathrm{B{\to}Al}&\ 16.3 &\qquad \mathrm{C{\to}Si}&\ 16.03 \\
-\mathrm{N{\to}P}&\ 16.89 &\qquad \mathrm{O{\to}S}&\ 16.02 \\
-\mathrm{F{\to}Cl}&\ 16.28 &\qquad \mathrm{Na{\to}K}&\ 16.05 \\
+\mathrm{Li{\to}Na}&\ 15.98 & \mathrm{Be{\to}Mg}&\ 14.6 \\
+\mathrm{B{\to}Al}&\ 16.3 & \mathrm{C{\to}Si}&\ 16.03 \\
+\mathrm{N{\to}P}&\ 16.89 & \mathrm{O{\to}S}&\ 16.02 \\
+\mathrm{F{\to}Cl}&\ 16.28 & \mathrm{Na{\to}K}&\ 16.05 \\
 \mathrm{Mg{\to}Ca}&\ 16.0
 \end{aligned}\tag{25.185}$$
 
 The second group has eighteen. The first five go from column III to V, the next eight from IV to VI and the last five from V to VII:
 
 $$\begin{aligned}
-\mathrm{P{\to}As}&\ 44.0 &\qquad \mathrm{S{\to}Se}&\ 46.02 \\
-\mathrm{Cl{\to}Br}&\ 44.37 &\qquad \mathrm{K{\to}Rb}&\ 46.16 \\
-\mathrm{Ca{\to}Sr}&\ 47.1 &\qquad \mathrm{Ti{\to}Zr}&\ 41.7 \\
-\mathrm{V{\to}Nb}&\ 42.5 &\qquad \mathrm{Cr{\to}Mo}&\ 43.2 \\
-\mathrm{Mn{\to}Ru}&\ 48.7 &\qquad \mathrm{Fe{\to}Rh}&\ 48.2 \\
-\mathrm{Ni{\to}Pd}&\ 47.6 &\qquad \mathrm{Cu{\to}Ag}&\ 44.36 \\
-\mathrm{Zn{\to}Cd}&\ 46.7 &\qquad \mathrm{As{\to}Sb}&\ 47.2 \\
-\mathrm{Se{\to}Te}&\ 50.0 &\qquad \mathrm{Br{\to}J}&\ 46.75 \\
-\mathrm{Rb{\to}Cs}&\ 47.5 &\qquad \mathrm{Sr{\to}Ba}&\ 49.8
+\mathrm{P{\to}As}&\ 44.0 & \mathrm{S{\to}Se}&\ 46.02 \\
+\mathrm{Cl{\to}Br}&\ 44.37 & \mathrm{K{\to}Rb}&\ 46.16 \\
+\mathrm{Ca{\to}Sr}&\ 47.1 & \mathrm{Ti{\to}Zr}&\ 41.7 \\
+\mathrm{V{\to}Nb}&\ 42.5 & \mathrm{Cr{\to}Mo}&\ 43.2 \\
+\mathrm{Mn{\to}Ru}&\ 48.7 & \mathrm{Fe{\to}Rh}&\ 48.2 \\
+\mathrm{Ni{\to}Pd}&\ 47.6 & \mathrm{Cu{\to}Ag}&\ 44.36 \\
+\mathrm{Zn{\to}Cd}&\ 46.7 & \mathrm{As{\to}Sb}&\ 47.2 \\
+\mathrm{Se{\to}Te}&\ 50.0 & \mathrm{Br{\to}J}&\ 46.75 \\
+\mathrm{Rb{\to}Cs}&\ 47.5 & \mathrm{Sr{\to}Ba}&\ 49.8
 \end{aligned}\tag{25.186}$$
 
 They run from 41.7 (Ti to Zr) to 50.0 (Se to Te). The third group has ten:
 
 $$\begin{aligned}
-\mathrm{Nb{\to}Ta}&\ 88.5 &\qquad \mathrm{Mo{\to}W}&\ 87.9 \\
-\mathrm{Ru{\to}Os}&\ 95.1 &\qquad \mathrm{Rh{\to}Ir}&\ 92.6 \\
-\mathrm{Pd{\to}Pt}&\ 90.5 &\qquad \mathrm{Ag{\to}Au}&\ 88.54 \\
-\mathrm{Cd{\to}Hg}&\ 88.2 &\qquad \mathrm{In{\to}Tl}&\ 89.3 \\
-\mathrm{Sn{\to}Pb}&\ 88.6 &\qquad \mathrm{Sb{\to}Bi}&\ 85.4
+\mathrm{Nb{\to}Ta}&\ 88.5 & \mathrm{Mo{\to}W}&\ 87.9 \\
+\mathrm{Ru{\to}Os}&\ 95.1 & \mathrm{Rh{\to}Ir}&\ 92.6 \\
+\mathrm{Pd{\to}Pt}&\ 90.5 & \mathrm{Ag{\to}Au}&\ 88.54 \\
+\mathrm{Cd{\to}Hg}&\ 88.2 & \mathrm{In{\to}Tl}&\ 89.3 \\
+\mathrm{Sn{\to}Pb}&\ 88.6 & \mathrm{Sb{\to}Bi}&\ 85.4
 \end{aligned}\tag{25.187}$$
 
 Four of the ten lie outside 88 to 92: W and Mo at 87.9, Ir and Rh at 92.6, Os and Ru at 95.1, Bi and Sb at 85.4. Os carries a question mark. The three numbers 16, 46 and 90 are summaries with a spread. They are not constants from which a missing weight follows to the accuracy of the neighbors.[^254-6]
@@ -1276,10 +1320,12 @@ Meyer chooses one property that he can follow from element to element, the space
 
 **Modern derivation of the definition.** Let $M_{\mathrm H}$ be the mass of a fixed number of hydrogen atoms and $M$ the mass of the same number of atoms of an element, so that $A=M/M_{\mathrm H}$ on the relative scale. Let $\rho>0$ be the mass density of the specimen, $\rho_{\mathrm w}$ that of water, and $d=\rho/\rho_{\mathrm w}$. The premises are a homogeneous specimen and a stated temperature and state. The atoms then take the volume $V=M/\rho$ of the specimen, pores and spaces between atoms included. Measured in the unit $M_{\mathrm H}/\rho_{\mathrm w}$ it is
 
-$$\frac{V}{M_{\mathrm H}/\rho_{\mathrm w}}
-=\frac{(M/\rho)\,\rho_{\mathrm w}}{M_{\mathrm H}}
-=\frac{M/M_{\mathrm H}}{\rho/\rho_{\mathrm w}}
-=\frac{A}{d}. \tag{25.189}$$
+$$\begin{aligned}
+\frac{V}{M_{\mathrm H}/\rho_{\mathrm w}}
+&=\frac{(M/\rho)\,\rho_{\mathrm w}}{M_{\mathrm H}}\\
+&=\frac{M/M_{\mathrm H}}{\rho/\rho_{\mathrm w}}
+=\frac{A}{d}.
+\end{aligned}\tag{25.189}$$
 
 ∎
 
@@ -1328,7 +1374,11 @@ $$\frac{A+a}{d+e}-\frac{A}{d}=\frac{da-Ae}{d\,(d+e)}. \tag{25.191}$$
 
 **Uranium.** *Equation:* $A/d$. *Data:* the density 18.4 of the metal, which Meyer takes from Peligot. *Inference:* neither 60 nor 120 is compatible with the curve, but 180 is, with a volume of 9.8, close to that of tungsten. The three quotients are
 
-$$\frac{60}{18.4}\approx3.26,\qquad\frac{120}{18.4}\approx6.52,\qquad\frac{180}{18.4}\approx9.78. \tag{25.192}$$
+$$\begin{aligned}
+\frac{60}{18.4}&\approx3.26,\\
+\frac{120}{18.4}&\approx6.52,\\
+\frac{180}{18.4}&\approx9.78.
+\end{aligned}\tag{25.192}$$
 
 With 180 the black oxide becomes U₂O₃ and the green oxide UO₂. Meyer adds a second datum in a footnote. Regnault had found in 1840 the specific heat 0.062 for the black oxide, then taken to be the metal. The formula weight of U₂O₃ on $\mathrm O=16$, this book's choice, is $2\times180+3\times16=408$, so the molecular heat is (Meyer's O = 15.96 gives the same figure to one decimal)
 
@@ -1562,10 +1612,12 @@ The test was again the specific heat. Mendeleev had cerium from H. Schuchardt of
 
 The specific heat that existed was not of the metal. Regnault had found 0,062 for a black oxide that had once been taken for the metal. Meyer and Mendeleev both used it, and the two read the same oxide as different formulas. One composition, a mass of uranium to a mass of oxygen as 7.5 to 1, is written by each of three weights:
 
-$$\underbrace{\mathrm{UO}}_{\mathrm U=120}\;:\;\frac{120}{16}
-=\underbrace{\mathrm U_2\mathrm O_3}_{\mathrm U=180}\;:\;\frac{360}{48}
-=\underbrace{\mathrm{UO}_2}_{\mathrm U=240}\;:\;\frac{240}{32}
-=7.5.\tag{25.243}$$
+$$\begin{aligned}
+&\underbrace{\mathrm{UO}}_{\mathrm U=120}\;:\;\frac{120}{16}\\
+&=\underbrace{\mathrm U_2\mathrm O_3}_{\mathrm U=180}\;:\;\frac{360}{48}\\
+&=\underbrace{\mathrm{UO}_2}_{\mathrm U=240}\;:\;\frac{240}{32}\\
+&=7.5.
+\end{aligned}\tag{25.243}$$
 
 The molecular heat is the measured 0,062 times the weight of the formula that the hypothesis supplies.
 
@@ -1638,7 +1690,10 @@ So the midpoint gives $w$ exactly when the step from $w_-$ to $w$ equals the ste
 
 **Corollary (four neighbors).** Let $\Delta^2_{\rm r}$ be the second difference along the row through $R$, and $\Delta^2_{\rm g}$ the second difference along the group, taken with $R'$ and $R''$. Then
 
-$$\frac{X+Y+R'+R''}{4}-R=\tfrac14\left(\Delta^2_{\rm r}+\Delta^2_{\rm g}\right).\tag{25.246}$$
+$$\begin{aligned}
+&\frac{X+Y+R'+R''}{4}-R\\
+&=\tfrac14\left(\Delta^2_{\rm r}+\Delta^2_{\rm g}\right).
+\end{aligned}\tag{25.246}$$
 
 *Proof.* The four-neighbor mean is the mean of the row midpoint and the group midpoint. Apply (25.245) to each and average. ∎
 
@@ -1726,7 +1781,10 @@ With row $n-2$, eka-aluminum has $R'=$ Al = 27.3, $X=$ Zn = 65 and $X'=$ Mg = 24
 
 The row midpoint is a further candidate. For two unknowns side by side it is a coupled system, $2a=65+s$ and $2s=a+75$, whose solution is
 
-$$a=\frac{205}{3}=68.33\ldots,\qquad s=\frac{215}{3}=71.66\ldots,\tag{25.248}$$
+$$\begin{aligned}
+a&=\frac{205}{3}=68.33\ldots,\\
+s&=\frac{215}{3}=71.66\ldots,
+\end{aligned}\tag{25.248}$$
 
 and these round to 68 and 72. It is a direct reading of “between Zn = 65 and As = 75”, and it agrees with the rule that part 8 found closest on known cells. The same caution applies.
 
@@ -1886,7 +1944,10 @@ The same note gives a density, “déterminée approximativement”, approximate
 
 Let $m$ be the mass of the sample, $V$ its volume, $\rho=m/V$ its density, and $\rho_{\rm w}(t_{\rm w})$ the density of water at the reference temperature $t_{\rm w}$. The relative density $d$ is the quotient of the two densities, so
 
-$$d=\frac{\rho}{\rho_{\rm w}(t_{\rm w})}=\frac{m}{V\rho_{\rm w}(t_{\rm w})},\qquad V\rho_{\rm w}(t_{\rm w})=\frac{m}{d}.\tag{25.301}$$
+$$\begin{aligned}
+d&=\frac{\rho}{\rho_{\rm w}(t_{\rm w})}=\frac{m}{V\rho_{\rm w}(t_{\rm w})},\\
+V\rho_{\rm w}(t_{\rm w})&=\frac{m}{d}.
+\end{aligned}\tag{25.301}$$
 
 The second equality says that $m/d$ is the mass of water that would fill the sample's volume. It requires only that mass and volume refer to the same body and that the reference temperature is stated. For May it is $64/4.7=13.6$ milligrams. A balance therefore has to resolve the difference between 64 milligrams and a water mass of less than 14, and an error of one milligram in that water mass changes $d$ by about 7 percent.
 
@@ -1926,7 +1987,10 @@ $$\begin{aligned}
 
 How much of the change from May can cavities explain? Take a sample whose outer volume $V$ contains a fraction $\phi$ of empty space, while the rest is metal of density $\rho_*$, and neglect the mass of what is in the cavities. Its mass is $m=(1-\phi)V\rho_*$, and a determination that uses the outer volume returns
 
-$$\rho=\frac{m}{V}=(1-\phi)\,\rho_*,\qquad \phi=1-\frac{\rho}{\rho_*}.\tag{25.304}$$
+$$\begin{aligned}
+\rho&=\frac{m}{V}=(1-\phi)\,\rho_*,\\
+\phi&=1-\frac{\rho}{\rho_*}.
+\end{aligned}\tag{25.304}$$
 
 If the whole change from 4.7 to 5.935 were due to empty cavities, $\phi$ would be $247/1187$, or 21 percent of the volume. This number is this book's diagnosis, under assumptions that the prints do not secure: water in a cavity has mass, so water-filled cavities would have to occupy more room, the fraction $(5.935-4.7)/(5.935-1)$, or 25 percent, with the density of water taken as 1; impurities could move the density too; and the two temperatures differ. The model shows the size that the fault would need. It does not show that the fault occurred, and Lecoq wrote “perhaps”.
 
@@ -1936,7 +2000,10 @@ $$\sum_{i=1}^{n}(q_i-\bar q)^2=\sum_{i=1}^{n}(q_i-\mu)^2-n(\bar q-\mu)^2 .$$
 
 The expectation of the first sum is $n\sigma^2$, and that of the last term is $n\cdot\sigma^2/n=\sigma^2$, so the whole has expectation $(n-1)\sigma^2$. Hence
 
-$$s^2=\frac{1}{n-1}\sum_{i=1}^{n}(q_i-\bar q)^2,\qquad s_{\bar q}=\frac{s}{\sqrt n},\tag{25.305}$$
+$$\begin{aligned}
+s^2&=\frac{1}{n-1}\sum_{i=1}^{n}(q_i-\bar q)^2,\\
+s_{\bar q}&=\frac{s}{\sqrt n},
+\end{aligned}\tag{25.305}$$
 
 where $s_{\bar q}$ is the estimated standard error of the mean. For 5.90 and 5.97 this gives $s=0.049$ and $s_{\bar q}=0.035$. Under the premises, the pair therefore does not separate 5.9 from 6.0 decisively: the mean is one standard error above the former and less than two below the latter. A bias shared by both determinations, such as a cavity or an impurity in the one piece of metal, is not in $s_{\bar q}$ at all. Rounding adds at most 0.005 to each reading.
 
@@ -1976,7 +2043,10 @@ The issue of Monday 15 April 1878 carries a paper of Lecoq “Sur l'équivalent 
 
 The page does not print the arithmetic. This book supplies it under these premises: the salt has the composition $(\mathrm{NH_4})_2\mathrm{SO_4}\cdot\mathrm{Ga_2(SO_4)_3}\cdot24\,\mathrm{H_2O}$; ignition leaves all of its gallium, and nothing else, as Ga₂O₃; and the atomic weights are H = 1, O = 16, N = 14 and S = 32. The oxide then has the formula weight $2A+48$. The parts of the salt other than gallium weigh 132 for the ammonium sulfate, 288 for three sulfate groups and 432 for the water, 852 together, so the salt has $2A+852$. Write $\beta$ for the ratio of the oxide mass to the alum mass. Then
 
-$$\beta=\frac{2A+48}{2A+852}\quad\Longrightarrow\quad A=\frac{426\,\beta-24}{1-\beta}.\tag{25.306}$$
+$$\begin{aligned}
+\beta&=\frac{2A+48}{2A+852}\\
+&\Longrightarrow\quad A=\frac{426\,\beta-24}{1-\beta}.
+\end{aligned}\tag{25.306}$$
 
 The data give $\beta=0.18957$ and $A=70.03275$, which rounds to 70.033 against the printed 70.032. Cutting off the digits would give the printed value, and the atomic weights of nitrogen and sulfur are this book's choice, so the page does not decide where the 0.001 comes from.
 
@@ -2054,9 +2124,10 @@ Nilson then wrote: «Pour l'élément ainsi caractérisé, je propose le nom de 
 
 Write $A$ for the atomic weight of the metal, on the scale $\mathrm O=16$, $\mathrm S=32$. The *equivalent* $E$ is the weight of metal that combines with 8 parts by weight of oxygen. Suppose first that the oxide is $\mathrm{Sc_2O_3}$, the formula that Cleve adopted. A given quantity of pure oxide holds masses $m_{\mathrm O}$ of oxygen and $m_{\mathrm{Sc}}$ of metal with
 
-$$\frac{m_{\mathrm O}}{m_{\mathrm{Sc}}}=\frac{3\cdot16}{2A},
-\qquad E=8\,\frac{m_{\mathrm{Sc}}}{m_{\mathrm O}}=\frac A3 .
-\tag{25.361}$$
+$$\begin{aligned}
+\frac{m_{\mathrm O}}{m_{\mathrm{Sc}}}&=\frac{3\cdot16}{2A},\\
+E&=8\,\frac{m_{\mathrm{Sc}}}{m_{\mathrm O}}=\frac A3 .
+\end{aligned}\tag{25.361}$$
 
 The laboratory did not separate the oxygen from the metal. It turned oxide into sulfate, or sulfate into oxide by strong heating (*calcination*), and weighed both. One formal unit of sulfur trioxide, $\mathrm{SO_3}$, weighs $32+3\cdot16=80$, and the sulfate holds one such unit for each atom of oxygen in the oxide:
 
@@ -2065,8 +2136,11 @@ $$\mathrm{Sc_2O_3}+3\,\mathrm{SO_3}\longrightarrow\mathrm{Sc_2(SO_4)_3}.
 
 **Proposition.** Let the oxide be pure $\mathrm R_a\mathrm O_b$, let the sulfate be dry and neutral, and let no metal be lost. Let $m_{\mathrm o}$ be the mass of oxide and $m_{\mathrm s}$ the mass of sulfate. Put $Q=80m_{\mathrm o}/(m_{\mathrm s}-m_{\mathrm o})$. Then
 
-$$Q=\frac{aA+16b}{b},\qquad A=\frac ba\,(Q-16),\qquad E=\frac{Q-16}{2}.
-\tag{25.363}$$
+$$\begin{aligned}
+Q&=\frac{aA+16b}{b},\\
+A&=\frac ba\,(Q-16),\\
+E&=\frac{Q-16}{2}.
+\end{aligned}\tag{25.363}$$
 
 *Proof.* A common positive factor $u$ turns formula weights into the masses of the experiment. The oxide weighs $m_{\mathrm o}=u(aA+16b)$. The sulfate adds $b$ units of $\mathrm{SO_3}$, so $m_{\mathrm s}-m_{\mathrm o}=80ub$. The quotient gives $80m_{\mathrm o}/(m_{\mathrm s}-m_{\mathrm o})=(aA+16b)/b$, and solving for $A$ gives the second formula. The oxide holds $b$ atoms of oxygen, weight $16b$, against a weight $aA$ of metal, so $E=8aA/16b=(Q-16)/2$. ∎
 
@@ -2138,8 +2212,10 @@ A purer specimen with Nilson's formula gives 59.9. Nilson's specimen with the ri
 
 Cleve wrote that he had found the metal in Norwegian gadolinite and yttrotitanite some weeks after Nilson's publication. He started from 8 to 10 g of earth with $Q$ about 106, decomposed the nitrate repeatedly, and obtained about 1 g of a white earth. He heated 1.451 g of its sulfate and weighed 0.5293 g of oxide.[^257-6]
 
-$$A_1=\frac{120\,(0.5293)}{1.451-0.5293}-24=44.912 .
-\tag{25.365}$$
+$$\begin{aligned}
+A_1&=\frac{120\,(0.5293)}{1.451-0.5293}-24\\
+&=44.912 .
+\end{aligned}\tag{25.365}$$
 
 Here $120m_{\mathrm o}/(m_{\mathrm s}-m_{\mathrm o})-24$ is $\tfrac32(Q-16)$ written in the masses. Cleve printed 44,91, and $Q=45{,}94$ for the formula $\mathrm{ScO}$. The distance from 105,83 made him suspect a further element:
 
@@ -2149,8 +2225,10 @@ In this book's translation: this great difference made me believe that I was dea
 
 As a control he converted the oxide into nitrate, decomposed this in part, and took the oxide in the insoluble residue through the sulfate again: 0.4479 g of $\mathrm{Sc_2O_3}$ gave 1.2255 g of sulfate, and the sulfate gave back 0.4479 g of oxide.
 
-$$A_2=\frac{120\,(0.4479)}{1.2255-0.4479}-24=45.120 .
-\tag{25.366}$$
+$$\begin{aligned}
+A_2&=\frac{120\,(0.4479)}{1.2255-0.4479}-24\\
+&=45.120 .
+\end{aligned}\tag{25.366}$$
 
 The return to the same mass checks that no oxide was lost. Cleve printed 45,12 and concluded: «On peut donc prendre 45 comme poids atomique du scandium», one may therefore take 45 as the atomic weight of scandium (this book's translation). Rounding of the masses allows $A_1$ to lie between 44.864 and 44.960 and $A_2$ between 45.103 and 45.137. The intervals do not meet, so rounding does not explain the difference of 0.21. If the two values were independent repeats, their mean would be 45.016 with a standard error of 0.104 in the sense of (25.305). The specimen had been worked again between them, and Cleve prints no uncertainty.
 
@@ -2158,8 +2236,11 @@ For the valence, Cleve wrote that the one oxide of scandium «doit avoir la form
 
 The premise of the test is that the masses in a salt stay as found and only their description changes. A quadrivalent metal with the same equivalent $E$ has $A=4E$. One formula unit of $\mathrm{Sc_2O_3}$ weighs $6E+48$ and one of $\mathrm{ScO_2}$ weighs $4E+32$, so that
 
-$$m(\mathrm{Sc_2O_3})=6E+48=\tfrac32\,(4E+32)=\tfrac32\,m(\mathrm{ScO_2}).
-\tag{25.367}$$
+$$\begin{aligned}
+m(\mathrm{Sc_2O_3})&=6E+48\\
+&=\tfrac32\,(4E+32)\\
+&=\tfrac32\,m(\mathrm{ScO_2}).
+\end{aligned}\tag{25.367}$$
 
 A salt written with one $\mathrm{Sc_2O_3}$ therefore holds $1\tfrac12$ units of $\mathrm{ScO_2}$. The table gives the number of units of oxide to units of partner (potassium, sodium or ammonium sulfate, potassium oxalate, or selenium dioxide).
 
@@ -2180,9 +2261,11 @@ Cleve's footnote says that the earlier earth of $Q=106$ was a mixture of ytterbi
 $$\frac1Q=\frac{f}{Q_s}+\frac{1-f}{Q_y},
 \tag{25.368}$$
 
-$$f=\frac{1/Q-1/Q_y}{1/Q_s-1/Q_y}
-=\frac{1/105.83-1/132}{1/45.94-1/132}=0.1320 .
-\tag{25.369}$$
+$$\begin{aligned}
+f&=\frac{1/Q-1/Q_y}{1/Q_s-1/Q_y}\\
+&=\frac{1/105.83-1/132}{1/45.94-1/132}\\
+&=0.1320 .
+\end{aligned}\tag{25.369}$$
 
 The result is this book's. The values $Q_y=132$ and $Q_s=45.94$ are taken as pure end members, and no third earth is allowed. Changing each of 105.83, 132 and 45.94 by half a unit of its last digit leaves $f$ between 0.130 and 0.134. In Nilson's 0.3298 g this is 0.0435 g of scandia. Cleve wrote that there were 7 to 8 parts of ytterbia to 1 of scandia, or that Nilson had «à peine 0ᵍʳ,043», barely 0.043 g. The two statements do not quite agree: 0.043 g leaves a ratio of 6.7, and (25.369) gives 6.6.
 
@@ -2234,10 +2317,11 @@ The formulas in the two columns stand so on the page. Mendeleev's German text ha
 The two numbers compare as follows, with the prediction in the denominator:
 
 $$\begin{aligned}
-\Delta A&=45-44=1, &\quad \Delta A/44&=2.3\%,\\
-\Delta d&=3.8-3.5=0.3, &\quad \Delta d/3.5&=8.6\%,
-\end{aligned}
-\tag{25.370}$$
+\Delta A&=45-44=1, \\
+\Delta A/44&=2.3\%,\\
+\Delta d&=3.8-3.5=0.3, \\
+\Delta d/3.5&=8.6\%,
+\end{aligned}\tag{25.370}$$
 
 where $d$ is the density of the oxide relative to water. The density misses by almost four times the fraction of the weight. Formula weight divided by density gives the volume of the historical kind (§25.4). With 136 for $\mathrm{Eb_2O_3}$ and 138 for $\mathrm{Sc_2O_3}$,
 
@@ -2268,9 +2352,10 @@ The second Uppsala question concerned a place that was already filled. Mendeleev
 </figure>
 They measured its specific heat $c_{\mathrm s}$ in Bunsen's ice calorimeter, standing in water at 0° instead of snow. If the heats of the constituents add, with mass fractions $w_i$, then
 
-$$c_{\mathrm s}=\sum_i w_i c_i,
-\qquad c_{\mathrm{Be}}=\frac{c_{\mathrm s}-\sum_{i\ne\mathrm{Be}}w_ic_i}{w_{\mathrm{Be}}}.
-\tag{25.372}$$
+$$\begin{aligned}
+c_{\mathrm s}&=\sum_i w_i c_i,\\
+c_{\mathrm{Be}}&=\frac{c_{\mathrm s}-\sum_{i\ne\mathrm{Be}}w_ic_i}{w_{\mathrm{Be}}}.
+\end{aligned}\tag{25.372}$$
 
 This is the measurement equation. They measured $c=0{,}2471$ for the oxide between 0° and 100° and took silica and iron from Regnault. The page prints the four corrected values for the metal, not the values of $c_{\mathrm s}$, and gives no temperature range for the metal. Each was multiplied by the two rival weights, 9,2 for a divalent and 13,8 for a trivalent metal.
 
@@ -2404,7 +2489,8 @@ For an element of atomic weight $A$ and a specific gravity $d$, the atomic volum
 
 $$\begin{aligned}
 \frac{72.32}{5.469}&=13.22,\\
-\frac{72.32+31.92}{4.703}&=\frac{104.24}{4.703}=22.16 .
+\frac{72.32+31.92}{4.703}&=\frac{104.24}{4.703}\\
+&=22.16 .
 \end{aligned}\tag{25.421}$$
 
 The second line is the volume of the oxide GeO₂, with Winkler’s value 31.92 for two parts of oxygen. The predictions were “annähernd 13” and “ungefähr 22”.[^258-12] Winkler’s two quotients agree with them.
@@ -2457,7 +2543,10 @@ The second row gives $E=35.37\times0.042588/0.083212=18.10$. The mean of the pri
 
 **The row that disagrees.** In the first row the masses give 71.333 percent where the page prints 66.177. Rounding of the two masses cannot close a gap of this size. The smallest percentage that the printed masses allow, if each was rounded in its last place, puts the least chlorine over the greatest mass of liquid:
 
-$$100\,\frac{0.076112-0.0000005}{0.1067+0.00005}>71.29 .\tag{25.425}$$
+$$\begin{aligned}
+&100\,\frac{0.076112-0.0000005}{0.1067+0.00005}\\
+&>71.29 .
+\end{aligned}\tag{25.425}$$
 
 The bound 71.29 exceeds 66.177 by more than 5 units. Two repairs are open. If the mass of liquid and the percentage are right, the chlorine was $0.1067\times 0.66177=0.070611$ g. If the chlorine and the percentage are right, the liquid was $0.076112/0.66177=0.11501$ g. A third possibility is that both masses are right and the percentage and weight are wrong. The page does not say which of the three happened, and the status of this entry is therefore undecided. In the other three rows the printed percentage and the two masses agree within the last printed place.
 
@@ -2504,7 +2593,11 @@ The measured value lies next to $z=4$, at 4.02 units of the step 1.85. So the ch
 
 **What the density leaves open.** A molecule Ge₂Cl₄ with $A=36.16$ has the same weight and density. A second measurement separates the two, the specific heat of the metal. Nilson and Pettersson measured its mean value with an ice calorimeter over four intervals, from 0° to 100°, 211°, 301.5° and 440°: 0.0737, 0.0772, 0.0768 and 0.0757. The product with 72.32 is the atomic heat of Dulong and Petit:
 
-$$72.32\times\{0.0737,\ 0.0772,\ 0.0768,\ 0.0757\}=\{5.33,\ 5.58,\ 5.55,\ 5.47\}.\tag{25.428}$$
+$$\begin{aligned}
+&72.32\times\{0.0737,\ 0.0772,\\
+&\quad\ 0.0768,\ 0.0757\}\\
+&=\{5.33,\ 5.58,\ 5.55,\ 5.47\}.
+\end{aligned}\tag{25.428}$$
 
 The authors remark that the atomic heat scarcely rises with temperature and does not reach the normal value even over the interval from 440° to 0°: “wird nicht einmal bei 440°—0° normal”. The normal value that they name is 6.4.[^258-22] With $A=36.16$ the first two products would be 2.66 and 2.79, less than half of 6.4. The rule of atomic heats therefore favors the whole weight, but weakly, since the whole weight itself falls about a sixth short. The oxide gives a second figure: $0.1293\times104.24=13.48$, which the authors state agrees with the molecular heats of other dioxides.[^258-22] All of this used the law of Dulong and Petit, which was already known and independent of the periodic table.
 
