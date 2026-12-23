@@ -1,45 +1,132 @@
 ## Symbols used in individual sections
 
-| Section | Symbols | Meaning |
-|---|---|---|
-| 25.1 | $Z,\theta,a,b,n,\mathbb Z$ | Height, unwrapped angle, scale and offset in an affine change of coordinates, integer turn count, and the integers. |
-| 25.2 | $N,i,j$ | Count of adjacent rank comparisons, row and column indices. |
-| 25.3 | $\mathcal F,\mathbb R,a,b,i,\delta,w$ | Collection of families, real numbers, two entries in an ordered pair, sequence index, constant spacing, and assigned weight. In this section $E$ also denotes the set of entries. |
-| 25.4 | $N,a,e,i,j,w$ | Grid counts, shifts in assigned weight and relative density, indices of entries, and assigned weight. |
-| 25.5 | $R,a,b,c,f,g,n,u,v,x,y$ | Element occupying a formula position, endpoints, curvature coefficient, affine and perturbed functions, oxygen subscript, intercept and slope, and interpolation coordinate or two proposed weights. Here $m$ in a formula is the metal subscript. |
-| 25.6 | $\phi$ | Fraction of the outside-volume estimate occupied by an idealized cavity. |
-| 25.7 | $Q,a,b,f,u,x,y$ | Oxide weight per oxygen, metal and oxygen subscripts, scandia mass fraction, proportionality factor, and masses of oxide and sulfate. |
-| 25.8 | $C,P,\beta,c,n,x,y$ | Weight of four chlorine atoms, numerical chlorine percentage, average volumetric expansion coefficient, common concentration of titration solutions, amount of chloride, and masses of chloride sample and its chlorine. |
-| Solutions | $a,c,f,n,x,y$ | Weight shift, curvature coefficient, metal mass fraction, oxygen subscript, and two interpolated weights. The mass-fraction formula uses $m$ as the metal subscript. |
+A letter can change its meaning from one section to another. The letters $A$ (atomic weight), $E$ (equivalent), $z$ (valence), $y$ (height) and $\kappa$ (slope) keep the meaning of the chapter head. Subscripts name a particular value of a quantity.
 
-The symbols $\pi$ and $\Delta$ have their usual meanings, the circle constant and a finite difference.
+### §25.1
+
+| Symbols | Meaning in this section |
+|---|---|
+| $s$, $p$ | Number that marks a point of the helix (hydrogen 1); its increase in one turn, 16. |
+| $r$, $h$, $\theta$, $x$ | Radius and pitch of the helix; angle of a point; column of the flat drawing, counted without reduction. |
+| $k$, $j$, $n$ | Whole numbers. |
+| $c_p$, $K$ | Specific heat per unit weight (water 1); the product of atomic weight and specific heat that is adopted. |
+| $P_u$, $u$, $q$ | Chance of an alignment within $u$ sixteenths of a turn; number of admissible values for one body. |
+
+### §25.2
+
+| Symbols | Meaning in this section |
+|---|---|
+| $k_{i,j}$, $k^0_{i,j}$, $d_{i,j}$, $\Delta k_{i,j}$ | Number in row $i$ and column $j$; number of the undisturbed layout; displacement; step to the next column. |
+| $S$, $m$, $n_{\rm same}$ | Pairs of one family whose numbers differ by a multiple of the divisor $m$; number of pairs of one family. |
+| $r$, $a$, $b$, $n$, $i$, $j$ | Number taken by an added element; two old numbers, with primes for the new ones; a number and two positions. |
+
+### §25.3
+
+| Symbols | Meaning in this section |
+|---|---|
+| $a_k$, $\ell(k)$ | Entry $k$ of the list ordered by weight; line of the table of 1869 on which it stands. |
+| $L$, $T$, $i$, $j$, $k$ | Length of a run of line numbers; period in places; indices. |
+
+### §25.4
+
+| Symbols | Meaning in this section |
+|---|---|
+| $w_i$, $n$, $i$, $j$ | Weight at place $i$ of a vertical series; length of the series; positions. |
+| $d$, $V$, $\rho$, $\rho_w$, $M$, $M_{\rm H}$ | Density relative to water; volume of a specimen; densities of the specimen and of water; masses of equal numbers of atoms. |
+| $a$, $e$ | Shifts of $A$ and of $d$ in (25.191). |
+
+### §25.5
+
+| Symbols | Meaning in this section |
+|---|---|
+| $m$, $n$, $A_z$ | Numbers of atoms in an oxide; the candidate weight $zE$. |
+| $R$, $X$, $X'$, $Y$, $R'$, $R''$ | An element and its neighbors along the row and the group, as the print letters them. |
+| $w_-$, $w$, $w_+$, $\Delta^2w$, $\Delta^2_{\rm r}$, $\Delta^2_{\rm g}$ | Three successive numbers; second difference, also along the row and along the group. |
+| $f$, $g_c$, $c$, $t$, $x$, $h$, $M$, $\xi_\pm$, $a$, $b$, $A_-$, $A_+$, $v$ | Functions of position; curvature coefficient; position; spacing; bound on the second derivative; two positions and their weights; a middle value. |
+| $s$, $a$ | In (25.250), the weights of eka-silicon and eka-aluminum. |
+| $M$, $V$, $d$, $\mu$, $\nu$ | Formula weight; atomic or molecular volume; density relative to water; relative errors of weight and volume. |
+
+### §25.6
+
+| Symbols | Meaning in this section |
+|---|---|
+| $\bar A$ | Mean of several values of $A$. |
+| $m$, $V$, $\rho$, $\rho_w$, $t$, $t_w$, $d$ | Mass and volume of a sample; densities of the sample and of the water of reference; temperature of the sample and of the reference (°C); density relative to water. |
+| $d_{\rm f}$, $d_{\rm p}$, $\varepsilon$ | Found and predicted density; their relative difference. |
+| $\phi$, $\rho_\ast$ | Share of empty volume in a sample; density of the compact metal. |
+| $q_i$, $\bar q$, $s$, $s_{\bar q}$, $\mu$, $\sigma$, $n$ | Repeated values, their mean, standard deviation and standard error; mean and spread of the parent; number of values. |
+| $m_{\rm s}$, $m_{\rm p}$, $m_{\rm total}$, $m_{\rm Ga}$, $m_{\rm ox}$ | Masses of gallium in solution, in the precipitate and in all; masses of gallium and of oxide. |
+| $\beta$ | Ratio of the oxide mass to the alum mass. |
+
+### §25.7
+
+| Symbols | Meaning in this section |
+|---|---|
+| $m_{\mathrm o}$, $m_{\mathrm s}$, $Q$, $u$ | Masses of oxide and sulfate; $80m_{\mathrm o}/(m_{\mathrm s}-m_{\mathrm o})$; mass that one unit of formula weight stands for. |
+| $a$, $b$, $f$, $Q_s$, $Q_y$ | Numbers of atoms in the oxide; share of scandia in a mixed earth; values of $Q$ for scandia and ytterbia. |
+| $d$, $D$, $M$, $m$, $V$, $\rho_{\rm air}$ | Density relative to water; vapor density relative to air; molecular weight; mass of chloride; volume of gas; density of air. |
+| $c_{\rm s}$, $c_{\rm i}$, $w_{\rm i}$, $w$, $k$, $t$ | Specific heats and mass fractions; mass fraction of beryllium in the chloride; number of beryllium atoms; temperature (°C). |
+
+### §25.8
+
+| Symbols | Meaning in this section |
+|---|---|
+| $d$, $D$, $M$, $M_{\rm air}$ | Specific gravity relative to water; vapor density relative to air; molecular weight; that of air. |
+| $m$, $m_{\rm Cl}$, $P$, $m_{\rm Ge}$, $m_{\rm ox}$ | Mass of chloride taken and of chlorine found; percentage of chlorine; masses of germanium and oxide. |
+| $c$, $V_1$, $V_2$, $n_{\rm Cl}$ | Concentration of a solution; volumes of the silver and thiocyanate solutions; equivalents of chloride. |
+| $R$, $R'$, $X$, $X'$ | The four weights of the proportion. |
 
 ## Not found
 
-- The dated manuscript or envelope corresponding to the undated 1869 sheet, and the printer's bill and addressees, were unavailable for direct comparison. The printed meeting minutes and the later attribution of the sheet give different kinds of evidence.
-- Newlands's 1863 and 1864 original issues were unavailable in the copies searched. The numbers for those publications come from his 1884 reprint. The separately printed telluric diagram is documented by an academy notice and a catalogue record; the geometric reconstruction uses his published instructions.
-- The earlier OCR readings of the first German print of Mendeleev's developed paper cover selected pages. The reproduced tables and predictions were compared on images of the 1895 reprint. The independently consulted copy of Meyer's first publication supplied OCR and no usable image of plate III. The complete first Russian printing of the 1871 paper was unavailable.
-- The number of independent determinations and calibration uncertainties for several early densities are unavailable. The raw readings and experimental conditions govern comparisons. Where only a point value, range or difference between preparations survives here, that limit is stated alongside the result.
-- Some acts survive in the form of another person's account, a quotation in a later chronology, or an editorial description of correspondence. Those witnesses do not establish the exact words and the delivery of each original letter.
+- **§25.1.** The lithographed plate of de Chancourtois was not seen. The notice of 13 October 1862 was read in a transcription. No treatise was opened for the old equivalents.
+- **§25.2.** The first printings of Newlands's letters of 1863 and 1864 were not found; the reprint of 1884 was used. The forenames of G. F. Foster were not identified. The lives of Newlands and Odling rest on secondary summaries.
+- **§25.3.** The manuscript of 17 February 1869, the printer's bill, the printed dedication of 1887 and the minutes of 3 April 1869 were not seen. The dated sheet with the French title that Mendeleev cited in 1880 was not seen. The letter from Karlsruhe and the Russian translation of Odling's course were not opened.
+- **§25.4.** Meyer's plate III, the *Berichte* 13, p. 2043, Mendeleev's Moscow paper of August 1869 and the sheet of 1868 and the first print of Meyer's paper of 1870 were not seen as images. *Chemical News* 41 and 43 were not opened.
+- **§25.5.** The Russian original of 1871 was not read. The first print of the German text was not compared sentence by sentence. The date of issue of the supplement volume was not found.
+- **§25.6.** The Russian paper of 1871 and Lecoq's later paper on the spectrum of gallium were not opened.
+- **§25.7.** The *Berichte* 11 (1878), pp. 381 and 872, *Chemical News* 51, Nilson's papers in *Berichte* 12 and *Comptes rendus* 91, and Cleve's memoir were not opened. The language of Cleve's letter to Mendeleev was not determined, and no source for the date of Nilson's death was opened.
+- **§25.8.** Winkler's second paper (*Journal für praktische Chemie* 36, 1887) and Newlands's print of 1864 were not opened for this section. The death dates of Lecoq, Nilson, Newlands and Odling were not checked.
 
 ## Problems
 
-1. A helix advances by one pitch for an increase of 16 units of the ordering variable. Points at 8 and 40 have which angular difference modulo one turn, and how far apart are they parallel to its axis? What about points at 8 and 32?
-2. In a rank table with 7 rows and 8 occupied columns in each row, 37 horizontal adjacent pairs have a difference of seven. Count all horizontal adjacent pairs, give the exact hit fraction and explain why it is a different quantity from chemical family agreement.
-3. If the March meeting of the Russian Chemical Society takes place on 6 March OS, find the interval after a document dated 17 February OS in 1869. How would reading a 1 March date as OS rather than NS change the interval to the meeting?
-4. For Meyer, compute the volume ordinate for a proposed atomic weight of 113.4 and density 7.42. Holding the weight fixed, compute the exact change if the relative density were 7.52. How would the alternative weight of 75.6 compare at the original density?
-5. Use Zn = 65 and As = 75 as the outer numbers of a span containing two evenly spaced vacancies. Solve for both estimates. If a quadratic term vanishes at the two ends but changes their common middle by half a weight unit, find a coefficient that does this when the interval is normalized to $[0,1]$.
-6. Given the 1876 later readings 5.90 and 5.97, calculate their mean, range and each deviation from the mean. Compare the mean with 5.9, and derive what volume-mass product those readings and a mass of 580 mg imply when the mean is used.
-7. For a hypothetical oxide formula with two atoms of a metal and three oxygen atoms, find its metal mass fraction at weights 44 and 45, with oxygen at 16. Compute the found-to-expected ratios for metal mass fraction and for oxide densities 3.5 and 3.8. Explain why changing the oxide formula changes the inference from the mass fraction.
-8. Compare the predicted and observed weights of ekasilicium and germanium, 72 and 72.32, and the predicted and observed oxide densities 4.7 and 4.703. Rank the relative discrepancies. Can the chloride density difference $1.887-1.9$ measure prediction error without an additional physical model?
+**Problem 25.1. Helices through two bodies (§25.1).** Sulfur stands at 32 and tellurium, with the stand-in weight of 1869, at 128. Which helices of integer slope $\kappa\neq0$ through the point of sulfur meet the principal helix at the point of tellurium?
+
+**Problem 25.2. One exchange (§25.2).** Number the 56 places as in (25.63). Exchange the numbers 7 and 8, the bottom of column 1 and the top of column 2. Which steps change, and how many steps of 7 remain?
+
+**Problem 25.3. The oxygen line (§25.3).** In the ordered list of part 6, find the places of O, S, Se and Te and the spacings between them. Compare the spacings with those of the halogens in (25.125).
+
+**Problem 25.4. Descents and inversions (§25.4).** The sixth vertical series of the German table of 1869 reads, from the top, 180, 182, 186, 197.4, 198, 199, 200, 197, 210, 204, 207. Count its descents and its inversions. What is the smallest number of entries to remove so that no inversion remains?
+
+**Problem 25.5. Two group midpoints (§25.5).** With the weights of Table II, compute the group midpoint for calcium (between Be = 9.4 and Sr = 87) and for selenium (between S = 32 and Te = 125). What do the errors say about the steps?
+
+**Problem 25.6. A second alum (§25.6).** A second worker ignites 2.0000 g of the gallium ammonium alum and obtains 0.3790 g of oxide. (a) Find $A$ by (25.306). (b) By how much does an error of 0.1 mg in the oxide change $A$? (c) The crystals lose water before they are weighed. Does $A$ come out higher or lower?
+
+**Problem 25.7. A quadrivalent scandium (§25.7).** The potassium double oxalate is printed as Sc₂O₃·3C₂O₃ + K₂O·C₂O₃ + 3H₂O. A chemist holds that scandium is quadrivalent with the same equivalent. Write the salt per ScO₂ and give the formula with the smallest whole numbers.
+
+**Problem 25.8. A misprinted figure (§25.8).** Winkler's p. 206 prints for the iodide of germanium a molecule of 506.16 and a calculated vapor density of 20.02. His p. 227 gives Ge = 72.32 and 4I = 506.12. With the divisor 28.9, which figure on p. 206 is wrong?
 
 ## Solutions
 
-1. The first pair differs by $40-8=32$ units, or $32/16=2$ turns, so the angular difference is zero modulo a turn and the axial separation is two pitches. In the second pair the difference is 24, or $24/16=3/2$ turns, with a half-turn angular separation and an axial separation of one and a half pitches.
-2. Each row supplies $8-1=7$ pairs. Seven rows supply $7\times7=49$, so the hit fraction is $37/49$. That test compares numbers printed in neighbouring cells. Classification compares the elements occupying the cells. The same rank increment can occur across different families.
-3. In nineteenth-century Russia this conversion adds 12 days. The two dates become 1 March and 18 March NS, 17 days apart. If “1 March” is Julian it converts to 13 March NS and is five days before the 18 March meeting. The two possible intervals differ by 12 days.
-4. Division gives $113.4/7.42=5670/371=15.2830\ldots$. From (25.186) with $a=0$, the change is $-113.4(7.52-7.42)/(7.42\times7.52)=-0.20323\ldots$. The alternative is $75.6/7.42=3780/371=10.1886\ldots$. The ratio of the two volume candidates at the same density is $113.4/75.6=3/2$.
-5. If the first vacancy has weight $x$ and the second $y$, equal differences give $x-65=y-x=75-y$. The sum of the three differences is 10, so each difference is $10/3$. Then $x=65+10/3=205/3$ and $y=65+20/3=215/3$. On $[0,1]$, at its midpoint the correcting term is $c(1/2)(-1/2)=-c/4$. To raise the midpoint by $1/2$, take $c=-2$. Each endpoint remains fixed.
-6. The mean is 5.935. The range is $5.97-5.90=0.07$, with signed deviations $-0.035$ and $+0.035$. The mean exceeds 5.9 by 0.035, or $7/1180$ fractionally. By (25.301), $V\rho_{\rm w}=580/5.935=116000/1187$ mg. The product refers to the mass of water at the reference temperature that would fill the sample volume.
-7. At the first weight the total formula weight is $2(44)+3(16)=136$ and the metal weight fraction is $88/136=11/17$. At 45 the numbers give $90/138=15/23$. The ratios of found to expected are $(15/23)/(11/17)=255/253$ for the metal fractions and $3.8/3.5=38/35$ for oxide density. In general the fraction is $mA/(mA+nA_{\rm O})$. Solving it for $A$ at fixed observed fraction $f$ gives $A=nA_{\rm O}f/[m(1-f)]$. A different stoichiometric ratio $n/m$ yields a different $A$ from the same $f$.
-8. The fractional weight discrepancy is $(72.32-72)/72=0.32/72=1/225$. The oxide-density discrepancy is $0.003/4.7=3/4700$. Both are positive, with the former about 0.444 percent and the latter about 0.064 percent. The chloride densities refer to 18 °C and 0 °C respectively. To compare at one temperature a volume or density law at fixed composition and a consistent water reference are required.
+**Solution 25.1.** By (25.5) with $s_0=32$, the helix meets the principal helix at $s=32+\kappa k$ with $(\kappa-1)k$ a multiple of 16. For $s=128$, $\kappa k=96$. Then $(\kappa-1)k=\kappa k-k=96-k$. Because 96 is a multiple of 16, the condition is that $k$ is a multiple of 16. Write $k=16j$. Then $\kappa\cdot16j=96$, so $\kappa j=6$. Hence $\kappa$ divides 6:
+$$\kappa\in\{1,-1,2,-2,3,-3,6,-6\}.$$
+Eight helices join the two points. $\kappa=1$ is the principal helix itself. A common helix therefore says little about the two bodies.
+
+**Solution 25.2.** Cell (row 7, column 1) receives 8, so its displacement is $+1$. Cell (row 1, column 2) receives 7, so its displacement is $-1$. By (25.64) a step is 7 plus the difference of the displacements of its two cells.
+Row 7, column 1 to 2: $7+0-1=6$.
+Row 1, column 1 to 2: $7+(-1)-0=6$.
+Row 1, column 2 to 3: $7+0-(-1)=8$.
+The cell in column 1 lies in one step only, because it has no left neighbor. So three steps change, and $49-3=46$ steps remain 7.
+
+**Solution 25.3.** Count the list from H as place 1. O is in place 7, S in place 14, Se in place 33 and Te in place 53. The spacings are $14-7=7$, $33-14=19$ and $53-33=20$. The halogens F, Cl, Br, I stand at places 8, 15, 34, 52, with spacings 7, 19 and 18. The two families agree at the first two steps. At the third, oxygen's spacing is one place more than 19 and the halogens' is one place less, because tellurium stands after iodine in the order of weight. With the two exchanged, both spacings would be 19.
+
+**Solution 25.4.** A descent is a fall between neighbors. The falls are 200 to 197 and 210 to 204: two descents. An inversion is any earlier entry that exceeds a later one. The entries 197.4, 198, 199 and 200 exceed the later 197: four inversions. The entry 210 exceeds the later 204 and 207: two inversions. No other pair is out of order, so there are six. Remove 197 and 210. The rest, 180, 182, 186, 197.4, 198, 199, 200, 204, 207, rises throughout. One removal cannot be enough, because the two descents share no entry.
+
+**Solution 25.5.** For calcium, $(9.4+87)/2=48.2$, which is $48.2-40=+8.2$ above the printed weight. The steps are $40-9.4=30.6$ and $87-40=47$. Their difference is 16.4, and half of it is 8.2, as (25.245) requires. For selenium, $(32+125)/2=78.5$, which is $+0.5$ above 78. The steps are $78-32=46$ and $125-78=47$, and half their difference is 0.5. The midpoint is close where the two steps are nearly equal and far where they are not.
+
+**Solution 25.6.** (a) $\beta=0.3790/2.0000=0.18950$. By (25.306), $426\beta=80.727$, so $426\beta-24=56.727$. With $1-\beta=0.81050$, $A=56.727/0.81050=69.99$.
+(b) Differentiate (25.306): $dA/d\beta=[426(1-\beta)+(426\beta-24)]/(1-\beta)^2=402/(1-\beta)^2=612.0$. An error of 0.0001 g in the oxide changes $\beta$ by $0.0001/2.0000=0.00005$. So $A$ changes by $612.0\times0.00005=0.031$.
+(c) Crystals that have lost water hold more gallium in each gram. The oxide from each weighed gram is then larger, so $\beta$ is larger. Because $dA/d\beta>0$, $A$ comes out higher.
+
+**Solution 25.7.** By (25.367), one Sc₂O₃ is $3/2$ of ScO₂ by weight. So one ScO₂ goes with $2/3$ of the printed salt: ScO₂·2C₂O₃ + (2/3)(K₂O·C₂O₃) + 2H₂O. Multiply by 3 to clear the fraction: 3ScO₂·6C₂O₃ + 2(K₂O·C₂O₃) + 6H₂O. In modern notation this is 3Sc(C₂O₄)₂·2K₂C₂O₄·6H₂O. The ratio of scandium salt to potassium salt is 3 : 2, against 1 : 1 with Sc₂O₃. The smaller numbers favor the trivalent reading, but they are not a proof.
+
+**Solution 25.8.** The molecule is the sum of one germanium and four iodine weights: $72.32+506.12=578.44$. The calculated density is $578.44/28.9=20.015$, which rounds to the printed 20.02. The figure 506.16 would give $506.16/28.9=17.51$. So the density is right and the molecule is wrong. 506.16 is near the weight of the four iodine atoms alone, 506.12, without the germanium.

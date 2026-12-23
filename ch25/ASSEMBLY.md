@@ -1,18 +1,35 @@
 # Assembly of Chapter 25
 
-The completed manuscript source has eight sections, 50 tagged equations and 56 notes. The first assembly had 1,105 lines and about 21,000 whitespace-separated tokens including the tables, source notes and worked problems. The reader chapter is `chapter25.md`. Its frame supplies the introductory text. `END-MATTER.md` supplies the local symbols, unresolved-source record, and eight problems with solutions.
+## State
 
-`code/ch25/assemble.py` removes each internal Notes heading, pools its definitions, and joins the eight proven-order sections with the head and end matter. It creates the chapter if absent or checks an identical rerun. Use `--preview` with a new file to compare versions. Figures, link corrections and review repairs belong to `chapter25.md` and its HTML rendering after assembly.
+The chapter is the head (`CH25-FRAME.md`, Part 1), the eight sections `ep251.md` to `ep258.md`, and `END-MATTER.md`. The preview has 8 sections, 79 tagged equations, 204 notes, 8 problems and 8 solutions. `chapter25.md` and `chapter25.html` were not written by this step.
 
-## Substantive findings added during writing
+Checks: `tag_check.py`, the eight `ep25*_*.py`, `solutions.py`, `assemble.py --preview` and `chapter_checks.py` pass.
 
-- The April 1862 additions attest a personal relation between de Chancourtois and Deville. The exchange and October receipt notice are sourced in the section. The separately printed plate and the journal text are different objects.
-- Newlands's 1865 rank 38 cell appears as “Bd” in the consulted scan; his 1866 table has Cd. Neither reading changes the ordinal comparison. The criteria for matching chemical families are explicit because they do not follow from the numbered grid.
-- The 1895 reprint supports the German table as printed and the two predictions near 68 and 72. A numerical linear interpolation across both vacant positions can reproduce both rounded values, with different estimates from the vertical comparisons. The paper did not print this simultaneous system of equations.
-- Lecoq's 5.956 density is for the same combined gallium after further treatment and at a different temperature. Section 25.6 preserves this distinction and the reported early reference-water temperature.
-- Direct examination of Nilson p. 647 reads 11 March 1879, upgrading the uncertain OCR in the first report. The writer transcribed the six oxide/sulfate conversions on p. 646 and Cleve's two pairs on p. 420. The mixture reconstruction gives about 13.20% scandia and leaves a difference from Cleve's rough “seven to eight” description.
-- Winkler p. 203 prints an inconsistent first weighing row. The first pair implies 71.3327% chlorine, where the percentage column says 66.177%. The other three pairs average 72.3271 for inferred atomic weight. The paper's stated 72.32 is reproduced from its published weight column, and the unobserved cause of the first-row discrepancy stays open.
+## Changed headings (for image anchors)
 
-## Verification at assembly
+| Old | New |
+|---|---|
+| 25.5 `#### 10. Eka-aluminium and eka-silicium` | `#### 10. Eka-aluminum and eka-silicon` |
+| 25.6 `#### 3. Ekaaluminium claimed` | `#### 3. Eka-aluminum claimed` |
 
-`assemble.py`, `xref_check.py`, `symbol_scan.py`, `problems.py`, `units.py` and the eight section checkers run successfully. The proofs and evidence still receive the two independent review passes after the figure and HTML stage. Read the chapter's “Not found” section with any historical conclusion based on only a reprint, machine text, a later account or incomplete laboratory records.
+## Content changes
+
+- Spelling: eka-boron, eka-aluminum, eka-silicon in the book’s text and translations; also “percent” and “analog”. Quotations keep the print.
+- Argon and atomic number: one labeled later sentence, in 25.8 part 7. Removed from 25.4 and 25.5.
+- Tests of an atomic weight: 25.3 now agrees with 25.5 and with K68 pp. 72–73 (page images n74, n75). Two firm criteria, two aids.
+- K68 links: page p is `/page/n{p+2}`. All links already used this rule, except the one in 25.3, which had no page.
+- *Berichte* 13, p. 1797, footnote 3: 25.3 part 9 now reports the printed date “18. III. 1. 69” and does not correct it.
+- 25.7: masses of oxide and sulfate are `m_o`, `m_s`, because `y` is the height.
+- 25.8: the second proof of the vapor density rule is removed; the text cites (25.374).
+- 25.5: repeated sentences removed, the Consequence condensed, and the table of numbered places in part 12 removed. 25.2: two sentences removed in part 3 only; part 10 stays because `CH25-PLAN.md` asks for it.
+- Cross-references now by number: (25.121) in 25.4, (25.189) in 25.5, (25.305) in 25.7, (25.374) in 25.8. Other references stay as section numbers.
+- Notes: “Type” added to the notes of 25.2; wording of note 253-27; new note 253-29; note 255-4 says that a footnote mark is omitted.
+- (25.125) is set as a matrix, without the vertical rule, because the symbol check read the column codes as letters.
+
+## Open
+
+- The caption of `scandium-q.svg` in `add_figures.py` writes `Q = 80x/(y − x)`. The text of 25.7 now writes `m_o` and `m_s`. The figure owner must change the caption, and the figure labels if they use x and y.
+- 25.5 is about 9,200 words and 25.2 about 8,200. More reduction needs a decision to cut quotations or derivations.
+- *Berichte* footnote 3 places the first table on p. 406 of the *Zeitschrift*; the table examined is on p. 405. The note says so.
+- Sources that were not opened are listed under “Not found” in `END-MATTER.md`.

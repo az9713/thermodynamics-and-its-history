@@ -2,51 +2,54 @@
 
 ## Chapter 25. Mendeleev: the periodic law
 
-**Years and places.** Paris, London and Breslau, 1862–66. St Petersburg in 1869. Karlsruhe and St Petersburg, 1869–72. Paris and Uppsala, 1875–79. London in 1882, Freiberg in 1886, and London again in 1889.[^250-1]
+**Years and places.** Paris, London, Breslau and Eberswalde, 1862–68. St Petersburg in 1869. Karlsruhe and St Petersburg, 1869–71. Paris and Uppsala, 1875–79. London in 1882, Freiberg in 1886, and London again in 1889.[^250-1]
 
-**Persons.** Dmitrii Ivanovich Mendeleev set out the table and published the predictions. Alexandre-Émile Béguyer de Chancourtois, John Alexander Reina Newlands, William Odling and Julius Lothar Meyer published other arrangements. Nikolai Menshutkin made the 1869 communication on Mendeleev's behalf. Paul-Émile Lecoq de Boisbaudran, Lars Fredrik Nilson, Per Teodor Cleve and Clemens Winkler supplied the subsequent tests.
+**Persons.** Dmitrii Ivanovich Mendeleev set out a table of the elements and later described three elements that had not been found. Alexandre-Émile Béguyer de Chancourtois, John Alexander Reina Newlands, William Odling and Julius Lothar Meyer published other arrangements. Paul-Émile Lecoq de Boisbaudran, Lars Fredrik Nilson, Per Teodor Cleve and Clemens Winkler supplied the later tests.
 
 ### The question of the chapter
 
-An atomic weight is a number assigned to an element. A place in a chemical family also commits the chemist to a comparison of how substances combine. The chapter asks how much of the second assignment follows from the first. An empty place makes the question harder. With no specimen to weigh, can the arrangement give an atomic weight, formula and density that somebody else can test?
+Chapter 24 ended with a question: do the atomic weights put the elements in one order? An atomic weight is a number assigned to an element. A place in a chemical family also commits the chemist to a statement of how substances combine. The chapter asks how much of the second follows from the first. An empty place makes the question harder. With no specimen to weigh, can the arrangement give an atomic weight, a formula and a density that somebody else can test?
 
 ### Results used from earlier chapters
 
-Chapter 12 follows the use of atomic heats in choosing among weights. Chapter 21 makes the distinction between a combining weight and an atomic weight and follows Cannizzaro's means of establishing a common scale. Those two strands help explain why rearranging the elements became a different problem after the earlier weights were reconsidered.
+- §12.5: the products of atomic weight and specific heat that Dulong and Petit printed in 1819 (mean 0.37528 on the scale with oxygen 1), used in §25.1 and §25.5.
+- §21.2: the factor 28.87 that turns a vapor density against air into a molecular weight (§25.7, §25.8).
+- §21.4: the choice between two atomic weights of mercury by specific heat, with equation (21.184) (§25.3), and Cannizzaro's numbers for lead (§25.1).
+- §21.5: the limits of the rule of atomic heats (§25.3).
+- §21.8: the congress at Karlsruhe in September 1860 (§25.3, §25.4).
 
 ### Status of the results
 
-The periodic law as stated in the nineteenth-century papers is an empirical regularity. The tables supply evidence about its range. The chapter proves the consequences of precise mathematical rules applied to those tables and reconstructs the measurements used in the tests. The properties of the empty place depend on chemical analogies and approximations whose limits appear in the lecture and in the discovery papers.
+| Result | Status | Section |
+|---|---|---|
+| Points of a helix on one generator differ by a multiple of 16; any two points lie on many helices | Proved, on the geometry stated | §25.1 |
+| Steps of 7 follow from writing numbers down columns of seven; the families of Newlands stand at multiples of 7 more often than random labels would | Proved; and a modern test under a stated null model | §25.2 |
+| The table of 1869 has recurrences and no period of seven places | Proved from the printed table | §25.3 |
+| Atomic volume against atomic weight chooses a weight for indium | A measured density, an equivalent and a curve drawn by judgment | §25.4 |
+| Weights, densities and formulas for three vacant places | Predictions by interpolation; no error printed. The errors of such rules on known cells are computed by this book | §25.5 |
+| Density of gallium | Measured: 4.7, then 5.935 on a purer and larger sample | §25.6 |
+| Scandium, atomic weight 45 | Measured equivalent with a formula Sc₂O₃ argued from salts | §25.7 |
+| Germanium | Measured weight, chloride vapor density and oxide density, compared with 1871 | §25.8 |
+
+The periodic law of the nineteenth-century papers is an empirical regularity. It is not derived from a theory in this chapter.
 
 ### Notation and units
 
-| Symbol | Meaning |
-|---|---|
-| $A$ | Relative atomic weight on the scale under discussion, with the historical reference stated. |
-| $A_-,A_+$ | Weights at the ends of an interpolation, identified with their element names. |
-| $A_{\mathrm p}, A_{\mathrm f}$ | A predicted and a found atomic weight. |
-| $E$ | Combining equivalent on the given scale. |
-| $z$ | Stoichiometric multiplier relating $E$ to $A$ for a specified compound or reaction. |
-| $s$ | Position along a numerical ordering variable on the helix. |
-| $p$ | Increment of that variable per full turn. |
-| $r,h$ | Cylinder radius and axial pitch. |
-| $k$ | Ordinal or count, distinguished by context from a weight. |
-| $M$ | Mass per amount of chemical substance in a stated scale. |
-| $V$ | Volume, with amount and reference specified. |
-| $m$ | Mass of a sample. |
-| $\rho$, $d$ | Mass density and relative density against the stated reference. |
-| $q_{\mathrm p},q_{\mathrm f}$ | Predicted and reported value of an identified quantity. |
-| $\Delta q$ | Found value minus predicted value. |
-| $\varepsilon$ | Relative difference $(q_{\mathrm f}-q_{\mathrm p})/q_{\mathrm p}$ when this comparison is meaningful. |
-| $T$ | Temperature on the stated scale and at the stated reference conditions. |
-| Eb, Ea, Es | Mendeleev's ekabor, ekaaluminium and ekasilicium. The French note uses El for the second. |
-| OS, NS | Old Style (Julian) and New Style (Gregorian). For the Russian dates used here in the nineteenth century, NS is 12 days after OS under the conversion. |
+| Symbol | Quantity | Meaning or units |
+|---|---|---|
+| $A$ | Atomic weight | A relative number on the scale of the source, H = 1 or O = 16. |
+| $E$ | Equivalent | Mass of an element that combines with 8 parts of oxygen, on the same scale; in §25.8, with 35.37 of chlorine. |
+| $z$ | Valence, or multiplier | The whole number in $A=zE$. |
+| $y$ | Height | Height of a point on the cylinder of §25.1, along the axis. |
+| $\kappa$ | Slope of a helix | §25.1 only. |
+| Eb, Ea, Es | Three vacant places of 1871 | Eka-boron, eka-aluminum, eka-silicon. The French note of 1875 writes El for the second. |
+| OS, NS | Old Style, New Style | Julian and Gregorian dates. For Russian dates of the nineteenth century NS is 12 days after OS. |
 
-The historical unit called “atomic volume” is obtained by dividing a relative atomic weight by the density relative to water in the chosen units. Each calculation names whether the quantity is for an element or a compound. Equal numerical values on two density scales require the appropriate choice of reference.
+The historical “atomic volume” is an atomic or formula weight divided by a density relative to water. It is not the volume of one atom. Temperatures are in degrees Celsius unless a section says otherwise.
 
 ### Notes of the chapter head
 
-[^250-1]: Type D. Russian Chemical Society journal 1 (1869), pp. 35, 60–77, provides the meeting and the paper. The issue of *Chemical News* 13 (1866), p. 113, reports the London meeting. D. Mendelejeff, “Die periodische Gesetzmässigkeit der chemischen Elemente”, *Annalen der Chemie und Pharmacie*, Supplementband VIII (1872), pp. 133–229, gives the developed predictions. C. Winkler, “Mittheilungen über das Germanium”, *Journal für praktische Chemie*, series 2, 34 (1886), pp. 177–228, recounts the first assignments of germanium. Chapter notes identify the actual editions and pages consulted.
+[^250-1]: Type D. The documents for these places and dates are cited in the sections. D. Mendelejeff, “Die periodische Gesetzmässigkeit der chemischen Elemente”, *Annalen der Chemie und Pharmacie*, VIII. Supplementband, pp. 133–229: the text is dated August 1871, and the volume is dated 1872.
 
 # Part 2. Reserved equation and note numbers
 
