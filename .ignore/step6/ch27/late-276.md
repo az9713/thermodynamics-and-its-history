@@ -20,6 +20,8 @@ https://archive.org/download/proceedings-of-the-physical-society_1875-06-12_2/pr
 - p. 55 (image): "subcryohydrate, Na Cl 2 H2O (?)". p. 58 (image): method; mean of four or five readings.
 - p. 59 (image): Table XVI, ice line and cryohydrate 23.6 percent, -22.0 deg C; difference from Kremers seldom above 0.3 percent (solubilities).
 - p. 60 (image): cannot say "within two or three degrees" the range of subcryohydrate and NaCl.
+- p. 1 (image): communicated 12 June 1875; printing date of the continuation (pp. 53-60) not found; a paper before it was read in March 1876.
+- G3 p. 145 (image): sheet 19, "January, 1876"; it holds p. 152.
 - No uncertainty printed for temperatures. Open tube in air: atmospheric pressure, no vapor phase held in equilibrium (this book's reading of the method).
 
 ## The rule's later use
