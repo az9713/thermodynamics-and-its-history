@@ -173,7 +173,7 @@ check("F13 the sum of the 231 rows of Table I is 885.004", sum(T1.values()) == F
 # ------------------------------------------------------------------ G
 print("== G. Table I recomputed from Regnault's pressures")
 mu_row, lam, dens, p_mm, Hform = G["mu_row"], G["lam"], G["dens"], G["p_mm"], G["Hform"]
-check("G1 row 1 by hand: dp = 0.34 x 2.7896 = 0.94846; mu = 4.9596 (print 4.960)", near(0.34 * 2.7896, 0.94846, 5e-6) and near(mu_row(1), 4.9596, 5e-4))
+check("G1 row 1 by hand: dp = 0.34 x 2.7896 = 0.94846; mu = 4.9596 (print 4.960)", near(0.34 * 2.7896, 0.94846, 5e-6) and near(mu_row(1), 4.9596, 5e-5))
 check("G2 lambda(0) = 606.5 and lambda(1) = 605.805", lam(0, 3e-7) == 606.5 and near(lam(1, 3e-7), 605.805, 5e-4))
 check("G3 the density of steam at 0 deg: .036869 x (4.600/760) = 2.2315e-4 lb per cubic foot... times (1+E 100) = 3.0483e-4", near(0.036869 * (4.600 / 760) * (1 + 0.00366 * 100), 3.0483e-4, 5e-8) and near(dens(0), 3.0483e-4, 5e-8))
 rows24 = list(range(1, 232, 10))
@@ -203,7 +203,7 @@ check("G9 3.5 atmospheres (2660 mm) is at 139.4 deg: the print takes 140", near(
 check("G10 2 atmospheres (1520 mm) is at 120.6 deg", near(t_at(1520), 120.6, 0.1))
 
 check("G11 the number .036869 stands in the formula of sec. 36 with the factor (1 + .00366 x 100)/(1 + .00366 t), which is 1 at t = 100: it is the weight of a cubic foot of steam at 100 deg and 760 mm", near((1 + 0.00366 * 100) / (1 + 0.00366 * 100), 1.0, 1e-12))
-check("G12 row 1: density 3.0483e-4 and 3.2617e-4 lb per cubic foot at 0 and 1 deg; k(0) = 0.18488, k(1) = 0.19759, mean 0.19124; mean sigma = 5.06e-6 (62.4 pounds per cubic foot, the book's number); mu = 0.94846 / 0.19124 / (1 - sigma) = 4.9596", near(dens(0), 3.0483e-4, 5e-8) and near(dens(1), 3.2617e-4, 5e-8) and near(dens(0) * lam(0, 3e-7), 0.18488, 5e-6) and near(dens(1) * lam(1, 3e-7), 0.19759, 5e-6) and near((dens(0) * lam(0, 3e-7) + dens(1) * lam(1, 3e-7)) / 2, 0.19124, 5e-6) and near((dens(0) + dens(1)) / 2 / 62.4, 5.06e-6, 5e-9) and near(0.94846 / 0.19124 / (1 - 5.06e-6), 4.9596, 5e-4))
+check("G12 row 1: density 3.0483e-4 and 3.2617e-4 lb per cubic foot at 0 and 1 deg; k(0) = 0.18488, k(1) = 0.19759, mean 0.19124; mean sigma = 5.06e-6 (62.4 pounds per cubic foot, the book's number); mu = 0.948464 / 0.19123592 * (1 - sigma) = 4.9596", near(dens(0), 3.0483e-4, 5e-8) and near(dens(1), 3.2617e-4, 5e-8) and near(dens(0) * lam(0, 3e-7), 0.18488, 5e-6) and near(dens(1) * lam(1, 3e-7), 0.19759, 5e-6) and near((dens(0) * lam(0, 3e-7) + dens(1) * lam(1, 3e-7)) / 2, 0.19124, 5e-6) and near((dens(0) + dens(1)) / 2 / 62.4, 5.06e-6, 5e-9) and near(0.948464 / 0.19123592 * (1 - 5.06e-6), 4.9596, 5e-5))
 check("G13 the largest of the 24 differences, 0.0048, is below 0.005: the sec. 37 claim 'to three significant places' holds for the 24 rows", max(abs(x) for x in d3.values()) < 0.005)
 check("G14 2.7896 lb per square foot per mm is 0.18 per cent above 0.09290304 m^2 x 0.001 m x 13595.1 kg/m^3 / 0.45359237 = 2.78450", near(0.09290304 * 0.001 * 13595.1 / 0.45359237, 2.78450, 5e-5) and near(pct(2.7896, 0.09290304 * 0.001 * 13595.1 / 0.45359237), 0.183, 0.002))
 # ------------------------------------------------------------------ H

@@ -513,12 +513,12 @@ Fig. 16.11 shows two photographs of the period of Regnault's experiments, a benc
 
 **(16.183) Row 1 by hand.** [derivation with numerical data] The method of §34 is to take for $\sigma$ and $k$ the mean of their values at the two limits of the degree and for $dp/dt$ the difference of the pressures at the limits (p. 558). For the first degree the pressures from Regnault's table are $p(0)=4.600$ mm and $p(1)=4.940$ mm (from chapter 14). Then:
 
-1. $dp=(4.940-4.600)\times2.7896=0.34\times2.7896=0.94846$ pounds on the square foot.
+1. $dp=(4.940-4.600)\times2.7896=0.34\times2.7896=0.948464$ pounds on the square foot.
 2. $\lambda(0)=606.5$ and $\lambda(1)=606.5+0.305-(1+0.00002+3\times10^{-7})=605.805$.
-3. The density of the steam is $3.0483\times10^{-4}$ pounds per cubic foot at 0° and $3.2617\times10^{-4}$ at 1° (the formula of (16.182), remark (a)).
-4. $k(0)=3.0483\times10^{-4}\times606.5=0.18488$ and $k(1)=3.2617\times10^{-4}\times605.805=0.19759$; the mean of the two is $0.19124$.
+3. The density of the steam is $3.048290\times10^{-4}$ pounds per cubic foot at 0° and $3.261661\times10^{-4}$ at 1° (the formula of (16.182), remark (a)).
+4. $k(0)=3.048290\times10^{-4}\times606.5=0.18488$ and $k(1)=3.261661\times10^{-4}\times605.805=0.19759$; the mean before rounding the two products is $0.19123592$.
 5. The mean of $\sigma$ is $5.06\times10^{-6}$.
-6. $\mu=\dfrac{0.94846}{0.19124}\,(1-5.06\times10^{-6})=4.9596$.
+6. $\mu=\dfrac{0.948464}{0.19123592}\,(1-5.06\times10^{-6})=4.9596$.
 
 The print has 4.960 in row 1 (p. 560, IMG)<!-- code: code/ch16/ep164_numbers.py §G, and units.py §5 -->. The difference is 0.0004.
 
