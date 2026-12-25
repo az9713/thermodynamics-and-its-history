@@ -20,6 +20,8 @@ from phase9_work import equivalent_work
 from phase9_engines import engines
 from phase9_pistons import pistons
 from phase9_reversal import reversal
+from phase9_sound import sound as check_sound
+from phase9_radiation import radiation
 
 cases={}
 x,y,z,a,b,c,d,f,g,h,k,l,m,n,p,q,r,t,u,v,w=s.symbols(
@@ -632,3 +634,5 @@ equivalent_work(case,given,discrepancy)
 engines(case,given)
 pistons(case,given)
 reversal(case,given)
+check_sound(case,given)
+radiation(case,given)
