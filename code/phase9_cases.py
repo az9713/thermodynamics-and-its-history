@@ -8,6 +8,10 @@ from phase9_steps import rounded, R, pi, exp, ln
 from phase9_pressure import pressure
 from phase9_weights import weights
 from phase9_balances import balances
+from phase9_gases import gases
+from phase9_heat import heat as check_heat
+from phase9_periodic import periodic
+from phase9_thomson import thomson
 
 cases={}
 x,y,z,a,b,c,d,f,g,h,k,l,m,n,p,q,r,t,u,v,w=s.symbols(
@@ -608,3 +612,7 @@ case(39,'665','Evaluate the fourth zeta value.',s.zeta(4)-pi**4/90)
 pressure(case,given)
 weights(case,given)
 balances(case,given)
+gases(case,given)
+check_heat(case,given)
+periodic(case,given,discrepancy)
+thomson(case,given)

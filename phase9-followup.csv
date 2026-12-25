@@ -7292,9 +7292,9 @@ chapter,span,pair,line,category,premises_or_result,pair_digest
 16,599,1,487,equation,,ee77fe132f9d0fe1
 16,600,1,488,context,,bb7a4be71af5db92
 16,601,1,488,context,,11c479865a5c7c44
-16,604,1,490,context,,fcdbdc49275f6953
-16,605,1,490,context,,57e36c53e3cc1af8
-16,609,1,492,value,Right side evaluated alone → 4.9595022003368. Check the inputs and the assignment.,8805fb211f93a02e
+16,604,1,490,context,,80851a770365d4b0
+16,605,1,490,context,,4adce35351e20b35
+16,609,1,492,value,Right side evaluated alone → 4.9596289273070. Check the inputs and the assignment.,57f812a6095c34dd
 16,611,1,495,value,,1c581832bafea397
 16,617,1,504,value,Right side evaluated alone → 0.50000000000000. Check the inputs and the assignment.,cbd36dff1f2e78a6
 16,618,1,504,value,Right side evaluated alone → 1.5000000000000. Check the inputs and the assignment.,fce70e4207f2afe5
@@ -7314,7 +7314,7 @@ chapter,span,pair,line,category,premises_or_result,pair_digest
 16,692,1,636,value,,30ba8b79304aa3c5
 16,693,1,636,context,,e6a829a4cbccb7e5
 16,694,1,636,symbol,,1926fd130ecef68a
-16,695,1,636,function,,2320ebdbd562cd49
+16,695,1,636,function,,c47af08efdd9d7d1
 16,720,1,718,context,,aa6e3600629af5e2
 16,721,1,719,notation,,f9693fbc0ab8e130
 16,722,1,719,notation,,8a6a8a6f20e1abe7

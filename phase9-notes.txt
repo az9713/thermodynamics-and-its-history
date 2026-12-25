@@ -17,7 +17,6 @@
 15 1060 | Rounding | Rounding the two addends separately changes the sum by 0.00000166 foot. Both routes give 2.77386 feet at five places.
 15 1104 | Quotation | The fifth weight is 12,097.60368… . The chapter already contrasts this with the printed 12,097.7.
 15 1108 | Quotation | The weighted mean is 756.6012 with the printed 733.136. Replacing that input with the table’s 773.136 recovers 773.467 to three places. The conflicting readings remain visible.
-16 605,609 | Intermediate | The displayed product is 0.19759541685, which rounds to 0.19760. The displayed final inputs give 4.9595022… . Carrying the pressure difference, heat and mean at full precision gives 4.9595905… and recovers 4.9596.
 16 702,1091 | Approximation | The two multipliers give 252.98 and 253.1876… . Both yield 253 at whole-unit precision.
 16 1100 | Scale | “Per cent” applies to both ratios. The first is 67.10875… percent, consistent with 67.1.
 17 278 | Quotation | The source uses two thirds. The supplied ratio is 0.668122… . Retain the distinction in any subsequent computation.

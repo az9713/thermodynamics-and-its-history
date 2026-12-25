@@ -6689,9 +6689,9 @@ chapter,span,pair,pair_digest,result,evidence
 16,599,1,ee77fe132f9d0fe1,open,equation
 16,600,1,bb7a4be71af5db92,open,context
 16,601,1,11c479865a5c7c44,open,context
-16,604,1,fcdbdc49275f6953,open,context
-16,605,1,57e36c53e3cc1af8,open,context
-16,609,1,8805fb211f93a02e,open,value
+16,604,1,80851a770365d4b0,open,context
+16,605,1,4adce35351e20b35,open,context
+16,609,1,57f812a6095c34dd,open,value
 16,611,1,1c581832bafea397,open,value
 16,617,1,cbd36dff1f2e78a6,open,value
 16,618,1,fce70e4207f2afe5,open,value
@@ -6711,7 +6711,7 @@ chapter,span,pair,pair_digest,result,evidence
 16,692,1,30ba8b79304aa3c5,open,value
 16,693,1,e6a829a4cbccb7e5,open,context
 16,694,1,1926fd130ecef68a,open,symbol
-16,695,1,2320ebdbd562cd49,open,function
+16,695,1,c47af08efdd9d7d1,open,function
 16,720,1,aa6e3600629af5e2,open,context
 16,721,1,f9693fbc0ab8e130,open,notation
 16,722,1,8a6a8a6f20e1abe7,open,notation
