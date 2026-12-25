@@ -23,5 +23,11 @@ jobs:
           python -m pip install -r requirements-checks.txt
           npm install --no-save --no-package-lock playwright@1.62.1
           npx playwright install --with-deps webkit
+      - name: Reproduce the independent mathematical audit
+        run: |
+          python code/phase9.py
+          python code/phase9_derivations.py
+          python code/phase9_tables.py
+          git diff --exit-code -- arithmetic.csv phase9-derivations.csv phase9-tables.csv
       - name: Check book, calculations and mobile reader
         run: python code/qa.py --full --browser

@@ -31,12 +31,33 @@ async function test(){
       if(!fs.existsSync(path)){errors.push(path);return route.abort()}
       return route.fulfill({path});
     });
-    for(const name of ['index.html','phases.html','lab.html','glossary.html','search.html?q=porous+plug']){
+    for(const name of ['index.html','phases.html','phase9.html','lab.html','glossary.html','search.html?q=porous+plug']){
       await p.goto(base+name);
       if(name.startsWith('search'))await p.waitForSelector('#hits article');
       for(const width of [320,375,390,430,844]){
         await p.setViewportSize({width,height:780});
         assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),name+' '+width);
+      }
+      if(name==='phase9.html'){
+        await p.selectOption('#chapter','23');
+        await p.selectOption('#view','inspect');
+        await p.waitForSelector('#rows article[data-span="291"]');
+        assert.match(await p.textContent('#rows'),/498\.146/);
+        await p.click('[data-n="39"]');
+        await p.waitForSelector('#rows article[data-proof="39"]');
+        assert.match(await p.textContent('#rows'),/1,012,781/);
+        await p.setViewportSize({width:320,height:780});
+        for(let n=1;n<=39;n++){
+          await p.selectOption('#chapter',String(n));
+          const row='#rows article[data-proof="'+n+'"]';
+          await p.waitForSelector(row);
+          await p.click(row+' button');
+          await p.waitForSelector(row+' svg',{timeout:5000});
+          assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Audit '+n);
+        }
+        await p.click('a[data-i="1065"]');
+        await p.waitForSelector('#rows article[data-span="1065"]');
+        assert.match(await p.textContent('#rows'),/173\.0071/);
       }
       if(name==='lab.html'){
         for(const m of models){

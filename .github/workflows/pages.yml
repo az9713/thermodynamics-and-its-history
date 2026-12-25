@@ -3,7 +3,7 @@ name: Pages
 on:
   push:
     branches: [main]
-    paths: ["*.html", "README.md", "ch*/**", "study/**", "code/*.py", "code/*.cjs", "vendor/**", "reader/**", "*.csv", ".github/workflows/pages.yml"]
+    paths: ["*.html", "README.md", "ch*/**", "study/**", "code/*.py", "code/*.cjs", "vendor/**", "reader/**", "*.csv", "phase9-notes.txt", ".github/workflows/pages.yml"]
   workflow_dispatch:
 permissions:
   contents: read

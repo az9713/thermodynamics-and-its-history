@@ -6,6 +6,8 @@ A textbook of heat, steam and atoms, from Robert Boyle's tables of 1662 to the S
 
 [Search all chapters](https://az9713.github.io/thermodynamics-and-its-history/search.html) · [Glossary](https://az9713.github.io/thermodynamics-and-its-history/glossary.html) · [Interactive diagrams](https://az9713.github.io/thermodynamics-and-its-history/lab.html)
 
+**[Phase 9 · Mathematical audit and verification ledger](https://az9713.github.io/thermodynamics-and-its-history/phase9.html)** · Independent checks in all 39 chapters, historical notation preserved. Verification is ongoing.
+
 **[How the reading edition was built · All eight phases](https://az9713.github.io/thermodynamics-and-its-history/phases.html)** · Changes, rationale, implementation and verification for 25 December 2026.
 
 **Download the complete reading edition** · [PDF (656 MB)](https://github.com/az9713/thermodynamics-and-its-history/releases/download/reading-v1/thermodynamics.pdf) · [EPUB (426 MB)](https://github.com/az9713/thermodynamics-and-its-history/releases/download/reading-v1/thermodynamics.epub)
