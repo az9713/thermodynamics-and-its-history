@@ -169,9 +169,9 @@ chk("22 Aug. 1857 is 43 days after Friday 10 July 1857", WD[D(1857, 7, 10).weekd
 T60 = (60 - 32) * 5 / 9 + 273.15
 v_mod60 = math.sqrt(3 * R * T60 / Mh)
 chk("[modern] H2 at 60 F (288.71 K): 1889.99 m/s; 6225 ft/s is 1.0039 of it", near(T60, 288.71, 0.005) and near(v_mod60, 1889.99, 0.01) and near(6225 * FT / v_mod60, 1.0039, 5e-5))
-chk("height of a uniform atmosphere of hydrogen with Joule's inputs: 14,831,712/36.927 = 401,648 ft", near(h_unif, 401648, 5))
+chk("height of a uniform atmosphere of hydrogen with Joule's inputs: 14,831,712/36.927 = 401,650 ft", near(h_unif, 401650, 0.5))
 chk("sqrt(3 g h) with that height is 6225.69 ft/s (the factor 3 of p. 21 of the memoir of 20.3)", near(math.sqrt(3 * gj * h_unif), 6225.69, 0.005))
-chk("the factor 6 of p. 29 of that memoir would give 8804.4 ft/s", near(math.sqrt(6 * gj * h_unif), 8804.4, 0.1))
+chk("the factor 6 of p. 29 of that memoir would give 8804.5 ft/s", near(math.sqrt(6 * gj * h_unif), 8804.5, 0.05))
 chk("14.714 against 14.722 lb on a square inch: ratio 1.00054", near(14.722 / 14.714, 1.00054, 5e-5))
 chk("print: 14,831,712 grains on a square foot is 14.714 lb on a square inch", near(pr / 7000 / 144, 14.714, 1e-6))
 chk("6000: 6055 and 6225 are 0.9 and 3.8 per cent above 6000... as ratios 1.0092 and 1.0375", near(6055 / 6000, 1.0092, 5e-5) and near(6225 / 6000, 1.0375, 5e-5))

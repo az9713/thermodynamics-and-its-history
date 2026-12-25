@@ -615,11 +615,11 @@ $$
 \tag{20.197}
 $$
 
-**(20.209) The form of Joule beside the factor $3$ of section 20.3.** [comparison by this book; RECOMPUTED; TEST] Let $h$ be the height of a column of the gas, of the weight density of the gas, whose weight on its base is the pressure $P$: $h=P/w$. For the inputs of Joule, $h=14{,}831{,}712/36.927=401{,}648$ feet (grains on a square foot over grains in a cubic foot). Then $\sqrt{3gh}=\sqrt{3\times32\tfrac16\times401{,}648}=6225.69$ feet per second, which is the speed of (20.184), because $v^2=3gLP/W$ with $L=1$ foot is $v^2=3gh$. This is the form $v^2=3gh$ that section 20.3 reads in Waterston's statement XI and in (20.124) of that section. With the factor $6$ of Waterston's p. 29 (20.125 of section 20.3) the speed from the same two inputs would be $\sqrt{6gh}=8804.4$ feet per second. The memoir of Joule does not name Waterston. The comparison is of two formulas and of one input: the pressure of the atmosphere on p. 25 of Waterston's memoir (machine text only) is "$14{\cdot}722$" pounds on a square inch against $14{\cdot}714$ in the abstract of Joule, a ratio of $1.00054$. It is not a relation between the two authors, and no document read shows one. <!-- code: code/ch20/ep204_joule.py §5 -->[^204-15]
+**(20.209) The form of Joule beside the factor $3$ of section 20.3.** [comparison by this book; RECOMPUTED; TEST] Let $h$ be the height of a column of the gas, of the weight density of the gas, whose weight on its base is the pressure $P$: $h=P/w$. For the inputs of Joule, $h=14{,}831{,}712/36.927=401{,}650$ feet (grains on a square foot over grains in a cubic foot). Then $\sqrt{3gh}=\sqrt{3\times32\tfrac16\times401{,}650}=6225.69$ feet per second, which is the speed of (20.184), because $v^2=3gLP/W$ with $L=1$ foot is $v^2=3gh$. This is the form $v^2=3gh$ that section 20.3 reads in Waterston's statement XI and in (20.124) of that section. With the factor $6$ of Waterston's p. 29 (20.125 of section 20.3) the speed from the same two inputs would be $\sqrt{6gh}=8804.5$ feet per second. The memoir of Joule does not name Waterston. The comparison is of two formulas and of one input: the pressure of the atmosphere on p. 25 of Waterston's memoir (machine text only) is "$14{\cdot}722$" pounds on a square inch against $14{\cdot}714$ in the abstract of Joule, a ratio of $1.00054$. It is not a relation between the two authors, and no document read shows one. <!-- code: code/ch20/ep204_joule.py §5 -->[^204-15]
 
 $$
 \begin{gathered}
-h=\frac Pw=401{,}648\ \text{ft},\qquad \sqrt{3gh}=6225.69, \\ \sqrt{6gh}=8804.4,\qquad \frac{14.722}{14.714}=1.00054
+h=\frac Pw=401{,}650\ \text{ft},\qquad \sqrt{3gh}=6225.69, \\ \sqrt{6gh}=8804.5,\qquad \frac{14.722}{14.714}=1.00054
 \end{gathered}
 \tag{20.209}
 $$
