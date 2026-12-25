@@ -248,7 +248,7 @@ check("I22 the Table A lines truncate, not round: 156,556.9 printed 156,556; 111
 # modern, Layer 2
 Jm = 778.17 * 1.8
 Th, Tc = 140 + 273.15, 30 + 273.15
-check("I23 modern (Layer 2, the air thermometer taken as the thermodynamic scale): J (1 - Tc/Th) = 372.9 foot-pounds per unit of heat taken in; J ln(Th/Tc) = 433.7; the Account's 440 is 1.4 per cent above the second and 18.0 per cent above the first", near(Jm * (1 - Tc / Th), 372.9, 0.1) and near(Jm * math.log(Th / Tc), 433.7, 0.1) and near(pct(440, Jm * math.log(Th / Tc)), 1.45, 0.05) and near(pct(440, Jm * (1 - Tc / Th)), 18.0, 0.1))
+check("I23 modern (Layer 2, the air thermometer taken as the thermodynamic scale): J (1 - Tc/Th) = 372.9 foot-pounds per unit of heat taken in; J ln(Th/Tc) = 433.6; the Account's 440 is 1.5 per cent above the second and 18.0 per cent above the first", near(Jm * (1 - Tc / Th), 372.9, 0.1) and near(Jm * math.log(Th / Tc), 433.6, 0.05) and near(pct(440, Jm * math.log(Th / Tc)), 1.5, 0.05) and near(pct(440, Jm * (1 - Tc / Th)), 18.0, 0.1))
 check("I24 modern: 253 / 372.9 = 67.8 per cent; 253.33 / 372.9 = 67.9 per cent (the print 57.5, the note of 1851 67)", near(253 / (Jm * (1 - Tc / Th)) * 100, 67.8, 0.1) and near(253.33 / (Jm * (1 - Tc / Th)) * 100, 67.9, 0.1))
 check("I25 the Joule numbers against the modern J = 1400.7: 1368 is -2.3 per cent, 1465.2 is +4.6, 1476 is +5.4", near(pct(1368, Jm), -2.33, 0.02) and near(pct(1465.2, Jm), 4.60, 0.02) and near(pct(1476, Jm), 5.38, 0.02))
 # ------------------------------------------------------------------ J
