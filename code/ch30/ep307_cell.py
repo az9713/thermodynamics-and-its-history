@@ -54,7 +54,7 @@ n = .527
 E = K * 291 * 2 * n * ln10
 Ecorr = K * 291 * 2 * n * ln(8.86 / 1.017)
 print(f"silver: {E:.5f} (printed 0.0608), with conductivity ratio {Ecorr:.5f} (printed 0.0572), observed 0.055")
-near(E, .06072, 5e-5)
+near(E, .0607362, 5e-8)
 near(Ecorr, .0571, 5e-5)
 near(ln(8.86 / 1.017) / ln10, .940, 5e-4)
 near(100 * (.0572 / .055 - 1), 4, 0.1)
