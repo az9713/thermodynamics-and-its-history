@@ -129,7 +129,7 @@ N_st_mm3_calc = 1 / (d_st * 1e3) ** 3
 assert near(d_st, 1.2167e-9, 1e-3) and near(N_st_mm3_calc, 5.55e17, 0.01)
 assert 1e18 / N_st_mm3_calc > 1.7                               # print "something like a unit-eighteen" is 1.8 times the number from d = l/60 with l = 7.3
 v_cl = 485 * math.sqrt(288 / 273)
-assert near(v_cl, 498.2, 1e-3)                                  # Clausius velocity of air at 15 C, m/s (p. 137, as read)
+assert round(v_cl, 1) == 498.1                                  # Clausius velocity of air at 15 C, m/s (p. 137, as read)
 
 # ---------------------------------------------------------------- 5 Thomson 1870
 force = 2e-10 / (1e-5) ** 2                                      # g weight, plates of 1 cm2 at 1e-5 cm

@@ -62,7 +62,7 @@ The chapter does not write "adiabatic", "isothermal", "gamma", "$c_p$" or "$c_v$
 | (11.140) to (11.151) | The prize of 1811 and the dates; Gay-Lussac 1812 (departures 11.4 and 1.754 per cent); 0.2669 and its three values; 1.3583 and 1.2396; the table per volume | [historical claim]; [measured finding] | 11.4 |
 | (11.200) to (11.209) | Laplace 1816: the theorem; 345.892 computed against 345.35 printed; $3/2$; 1,4254; the water | [exact theorem inside the model, with its premises]; [derivation with data of other persons]; [comparison by this book] | 11.5 |
 | (11.260) to (11.267) | Clément and Desormes: the flask; the pressures; 1.3212 and the heat of space; Laplace's 1,354; three forms of the ratio; 1,37244 | [measured finding]; [derivation with data of other persons]; [comparison by this book] | 11.6 |
-| (11.310) to (11.318) | The Bureau: 174.901 toises, 173.006, 340.889; Laplace 1822: 337.2046 against 337,202, 337.776, 3.124 | [measured finding]; [derivation with data of other persons] | 11.7 |
+| (11.310) to (11.318) | The Bureau: 174.901 toises, 173.0071, 340.889; Laplace 1822: 337.2046 against 337,202, 337.776, 3.124 | [measured finding]; [derivation with data of other persons] | 11.7 |
 | (11.360) to (11.374) | The derivation of pp. 119 to 123; 332.9 and 335.2 (gaps 7.5 and 5.2); 337.144, 337.715 and 3.174; Poisson 1823: 1,3492, 331.975, 8.92; the ratio that closes the gap 1.4008 | [exact theorem inside the model, with its premises]; [derivation with data of other persons]; [comparison by this book] | 11.8 |
 
 ### Units and scales of the time
@@ -153,7 +153,7 @@ The rule of this chapter is the rule of chapters 6 to 12 with no exception: a bo
 | Fall minus rise, air, at 0.76 (11.1) | 0.61 and 0.58 (half-unit 0.005 each) | difference | 0.03 against a half-width of 0.01: a real difference; the same for hydrogen (0.15), carbonic acid (0.06) and oxygen (0.02) |
 | The speed of the Académie, 14 March 1738 (11.2) | 11 756 toises and 68 s | the quotient | 171.613 to 174.170 (computed 172.882; print 173, H and D) |
 | The measurement of 1822 (11.7) | 9549.6 toises and 54.6 s | the quotient | 174.740 to 175.062 (computed 174.901; print 174.90, H and D) |
-| The reduction to +10 degrees (11.7) | 174.90, 0.321, 15.9 and 10 | $v-0.321\,(t-10)$ | 172.982 to 173.030 (computed 173.006; print 173.01, H and D) |
+| The reduction to +10 degrees (11.7) | 174.90, 0.321, 15.9 and 10 | $v-0.321\,(t-10)$ | 172.982 to 173.030 (computed 173.006 from 174.90 and 173.0071 from 174.901, print 173.01, H and D) |
 | Air per weight 0.2669 (11.4) | 0.2498, 0.2813, 0.2697 | the mean | 0.266883 to 0.266983 (print H and D) |
 | Pressure ratio 1.3583 (11.4) | 1.0058 and 0.7405 | the quotient | 1.358112 to 1.358431 (print H and D) |
 | Laplace's ratio 1,354 (11.6) | 13.81 and 3.611 | $\Delta_1/(\Delta_1-\Delta_2)$ | 1.353814 to 1.354294 (print H and D) |

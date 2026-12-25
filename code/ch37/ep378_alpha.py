@@ -47,7 +47,8 @@ for r in (350.0, 150.0):
     near((lead - exact) / exact, rel, 0.01)
 g = 4 * pi * 350 ** 2 / A
 print("4 pi r^2/A at 350 cm = %.4g (print 1,25e8), ratio %.3f" % (g, g / 1.25e8))
-near(g, 1.2955e8, 1e-3); near(g / 1.25e8, 1.036, 1e-3)
+assert round(g / 1e8, 3) == 1.296
+near(g / 1.25e8, 1.036, 1e-3)
 near(16 * 350 ** 2 / 0.125 ** 2, 1.254e8, 1e-3)   # diameter 1.25 mm instead of 1.23
 
 # ---- Table 2, p. 154 ----------------------------------------------------

@@ -33,7 +33,7 @@ assert near(1e18 / N_abs_mm3, 1155, 1e-12)
 
 # (23.68) Clausius's speed, the excursions
 v = 485 * math.sqrt(288 / 273)
-assert near(v, 498.2, 1e-3)
+assert round(v, 1) == 498.1
 assert near(v / 7e-8, 7.1e9, 0.01) and near(7e-8 / v, 14.05e-11, 0.01)                         # 7 unit-nines per second; 14 eleventh-seconds
 assert near(v / l, 6.82e9, 5e-3) and near(l / v * 1e11, 14.65, 5e-3)
 

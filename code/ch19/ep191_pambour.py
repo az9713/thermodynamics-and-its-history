@@ -191,6 +191,7 @@ near("G.10 182,307 lb of water in 58.5 hours at 8.301 lb of water per lb of coal
 area_full = math.pi / 4 * 60**2 / 144
 print("G: area of a 60 inch piston %.3f sq ft; printed %.3f (rod deducted)" % (area_full, 19.507))
 chk("G.11 the printed piston area is below the area of a 60 inch circle", 19.507 < area_full)
+assert round(9.663 * 144 * 19.507, 1) == 27143.4
 near("G.12 ar = 9.663 x 144 x 19.507 = 27,143", 9.663 * 144 * 19.507, 27143, 1.5)
 near("G.13 E.u. = 90 x 27,143 = 2,442,870", 90 * 27143, 2442870, 0)
 near("G.14 E.u./33,000 = 74", 2442870 / 33000, 74, 0.05)

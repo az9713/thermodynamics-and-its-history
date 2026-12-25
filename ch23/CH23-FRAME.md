@@ -236,7 +236,7 @@ Form of a block. S = statement with its status label. G = gaps and flags. `[unit
 
 **(23.67)** S: What the letter does not print (OCR search; images pp. 132, 137, 138, 140, 141). No diameter, no mass; "Loschmidt" and "Kopp" do not occur. Stoney's later letter of 9 August 1877 (*Phil. Mag.* (5) 4) names Loschmidt first: "the determinations ... by Professor Loschmidt in 1865, by myself in 1867, and by Sir William Thomson in 1870". [historical claim] G: Stoney's own earlier citations (1876) are not opened; the year 1867 is Stoney's own.
 
-**(23.68)** S: The units (PRINTED). The eighth-metre ($10^{-8}$ m), the ninth-metre ($10^{-9}$ m) and the "unit-eighteen" ($10^{18}$). The speed of Clausius for air at 15 C: $485\sqrt{288/273} = 498.2$ m/s; deflections per second $v/l$ "about 7 unit-nines" [units.py §4]. [historical claim]
+**(23.68)** S: The units (PRINTED). The eighth-metre ($10^{-8}$ m), the ninth-metre ($10^{-9}$ m) and the "unit-eighteen" ($10^{18}$). The speed of Clausius for air at 15 C: $485\sqrt{288/273} = 498.1$ m/s; deflections per second $v/l$ "about 7 unit-nines" [units.py §4]. [historical claim]
 
 **(23.69)** S: The number against the others [units.py §8]. $10^{18}$ per mm$^3$ is $10^{21}$ per cm$^3$: 1155 times the abstract of 1865, 52.6 times Maxwell's $19 \times 10^{18}$ and 37.2 times the modern value. [comparison by this book]
 

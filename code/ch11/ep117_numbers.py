@@ -202,7 +202,8 @@ say("  in quadrature:", f(sq(e_geo ** 2 + e_t_lin ** 2), 4), "toise")
 # E. The reduction to +10 degrees, and 1738
 # ---------------------------------------------------------------------------------------------------------------------------------
 say("E. the reduction to +10 degrees, and 1738")
-prec_all("174.901 - 0.321 (15.9 - 10)", "173.01", lambda a, b, t: a - b * (t - 10), ["174.90", "0.321", "15.9"], "HD")
+truth("unrounded substitution in (11.311)", D("174.901") - D("0.321") * D("5.9") == D("173.0071"))
+prec_all("174.90 - 0.321 (15.9 - 10)", "173.01", lambda a, b, t: a - b * (t - 10), ["174.90", "0.321", "15.9"], "HD")
 prec_all("173.01 toises in metres", "337.2", lambda a: a * TOISE, ["173.01"], "HD")
 n38a = F(11756) / 68
 n38b = F(11756) / (68 + F(1, 4))
@@ -221,7 +222,7 @@ say("  d v_N/dt of Layer 2 (v beta/(2 (1 + beta t))): at +10 degrees with 173.01
     "; the print 0.321 is", f((D("0.321") / dv_dt10 - 1) * 100, 2), "per cent above the first")
 truth("the print's 0.321 is 2.7 per cent above the Layer 2 slope at +10 degrees (0.3126) and 3.7 per cent above it at 15.9 (0.3095)",
       abs(dv_dt10 - D("0.3126")) < F(1, 10 ** 4) and abs(dv_dt159 - D("0.3095")) < F(1, 10 ** 4))
-say("  SENSITIVITY: 174.901 - 0.3126 x 5.9 =", f(D("174.901") - dv_dt10 * D("5.9"), 4), "against 173.006 with 0.321: difference", f(D("174.901") - dv_dt10 * D("5.9") - (D("174.901") - D("0.321") * D("5.9")), 4), "toise")
+say("  SENSITIVITY: 174.901 - slope at 10 x 5.9 =", f(D("174.901") - dv_dt10 * D("5.9"), 4), "against 173.0071 with 0.321: difference", f(D("174.901") - dv_dt10 * D("5.9") - (D("174.901") - D("0.321") * D("5.9")), 4), "toise")
 say("  0.321 toise per degree = ", f(D("0.321") * TOISE, 4), "m s-1 per degree")
 truth("the coefficient 0.321 / 173.01 = 0.001855 is half of 0.00375 within 1.5 per cent (1.1 per cent below; v_N proportional to sqrt(1+beta t): d ln v/dt = beta/2)",
       abs(D("0.321") / D("173.01") - BETA / 2) / (BETA / 2) < F(15, 1000))

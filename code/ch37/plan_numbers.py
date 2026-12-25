@@ -89,7 +89,7 @@ near("series 1, 120 s", rg * 290 * 120 / (144e-8 * 3 * pi * .011 * a) / 1e22, 91
 near("plain mean of four", (80 + 73 + 68 + 56) / 4, 69.25)
 
 # Rutherford and Geiger, Planck, Millikan ------------------------------------------------
-near("4 pi r^2/A at 350 cm", 4 * pi * 350**2 / (pi / 4 * .123**2), 1.295e8)
+near("4 pi r^2/A at 350 cm", 4 * pi * 350**2 / (pi / 4 * .123**2), 1.296e8)
 near("e, R-G against modern", 4.65 / e_mod - 1, -0.032, .01); near("Pe/e", 2.88e14 / 4.65e-10, 6.19e23)
 near("Planck e", 4.69 / e_mod - 1, -0.0236, .01); near("Millikan e", 4.891 / e_mod - 1, 0.0183, .01)
 near("viscosity 0,5 percent in e", 1.5 * .5, .75); near("Millikan N", 5.922 / NA - 1, -0.0166, .01)
