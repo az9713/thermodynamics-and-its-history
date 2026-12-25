@@ -8,6 +8,7 @@ site = Path('_site')
 site.mkdir()  # Require a clean output directory.
 shutil.copy('review.html', site)
 shutil.copytree('vendor', site / 'vendor')
+shutil.copytree('reader', site / 'reader')
 base = 'https://az9713.github.io/thermodynamics-and-its-history/'
 contents = Path('README.md').read_text().split('## Contents\n')[1].split('\n## ')[0]
 chapters = {}

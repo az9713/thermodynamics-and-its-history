@@ -1,0 +1,35 @@
+/* Keep the reading column fixed. Only a table or a long equation may pan. */
+mjx-container[display="true"] {
+  min-width: 0 !important;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+mjx-container:not([display]) {
+  display: inline-block;
+  max-width: 100%;
+}
+/* Setting overflow on every inline box would change its baseline. */
+mjx-container:not([display]).wide-math {
+  overflow: auto;
+  vertical-align: middle;
+}
+mjx-container[display].wide-math {
+  text-align: left !important;
+}
+@media (max-width: 960px) {
+  body {
+    margin-block: 1rem;
+    padding-inline: 1rem;
+    overflow-wrap: anywhere;
+    -webkit-text-size-adjust: 100%;
+  }
+  h1 { font-size: 1.7em; }
+  h2 { font-size: 1.35em; }
+  blockquote { margin-inline: 0; }
+  ol, ul { padding-inline-start: 1.8em; }
+  table { overflow-wrap: normal; }
+  figure.gallery figcaption { min-width: 0; }
+  nav[aria-label="Book"] a { padding-block: .8rem; }
+  mjx-container[display="true"] { font-size: 90% !important; }
+}

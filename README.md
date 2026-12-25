@@ -4,6 +4,8 @@ A textbook of heat, steam and atoms, from Robert Boyle's tables of 1662 to the S
 
 **[Read all 39 chapters online](https://az9713.github.io/thermodynamics-and-its-history/)** · [Table of contents](#contents)
 
+On a phone, swipe across a wide equation or table to see the rest. The surrounding text stays in place.
+
 The book has two threads in one text:
 
 - **A post-graduate textbook.** Each result is derived step by step, with its assumptions, its units and its uncertainty. Chapters end with problems and solutions.
@@ -110,7 +112,6 @@ AI agents wrote the book under the direction of one person, from 9 to 23 Decembe
 
 - No subject expert has reviewed the book. Compare a claim with its linked source before you rely on it.
 - The repairs did not get a second review.
-- Chapters 1 to 24 are too wide for a phone screen.
 
 ## Files
 
