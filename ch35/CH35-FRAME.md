@@ -2,13 +2,13 @@
 
 ## Chapter 35. Statistical mechanics
 
-Chapter 34 closed with the question whether the laws of heat can be derived for any mechanical system. Two authors had taken it up in 1902.
+In 1902 two authors took up the challenge left open in Chapter 34. Each sought a mechanical foundation for the laws of heat.
 
 In June 1902 the *Annalen der Physik*, a journal published in Leipzig, received a paper from Bern. Its author, Albert Einstein, opened with a gap in the theory of heat: “So gross die Errungenschaften der kinetischen Theorie der Wärme auf dem Gebiete der Gastheorie gewesen sind, so ist doch bis jetzt die Mechanik nicht im stande gewesen, eine hinreichende Grundlage für die allgemeine Wärmetheorie zu liefern”. In this book's translation: “Great as the achievements of the kinetic theory of heat have been in the field of gas theory, mechanics has not yet been able to supply a sufficient foundation for the general theory of heat”. The purpose of the paper was “diese Lücke auszufüllen”, to fill this gap.[^350-1] The same opening names the goal, to derive the laws of thermal equilibrium and the second law from the equations of mechanics and the calculus of probability alone, and says that the theories of Maxwell and Boltzmann had already come near to it.
 
 Three months before, in March 1902, a book on the same subject had been published in New York. Its author was Josiah Willard Gibbs of New Haven, and its title was *Elementary Principles in Statistical Mechanics*. The preface says of the laws that the book sets out: “The laws of statistical mechanics apply to conservative systems of any number of degrees of freedom, and are exact.”[^350-2] A gas is one such system. A solid body is another, and so is a single pendulum.
 
-> **Question.** Can the laws of heat be derived for any mechanical system, not only for a gas?
+> **Question.** How can a theory of mechanical systems explain the laws of heat beyond the special case of a gas?
 
 Both authors take a step that Boltzmann and Maxwell had taken before them (§§24.3, 28.8). Both consider very many bodies of the same kind, each in its own state of motion, and ask how the states are distributed. Gibbs chooses a distribution without following one body through time. Einstein's paper of 1903 starts from the share of time that one body spends in each region of states, and takes it for the share of bodies found there (§35.8). Gibbs begins with bodies whose energies differ and takes up bodies of one energy later. Einstein gives them nearly one energy, and looks at a small part of each.
 

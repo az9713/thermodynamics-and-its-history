@@ -1,10 +1,10 @@
 ## Chapter 32. Argon
 
-A paper by Henry Cavendish, read on 2 June 1785, tells how sparks were passed through air with added oxygen until almost all of the “phlogisticated air”, the gas later called nitrogen, had gone into the liquid. A small bubble stayed. It was not more than 1/120 of the phlogisticated air (§6.8). The later chapters have treated nitrogen as one substance. Its ratio of specific heats, near 1.4, was one of the numbers that the theory of molecules could not explain (§28.7).
+Henry Cavendish described an experiment with air in a paper read on 2 June 1785. He added oxygen and passed sparks through the mixture until almost all of the “phlogisticated air”, the gas later called nitrogen, had gone into the liquid. A small bubble stayed. It was not more than 1/120 of the phlogisticated air (§6.8). The later chapters have treated nitrogen as one substance. Its ratio of specific heats, near 1.4, was one of the numbers that the theory of molecules could not explain (§28.7).
 
 On 24 September 1892 Lord Rayleigh wrote to the weekly *Nature* from Terling Place. Two ways of making nitrogen gave two densities. “The relative difference, amounting to about 1/1000 part, is small in itself; but it lies entirely outside the errors of experiment, and can only be attributed to a variation in the character of the gas.”[^320-1] One way took the oxygen out of air with hot copper. The other used ammonia, so that a part of the nitrogen came from a chemical compound.
 
-> **Question.** Why is nitrogen from the air heavier than nitrogen from ammonia?
+> **Question.** At equal temperature and pressure, why did a litre of nitrogen prepared from air weigh more than a litre prepared from ammonia?
 
 The answer takes a physicist and a chemist, William Ramsay, a little more than two years. It needs several kinds of evidence, and each has its own premises. A balance shows that a difference exists. A separation shows that the heavier gas is a mixture. A second weighing gives the density of the part that was hidden. The speed of sound in it tells how the gas shares out heat among the motions of its molecules, and from this the two authors conclude that its molecule is a single atom. On 31 January 1895 they present the gas under the name argon. With one atom in the molecule its atomic weight is about 40, and the table of the elements in Chapter 25 has no place for that number.
 

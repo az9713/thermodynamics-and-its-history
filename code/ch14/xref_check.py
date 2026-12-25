@@ -321,6 +321,9 @@ parts = re.split(r"^## (?=14\.\d+ )", re.sub(r"<!--.*?-->", "", raw[:raw.index("
 
 
 def _paras(s):
+    # The first block is the title. Keep its dateline in the same block so
+    # the join tests below still examine the first paragraph of prose.
+    s = re.sub(r"\A([^\n]+)\n\n(\*[^*\n]*\b18\d\d\b[^*\n]*\*)\n\n", r"\1\n\2\n\n", s)
     return [p.strip() for p in s.split("\n\n") if p.strip() and not p.lstrip().startswith("#")]
 
 

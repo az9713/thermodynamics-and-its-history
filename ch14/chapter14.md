@@ -21,9 +21,9 @@ Fig. 14.1 shows two forms of one portrait of Henri Victor Regnault, the core per
 
 ### The question of the chapter
 
-How exact are the gas laws and the steam tables that the engine calculations use?
+How much confidence can an engineer place in the gas laws and steam tables? Which measurements set the limits?
 
-Chapter 13 ends in 1878 with a letter and a note of Carnot. Chapter 14 steps back 38 years, to 1840, and follows one man and one set of measurements. The record shows no personal tie between Regnault and Carnot or Clapeyron. It shows two printed places that set Regnault's work against theirs, and Regnault's own two judgements of them. The chapter starts from these four places and goes to the numbers: the coefficient of expansion of air, the instruments that fix a temperature, the pressure and the heat of saturated steam from −32 to 230 degrees, the deviations of air, nitrogen, carbon dioxide and hydrogen from Mariotte's law, the specific heat of air in three prints, and a mechanical equivalent of heat from the speed of sound. The chapter does not decide which printed number is right. It shows each one with its source and its page and, beside it, the number that the inputs give. Ten sections add one document and one counted quantity each:[^140-5]
+Regnault’s measurements take us back to 1840, 38 years before the letter that closed Chapter 13. The evidence linking Regnault to Carnot and Clapeyron comes from print. Two passages compare their work, and Regnault gives his own assessment of each man. The record establishes no personal connection. The chapter starts from these four places and goes to the numbers: the coefficient of expansion of air, the instruments that fix a temperature, the pressure and the heat of saturated steam from −32 to 230 degrees, the deviations of air, nitrogen, carbon dioxide and hydrogen from Mariotte's law, the specific heat of air in three prints, and a mechanical equivalent of heat from the speed of sound. The chapter does not decide which printed number is right. It shows each one with its source and its page and, beside it, the number that the inputs give. Ten sections add one document and one counted quantity each:[^140-5]
 
 - 14.1: the printed judgements of 1878, 1858, 1862 and 1853, and Monday 6 July 1840: the election, the chair of Gay-Lussac, and the question of 1802 (0,375 against Rudberg's 0,3646).
 - 14.2: Monday 12 April, Thursday 25 November and Monday 13 December 1841, at 227, 18 and 245 days; the five series of air; the two coefficients 0,003665 and 0,003670.
@@ -84,7 +84,9 @@ The chapter keeps each author's unit and prints the author's number first. A con
 | Work | Regnault 1870, p. 574 | "436km08", kilogramme-mètre: kgf m per unit of heat | read as 436,08 kgf m per unit of heat; against modern 426.93 (IT): +2.14 per cent<!-- code: code/ch14/units.py §0, §9 -->; the kgf of 1870 is a weight at the place of the experiment: the page of the speed of sound (p. 555) prints $g=9{,}8088$ (section 14.9), and the standard kgf is used for the comparison |
 | Dates | | New Style. Weekdays are those of the saved code <!-- code: code/ch14/units.py §1 --> (37 dates) | |
 
-## 14.1 Paris, 1878 back to 1840: the election and the question of 1802
+## 14.1 Regnault’s election and the question of 1802 {#141-paris-1878-back-to-1840-the-election-and-the-question-of-1802}
+
+*Paris, 1878 back to 1840*
 
 ### Situation
 
@@ -163,7 +165,9 @@ The reader holds three numbers for one quantity and what each measures. Gay-Luss
 
 The time steps forward 122 days from the Minister's decision. On Monday 12 April 1841 Regnault spoke in the Académie in a remark on a note of Pambour, and the minute reports that his experiments on the expansion of dry air gave numbers that "s'éloignent peu de celui adopté par Rudberg : ils sont cependant constamment un peu plus forts" ("differ little from the one adopted by Rudberg: they are however always a little larger"; translation by this book; *Comptes rendus* t. XII, p. 661, OCR; the page image was not read).[^141-12] The minute prints no number. Regnault's own count of the dates, in a footnote of 1847, begins from it: "j'avais communiqué verbalement quelques résultats de mon travail dans la séance du 12 avril 1841" (p. 24, IMG). Section 14.2 takes the three dates of 1841 and the five series of the measurement.
 
-## 14.2 Paris and Berlin, 12 April to 13 December 1841: two numbers for air
+## 14.2 Two measurements of air expansion {#142-paris-and-berlin-12-april-to-13-december-1841-two-numbers-for-air}
+
+*Paris and Berlin, 12 April to 13 December 1841*
 
 ### Situation
 
@@ -348,7 +352,9 @@ On the dates: Monday 12 April 1841 (direction, no number), Thursday 25 November 
 
 The time steps forward. The number 0,003665 is used in the third memoir of the same tome: the correction for the air displaced in a weighing is written with $1/(1+0{,}003665\cdot6^\circ)$ (p. 154, IMG). Section 14.3 asks how a temperature is fixed before any coefficient is used: the litre of air, the thermometers and the mercury, between 1842 and the printing of 1847. The memoir of the *Annales* of 1842 and its date of issue were not found.
 
-## 14.3 Paris, 1842 to 1847: the litre of air, the mercury and the thermometers
+## 14.3 Weighing air and calibrating thermometers {#143-paris-1842-to-1847-the-litre-of-air-the-mercury-and-the-thermometers}
+
+*Paris, 1842 to 1847*
 
 ### Situation
 
@@ -583,11 +589,15 @@ The record leaves this open. The *Annales* of 1842, where memoirs 2 to 5 were fi
 
 The time steps back. The print of 1847 stands four years after the Commission of April 1843 that section 14.4 reads, and the person is the same: Regnault. The place of the weighings of this section is named on p. 158 as Paris, at latitude 48° 50′ 14″ and a height of about 60 m, and the pages read name no other building. The large apparatus, which carries a boiler of copper, an air thermometer and two mercury thermometers, is the subject of 14.4, with the Minister, the Commission and Thomson.
 
-## 14.4 Paris, 1843 to 1845: the Minister, the Commission, the large apparatus, a printed memoir of Magnus, Izarn and Thomson
+## 14.4 Who built the steam experiments? {#144-paris-1843-to-1845-the-minister-the-commission-the-large-apparatus-a-printed-memoir-of-magnus-izarn-and-thomson}
+
+*Paris, 1843 to 1845*
 
 ### Situation
 
-Section 14.3 ended with a date out of order. The weighings of the litre of air, the mercury and the thermometers were printed in 1847, and the person who made them was at that time already four years into a second task. In April 1843 Regnault was named a member of the Commission centrale des machines à vapeur, and the work on the pressure of steam was ordered, with money from the Minister of Public Works, in 1843 (no day is known). This section reads the documents that place that task: who ordered it, who proposed the money, what the large apparatus was made of, what stopped it, what a printed memoir of Magnus changed on Monday 1 April 1844, who helped in the laboratory, and who looked on. The people are Regnault, a commission, an under-secretary of state, a friend named Izarn, five pupils, and a visitor of twenty years named William Thomson.[^144-1]
+In April 1843 Regnault joined the Commission centrale des machines à vapeur. That year the Minister of Public Works funded a study of steam pressure. The documents examined here give no exact date for the order. Regnault was already four years into the project when he published the measurements of air, mercury and thermometers discussed in §14.3.
+
+Regnault thanked Izarn and five pupils for their help. A visitor to the laboratory, the twenty-year-old William Thomson, described his own part in letters to his father. Another scientist influenced the timing of the work from a distance. On 1 April 1844 Regnault explained that a memoir by Gustav Magnus had prompted him to present results earlier than he planned.[^144-1]
 
 The documents are of four kinds. Regnault's own pages come first: the title of the *Relation des expériences* (tome 1, p. 3), the Introduction on pp. 4 to 5 and p. 13, and the description of the large apparatus on pp. 539 to 540 and 551 to 552 of the memoir on the elastic force of steam (all on page images; the quotations of pp. 4 to 5 are copied from a comparison with the image, see note 144-2). Then comes his note of Monday 1 April 1844 in the *Comptes rendus* (t. XVIII, p. 538, image). Then come two accounts written by other people: the notice of Daubrée of 1878 (type R, thirty-five years after the Commission was formed<!-- code: code/ch14/ep144_numbers.py §A -->) and the letters of Thomson to his father, printed by Thompson in 1910 (type D, written in March and April 1845). The order of the Minister has no day in any document read. No document read supports a year before 1843 for the order. The pages of thanks name five pupils and Izarn and no other person. No document read decides who printed first between Regnault and Magnus.
 
@@ -706,7 +716,9 @@ Three questions stay open. The first is the day of the order of the Minister, an
 
 Section 14.5 reads the sitting of Monday 15 December 1845. That Monday is 222 days after about 7 May 1845, the day that Thomson's letters give for the end of his stay, and 623 days after the note on Magnus, and it is the day on which Regnault reads to the Académie the memoirs of the *Relation des expériences* with the title that this section started from: "entreprises par ordre de M. le Ministre des Travaux publics".
 
-## 14.5 Paris, Monday 15 December 1845: the total heat and the heat of water
+## 14.5 Separating the heat of water from the total heat of steam {#145-paris-monday-15-december-1845-the-total-heat-and-the-heat-of-water}
+
+*Paris, Monday 15 December 1845*
 
 ### Situation
 
@@ -895,7 +907,9 @@ The reader holds seven things from the memoirs of Monday 15 December 1845. (1) T
 
 The numbers that the next section needs are: $F$ in the table of p. 728 (the same pressures, 4,60 mm at 0 degrees to 20 926,40 mm at 230), the latent heat 536,5 at 100 degrees, and the heat of water 100,5 at 100 degrees. The time does not move. Memoir 8, on the pressure of saturated steam, was read on the same Monday 15 December 1845, and section 14.6 reads it.
 
-## 14.6 Paris, Monday 15 December 1845: the pressure of saturated steam
+## 14.6 Measuring saturated steam pressure {#146-paris-monday-15-december-1845-the-pressure-of-saturated-steam}
+
+*Paris, Monday 15 December 1845*
 
 ### Situation
 
@@ -1038,7 +1052,9 @@ The reader holds these results of the memoir of Monday 15 December 1845 on the p
 
 The numbers that the next section needs are the pressures of the table and the temperature scale of the air thermometer. Section 14.7 asks how far the law $pV=\text{const}$ holds for the gases of the thermometer.
 
-## 14.7 Paris, 1847: memoir 6, the law of Mariotte for four gases
+## 14.7 Testing Mariotte’s law with four gases {#147-paris-1847-memoir-6-the-law-of-mariotte-for-four-gases}
+
+*Paris, 1847, memoir 6*
 
 ### Situation
 
@@ -1178,7 +1194,9 @@ Memoir 6 gives each of four gases a ratio $\Pi=P_1V_1/(P_0V_0)$ with a sign: bel
 
 The next document in this chapter is by the same person, 2681 days after Monday 15 December 1845<!-- code: code/ch14/ep148_numbers.py §A -->: a note of Monday 18 April 1853 in the *Comptes rendus*, in which the quantity measured is no longer the compressibility of a gas at one temperature but the heat that a gas gives to a calorimeter as it cools at constant pressure, and in which the first number printed for air is 0,2377. Section 14.8 reads it, with the Introduction that Regnault printed on it in 1862.
 
-## 14.8 Paris, Monday 18 April 1853, and the Introduction of 1862: the heat of engines and the specific heat of air
+## 14.8 Engine heat and the specific heat of air {#148-paris-monday-18-april-1853-and-the-introduction-of-1862-the-heat-of-engines-and-the-specific-heat-of-air}
+
+*Paris, Monday 18 April 1853, and the Introduction of 1862*
 
 ### Situation
 
@@ -1371,7 +1389,9 @@ The Introduction of 1862 sets the same text before the memoir that makes the num
 
 The note promises, at its end (p. 687, machine text), a later communication with the latent heats of vaporisation of the same substances, and the memoir promises in its last paragraphs a following volume. The person of this section has now put his number for air into print twice, in 1853 and in 1862, and a third time in 1870. The object of the next section is that number as an input: the specific heat of air that enters an equation for $E$, the mechanical equivalent of heat, as 0,2377 in tome 3 against the 0,2375 of 1862, a difference of 0,084 per cent<!-- code: code/ch14/ep148_numbers.py §C -->. Section 14.9 reads that equation.
 
-## 14.9 Paris, 1870, tome 3: the speed of sound and the mechanical equivalent of heat
+## 14.9 Sound speed and the mechanical equivalent of heat {#149-paris-1870-tome-3-the-speed-of-sound-and-the-mechanical-equivalent-of-heat}
+
+*Paris, 1870, tome 3*
 
 ### Situation
 
@@ -1574,7 +1594,9 @@ Tome 3 prints a derivation (pp. 559 to 571) in which the mechanical equivalent o
 
 Beside the number of 1870 stand the numbers of chapter 13: the 365 of Mayer and the 425 of Joule named in the letter of 1878, and the 370,37 of Carnot's note. 436,08 is 2,61 per cent above 425 and 19,47 per cent above 365<!-- code: code/ch14/ep149_numbers.py §F -->, and 2,06 to 2,21 per cent above the modern values. Tome 3 is dated 1870. The next section begins on Thursday 19 January 1871, the day of the fight at Buzenval in which his son Henri Regnault died, and follows the person of this section to Saturday 19 January 1878, the day of his own death.
 
-## 14.10 Buzenval and Paris, 1871 to 1881: the days and the stories
+## 14.10 Regnault’s final years in the historical record {#1410-buzenval-and-paris-1871-to-1881-the-days-and-the-stories}
+
+*Buzenval and Paris, 1871 to 1881*
 
 ### Situation
 

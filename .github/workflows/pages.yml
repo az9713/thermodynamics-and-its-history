@@ -3,7 +3,7 @@ name: Pages
 on:
   push:
     branches: [main]
-    paths: ["study/**", "code/teaching.py", "code/check_practice.py", "sources.html", "code/check_sources.py", "archive-pages.csv", "scan-matches.csv", "review.html", "README.md", "ch*/**", "code/build_pages.py", "vendor/**", "reader/**", ".github/workflows/pages.yml"]
+    paths: ["code/editorial.py", "study/**", "code/teaching.py", "code/check_practice.py", "sources.html", "code/check_sources.py", "archive-pages.csv", "scan-matches.csv", "review.html", "README.md", "ch*/**", "code/build_pages.py", "vendor/**", "reader/**", ".github/workflows/pages.yml"]
   workflow_dispatch:
 permissions:
   contents: read

@@ -1,8 +1,8 @@
 ## Chapter 29. Van 't Hoff: chemical dynamics and osmotic pressure
 
-Chapter 28 asked what gives a direction to motions that can run either way, and ended with reversible changes between states of equilibrium. A chemical reaction offers both at once. Molecules of one kind turn into another, the reverse change proceeds beside it, and a measurement finds a composition that stays fixed while the temperature is fixed. Jacobus Henricus van 't Hoff, in Amsterdam, asked what follows from the two changes taken as rates, and what follows from the laws of heat alone.[^290-1]
+A chemical reaction can continue in both directions even when the measured composition stops changing. That observation brings the question of reversibility in Chapter 28 into the laboratory. Molecules of one kind turn into another, the reverse change proceeds beside it, and a measurement finds a composition that stays fixed while the temperature is fixed. Jacobus Henricus van 't Hoff, in Amsterdam, asked what follows from the two changes taken as rates, and what follows from the laws of heat alone.[^290-1]
 
-> **Question.** Do the laws of heat fix the rate and the equilibrium of a chemical reaction?
+> **Question.** Can the laws of heat tell us both where a reaction reaches equilibrium and how fast it gets there?
 
 His book of 1884 sets two opposite rates against each other, states from the laws of heat how their ratio changes with temperature, and obtains from reversible paths the work that a change can give. It leaves out the proof of the temperature law. Memoirs presented in Stockholm in October 1885 print that proof. With an article printed in the Netherlands and a German paper of 1887, they give a dissolved substance a reversible path of its own: a wall that lets the solvent through and holds the rest. The pressure on that wall obeys, for dilute solutions, a law of the form known for gases. For many salts it is larger than the count of dissolved formula units predicts, and van 't Hoff writes the excess as a factor to be measured.[^290-2]
 
@@ -120,7 +120,7 @@ $$u=1-x=3-\frac{2Y}{Y_1}. \tag{29.6}$$
 
 This is van 't Hoff's relation $C_n=C_1(3-2T_n/T_1)$, with $T$ for titre; this book writes $Y$ and keeps $T$ for temperature.
 
-The end point is a check on (29.4). A solution of initial titre 10.835 gave 16.265 after three and a quarter hours at 100 °C and 16.3 after four. The mean of the two is 50.28 per cent above the start, against 50 per cent required. Van 't Hoff records that a closer study showed changes not expressed by the equation, which raised the titre regularly by a little more than half, and that he neglected the excess because it is small.[^291-7]
+The end point is a check on (29.4). A solution of initial titre 10.835 gave 16.265 after three and a quarter hours at 100 °C and 16.3 after four. The mean of the two is 50.28 percent above the start, against 50 percent required. Van 't Hoff records that a closer study showed changes not expressed by the equation, which raised the titre regularly by a little more than half, and that he neglected the excess because it is small.[^291-7]
 
 For the time course he used the vessel of his Fig. I. A flask held 300 cm³ of water at 100 °C. A small tube inside it, charged with 3.696 g of the acid, was crushed at a chosen moment, and shaking dissolved the acid at once. At measured intervals he blew liquid out through a side tube into a marked tube of 11¼ cm³ standing in ice water, which stopped the change, and then titrated it with baryta of strength 0.0894 normal.[^291-8]
 
@@ -157,7 +157,7 @@ $$\delta k_{10}=\frac{2\,\delta Y}{t\,u\,Y_1\ln10}. \tag{29.7}$$
 
 An error of 0.01 in a titre moves the constant by 0.00045 at 2 minutes, by 0.00013 at 8 minutes and by 0.00007 in the middle of the run. The row at 8 minutes stands 0.0011 below the mean, which would take an error of about 0.08 in the titre. The scatter is therefore several times what a reading error in the last printed figure would give. The excess of the end point has a smaller effect: putting the final ratio at 1.5028 in place of 1.5 changes the first constant from 0.01406 to 0.01398 and the last from 0.01392 to 0.01349.
 
-One number does not fit, by this book's arithmetic. A mass of 3.696 g of an acid of molecular weight 276, with two equivalents to the molecule, in 300 cm³ of water, gives in 11¼ cm³ a quantity that neutralizes 11.23 cm³ of 0.0894 normal baryta. The book prints 10.21, marked as calculated, about nine per cent less. All eighteen printed constants follow from 10.21. Several measured titres lie below 11.23, and by (29.5) no titre of the changing solution can lie below its starting value.
+One number does not fit, by this book's arithmetic. A mass of 3.696 g of an acid of molecular weight 276, with two equivalents to the molecule, in 300 cm³ of water, gives in 11¼ cm³ a quantity that neutralizes 11.23 cm³ of 0.0894 normal baryta. The book prints 10.21, marked as calculated, about nine percent less. All eighteen printed constants follow from 10.21. Several measured titres lie below 11.23, and by (29.5) no titre of the changing solution can lie below its starting value.
 
 #### Arsine: the number of molecules read from the course
 
@@ -236,7 +236,7 @@ $$\frac{C_a-C_b}{\Delta t}=kC_aC_b=k\left(\bar C^2-\frac{\delta^2}{4}\right),\qq
 
 The exact difference quotient is $k$ times the square of the geometric mean. Using the arithmetic mean $\bar C$ leaves the factor $f=1-\delta^2/4\bar C^2$, so the estimate is $2+\ln(f_1/f_2)/\ln(\bar C_1/\bar C_2)$. Here $f_1=0.9964$ and $f_2=0.9983$, and the estimate for a true second-order change with these initial titres, rate constant and times comes out 1.997. The shortcut is not what separates 1.86 from 2.
 
-**Uncertainty.** The second difference is only 0.30. A change of 0.01 in it moves $n$ to 1.82 or 1.91; the same change in the first difference moves it to 1.85 or 1.88. Read the other way, if $n$ were exactly 2, the two runs would give constants $k$ that differ by about 12 per cent, the diluted one the larger.
+**Uncertainty.** The second difference is only 0.30. A change of 0.01 in it moves $n$ to 1.82 or 1.91; the same change in the first difference moves it to 1.85 or 1.88. Read the other way, if $n$ were exactly 2, the two runs would give constants $k$ that differ by about 12 percent, the diluted one the larger.
 
 **Inference.** Van 't Hoff writes that a change of one, two or three molecules free of disturbance would give 1, 2 or 3; disturbances being expected here, values somewhat off the whole numbers will appear, and 1.87 permits the change to be regarded as bimolecular, as one might have expected.[^291-14] The data select 2 among the whole numbers. They rest on one pair of intervals.
 
@@ -582,7 +582,7 @@ The heat $q$ has a direction, a quantity and a condition. It is the heat *given 
 
 Association gives out heat, so decomposition takes it in, and $q>0$ is the heat of decomposition at constant volume. In modern notation it is the increase of internal energy $\Delta U$ of the forward change $\mathrm{N_2O_4}\to2\,\mathrm{NO_2}$.
 
-The 2 in the denominator is the gas constant. The modern value, $R=8.31446$ J/(mol K), is 1.9872 small calories per mole and kelvin with 4.184 J to the calorie. His later Stockholm memoir uses the heat equivalent of 1/423.55 kilogram-calories per kilogram-force meter; in calories of that size the modern $R$ is 2.0018. His own product in that memoir, with his gas constant of 845.05 kilogram-force meters, is 1.995.[^293-4] The rounding to 2 differs from the modern value by about 0.6 per cent in the first unit and 0.1 per cent in the second. So (29.122) reads today
+The 2 in the denominator is the gas constant. The modern value, $R=8.31446$ J/(mol K), is 1.9872 small calories per mole and kelvin with 4.184 J to the calorie. His later Stockholm memoir uses the heat equivalent of 1/423.55 kilogram-calories per kilogram-force meter; in calories of that size the modern $R$ is 2.0018. His own product in that memoir, with his gas constant of 845.05 kilogram-force meters, is 1.995.[^293-4] The rounding to 2 differs from the modern value by about 0.6 percent in the first unit and 0.1 percent in the second. So (29.122) reads today
 
 $$\frac{d\ln K_c}{dT}=\frac{\Delta U}{RT^{2}}.\tag{29.123}$$
 
@@ -595,7 +595,7 @@ His unit of concentration is one unit of each system, 92 kg, in one cubic meter,
 </figure>
 #### When no heat passes
 
-He first takes the case $q=0$. Then $K$ does not move with temperature, and he notes a reciprocity: “si le déplacement de l'équilibre n'influe pas sur la température, le changement de la température n'influera pas sur l'équilibre” (“if the displacement of the equilibrium has no influence on the temperature, the change of temperature will have no influence on the equilibrium”, this book's translation).[^293-5] His cases come from other investigators. In the formation of an ester from acetic acid and alcohol, the heat effect is slight, and Berthelot's limit is 65.2 per cent converted at 10 °C and 66.5 per cent at 220 °C. For nitric and hydrochloric acid sharing a base, Ostwald's ratio of the two systems is 0.963 at 0 °C and 0.99 at 100 °C. For two isomers that turn polarized light in opposite senses, an inactive mixture stays inactive on heating. For carbon monoxide with water he reports a heat effect that falls with rising temperature and vanishes toward 1700°, near which point the equilibrium should stop shifting; Horstmann places the stationary point at 2250°, and van 't Hoff suggests that the difficulty of measuring such temperatures may explain the gap. A zero of $q$ at one temperature makes the derivative vanish at that temperature only.[^293-5]
+He first takes the case $q=0$. Then $K$ does not move with temperature, and he notes a reciprocity: “si le déplacement de l'équilibre n'influe pas sur la température, le changement de la température n'influera pas sur l'équilibre” (“if the displacement of the equilibrium has no influence on the temperature, the change of temperature will have no influence on the equilibrium”, this book's translation).[^293-5] His cases come from other investigators. In the formation of an ester from acetic acid and alcohol, the heat effect is slight, and Berthelot's limit is 65.2 percent converted at 10 °C and 66.5 percent at 220 °C. For nitric and hydrochloric acid sharing a base, Ostwald's ratio of the two systems is 0.963 at 0 °C and 0.99 at 100 °C. For two isomers that turn polarized light in opposite senses, an inactive mixture stays inactive on heating. For carbon monoxide with water he reports a heat effect that falls with rising temperature and vanishes toward 1700°, near which point the equilibrium should stop shifting; Horstmann places the stationary point at 2250°, and van 't Hoff suggests that the difficulty of measuring such temperatures may explain the gap. A zero of $q$ at one temperature makes the derivative vanish at that temperature only.[^293-5]
 
 #### His proof, 1885
 
@@ -686,7 +686,7 @@ For an ideal gas $h_j=u_j+p\bar V_j=u_j+RT$, where $\bar V_j$ is the molar volum
 $$\frac{d\ln K_p}{dT}=\frac{\Delta U}{RT^{2}}+\frac{\Delta\nu}{T}
 =\frac{\Delta U+\Delta\nu RT}{RT^{2}}=\frac{\Delta H}{RT^{2}}.\tag{29.135}$$
 
-So $K_c$, a concentration standard, goes with $\Delta U$; and $K_p$, a pressure standard, goes with $\Delta H$. The choice of quotient decides, not the way the experiment was run: densities measured at constant pressure can be turned into $K_c$. A mismatch of $\Delta H$ with $K_c$ makes an error of the fraction $\Delta\nu RT/\Delta U$, which for this gas near 300 K is about 4.7 per cent.
+So $K_c$, a concentration standard, goes with $\Delta U$; and $K_p$, a pressure standard, goes with $\Delta H$. The choice of quotient decides, not the way the experiment was run: densities measured at constant pressure can be turned into $K_c$. A mismatch of $\Delta H$ with $K_c$ makes an error of the fraction $\Delta\nu RT/\Delta U$, which for this gas near 300 K is about 4.7 percent.
 
 #### A reversible cycle with selective pistons
 
@@ -840,7 +840,7 @@ As a measured finding this figure also has four parts.
 
 Van 't Hoff closes: “Il y a une concordance très-satisfaisante entre la valeur de $q$ que produit l'équilibre (12900) et celle qui résulte des observations thermiques (12500)” (“There is a very satisfactory agreement between the value of $q$ that the equilibrium yields (12900) and that which results from the thermal observations (12500)”, this book's translation).[^293-11]
 
-The difference of 400 is 3.2 per cent of the calorimetric figure, or 3.1 per cent of the other; from the unrounded values, 12,900.6 and 12,484.7, it is 3.3 per cent. With $b$ taken at 300 K it falls to 2.3 per cent. No uncertainty is stated on either side. The rounding interval of the densities, 12,602 to 13,218, does not reach 12,500, though it does contain 12,607. The two figures also refer to different things: one is a mean between 26.7 and 111.3 °C weighted as in (29.149), the other a heat assigned to a single temperature. The errors of the calorimetry are unknown here. The agreement shows that two kinds of measurement give the same heat to within a few per cent. It cannot test the law more finely than that, and van 't Hoff did not offer it as a test of the law.
+The difference of 400 is 3.2 percent of the calorimetric figure, or 3.1 percent of the other; from the unrounded values, 12,900.6 and 12,484.7, it is 3.3 percent. With $b$ taken at 300 K it falls to 2.3 percent. No uncertainty is stated on either side. The rounding interval of the densities, 12,602 to 13,218, does not reach 12,500, though it does contain 12,607. The two figures also refer to different things: one is a mean between 26.7 and 111.3 °C weighted as in (29.149), the other a heat assigned to a single temperature. The errors of the calorimetry are unknown here. The agreement shows that two kinds of measurement give the same heat to within a few percent. It cannot test the law more finely than that, and van 't Hoff did not offer it as a test of the law.
 
 ### Consequence
 
@@ -972,17 +972,17 @@ In the tables, “formula” is the value recomputed here from (29.186), and “
 | 90 | 0.0000603 | 0.0000627 | +3.9% |
 | 80 | 0.0000222 | 0.0000222 | +0.1% |
 
-The recomputation agrees with the printed calculated column to within 1.1 per cent in every row but one. At 90 °C in the second table the book prints a calculated value of 0.0525. The formula gives 0.00525, ten times smaller, beside an observation of 0.00499. The printed figure has lost a zero.[^294-5] The first table also has a small inconsistency in its limits: the text confines the series to temperatures below 100 °C, and the first row is at 101 °C.[^294-4]
+The recomputation agrees with the printed calculated column to within 1.1 percent in every row but one. At 90 °C in the second table the book prints a calculated value of 0.0525. The formula gives 0.00525, ten times smaller, beside an observation of 0.00499. The printed figure has lost a zero.[^294-5] The first table also has a small inconsistency in its limits: the text confines the series to temperatures below 100 °C, and the first row is at 101 °C.[^294-4]
 
-The largest differences from observation are 12.7, 10.7 and 3.9 per cent. Van 't Hoff's judgment is measured: the comparison shows, “il me paraît” (“it seems to me”, this book's translation), that a first approximation is reached by (29.181).[^294-3]
+The largest differences from observation are 12.7, 10.7 and 3.9 percent. Van 't Hoff's judgment is measured: the comparison shows, “il me paraît” (“it seems to me”, this book's translation), that a first approximation is reached by (29.181).[^294-3]
 
 #### How much the fits test
 
 The printed constants can be reconstructed. In the second series the line with slope 0.0404 through the single observation at 130 °C has the intercept $-5.91554$, the printed number to its last digit. In the third series the line through the observations at 130 and 80 °C, drawn in $1/T$, gives 11.695 and 5771. In the first series the lines with slope 0.0412 through the rows at 101 and 70.1 °C give intercepts $-6.02132$ and $-6.02242$, on the two sides of the printed $-6.02219$. Van 't Hoff does not say how he found the constants; that two observations of each series determine them is this book's inference from the arithmetic. It matters for the test. A formula with two constants passes through two points by construction, and only the other rows can count against it.
 
-Those other rows do discriminate between the two shapes used. Fit each series through two of its rows (101 and 70.1 °C in the first, 130 and 70 °C in the second, 130 and 80 °C in the third) with the other shape, $\log k$ linear in $1/T$ for the first two and in $\theta_C$ for the third. The largest differences from observation become 80, 35 and 17 per cent, against 13, 11 and 4 per cent. A least-squares fit to all rows, a modern procedure, gives the same verdict. The root-mean-square differences in $\ln k$ are 0.053 against 0.235 for the first series, 0.036 against 0.116 for the second, and 0.023 against 0.075 for the third, the smaller number being the shape he used.
+Those other rows do discriminate between the two shapes used. Fit each series through two of its rows (101 and 70.1 °C in the first, 130 and 70 °C in the second, 130 and 80 °C in the third) with the other shape, $\log k$ linear in $1/T$ for the first two and in $\theta_C$ for the third. The largest differences from observation become 80, 35 and 17 percent, against 13, 11 and 4 percent. A least-squares fit to all rows, a modern procedure, gives the same verdict. The root-mean-square differences in $\ln k$ are 0.053 against 0.235 for the first series, 0.036 against 0.116 for the second, and 0.023 against 0.075 for the third, the smaller number being the shape he used.
 
-So the rows prefer a different shape for different reactions. Without error estimates one cannot say how strongly. The size of one possible error can be computed: at the slopes of (29.186), an error of one degree in temperature changes $k$ by about 10 per cent.[^294-5] That is as large as the worst differences in the second series. In the first two fits a rate constant grows by a factor of 2.6 and 2.5 for each 10 degrees; in the third the factor falls from 2.8 near 80 °C to 2.3 near 120 °C. The fits do not establish a law.
+So the rows prefer a different shape for different reactions. Without error estimates one cannot say how strongly. The size of one possible error can be computed: at the slopes of (29.186), an error of one degree in temperature changes $k$ by about 10 percent.[^294-5] That is as large as the worst differences in the second series. In the first two fits a rate constant grows by a factor of 2.6 and 2.5 for each 10 degrees; in the third the factor falls from 2.8 near 80 °C to 2.3 near 120 °C. The fits do not establish a law.
 
 #### The principle of mobile equilibrium
 
@@ -1147,7 +1147,7 @@ $$V_1^*\,\Pi=RT\ln\frac{S_e}{S_z}. \tag{29.247}$$
 
 With $V_1^*=18.0$ cm³ and $R=82.06$ cm³ atm per mole and kelvin, $R/V_1^*=4.56$ atm per kelvin, which is his 4.55.
 
-He tests (29.246) on Pfeffer's readings for 1 per cent cane sugar, with the tension ratio taken from François-Marie Raoult's freezing point, 0.054 °C below that of water, through $S_e/S_z=1/(1-0.0096\,\Delta_{\rm f})$, with $\Delta_{\rm f}=0.054$ the number of degrees of that depression. His calculated pressures run from 0.668 to 0.737 atm between 6.8 and 36 °C, and the largest difference from the readings is 0.017 atm. No uncertainty is given for either input. This book's recomputation from the printed formula gives values 0.9 to 1.0 per cent below his; the cause was not found.[^295-6]
+He tests (29.246) on Pfeffer's readings for 1 percent cane sugar, with the tension ratio taken from François-Marie Raoult's freezing point, 0.054 °C below that of water, through $S_e/S_z=1/(1-0.0096\,\Delta_{\rm f})$, with $\Delta_{\rm f}=0.054$ the number of degrees of that depression. His calculated pressures run from 0.668 to 0.737 atm between 6.8 and 36 °C, and the largest difference from the readings is 0.017 atm. No uncertainty is given for either input. This book's recomputation from the printed formula gives values 0.9 to 1.0 percent below his; the cause was not found.[^295-6]
 
 Applied to hydrates, the same formula gives 604 atm for sodium sulfate at 9 °C from Mitscherlich's readings, and 1100 atm for copper sulfate pentahydrate at 50 °C from readings by Pareau.[^295-7]
 
@@ -1422,7 +1422,7 @@ Each route had a reversible path already in hand. The vapor of a hydrate can be 
 
 The last section ended with a question: can a dissolved substance be given a reversible path? A gas has such a path: a piston under which the gas expands or is compressed, with the outside pressure held a hair away from its own. Sugar in water has no surface on which a piston could press. Stirred into more water it dilutes, and nothing that was done can be recovered as work. To treat a solution as a gas is treated, one needs a piston that stops the dissolved substance and lets the water pass.
 
-Such walls existed in the laboratory. In 1877 the botanist Pfeffer published at Leipzig his *Osmotische Untersuchungen*, a study for the mechanics of the plant cell. His cell was a porous clay vessel carrying on its inner face a precipitated film of copper ferrocyanide, closed by glass pieces that led to a mercury manometer with trapped air. Set in water or in a weak copper solution and filled with a sugar solution, it took in water until the compressed air held the water back. The liquid inside was not sugar in pure water: to keep the film whole, Pfeffer added 0.1 per cent potassium ferrocyanide inside and 0.09 per cent copper nitrate outside, chosen to balance each other. §29.7 gives his estimate of the error of a reading.[^296-1]
+Such walls existed in the laboratory. In 1877 the botanist Pfeffer published at Leipzig his *Osmotische Untersuchungen*, a study for the mechanics of the plant cell. His cell was a porous clay vessel carrying on its inner face a precipitated film of copper ferrocyanide, closed by glass pieces that led to a mercury manometer with trapped air. Set in water or in a weak copper solution and filled with a sugar solution, it took in water until the compressed air held the water back. The liquid inside was not sugar in pure water: to keep the film whole, Pfeffer added 0.1 percent potassium ferrocyanide inside and 0.09 percent copper nitrate outside, chosen to balance each other. §29.7 gives his estimate of the error of a reading.[^296-1]
 
 Van 't Hoff took these cells and made of them an instrument of argument. Three prints carry the argument. A set of memoirs, which §29.3 quotes, were presented to the Royal Swedish Academy of Sciences in October 1885 and printed at Stockholm with the date 1886. An article appeared in the *Archives néerlandaises*, in a fascicle whose wrapper is dated 1885. A German paper followed in 1887 in the first volume of the *Zeitschrift für physikalische Chemie*, with simpler drawings and a more compact order. This section follows the Stockholm print for what was first argued, says where the German paper is clearer, and makes no claim about which of the first two was read first.[^296-2]
 
@@ -1457,7 +1457,7 @@ Chapter 17 shows that a reversible engine with one reservoir gives no work (17.5
 <figcaption><strong>Fig. 29.18.</strong> Fig. 1 of Pfeffer’s book of 1877 (p. 5), about half natural size: the clay cell (z), the glass pieces (v and t) and the manometer (m). <a href="https://archive.org/details/b28095649">Internet Archive, b28095649</a></figcaption>
 </figure>
 
-The memoir names the instrument: “une paroi que nous appellerons sémi-perméable parce qu'elle laisse passer le dissolvant, soit l'eau, tandis qu'elle s'oppose au passage des corps dissous” (“a wall that we shall call semipermeable because it lets the solvent, that is water, pass, while it opposes the passage of dissolved bodies”, this book's translation). It adds that this filtration “n'est pas seulement une fiction” (“is not only a fiction”, this book's translation), since living protoplasm offers such walls and Traube and Pfeffer had reproduced the property in precipitated films. It then describes Pfeffer's preparation with a porous pot of the kind used in galvanic batteries: copper sulfate inside, potassium ferrocyanide outside, the two meeting in the wall; the pot is then washed, filled with a solution of 1 per cent sugar, closed, and placed in water. Water enters, sugar does not leave, and the closed vessel develops a pressure that “a été trouvée à 50,5 Mm. de mercure pour la solution indiquée à 6°,8” (“was found to be 50,5 Mm. of mercury for the solution indicated at 6°,8”, this book's translation).[^296-4]
+The memoir names the instrument: “une paroi que nous appellerons sémi-perméable parce qu'elle laisse passer le dissolvant, soit l'eau, tandis qu'elle s'oppose au passage des corps dissous” (“a wall that we shall call semipermeable because it lets the solvent, that is water, pass, while it opposes the passage of dissolved bodies”, this book's translation). It adds that this filtration “n'est pas seulement une fiction” (“is not only a fiction”, this book's translation), since living protoplasm offers such walls and Traube and Pfeffer had reproduced the property in precipitated films. It then describes Pfeffer's preparation with a porous pot of the kind used in galvanic batteries: copper sulfate inside, potassium ferrocyanide outside, the two meeting in the wall; the pot is then washed, filled with a solution of 1 percent sugar, closed, and placed in water. Water enters, sugar does not leave, and the closed vessel develops a pressure that “a été trouvée à 50,5 Mm. de mercure pour la solution indiquée à 6°,8” (“was found to be 50,5 Mm. of mercury for the solution indicated at 6°,8”, this book's translation).[^296-4]
 
 The figure 50,5 Mm. is quoted here as printed. It is ten times smaller than the pressure in Pfeffer's table, and §29.7 settles the units when it compares sugar with a gas.
 
@@ -1487,7 +1487,7 @@ For a gas, at constant temperature, pressure is proportional to concentration. T
 
 The experimental support is a table of Pfeffer's measurements on cane sugar between 13°,5 and 16°,1. The 1887 paper prints the lower temperature as 13°·2, and the two cite different pages of Pfeffer's book. The ratios below are recomputed.
 
-| Concentration $C$, per cent | 1 | 2 | 2.74 | 4 | 6 |
+| Concentration $C$, percent | 1 | 2 | 2.74 | 4 | 6 |
 |---|---:|---:|---:|---:|---:|
 | Pressure $P$, mm of mercury | 535 | 1016 | 1518 | 2082 | 3075 |
 | $P/C$ as printed, and recomputed | 535 | 508 | 554 | 521 | 513 |
@@ -1570,9 +1570,9 @@ where $\theta_{C1},\theta_{C2}$ are the Celsius temperatures of the two runs. Th
 
 The print gives the means 234 for sugar, 259 for tartrate and 247 overall. The last entry is printed 278; the figures give 277.3. Pfeffer's summary table prints 14.2° where the memoir has 14°,15, and 52.0 cm at 15.5° where it has 520,5 mm. The memoir went back to the single runs in Pfeffer's appendix, which it cites. There 14°,15 and 51.0 cm are the means of runs at 13.5° (51.1 cm) and 14.8° (50.9 cm), and 15°,5 and 52.05 cm are the means of runs at 15.9° (52.1 cm) and 15.1° (52.0 cm). The summary table rounds them. The memoir calls the agreement of the mean, 247, with 273 “une coïncidence satisfaisante” (“a satisfactory coincidence”, this book's translation). The spread of $\theta_0$, from 214 to 278, is large. The data agree in order of magnitude with 273 and could not by themselves establish the law.[^296-12]
 
-The 1887 paper turns the test around and predicts the colder reading from the warmer by $P_1=P_2\,(273+\theta_{C1})/(273+\theta_{C2})$. It prints 512, 529, 1443 and 907 mm against observed 510, 520.5, 1431.6 and 908 mm. The third prediction computes to 1446 mm with the printed temperature of 36°·6; 1443 mm is what the figures give for 37°·3, the temperature of the fourth run. With either number the difference from the observation is below 1.1 per cent.[^296-13]
+The 1887 paper turns the test around and predicts the colder reading from the warmer by $P_1=P_2\,(273+\theta_{C1})/(273+\theta_{C2})$. It prints 512, 529, 1443 and 907 mm against observed 510, 520.5, 1431.6 and 908 mm. The third prediction computes to 1446 mm with the printed temperature of 36°·6; 1443 mm is what the figures give for 37°·3, the temperature of the fourth run. With either number the difference from the observation is below 1.1 percent.[^296-13]
 
-The 1887 paper keeps Soret's observation, already in the Stockholm memoir (p. 11), that a salt solution held warm at the top and cool at the bottom of a tube becomes more dilute where it is warm. It computes the warm concentration by setting the osmotic pressure $\propto cT$ equal at both ends. For copper sulfate that holds 17.332 per cent at 20°, it prints a prediction of 14.3 per cent at 80° (the figures give 14.39) against 14.03 found; for 29.867 per cent it predicts 24.8 against 23.871. The paper adds that Soret's older experiments gave less favorable results, which in its view should not count for much because the observations are difficult. The arithmetic is $c_{80}=c_{20}\times293/353$. A tube with a temperature difference across it, however, is not in equilibrium: heat flows through it. No law used so far says that the osmotic pressure must be equal at both ends. This is an analogy with a gas, and it lies outside the proof.[^296-14]
+The 1887 paper keeps Soret's observation, already in the Stockholm memoir (p. 11), that a salt solution held warm at the top and cool at the bottom of a tube becomes more dilute where it is warm. It computes the warm concentration by setting the osmotic pressure $\propto cT$ equal at both ends. For copper sulfate that holds 17.332 percent at 20°, it prints a prediction of 14.3 percent at 80° (the figures give 14.39) against 14.03 found; for 29.867 percent it predicts 24.8 against 23.871. The paper adds that Soret's older experiments gave less favorable results, which in its view should not count for much because the observations are difficult. The arithmetic is $c_{80}=c_{20}\times293/353$. A tube with a temperature difference across it, however, is not in equilibrium: heat flows through it. No law used so far says that the osmotic pressure must be equal at both ends. This is an analogy with a gas, and it lies outside the proof.[^296-14]
 
 #### 6. A dissolved gas. The first argument
 
@@ -1683,7 +1683,7 @@ $$\frac{\Pi}{c_2RT}=1+\left(\rho+\frac{f'(0)-1}{2}\right)x+O(x^2)\;\longrightarr
 
 This is van 't Hoff's law as a limit, with its error of order $x$ stated. Equation (29.332) is this book's derivation.
 
-**The size of the neglected terms.** For 1 g of cane sugar in 100 g of water, with molar masses 342.3 and 18.015 g/mol, $x=5.3\times10^{-4}$. If one assumes $\rho=12$, a sugar molecule taking about twelve times the volume of a water molecule, and $f'(0)=0$, the correction in (29.332) is 0.6 per cent. The dependence of $\bar V_1$ on pressure changes (29.326) by about $\tfrac12\kappa_T\Pi$, with $\kappa_T\approx4.5\times10^{-10}\ {\rm Pa^{-1}}$ the compressibility of water: at $\Pi$ near 0.67 atm this is $2\times10^{-5}$. Both are smaller than the differences between Pfeffer's cells.[^296-20]
+**The size of the neglected terms.** For 1 g of cane sugar in 100 g of water, with molar masses 342.3 and 18.015 g/mol, $x=5.3\times10^{-4}$. If one assumes $\rho=12$, a sugar molecule taking about twelve times the volume of a water molecule, and $f'(0)=0$, the correction in (29.332) is 0.6 percent. The dependence of $\bar V_1$ on pressure changes (29.326) by about $\tfrac12\kappa_T\Pi$, with $\kappa_T\approx4.5\times10^{-10}\ {\rm Pa^{-1}}$ the compressibility of water: at $\Pi$ near 0.67 atm this is $2\times10^{-5}$. Both are smaller than the differences between Pfeffer's cells.[^296-20]
 
 **Where Henry's law went.** For a volatile solute in equilibrium with its gas, $\mu_2$ in solution equals $\mu_2$ in the gas, $\mu_2^\circ+RT\ln(p/p^\circ)$. If $p=k_{\rm P}x$ with a constant $k_{\rm P}$, then $\mu_2={\rm const}+RT\ln x$ and A5 holds with $f=0$, with the same $R$ as in the gas. The Henry cycle of 1885 and 1887 is this statement read through pistons. For a solute with no measurable vapor, A5 is an independent premise, to be tested.
 
@@ -1729,19 +1729,19 @@ The German paper prints the inputs in one line: “$P=10333,\ V=2/0{\cdot}08956,
 
 $$\rho=0.08958:\ R_{\rm h}=845.0506;\qquad \rho=0.08956:\ R_{\rm h}=845.24. \tag{29.363}$$
 
-This book therefore reads 845.05 as computed from 0.08958.[^297-3] The two densities differ by 2 parts in 9000, or 0.022 per cent. The difference does not touch any comparison below. No source for either density is named in the passages cited here, and no uncertainty is given for it. This step is a conversion of a known gas law into a unit of amount; it is not a measurement by van 't Hoff.
+This book therefore reads 845.05 as computed from 0.08958.[^297-3] The two densities differ by 2 parts in 9000, or 0.022 percent. The difference does not touch any comparison below. No source for either density is named in the passages cited here, and no uncertainty is given for it. This step is a conversion of a known gas law into a unit of amount; it is not a measurement by van 't Hoff.
 
 In modern units, with $1\,{\rm kgf}=9.80665$ N, and with the kilogram-molecule equal to 1000 mol,
 
 $$R=\frac{845.05\times 9.80665}{1000}=8.2871096\ {\rm J}\,{\rm mol}^{-1}{\rm K}^{-1}, \tag{29.364}$$
 
-which is 0.3 per cent below the present value 8.3145.[^297-4] The difference from a modern constant is not an uncertainty of his number.
+which is 0.3 percent below the present value 8.3145.[^297-4] The difference from a modern constant is not an uncertainty of his number.
 
 Van 't Hoff also writes the law in heat units. With $J$ the number of kilocalories in one kgf m (he prints $A$),
 
 $$JR_{\rm h}=\frac{845.05}{423}=1.997754,\qquad \frac{845.05}{423.55}=1.995160,\qquad J\,\Pi V\simeq 2T. \tag{29.365}$$
 
-The first value of $J$ is used in the German paper, the second in the French texts. The German paper says of $AR=2$: “genau genommen etwa ein Tausendstel weniger” (“strictly about one thousandth less”, this book's translation). The computed shortfall is 0.11 per cent.[^297-5]
+The first value of $J$ is used in the German paper, the second in the French texts. The German paper says of $AR=2$: “genau genommen etwa ein Tausendstel weniger” (“strictly about one thousandth less”, this book's translation). The computed shortfall is 0.11 percent.[^297-5]
 
 For a dissolved body the law is written with a factor:
 
@@ -1752,8 +1752,8 @@ Already the first printings have it. They describe $i$ as “une valeur peu diff
 #### 2. What Pfeffer measured
 
 <figure id="fig29-22" class="fig gallery">
-<a href="img/pfeffer-1877-sugar-table-tab12.jpg"><img src="img/pfeffer-1877-sugar-table-tab12.jpg" alt="Pfeffer’s Table 12 (p. 85), trials with a 1 per cent cane sugar solution. The pencil notes are a later reader’s." width="813" height="1331"></a>
-<figcaption><strong>Fig. 29.22.</strong> Pfeffer’s Table 12 (p. 85), trials with a 1 per cent cane sugar solution. The pencil notes are a later reader’s. <a href="https://archive.org/details/b28095649">Internet Archive, b28095649</a></figcaption>
+<a href="img/pfeffer-1877-sugar-table-tab12.jpg"><img src="img/pfeffer-1877-sugar-table-tab12.jpg" alt="Pfeffer’s Table 12 (p. 85), trials with a 1 percent cane sugar solution. The pencil notes are a later reader’s." width="813" height="1331"></a>
+<figcaption><strong>Fig. 29.22.</strong> Pfeffer’s Table 12 (p. 85), trials with a 1 percent cane sugar solution. The pencil notes are a later reader’s. <a href="https://archive.org/details/b28095649">Internet Archive, b28095649</a></figcaption>
 </figure>
 
 **Apparatus and measurement equation.** The cell is that of §29.6, with mercury in the manometer shutting off a volume of air. Pfeffer reduced the trapped air volume $v$ at filling to the reference state, then used Boyle's law on the final volume $V_{\rm f}$:
@@ -1762,7 +1762,7 @@ $$v^0=v\,\frac{h_{\rm b}\pm h_{\rm d}-h_{\rm c}}{1+\alpha\theta_C},\qquad D=\fra
 
 Here $h_{\rm b}$ is the barometer height, $h_{\rm d}$ the difference of the mercury levels, $h_{\rm c}$ the capillary depression, $\theta_C$ and $\theta_C'$ the Celsius temperatures at the two readings, $\alpha$ the expansion coefficient of air, $S$ the sum of the barometer, level and capillary terms and the head of the outer liquid at the end, and $O$ the osmotic head in centimeters of mercury.[^297-7]
 
-**Data.** The table of 1 per cent cane sugar has three cells, called a, b and c. Its Celsius temperatures and heads are:
+**Data.** The table of 1 percent cane sugar has three cells, called a, b and c. Its Celsius temperatures and heads are:
 
 | Cell | $\theta_C$ | Head, cm Hg |
 |---|---:|---:|
@@ -1776,11 +1776,11 @@ Here $h_{\rm b}$ is the barometer height, $h_{\rm d}$ the difference of the merc
 
 The entries at 14.2, 13.7 and 15.5 degrees are Pfeffer's means of two or three runs.[^297-8]
 
-**What was in the cell.** §29.6 gives the two salts that Pfeffer added to keep the membrane whole. He tested a 1 per cent sugar solution with and without these additions and found 49.8 and 48.9 cm.[^297-9]
+**What was in the cell.** §29.6 gives the two salts that Pfeffer added to keep the membrane whole. He tested a 1 percent sugar solution with and without these additions and found 49.8 and 48.9 cm.[^297-9]
 
-**Inference.** Pfeffer drew no law of temperature from the table. He wrote that the head “steigt … ein wenig mit der Temperatur” (“rises … a little with temperature”, this book's translation).[^297-8] Within each cell the ratio of the two extreme heads is 1.067 (a), 1.085 (b) and 1.090 (c), while the ratios of the absolute temperatures are 1.062, 1.054 and 1.071. The excess of the pressure ratio over the temperature ratio is 0.4, 2.9 and 1.8 per cent. Repeat runs in one cell near one temperature differ by up to 1.1 per cent, so the table shows an excess over proportionality to $T$ in cells b and c that is larger than that spread, and none in cell a. §29.6 gives van 't Hoff's test of these runs against the law of temperature.
+**Inference.** Pfeffer drew no law of temperature from the table. He wrote that the head “steigt … ein wenig mit der Temperatur” (“rises … a little with temperature”, this book's translation).[^297-8] Within each cell the ratio of the two extreme heads is 1.067 (a), 1.085 (b) and 1.090 (c), while the ratios of the absolute temperatures are 1.062, 1.054 and 1.071. The excess of the pressure ratio over the temperature ratio is 0.4, 2.9 and 1.8 percent. Repeat runs in one cell near one temperature differ by up to 1.1 percent, so the table shows an excess over proportionality to $T$ in cells b and c that is larger than that spread, and none in cell a. §29.6 gives van 't Hoff's test of these runs against the law of temperature.
 
-**Uncertainty.** Pfeffer gave one. Reading, temperature changes and the setting of the mercury together were at most 0.4 mm of thread, which at an excess pressure of one atmosphere makes “einen Fehler von etwa 3 Millim.” (“an error of about 3 mm”, this book's translation), and nearly 8 mm at four atmospheres. For heads of 505 to 567 mm, 3 mm is 0.6 to 0.5 per cent. This bound covers reading and temperature. It does not cover differences between cells. Three runs in one cell near 14 to 15 degrees gave 53.8, 53.2 and 53.5 cm, a standard error of the mean of 0.17 cm (a modern estimate from the reported values). Another cell gave 47.2 cm for a 1 per cent solution. The ratio 53.5 to 47.2 is 1.13 and the difference is 63 mm, about twenty times the stated reading bound. Pfeffer warned that results from different cells are comparable only among themselves unless they are reduced to a common unit.[^297-10]
+**Uncertainty.** Pfeffer gave one. Reading, temperature changes and the setting of the mercury together were at most 0.4 mm of thread, which at an excess pressure of one atmosphere makes “einen Fehler von etwa 3 Millim.” (“an error of about 3 mm”, this book's translation), and nearly 8 mm at four atmospheres. For heads of 505 to 567 mm, 3 mm is 0.6 to 0.5 percent. This bound covers reading and temperature. It does not cover differences between cells. Three runs in one cell near 14 to 15 degrees gave 53.8, 53.2 and 53.5 cm, a standard error of the mean of 0.17 cm (a modern estimate from the reported values). Another cell gave 47.2 cm for a 1 percent solution. The ratio 53.5 to 47.2 is 1.13 and the difference is 63 mm, about twenty times the stated reading bound. Pfeffer warned that results from different cells are comparable only among themselves unless they are reduced to a common unit.[^297-10]
 
 #### 3. What van 't Hoff did with the sugar numbers
 
@@ -1810,13 +1810,13 @@ The printed gas entries at 13.7 and 14.2 degrees are one unit in the last digit 
 
 $$\frac{100.6}{99.6}=1.0100, \tag{29.370}$$
 
-that is, by 1.0 per cent. The seven differences become −1.1, +0.5, −2.6, −1.3, +1.8, −2.2 and +0.5 per cent, in the order of the table. Each keeps its sign. The range moves from −1.6 to +2.9 per cent to −2.6 to +1.8 per cent, and the mean from +0.4 to −0.6 per cent.[^297-13]
+that is, by 1.0 percent. The seven differences become −1.1, +0.5, −2.6, −1.3, +1.8, −2.2 and +0.5 percent, in the order of the table. Each keeps its sign. The range moves from −1.6 to +2.9 percent to −2.6 to +1.8 percent, and the mean from +0.4 to −0.6 percent.[^297-13]
 
-**What the table supports.** For these seven runs, the measured pressure and the gas value differ by −1.6 to +2.9 per cent. The agreement is not an uncertainty; it is a difference between a measurement and a computation. The differences lie inside the 13 per cent between two of Pfeffer's cells, so the table by itself cannot test the constant to better than that spread unless one assumes that the three cells used behave alike. Van 't Hoff gives no uncertainty for either column.
+**What the table supports.** For these seven runs, the measured pressure and the gas value differ by −1.6 to +2.9 percent. The agreement is not an uncertainty; it is a difference between a measurement and a computation. The differences lie inside the 13 percent between two of Pfeffer's cells, so the table by itself cannot test the constant to better than that spread unless one assumes that the three cells used behave alike. Van 't Hoff gives no uncertainty for either column.
 
 
 <figure id="fig29-23" class="fig drawn">
-<a href="fig/pfeffer-sugar.svg"><img src="fig/pfeffer-sugar.svg" alt="Pfeffer’s seven osmotic pressures of 1 per cent cane sugar solution against temperature, beside the gas-law line." width="600" height="487"></a>
+<a href="fig/pfeffer-sugar.svg"><img src="fig/pfeffer-sugar.svg" alt="Pfeffer’s seven osmotic pressures of 1 percent cane sugar solution against temperature, beside the gas-law line." width="600" height="487"></a>
 <figcaption><strong>Fig. 29.23.</strong> Modern reconstruction. Pfeffer’s seven readings (cm of mercury divided by 76) and the gas-law line for the same number of molecules, computed from 1 g sugar in 100.6 cm³ and hydrogen at 0.08956 g per liter. No uncertainties are known. </figcaption>
 </figure>
 #### 4. The table of $i$ in the French texts
@@ -1827,7 +1827,7 @@ $$i=\frac{\Pi V}{845\,T}=\frac{0.556\,p}{273+\theta_C}. \tag{29.371}$$
 
 The seven printed pairs $(\theta_C,p)$ and values of $i$ are (6.8, 505, 1), (13.7, 525, 1.01), (14.2, 510, 0.99), (15.5, 520, 1), (22, 548, 1.03), (32, 544, 0.99) and (36, 567, 1.02). The second row does not reproduce: $0.556\times525/286.7=1.018$, which rounds to 1.02.[^297-14] The text concludes: “Il en résulte que pour le sucre de canne la valeur de $i$ est égale à l'unité.” (“It follows that for cane sugar the value of $i$ is equal to unity”, this book's translation.)[^297-14]
 
-Note the two volumes. The French calculation uses 34.54 m³ and the German one $342\times100.6/1000=34.41$ m³. They differ by 0.4 per cent, because one assumes unit specific weight and the other takes the measured volume of the solution. Neither text states an uncertainty.
+Note the two volumes. The French calculation uses 34.54 m³ and the German one $342\times100.6/1000=34.41$ m³. They differ by 0.4 percent, because one assumes unit specific weight and the other takes the measured volume of the solution. Neither text states an uncertainty.
 
 Pfeffer measured heads of mercury in three cells. Van 't Hoff changed units, assumed a density, chose a molecular weight, and computed a ratio. The conclusion $i=1$ for sugar belongs to him.
 
@@ -1850,7 +1850,7 @@ The number 3 is a convention: “Wir setzen also die Anziehung eines Molecüles 
 
 $$i_{\rm substance}=\frac{c_{\rm iso}({\rm substance})}{c_{\rm iso}({\rm sucrose})}. \tag{29.373}$$
 
-The French article states the rule with 2: cane sugar's pressure “a été exprimée par 2” (“has been expressed by 2”, this book's translation), and $i$ is half the isotonic coefficient.[^297-17] The value 2 is de Vries's rounded value for this group of bodies; his measured mean for sugar is 1.88. The two divisors differ at the level of several per cent:
+The French article states the rule with 2: cane sugar's pressure “a été exprimée par 2” (“has been expressed by 2”, this book's translation), and $i$ is half the isotonic coefficient.[^297-17] The value 2 is de Vries's rounded value for this group of bodies; his measured mean for sugar is 1.88. The two divisors differ at the level of several percent:
 
 | Substance | $c_{\rm iso}/1.88$ | $c_{\rm iso}/2$ |
 |---|---:|---:|
@@ -1863,7 +1863,7 @@ The same article's own table, four pages later, does not follow the stated rule.
 
 **Uncertainty.** De Vries gives one for cane sugar. He writes that observation errors of at least half the difference of his two numbers are possible, and adds: “Thatsächlich halte ich die möglichen Beobachtungsfehler hier für noch etwas grösser.” (“In fact I hold the possible observation errors here to be somewhat larger still”, this book's translation.) Half the difference of 1.81 and 1.95 is 0.07. The scatter of the three plasmolytic runs alone gives a standard error of 0.03 in the coefficient (a modern estimate from the reported values); it does not include the difference between the methods. No error figure for the other substances was found.
 
-In the German paper van 't Hoff gives no numbers. He writes that the relation can be extended from cane sugar to other dissolved bodies, “die, nach de Vries' physiologischen Untersuchungen bei gleichem Molekülgehalt der Lösungen denselben osmotischen Druck zeigen” (“which, according to de Vries' physiological investigations, show the same osmotic pressure at equal molecular content of the solutions”, this book's translation).[^297-19] The list is invert sugar, malic, tartaric and citric acid, and magnesium malate and sulfate. In the plasmolytic values the claim holds within about 7 per cent against the measured sugar value, or about 6 per cent against the rounded value 2. De Vries's table has a second column, from tissue tension, with sugar 1.84, magnesium malate 1.63 and magnesium sulfate 1.78. There the two magnesium salts lie 11 and 3 per cent below sugar.
+In the German paper van 't Hoff gives no numbers. He writes that the relation can be extended from cane sugar to other dissolved bodies, “die, nach de Vries' physiologischen Untersuchungen bei gleichem Molekülgehalt der Lösungen denselben osmotischen Druck zeigen” (“which, according to de Vries' physiological investigations, show the same osmotic pressure at equal molecular content of the solutions”, this book's translation).[^297-19] The list is invert sugar, malic, tartaric and citric acid, and magnesium malate and sulfate. In the plasmolytic values the claim holds within about 7 percent against the measured sugar value, or about 6 percent against the rounded value 2. De Vries's table has a second column, from tissue tension, with sugar 1.84, magnesium malate 1.63 and magnesium sulfate 1.78. There the two magnesium salts lie 11 and 3 percent below sugar.
 
 #### 6. The vapor pressure: the historical cycles
 
@@ -1877,7 +1877,7 @@ $$W=(\Pi_1-\Pi_2)\,\Delta V=0\quad\Longrightarrow\quad \Pi_1=\Pi_2. \tag{29.374}
 
 $$R_{\rm h}T\ln\frac{1}{1-\delta}\simeq R_{\rm h}T\,\delta. \tag{29.375}$$
 
-The approximation is used because $\delta$ hardly exceeds 0.006; at that value the error is 0.30 per cent. The return through the wall delivers the volume of water times the pressure. With $\sigma$ the specific weight of water, taken equal to that of the solution, and $M$ the molecular weight of the solute,
+The approximation is used because $\delta$ hardly exceeds 0.006; at that value the error is 0.30 percent. The return through the wall delivers the volume of water times the pressure. With $\sigma$ the specific weight of water, taken equal to that of the solution, and $M$ the molecular weight of the solute,
 
 $$\frac{18}{1000\,\sigma}\,\Pi,\qquad \Pi=\frac{iR_{\rm h}T}{V},\qquad V=\frac{0.101\,M}{\sigma}. \tag{29.376}$$
 
@@ -1922,7 +1922,7 @@ Line 4. The integral is about $\bar V_1(p^*-p_v)$. Compared with $RT\ln a_1\appr
 Line 5. From (29.381), with $\bar V_1$ constant at its pure value $V_1$ (approximation 2), $-\ln(p_v/p^*)=\Pi V_1/RT$.
 Line 6. For a dilute solution $\Pi V=n_2RT$ with $V\simeq n_1V_1$ (approximation 3). Hence
 $$-\ln(1-\delta)=\frac{n_2}{n_1},\qquad \delta\simeq\frac{n_2}{n_1}. \tag{29.384}$$
-The second relation is approximation 4. An ideal mixture gives $\delta=n_2/(n_1+n_2)$ exactly. At $\delta=0.043$ the numbers $\delta$ and $-\ln(1-\delta)$ differ by 2.2 per cent.
+The second relation is approximation 4. An ideal mixture gives $\delta=n_2/(n_1+n_2)$ exactly. At $\delta=0.043$ the numbers $\delta$ and $-\ln(1-\delta)$ differ by 2.2 percent.
 Line 7. With $P_{\rm s}$ grams of solute per 100 g of solvent, $n_2/n_1=(P_{\rm s}/M)/(100/M_1)$. Therefore $K_{\rm R}=M\delta/P_{\rm s}=M_1/100$, which is (29.380).
 
 The modern route shows where the vapor's molecular weight enters. The relations (29.382) to (29.384) count one kilogram-molecule of solvent as it exists in the vapor, and $n_1$ is the number of those units in the liquid sample. $M_1$ is therefore fixed by the vapor. A solvent whose vapor molecules are associated must be counted with the associated weight.
@@ -1957,9 +1957,9 @@ $$K_{\rm R}=\frac{f-f'}{fP_{\rm s}}\,M. \tag{29.385}$$
 | acetone | 58 | 0.59 | 0.0102 |
 | methanol | 32 | 0.33 | 0.0103 |
 
-For water the five bodies cane sugar, glucose, tartaric acid, citric acid and urea gave nearly the same lowering, $K_{\rm R}=0.185$. The prediction for $i=1$ is $18/100=0.180$; the difference is 3 per cent. Raoult set mineral substances aside here.
+For water the five bodies cane sugar, glucose, tartaric acid, citric acid and urea gave nearly the same lowering, $K_{\rm R}=0.185$. The prediction for $i=1$ is $18/100=0.180$; the difference is 3 percent. Raoult set mineral substances aside here.
 
-**Inference.** The mean of $K_{\rm R}/M_1$ is 0.01047, about 5 per cent above the 0.0100 of (29.380). The finite concentration does not explain this: an ideal solution of 4 to 5 molecules to 100 has a lowering per molecule of $1/(100+n)$, 0.0096 to 0.0095, which lies 8 to 9 per cent below the mean. This comparison is this book's; it assumes that the ratio was computed at the stated concentration, and it identifies no cause.
+**Inference.** The mean of $K_{\rm R}/M_1$ is 0.01047, about 5 percent above the 0.0100 of (29.380). The finite concentration does not explain this: an ideal solution of 4 to 5 molecules to 100 has a lowering per molecule of $1/(100+n)$, 0.0096 to 0.0095, which lies 8 to 9 percent below the mean. This comparison is this book's; it assumes that the ratio was computed at the stated concentration, and it identifies no cause.
 
 **Uncertainty.** Raoult gives the reading of 0.1 mm for the ether work. He gives no uncertainty for $K_{\rm R}$ or for $K_{\rm R}/M_1$. The range 0.67 to 0.74 is a range across different bodies, not a repetition of one measurement. Van 't Hoff gives none.
 
@@ -2018,7 +2018,7 @@ Approximation 1: $\Delta_{\rm fus}H$ constant, which takes the heat capacities o
 
 $$\ln a_1=-\frac{\Delta_{\rm fus}H\,\Delta_{\rm f}}{R\,T\,T_f}. \tag{29.394}$$
 
-The leading correction for unequal capacities is of the order of $\Delta C_p\Delta_{\rm f}^2/(2RT_f^2)$. Approximation 2: $T\simeq T_f$ in the denominator, which is an error of 0.7 per cent for a depression of 2 K below 273. Approximation 3: a dilute solution with $-\ln a_1=n_2/n_1$, neglecting the change of $a_1$ between $T_f$ and $T$. Then
+The leading correction for unequal capacities is of the order of $\Delta C_p\Delta_{\rm f}^2/(2RT_f^2)$. Approximation 2: $T\simeq T_f$ in the denominator, which is an error of 0.7 percent for a depression of 2 K below 273. Approximation 3: a dilute solution with $-\ln a_1=n_2/n_1$, neglecting the change of $a_1$ between $T_f$ and $T$. Then
 
 $$\Delta_{\rm f}=\frac{RT_f^2}{\Delta_{\rm fus}H}\,\frac{n_2}{n_1}. \tag{29.395}$$
 
@@ -2082,15 +2082,15 @@ $$\ell_{\rm f}=\frac{0.01976\times280.92^2}{117.9}=13.23\ {\rm cal/g}, \tag{29.4
 
 printed 13.2. Van 't Hoff then wrote: “j'ai prié M. Pettersson de vouloir bien déterminer la chaleur latente de congélation du bibromure d'éthylène en lui communiquant la valeur que j'attendais” (“I asked Mr Pettersson to be good enough to determine the latent heat of fusion of ethylene dibromide, telling him the value that I expected”, this book's translation). O. Pettersson, professor at the university of Stockholm, replied on 29 June 1885, on a sample purified by freezing, that the heat given out on solidification did not quite reach 13.2 but lay so close that one could hardly expect better from such a substance. Three experiments gave 13.05, 12.88 and 12.89.[^297-31]
 
-**Measurement equation and uncertainty.** The method and the equation of Pettersson's measurement are not given on the page, and no publication of it was searched for. The three values have mean 12.94 and a standard error of the mean of 0.055 (a modern estimate from the reported values). The mean lies 0.26 below the predicted 13.2, which is 2 per cent.
+**Measurement equation and uncertainty.** The method and the equation of Pettersson's measurement are not given on the page, and no publication of it was searched for. The three values have mean 12.94 and a standard error of the mean of 0.055 (a modern estimate from the reported values). The mean lies 0.26 below the predicted 13.2, which is 2 percent.
 
 **Inference and limits.** This is the one number in these comparisons that was stated before it was measured. The test was not blind: Pettersson knew the expected value. The letter is known here only from the printed extract. The German paper repeats the result, saying that the expected figure was found, “im Mittel 12·94” (“on average 12.94”, this book's translation); there the predicted value is printed as 13, not 13.2.
 
 ### Consequence
 
-For cane sugar three kinds of data give $i$ near 1: the pressures of Pfeffer's cells (within −1.6 to +2.9 per cent of the gas value, or $i$ from 0.99 to 1.03 in the French table), the vapor pressure in water (0.185 against 0.180) and the freezing point (18.5 against 18.7 or 18.9). The same calculation fits the freezing points of five solvents within 6 per cent with no fitted constant. A single predicted heat of fusion was confirmed to 2 per cent.
+For cane sugar three kinds of data give $i$ near 1: the pressures of Pfeffer's cells (within −1.6 to +2.9 percent of the gas value, or $i$ from 0.99 to 1.03 in the French table), the vapor pressure in water (0.185 against 0.180) and the freezing point (18.5 against 18.7 or 18.9). The same calculation fits the freezing points of five solvents within 6 percent with no fitted constant. A single predicted heat of fusion was confirmed to 2 percent.
 
-These comparisons do not all have the same weight. The sugar pressures inherit a 13 per cent difference between two cells. The observed values for three of the other solvents are averages that van 't Hoff formed, and all of them rest on a selection of bodies that Raoult called normal. The isotonic ratios rest on living cells and a chosen reference. The constant $R_{\rm h}$ comes from a gas and was then applied to solutions; it was not fitted to the solutions.
+These comparisons do not all have the same weight. The sugar pressures inherit a 13 percent difference between two cells. The observed values for three of the other solvents are averages that van 't Hoff formed, and all of them rest on a selection of bodies that Raoult called normal. The isotonic ratios rest on living cells and a chosen reference. The constant $R_{\rm h}$ comes from a gas and was then applied to solutions; it was not fitted to the solutions.
 
 The same data raise the next question. In water, Raoult calls 37 the normal molecular lowering, found for the salts of the alkali and alkaline-earth metals and for strong acids and bases, and calls 18.5 “anormal”, the value of organic bodies among others.[^297-32] Van 't Hoff takes 18.5 as the value that the gas analogy predicts. Then the salts are the ones that need explaining, with $i$ near 2 and more. Van 't Hoff had also noted in the Stockholm memoir that Raoult proposed a method of molecular weights on the coincidence of 18.5, “appliquant ainsi la loi d'Avogadro, étendue sur les solutions, que nous exposons ici” (“applying thereby the law of Avogadro, extended to solutions, which we set out here”, this book's translation). §29.8 takes up the factor $i$ and the salts.
 
@@ -2151,7 +2151,7 @@ The second is the lowering of the vapor pressure. With $\delta$ the relative low
 | ZnSO₄ | 161.5 | 0.00125 | 1.12 | 1.13 | 0.98 |
 | CuSO₄ | 159.5 | 0.00114 | 1.02 | 1.02 | 0.98 |
 
-**Data and inference.** The data are vapor pressure and freezing point of dilute aqueous solutions, both taken over from other authors. The inference is $i$ through the two formulas. **Uncertainty.** The memoir gives none, and none is assigned here. The two routes disagree by up to 14 per cent, in this table as in the memoir's nineteen rows (ZnSO₄, 1.12 against 0.98). For sodium chloride the isotonic comparisons give two further values, 1.6 and 1.76, the second marked as from Donders and Hamburger, against 1.89 by freezing. The smaller isotonic value is 15 per cent below the freezing value. For potassium sulfate the value from Donders and Hamburger, 2.73, is 29 per cent above the freezing value, 2.11. The memoir's own judgment is that the values from different ways agree in general and that “les déviations semblent rentrer dans les erreurs d'observation possibles” (“the departures seem to lie within the possible errors of observation”, this book's translation). It gives the freezing route first place for its accuracy and the number of substances.[^298-9] The German paper restricts itself to that route. Since cane sugar obeys Avogadro's law “ganz scharf” (“quite sharply”, this book's translation) and lowers the freezing point by 18.5, it takes for any other body $i=t_{\rm R}/18.5$.[^298-10]
+**Data and inference.** The data are vapor pressure and freezing point of dilute aqueous solutions, both taken over from other authors. The inference is $i$ through the two formulas. **Uncertainty.** The memoir gives none, and none is assigned here. The two routes disagree by up to 14 percent, in this table as in the memoir's nineteen rows (ZnSO₄, 1.12 against 0.98). For sodium chloride the isotonic comparisons give two further values, 1.6 and 1.76, the second marked as from Donders and Hamburger, against 1.89 by freezing. The smaller isotonic value is 15 percent below the freezing value. For potassium sulfate the value from Donders and Hamburger, 2.73, is 29 percent above the freezing value, 2.11. The memoir's own judgment is that the values from different ways agree in general and that “les déviations semblent rentrer dans les erreurs d'observation possibles” (“the departures seem to lie within the possible errors of observation”, this book's translation). It gives the freezing route first place for its accuracy and the number of substances.[^298-9] The German paper restricts itself to that route. Since cane sugar obeys Avogadro's law “ganz scharf” (“quite sharply”, this book's translation) and lowers the freezing point by 18.5, it takes for any other body $i=t_{\rm R}/18.5$.[^298-10]
 
 Not every value in the memoir's summary table of $i$ was measured. The memoir says that some were “déterminées par analogie” (“determined by analogy”, this book's translation). Barium bicarbonate is given 2.66 because barium formate has 2.65 and barium acetate 2.66; magnesium bicarbonate 2.64 from magnesium acetate; calcium bicarbonate 2.56 from barium's 2.66 less a difference of 0.1 seen between chlorides and oxides of calcium and barium; calcium sulfate from magnesium sulfate; mercuric sulfate 0.98 from zinc and copper sulfate.[^298-11] The seven comparisons at the end of this section use several of these.
 
@@ -2286,7 +2286,7 @@ $$\frac{1}{2.56}\ln c_{\rm H_2CO_3}-\ln c_{\rm Ca(HCO_3)_2}={\rm constant}. \tag
 
 The coefficient 0.3906 is printed as 0.39; Schloesing had found 0.37866. For barium, 0.376 against a found 0.38045. For magnesium, 0.379 against 0.37. With every $i=1$ the coefficient is 1 in all three; the memoir prints this as the result of Guldberg and Waage's theory, $x=k\gamma$, with $x$ the pressure of carbonic acid, $\gamma$ the dissolved carbonate and $k$ a constant.[^298-19]
 
-**3. Thomsen: sulfuric acid and sodium nitrate.** For $\mathrm{Na_2SO_4+HNO_3\rightleftarrows NaHSO_4+NaNO_3}$ the printed values are 1.91, 1.94, 1.88 and 1.82. Divided by 1.82, the coefficients are 1.05, 1.07, 1.03 and 1 (the print has 1.06 for the second). For $\mathrm{Na_2SO_4+2HNO_3\rightleftarrows H_2SO_4+2NaNO_3}$ the values give, with 2.06 for sulfuric acid and divided by 1.91, coefficients 1, 2.03, 1.08 and 1.91 (the print has 1.07 for the third). Guldberg and Waage's integers are 1, 1, 1, 1 and 1, 2, 1, 2. The paper calls this nearly the same result, and the factor changes each coefficient by at most about 8 per cent.
+**3. Thomsen: sulfuric acid and sodium nitrate.** For $\mathrm{Na_2SO_4+HNO_3\rightleftarrows NaHSO_4+NaNO_3}$ the printed values are 1.91, 1.94, 1.88 and 1.82. Divided by 1.82, the coefficients are 1.05, 1.07, 1.03 and 1 (the print has 1.06 for the second). For $\mathrm{Na_2SO_4+2HNO_3\rightleftarrows H_2SO_4+2NaNO_3}$ the values give, with 2.06 for sulfuric acid and divided by 1.91, coefficients 1, 2.03, 1.08 and 1.91 (the print has 1.07 for the third). Guldberg and Waage's integers are 1, 1, 1, 1 and 1, 2, 1, 2. The paper calls this nearly the same result, and the factor changes each coefficient by at most about 8 percent.
 
 **4. Ostwald: zinc sulfide and acids.** For $\mathrm{ZnS+2HCl\rightleftarrows H_2S+ZnCl_2}$ take $V$ as the volume that holds a fixed amount of acid and $x$ as the fraction converted. Then $c_{\rm HCl}\propto(1-x)/V$ and $c_{\rm H_2S}=c_{\rm ZnCl_2}\propto x/V$. With $i=1.98$, 1.04 and 2.53, the law reads
 
@@ -2305,7 +2305,7 @@ The table takes the four printed conversions. The third column is the weighted f
 | 4 | 0.0345 | 0.0418 | 0.0357 |
 | 8 | 0.0317 | 0.0413 | 0.0327 |
 
-The weighted function changes by 4 per cent from first to last; the unweighted one changes by 31 per cent.
+The weighted function changes by 4 percent from first to last; the unweighted one changes by 31 percent.
 
 For sulfuric acid the reaction is $\mathrm{ZnS+H_2SO_4\rightleftarrows H_2S+ZnSO_4}$, with one dissolved body on the left and two on the right. With every $i=1$ the law is $c_{\rm H_2S}\,c_{\rm ZnSO_4}/c_{\rm H_2SO_4}={\rm constant}$, that is $x/\sqrt{(1-x)V}={\rm constant}$, and the converted fraction should grow nearly as $\sqrt V$. With $i=2.06$ for the acid, 1.04 for hydrogen sulfide and 0.98 for zinc sulfate, the exponents of the two sides nearly balance, 2.06 against 2.02, and the law is $xV^{0.02}/(1-x)^{1.02}={\rm constant}$: the fraction should hardly depend on $V$. The memoir prints both functions beside the measured conversions.[^298-20] The German paper prints the conversions alone and says that they are nearly constant.[^298-21]
 
@@ -2316,7 +2316,7 @@ For sulfuric acid the reaction is $\mathrm{ZnS+H_2SO_4\rightleftarrows H_2S+ZnSO
 | 8 | 0.024 | 0.00858 | 0.00859 | 0.0256 | 0.0256 |
 | 16 | 0.0241 | 0.0061 | 0.0061 | 0.0262 | 0.0261 |
 
-Recomputed, the unweighted function falls by a factor of 2.8 from $V=2$ to $V=16$. The weighted one rises by 6 per cent. The measured $x$ themselves differ by less than 2 per cent. The first printed value of the unweighted function, 0.0196, does not follow from its own formula, which gives 0.0170.
+Recomputed, the unweighted function falls by a factor of 2.8 from $V=2$ to $V=16$. The weighted one rises by 6 percent. The measured $x$ themselves differ by less than 2 percent. The first printed value of the unweighted function, 0.0196, does not follow from its own formula, which gives 0.0170.
 
 The memoir adds a case that the German paper does not print: Ostwald's measurements on calcium oxalate with nitric, hydrochloric and sulfuric acid (pp. 33–34). There it writes the law as $xV^{C}/(1-x)^{1+C}={\rm constant}$, with a number $C$ (not a concentration) fixed by the values of $i$: $+0.18$, $+0.06$ and $-0.1$. The measured conversions at the two ends of each series are 0.0833 and 0.0512 ($V=0.2$ and 8), 0.0517 and 0.049 ($V=0.2$ and 8), and 0.035 and 0.0457 ($V=2$ and 16). The sign of $C$ agrees with the direction of the change in all three. The memoir calls this “un rapprochement assez frappant, quoique de nature qualitative seulement” (“a rather striking agreement, although only of a qualitative kind”, this book's translation).[^298-22]
 
@@ -2340,7 +2340,7 @@ a coefficient 1.40 against a found 1.58. With every $i=1$ the coefficient is $2/
 | 6 | 0.49 | 1 | 0.438 | +12 % | ammonium sulfate (unlisted) |
 | 7 | 1.401 | 0.667 | 1.58 | −11 % | mercuric sulfate |
 
-The paper concludes that “Im allgemeinen ist also auf eine sehr befriedigende Übereinstimmung hinzuweisen” (“in general, then, a very satisfactory agreement can be noted”, this book's translation); the memoir had already found “partout concordance satisfaisante” (“everywhere a satisfactory agreement”, this book's translation).[^298-25] In the five comparisons of the table the weighted coefficient lies within 12 per cent of the found one. The coefficient with every $i=1$ is 2.3 to 2.7 times the found one in the first four and 0.42 times it in the last. In the barium sulfate and Thomsen cases the two laws differ by at most 14 per cent in a coefficient. Each of the five comparisons of the table depends on at least one value of $i$ that the memoir obtained by analogy or does not list. The two zinc sulfide series use no value from the memoir's list of analogies, and in both the weighted function changes by at most 6 per cent along the series, while the unweighted one changes by 31 per cent in one series and by a factor of 2.8 in the other.
+The paper concludes that “Im allgemeinen ist also auf eine sehr befriedigende Übereinstimmung hinzuweisen” (“in general, then, a very satisfactory agreement can be noted”, this book's translation); the memoir had already found “partout concordance satisfaisante” (“everywhere a satisfactory agreement”, this book's translation).[^298-25] In the five comparisons of the table the weighted coefficient lies within 12 percent of the found one. The coefficient with every $i=1$ is 2.3 to 2.7 times the found one in the first four and 0.42 times it in the last. In the barium sulfate and Thomsen cases the two laws differ by at most 14 percent in a coefficient. Each of the five comparisons of the table depends on at least one value of $i$ that the memoir obtained by analogy or does not list. The two zinc sulfide series use no value from the memoir's list of analogies, and in both the weighted function changes by at most 6 percent along the series, while the unweighted one changes by 31 percent in one series and by a factor of 2.8 in the other.
 
 
 <figure id="fig29-28" class="fig drawn">
@@ -2425,7 +2425,7 @@ A letter can change its meaning from one section to another.
 |---|---|
 | $\Sigma F$, $\Sigma Q$, $Q_1$, $q_{ab}$, $A$ | Total work of a cycle; heat taken in (not the concentration quotient); heat of one stroke; his letter for $J$. |
 | $a$, $b$, $c$, $d$, $AB$, $af$ | Points and lengths of the diagram of the narrow cycle. |
-| $A$, $B$, $C'$, $C''$, $c$, $C$, $C_i$, $r$ | Two vessels; concentrations of gas and solution; the common ratio of two concentrations. $C$ is also the concentration in per cent in Pfeffer's table. |
+| $A$, $B$, $C'$, $C''$, $c$, $C$, $C_i$, $r$ | Two vessels; concentrations of gas and solution; the common ratio of two concentrations. $C$ is also the concentration in percent in Pfeffer's table. |
 | $P$, $p$, $v$, $V$, $l$ | His pressures of solution or gas; volumes per unit weight; his natural logarithm. |
 | $p_{\rm sol}$, $P_{\rm ext}$, $\Lambda$, $\varepsilon$, $c_{\rm in}$, $c_{\rm fin}$ | Pressure in the solution; excess load; constant of the wall; pressure difference; initial and final concentrations. |
 | $\Omega$, $S'$, $E'$, $\beta$, $\phi$ | Potential and entropy of the open contents; its energy account; a constant; an unknown function. |
@@ -2482,7 +2482,7 @@ A letter can change its meaning from one section to another.
 - **Uncertainties.** No uncertainty from van 't Hoff was found for the comparisons of the pressure of sugar, the vapor pressure and the freezing point. None was found from Raoult for the molecular lowering or its means, and none from de Vries apart from a remark on sugar. None is printed for any value of the factor $i$.
 - **Sources behind the heats of fusion.** Berthelot's and Pettersson's measurements of the heats of fusion and the source of the value 79 calories per gram for water were not opened. Pettersson's own publication of the heat of fusion of ethylene dibromide was not searched for.
 - **Means not recomputed.** The mean lowerings used for acetic acid and benzene were not recomputed from Raoult's tables, and Raoult's notes in volumes 94 to 101 of the *Comptes rendus* and his memoir in volume (5) 28 of the *Annales de chimie et de physique* were not read.
-- **The meaning of "1 per cent".** No recipe was found that fixes how Pfeffer prepared a 1 per cent sugar solution.
+- **The meaning of "1 per cent".** No recipe was found that fixes how Pfeffer prepared a 1 percent sugar solution.
 - **Printed values that do not follow.** No printed correction was found for the density of hydrogen (0.08956 against 0.08958), for the figure 846.05, or for the table entry 1.01 for sugar.
 - **Arrhenius's letter.** The sentence of 1887 that reports it gives no date and none of its wording, and the original was not opened. A date and a sentence reported in a later study were not checked at first hand and are not used here.
 - **Order of two publications.** The circulation days of the Dutch article and of the Stockholm memoir were not found, so no order of priority between them is claimed.
@@ -2523,7 +2523,7 @@ Each problem states its data and assumptions. All numerical data are chosen for 
 
 (c) The rate is $dy/dt=-4k_-(y-y_{\rm e})(y-y_{\rm m})$. Partial fractions give
 $$\frac{1}{(y-y_{\rm e})(y-y_{\rm m})}=\frac{1}{y_{\rm e}-y_{\rm m}}\left(\frac1{y-y_{\rm e}}-\frac1{y-y_{\rm m}}\right).$$
-Since $4k_-(y_{\rm e}-y_{\rm m})=\lambda$, integration from $y(0)=0$ gives $(y-y_{\rm e})/(y-y_{\rm m})=(y_{\rm e}/y_{\rm m})e^{-\lambda t}\equiv s$. Solving for $y$ gives $y=(y_{\rm e}-y_{\rm m}s)/(1-s)$. At 1 s, $y=0.16561$ mol/L, so $c_{\rm A}=0.83439$ and $c_{\rm B}=0.33122$ mol/L. That is 55.8 per cent of the final conversion.
+Since $4k_-(y_{\rm e}-y_{\rm m})=\lambda$, integration from $y(0)=0$ gives $(y-y_{\rm e})/(y-y_{\rm m})=(y_{\rm e}/y_{\rm m})e^{-\lambda t}\equiv s$. Solving for $y$ gives $y=(y_{\rm e}-y_{\rm m}s)/(1-s)$. At 1 s, $y=0.16561$ mol/L, so $c_{\rm A}=0.83439$ and $c_{\rm B}=0.33122$ mol/L. That is 55.8 percent of the final conversion.
 
 (d) Here $\Delta\nu=+1$ and $K_p=K_c(c^\circ RT/p^\circ)$. With $c^\circ=1000$ mol/m³ the factor is $8.31446\times300\times1000/10^5=24.943$, so $K_p=0.500\times24.943=12.47$.
 
@@ -2533,7 +2533,7 @@ Since $4k_-(y_{\rm e}-y_{\rm m})=\lambda$, integration from $y(0)=0$ gives $(y-y
 
 (c) $\ln(K_{p2}/K_{p1})=3.01635$, and $R$ times this over $1/T_1-1/T_2$ is 52,667 J/mol. Since $\Delta H=\Delta U+RT$ for $\Delta\nu=1$, the integral of $\Delta H/(RT^2)$ is
 $$R\ln\frac{K_{p2}}{K_{p1}}=\Delta U\left(\frac1{T_1}-\frac1{T_2}\right)+R\ln\frac{T_2}{T_1}.$$
-The result is therefore $\Delta U+R\bar T$, with $\bar T=\ln(T_2/T_1)/(1/T_1-1/T_2)=323.72$ K. It is the enthalpy at $\bar T$, and $R\bar T=2{,}692$ J/mol. Using it for $\Delta U$ overstates $\Delta U$ by 5.4 per cent.
+The result is therefore $\Delta U+R\bar T$, with $\bar T=\ln(T_2/T_1)/(1/T_1-1/T_2)=323.72$ K. It is the enthalpy at $\bar T$, and $R\bar T=2{,}692$ J/mol. Using it for $\Delta U$ overstates $\Delta U$ by 5.4 percent.
 
 (d) $K_c(325)=K_1\exp[(\Delta U/R)(1/300-1/325)]=0.01868$.
 
@@ -2561,7 +2561,7 @@ For a constant $\bar V_1$, $\mu_1^*(T,p_0+\Pi)=\mu_1^*(T,p_0)+\bar V_1\Pi$. So $
 
 (c) Write $\rho=\bar V_2/\bar V_1=11.62$. Per mole of solution, $V=(1-x)\bar V_1+x\bar V_2=\bar V_1[1+(\rho-1)x]$, so $c_2=x/V=(x/\bar V_1)[1-(\rho-1)x+O(x^2)]$. Also $\Pi=(RT/\bar V_1)x[1+x/2+O(x^2)]$. The ratio is $\Pi/(c_2RT)=1+(\rho-\tfrac12)x+O(x^2)=1.0993$. Most of the excess comes from the volume of the solute molecules.
 
-(d) If $\bar V_1$ changes with pressure as $\bar V_1(p_0)[1-\kappa_Tu]$, the integral over the excess pressure $u$ becomes $\bar V_1\Pi(1-\kappa_T\Pi/2)$. The relative effect on $\Pi$ is $\kappa_T\Pi/2=2.8\times10^{-4}$, far smaller than the 10 per cent of (c).
+(d) If $\bar V_1$ changes with pressure as $\bar V_1(p_0)[1-\kappa_Tu]$, the integral over the excess pressure $u$ becomes $\bar V_1\Pi(1-\kappa_T\Pi/2)$. The relative effect on $\Pi$ is $\kappa_T\Pi/2=2.8\times10^{-4}$, far smaller than the 10 percent of (c).
 
 **Solution 29.7.** (a) At the freezing point of the solution the solvent has the same chemical potential in the solid and in the liquid. Write $\Delta\mu^*(T)$ for the chemical potential of the pure liquid less that of the pure solid. It vanishes at $T_{\rm f}$, so there $\Delta_{\rm fus}H=T_{\rm f}\Delta_{\rm fus}S$, with $\Delta_{\rm fus}H=150\times100=15{,}000$ J/mol. Since $d\Delta\mu^*/dT=-\Delta_{\rm fus}S$, the slope at $T_{\rm f}$ is $-\Delta_{\rm fus}H/T_{\rm f}$. In the solution the liquid potential is lower by $-RT\ln(1-x)$, nearly $RTx$. Balance at $T=T_{\rm f}-\Delta_{\rm f}$ is $\Delta\mu^*(T)+RT\ln(1-x)=0$, which to first order reads $(\Delta_{\rm fus}H/T_{\rm f})\Delta_{\rm f}=RT_{\rm f}x$. For $m$ moles of solute in 1 kg of solvent, $x\simeq mM_1/1000$, with $M_1$ in g/mol. Since $\Delta_{\rm fus}H=150M_1$,
 $$\Delta_{\rm f}=\frac{RT_{\rm f}^2}{1000\times150}\,m=K_{\rm f}m,\qquad K_{\rm f}=4.989\ \mathrm{K\,kg/mol}.$$
@@ -2569,9 +2569,9 @@ One gram in 100 g of solvent is $10/M_2$ mol per kg, so $t_{\rm R}=M_2\Delta_{\r
 
 (b) Two grams in 100 g give $\Delta_{\rm f}=2.00\,t_{\rm R}/M_2$, so $M_2=49.88676\times2.00/0.90\approx110.86$ g/mol.
 
-(c) The amounts per 100 g are $n_2=2.00/110.86=0.018041$ mol and $n_1=1$ mol, so $x=0.017721$. With constant $\Delta_{\rm fus}H$, the relation $d(\Delta\mu^*/T)/dT=-\Delta_{\rm fus}H/T^2$ and $\Delta\mu^*(T_{\rm f})=0$ give $\Delta\mu^*(T)/T=\Delta_{\rm fus}H(1/T-1/T_{\rm f})$. Exact balance then reads $\ln(1-x)=-(\Delta_{\rm fus}H/R)(1/T-1/T_{\rm f})$. Solving for $T$ gives the depression $T_{\rm f}-T=0.88933$ K. The dilute formula gave 0.90 K for this substance, so it is 1.2 per cent too large.
+(c) The amounts per 100 g are $n_2=2.00/110.86=0.018041$ mol and $n_1=1$ mol, so $x=0.017721$. With constant $\Delta_{\rm fus}H$, the relation $d(\Delta\mu^*/T)/dT=-\Delta_{\rm fus}H/T^2$ and $\Delta\mu^*(T_{\rm f})=0$ give $\Delta\mu^*(T)/T=\Delta_{\rm fus}H(1/T-1/T_{\rm f})$. Exact balance then reads $\ln(1-x)=-(\Delta_{\rm fus}H/R)(1/T-1/T_{\rm f})$. Solving for $T$ gives the depression $T_{\rm f}-T=0.88933$ K. The dilute formula gave 0.90 K for this substance, so it is 1.2 percent too large.
 
-(d) $W=150/4.184=35.851$ cal/g, so $0.02\,T^2/W=0.02\times90000/35.851=50.21$. The difference from 49.89 is 0.6 per cent and comes from rounding $R$, 1.987 cal/(mol K), to 2.
+(d) $W=150/4.184=35.851$ cal/g, so $0.02\,T^2/W=0.02\times90000/35.851=50.21$. The difference from 49.89 is 0.6 percent and comes from rounding $R$, 1.987 cal/(mol K), to 2.
 
 (e) The ideal value for formula mass 111 is $\Delta_{\rm f}=1.00\times t_{\rm R}/111=0.449$ K. The observed 0.80 K gives $i=0.80\times111/49.89=1.78$.
 
@@ -2809,13 +2809,13 @@ From the first state, $\ln(c_{\rm A}'/0.010)=2\,[1.8\ln2.5-4\times0.030]=3.059$,
 
 [^297-9]: Type D. [Pfeffer, pp. 25–27](https://archive.org/download/b28095649/b28095649.pdf#page=37) and p. 110. The two heads are on p. 27.
 
-[^297-10]: Type D. [Pfeffer, p. 25](https://archive.org/download/b28095649/b28095649.pdf#page=37) (error bound); [p. 80](https://archive.org/download/b28095649/b28095649.pdf#page=92) (“nur unter sich vergleichbar”), [p. 81](https://archive.org/download/b28095649/b28095649.pdf#page=93) and p. 110 (the two cells, at 13.6 to 16.1 degrees). Table 9 also gives a printed relative value 2.65 for 2.74 per cent sugar that does not follow from its own head of 151.8 cm (2.84 follows); these concentration rows are not used in the comparison of 1887. The [Stockholm memoir, p. 9](https://archive.org/details/svenskavetenskap21kung2/page/n540/mode/1up), uses them for the proportionality of pressure to concentration.
+[^297-10]: Type D. [Pfeffer, p. 25](https://archive.org/download/b28095649/b28095649.pdf#page=37) (error bound); [p. 80](https://archive.org/download/b28095649/b28095649.pdf#page=92) (“nur unter sich vergleichbar”), [p. 81](https://archive.org/download/b28095649/b28095649.pdf#page=93) and p. 110 (the two cells, at 13.6 to 16.1 degrees). Table 9 also gives a printed relative value 2.65 for 2.74 percent sugar that does not follow from its own head of 151.8 cm (2.84 follows); these concentration rows are not used in the comparison of 1887. The [Stockholm memoir, p. 9](https://archive.org/details/svenskavetenskap21kung2/page/n540/mode/1up), uses them for the proportionality of pressure to concentration.
 
 [^297-11]: Type D. [*Zeitschrift* 1, p. 493](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n498/mode/1up). The difference column is this book's.
 
 [^297-12]: Type D. The reading 50.5 mm is on [*Zeitschrift* 1, p. 482](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1887_1/page/n487/mode/1up) and in the introductory passages of the two French texts ([*Archives* p. 247](https://archive.org/details/archivesneerland2018baum/page/n280/mode/1up), [Stockholm p. 8](https://archive.org/details/svenskavetenskap21kung2/page/n539/mode/1up)); 505 mm is on [*Archives* p. 272](https://archive.org/details/archivesneerland2018baum/page/n305/mode/1up) and [Stockholm p. 23](https://archive.org/details/svenskavetenskap21kung2/page/n554/mode/1up). Pfeffer's table gives 50.5 cm.
 
-[^297-13]: Type D. [Pfeffer, pp. 26–27](https://archive.org/download/b28095649/b28095649.pdf#page=38): a solution “nach Gewichtsprocenten hergestellte” (“made by weight per cent”) with its content “in der Gewichtseinheit” (“in the unit of weight”, both this book's translation). The reading as per 100 g of solution and the computation of 1.0 per cent are this book's. The inference of this book is Type H.
+[^297-13]: Type D. [Pfeffer, pp. 26–27](https://archive.org/download/b28095649/b28095649.pdf#page=38): a solution “nach Gewichtsprocenten hergestellte” (“made by weight per cent”) with its content “in der Gewichtseinheit” (“in the unit of weight”, both this book's translation). The reading as per 100 g of solution and the computation of 1.0 percent are this book's. The inference of this book is Type H.
 
 [^297-14]: Type D. [*Archives* 20, pp. 272–273](https://archive.org/details/archivesneerland2018baum/page/n305/mode/1up). The page prints 1,01 for 13.7 degrees.
 

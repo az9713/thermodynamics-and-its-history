@@ -25,3 +25,4 @@ a.pair{font:500 1rem/1.6 system-ui,sans-serif;display:inline-block;margin:0 .4re
 .study td,.study th{border:0;padding:.2rem 0}
 .study tr{padding:.7rem 0;border-bottom:1px solid #475569}
 }
+p.lead{font:normal clamp(1.22rem,3.2vw,1.55rem)/1.45 Georgia,serif;color:#f8fafc;text-align:left;text-wrap:pretty;margin:1rem 0}

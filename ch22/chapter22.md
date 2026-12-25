@@ -14,7 +14,15 @@
 
 ### The question of the chapter
 
-Chapter 21 ends with a book of 1864 by Lothar Meyer that states a result of Clausius: at one temperature two gases have the same mean living force, so the mean speeds are as the inverse square roots of the molecular weights; the step from the mean of the squares of the speeds to the mean of the speeds holds only if the two gases have the same spread of speeds, and the page gives no spread. This chapter goes back 348 days from the congress of Karlsruhe (Monday 3 September 1860) to Wednesday 21 September 1859<!-- code: code/ch22/units.py §1 --> and asks: how are the speeds of the molecules of a gas distributed, and can a measurement test it? The prints give four things under that question. In January 1860 Maxwell prints a law for the spread of the speeds (Prop. IV of Part I) from one sentence about independence; the mean living force is the same for two kinds of particles (Props. V and VI); the mean path has a factor $\sqrt{2}$ where Clausius has $4/3$; and the friction of a gas does not depend on its density (Prop. XIII), a result that Maxwell calls "very startling" and that he first states in a private letter of 30 May 1859. Clausius answers in a letter dated 25 April 1860, printed in June 1860, and again in 1862. Maxwell measures the friction of air in 1865, reads the result on 8 February 1866, compares it with Meyer's value, and prints a second paper in 1867 that says that his first assumption "may appear precarious" and replaces it. Nine sections add one group of documents each:[^220-3]
+How widely do molecular speeds vary in a gas at one temperature? Can a measurement of friction test the proposed distribution?
+
+In 1864 Lothar Meyer quoted Clausius’s result that two gases at the same temperature have the same mean living force per molecule. This fixes a ratio of root mean square speeds. To infer the same ratio for mean speeds, one must also know how the speeds are distributed.
+
+The printed paper dates Maxwell’s presentation to 21 September 1859, 348 days before the Karlsruhe congress opened on 3 September 1860.<!-- code: code/ch22/units.py §1 -->
+
+In January 1860 Maxwell derives a law of speeds from an assumption about independence (Prop. IV of Part I). He finds the same mean living force for two kinds of particles (Props. V and VI). For the mean path he obtains a factor $\sqrt{2}$ where Clausius has $4/3$. His model predicts that the viscosity of a dilute gas is independent of density (Prop. XIII), a result that Maxwell calls "very startling" and that he first states in a private letter of 30 May 1859.
+
+Clausius answers in a letter dated 25 April 1860, printed in June 1860, and again in 1862. Maxwell measures the friction of air in 1865, reads the result on 8 February 1866, compares it with Meyer's value, and prints a second paper in 1867 that says that his first assumption "may appear precarious" and replaces it. Nine sections trace the debate.[^220-3]
 
 - 22.1: Aberdeen, Wednesday 21 September 1859, and Part I of January 1860: the law of speeds, the equal living force, the path.
 - 22.2: Clausius's letter of Wednesday 25 April 1860, and Parts II and III of July 1860.

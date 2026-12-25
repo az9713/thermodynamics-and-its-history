@@ -22,7 +22,11 @@
 
 ### The question of the chapter
 
-Chapter 18 ends with a paper of 24 April 1865 in which Clausius writes that he will not go into the applications of two equations, because they are treated at length in his first papers and in the paper on steam engines. The question of chapter 19 is: what does the theory of heat say about a real steam engine, and what does each print do about it? The prints give three different things under that question. Clausius computes the work of a steam engine from two statements and gives no ratio of work to heat and no test against a measured engine. Rankine states the efficiency of a closed cycle, tests two engines of 1859 with a number, and divides by a different quantity in 1854 and in 1859. Hirn measures the heat and the work of an engine and states a result that the two authors answer in print. Ten episodes add one document group each:[^190-3]
+How much work should a steam engine deliver, and how can we test that prediction on a working engine?
+
+In his paper of 24 April 1865, Clausius directs readers to his earlier work for applications of two equations. His steam-engine paper calculates work but gives neither a ratio of work to heat nor a comparison with a measured engine.
+
+Rankine gives the efficiency of a closed cycle and tests his predictions against two engines in 1859. His choice of denominator changes between 1854 and 1859. Hirn measures both heat and work. His results prompt replies from Clausius and Rankine. The ten sections follow the exchange.[^190-3]
 
 - 19.1: Pambour's Equation (A) of 1839; Rankine's sentence that his equation corresponds with it; the numbers that Rankine puts beside Pambour's (1853); the Old Ford trial.
 - 19.2: Thursday 9 June 1853: patent No. 1416 of Napier and Rankine, a hot-air engine; the patent of 1854 for electrical conductors, which is not for an engine.

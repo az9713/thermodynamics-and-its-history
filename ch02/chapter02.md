@@ -13,9 +13,9 @@
 
 ### The question of the chapter
 
-How much load can fire lift with the weight of the atmosphere, and at what cost?
+How can a fire make the atmosphere lift a load? How much fuel does each lift cost?
 
-In 1673 Huygens wrote that the air on a piston gives "la pression d'un cylindre de vif argent de mesme g[rosseur] et de 27½ pouces de haut", but that his powder "y laisse tousjours e[nviron] ⅙ de l'air" (modern edition; letters in brackets supplied by the editors or the reader. Translation by this book: "the pressure of a cylinder of quicksilver of the same thickness and 27½ pouces high"; "always leaves about ⅙ of the air in it").[^20-4] In 1688 Papin calculated that a fifth of the air left gives only "subduplum", half the effect.[^20-5] In 1690 he put water in place of the powder and gave his paper the title "Nova methodus ad vires motrices validissimas levi pretio comparandas" (translation by this book: "A new method to obtain very great moving forces at a low price"); its load was "bis mille libras" on a tube of one foot, "Notum enim est" ("for it is known").[^20-6] Savery wrote in 1702 that the coal of his engine "cannot easily be ascertained".[^20-7] Desaguliers printed in 1744 that Newcomen and Calley were "not being either Philosophers to understand the Reasons, or Mathematicians enough, to calculate the Powers".[^20-8] In 1759 Smeaton defined power as "the weight raised ... multiplied by the height to which it can be raised in a given time".[^20-9]
+In 1673 Huygens compared the pressure of air on a piston with the pressure of a column of mercury. He described it as "la pression d'un cylindre de vif argent de mesme g[rosseur] et de 27½ pouces de haut". He added that his powder "y laisse tousjours e[nviron] ⅙ de l'air" (modern edition; letters in brackets supplied by the editors or the reader. Translation by this book: "the pressure of a cylinder of quicksilver of the same thickness and 27½ pouces high"; "always leaves about ⅙ of the air in it").[^20-4] In 1688 Papin calculated that a fifth of the air left gives only "subduplum", half the effect.[^20-5] In 1690 he put water in place of the powder and gave his paper the title "Nova methodus ad vires motrices validissimas levi pretio comparandas" (translation by this book: "A new method to obtain very great moving forces at a low price"); its load was "bis mille libras" on a tube of one foot, "Notum enim est" ("for it is known").[^20-6] Savery wrote in 1702 that the coal of his engine "cannot easily be ascertained".[^20-7] Desaguliers printed in 1744 that Newcomen and Calley were "not being either Philosophers to understand the Reasons, or Mathematicians enough, to calculate the Powers".[^20-8] In 1759 Smeaton defined power as "the weight raised ... multiplied by the height to which it can be raised in a given time".[^20-9]
 
 The chapter follows one object in all these documents: a vessel with the weight of the atmosphere on one side and a gas or vapour made by fire on the other. It settles what load each author printed and how far each printed number lies from his own data. It does not settle the cost. No document of the chapter gives water raised to a stated height per measure of coal in English units: Switzer (1729) gives 1248 hogsheads in 24 hours for "a Bushel at most" of coal, but no height. The one complete ratio in print (Bélidor, 1739) is in French units, for which the sources give no conversion.[^20-10] The chapter ends with the question in the form "how much water raised how high per bushel of coal?", which chapter 4 takes up.
 
@@ -2628,7 +2628,7 @@ Every number of the solutions is recomputed by the script of the problems; the s
 
 [^20-5]: Papin, ["Excerpta ex ... litteris ... de Novo Pulveris Pyrii usu"](https://archive.org/details/s1id13206540/page/n525), *Acta Eruditorum*, September 1688, p. 499 (archive.org `s1id13206540`, leaf 526; IMG). Type D. 2:L-P7.
 
-[^20-6]: Papin, ["Nova methodus ad vires motrices validissimas levi pretio comparandas"](https://archive.org/details/s1id13206560/page/n435), *Acta Eruditorum*, August 1690, p. 410 (title) and p. 412 (archive.org `s1id13206560`, leaves 436 and 440; IMG; p. 412 seen also by the main agent, CH02-PLAN, top). Type D. 2:L-P1, 2:L-P4. The title is quoted as printed in capitals and small capitals: "NOVA METHODUS AD Vires Motrices validissimas levi pretio comparandas".
+[^20-6]: Papin, ["Nova methodus ad vires motrices validissimas levi pretio comparandas"](https://archive.org/details/s1id13206560/page/n435), *Acta Eruditorum*, August 1690, p. 410 (title) and p. 412 (archive.org `s1id13206560`, leaves 436 and 440; IMG; p. 412 also checked on the image). Type D. 2:L-P1, 2:L-P4. The title is quoted as printed in capitals and small capitals: "NOVA METHODUS AD Vires Motrices validissimas levi pretio comparandas".
 
 [^20-7]: [T. Savery, *The Miners Friend; or, an Engine to Raise Water by Fire*](https://archive.org/details/bim_eighteenth-century_the-miners-friend-or-a_savery-thomas_1702/page/n47) (London: S. Crouch, 1702), pp. 35 to 36 (archive.org `bim_eighteenth-century_the-miners-friend-or-a_savery-thomas_1702`; IMG). Type D. 2:E13.
 
@@ -2650,7 +2650,7 @@ Every number of the solutions is recomputed by the script of the problems; the s
 
 [^21-6]: Christiaan Huygens to H. Oldenburg, "A Paris ce 11 Juillet 1675", letter N° 2040 in [*Œuvres complètes de Christiaan Huygens*, tome VII](https://archive.org/details/oeuvrescomplte07huyg/page/n512) (La Haye, 1897), pp. 477 to 478 (archive.org `oeuvrescomplte07huyg`, leaves 525 and 526; IMG of the modern edition, read by the writer of this episode, 2026-12-11; the original is at the Royal Society, London, by the editors' heading). Type D in a modern edition. Tie T1 of REPORT 7.4; ledger 2:L-V2-5. The address "dans la bibliotheque du Roy" is on Oldenburg's letter N° 2044, p. 483 (leaf 531; IMG). REPORT 7.4 had this sentence from the OCR only ("rest of the sentence not copied"); the image gives it in full.
 
-[^21-7]: D. Papin, ["Excerpta ex viri clarissimi, Dionysii Papini, Mathematum in Academia Marpurgensi Professoris Publici, litteris ad ---- de Novo Pulveris Pyrii usu"](https://archive.org/details/s1id13206540/page/n527), *Acta Eruditorum*, September 1688, pp. 497 to 501, here p. 501 (archive.org `s1id13206540`, leaf 528; IMG; seen also by the main agent, CH02-PLAN, top). Type D for the paper of 1688; for the years 1673 to 1675 it is a recollection, type R. Ledger 2:L-P8.
+[^21-7]: D. Papin, ["Excerpta ex viri clarissimi, Dionysii Papini, Mathematum in Academia Marpurgensi Professoris Publici, litteris ad ---- de Novo Pulveris Pyrii usu"](https://archive.org/details/s1id13206540/page/n527), *Acta Eruditorum*, September 1688, pp. 497 to 501, here p. 501 (archive.org `s1id13206540`, leaf 528; IMG; also checked on the image). Type D for the paper of 1688; for the years 1673 to 1675 it is a recollection, type R. Ledger 2:L-P8.
 
 [^21-8]: [*Œuvres complètes de Christiaan Huygens*, tome XXII](https://www.dbnl.org/tekst/huyg003oeuv22_01/huyg003oeuv22_01_0109.php) (La Haye, 1950): manuscript of 10 Feb. 1673 (Manuscrit D pp. 327 to 329; OC pp. 240 to 243); text of March 1673 (Manuscrit D pp. 325 to 326; OC p. 244 and following); note of April 1673 (Chartae mechanicae f. 111); text of 26 Aug. 1673 (Chartae mechanicae ff. 88 to 89; OC pp. 248 to 250); trial of 23 Dec. 1673 (OC page not recorded). Read as a transcription of the modern edition through DBNL (`huyg003oeuv22_01_0109`), not on a page image. Type D in a modern edition; the dates are the editors' (type R). Ledger 2:L-P14, 2:L-P15. The editors write of the text of 26 Aug. 1673: "C'est apparemment d'après ce manuscrit que fut publiè en 1693". That Papin is not named in these passages: REPORT 7.1, section 4.
 
@@ -2702,7 +2702,7 @@ Every number of the solutions is recomputed by the script of the problems; the s
 
 [^23-8]: [Papin 1688](https://archive.org/details/s1id13206540/page/n526), p. 500 (`s1id13206540`, leaf 527; IMG, read again for this episode). Type D. 2:L-P9. REPORT 7.1, page map P1688, p. 500 (E-line 12019 to 12024).
 
-[^23-9]: [Papin 1688](https://archive.org/details/s1id13206540/page/n527), p. 501 (`s1id13206540`, leaf 528; IMG, read by the main agent, CH02-PLAN, top; not read again for this episode). Type D. 2:L-P8; tie Papin–Huygens (employment) and Colbert as witness (REPORT 7.1, section 6).
+[^23-9]: [Papin 1688](https://archive.org/details/s1id13206540/page/n527), p. 501 (`s1id13206540`, leaf 528; IMG, read on the image; no second reading). Type D. 2:L-P8; tie Papin–Huygens (employment) and Colbert as witness (REPORT 7.1, section 6).
 
 [^23-10]: D. Papin, ["Nova methodus ad vires motrices validissimas levi pretio comparandas"](https://archive.org/details/s1id13206560/page/n435), *Acta Eruditorum*, August 1690, p. 410 (archive.org `s1id13206560`, leaf 436; IMG, read for this episode). Type D. 2:L-P6. The 2000 libras: same paper, p. 412 (leaf 440; IMG), 2:L-P4.
 
@@ -2712,7 +2712,7 @@ Every number of the solutions is recomputed by the script of the problems; the s
 
 [^23-13]: [assumption] Apothecaries' weight: 1 ounce = 8 drachms = 480 grains, so half an ounce = 240 grains (modern reference: NIST Handbook 44, Appendix C, table of apothecaries units). The sources of this chapter give no grana per semuncia (REPORT 7.1, section 9). Huygens's note in [OC XXII](https://www.dbnl.org/tekst/huyg003oeuv22_01/huyg003oeuv22_01_0109.php) gives a drachme as ⅛ of an once (footnote citing OC XXI p. 220; modern edition), which agrees with 8 drachms to the ounce but gives no grains.
 
-[^23-14]: [Papin 1688](https://archive.org/details/s1id13206540/page/n527), p. 501, editors' note in italics (`s1id13206540`, leaf 528; IMG by the agent of REPORT 7.1, page map P1688, p. 501, E-line 12030; not read again for this episode). Type D. No ledger row.
+[^23-14]: [Papin 1688](https://archive.org/details/s1id13206540/page/n527), p. 501, editors' note in italics (`s1id13206540`, leaf 528; IMG for report 7.1, page map P1688, p. 501, E-line 12030; no second reading). Type D. No ledger row.
 
 [^23-15]: ["Additamentum ad disquisitionem Dn. Papini de novo pyrii pulveris usu"](https://archive.org/details/s1id13206540/page/n672), *Acta Eruditorum*, December 1688, pp. 643 to 646, Tab. XIII (`s1id13206540`, leaves 673 to 678): headings IMG, body OCR (REPORT 7.1, section 2, P1688; E-line 11888, 12033). Type D. No ledger row. The numbers of the body (OCR) are not used.
 
@@ -2722,13 +2722,13 @@ Every number of the solutions is recomputed by the script of the problems; the s
 
 [^24-2]: D. Papin to C. Huygens, Marburg, 20/10 Aug. 1690, N° 2608, in [*Œuvres complètes de Christiaan Huygens*, tome IX](https://archive.org/details/oeuvrescomplte09huyguoft) (La Haye, 1901), pp. 465 to 466; original at Leiden, collection Huygens; also in [Gerland 1881](https://archive.org/details/leibnizensundhu00leibgoog), p. 154 (archive.org `oeuvrescomplte09huyguoft`, leaves 479 to 480; IMG of the modern edition, read for this episode; REPORT 7.1 and the ledger had OCR only). Type D in a modern edition. 2:L-V2-4; tie event T3 of REPORT 7.4. The edition spells "vne", "vuide", "ell'a" as printed.
 
-[^24-3]: Editors' notes 1, 4 and 5 to N° 2608, [*Œuvres complètes* IX](https://archive.org/details/oeuvrescomplte09huyguoft), pp. 465 to 466 (same leaves; IMG of the edition). Type H. Note 4 quotes [Papin 1688](https://archive.org/details/s1id13206540/page/n527) p. 501 as "ad ejusdem molimina"; the page of 1688 prints "ad ejusmodi molimina" (CH02-PLAN, top, seen by the main agent).
+[^24-3]: Editors' notes 1, 4 and 5 to N° 2608, [*Œuvres complètes* IX](https://archive.org/details/oeuvrescomplte09huyguoft), pp. 465 to 466 (same leaves; IMG of the edition). Type H. Note 4 quotes [Papin 1688](https://archive.org/details/s1id13206540/page/n527) p. 501 as "ad ejusdem molimina"; the page of 1688 prints "ad ejusmodi molimina" (checked against the image).
 
 [^24-4]: C. Huygens to D. Papin, 14 Dec. 1690 (appendix to N° 2706) and 2 Nov. 1691 (N° 2706), [*Œuvres complètes* X](https://archive.org/details/oeuvrescomplte10huyguoft), pp. 175 to 176 (archive.org `oeuvrescomplte10huyguoft`; OCR; page image not seen). Type D in a modern edition. REPORT 7.4, Huygens sheet and tie event T3: "no Huygens opinion on the steam piston found". [open or not found]
 
 [^24-5]: [Papin 1690](https://archive.org/details/s1id13206560/page/n438), p. 411 (`s1id13206560`, leaf 439; IMG, read for this episode), and p. 412, first lines (leaf 440; IMG, read for this episode). Type D. 2:L-P1, 2:L-P2. Plate letter L not legible on the plate (REPORT 7.1, section 9).
 
-[^24-6]: [Papin 1690](https://archive.org/details/s1id13206560/page/n439), p. 412 (`s1id13206560`, leaf 440; IMG, read for this episode; the "Notum enim est" sentence also seen by the main agent, CH02-PLAN, top). Type D. 2:L-P3, 2:L-P4, 2:L-P5. "ped[um]": the page prints "pedū" with a mark of abbreviation. "ratio duplicata" and "triplicata": REPORT 7.1, flag 1, and the translation of 2:L-P25 ("duplicate (square) ratio").
+[^24-6]: [Papin 1690](https://archive.org/details/s1id13206560/page/n439), p. 412 (`s1id13206560`, leaf 440; IMG, read for this episode; the "Notum enim est" sentence also checked on the image). Type D. 2:L-P3, 2:L-P4, 2:L-P5. "ped[um]": the page prints "pedū" with a mark of abbreviation. "ratio duplicata" and "triplicata": REPORT 7.1, flag 1, and the translation of 2:L-P25 ("duplicate (square) ratio").
 
 [^24-7]: [Papin 1690](https://archive.org/details/s1id13206560/page/n440), p. 413 (leaf 441; IMG, REPORT 7.1 page map, E-line 11989 to 11994) and p. 414 (leaf 442; IMG, read for this episode). Type D. REPORT 7.1, page map: "Huygens, Boyle, Hautefeuille, Savery, Royal Society: not named in 1690". Prince Rupert: use of work.
 
@@ -2796,7 +2796,7 @@ Every number of the solutions is recomputed by the script of the problems; the s
 
 [^25-21]: [Savery 1702](https://archive.org/details/bim_eighteenth-century_the-miners-friend-or-a_savery-thomas_1702/page/n47), pp. 35 to 36, p. 48 and p. 62 (IMG; the fraction on p. 48 was checked on a crop). Type D. 2:E13, 2:E14, 2:E17.
 
-[^25-22]: [Desaguliers 1744](https://archive.org/details/courseofexperime00john_0/page/n543), vol. II, pp. 466 to 467 (leaves 579, 580; IMG, read also by the main agent, CH02-PLAN, top). Type R (written about 1744; no date for the event). 2:E22; tie 3.1 of Annex A.
+[^25-22]: [Desaguliers 1744](https://archive.org/details/courseofexperime00john_0/page/n543), vol. II, pp. 466 to 467 (leaves 579, 580; IMG, read also on the image). Type R (written about 1744; no date for the event). 2:E22; tie 3.1 of Annex A.
 
 [^25-23]: [Savery 1702](https://archive.org/details/bim_eighteenth-century_the-miners-friend-or-a_savery-thomas_1702/page/n41), p. 29 (image n41; IMG, read for this episode). Type D. 2:E12.
 
@@ -2924,7 +2924,7 @@ Every number of the solutions is recomputed by the script of the problems; the s
 
 [^27-12]: [Papin 1707](https://archive.org/details/nouvellemaniere00papigoog/page/n22), ch. II pp. 17 to 19 (reprint of 1914, leaves 23, 26, 27; IMG of the reprint, from the page map of REPORT 7.1). Type D. 2:L-P20. The spellings "qnand" and "diamantre" are as copied in the page map; they were not seen by the writer. The quote of p. 18 in the text normalizes the reprint's "rẽpli" (as "rempli"), "lair" (as "l'air") and "soutiendra, que" (review A, N11).
 
-[^27-13]: [Papin 1707, ch. II p. 19 and p. 20](https://archive.org/details/nouvellemaniere00papigoog/page/n27) (reprint of 1914, leaves 27, 28; p. 20 seen on the image by the writer of this episode: "54", "16", "40", "(7.Dem.)", "peur pousser"). Type D. 2:L-P20; EVIDENCE.md REPORT 7.1, flag 6. The page also prints the outlet XX "environ deux pouces & un quart de diametre". The reprint of p. 20 prints "d'eau á 40." and "demontrerque"; the text quotes them as printed or paraphrases.
+[^27-13]: [Papin 1707, ch. II p. 19 and p. 20](https://archive.org/details/nouvellemaniere00papigoog/page/n27) (reprint of 1914, leaves 27, 28; p. 20 checked on the image by the writer of this episode: "54", "16", "40", "(7.Dem.)", "peur pousser"). Type D. 2:L-P20; EVIDENCE.md REPORT 7.1, flag 6. The page also prints the outlet XX "environ deux pouces & un quart de diametre". The reprint of p. 20 prints "d'eau á 40." and "demontrerque"; the text quotes them as printed or paraphrases.
 
 [^27-14]: [Papin 1707](https://archive.org/details/nouvellemaniere00papigoog), ch. VI and ch. VIII p. 56 (reprint of 1914; OCR, page images not seen). Type D. EVIDENCE.md REPORT 7.1, page map "Ch. V-VIII" and P1707 p. 20 "gap".
 
@@ -2960,7 +2960,7 @@ Every number of the solutions is recomputed by the script of the problems; the s
 
 [^28-2]: *Dictionary of National Biography*, vol. 40 (1894), "Newcomen, Thomas" (R. B. Prosser), read through Wikisource. Type H. SEC. LIVES.md, Annex A, table 1.2-a. Wikipedia and Commons give 28 February 1664. The style of the DNB date is not stated.
 
-[^28-3]: [J. T. Desaguliers, *A Course of Experimental Philosophy*, vol. II](https://archive.org/details/courseofexperime00john_0/page/n544) (London, 1744), p. 467 (archive.org `courseofexperime00john_0`, leaf 580; IMG; seen also by the main agent, CH02-PLAN top). First edition of vol. II. Type R. 2:E23.
+[^28-3]: [J. T. Desaguliers, *A Course of Experimental Philosophy*, vol. II](https://archive.org/details/courseofexperime00john_0/page/n544) (London, 1744), p. 467 (archive.org `courseofexperime00john_0`, leaf 580; IMG; also checked on the image). First edition of vol. II. Type R. 2:E23.
 
 [^28-4]: DNB, "Calley, John" (type H, SEC). LIVES.md, section 5 and Annex A 1.5. [Desaguliers 1744](https://archive.org/details/courseofexperime00john_0/page/n544) pp. 467 ("Cawley") and 532 ("Calley") (IMG). [Triewald 1734](https://digitaltmuseum.se/0211815733156) p. 2 also prints "Calley" (IMG; REPORT 7.2, flag 5).
 
@@ -2972,19 +2972,19 @@ Every number of the solutions is recomputed by the script of the problems; the s
 
 [^28-8]: EVIDENCE.md REPORT 7.4, Annex A, section 3.4 ("Voice"). Type H (this book's reading of the page layout, from the report). Voice of the account: REPORT 7.4, Annex A, section 3.4.
 
-[^28-9]: [Desaguliers 1744, vol. II, pp. 532 to 533](https://archive.org/details/courseofexperime00john_0/page/n631) (leaves 675, 676; IMG, re-proofed by the sub-agent of the lives report; p. 533 seen also by the main agent for other lines). Type R. 2:E25, 2:E26, 2:E27; tie event T18 (Newcomen–Calley, Annex A 3.4). "Woolverhampton" as printed.
+[^28-9]: [Desaguliers 1744, vol. II, pp. 532 to 533](https://archive.org/details/courseofexperime00john_0/page/n631) (leaves 675, 676; IMG, checked again for the biographical account). Type R. 2:E25, 2:E26, 2:E27; tie event T18 (Newcomen–Calley, Annex A 3.4). "Woolverhampton" as printed.
 
 [^28-10]: [Desaguliers 1744](https://archive.org/details/courseofexperime00john_0/page/n632), vol. II, p. 533 (leaf 676; IMG). Type R. 2:E28, 2:E29, 2:E30, 2:E33.
 
 [^28-11]: [M. Triewald, *Kort Beskrifning, om Eld- och Luft-Machin wid Dannemora Grufwor*](https://digitaltmuseum.se/0211815733156) (Stockholm: Benjamin Gottl. Schneider, 1734), §3: "I-who knew personally the first inventors", from the English translation of 1928 (A. Waerland), intratext.com. Type R. SEC; the Swedish of §3 was not opened. Tie event T20 (SEC only). Title from the DigitaltMuseum record (title page seen only at thumbnail size).
 
-[^28-12]: [Triewald 1734, §1, p. [1]](https://digitaltmuseum.se/0211815733156) (DigitaltMuseum 0211815733156, Tekniska museet, image p06; IMG, read by the agent of REPORT 7.2). Type R. 2:E61. The translation of this book differs from the agent's in "namnkunnig" ("famous") and "winlagdt sig om" ("applied himself").
+[^28-12]: [Triewald 1734, §1, p. [1]](https://digitaltmuseum.se/0211815733156) (DigitaltMuseum 0211815733156, Tekniska museet, image p06; IMG, read for report 7.2). Type R. 2:E61. The translation of this book differs from the earlier translation in "namnkunnig" ("famous") and "winlagdt sig om" ("applied himself").
 
-[^28-13]: [Triewald 1734](https://digitaltmuseum.se/0211815733156), §2 and §4, pp. 2 to 3 (DigitaltMuseum, image p07; IMG, read by the agent of REPORT 7.2). Type R. 2:E62. The solder sentence is given in paraphrase, from the report; its Swedish words are not in the report.
+[^28-13]: [Triewald 1734](https://digitaltmuseum.se/0211815733156), §2 and §4, pp. 2 to 3 (DigitaltMuseum, image p07; IMG, read for report 7.2). Type R. 2:E62. The solder sentence is given in paraphrase, from the report; its Swedish words are not in the report.
 
-[^28-14]: T. Barney, *The Steam Engine near Dudley-Castle* (engraving, 1719), Science Museum Group object 1930-921, image `large_1930_0921.jpg`, 1536 × 1167 px (IMG, read by the agent of REPORT 7.2). Type D (print). 2:E60; REPORT 7.2, section 5g and flag 8. "ye later" as read on the image (the DNB prints "ye latter"). The image is licensed CC BY-NC-SA 4.0 by its holder and is not public domain (REPORT 7.4, Annex C).
+[^28-14]: T. Barney, *The Steam Engine near Dudley-Castle* (engraving, 1719), Science Museum Group object 1930-921, image `large_1930_0921.jpg`, 1536 × 1167 px (IMG, read for report 7.2). Type D (print). 2:E60; REPORT 7.2, section 5g and flag 8. "ye later" as read on the image (the DNB prints "ye latter"). The image is licensed CC BY-NC-SA 4.0 by its holder and is not public domain (REPORT 7.4, Annex C).
 
-[^28-15]: [Triewald 1734](https://digitaltmuseum.se/0211815733156), §5, p. 4 (DigitaltMuseum, image p08; IMG, Fraktur, read by the agent of REPORT 7.2). Type R. 2:E60 (with Barney); REPORT 7.2, sections 5g and 8, item 5.
+[^28-15]: [Triewald 1734](https://digitaltmuseum.se/0211815733156), §5, p. 4 (DigitaltMuseum, image p08; IMG, Fraktur, read for report 7.2). Type R. 2:E60 (with Barney); REPORT 7.2, sections 5g and 8, item 5.
 
 [^28-16]: EVIDENCE.md REPORT 7.2, section 9 ("Triewald 1734 pp. 6–31 — NOT READ"); table of contents from the DigitaltMuseum transcription, not checked.
 
@@ -2994,7 +2994,7 @@ Every number of the solutions is recomputed by the script of the problems; the s
 
 [^28-19]: [Desaguliers 1744](https://archive.org/details/courseofexperime00john_0/page/n632), vol. II, p. 533 (leaf 676; IMG). Type R (the N. B., about 1744, of an act of about 1717). 2:E26, 2:E32; tie event T19.
 
-[^29-1]: J. T. Desaguliers, *A Course of Experimental Philosophy*, vol. II (London, 1744), "Annotat. Lect. XII", p. 533 ([archive.org `courseofexperime00john_0`](https://archive.org/details/courseofexperime00john_0/page/533), leaf 676; IMG, also seen by the main agent, CH02-PLAN top, and by this writer). Type R (written about 1744 of events of 1712 and about 1717). 2:E26, 2:E32; 2:L-V2-E23; tie event T19 of REPORT 7.4 and Annex A 3.7 B.
+[^29-1]: J. T. Desaguliers, *A Course of Experimental Philosophy*, vol. II (London, 1744), "Annotat. Lect. XII", p. 533 ([archive.org `courseofexperime00john_0`](https://archive.org/details/courseofexperime00john_0/page/533), leaf 676; IMG, checked twice). Type R (written about 1744 of events of 1712 and about 1717). 2:E26, 2:E32; 2:L-V2-E23; tie event T19 of REPORT 7.4 and Annex A 3.7 B.
 
 [^29-2]: Desaguliers: *Dictionary of National Biography*, "Desaguliers" (Harrison), type H, SEC; REPORT 7.4 Annex A, table 1.3. His birth, ordination, Hart Hall, Fellowship of July 1714 and death on 29 Feb. 1744 rest only on this dictionary article.
 
@@ -3018,7 +3018,7 @@ Every number of the solutions is recomputed by the script of the problems; the s
 
 [^29-12]: [Bélidor 1739](https://archive.org/details/architecturehydr22beli/page/n400), tome II, art. 1281, p. 311 (leaf 401; IMG). Type D. 2:E49, 2:E50; 2:L-V2-F19. The Royal Society letters to Bélidor are not identified; the catalogue records read do not name Newcomen.
 
-[^29-13]: REPORT 7.4 Annex A, section 3.4, "Voice" (on [Desaguliers 1744](https://archive.org/details/courseofexperime00john_0/page/n631), pp. 532 to 533, IMG). Type H (the reading of the record by the lives agent).
+[^29-13]: REPORT 7.4 Annex A, section 3.4, "Voice" (on [Desaguliers 1744](https://archive.org/details/courseofexperime00john_0/page/n631), pp. 532 to 533, IMG). Type H (the biographical account’s reading of the record).
 
 [^29-14]: [Desaguliers 1744](https://archive.org/details/courseofexperime00john_0/page/n559), vol. II, p. 482 (leaf 595; IMG). Type D for the rule as Desaguliers prints it; the rule itself is Newcomen's, reported. 2:E38, 2:E39.
 
@@ -3026,7 +3026,7 @@ Every number of the solutions is recomputed by the script of the problems; the s
 
 [^29-16]: [Desaguliers 1744](https://archive.org/details/courseofexperime00john_0/page/n545), vol. II, p. 468 (IMG; REPORT 7.2 §5a). Type D.
 
-[^29-17]: [Desaguliers 1744](https://archive.org/details/courseofexperime00john_0/page/n632), vol. II, pp. 533 to 534 (leaves 676 and 677; IMG, seen by the main agent, CH02-PLAN top, and by this writer, who read the heading "Mr. *Beighton*'s Account of an Experiment ..."). Type D for Beighton's account as printed in 1744; the date of the experiment is not printed. 2:E34. The fraction is 1/15 on the image (REPORT 7.2 §5b prints "1/14").
+[^29-17]: [Desaguliers 1744](https://archive.org/details/courseofexperime00john_0/page/n632), vol. II, pp. 533 to 534 (leaves 676 and 677; IMG, checked twice, including the heading "Mr. *Beighton*'s Account of an Experiment ..."). Type D for Beighton's account as printed in 1744; the date of the experiment is not printed. 2:E34. The fraction is 1/15 on the image (REPORT 7.2 §5b prints "1/14").
 
 [^29-18]: [Desaguliers 1744](https://archive.org/details/courseofexperime00john_0/page/n635), vol. II, p. 536 (leaf 679; IMG). Type D. 2:E36.
 
@@ -3050,7 +3050,7 @@ Every number of the solutions is recomputed by the script of the problems; the s
 
 [^29-28]: [Bélidor 1739](https://archive.org/details/architecturehydr22beli/page/n412), tome II, art. 1315 and 1317, p. 323 (leaf 413; IMG, this writer). Type D.
 
-[^29-29]: [Desaguliers 1744](https://archive.org/details/courseofexperime00john_0/page/n543), vol. II, pp. 466 to 467 (leaves 579 and 580; IMG, also seen by the main agent, CH02-PLAN top). Type R (written after Savery's death in 1715). 2:E22; 2:L-V2-9, 2:L-V2-E13; CH02-PLAN §4, decision 2.
+[^29-29]: [Desaguliers 1744](https://archive.org/details/courseofexperime00john_0/page/n543), vol. II, pp. 466 to 467 (leaves 579 and 580; IMG, also checked on the image). Type R (written after Savery's death in 1715). 2:E22; 2:L-V2-9, 2:L-V2-E13; CH02-PLAN §4, decision 2.
 
 [^29-30]: Modern values, not of the time: saturated steam at 100 °C, $v_g$ = 1.6718 m³/kg (IAPWS-IF97); water at 4 °C, 999.972 kg/m³; the fall of $v_g$ with pressure is from the same tables. Used as [assumption].
 
@@ -3058,7 +3058,7 @@ Every number of the solutions is recomputed by the script of the problems; the s
 
 [^29-32]: [Desaguliers 1744](https://archive.org/details/courseofexperime00john_0/page/n632), vol. II, p. 533 (leaf 676; IMG). Type R. 2:E27. The words are those of the unsigned account of the inventors (note 13).
 
-[^210-1]: [J. T. Desaguliers, *A Course of Experimental Philosophy*, vol. II](https://archive.org/details/courseofexperime00john_0/page/466) (London, 1744), pp. 466 to 467 (leaves 579 and 580; IMG, seen by the main agent, CH02-PLAN, top). Type R (written about 1744 of an event with no date). REPORT 7.2, E22; tie event Annex A 3.1; main-agent decision 2 of CH02-PLAN §4.
+[^210-1]: [J. T. Desaguliers, *A Course of Experimental Philosophy*, vol. II](https://archive.org/details/courseofexperime00john_0/page/466) (London, 1744), pp. 466 to 467 (leaves 579 and 580; IMG, checked on the image). Type R (written about 1744 of an event with no date). REPORT 7.2, E22; tie event Annex A 3.1.
 
 [^210-2]: [K. Fitzgerald, "Experiments on applying the Rev. Dr. Hales's Method of distilling Salt-water to the Steam-Engine"](https://archive.org/details/jstor-105235), *Philosophical Transactions* 50 (1757), No. X, pp. 53 to 57; "Read Feb. 17. 1757." (p. 53). pp. 53 and 54 (PDF pp. 2 and 3; IMG, read again for this episode). Type D. 2:L-T13, 2:L-T14.
 
@@ -3106,7 +3106,7 @@ Every number of the solutions is recomputed by the script of the problems; the s
 
 [^210-24]: [Smeaton 1759](https://archive.org/details/jstor-105363), p. 111: ",579 of the ounce avoirdupoise" for a cubic inch of water (REPORT 7.3, symbol table and specimen; IMG in the report, not re-read for this episode). Type D. The 3-ft diameter: [Fitz-Gerald 1757 (February)](https://archive.org/details/jstor-105235), p. 55 (note 18).
 
-[^210-25]: [Desaguliers 1744](https://archive.org/details/courseofexperime00john_0/page/n632), vol. II, pp. 533 to 534 (leaves 676 and 677; IMG, seen by the main agent, CH02-PLAN, top): Beighton's steel-yard at Griff and Washington. Type R. 2:E34; REPORT 7.2, section 5b.
+[^210-25]: [Desaguliers 1744](https://archive.org/details/courseofexperime00john_0/page/n632), vol. II, pp. 533 to 534 (leaves 676 and 677; IMG, checked on the image): Beighton's steel-yard at Griff and Washington. Type R. 2:E34; REPORT 7.2, section 5b.
 
 [^210-26]: [Fitz-Gerald 1757 (November)](https://archive.org/details/jstor-105270), p. 374 (PDF p. 6; IMG, read for this episode; 2:L-V2-E28 labels the line OCR). Type D. Use of work: no source is named for the three values.
 

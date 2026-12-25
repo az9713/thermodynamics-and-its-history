@@ -2,9 +2,9 @@
 
 ## Chapter 29. Van 't Hoff: chemical dynamics and osmotic pressure
 
-Chapter 28 asked what gives a direction to motions that can run either way, and ended with reversible changes between states of equilibrium. A chemical reaction offers both at once. Molecules of one kind turn into another, the reverse change proceeds beside it, and a measurement finds a composition that stays fixed while the temperature is fixed. Jacobus Henricus van 't Hoff, in Amsterdam, asked what follows from the two changes taken as rates, and what follows from the laws of heat alone.[^290-1]
+A chemical reaction can continue in both directions even when the measured composition stops changing. That observation brings the question of reversibility in Chapter 28 into the laboratory. Molecules of one kind turn into another, the reverse change proceeds beside it, and a measurement finds a composition that stays fixed while the temperature is fixed. Jacobus Henricus van 't Hoff, in Amsterdam, asked what follows from the two changes taken as rates, and what follows from the laws of heat alone.[^290-1]
 
-> **Question.** Do the laws of heat fix the rate and the equilibrium of a chemical reaction?
+> **Question.** Can the laws of heat tell us both where a reaction reaches equilibrium and how fast it gets there?
 
 His book of 1884 sets two opposite rates against each other, states from the laws of heat how their ratio changes with temperature, and obtains from reversible paths the work that a change can give. It leaves out the proof of the temperature law. Memoirs presented in Stockholm in October 1885 print that proof. With an article printed in the Netherlands and a German paper of 1887, they give a dissolved substance a reversible path of its own: a wall that lets the solvent through and holds the rest. The pressure on that wall obeys, for dilute solutions, a law of the form known for gases. For many salts it is larger than the count of dissolved formula units predicts, and van 't Hoff writes the excess as a factor to be measured.[^290-2]
 

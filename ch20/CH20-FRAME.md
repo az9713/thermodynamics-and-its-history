@@ -22,7 +22,13 @@
 
 ### The question of the chapter
 
-Chapter 19 ends with the last dated act of that chapter, a paper of Clausius of Monday 24 April 1865, and with the sentence that chapter 20 takes the gas. This chapter goes back in time from 1865 to the paper that Clausius dated at Zürich on Monday 5 January 1857, 3031 days before that paper of 1865 [units.py §1]. The question is: if heat is a motion of the molecules of a gas, what do the prints give for how fast they move and how far they go before they meet? The prints give four different things under that question. Clausius computes the pressure of a gas from impacts on a wall, a speed for each of three gases (461, 492 and 1844 metres per second at 0 degrees C), and the share of the heat that is the motion of translation (0,6315); he gives no measured speed to test against. In 1858 he gives the path length only as a ratio to the radius of a sphere of action, and for an assumed filling of one thousandth he gives 61 or 62 lengths of the lattice side, no value in metres. Krönig, Joule, Herapath and Waterston print the same picture or a part of it earlier, each with a different result. Buijs-Ballot objects. Nine episodes add one group of documents each:[^200-3]
+If gas pressure comes from molecular impacts, how fast must the molecules move? How far can they travel between collisions?
+
+The engine calculations of §19.10 end at (19.554). For a molecular account of the gas, we turn back from Clausius’s paper of 24 April 1865 (§18.10) to one he dated in Zürich on 5 January 1857, 3031 days earlier (§20.1, (20.9)).<!-- code: code/ch20/units.py §1 -->
+
+Clausius calculates pressure from impacts on a wall. At 0 degrees C he obtains speeds of 461, 492 and 1844 metres per second for three gases. He attributes a fraction 0,6315 of the heat to translational motion. He has no measured speed for comparison.
+
+In 1858 he expresses the path length in terms of the radius of a sphere of action. If the spheres fill one thousandth of the volume, his answer is 61 or 62 lattice spacings. To give the distance in metres he would need the size of that spacing. Krönig, Joule, Herapath and Waterston had published earlier versions of the picture. Buijs-Ballot challenged it. The nine sections trace the competing accounts.[^200-3]
 
 - 20.1: the paper dated Zürich on Monday 5 January 1857: what its first page says of 1850 and of Krönig.
 - 20.2: Bernoulli (1738, by reference to chapter 3) and Herapath (1820 to 1821): a lid held up by particles; heat as momentum.

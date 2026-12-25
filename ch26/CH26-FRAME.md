@@ -10,7 +10,7 @@
 
 ### The question
 
-When can gas and liquid be joined by a continuous change, and what do the forces between molecules determine about this change?
+Can a liquid become a gas without ever boiling? How do the forces between molecules shape the path between the two states?
 
 Chapter 25 compared many substances with each other. This chapter follows one substance, carbonic acid, in a glass tube. Below a certain temperature the tube shows a surface between liquid and gas. Above it no pressure brings the surface back, and a path through higher temperatures leads from gas to liquid with no surface at any stage. Three questions follow. What does the pressure on the wall say about the motion and the forces of the molecules? Can one equation with two constants describe both states? And if its curve offers three volumes at one pressure, which pressure does a liquid have in contact with its vapor? The first has an answer that is a theorem of mechanics. The second has a model as its answer, exact in one limit only. The third needs the second law in addition to the curve.[^260-2]
 

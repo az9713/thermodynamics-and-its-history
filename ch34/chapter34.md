@@ -1,12 +1,12 @@
 ## Chapter 34. The energy element and the count of atoms
 
-In October 1900 Max Planck had a relation, a rule and a gap. The relation gives the density of cavity radiation of one frequency from the mean energy $U$ of a small resonator of that frequency (33.421). The rule is the definition of temperature: $1/T$ is the slope $dS/dU$ of the entropy of the resonator. The gap is the entropy $S(U)$ itself. The second law asks that it be concave and does not say more. In March 1900 Planck had fixed it with a further premise on $n$ resonators, and on 19 October Planck put that premise in doubt (§33.9).
+In October 1900 Max Planck needed the entropy of a resonator to predict the spectrum of radiation. He already had a relation that gives the density of cavity radiation of one frequency from the mean energy $U$ of a small resonator of that frequency (33.421). The rule is the definition of temperature: $1/T$ is the slope $dS/dU$ of the entropy of the resonator. The gap is the entropy $S(U)$ itself. The second law asks that it be concave and does not say more. In March 1900 Planck had fixed it with a further premise on $n$ resonators, and on 19 October Planck put that premise in doubt (§33.9).
 
 One function was in use. It leads to the distribution formula of 1896 (33.241), and in Charlottenburg this formula drifted as the waves grew longer (§33.6). In June 1900 the *Philosophical Magazine* printed two pages by Lord Rayleigh on the same formula. Seen from the side of theory, he wrote, it was hardly more than a guess.[^340-1]
 
 A resonator is not the only body with an entropy. Boltzmann had found in 1877 that the entropy of a gas goes with the logarithm of a number of arrangements (§§28.4 to 28.6). A gas has molecules to arrange. For a resonator in a field of radiation it is not evident what there is to count.
 
-> **Question.** Which entropy of a resonator gives the measured spectrum, and what does it count?
+> **Question.** What must a resonator’s entropy look like to reproduce the measured spectrum? What arrangements does Planck count to obtain it?
 
 The answer comes with the formula first and the count after it. In October 1900 Planck chooses a second derivative of the entropy that passes into Wien's form at small energies and into the form for long waves at large ones, and a formula of two constants follows. In December Planck presents a count that leads to the same formula. The count needs equal parts of energy of a finite size, and it needs a hypothesis on what is equally probable. In January 1901 the size of the parts follows from the displacement law.
 

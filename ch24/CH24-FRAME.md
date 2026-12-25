@@ -19,7 +19,11 @@
 
 ### The question of the chapter
 
-Chapter 23 ends on Monday 22 September 1873 with a sentence of Maxwell that claims the priority for a theorem and names Boltzmann. This chapter goes back 2112 days to Wednesday 11 December 1867<!-- code: code/ch24/units.py §1 --> and asks four things in this order: what does Maxwell's finite being do at a hole between two vessels; for which cases does Boltzmann show, between 1868 and 1871, that Maxwell's law of speeds does not change in collisions, and what is shown of "only this law"; what does the equation of 1872 say, with which assumption on the number of collisions; and what does the quantity E of that paper do, which print says so, and which sentence is not printed. The eight episodes:
+If every collision can run backward, why should a gas approach a particular distribution of speeds? What must we assume about the colliding pairs?
+
+In a letter of 11 December 1867, Maxwell imagined a being that could sort molecules at a small opening between two vessels. On 22 September 1873, 2112 days later, he named Boltzmann in a claim about priority.<!-- code: code/ch24/units.py §1 -->
+
+Between 1868 and 1871 Boltzmann asked when collisions leave Maxwell’s distribution unchanged. The phrase "only this law" makes a stronger claim. Could a different distribution also persist? The eight sections trace that distinction through the collision count in the 1872 equation and the behaviour of the quantity E.
 
 - 24.1: Wednesday 11 December 1867: a finite being.
 - 24.2: Thursday 8 October 1868: Maxwell's law for points in a field and for a finite number.

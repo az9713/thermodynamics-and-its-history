@@ -22,7 +22,13 @@
 
 ### The question of the chapter
 
-Chapter 20 ends with a paper that Clausius dated at Zürich on Saturday 14 August 1858 and read at Karlsruhe on Saturday 18 September 1858, and with the sentence that chapter 21 takes another line of the same year. This chapter goes back from that date to a letter that Cannizzaro dated at Genoa on Friday 12 March 1858, 190 days before that reading [units.py §1]. The question is: which of the atomic weights are correct, and what do the prints give for how they are found? The prints give four things under that question. The letter fixes a unit (half a molecule of hydrogen) and a table of 34 molecular weights from vapour densities, and it states a law: the quantities of one element in the molecules of its compounds are whole multiples of one quantity, which it calls an atom. It tests the weights with the product of weight and specific heat, 37 products from 5.987 to 7.237 that it calls the same product, and it prints six numbers that fail their own arithmetic. In the same year Kekulé and Couper print, apart from the letter and without naming it, that carbon holds four units and that carbon holds carbon. In 1860 a congress meets at Karlsruhe; the three prints of its sessions are one witness, and they give no decision on atomic weights. Nine episodes add one group of documents each:[^210-3]
+Chemists could agree on the mass of a compound and still disagree about its formula. How could they decide which atomic weights to use?
+
+Cannizzaro dated his letter in Genoa on 12 March 1858. That was 190 days before Clausius presented his paper of 14 August in Karlsruhe on 18 September.<!-- code: code/ch21/units.py §1 --> Cannizzaro chose half a hydrogen molecule as his unit and used vapour densities to tabulate 34 molecular weights.
+
+Compare the amounts of one element in molecules of different compounds. Cannizzaro argued that each amount is a whole multiple of a single quantity, the weight of an atom. He checked his weights by multiplying each by the corresponding specific heat. He treated 37 products ranging from 5.987 to 7.237 as equal. Six printed values fail an arithmetic check.
+
+In 1858 Kekulé and Couper also argued that carbon can form four bonds and that carbon atoms can bond to one another. Neither cited the letter. The three printed accounts of the 1860 Karlsruhe congress derive from one witness. The congress reached no recorded decision on atomic weights. Nine sections follow the evidence.[^210-3]
 
 - 21.1: the letter dated Genoa, Friday 12 March 1858: what its first pages say of Avogadro, Ampère and Clausius.
 - 21.2: the unit (half a molecule of hydrogen) and the table of 34 molecular weights.

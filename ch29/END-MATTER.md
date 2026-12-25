@@ -68,7 +68,7 @@ A letter can change its meaning from one section to another.
 |---|---|
 | $\Sigma F$, $\Sigma Q$, $Q_1$, $q_{ab}$, $A$ | Total work of a cycle; heat taken in (not the concentration quotient); heat of one stroke; his letter for $J$. |
 | $a$, $b$, $c$, $d$, $AB$, $af$ | Points and lengths of the diagram of the narrow cycle. |
-| $A$, $B$, $C'$, $C''$, $c$, $C$, $C_i$, $r$ | Two vessels; concentrations of gas and solution; the common ratio of two concentrations. $C$ is also the concentration in per cent in Pfeffer's table. |
+| $A$, $B$, $C'$, $C''$, $c$, $C$, $C_i$, $r$ | Two vessels; concentrations of gas and solution; the common ratio of two concentrations. $C$ is also the concentration in percent in Pfeffer's table. |
 | $P$, $p$, $v$, $V$, $l$ | His pressures of solution or gas; volumes per unit weight; his natural logarithm. |
 | $p_{\rm sol}$, $P_{\rm ext}$, $\Lambda$, $\varepsilon$, $c_{\rm in}$, $c_{\rm fin}$ | Pressure in the solution; excess load; constant of the wall; pressure difference; initial and final concentrations. |
 | $\Omega$, $S'$, $E'$, $\beta$, $\phi$ | Potential and entropy of the open contents; its energy account; a constant; an unknown function. |
@@ -125,7 +125,7 @@ A letter can change its meaning from one section to another.
 - **Uncertainties.** No uncertainty from van 't Hoff was found for the comparisons of the pressure of sugar, the vapor pressure and the freezing point. None was found from Raoult for the molecular lowering or its means, and none from de Vries apart from a remark on sugar. None is printed for any value of the factor $i$.
 - **Sources behind the heats of fusion.** Berthelot's and Pettersson's measurements of the heats of fusion and the source of the value 79 calories per gram for water were not opened. Pettersson's own publication of the heat of fusion of ethylene dibromide was not searched for.
 - **Means not recomputed.** The mean lowerings used for acetic acid and benzene were not recomputed from Raoult's tables, and Raoult's notes in volumes 94 to 101 of the *Comptes rendus* and his memoir in volume (5) 28 of the *Annales de chimie et de physique* were not read.
-- **The meaning of "1 per cent".** No recipe was found that fixes how Pfeffer prepared a 1 per cent sugar solution.
+- **The meaning of "1 per cent".** No recipe was found that fixes how Pfeffer prepared a 1 percent sugar solution.
 - **Printed values that do not follow.** No printed correction was found for the density of hydrogen (0.08956 against 0.08958), for the figure 846.05, or for the table entry 1.01 for sugar.
 - **Arrhenius's letter.** The sentence of 1887 that reports it gives no date and none of its wording, and the original was not opened. A date and a sentence reported in a later study were not checked at first hand and are not used here.
 - **Order of two publications.** The circulation days of the Dutch article and of the Stockholm memoir were not found, so no order of priority between them is claimed.
@@ -166,7 +166,7 @@ Each problem states its data and assumptions. All numerical data are chosen for 
 
 (c) The rate is $dy/dt=-4k_-(y-y_{\rm e})(y-y_{\rm m})$. Partial fractions give
 $$\frac{1}{(y-y_{\rm e})(y-y_{\rm m})}=\frac{1}{y_{\rm e}-y_{\rm m}}\left(\frac1{y-y_{\rm e}}-\frac1{y-y_{\rm m}}\right).$$
-Since $4k_-(y_{\rm e}-y_{\rm m})=\lambda$, integration from $y(0)=0$ gives $(y-y_{\rm e})/(y-y_{\rm m})=(y_{\rm e}/y_{\rm m})e^{-\lambda t}\equiv s$. Solving for $y$ gives $y=(y_{\rm e}-y_{\rm m}s)/(1-s)$. At 1 s, $y=0.16561$ mol/L, so $c_{\rm A}=0.83439$ and $c_{\rm B}=0.33122$ mol/L. That is 55.8 per cent of the final conversion.
+Since $4k_-(y_{\rm e}-y_{\rm m})=\lambda$, integration from $y(0)=0$ gives $(y-y_{\rm e})/(y-y_{\rm m})=(y_{\rm e}/y_{\rm m})e^{-\lambda t}\equiv s$. Solving for $y$ gives $y=(y_{\rm e}-y_{\rm m}s)/(1-s)$. At 1 s, $y=0.16561$ mol/L, so $c_{\rm A}=0.83439$ and $c_{\rm B}=0.33122$ mol/L. That is 55.8 percent of the final conversion.
 
 (d) Here $\Delta\nu=+1$ and $K_p=K_c(c^\circ RT/p^\circ)$. With $c^\circ=1000$ mol/m³ the factor is $8.31446\times300\times1000/10^5=24.943$, so $K_p=0.500\times24.943=12.47$.
 
@@ -176,7 +176,7 @@ Since $4k_-(y_{\rm e}-y_{\rm m})=\lambda$, integration from $y(0)=0$ gives $(y-y
 
 (c) $\ln(K_{p2}/K_{p1})=3.01635$, and $R$ times this over $1/T_1-1/T_2$ is 52,667 J/mol. Since $\Delta H=\Delta U+RT$ for $\Delta\nu=1$, the integral of $\Delta H/(RT^2)$ is
 $$R\ln\frac{K_{p2}}{K_{p1}}=\Delta U\left(\frac1{T_1}-\frac1{T_2}\right)+R\ln\frac{T_2}{T_1}.$$
-The result is therefore $\Delta U+R\bar T$, with $\bar T=\ln(T_2/T_1)/(1/T_1-1/T_2)=323.72$ K. It is the enthalpy at $\bar T$, and $R\bar T=2{,}692$ J/mol. Using it for $\Delta U$ overstates $\Delta U$ by 5.4 per cent.
+The result is therefore $\Delta U+R\bar T$, with $\bar T=\ln(T_2/T_1)/(1/T_1-1/T_2)=323.72$ K. It is the enthalpy at $\bar T$, and $R\bar T=2{,}692$ J/mol. Using it for $\Delta U$ overstates $\Delta U$ by 5.4 percent.
 
 (d) $K_c(325)=K_1\exp[(\Delta U/R)(1/300-1/325)]=0.01868$.
 
@@ -204,7 +204,7 @@ For a constant $\bar V_1$, $\mu_1^*(T,p_0+\Pi)=\mu_1^*(T,p_0)+\bar V_1\Pi$. So $
 
 (c) Write $\rho=\bar V_2/\bar V_1=11.62$. Per mole of solution, $V=(1-x)\bar V_1+x\bar V_2=\bar V_1[1+(\rho-1)x]$, so $c_2=x/V=(x/\bar V_1)[1-(\rho-1)x+O(x^2)]$. Also $\Pi=(RT/\bar V_1)x[1+x/2+O(x^2)]$. The ratio is $\Pi/(c_2RT)=1+(\rho-\tfrac12)x+O(x^2)=1.0993$. Most of the excess comes from the volume of the solute molecules.
 
-(d) If $\bar V_1$ changes with pressure as $\bar V_1(p_0)[1-\kappa_Tu]$, the integral over the excess pressure $u$ becomes $\bar V_1\Pi(1-\kappa_T\Pi/2)$. The relative effect on $\Pi$ is $\kappa_T\Pi/2=2.8\times10^{-4}$, far smaller than the 10 per cent of (c).
+(d) If $\bar V_1$ changes with pressure as $\bar V_1(p_0)[1-\kappa_Tu]$, the integral over the excess pressure $u$ becomes $\bar V_1\Pi(1-\kappa_T\Pi/2)$. The relative effect on $\Pi$ is $\kappa_T\Pi/2=2.8\times10^{-4}$, far smaller than the 10 percent of (c).
 
 **Solution 29.7.** (a) At the freezing point of the solution the solvent has the same chemical potential in the solid and in the liquid. Write $\Delta\mu^*(T)$ for the chemical potential of the pure liquid less that of the pure solid. It vanishes at $T_{\rm f}$, so there $\Delta_{\rm fus}H=T_{\rm f}\Delta_{\rm fus}S$, with $\Delta_{\rm fus}H=150\times100=15{,}000$ J/mol. Since $d\Delta\mu^*/dT=-\Delta_{\rm fus}S$, the slope at $T_{\rm f}$ is $-\Delta_{\rm fus}H/T_{\rm f}$. In the solution the liquid potential is lower by $-RT\ln(1-x)$, nearly $RTx$. Balance at $T=T_{\rm f}-\Delta_{\rm f}$ is $\Delta\mu^*(T)+RT\ln(1-x)=0$, which to first order reads $(\Delta_{\rm fus}H/T_{\rm f})\Delta_{\rm f}=RT_{\rm f}x$. For $m$ moles of solute in 1 kg of solvent, $x\simeq mM_1/1000$, with $M_1$ in g/mol. Since $\Delta_{\rm fus}H=150M_1$,
 $$\Delta_{\rm f}=\frac{RT_{\rm f}^2}{1000\times150}\,m=K_{\rm f}m,\qquad K_{\rm f}=4.989\ \mathrm{K\,kg/mol}.$$
@@ -212,9 +212,9 @@ One gram in 100 g of solvent is $10/M_2$ mol per kg, so $t_{\rm R}=M_2\Delta_{\r
 
 (b) Two grams in 100 g give $\Delta_{\rm f}=2.00\,t_{\rm R}/M_2$, so $M_2=49.88676\times2.00/0.90\approx110.86$ g/mol.
 
-(c) The amounts per 100 g are $n_2=2.00/110.86=0.018041$ mol and $n_1=1$ mol, so $x=0.017721$. With constant $\Delta_{\rm fus}H$, the relation $d(\Delta\mu^*/T)/dT=-\Delta_{\rm fus}H/T^2$ and $\Delta\mu^*(T_{\rm f})=0$ give $\Delta\mu^*(T)/T=\Delta_{\rm fus}H(1/T-1/T_{\rm f})$. Exact balance then reads $\ln(1-x)=-(\Delta_{\rm fus}H/R)(1/T-1/T_{\rm f})$. Solving for $T$ gives the depression $T_{\rm f}-T=0.88933$ K. The dilute formula gave 0.90 K for this substance, so it is 1.2 per cent too large.
+(c) The amounts per 100 g are $n_2=2.00/110.86=0.018041$ mol and $n_1=1$ mol, so $x=0.017721$. With constant $\Delta_{\rm fus}H$, the relation $d(\Delta\mu^*/T)/dT=-\Delta_{\rm fus}H/T^2$ and $\Delta\mu^*(T_{\rm f})=0$ give $\Delta\mu^*(T)/T=\Delta_{\rm fus}H(1/T-1/T_{\rm f})$. Exact balance then reads $\ln(1-x)=-(\Delta_{\rm fus}H/R)(1/T-1/T_{\rm f})$. Solving for $T$ gives the depression $T_{\rm f}-T=0.88933$ K. The dilute formula gave 0.90 K for this substance, so it is 1.2 percent too large.
 
-(d) $W=150/4.184=35.851$ cal/g, so $0.02\,T^2/W=0.02\times90000/35.851=50.21$. The difference from 49.89 is 0.6 per cent and comes from rounding $R$, 1.987 cal/(mol K), to 2.
+(d) $W=150/4.184=35.851$ cal/g, so $0.02\,T^2/W=0.02\times90000/35.851=50.21$. The difference from 49.89 is 0.6 percent and comes from rounding $R$, 1.987 cal/(mol K), to 2.
 
 (e) The ideal value for formula mass 111 is $\Delta_{\rm f}=1.00\times t_{\rm R}/111=0.449$ K. The observed 0.80 K gives $i=0.80\times111/49.89=1.78$.
 

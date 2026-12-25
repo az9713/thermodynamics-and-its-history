@@ -20,9 +20,9 @@
 
 ### The question of the chapter
 
-Is there a largest quantity of work that a given heat can give?
+Two engines draw the same heat from the same hot body and discharge heat to the same cold body. Can a different working substance raise the maximum work?
 
-Chapter 12 ends in 1838 with the funeral of Dulong. It leaves two printed documents of Dulong that chapter 13 uses: the memoir that gives the rise of temperature of air in a sudden compression of 1/267 as 0°,421 (*Annales de chimie et de physique* 41, 1829) and the text of 1830 with the pressures of steam to 224 degrees. It leaves a third object, the specific heat of air, 0,267, with the table of Delaroche and Bérard of chapter 11. The time steps back: chapter 12 ends in 1838 and chapter 13 begins in 1801, 37 years earlier, with the engines that Carnot names. The chapter comes back to the two numbers of Dulong at 13.6 and 13.7 and says so there.[^130-5]
+Dulong died in 1838. Two of his publications supply measurements for the study of engines. The first is the memoir that gives the rise of temperature of air in a sudden compression of 1/267 as 0°,421 (*Annales de chimie et de physique* 41, 1829). The second gives steam pressures up to 224 degrees (1830). A third number comes from the table of Delaroche and Bérard in Chapter 11. They give 0,267 for the specific heat of air. The time steps back: chapter 12 ends in 1838 and chapter 13 begins in 1801, 37 years earlier, with the engines that Carnot names. The chapter comes back to the two numbers of Dulong at 13.6 and 13.7 and says so there.[^130-5]
 
 The chapter follows one object in its documents: a gas or a vapour in a cylinder, with a source of heat and a sink of heat, and the work that it does. It starts with the engines of Cornwall and the pages of 1824 that name them. It ends in 1878, with a note of Carnot, undated, that gives a number for the work that one unit of heat can make. Between these dates nine episodes add one document and one counted quantity each:
 

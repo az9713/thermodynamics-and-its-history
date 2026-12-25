@@ -12,7 +12,13 @@
 
 ### The question of the chapter
 
-Chapter 17 ends on a gas that expands with no outside work. Does its temperature change, by how much, and what does the number say about the assumption that the energy of a gas does not depend on its volume and about the divisor a + t? Chapter 16 ends on the scale of 1848 and the scale of 1854. Chapter 18 answers both. Joule and Thomson let air and carbonic acid flow through a plug of cotton wool and measured a cooling of .0170 degree per pound on the square inch; a reduction of those readings gave 273.68 on p. 349 of Part II. In 1854 three printed papers divide the heat of a cycle by three different quantities: Rankine's Q, Thomson's t and Clausius's T. In 1865 Clausius calls the sum of dQ over T "Entropie". Ten sections follow, with one group of documents in each:[^180-3]
+A gas flows through a narrow plug. Will it emerge warmer or cooler? What would either result tell us about the gas?
+
+Joule and Thomson forced gas through cotton wool and measured its temperature on either side. The pressure fell across the plug. Unlike the free expansion in Chapter 17, this experiment required work to push gas in and out. In steady flow, with negligible heat exchange, no shaft work and negligible changes in kinetic and potential energy, the gas keeps the same enthalpy. Its temperature can still change.
+
+They tested air and carbonic acid gas. In one series with air, the temperature fell by an average of 0.0170 °C for each pound per square inch of pressure drop. The question of scale from Chapter 16 returns in §18.4, where the calculation on p. 349 of Part II gives 273.68.
+
+In 1854 Rankine, Thomson and Clausius each chose a divisor for heat in a cycle. Rankine used Q, Thomson used t and Clausius used T. In 1865 Clausius gave the name "Entropie" to a quantity that depends only on the state of the system. Its change can be calculated by integrating the heat absorbed along a reversible path divided by the absolute temperature at each step. The ten sections follow the documents behind these choices.[^180-3]
 
 - 18.1: Monday 15 December 1851: a gas through "a very narrow passage" (Part V in vol. 20); the chain of equations (3) to (19), the one place where the print's equation (10) lacks a factor; the footnote with 4.4 degrees.
 - 18.2: Monday 19 April 1852: the dissipation paper; four propositions and three conclusions; no experiment.

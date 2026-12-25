@@ -10,7 +10,7 @@
 
 ### The question
 
-What decides equilibrium when several phases may exchange heat, volume and matter?
+When two phases can exchange heat, volume and matter, what keeps either phase from growing at the expense of the other?
 
 For one substance the previous chapter obtained a coexistence pressure by comparing two free energies. Gibbs drew the same kind of problem as a plane touching an energy surface. A plane that touches twice carries equal slopes and also a common height at the origin, so that matter can pass from one phase to the other without changing the total energy to first order. When a mixture contains several independent substances, each substance that the phases can exchange adds a test of its own. The same question later reaches a reaction, a mixture of gases and an electric cell.[^270-2]
 

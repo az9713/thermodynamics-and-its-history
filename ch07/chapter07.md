@@ -13,9 +13,9 @@
 
 ### The question of the chapter
 
-Can a quantity of heat be measured with no assumption on what heat is?
+Can the mass of ice that melts tell us how much heat a body releases before we agree on what heat is?
 
-Chapter 6 ended with a table that weighs matter in livres, onces, gros and grains and prints no quantity of heat. This chapter takes the other table: the one that counts a livre of ice. It starts in 1777 with a memoir that assumes one fluid of fire, free or combined, and measures none of it. It follows Crawford, Magellan and Wilcke, who print tables of "specific" or "absolute" heat in three vocabularies, and Cavendish, who prints a freezing point of quicksilver and a footnote on 1 May 1783. It reaches the memoir of Lavoisier and Laplace, dated 18 June 1783, whose method is a livre of ice melted by a hot body, and whose unit is 60 degrees. The chapter gives the question as the authors state it. The memoir says that its method of the ice is "indépendante de toute hypothèse" (p. 407). The chapter shows what each page proves and where it does not (§7.5).[^70-6]
+The balance in Chapter 6 gave weights in livres, onces, gros and grains. How could the same balance measure heat? The key was to weigh the ice that melted. A memoir of 1777 had already proposed a fluid of fire, free or combined, without measuring it. We next meet Crawford, Magellan and Wilcke, who print tables of "specific" or "absolute" heat in three vocabularies, and Cavendish, who prints a freezing point of quicksilver and a footnote on 1 May 1783. Lavoisier and Laplace dated their memoir 18 June 1783. They compared the heat needed to melt one livre of ice with the heat needed to warm one livre of water by 60 degrees on their 80-degree scale. The chapter gives the question as the authors state it. The memoir says that its method of the ice is "indépendante de toute hypothèse" (p. 407). The chapter shows what each page proves and where it does not (§7.5).[^70-6]
 
 The chapter has nine sections. Each adds one dated document and one counted or weighed quantity, and says what stays open:
 

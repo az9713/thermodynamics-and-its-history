@@ -12,9 +12,9 @@
 
 ### The question of the chapter
 
-Can Carnot's theorem stay true if heat is not conserved?
+If an engine converts part of its heat input into work, what remains of Carnot’s argument for a common efficiency limit?
 
-Fig. 17.1 shows the dated events of the chapter in time order.
+Figure 17.1 places the papers and experiments on a single timeline.
 
 <figure id="fig-timeline" class="fig">
 <img src="img/fig-timeline.svg" alt="Timeline from February 1850 to August 1851 with ten dated events of Rankine, Clausius and Thomson">

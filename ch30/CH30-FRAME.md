@@ -2,9 +2,9 @@
 
 ## Chapter 30. Ions
 
-Chapter 29 ended with a number and no reason for it. The pressure of a dissolved substance on a wall that holds it back, and the lowering of the freezing point of its solution, follow the count of dissolved molecules for sugar and for many other substances. For many salts in water the effect is about two times as large, and for some more than two. Van 't Hoff wrote the excess as a factor $i$, computed it from measurements made by others, and printed that a letter from Svante Arrhenius had pointed to a possible reason.[^300-1]
+For dilute sugar solutions, counting dissolved molecules lets us predict two measurements. One is the pressure across a membrane that holds back the sugar. The other is the drop in the freezing point. Chapter 29 found a puzzle when the solute changed. Many salts give about twice the predicted effect. Some give even more. Van 't Hoff wrote the excess as a factor $i$, computed it from measurements made by others, and printed that a letter from Svante Arrhenius had pointed to a possible reason.[^300-1]
 
-> **Question.** Why do salts count for more molecules than they contain?
+> **Question.** Why can a mole of salt in water produce more osmotic pressure than a mole of sugar at the same volume and temperature?
 
 The reason proposed was that a part of the salt is not whole. In water it is split into ions, parts that carry opposite electric charges and that move independently of one another. A thermometer then counts each part as a particle, and the electric current is carried by the parts alone. If this is right, and if the parts move as they would at extreme dilution and do not otherwise act on one another, then two instruments that have nothing in common, the thermometer and the resistance bridge, must give one number for one solution at one temperature. Arrhenius put the two columns side by side for 86 substances in a paper issued in December 1887.[^300-2] In the same double number of the same journal Max Planck, in Kiel, had inferred a splitting of dissolved molecules from the laws of heat, an assumption on dilute solutions, and freezing points that Raoult had measured. The paper uses no electrical measurement and does not say what the parts are.[^300-3]
 

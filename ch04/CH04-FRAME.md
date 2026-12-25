@@ -21,9 +21,9 @@
 
 ### The question of the chapter
 
-Where does the fuel of Newcomen's engine go, and how much of it can be saved?
+Why does a Newcomen engine burn fuel just to reheat its cylinder? How much could Watt save by condensing the steam elsewhere?
 
-Chapter 3 ended with the heat of steam as a number per unit mass of water: 810 and 825 for the steam of a still, 739 to 774 in the distillation of 9 October 1764. It wrote that those numbers "do not give the heat that the cylinder of an engine needs", and it handed that question to this chapter ((3.181), (3.188): the heat of the steam in a vessel grows with the volume of the vessel; the walls take it back).[^40-5]
+How much heat goes into each unit mass of water as it turns to steam? Chapter 3 gives two sets of measurements, 810 and 825 for the steam of a still, 739 to 774 in the distillation of 9 October 1764. It wrote that those numbers "do not give the heat that the cylinder of an engine needs". Equations (3.181) and (3.188) explain why. A larger vessel takes more steam to fill, and its walls absorb some of the heat.[^40-5]
 
 The chapter follows one object in its documents: a cylinder with a piston, a supply of steam and a cold sink. It starts in 1765 with a calculation on a Newcomen engine that uses 4.33 cylinder volumes of steam in one stroke. It ends in 1822 with a volume that prints the notes of an old man, in three hands, about work of 1764 to 1803. Between these dates eleven episodes add one measured quantity each, and each says what is open:
 

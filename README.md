@@ -21,6 +21,8 @@ Each online chapter now opens with a worked example, a short exercise, an option
 
 ## Editorial and code review
 
+[Phase 4 prose revisions and research appendix](PHASE-4.md) covers the new chapter openings, shorter headings, historical wording and checks against the previous edition.
+
 [Phase 3 teaching notes and checks](PHASE-3.md) explains how the exercises are added to the reading edition.
 
 [Phase 2 historical sources and corrections](PHASE-2.md) covers all 6,248 footnotes and explains the difference between page labels, OCR matches and visual checks.

@@ -2,9 +2,9 @@
 
 ## Chapter 28. Reversal and probability
 
-Chapter 27 asked which variation increases the entropy of an isolated system, and derived how to find a stationary state subject to prescribed constraints. Its criterion does not assign chances to the microscopic states compatible with those constraints. The first step here is to reverse every velocity in a mechanical model. The last is to ask what the average of a set of systems has to do with the passage of one system through time.[^280-1]
+The equilibrium test in Chapter 27 locates a stationary state under given constraints. It leaves open how likely each microscopic arrangement is. The first step here is to reverse every velocity in a mechanical model. The last is to ask what the average of a set of systems has to do with the passage of one system through time.[^280-1]
 
-> **Question.** If the equations permit a gas to return from an almost uniform distribution to a concentrated one, what makes one direction the ordinary course of events?
+> **Question.** If we reverse every molecular velocity, a gas can gather again in one corner. Why do we ordinarily see it spread out?
 
 Maxwell's 1870 letter places the question in an exchange with John William Strutt. William Thomson set out the reversal in print in 1874. Loschmidt built it into the original conditions of a gravitational model. Boltzmann's answer in 1877 changes the question from what can occur to how many choices represent a given appearance of the gas. A later paper by Maxwell places that choice of statistical description beside the hypothesis about trajectories.[^280-2]
 

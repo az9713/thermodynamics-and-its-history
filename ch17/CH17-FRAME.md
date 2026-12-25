@@ -19,7 +19,7 @@
 
 ### The question of the chapter
 
-Can Carnot's theorem stay true if heat is not conserved?
+If an engine converts part of its heat input into work, what remains of Carnot’s argument for a common efficiency limit?
 
 Carnot proved in 1824 that the work from heat depends only on the temperatures of the two bodies. His proof assumes that the working body gives out the same quantity of heat that it takes in.[^170-1] Joule's experiments of 1843 to 1850 made a fixed ratio of heat to work probable.[^170-2] In 1850 Clausius wrote: "Ich weiß indessen nicht, daß es experimentell hinlänglich feststeht, daß bei der Erzeugung von Arbeit nie ein Verlust von Wärme stattfinde" (translation by this book: "I do not know, however, that it is sufficiently established by experiment that in the production of work there is never a loss of heat").[^170-3] He then kept Carnot's "eigentliche Grundprincip" (translation by this book: "actual basic principle") and dropped only the "Zusatz, *daß keine Wärme verloren gehe*" (translation by this book: "addition, *that no heat is lost*").[^170-4] In 1851 Thomson wrote: "It must, then, be admitted that Carnot's original demonstration utterly fails, but we cannot infer that the proposition concluded is false."[^170-5] In the same paper he gave the merit of the first correct proof to Clausius.[^170-6] Rankine came to the steam results of the chapter from a third start, a hypothesis on molecules, in a paper read on 4 February 1850.[^170-7] The chapter follows the three answers and one object that all three treat: saturated steam that expands and does work.
 

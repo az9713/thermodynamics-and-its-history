@@ -6,7 +6,9 @@
 
 ### The question of the chapter
 
-Chapter 24 ended with a question: do the atomic weights put the elements in one order? An atomic weight is a number assigned to an element. A place in a chemical family also commits the chemist to a statement of how substances combine. The chapter asks how much of the second follows from the first. An empty place makes the question harder. With no specimen to weigh, can the arrangement give an atomic weight, a formula and a density that somebody else can test?
+Can a gap in the periodic table tell us the atomic weight and density of an unknown element or the formula of its oxide?
+
+An atomic weight assigns a number to an element. A place in a chemical family predicts how the element combines with others. A missing element puts both claims to the test. Once someone isolates it, a balance and a few chemical reactions can show how much the arrangement really predicted.
 
 ### Results used from earlier chapters
 

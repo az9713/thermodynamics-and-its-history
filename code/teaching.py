@@ -2,6 +2,7 @@
 from html import escape
 from pathlib import Path
 import re
+import editorial
 
 
 def load():
@@ -45,8 +46,9 @@ def chapter(page, n, lesson):
 </aside>"""
     if n == 13:
         page = page.replace('<p><em>The six gaps.', '<p id="six-gaps"><em>The six gaps.', 1)
+    page, lead = editorial.prepare(page, n)
     title = re.search(r'<h[12] id="chapter-.*?</h[12]>', page)
-    page = page[:title.end()] + block + page[title.end():]
+    page = page[:title.end()] + lead + block + page[title.end():]
     page = page.replace('</head>', '<link rel="stylesheet" href="../reader/study.css"></head>')
     before, rest = page.split('<h2 id="problems">')
     problems, solutions = rest.split('<h2 id="solutions">')

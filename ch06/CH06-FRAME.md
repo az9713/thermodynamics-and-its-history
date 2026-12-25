@@ -22,9 +22,9 @@
 
 ### The question of the chapter
 
-What is water made of, and who found it?
+When two gases burn together and leave water, what does that tell us about its composition? Who first drew that conclusion?
 
-Chapter 5 ended with weights, tests and four names for one air, and with no source that prints "oxygène". The object of that chapter was a vessel with a metal, an air and a balance. This chapter takes the same object in a new form: a closed vessel with two airs and a balance, and water on its wall. It starts on 18 April 1781 with a copper flask in a letter from Birmingham and ends in March 1789 with a table of 510 livres on each side that does not close by element. The chapter does not name one finder in its own voice. It gives, for each text, what is on the page: which quantity was weighed, which was not, and on which day each text was read, written or printed.[^60-5]
+The sources in Chapter 5 give several names for the same gas. None uses the word "oxygène". In those experiments the balance tracked a metal and a gas in a vessel. Now the vessel holds two gases. Drops of water form on its walls. The evidence begins on 18 April 1781 with a copper flask in a letter from Birmingham and ends in March 1789 with a table of 510 livres on each side that does not close by element. To assess the competing claims to discovery, we ask what each investigator weighed, what went unmeasured and when each account was written, read or printed.[^60-5]
 
 The chapter follows the object through nine episodes. Each adds one dated document and one weighed or counted quantity, and says what stays open:
 

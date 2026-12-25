@@ -20,9 +20,9 @@
 
 ### The question of the chapter
 
-What is the degree of heat, and what is the quantity of heat?
+Ice melts while the thermometer stands still. How can we measure the heat that went in?
 
-Chapter 2 ended with an engine that needs steam. It gave the volume of steam that a cubic inch of water makes: 13 365, 14 000 and 4000 as three printed values, and 2669.4 on Beighton's own data (2.185). It wrote that "Chapter 3 gives the measure of heat that the volume of steam needs", and it made two promises about that heat. The heat that turns water into the steam that fills a tube grows with the volume of the tube (chapter 2, (2.71): "latent heat, proved in chapter 3"). The walls take away the heat that this sets free (chapter 2, assumption (C4): "latent heat, proved in chapter 3").[^30-5]
+How much steam can an engine draw from a cubic inch of water? The sources in Chapter 2 give three answers in cubic inches of steam. They report 13 365, 14 000 and 4000. Beighton’s own data give 2669.4 in (2.185). The next question is how much fuel the engine needs. Chapter 2 puts it this way. "Chapter 3 gives the measure of heat that the volume of steam needs". Two observations explain why that measure matters. The heat that turns water into the steam that fills a tube grows with the volume of the tube (chapter 2, (2.71): "latent heat, proved in chapter 3"). The walls take away the heat that this sets free (chapter 2, assumption (C4): "latent heat, proved in chapter 3").[^30-5]
 
 The chapter follows one object in its documents: a vessel of liquid, a thermometer in it, and a source or a sink of heat at a steady rate. It starts in 1701 with a scale that has no unit of heat. It ends in 1805 with a zero of heat that a pupil of Black computed from one number. Between these dates ten episodes add one number or one unit each:
 

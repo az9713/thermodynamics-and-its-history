@@ -21,9 +21,9 @@ Fig. 5.1 shows two likenesses of Henry Cavendish and his signature.
 
 ### The question of the chapter
 
-What goes into a metal when it is calcined, and is weight conserved?
+A metal gains weight when heated in air. Where does the extra weight come from, and what happens to the weight of the sealed vessel?
 
-Chapter 1 ended with Boyle's sealed retorts of 1673. Boyle heated tin and lead in sealed glass and weighed the metal and its calx after he had opened the glass. He did not weigh the closed vessel before and after the fire. Chapter 1 showed that the weighings he made cannot separate a gain through the glass from a gain taken from inside the vessel, if (C) holds, and wrote that "Chapter 5 returns to tin heated in a sealed glass" ((1.103), (1.104)). Chapter 3 ended with Black's "fixed air" of 1756 and with his balance, which it passes to this chapter. Chapter 4 ends with Watt's notes of 1814 to 1822 and with a number for steam, 1800 volumes of steam from one volume of water. The same kind of number, the weight of a volume of an elastic fluid against the weight of an equal volume of water, opens this chapter for an air.[^50-6]
+In 1673 Boyle heated tin and lead in sealed glass retorts (Chapter 1). He opened the glass before weighing the metal and its calx. He did not weigh the closed vessel before and after the fire. Chapter 1 showed that the weighings he made cannot separate a gain through the glass from a gain taken from inside the vessel, if (C) holds, and wrote that "Chapter 5 returns to tin heated in a sealed glass" ((1.103), (1.104)). Chapter 3 ended with Black's "fixed air" of 1756 and with his balance, which it passes to this chapter. Chapter 4 ends with Watt's notes of 1814 to 1822 and with a number for steam, 1800 volumes of steam from one volume of water. The same kind of number, the weight of a volume of an elastic fluid against the weight of an equal volume of water, opens this chapter for an air.[^50-6]
 
 The chapter follows one object in its documents: a vessel with a metal in it, an air, and a balance. It starts in London in 1766 with a bladder and a loss of weight, and it ends in 1780 with four names for one air. Between these dates seven episodes add one weighed quantity each:
 
