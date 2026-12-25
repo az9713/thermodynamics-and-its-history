@@ -3,11 +3,12 @@ import csv
 from collections import Counter, defaultdict
 import hashlib
 from html import escape
+from decimal import Decimal
 import json
 from pathlib import Path
 from phase9 import ROOT, TAG, inventory, pairs
 
-revision='f685a8ce4e040773bb22cbfab5ac471c2d7a5a1c'
+revision='81871d65387a4b0c175b353c936dc5a76708f3f1'
 repo='https://github.com/az9713/thermodynamics-and-its-history'
 
 
@@ -27,10 +28,43 @@ def build(site):
                 raise ValueError('Duplicate comparison')
             checks[key][int(j)]=(int(l),(a,op,b),result,value)
             count[result]+=1
+    # Chapter 10's corrected table cell is checked by phase9_tables.py.
+    corrected = {
+        (11, 1065, 1): ('173.0071', 'exact'),
+        (19, 235, 1): ('27{,}143.4', 'rounded'),
+        (23, 291, 2): ('498.1', 'rounded'),
+        (37, 1658, 1): (r'1.296\cdot10^8', 'rounded'),
+    }
+    for (ch, span, pair), expected in corrected.items():
+        _, (_, _, printed), verdict, _ = checks[ch, span][pair]
+        if (printed, verdict) != expected:
+            raise ValueError(f'Check corrected result in chapter {ch}, span {span}')
     with (ROOT/'phase9-derivations.csv').open() as f:
         derivations={int(r['chapter']):r for r in csv.DictReader(f)}
     if set(notes)!={key for key,rs in checks.items() if any(x[2]=='inspect' for x in rs.values())}:
         raise ValueError('Check annotations for changed comparisons')
+    follow=defaultdict(dict)
+    unresolved={'symbol','context','value','equation','calculus','function','notation','fragment','repeat'}
+    with (ROOT/'phase9-followup.csv').open() as f:
+        for n,i,j,line,kind,evidence,digest in list(csv.reader(f))[1:]:
+            key=int(n),int(i)
+            if int(j) in follow[key] or int(j) in checks.get(key,{}):
+                raise ValueError('Duplicate follow-up')
+            follow[key][int(j)]=(int(line),kind,evidence,digest)
+    table_counts=Counter()
+    tables=defaultdict(list)
+    with (ROOT/'phase9-tables.csv').open() as f:
+        for cell in csv.DictReader(f):
+            ch=int(cell['chapter'])
+            table_counts[ch]+=1
+            url=f"{repo}/blob/{revision}/ch{ch:02}/chapter{ch:02}.md#L{cell['row_line']}"
+            source=escape(cell['source'])
+            value=Decimal(cell['recalculated'])
+            tol=Decimal(cell['tolerance'])
+            heading=f"Line {cell['row_line']} · Column {cell['column']}"
+            result='Match' if cell['result']=='match' else '<strong>Review</strong>'
+            tables[ch].append(f'<p><a href="{url}">{heading}</a> · {result}<br>'
+                              f'{source} → {value:.12g} · tolerance {tol}</p>')
     chapters=[]
     options=[]
     totals=Counter()
@@ -38,6 +72,7 @@ def build(site):
         d=derivations[n]
         data=[]
         compared=0
+        pending=0
         found=False
         for i,line,tex,unit in inventory(n):
             seq=list(pairs(tex))
@@ -46,6 +81,17 @@ def build(site):
                 if l!=line or statement!=seq[j-1]:
                     raise ValueError(f'Check changed source in {n}, span {i}')
                 results[j]=[result,value,' '.join(statement)]
+            opened={}
+            for j,(saved,kind,evidence,digest) in follow.pop((n,i),{}).items():
+                if line!=saved or hashlib.sha256(repr(seq[j-1]).encode()).hexdigest()[:16]!=digest:
+                    raise ValueError(f'Source changed in chapter {n}, span {i}, pair {j}')
+                if kind in unresolved:
+                    opened[j]=[kind,' '.join(seq[j-1])]
+                else:
+                    results[j]=[kind,evidence,' '.join(seq[j-1])]
+            if set(opened)|set(results)!=set(range(1,len(seq)+1)):
+                raise ValueError(f'Incomplete pair inventory {n}.{i}')
+            pending+=len(opened)
             annotation=notes.get((n,i))
             proof=None
             if i==int(d['span']):
@@ -53,7 +99,7 @@ def build(site):
                     raise ValueError('Check derivation '+d['tag'])
                 proof=d['reasoning']
                 found=True
-            data.append([line,tex,unit,len(seq),results,annotation,proof])
+            data.append([line,tex,unit,len(seq),results,annotation,proof,opened])
             compared+=len(results)
             totals.update(spans=1,pairs=len(seq),tagged=len(TAG.findall(tex)),
                           compared=bool(results),tagged_compared=bool(results and TAG.search(tex)))
@@ -61,14 +107,23 @@ def build(site):
             raise ValueError('Missing derivation')
         (site/f'phase9-{n}.json').write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')))
         path=f'ch{n:02}/chapter{n:02}.html'
+        totals.update(tested=compared,open=pending)
+        extra=f" · {table_counts[n]} cells" if table_counts[n] else ""
         chapters.append(f"""<div class="row"><h3><a href="{path}">Chapter {n}</a>
         <a href="{repo}/blob/{revision}/{path}#L{d['line']}">({escape(d['tag'])})</a></h3>
         <p>{escape(d['reasoning'])}</p>
-        <a class="open" href="#ledger" data-n="{n}">{len(data):,} spans · {compared} comparisons →</a></div>""")
+        <a class="open" href="#ledger" data-n="{n}">{compared} comparisons · {pending} open{extra} →</a>
+        <a class="open" href="#ledger" data-n="{n}" data-view="open">Inspect open pairs</a></div>""")
         options.append(f'<option value="{n}">Chapter {n}</option>')
-    if checks or totals['spans']!=85508 or sum(count.values())!=3787:
+    if follow or checks or totals['spans']!=85508 or sum(count.values())!=3787:
         raise ValueError('Review Phase 9 coverage and update the reporting snapshot')
     print('Phase 9',totals,count)
-    template=(ROOT/'phase9.html').read_text()
+    cells=''.join(f'<details class="cells"><summary>Chapter {ch} · {len(entries)} cells</summary>'
+                  +''.join(entries)+'</details>' for ch,entries in sorted(tables.items()))
+    template=(ROOT/'phase9.html').read_text().replace('<!-- cells -->',cells)
+    if totals['tested']!=4631 or totals['open']!=24521 or sum(table_counts.values())!=896:
+        raise ValueError('Audit totals have changed. Review the published summary.')
+    for key,value in totals.items():
+        template=template.replace('<!-- '+key+' -->',f'{value:,}')
     (site/'phase9.html').write_text(template.replace('<!-- chapters -->','\n'.join(chapters))
         .replace('<!-- options -->',''.join(options)))

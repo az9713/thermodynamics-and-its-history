@@ -6,7 +6,6 @@
 3 2145 | Rounding | The printed coefficient times 262 is 17,091.9892. Replacing it by 17,092 before dividing by 119 changes the result by less than 0.0001.
 4 695 | Intermediate | The two displayed inputs give 8.489994…, or 8.49°. Unrounded sensitivities give 8.50°. The conclusion about an 8° gap survives either way.
 11 739,740 | Scale | The words “per cent” apply to the entire list. Multiplication by 100 gives 16.3615… and 17.1511… percent.
-11 1065 | Review | Subtraction gives 173.0071 toises, which rounds to 173.007 at three decimals. The historical two-place result 173.01 survives.
 11 1074 | Approximation | Inverting the fractional excess gives 93.1724…, which explains the reciprocal with denominator 93.
 12 852 | Scale | The heading specifies shares in 100 parts. The literal ratio is 0.8889837… and its percentage is 88.89837… .
 13 949 | Intermediate | Taking the reciprocal before rounding gives 3920/195 = 20.10256… . Inverting the shortened decimal 0.0497 instead gives 20.12072… .
@@ -24,7 +23,6 @@
 17 278 | Quotation | The source uses two thirds. The supplied ratio is 0.668122… . Retain the distinction in any subsequent computation.
 17 1498 | Quotation | The result is 29.269263… . The following paragraph explicitly identifies the historical truncation to 29,26.
 17 3720 | Rounding | The second term is 0.09817577… . The reported sum 16.019 is consistent at three places.
-19 235 | Review | The product is 27,143.444304. To one place it is 27,143.4. The historical whole number 27,143 agrees.
 20 759 | Rounding | The reciprocal of the relative excess is 36.58536… . It rounds to 36.6.
 20 885,902 | Quotation | Read the raised dot as a decimal mark and the last factor as a mixed number. The product is 395.9395. The text identifies the printed shortfall of 0.0015.
 20 979 | Quotation | From the rounded speed 6225 the result is 6230.99422… . The historical passage gives 6230·93.
@@ -34,10 +32,8 @@
 22 1833,1834 | Approximation | The ratio is 0.0099. One hundredth is a one-significant-figure description.
 23 202 | Quotation | The product is 0.00000096992 mm. The quotation retains 0.000000969 mm. Both give about one millionth of a millimetre.
 23 216 | Intermediate | Cubing the rounded edge gives 31,249,921.878… . Cubing 250 times the cube root of two gives 31,250,000 exactly.
-23 291 | Review | With the printed speed coefficient 485, the square-root expression gives 498.146013… m/s. It rounds to 498.1 m/s. Note 232-8 assigns the calculation to the book.
 23 440 | Rounding | The square is 1197.16, consistent with 1200 to two significant figures.
 23 878 | Scale | The cgs result is 184,251.23 cm/s. Division by 100 gives 1842.5123 m/s, consistent with 1842.5 m/s.
-23 891 | Rounding | The quotient is 1.7241379… million. The coefficient rounds to 1.72 at two decimals.
 26 1737,2952 | Rounding | The reciprocal denominator is 8√2/3 = 3.771236… . Both decimal conventions give 3.77 to two places.
 26 2933 | Historical input | The stated product is 278.595 atm. The reported estimate is about 278 atm. Nearest-integer rounding of those inputs gives 279 atm.
 27 2208 | Quotation | Thomson’s reciprocal uses a rounded denominator. The exact denominator from these inputs is 685/606 = 1.13036… .
@@ -46,7 +42,5 @@
 32 98 | Rounding | The reciprocal denominator 0.1428/0.005 equals 28.56, which rounds to 28.6.
 33 962 | Quotation | The historical footnote gives 1460. The exact product is 14,586. The chapter already identifies the missing digit.
 36 2345 | Rounding | The reciprocal denominator is 1473/288 = 5.11458… . It rounds to 5.11.
-37 1658 | Review | Cancel π. The ratio is 129,552,515.037… . Four significant figures give 1.296 times ten to the eighth. The excess over 125 million still rounds to 3.6 percent.
-37 2775 | Grouping | Taking the entire time 6.4 times ten to the minus eighth seconds as the divisor gives 21,650.6… under the model after extracting the root, or 20,000 to one significant figure.
 38 793 | Quotation | The signed expression equals −2.0. Changing the first minus to a plus gives 3.6, as the chapter explains.
 38 1187 | Quotation | The quotient is 1.915418… . The book explicitly gives 1.915 next to the print’s 1.916.

@@ -2,7 +2,18 @@
 (() => {
   const el=id=>document.getElementById(id);
   const chapter=el('chapter'), view=el('view'), query=el('query'), rows=el('rows');
-  const source='https://github.com/az9713/thermodynamics-and-its-history/blob/f685a8ce4e040773bb22cbfab5ac471c2d7a5a1c/';
+  const source='https://github.com/az9713/thermodynamics-and-its-history/blob/81871d65387a4b0c175b353c936dc5a76708f3f1/';
+  const reasons={
+    symbol:'Symbol assignment or definition. Check the governing relation.',
+    value:'Numerical assignment. Trace the measurement or calculation that supplied it.',
+    calculus:'Calculus or summation. Confirm the limits, hypotheses and intermediate steps.',
+    function:'Function or radical. Check the domain and conventions.',
+    equation:'Equation requiring additional premises.',
+    notation:'Notation or unit label requires interpretation.',
+    fragment:'Incomplete clause. Use the surrounding display.',
+    context:'Read the expression in context to resolve its notation and premises.',
+    repeat:'Repeated expression. Check the original statement.'
+  };
   const size=8;
   let data=[], active='', request=0, page=0, target=0;
   function add(parent,tag,text,cls=''){
@@ -12,24 +23,27 @@
     parent.append(child);
     return child;
   }
-  function matches(row){
-    const [,tex,,count,results,note,proof]=row;
+  function matches(row,index){
+    const [,tex,,count,results,note,proof,opened]=row;
     const kinds=Object.values(results).map(r=>r[0]);
     const term=query.value.toLowerCase().trim();
-    if(term && ![tex,proof,...(note||[])].some(t=>t && t.toLowerCase().includes(term))) return false;
+    if(/^#\d+$/.test(term)) return index+1===Number(term.slice(1));
+    if(term && ![tex,proof,...(note||[]),...Object.values(results).map(r=>r[1])].some(t=>t && t.toLowerCase().includes(term))) return false;
     switch(view.value){
       case 'all':return true;
       case 'tested':return proof || kinds.length;
       case 'tags':return tex.includes('\\tag{');
       case 'proof':return proof;
       case 'open':return count>kinds.length;
+      case 'follow':return kinds.some(k=>['step','substitution','rearrangement','algebra','evaluation','derivative','number'].includes(k));
+      case 'calculus':return Object.values(opened).some(([k])=>k==='calculus');
       case 'rounded':return kinds.some(k=>['rounded','scaled','whole'].includes(k));
       case 'conditional':return kinds.some(k=>['grouped','conditional'].includes(k));
       default:return kinds.includes(view.value);
     }
   }
   function entry(index){
-    const [line,tex,unit,total,results,note,proof]=data[index];
+    const [line,tex,unit,total,results,note,proof,opened]=data[index];
     const item=add(rows,'article','');
     item.dataset.span=index+1;
     if(proof) item.dataset.proof=active;
@@ -62,6 +76,10 @@
     if(note) add(item,'p',note[0]+' · '+note[1]);
     for(const [j,[kind,value,statement]] of Object.entries(results)){
       const labels={
+        step:'Independent step · '+value,algebra:'Scalar identity · zero residual',
+        number:'Numerical match · '+value,evaluation:'Local numerical substitution · '+value,
+        derivative:'Differentiate '+value,rearrangement:'Common numerator up to sign with '+value,
+        substitution:'Conditional substitution from '+value,
         exact:'Exact match',identity:'Scalar identity',whole:'Whole-unit rounding · '+value,
         rounded:'Rounding · '+value,scaled:'Scaled result · '+value,
         grouped:'Grouped denominator · '+value,conditional:'Follows using pair '+value,
@@ -70,13 +88,15 @@
       add(item,'p','Pair '+j+' · '+labels[kind],'result');
       if(total>1) add(item,'code',statement,'soft');
     }
-    const open=total-Object.keys(results).length;
-    if(open) add(item,'p',open+' of '+total+' candidate pairs without an automated verdict.','soft');
+    for(const [j,[kind,statement]] of Object.entries(opened)){
+      add(item,'p','Pair '+j+' · Open · '+reasons[kind],'soft');
+      if(total>1) add(item,'code',statement,'soft');
+    }
     if(!total) add(item,'p','No equality or approximation pair extracted.','soft');
   }
   function show(){
     if(active!==chapter.value) return;
-    const ids=target?[target-1]:data.map((_,i)=>i).filter(i=>matches(data[i]));
+    const ids=target?[target-1]:data.map((_,i)=>i).filter(i=>matches(data[i],i));
     const start=page*size;
     rows.replaceChildren();
     el('status').textContent=ids.length?'Chapter '+active+' · Showing '+(start+1)+'–'+Math.min(start+size,ids.length)+' of '+ids.length+' spans'+(target?' · Change a filter to see other entries.':''):'No matches in this chapter.';
@@ -111,7 +131,7 @@
       chapter.value=a.dataset.n;
       query.value='';
       target=Number(a.dataset.i||0);
-      view.value=target?'all':'proof';
+      view.value=target?'all':(a.dataset.view||'proof');
       load();
     };
   }

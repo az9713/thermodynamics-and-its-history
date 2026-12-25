@@ -40,10 +40,10 @@ async function test(){
       }
       if(name==='phase9.html'){
         await p.selectOption('#chapter','23');
-        await p.selectOption('#view','inspect');
+        await p.click('a[data-i="291"]');
         await p.waitForSelector('#rows article[data-span="291"]');
         assert.match(await p.textContent('#rows'),/498\.146/);
-        await p.click('[data-n="39"]');
+        await p.click('[data-n="39"]:not([data-view])');
         await p.waitForSelector('#rows article[data-proof="39"]');
         assert.match(await p.textContent('#rows'),/1,012,781/);
         await p.setViewportSize({width:320,height:780});
@@ -55,6 +55,13 @@ async function test(){
           await p.waitForSelector(row+' svg',{timeout:5000});
           assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Audit '+n);
         }
+        await p.selectOption('#chapter','26');
+        await p.selectOption('#view','step');
+        await p.waitForSelector('#rows article[data-span="97"]');
+        assert.match(await p.textContent('#rows'),/All six sensitivities/);
+        await p.selectOption('#view','open');
+        await p.waitForSelector('#rows article p.soft');
+        assert.match(await p.textContent('#rows'),/Open/);
         await p.click('a[data-i="1065"]');
         await p.waitForSelector('#rows article[data-span="1065"]');
         assert.match(await p.textContent('#rows'),/173\.0071/);

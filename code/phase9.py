@@ -70,6 +70,8 @@ class Formula:
         self.ops = 0
         self.symbols = set()
         self.scale = None
+        # Unbraced single digits and braced exponents have the same place value.
+        text = re.sub(r'\^(\d)$',r'^{\1}',text)
         scientific = re.fullmatch(r'[+-]?(\d+)(?:\.(\d+))?\s*\*\s*10\^\{(-?\d{1,2})\}',text)
         if len(self.ts)>85:
             raise ValueError
