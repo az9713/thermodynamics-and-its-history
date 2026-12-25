@@ -3,7 +3,7 @@ name: Pages
 on:
   push:
     branches: [main]
-    paths: ["code/editorial.py", "study/**", "code/teaching.py", "code/check_practice.py", "sources.html", "code/check_sources.py", "archive-pages.csv", "scan-matches.csv", "review.html", "README.md", "ch*/**", "code/build_pages.py", "vendor/**", "reader/**", ".github/workflows/pages.yml"]
+    paths: ["*.html", "README.md", "ch*/**", "study/**", "code/*.py", "code/*.cjs", "vendor/**", "reader/**", "*.csv", ".github/workflows/pages.yml"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -18,11 +18,9 @@ jobs:
       name: github-pages
       url: ${{ steps.d.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Build contents and chapter pages
-        run: |
-          python3 code/check_practice.py
-          python3 code/build_pages.py
-      - uses: actions/upload-pages-artifact@v3
+        run: python3 code/qa.py
+      - uses: actions/upload-pages-artifact@v5
       - id: d
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

@@ -5,13 +5,14 @@ import re
 import shutil
 import check_sources
 import teaching
+import reader
 
 site = Path('_site')
 site.mkdir()  # Require a clean output directory.
 shutil.copy('review.html', site)
 shutil.copy('sources.html', site)
 shutil.copytree('vendor', site / 'vendor')
-shutil.copytree('reader', site / 'reader')
+shutil.copytree('reader', site / 'reader', ignore=shutil.ignore_patterns('*.inc','*.txt'))
 base = 'https://az9713.github.io/thermodynamics-and-its-history/'
 contents = Path('README.md').read_text().split('## Contents\n')[1].split('\n## ')[0]
 chapters = {}
@@ -48,7 +49,7 @@ ol{padding:0;list-style:none}li a{display:flex;align-items:baseline;gap:1.2em;pa
 <h1>Thermodynamics and its history</h1>
 <p>Follow the study of heat, steam and atoms from Boyle’s tables to the Solvay conference.</p>
 <a href="ch01/chapter01.html">Start with Chapter 1</a> · <a href="study.html">Study guide</a> · <a href="sources.html">Find a source</a> · <a href="review.html">Editorial and code review</a>
-<nav aria-label="Table of contents">''']
+''' + f'<p>{reader.links()}</p><nav aria-label="Table of contents">']
 for heading, entries in sections:
     home.append(f'<h2>{escape(heading)}</h2><ol start="{entries[0][0]}">')
     for n, title in entries:
@@ -58,8 +59,11 @@ home.append('</nav></main></body></html>')
 (site / 'index.html').write_text('\n'.join(home))
 
 lessons = teaching.load()
+section_count = 0
 for n, path in chapters.items():
     page = teaching.chapter(Path(path).read_text(), n, lessons[n])
+    page, title, count = reader.prepare(page, n, site)
+    section_count += count
     (site / path).parent.mkdir()
     for asset in re.findall(r'(?:src|href)="((?:img|fig)/[^"]+)"', page):
         src = Path(path).parent / asset
@@ -69,14 +73,21 @@ for n, path in chapters.items():
         dest.parent.mkdir(exist_ok=True, parents=True)
         shutil.copy(src, dest)
     links = ['<a href="../index.html">Contents</a>', '<a href="../study.html">Study guide</a>', '<a href="#practice">Practice</a>']
+    links += ['<a href="#sections">Sections</a>', '<a href="../search.html?ch='+str(n)+'">Search</a>', '<a href="../glossary.html">Glossary</a>']
+    model = {1:'pressure',3:'ice',17:'engine',27:'mixing',29:'osmotic',37:'walk'}.get(n)
+    if model:
+        links.append(f'<a href="../lab.html#{model}">Interactive diagram</a>')
     if n > 1:
         links.append(f'<a href="../{chapters[n-1]}">← Chapter {n-1}</a>')
     if n < len(chapters):
         links.append(f'<a href="../{chapters[n+1]}">Chapter {n+1} →</a>')
-    nav = '<nav aria-label="Book" style="display:flex;flex-wrap:wrap;gap:1em;font:16px system-ui">' + ''.join(links) + '</nav>'
-    page = page.replace('<body>', '<body>' + nav, 1).replace('</body>', nav + '</body>')
+    nav = '<nav aria-label="Book" style="display:flex;flex-wrap:wrap;gap:.2rem 1rem;font:16px system-ui">' + ''.join(links) + '</nav>'
+    skip = f'<a class="skip" href="#{title}">Skip to chapter</a>'
+    page = page.replace('<body>', '<body>' + skip + nav, 1).replace('</body>', nav + '</body>')
     (site / path).write_text(page)
 
+print(f'{section_count} numbered sections')
+reader.build(site, chapters)
 teaching.guide(site, chapters, lessons)
 check_sources.build(site)
 teaching.validate(site, chapters)

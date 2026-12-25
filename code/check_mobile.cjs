@@ -11,6 +11,7 @@ async function test(browser, number) {
     page.on('pageerror', e => errors.push(e.message));
     await page.goto(pathToFileURL('_site/ch'+n+'/chapter'+n+'.html').href);
     await page.evaluate(async () => {await MathJax.startup.promise; await document.fonts.ready});
+    await page.locator('.chapter-menu summary').click();
     const panels = page.locator('.practice details');
     if (await panels.count() !== 3) errors.push('Missing practice material');
     for (const panel of await panels.all()) {

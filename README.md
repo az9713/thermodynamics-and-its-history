@@ -4,6 +4,8 @@ A textbook of heat, steam and atoms, from Robert Boyle's tables of 1662 to the S
 
 **[Read all 39 chapters online](https://az9713.github.io/thermodynamics-and-its-history/)** · **[Study guide and exercises](https://az9713.github.io/thermodynamics-and-its-history/study.html)** · [Search the notes](https://az9713.github.io/thermodynamics-and-its-history/sources.html) · [Table of contents](#contents)
 
+[Search all chapters](https://az9713.github.io/thermodynamics-and-its-history/search.html) · [Glossary](https://az9713.github.io/thermodynamics-and-its-history/glossary.html) · [Interactive diagrams](https://az9713.github.io/thermodynamics-and-its-history/lab.html)
+
 On a phone, swipe across a wide equation or table to see the rest. The surrounding text stays in place.
 
 The book has two threads in one text:
@@ -20,6 +22,8 @@ Follow [the laws of heat](https://az9713.github.io/thermodynamics-and-its-histor
 Each online chapter now opens with a worked example, a short exercise, an optional hint and a hidden answer. The [practice index](https://az9713.github.io/thermodynamics-and-its-history/study.html#practice) lists all 39 questions. Each of the 333 original problems links to its solution and back.
 
 ## Editorial and code review
+
+[Phases 5–7 and the publishing guide](PUBLISHING.md) covers navigation, diagrams, automated checks and the reading edition.
 
 [Phase 4 prose revisions and research appendix](PHASE-4.md) covers the new chapter openings, shorter headings, historical wording and checks against the previous edition.
 
@@ -126,6 +130,10 @@ AI agents wrote the book under the direction of one person, from 9 to 23 Decembe
 
 - No subject expert has reviewed the book. Compare a claim with its linked source before you rely on it.
 - The repairs did not get a second review.
+
+## Checks
+
+Run `python3 code/qa.py` from a clean checkout with Node installed to build and check the site. The [publishing guide](PUBLISHING.md) explains the full calculation and WebKit tests.
 
 ## Files
 

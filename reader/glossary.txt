@@ -1,0 +1,51 @@
+Absolute pressure|1.4|Pressure measured relative to a vacuum. Add atmospheric pressure to a gauge reading taken relative to the surrounding air.
+Absolute temperature|18.6|Temperature measured from absolute zero on a thermodynamic scale. Ratios in heat-engine efficiency formulas require this scale.
+Adiabatic process|11.5|A process in which no heat crosses the system boundary. Compression can still raise the temperature through work.
+Affinity|29.5|The thermodynamic driving force for a reaction. At constant temperature and pressure its modern value is the negative derivative of Gibbs energy with respect to reaction extent.
+Atomic heat|12.5|The historical product of atomic weight and specific heat. Its modern molar counterpart is heat capacity per mole of atoms.
+Atomic weight|21.3|A relative mass assigned to an atom on a chosen scale. Comparing historical tables requires identifying their reference element.
+Avogadro constant|39.6|Number of specified entities per mole. Historical estimates used independent phenomena but sometimes shared calibration data.
+Blackbody|33.6|An ideal absorber of all incident radiation. At equilibrium its emitted spectrum depends on temperature.
+Boltzmann factor|35.2|The relative statistical weight exp(−E/kT) for a state of energy E at absolute temperature T. Divide by the sum of all weights to get its probability.
+Brownian motion|37.1|Irregular motion of a suspended particle caused by molecular impacts in the surrounding fluid.
+Caloric|13.2|A historical model of heat as a conserved substance that passes between bodies. Its role in Carnot’s argument differs from that of energy.
+Calorimeter|7.4|Apparatus for measuring heat transfer through a known response such as melting ice or changing a temperature.
+Canonical ensemble|35.2|A probability distribution for a system at fixed temperature, volume and particle number. Its energy can fluctuate.
+Carnot efficiency|17.3|The maximum work fraction for a cyclic heat engine between two reservoirs. In modern notation it equals one minus the cold-to-hot absolute temperature ratio.
+Chemical potential|27.4|Change in Gibbs energy per added mole of a component at fixed temperature, pressure and other amounts. Equality across phases is a condition for exchange equilibrium.
+Clapeyron equation|13.7|Relates the slope of a coexistence curve to the latent heat divided by absolute temperature and the change in volume, both on the same mass or molar basis.
+Coexistence|26.7|Equilibrium of two or more phases. Along a liquid–vapour coexistence curve, fixing temperature fixes pressure for a pure substance.
+Condenser|4.3|Part of a steam engine that turns exhaust steam back into liquid. Separating it from the cylinder reduces repeated cooling and reheating of the walls.
+Critical point|26.1|Endpoint of liquid–vapour coexistence where the two phases become indistinguishable.
+Cycle|19.3|A sequence of processes that returns a system to its initial state. Its internal energy change is zero, even when it has delivered net work.
+Diffusion|37.2|Spreading by random motion. In one dimension, free diffusion gives a mean square displacement of 2Dt in elapsed time t.
+Dissipation|18.2|Loss of the ability to obtain useful work, as when friction converts organized motion into thermal energy.
+Enthalpy|18.4|Internal energy plus pressure times volume. In an insulated steady throttle it remains constant when shaft work and changes in bulk motion and elevation are negligible.
+Entropy|18.10|State quantity whose change along a reversible path is the integral of heat absorbed divided by absolute temperature. An isolated system’s entropy cannot decrease in macroscopic thermodynamics.
+Equipartition|36.1|Classical equilibrium rule assigning mean energy kT/2 to each independent quadratic term. Its failure for high-frequency modes matters for radiation.
+Equilibrium|27.2|A state with no net driving force for the allowed changes under the specified constraints.
+First law|17.2|Energy conservation. For a closed system at rest, the change in internal energy equals heat absorbed minus work done by the system.
+Free expansion|17.8|Expansion into a vacuum against zero external pressure. No work is required to push back the surroundings.
+Gibbs energy|27.5|Enthalpy minus absolute temperature times entropy. At fixed temperature and pressure a closed system with only pressure–volume work reaches equilibrium at a minimum of this quantity.
+Heat|3.7|Energy transferred because of a temperature difference. A body’s temperature can stay constant while it absorbs heat.
+Heat capacity|3.5|Heat needed per unit temperature rise along a specified path. Values at fixed volume and fixed pressure can differ.
+H-theorem|24.6|A result for the Boltzmann kinetic equation. The H functional cannot increase under its assumptions about collisions.
+Ideal gas|20.6|Model satisfying pV = nRT. Here n counts moles and R is the molar gas constant.
+Internal energy|17.2|Energy of a system apart from motion of its centre of mass and external potential energy. Changes depend on the initial and final states.
+Ion|30.1|An electrically charged atom or group of atoms. Dissociation into ions can change the number of dissolved particles.
+Isothermal process|13.2|A change at constant temperature. Heat can enter or leave as work is done.
+Joule–Thomson effect|18.4|Temperature change during throttling at constant enthalpy. The sign depends on the gas and its initial state.
+Latent heat|3.8|Heat absorbed or released per unit mass or mole in a phase change at equilibrium.
+Mean free path|20.9|Average distance a particle travels between successive collisions in a specified model.
+Molecular chaos|31.4|Statistical assumption that velocities of incoming collision partners factorize in the dilute-gas description. Reversing a collision can invalidate it.
+Osmotic pressure|29.6|Pressure difference needed to stop net solvent flow through a membrane that blocks the solute.
+Partial pressure|9.5|Pressure a component of an ideal gas mixture would exert alone in the same volume at the same temperature.
+Phase rule|27.6|For ordinary equilibrium without additional constraints, the degrees of freedom equal the independent components minus the phases plus two.
+Quantum|34.5|A discrete amount. In Planck’s counting argument an energy element has magnitude h times the oscillator frequency.
+Reversible process|13.2|Ideal change that can be undone while restoring both the system and its surroundings.
+Saturation pressure|14.6|Pressure at which vapour coexists in equilibrium with its condensed phase at a specified temperature.
+Second law|17.3|Among its consequences, a cyclic device cannot convert heat from a single reservoir entirely into work without another change.
+Specific heat|12.5|Heat capacity divided by mass. State the conditions of measurement when comparing values.
+Third law|38.2|In the heat-theorem formulation, entropy differences for suitable equilibrium transformations of condensed systems tend to zero as temperature approaches absolute zero.
+Viscosity|22.4|The coefficient relating shear stress to velocity gradient in a Newtonian fluid.
+Work|15.6|Energy transferred through a generalized force acting over a displacement. A moving piston transfers work across a gas boundary.

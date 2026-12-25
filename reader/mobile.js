@@ -23,3 +23,15 @@
     }).observe(document.body);
   });
 })();
+
+// A search hit can be inside a closed hint or a chapter menu.
+function revealChapterTarget() {
+  const target = document.querySelector(':target');
+  const panel = target?.closest('details');
+  if (panel && !panel.open) {
+    panel.open = true;
+    target.scrollIntoView();
+  }
+}
+window.addEventListener('hashchange', revealChapterTarget);
+window.addEventListener('DOMContentLoaded', revealChapterTarget);

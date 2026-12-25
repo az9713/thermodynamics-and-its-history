@@ -91,11 +91,11 @@ def validate(site, chapters):
     from collections import Counter
     from posixpath import dirname, join, normpath
 
-    pages = {name: (site / name).read_text() for name in [*chapters.values(), 'study.html']}
+    pages = {name: (site / name).read_text() for name in [*chapters.values(), 'study.html', 'lab.html', 'glossary.html']}
     ids = {name: Counter(re.findall(r'\bid="([^"]+)"', html)) for name, html in pages.items()}
     pairs = 0
     for name, html in pages.items():
-        if name != 'study.html':
+        if name in chapters.values():
             panel = html.split('<aside class="practice"')[1].split('</aside>')[0]
             if panel.count('<details>') != 3 or ids[name]['practice'] != 1:
                 raise ValueError(f'Bad practice panel in {name}')

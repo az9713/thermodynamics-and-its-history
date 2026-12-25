@@ -1,0 +1,21 @@
+@page{size:9in 12in;margin:.68in .65in .75in}
+@media print {
+  html,body{margin:0!important;padding:0!important;max-width:none!important;width:100%;background:white!important;color:#142033!important;font:11pt/1.42 Georgia,serif;overflow-wrap:anywhere;color-scheme:light}
+  body *{background-color:transparent!important;color:inherit!important;border-color:#9aabba!important}
+  nav,script,.skip,.chapter-menu,.reader-tools{display:none!important}
+  body h1,body h2,body h3,body h4,summary{break-after:avoid;color:#104b53!important;font-family:system-ui,sans-serif}
+  body h2{margin-top:1em;padding-top:.6em}
+  body .practice{font-size:10pt;break-inside:avoid}
+  body .practice summary{padding:.2em 0}
+  body a{color:#105260!important}
+  body figure,body tr,mjx-container,body img{break-inside:avoid}
+  body figure img,body figure.gallery img{max-height:5.6in!important;object-fit:contain}
+  body figure.gallery{display:block}
+  body figure.gallery img{max-width:46%!important;width:auto!important;max-height:3.5in!important}
+  body figure.gallery a:only-of-type img{max-width:95%!important}
+  body table{display:table;table-layout:auto;white-space:normal;overflow:visible;width:100%;font-size:9pt;overflow-wrap:anywhere}
+  body td,body th{padding:.18em .28em;white-space:normal}
+  body .footnote{font-size:9pt}
+  body mjx-container{overflow:visible!important;max-width:100%}
+  body mjx-container svg{max-width:100%;height:auto}
+}
