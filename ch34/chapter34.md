@@ -2350,7 +2350,7 @@ $$
 \frac{E(1650)}{E(1200)}=\exp\!\left[\frac c\lambda\left(\frac1{1200}-\frac1{1650}\right)\right],
 $$
 
-and the bracket in the parentheses is $1/4400$. (a) $c/\lambda=1175.2$ degrees, and the factor is $e^{0.2671}=1.306$. The observed factor is $1.96/1.29=1.519$. (b) $c=4400\times12.3\times\ln1.519=22{,}640$ μ·degree. (c) The readings lie between 1,285 and 1,295 and between 1,955 and 1,965. The smallest ratio gives $c=22{,}290$ and the largest 22,990. This is about 1.5 percent either way, against a difference of about 8200 from 14,455.
+and the bracket in the parentheses is $1/4400$. (a) $c/\lambda=1175.2$ degrees, and the factor is $e^{0.2671}=1.306$. The observed factor is $1.96/1.29=1.519$. (b) $c=4400\times12.3\times\ln(1.96/1.29)=22{,}640$ μ·degree. (c) The readings lie between 1,285 and 1,295 and between 1,955 and 1,965. The smallest ratio gives $c=22{,}290$ and the largest 22,990. This is about 1.5 percent either way, against a difference of about 8200 from 14,455.
 
 **Solution 34.3.** (a) $\Phi(U)=\tfrac35\kappa/U(\beta+U)$ and $\Phi(nU)=\tfrac35\kappa/nU(\beta+nU)$. Hence
 
