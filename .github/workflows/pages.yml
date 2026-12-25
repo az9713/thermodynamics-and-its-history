@@ -1,9 +1,9 @@
-# Publishes the review and Chapters 27 and 37 with their pictures and MathJax.
+# Publishes the book, its reading assets and the review.
 name: Pages
 on:
   push:
     branches: [main]
-    paths: ["review.html", "ch27/**", "ch37/**", "vendor/**", ".github/workflows/pages.yml"]
+    paths: ["review.html", "README.md", "ch*/**", "code/build_pages.py", "vendor/**", ".github/workflows/pages.yml"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -19,20 +19,8 @@ jobs:
       url: ${{ steps.d.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-        with:
-          sparse-checkout: |
-            ch27
-            ch37
-            vendor
-      - run: |
-          mkdir _site
-          cp review.html _site/
-          cp -r vendor _site/
-          for n in 27 37; do
-            mkdir "_site/ch$n"
-            cp -r "ch$n/chapter$n.html" "ch$n/img" "ch$n/fig" "_site/ch$n/"
-          done
-          find _site -name '*.md' -delete
+      - name: Build contents and chapter pages
+        run: python3 code/build_pages.py
       - uses: actions/upload-pages-artifact@v3
       - id: d
         uses: actions/deploy-pages@v4

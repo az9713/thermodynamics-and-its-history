@@ -2,6 +2,8 @@
 
 A textbook of heat, steam and atoms, from Robert Boyle's tables of 1662 to the Solvay conference of 1911, in 39 chapters.
 
+**[Read all 39 chapters online](https://az9713.github.io/thermodynamics-and-its-history/)** · [Table of contents](#contents)
+
 The book has two threads in one text:
 
 - **A post-graduate textbook.** Each result is derived step by step, with its assumptions, its units and its uncertainty. Chapters end with problems and solutions.
@@ -15,7 +17,7 @@ The first and second laws, absolute temperature and entropy are in Chapters 13 t
 
 The review covers all 39 chapters and includes 27 prioritized recommendations. It was created in Codex using GPT-6.3 Astra with medium reasoning effort on revision `59e5864`.
 
-## Two chapters to read now
+## Featured chapters
 
 ### [Chapter 27. Gibbs and the equilibrium of heterogeneous substances](https://az9713.github.io/thermodynamics-and-its-history/ch27/chapter27.html)
 
@@ -43,64 +45,64 @@ Size: about 2.77 million words with formulas and notes, 3,314 numbered equations
 
 ## Contents
 
-The links open the text files. GitHub does not show all formulas correctly there. For the full layout, clone the repository and open `chNN/chapterNN.html` in a browser; the formula script is included.
+Each title opens the full chapter with formulas and pictures. For offline reading, clone the repository and open `chNN/chapterNN.html` in a browser.
 
 **Part I. Air, fire and the degree of heat (1660 to 1804)**
 
-1. [The spring of the air](ch01/chapter01.md)
-2. [Fire and the weight of the atmosphere](ch02/chapter02.md)
-3. [The degree and the quantity of heat](ch03/chapter03.md)
-4. [Watt: steam measured and the separate condenser](ch04/chapter04.md)
-5. [Airs weighed](ch05/chapter05.md)
-6. [Water is not an element](ch06/chapter06.md)
-7. [Heat by the pound of ice](ch07/chapter07.md)
-8. [Rumford: heat without limit](ch08/chapter08.md)
+1. [The spring of the air](https://az9713.github.io/thermodynamics-and-its-history/ch01/chapter01.html)
+2. [Fire and the weight of the atmosphere](https://az9713.github.io/thermodynamics-and-its-history/ch02/chapter02.html)
+3. [The degree and the quantity of heat](https://az9713.github.io/thermodynamics-and-its-history/ch03/chapter03.html)
+4. [Watt: steam measured and the separate condenser](https://az9713.github.io/thermodynamics-and-its-history/ch04/chapter04.html)
+5. [Airs weighed](https://az9713.github.io/thermodynamics-and-its-history/ch05/chapter05.html)
+6. [Water is not an element](https://az9713.github.io/thermodynamics-and-its-history/ch06/chapter06.html)
+7. [Heat by the pound of ice](https://az9713.github.io/thermodynamics-and-its-history/ch07/chapter07.html)
+8. [Rumford: heat without limit](https://az9713.github.io/thermodynamics-and-its-history/ch08/chapter08.html)
 
 **Part II. Atoms by weight and by volume (1800 to 1840)**
 
-9. [Dalton: gases, vapours and the weights of atoms](ch09/chapter09.md)
-10. [Volumes and molecules](ch10/chapter10.md)
-11. [Sound and the two specific heats of a gas](ch11/chapter11.md)
-12. [Dulong and Petit: the heat of atoms](ch12/chapter12.md)
+9. [Dalton: gases, vapours and the weights of atoms](https://az9713.github.io/thermodynamics-and-its-history/ch09/chapter09.html)
+10. [Volumes and molecules](https://az9713.github.io/thermodynamics-and-its-history/ch10/chapter10.html)
+11. [Sound and the two specific heats of a gas](https://az9713.github.io/thermodynamics-and-its-history/ch11/chapter11.html)
+12. [Dulong and Petit: the heat of atoms](https://az9713.github.io/thermodynamics-and-its-history/ch12/chapter12.html)
 
 **Part III. The motive power of heat (1824 to 1865)**
 
-13. [Carnot and Clapeyron: the motive power of fire](ch13/chapter13.md)
-14. [Regnault: the numbers for steam](ch14/chapter14.md)
-15. [The equivalent of heat](ch15/chapter15.md)
-16. [Thomson: an absolute scale and Carnot's theory in numbers](ch16/chapter16.md)
-17. [Two laws](ch17/chapter17.md)
-18. [Absolute temperature, dissipation and entropy](ch18/chapter18.md)
-19. [The theory goes back to the engine](ch19/chapter19.md)
+13. [Carnot and Clapeyron: the motive power of fire](https://az9713.github.io/thermodynamics-and-its-history/ch13/chapter13.html)
+14. [Regnault: the numbers for steam](https://az9713.github.io/thermodynamics-and-its-history/ch14/chapter14.html)
+15. [The equivalent of heat](https://az9713.github.io/thermodynamics-and-its-history/ch15/chapter15.html)
+16. [Thomson: an absolute scale and Carnot's theory in numbers](https://az9713.github.io/thermodynamics-and-its-history/ch16/chapter16.html)
+17. [Two laws](https://az9713.github.io/thermodynamics-and-its-history/ch17/chapter17.html)
+18. [Absolute temperature, dissipation and entropy](https://az9713.github.io/thermodynamics-and-its-history/ch18/chapter18.html)
+19. [The theory goes back to the engine](https://az9713.github.io/thermodynamics-and-its-history/ch19/chapter19.html)
 
 **Part IV. Molecules in motion; the atoms ordered and counted (1856 to 1878)**
 
-20. [The kind of motion we call heat](ch20/chapter20.md)
-21. [Cannizzaro and the congress of Karlsruhe](ch21/chapter21.md)
-22. [Maxwell: the law of speeds and the friction of gases](ch22/chapter22.md)
-23. [The size and the number of molecules: Loschmidt, Stoney, Thomson and Maxwell](ch23/chapter23.md)
-24. [Boltzmann: equilibrium and the H-theorem](ch24/chapter24.md)
-25. [Mendeleev: the periodic law](ch25/chapter25.md)
-26. [The continuity of gas and liquid](ch26/chapter26.md)
-27. [Gibbs and the equilibrium of heterogeneous substances](ch27/chapter27.md) ([web page](https://az9713.github.io/thermodynamics-and-its-history/ch27/chapter27.html))
-28. [Reversal and probability](ch28/chapter28.md)
+20. [The kind of motion we call heat](https://az9713.github.io/thermodynamics-and-its-history/ch20/chapter20.html)
+21. [Cannizzaro and the congress of Karlsruhe](https://az9713.github.io/thermodynamics-and-its-history/ch21/chapter21.html)
+22. [Maxwell: the law of speeds and the friction of gases](https://az9713.github.io/thermodynamics-and-its-history/ch22/chapter22.html)
+23. [The size and the number of molecules: Loschmidt, Stoney, Thomson and Maxwell](https://az9713.github.io/thermodynamics-and-its-history/ch23/chapter23.html)
+24. [Boltzmann: equilibrium and the H-theorem](https://az9713.github.io/thermodynamics-and-its-history/ch24/chapter24.html)
+25. [Mendeleev: the periodic law](https://az9713.github.io/thermodynamics-and-its-history/ch25/chapter25.html)
+26. [The continuity of gas and liquid](https://az9713.github.io/thermodynamics-and-its-history/ch26/chapter26.html)
+27. [Gibbs and the equilibrium of heterogeneous substances](https://az9713.github.io/thermodynamics-and-its-history/ch27/chapter27.html)
+28. [Reversal and probability](https://az9713.github.io/thermodynamics-and-its-history/ch28/chapter28.html)
 
 **Part V. Chemistry by the laws of heat; new gases (1884 to 1898)**
 
-29. [Van 't Hoff: chemical dynamics and osmotic pressure](ch29/chapter29.md)
-30. [Ions](ch30/chapter30.md)
-31. [The second law: a principle or a probability](ch31/chapter31.md)
-32. [Argon](ch32/chapter32.md)
+29. [Van 't Hoff: chemical dynamics and osmotic pressure](https://az9713.github.io/thermodynamics-and-its-history/ch29/chapter29.html)
+30. [Ions](https://az9713.github.io/thermodynamics-and-its-history/ch30/chapter30.html)
+31. [The second law: a principle or a probability](https://az9713.github.io/thermodynamics-and-its-history/ch31/chapter31.html)
+32. [Argon](https://az9713.github.io/thermodynamics-and-its-history/ch32/chapter32.html)
 
 **Part VI. Where the joined theory fails (1893 to 1911)**
 
-33. [Radiation and the second law](ch33/chapter33.md)
-34. [The energy element and the count of atoms](ch34/chapter34.md)
-35. [Statistical mechanics](ch35/chapter35.md)
-36. [Light quanta and the failure of equipartition](ch36/chapter36.md)
-37. [The atoms counted](ch37/chapter37.md) ([web page](https://az9713.github.io/thermodynamics-and-its-history/ch37/chapter37.html))
-38. [Specific heats and the heat theorem](ch38/chapter38.md)
-39. [Brussels, 1911](ch39/chapter39.md)
+33. [Radiation and the second law](https://az9713.github.io/thermodynamics-and-its-history/ch33/chapter33.html)
+34. [The energy element and the count of atoms](https://az9713.github.io/thermodynamics-and-its-history/ch34/chapter34.html)
+35. [Statistical mechanics](https://az9713.github.io/thermodynamics-and-its-history/ch35/chapter35.html)
+36. [Light quanta and the failure of equipartition](https://az9713.github.io/thermodynamics-and-its-history/ch36/chapter36.html)
+37. [The atoms counted](https://az9713.github.io/thermodynamics-and-its-history/ch37/chapter37.html)
+38. [Specific heats and the heat theorem](https://az9713.github.io/thermodynamics-and-its-history/ch38/chapter38.html)
+39. [Brussels, 1911](https://az9713.github.io/thermodynamics-and-its-history/ch39/chapter39.html)
 
 ## How it was made, and its limits
 
