@@ -51,6 +51,9 @@ async function test(){
           menu.selectedIndex=0;
           return within;
         }),'Phase 9 narrow filter');
+        await p.click('a[data-i="461"]');
+        await p.waitForSelector('#rows article[data-span="461"]');
+        assert.match(await p.textContent('#rows'),/Combine earlier residuals/);
         await p.click('a[data-i="2475"]');
         await p.waitForSelector('#rows article[data-span="2475"]');
         assert.match(await p.textContent('#rows'),/8125/);
@@ -101,7 +104,10 @@ async function test(){
         await p.waitForSelector('#rows article[data-span="97"]');
         assert.match(await p.textContent('#rows'),/All six sensitivities/);
         await p.selectOption('#view','open');
-        await p.waitForSelector('#rows article p.soft');
+        await p.waitForSelector('#rows article > p.soft');
+        await p.click('#rows article .context summary');
+        await p.waitForSelector('#rows article .context[open] p.soft');
+        assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Open source context');
         assert.match(await p.textContent('#rows'),/Open/);
         await p.click('a[data-i="1065"]');
         await p.waitForSelector('#rows article[data-span="1065"]');

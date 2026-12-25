@@ -12,6 +12,7 @@ import re
 import sympy as S
 from phase9 import ROOT, inventory, pairs
 from phase9_cases import cases
+from phase9_polynomials import premises,recover
 from phase9_followup import atom, FINITE, CALC, split_unit
 
 BAD=re.compile(r'\\(?:vec|dot|ddot|nabla|partial|int|sum|lim|infty|approx|propto)\b|[<>=]')
@@ -155,7 +156,7 @@ def chain(seq,j):
 def run():
     with (ROOT/'phase9-examples.csv').open() as stream:
         todo={(int(c),int(i),int(j)):(digest,note) for c,i,j,digest,label,note in csv.reader(stream) if label=='open'}
-    if len(todo)!=23414 or not cases.keys()<=todo.keys():
+    if len(todo)!=23414 or not (cases.keys() | premises.keys())<=todo.keys() or cases.keys() & premises.keys():
         raise ValueError('Review changes to the open subset')
     counts=Counter()
     stamp=hashlib.sha256()
@@ -172,18 +173,26 @@ def run():
                     u,v=scalar(a),scalar(b)
                     if ch in (6,26,27) and r'\pi' in a+b:
                         u=v=None
+                    # Differentials cannot be parsed as products of d and a state variable.
+                    if re.search(r'(?<![a-zA-Z\\])d(?:[a-zA-Z]|\\[a-zA-Z])',a+' '+b):
+                        u=v=None
                     index=len(operators)==len(seq) and INDEX.search(tex[:operators[j-1].start()])
                     eq=(ref,u.value,v.value) if (op=='=' and not index and u and v and u.value!=v.value) else None
                     frames.append((i,j,line,tex,seq,eq,u,v,bool(index)))
+            previous={}
             for offset,(i,j,line,tex,seq,eq,u,v,index) in enumerate(frames):
                 key=ch,i,j
+                if key in premises:
+                    result=recover(key,seq,previous,scalar)
+                else:
+                    result=cases.get(key)
+                previous[f'{i}.{j}']=seq[j-1]
                 if key not in todo:
                     continue
                 digest,original=todo.pop(key)
                 a,op,b=seq[j-1]
                 if hashlib.sha256(repr((a,op,b)).encode()).hexdigest()[:16]!=digest:
                     raise ValueError(key)
-                result=cases.get(key)
                 if result:
                     stamp.update(repr((key,tex)).encode())
                 if not result and index:
@@ -205,7 +214,7 @@ def run():
                 counts[label]+=1
                 out.writerow([*key,digest,label,note])
             print(ch,counts,flush=True)
-    if stamp.hexdigest()!='ee65719a89a7125d61914b650a93a4372b717d28644460c2ddf23588bef93b83':
+    if stamp.hexdigest()!='741f2b4317461a184469dd0fd97d7a341f17930b54966d0c98efca2b67f7b022':
         raise ValueError('Review the targeted calculations against changed displays')
     if todo or sum(counts.values())!=23414:
         raise ValueError('Incomplete verification')

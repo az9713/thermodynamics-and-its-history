@@ -81,7 +81,7 @@ chapter,span,pair,source,finding,evidence
 1,185,1,62477037947393d5,open,context
 1,188,1,7bfb916946086fd7,open,symbol
 1,189,1,fe372e7d7a88537d,open,symbol
-1,190,1,13a5c698f05468e2,open,symbol
+1,190,1,13a5c698f05468e2,combination,"183.1, 189.1 → (1) × [183.1] + (-1) × [189.1]"
 1,191,1,ad47a306da381051,open,value
 1,195,3,1d0786b8d3e68955,open,fragment
 1,199,1,ad47a306da381051,open,value
@@ -210,7 +210,7 @@ chapter,span,pair,source,finding,evidence
 1,655,1,bcee08014350910e,open,fragment
 1,655,2,f8e6573a99558c03,open,value
 1,655,3,102989373ed2e44f,open,symbol
-1,662,1,6bcb67afdcced28b,open,context
+1,662,1,6bcb67afdcced28b,combination,"653.4, 653.3 → (1) × [653.4] + (1) × [653.3]"
 1,663,1,12f392b351849201,open,symbol
 1,765,1,3d4eff8000c7ce3b,open,fragment
 1,765,2,aa09bd430607811c,open,fragment
@@ -409,7 +409,7 @@ chapter,span,pair,source,finding,evidence
 1,1250,1,4d38579a9466e31b,open,equation
 1,1250,2,5c5f368b5894c152,open,equation
 1,1250,3,b874414955c34960,open,symbol
-1,1250,4,0f17ae811737bd48,open,symbol
+1,1250,4,0f17ae811737bd48,combination,"1250.3, 1250.2 → (-1) × [1250.3] + (-1) × [1250.2]"
 1,1253,1,79abe5473be77fcb,open,context
 1,1256,1,9d45db2a93e2a9e1,open,value
 1,1257,1,84823bf89fe47ed5,open,value
@@ -459,7 +459,7 @@ chapter,span,pair,source,finding,evidence
 1,1356,1,c116e0d1afe24604,open,equation
 1,1358,1,9a2c839ccbbdb722,open,context
 1,1368,1,27c65f2343b637d9,open,equation
-1,1369,1,dd75b59283d04b83,open,symbol
+1,1369,1,dd75b59283d04b83,combination,"1366.1, 1368.1 → (28 - h) × [1366.1] + (1) × [1368.1]"
 1,1372,1,3a64d95e0308a224,open,value
 1,1373,1,18e9758e9e3cd10e,open,value
 1,1374,1,f8b02b840722c4c5,open,value
@@ -939,7 +939,7 @@ chapter,span,pair,source,finding,evidence
 2,821,1,b7f9de38e0c1d57d,open,symbol
 2,822,1,0aaad550eb9684f5,open,function
 2,823,1,1ddf872c13915128,open,context
-2,824,1,136d4b4fd2da9670,elimination,825.1 → linear solution for V
+2,824,1,136d4b4fd2da9670,calculation,Defining x as V/V₀ and holding V₀ fixed gives the Jacobian V₀.
 2,831,1,1d8105cccda43c94,open,function
 2,832,1,da4b8bcc78fbd229,open,function
 2,833,1,d9423b8bdb599780,open,function
@@ -1034,7 +1034,7 @@ chapter,span,pair,source,finding,evidence
 2,1104,1,62522c9cc6a54ee5,open,symbol
 2,1105,1,62522c9cc6a54ee5,open,symbol
 2,1107,1,0856412a27a5b5df,open,symbol
-2,1108,1,62522c9cc6a54ee5,open,symbol
+2,1108,1,62522c9cc6a54ee5,combination,"1103.1, 1105.2 → (-1) × [1103.1] + (-1) × [1105.2]"
 2,1108,2,7e48f9617ee64def,open,value
 2,1124,1,1c08fa69d283c744,open,symbol
 2,1128,1,5dab63c0d366330a,open,symbol
@@ -1609,19 +1609,19 @@ chapter,span,pair,source,finding,evidence
 3,990,1,dd7d1aa6b6b3adef,open,symbol
 3,995,1,21803fa9312ddd44,open,symbol
 3,996,1,30d22ce4df57b46a,open,symbol
-3,997,1,3111a02eb1b6677b,open,symbol
+3,997,1,3111a02eb1b6677b,combination,"985.1, 995.1, 996.1 → (1) × [985.1] + (m) × [995.1] + (n) × [996.1]"
 3,998,1,ce30e1ac63dcd366,open,symbol
 3,1001,1,8db63177a6cdd7ce,open,symbol
 3,1003,1,21803fa9312ddd44,open,symbol
 3,1004,1,30d22ce4df57b46a,open,symbol
 3,1005,1,9bcb63bcdf3798e4,open,symbol
 3,1009,1,dd7d1aa6b6b3adef,open,symbol
-3,1013,1,4614ad164ecaae0d,open,equation
-3,1014,1,5f1721adbbad1ce9,open,symbol
+3,1013,1,4614ad164ecaae0d,combination,"1003.1, 1004.1 → (1) × [1003.1] + (1) × [1004.1]"
+3,1014,1,5f1721adbbad1ce9,combination,"1005.1, 1013.1 → (-1) × [1005.1] + (1) × [1013.1]"
 3,1024,1,4a6bf009c5c2ff5d,open,context
 3,1026,1,79e7478507e7b9c6,open,context
 3,1027,1,b7bccaec3b44d7fa,open,value
-3,1028,1,9bcb63bcdf3798e4,open,symbol
+3,1028,1,9bcb63bcdf3798e4,combination,"1014.1, 1013.1 → (-1) × [1014.1] + (1) × [1013.1]"
 3,1031,1,ce30e1ac63dcd366,open,symbol
 3,1032,1,1171c8a1accff43f,open,context
 3,1045,1,d42977ceabd1cf3a,open,symbol
@@ -1690,7 +1690,7 @@ chapter,span,pair,source,finding,evidence
 3,1267,1,129ec8e059216293,evaluation_chain,Right side gives 1243.000000000. This agrees with the following value in pair 2.
 3,1268,1,9782a3ea2c8c1e81,open,value
 3,1269,1,b5a1fe9f43bf9104,open,equation
-3,1270,1,e66214ab7a112f7c,open,symbol
+3,1270,1,e66214ab7a112f7c,combination,"1265.2, 1265.1 → (-1) × [1265.2] + (-1) × [1265.1]"
 3,1272,1,9e31fa430fa23fb9,open,symbol
 3,1289,1,98d13c4a53af9c0d,open,equation
 3,1294,1,203223914db3f5bb,open,value
@@ -1959,7 +1959,7 @@ chapter,span,pair,source,finding,evidence
 4,37,3,dc883a07463ac9c1,open,notation
 4,37,4,c00cdde76536e375,open,symbol
 4,37,5,cc7d0097f6ebec41,open,notation
-4,43,1,2e0c204019587032,open,notation
+4,43,1,2e0c204019587032,combination,"23.1, 37.1 → (-\rho_w) × [23.1] + (1) × [37.1]"
 4,44,1,4c4fcdf8e1eb38ec,open,value
 4,45,1,cc2f2a1a633e2375,open,context
 4,45,2,e8f4b18c347f3d15,open,context
@@ -1972,8 +1972,8 @@ chapter,span,pair,source,finding,evidence
 4,51,1,cb868b72140d69cc,open,symbol
 4,53,1,4c4fcdf8e1eb38ec,open,value
 4,54,1,717e84fc4198ad43,open,value
-4,60,1,062f393abe1b2ace,elimination,63.1 → substitute for S · zero residual
-4,60,2,6d2256bacc690bf6,elimination,64.1 → substitute for d · zero residual
+4,60,1,062f393abe1b2ace,calculation,Use radius d/2. Divide the lateral area and two circular ends by the cylinder volume.
+4,60,2,6d2256bacc690bf6,calculation,Use radius d/2. Divide the lateral area and two circular ends by the cylinder volume.
 4,63,1,74abff8c850bb528,open,context
 4,64,1,0ddfbc7703d0d1f4,open,context
 4,66,1,b7bb941400b0c16e,open,value
@@ -2361,7 +2361,7 @@ chapter,span,pair,source,finding,evidence
 5,3,1,4d38579a9466e31b,open,equation
 5,4,1,5c5f368b5894c152,open,equation
 5,5,1,b874414955c34960,open,symbol
-5,6,1,0f17ae811737bd48,open,symbol
+5,6,1,0f17ae811737bd48,combination,"5.1, 4.1 → (-1) × [5.1] + (-1) × [4.1]"
 5,12,1,42ec29255fb6bbdf,open,symbol
 5,17,1,90658da841129df0,open,symbol
 5,18,1,86ea8097b4634b2f,open,symbol
@@ -2374,8 +2374,8 @@ chapter,span,pair,source,finding,evidence
 5,43,1,b911b114607363e0,elimination,47.2 → substitute for V · zero residual
 5,45,1,35e6e48eebf995ce,open,symbol
 5,46,1,f5ec66226db3af6f,open,symbol
-5,46,2,8c16c9ed0e03aebb,open,equation
-5,47,1,27ca211c0fca819c,open,symbol
+5,46,2,8c16c9ed0e03aebb,combination,"41.1, 45.1 → (-1) × [41.1] + (1) × [45.1]"
+5,47,1,27ca211c0fca819c,combination,"46.2, 46.1 → (1) × [46.2] + (1) × [46.1]"
 5,49,1,39bbff8947c5562e,open,value
 5,52,1,4a747ba34db9aa15,open,symbol
 5,52,2,4f3d94fcd626517c,open,symbol
@@ -2500,7 +2500,7 @@ chapter,span,pair,source,finding,evidence
 5,375,1,4d38579a9466e31b,open,equation
 5,376,1,5c5f368b5894c152,open,equation
 5,377,1,b874414955c34960,open,symbol
-5,378,1,0f17ae811737bd48,open,symbol
+5,378,1,0f17ae811737bd48,combination,"377.1, 376.1 → (-1) × [377.1] + (-1) × [376.1]"
 5,386,1,9d45db2a93e2a9e1,open,value
 5,388,1,84823bf89fe47ed5,open,value
 5,389,1,07a42bb57ea6d39e,open,symbol
@@ -2509,7 +2509,7 @@ chapter,span,pair,source,finding,evidence
 5,391,1,d5f85282e2b86f4f,open,notation
 5,391,2,7cb4bb6c09f209aa,open,notation
 5,392,1,4948c1911c823cd5,open,equation
-5,395,1,b874414955c34960,open,symbol
+5,395,1,b874414955c34960,combination,"376.1, 378.1 → (-1) × [376.1] + (-1) × [378.1]"
 5,410,1,95e01e82d0c35baa,given,"Combining the stated factors gives 576 grains per once and 9,216 per livre."
 5,410,2,a57d758ef5ae1b09,given,"Combining the stated factors gives 576 grains per once and 9,216 per livre."
 5,410,4,2a951f21dea3e281,given,"Combining the stated factors gives 576 grains per once and 9,216 per livre."
@@ -2518,7 +2518,7 @@ chapter,span,pair,source,finding,evidence
 5,439,1,bd386566eea9b327,open,symbol
 5,446,1,3cb4aeda363ee623,open,equation
 5,446,2,669b471b676417d1,open,equation
-5,446,3,5600f81441599a62,open,equation
+5,446,3,5600f81441599a62,combination,"446.1, 440.1, 439.1 → (1) × [446.1] + (-1) × [440.1] + (-1) × [439.1]"
 5,456,1,d84509b999f0373c,open,equation
 5,456,2,da279a9535e451e4,open,value
 5,457,1,09ae30e6379ed32c,open,equation
@@ -2548,7 +2548,7 @@ chapter,span,pair,source,finding,evidence
 5,570,1,becd2745285e8d27,open,symbol
 5,571,1,40860bd9608bf4f5,open,symbol
 5,572,1,bb910d9a8844b8b9,open,function
-5,573,1,5d5fff738f33cb4c,open,equation
+5,573,1,5d5fff738f33cb4c,combination,"571.1, 570.1 → (1) × [571.1] + (r) × [570.1]"
 5,576,1,79c1378365648381,open,symbol
 5,577,1,3ae90c909c88d8e2,open,function
 5,578,1,0298ae7055ccb52a,open,context
@@ -2727,7 +2727,7 @@ chapter,span,pair,source,finding,evidence
 6,73,2,4ab0134aad7838f8,open,context
 6,73,3,240497ca276f44bf,open,context
 6,73,4,750777bc07a67342,open,context
-6,73,5,6e1a308ce35dcb34,open,context
+6,73,5,6e1a308ce35dcb34,combination,"73.3, 73.1 → (1) × [73.3] + (1) × [73.1]"
 6,77,1,118c2464e79ad065,open,context
 6,79,1,f9ba25dd5ed9ecf8,open,context
 6,93,1,9ff5090875b7b8b1,open,symbol
@@ -2740,8 +2740,8 @@ chapter,span,pair,source,finding,evidence
 6,114,1,8dd8108a223a5316,open,symbol
 6,115,1,c865fafe4a5979b6,open,symbol
 6,120,1,94f95785325fe498,local,"125.1, 126.1 → 0.1724137931034 vs 0.1724137931034"
-6,120,2,8f7b88a8348d0358,open,equation
-6,122,1,6a2d44ef2cce14eb,open,symbol
+6,120,2,8f7b88a8348d0358,combination,"115.1, 114.1 → (-M_i) × [115.1] + (M_d) × [114.1]"
+6,122,1,6a2d44ef2cce14eb,combination,"115.1, 117.1, 120.1 → (1) × [115.1] + (1 - \sigma) × [117.1] + (-1) × [120.1]"
 6,125,1,4c7ac4edaac84c2e,open,equation
 6,126,1,7bc9c9f351f659b8,evaluation_chain,Right side gives 0.1724137931034. This agrees with the following value in pair 2.
 6,133,1,f2105ef9a0919b45,open,equation
@@ -2754,7 +2754,7 @@ chapter,span,pair,source,finding,evidence
 6,162,1,69e2382a2bb7af3e,open,symbol
 6,163,1,69e2382a2bb7af3e,open,symbol
 6,164,1,90a727421603403c,open,symbol
-6,165,1,0701a8483a487f9a,open,symbol
+6,165,1,0701a8483a487f9a,combination,"164.1, 163.1 → (-1) × [164.1] + (-1) × [163.1]"
 6,170,1,f435e2023a26628e,open,context
 6,173,1,9fba4dc3d581bded,open,value
 6,183,1,4ca7df7067b6a52a,open,value
@@ -2848,12 +2848,12 @@ chapter,span,pair,source,finding,evidence
 6,501,1,8770b703b8a1c514,open,symbol
 6,514,1,f95a2d527492fa0c,open,context
 6,515,1,e456c9b7019b0c6c,open,notation
-6,519,1,d9206e6c970cf42e,open,symbol
+6,519,1,d9206e6c970cf42e,combination,"501.1, 502.1 → (-1) × [501.1] + (1) × [502.1]"
 6,523,1,dd8b4ab9607421e0,local,"523.3, 523.2 → 0.8500000000000 vs 0.8500000000000"
 6,523,2,6735f0d0801bc2ec,local,"523.3, 523.1 → 0.1500000000000 vs 0.1500000000000"
 6,533,1,00f0b747bc72f588,open,equation
 6,534,1,b1852dce1e819c9d,open,equation
-6,536,1,b50eca5e15508309,open,equation
+6,536,1,b50eca5e15508309,combination,"533.1, 534.1 → (-\theta_o) × [533.1] + (\theta_h) × [534.1]"
 6,536,2,cb94e0f705527b93,open,equation
 6,541,1,72cde57ea0ac4ff0,open,symbol
 6,543,1,bfb1ba2736095fa3,open,notation
@@ -2890,7 +2890,7 @@ chapter,span,pair,source,finding,evidence
 6,830,1,4cd43da757bebd31,open,value
 6,842,1,83b7de6de64b968a,open,equation
 6,843,1,0d16ba997133373e,open,equation
-6,844,1,dd086df94c91df50,open,equation
+6,844,1,dd086df94c91df50,combination,"843.1, 842.1 → (-1000/47) × [843.1] + (7/47) × [842.1]"
 6,854,1,152f6244d03b7116,evaluation_chain,Right side gives 5.600000000000. This agrees with the following value in pair 2.
 6,855,1,740e90072ba3381c,local,"856.1, 854.1 → 2.400000000000 vs 2.400000000000"
 6,871,1,dc189b5c4be557fb,open,value
@@ -2901,8 +2901,8 @@ chapter,span,pair,source,finding,evidence
 7,17,1,c9769a948b9aed70,open,notation
 7,21,1,0c514ec1c7aa4075,open,symbol
 7,24,1,44b146c7b6e54c15,open,notation
-7,27,1,9c1041982c4bcd12,open,notation
-7,29,1,44b146c7b6e54c15,open,notation
+7,27,1,9c1041982c4bcd12,combination,"24.1, 22.1 → (-1) × [24.1] + (1) × [22.1]"
+7,29,1,44b146c7b6e54c15,combination,"28.1, 27.1 → (1) × [28.1] + (-1) × [27.1]"
 7,32,1,a3c8817029b5af01,open,notation
 7,42,1,9182f60b8cbe1259,open,fragment
 7,53,1,2daaf8363eea32e6,open,fragment
@@ -3246,8 +3246,8 @@ chapter,span,pair,source,finding,evidence
 9,143,1,2d8f661699c81fa5,open,context
 9,145,1,00e4ccbbc2f6e2e5,open,symbol
 9,149,1,51d19733b93aff6d,open,symbol
-9,150,1,a5f0a9ee89cd8555,open,symbol
-9,151,1,9ececde0c6e540b1,open,symbol
+9,150,1,a5f0a9ee89cd8555,combination,"149.1, 142.1 → (-p_A) × [149.1] + (1) × [142.1]"
+9,151,1,9ececde0c6e540b1,combination,"149.1, 142.2 → (-p_B) × [149.1] + (1) × [142.2]"
 9,167,1,6c38e403aee9689d,open,value
 9,193,1,5c27b221f01ab984,open,context
 9,200,1,b76e46c00645f31b,open,context
@@ -3774,7 +3774,7 @@ chapter,span,pair,source,finding,evidence
 11,976,2,688fb75b4709705b,open,equation
 11,977,1,a80bfd20d0aa3208,open,equation
 11,978,1,32f24a9552288872,open,equation
-11,979,1,a87cd8c5e70ec16a,open,equation
+11,979,1,a87cd8c5e70ec16a,combination,"978.1, 977.1 → (-\delta) × [978.1] + (v) × [977.1]"
 11,981,1,93244e47362697e3,open,symbol
 11,982,1,62489acdfbf21ab6,open,symbol
 11,987,1,d620ddc01896f33c,open,symbol
@@ -3794,7 +3794,7 @@ chapter,span,pair,source,finding,evidence
 11,1013,1,7eb9723ff31b6402,open,symbol
 11,1013,2,bef1cb1d1b4280c7,open,symbol
 11,1013,3,942456b1deb8b3c7,open,equation
-11,1013,4,fba202b2d23184de,open,symbol
+11,1013,4,fba202b2d23184de,combination,"1013.2, 1013.3 → (-k) × [1013.2] + (-1) × [1013.3]"
 11,1016,1,7fb245e1e6ab801a,open,symbol
 11,1016,2,5d6bc8d2aeef6539,open,equation
 11,1017,1,0f86f561e1910fb5,open,symbol
@@ -4177,7 +4177,7 @@ chapter,span,pair,source,finding,evidence
 12,535,1,a6de93f4d628383f,open,context
 12,536,1,d10a174423ea07e4,open,symbol
 12,537,1,119556d096328b04,open,symbol
-12,537,2,a73e93221acbc959,open,equation
+12,537,2,a73e93221acbc959,combination,"530.1, 537.1 → (-1) × [530.1] + (-\psi) × [537.1]"
 12,537,3,0c3c2f7bdce1090d,open,equation
 12,539,1,138139fbd8576f1c,open,symbol
 12,543,1,5f7682138e81d1dc,open,value
@@ -4705,8 +4705,8 @@ chapter,span,pair,source,finding,evidence
 13,1156,1,a7dd04287ee00d0f,open,equation
 13,1157,1,7fc6c02390be8d82,open,equation
 13,1178,1,5c3ddd140fcd16b9,open,notation
-13,1182,1,f4cd7e4e24716c7a,open,equation
-13,1182,2,a1814b786839e604,elimination,1182.1 → substitute for C · zero residual
+13,1182,1,f4cd7e4e24716c7a,calculation,"For a nonzero temperature change, equating the two expressions for the increment gives the denominator CR. This tests the rearrangement."
+13,1182,2,a1814b786839e604,calculation,"For a nonzero temperature change, equating the two expressions for the increment gives the denominator CR. This tests the rearrangement."
 13,1191,1,5cf0749a0caa6249,open,context
 13,1194,1,b4b8168444da3af5,open,calculus
 13,1201,1,50ad86b3cae39a51,open,function
@@ -4745,7 +4745,7 @@ chapter,span,pair,source,finding,evidence
 13,1269,1,0f4247959f752763,open,context
 13,1277,1,df5349b5c8084b12,open,symbol
 13,1290,1,103a0ab8655f73a3,open,symbol
-13,1290,2,52b52cf4309c4150,open,equation
+13,1290,2,52b52cf4309c4150,combination,"1290.1, 1277.1 → (-t - 267) × [1290.1] + (t_0 + 267) × [1277.1]"
 13,1291,1,d9ddbe9518fc86b7,open,function
 13,1292,1,df5349b5c8084b12,open,symbol
 13,1301,1,c2769df3fbdb3d70,open,equation
@@ -4783,12 +4783,12 @@ chapter,span,pair,source,finding,evidence
 13,1493,1,b6ccc0a242a498ad,open,symbol
 13,1494,1,3ad46d04af0a5480,open,symbol
 13,1495,1,d8429b1987607888,open,symbol
-13,1496,1,ec28823b8e408f11,open,equation
-13,1497,1,c9bfbca4c264a71c,open,context
-13,1499,1,d50a066f7319eca9,open,equation
-13,1499,2,eb1bca470de8dc7d,elimination,1503.1 → substitute for T_p · zero residual
-13,1499,3,07cde70e79c4b7aa,open,calculus
-13,1500,1,76c8d681baddd70e,open,calculus
+13,1496,1,ec28823b8e408f11,combination,"1494.1, 1490.1, 1495.1 → (-Q_v) × [1494.1] + (R) × [1490.1] + (Q_p) × [1495.1]"
+13,1497,1,c9bfbca4c264a71c,calculation,"Write T_p=a and T_v=b. On the isotherm dp=−b dv/a. Use C=a Q_v−b Q_p, then invert the fixed-pressure derivative locally for b≠0."
+13,1499,1,d50a066f7319eca9,calculation,"Write T_p=a and T_v=b. On the isotherm dp=−b dv/a. Use C=a Q_v−b Q_p, then invert the fixed-pressure derivative locally for b≠0."
+13,1499,2,eb1bca470de8dc7d,calculation,"Write T_p=a and T_v=b. On the isotherm dp=−b dv/a. Use C=a Q_v−b Q_p, then invert the fixed-pressure derivative locally for b≠0."
+13,1499,3,07cde70e79c4b7aa,calculation,"Write T_p=a and T_v=b. On the isotherm dp=−b dv/a. Use C=a Q_v−b Q_p, then invert the fixed-pressure derivative locally for b≠0."
+13,1500,1,76c8d681baddd70e,calculation,"Write T_p=a and T_v=b. On the isotherm dp=−b dv/a. Use C=a Q_v−b Q_p, then invert the fixed-pressure derivative locally for b≠0."
 13,1509,1,7c6e4ea70c3487e9,open,value
 13,1511,1,7c6e4ea70c3487e9,open,value
 13,1512,1,4c1b012848b52c38,open,symbol
@@ -4846,7 +4846,7 @@ chapter,span,pair,source,finding,evidence
 13,1658,1,93beb2fe585f4391,open,value
 13,1660,1,5cf0749a0caa6249,open,context
 13,1661,1,cb78ca36cb4d9335,open,function
-13,1668,1,cef91aa7cff772a7,elimination,1670.2 → substitute for p · zero residual
+13,1668,1,cef91aa7cff772a7,calculation,Apply the product rule to pv=Rt with constant R.
 13,1669,1,ed3e8306f95ef4f8,open,function
 13,1670,1,6b26ff0c4211d522,open,function
 13,1670,3,c6ac8c07281ef1d2,open,equation
@@ -4918,7 +4918,7 @@ chapter,span,pair,source,finding,evidence
 13,1925,1,52b9662be455bfe8,open,value
 13,1926,1,181f97e3f7d54ca4,open,symbol
 13,1933,1,010c155f0453de4f,open,symbol
-13,1934,1,0c1bcd2cbf2800b9,open,symbol
+13,1934,1,0c1bcd2cbf2800b9,combination,"1932.1, 1926.1 → (-1) × [1932.1] + (-421) × [1926.1]"
 13,1941,1,916c81f6efc1dc85,open,equation
 13,1942,1,489b18ec1dcb979a,open,symbol
 13,1944,1,aa6ac1665ebcce99,open,value
@@ -5158,7 +5158,7 @@ chapter,span,pair,source,finding,evidence
 14,291,1,9b6f3c70237888ae,open,equation
 14,291,2,8ceeb2954b902a46,open,context
 14,296,2,8cbec6a5344125f8,open,equation
-14,297,1,69df1f7ae6651ef4,open,equation
+14,297,1,69df1f7ae6651ef4,combination,"296.2, 289.2 → (-1) × [296.2] + (1) × [289.2]"
 14,298,1,7d9674946d585202,open,equation
 14,298,2,1a4a79a25a9a55d0,open,equation
 14,300,1,c98d2d7e16859366,open,context
@@ -5188,7 +5188,7 @@ chapter,span,pair,source,finding,evidence
 14,411,1,097cbf44605010df,open,symbol
 14,412,1,db86e51bd2ed8bba,open,notation
 14,414,1,259e100aea74b066,open,notation
-14,416,1,126840874e548fcf,open,notation
+14,416,1,126840874e548fcf,combination,"414.1, 411.1 → (1) × [414.1] + (\kappa) × [411.1]"
 14,419,1,bb8cdec371a9e359,open,function
 14,421,1,91aa951e5124d0cf,open,context
 14,422,1,ebf37f5b3fe2bceb,open,function
@@ -5205,7 +5205,7 @@ chapter,span,pair,source,finding,evidence
 14,485,1,35a8ee083f06be31,open,symbol
 14,488,1,6727e353937f76dd,open,equation
 14,491,1,c369dc0c2232427f,open,equation
-14,493,1,ebc6f435b9a5065b,open,equation
+14,493,1,ebc6f435b9a5065b,combination,"491.1, 488.1 → (-1) × [491.1] + (1) × [488.1]"
 14,494,1,0c88e27895b19a15,open,symbol
 14,506,1,63998bcdc104fa84,open,value
 14,507,1,e5f987a51f626d04,open,value
@@ -5229,7 +5229,7 @@ chapter,span,pair,source,finding,evidence
 14,558,1,651ad67be80cd47a,open,function
 14,559,1,aa934e08128b4a17,open,function
 14,566,1,f4dfa5a048ea1884,open,equation
-14,567,1,9fec5053f7540fac,open,symbol
+14,567,1,9fec5053f7540fac,combination,"566.1, 557.1, 556.1 → (1/200000) × [566.1] + (-1/1000000) × [557.1] + (1/500000) × [556.1]"
 14,568,1,0efffeaa52ec36ea,open,symbol
 14,570,1,2318ea83568dc2e2,open,value
 14,571,1,46f0ade7315da1f2,open,value
@@ -5282,12 +5282,12 @@ chapter,span,pair,source,finding,evidence
 14,826,1,91ad242726a35405,open,symbol
 14,828,1,fbc87dbfa3e497ae,open,value
 14,829,1,d56255f88e759d5f,open,symbol
-14,830,1,fd7416621662030d,open,symbol
+14,830,1,fd7416621662030d,combination,"829.1, 820.1 → (1) × [829.1] + (-1) × [820.1]"
 14,831,1,5ca5c15a84e0dd06,open,value
 14,832,1,26275986ae3a5b8c,open,symbol
 14,833,1,930ec77254b7af41,open,calculus
 14,834,1,5ca5c15a84e0dd06,open,value
-14,835,1,d56255f88e759d5f,open,symbol
+14,835,1,d56255f88e759d5f,combination,"830.1, 820.1 → (1) × [830.1] + (1) × [820.1]"
 14,837,1,67bfb1acac1ab45e,open,value
 14,838,1,5ca5c15a84e0dd06,open,value
 14,840,1,fbc87dbfa3e497ae,open,value
@@ -5384,7 +5384,7 @@ chapter,span,pair,source,finding,evidence
 14,1119,1,ef3fce922ce00bd7,open,symbol
 14,1122,1,8be2365913021553,open,symbol
 14,1123,1,8c00003275eb9325,open,symbol
-14,1125,2,96778e717100100d,open,symbol
+14,1125,2,96778e717100100d,combination,"1122.1, 1123.1 → (-\Delta_2) × [1122.1] + (\Delta_1) × [1123.1]"
 14,1128,1,650560a4e7234a68,open,equation
 14,1129,1,ef3fce922ce00bd7,open,symbol
 14,1130,1,eb10aadfa38f23f2,open,context
@@ -6172,15 +6172,15 @@ chapter,span,pair,source,finding,evidence
 15,1017,1,ff8921ee7726413a,open,symbol
 15,1021,1,2f62efb6491def27,open,notation
 15,1022,1,341b8f27687af5f9,open,notation
-15,1023,1,5eace4f811a45c79,open,notation
-15,1024,1,4c6898114c162a46,open,notation
+15,1023,1,5eace4f811a45c79,combination,"1022.1, 1012.1 → (-1) × [1022.1] + (1) × [1012.1]"
+15,1024,1,4c6898114c162a46,combination,"1022.1, 1023.1 → (1) × [1022.1] + (1) × [1023.1]"
 15,1026,1,e9d4cc995ecb0db1,open,calculus
 15,1027,1,2d988442107061f8,open,calculus
 15,1028,1,b760e84789c224a1,open,notation
 15,1029,1,ff8921ee7726413a,open,symbol
 15,1031,1,f19fae40cabce09f,open,context
 15,1031,2,719a6955d6fc754c,open,context
-15,1032,1,01ca94f359fa3e50,open,notation
+15,1032,1,01ca94f359fa3e50,combination,"1022.1, 1023.1 → (1) × [1022.1] + (1) × [1023.1]"
 15,1032,2,b68baf90b5e396d8,open,equation
 15,1032,3,f92d6555cf4d83b9,open,context
 15,1034,1,6303909ec8d757c3,open,notation
@@ -6380,8 +6380,8 @@ chapter,span,pair,source,finding,evidence
 16,555,1,a18efad84d92759f,open,symbol
 16,556,1,ed7a2f87aaac8e4d,open,symbol
 16,563,1,bc810c74590cc904,open,symbol
-16,565,1,9e9ccf0bbc50c946,elimination,566.1 → substitute for J · zero residual
-16,566,2,c2e1cdf155b72d72,open,context
+16,565,1,9e9ccf0bbc50c946,calculation,For an isothermal ideal gas the internal energy change vanishes. Equate J dq to work and substitute the isothermal pressure law.
+16,566,2,c2e1cdf155b72d72,calculation,For an isothermal ideal gas the internal energy change vanishes. Equate J dq to work and substitute the isothermal pressure law.
 16,567,1,1251d38591f3509e,open,calculus
 16,567,2,ad3a0a5a4803b4e7,elimination,568.1 → substitute for T · zero residual
 16,573,1,6c7ee3b9726999ec,open,symbol
@@ -6427,7 +6427,7 @@ chapter,span,pair,source,finding,evidence
 16,730,1,1afb4e96c7d7a0ea,open,value
 16,732,1,30ba8b79304aa3c5,open,value
 16,739,1,30ba8b79304aa3c5,open,value
-16,748,1,83520f48a177f39e,elimination,751.1 → substitute for E · zero residual
+16,748,1,83520f48a177f39e,calculation,At fixed temperature extract the coefficient of dv from dq=(E p₀ v₀/μ) dv/v and multiply by v.
 16,755,1,8f5ecca416ba24b6,open,function
 16,756,1,9ac6d3aa91001ddf,open,context
 16,756,2,22648099d211fcfb,open,context
@@ -6968,7 +6968,7 @@ chapter,span,pair,source,finding,evidence
 17,1282,1,c65e36249109383e,open,calculus
 17,1287,1,7610de3dacf4a2b9,open,fragment
 17,1293,1,c7fedbb6ca6a37c7,open,context
-17,1296,1,0366c489bdedee1d,elimination,1301.1 → substitute for C · zero residual
+17,1296,1,0366c489bdedee1d,calculation,Substitute l_v=RC/v in the denominator and cancel the nonzero volume step.
 17,1302,1,d7520e445e32ac69,open,calculus
 17,1303,1,574ea0fd6cf98658,open,equation
 17,1305,1,630417fb6ce4e93d,open,calculus
@@ -7046,7 +7046,7 @@ chapter,span,pair,source,finding,evidence
 17,1490,1,5fcaf3ba688ce23a,open,symbol
 17,1491,1,8794c721c5dfd809,open,symbol
 17,1492,1,bc046aee46c13211,open,context
-17,1493,1,35c3a41a780e81ff,open,equation
+17,1493,1,35c3a41a780e81ff,combination,"1490.1, 1491.1 → (k) × [1490.1] + (1) × [1491.1]"
 17,1496,1,52b9662be455bfe8,open,value
 17,1497,1,fb39b8ef6dbc3c58,open,symbol
 17,1498,1,c0ced9bde4e7d594,open,value
@@ -7264,7 +7264,7 @@ chapter,span,pair,source,finding,evidence
 17,2185,1,7c6e4ea70c3487e9,open,value
 17,2188,1,b8476f6de908f949,open,equation
 17,2195,1,f5cc14a1ce9372da,open,symbol
-17,2204,1,05aba547b4498800,elimination,2220.1 → substitute for J · zero residual
+17,2204,1,05aba547b4498800,calculation,The differential equations are equivalent for nonzero J and q. Differentiate the constant-μ solution as a check.
 17,2206,1,357f30fe682cb565,open,symbol
 17,2208,1,2ec7a3f0ab087e39,open,function
 17,2209,1,371ac7571bcfe974,open,symbol
@@ -7273,7 +7273,7 @@ chapter,span,pair,source,finding,evidence
 17,2212,1,51a30e79a765fee1,open,symbol
 17,2215,1,c2a35753dfcc1c20,open,function
 17,2215,2,55fbb82085ea51ae,open,symbol
-17,2220,1,270a802a0725aeeb,elimination,2204.1 → substitute for J · zero residual
+17,2220,1,270a802a0725aeeb,calculation,The differential equations are equivalent for nonzero J and q. Differentiate the constant-μ solution as a check.
 17,2230,1,3174e50bff53cb24,open,symbol
 17,2230,2,444674b28bb9ebbb,open,context
 17,2234,1,99a867573f9a4ca9,open,value
@@ -7983,7 +7983,7 @@ chapter,span,pair,source,finding,evidence
 18,789,1,8b5a685a122d299f,open,equation
 18,791,1,fb0cb93599ed33f6,open,equation
 18,792,1,6e292782273b4df3,open,symbol
-18,794,1,b19b44e8a88f33bd,open,equation
+18,794,1,b19b44e8a88f33bd,combination,"792.1, 791.1 → (1) × [792.1] + (1) × [791.1]"
 18,795,1,dbca38840c9ff211,open,equation
 18,796,1,035710ae25a82014,elimination,795.1 → linear solution for T_1
 18,802,1,035710ae25a82014,elimination,795.1 → linear solution for T_1
@@ -8070,11 +8070,11 @@ chapter,span,pair,source,finding,evidence
 18,1370,1,86ff0f4232517d95,open,equation
 18,1370,2,2c534d685055b0ef,open,equation
 18,1371,1,0e908e2fec4af3be,open,symbol
-18,1372,1,4f6f8047a5361730,open,equation
+18,1372,1,4f6f8047a5361730,combination,"1369.1, 1368.1 → (-Q_1) × [1369.1] + (Q_2) × [1368.1]"
 18,1373,1,8eab723ddd7063c1,open,equation
 18,1374,1,3a0a850d9f6268f6,open,context
 18,1377,1,920e8ec5533e98d5,open,notation
-18,1377,2,e5a7116e58626bd2,open,equation
+18,1377,2,e5a7116e58626bd2,combination,"1369.1, 1368.1 → (-Q_1) × [1369.1] + (Q_2) × [1368.1]"
 18,1377,3,f1ff048d452aacc1,open,equation
 18,1380,1,2a13843ed0bda4bb,open,symbol
 18,1385,1,5e7c635a4907d947,open,equation
@@ -8723,10 +8723,10 @@ chapter,span,pair,source,finding,evidence
 19,305,2,cb46ab30ccc46404,open,calculus
 19,310,1,9c41dc48203fc4a7,open,calculus
 19,313,1,55383d0d86956a58,open,symbol
-19,316,1,248fc31efaf455be,elimination,326.1 → substitute for F · zero residual
+19,316,1,248fc31efaf455be,calculation,The proportionality implies the stated differential for constant k. Recovering it by integration also requires a common zero.
 19,320,1,ce2992b7768213f7,open,calculus
 19,321,1,55383d0d86956a58,open,symbol
-19,323,1,248fc31efaf455be,elimination,326.1 → substitute for F · zero residual
+19,323,1,248fc31efaf455be,calculation,The proportionality implies the stated differential for constant k. Recovering it by integration also requires a common zero.
 19,324,1,4165b704d75e5d7b,open,context
 19,327,1,e833e483a1601891,open,equation
 19,329,1,f3ebc02e085552ed,open,symbol
@@ -8747,7 +8747,7 @@ chapter,span,pair,source,finding,evidence
 19,386,1,b2c5b8b1bf5892e0,open,equation
 19,390,1,1e3c822d15514bcd,open,symbol
 19,390,2,2f699a356639c75b,open,equation
-19,390,3,202a7a85ac67f736,open,equation
+19,390,3,202a7a85ac67f736,combination,"390.1, 390.2 → (-\kappa + \tau_1) × [390.1] + (1) × [390.2]"
 19,403,1,248fc31efaf455be,open,symbol
 19,404,1,26768b88873e9d87,open,symbol
 19,405,1,16eed4f3f331f9c0,open,calculus
@@ -9288,9 +9288,9 @@ chapter,span,pair,source,finding,evidence
 19,3280,1,f2d0c5f3d1521c6c,open,function
 19,3280,2,81b8a36746df1221,open,function
 19,3281,1,8a8a03a6f647a182,open,symbol
-19,3282,1,7a9e3325187ab2b9,elimination,3285.2 → substitute for R · zero residual
+19,3282,1,7a9e3325187ab2b9,calculation,Solve pv=Rτ for pressure. Substitute it in dH=k dτ+p dv and divide through by τ.
 19,3285,1,ec66eb57536c73fa,open,equation
-19,3286,1,0de7a85721c7e711,open,equation
+19,3286,1,0de7a85721c7e711,calculation,Solve pv=Rτ for pressure. Substitute it in dH=k dτ+p dv and divide through by τ.
 19,3289,1,cec5feee16ff95f7,open,function
 19,3290,1,da61e583b1167b4c,open,equation
 19,3293,1,033eaf2c83dd7b9b,open,equation
@@ -9563,16 +9563,16 @@ chapter,span,pair,source,finding,evidence
 20,175,1,a69832c0a54dcd51,open,equation
 20,176,1,9774c28a1458c742,open,function
 20,177,1,b8ac747475f5279b,open,symbol
-20,178,1,9d1e3a89042e27e1,open,symbol
-20,192,1,0160eec3be29007a,open,symbol
-20,192,3,120def615e1409db,open,symbol
+20,178,1,9d1e3a89042e27e1,combination,"175.1, 177.1 → (1 - s) × [175.1] + (1) × [177.1]"
+20,192,1,0160eec3be29007a,combination,"175.1, 178.1 → (s - 1) × [175.1] + (1) × [178.1]"
+20,192,3,120def615e1409db,combination,"175.1, 192.1 → (1 - s) × [175.1] + (1) × [192.1]"
 20,192,5,5a639d6621d7b204,open,function
 20,196,1,b6084fba720bf5af,open,equation
 20,197,1,941a0cedec27526f,open,context
-20,198,1,f87707bef9c7e2de,open,equation
-20,199,1,d7b7298fa819c137,open,equation
-20,209,1,d06d680373df6444,open,equation
-20,209,3,ad184cf8ab2dbd21,open,equation
+20,198,1,f87707bef9c7e2de,combination,"196.1, 197.1 → (8) × [196.1] + (-C) × [197.1]"
+20,199,1,d7b7298fa819c137,combination,"198.1, 196.1 → (1) × [198.1] + (3) × [196.1]"
+20,209,1,d06d680373df6444,combination,"196.1, 199.1 → (-3) × [196.1] + (1) × [199.1]"
+20,209,3,ad184cf8ab2dbd21,combination,"209.1, 196.1 → (1) × [209.1] + (3) × [196.1]"
 20,209,5,31421098c8b47d2a,open,function
 20,220,1,c5fac81ca50d76dc,calculation,Read the two ratios separated by the word against independently. Computed value 1.168802469576.
 20,220,2,0bc496b4924c226a,calculation,Take the positive root for the historical hot-to-cold ratio. Computed value 1.172603939956.
@@ -9640,8 +9640,8 @@ chapter,span,pair,source,finding,evidence
 20,492,1,51754ea467e11282,open,equation
 20,494,1,51754ea467e11282,open,equation
 20,495,1,a30059f0736b1de7,open,equation
-20,499,3,5b9614eb51dca570,open,symbol
-20,499,4,46dad382eddcada7,open,equation
+20,499,3,5b9614eb51dca570,combination,"490.1, 489.2 → (-1/3) × [490.1] + (-1/3) × [489.2]"
+20,499,4,46dad382eddcada7,combination,"499.3, 490.1 → (-3) × [499.3] + (-1) × [490.1]"
 20,512,1,66f2ced67ab19dd0,open,calculus
 20,517,1,3c6c2e58d1870364,open,context
 20,521,1,9ecdbbdd751ea8d1,open,value
@@ -9909,14 +9909,14 @@ chapter,span,pair,source,finding,evidence
 20,2233,1,91ce27d677116469,open,symbol
 20,2239,1,bbd4cb5dbaa871a6,open,equation
 20,2239,2,7af3a1ad99e13b8f,open,equation
-20,2240,1,1307c2124c06bc5f,open,equation
+20,2240,1,1307c2124c06bc5f,combination,"2239.2, 2239.1 → (1/2) × [2239.2] + (1/2) × [2239.1]"
 20,2241,1,ce0acd9e92ad70f1,open,symbol
 20,2243,1,f01f5d7eebd296ec,open,symbol
 20,2244,1,f01f5d7eebd296ec,open,symbol
 20,2246,1,ce0acd9e92ad70f1,open,symbol
 20,2248,3,3fd9e083fcdd85ea,open,symbol
 20,2248,4,e517a443e399d097,open,context
-20,2252,1,2c0fc824f034a5df,elimination,2253.1 → substitute for A · zero residual
+20,2252,1,2c0fc824f034a5df,calculation,"Differentiate the preceding heat expression at fixed q, c and A."
 20,2265,1,7d12b2892379da5a,open,context
 20,2266,1,74c195da64a9c0f1,open,value
 20,2269,1,d8acc7b54dce60c4,open,symbol
@@ -10477,7 +10477,7 @@ chapter,span,pair,source,finding,evidence
 22,208,1,ccab52ca5d5a14de,open,symbol
 22,214,1,a37068fe4c1f3394,open,equation
 22,217,1,d9b875c9163ad372,open,function
-22,218,1,66a3ac4369bf36ce,open,symbol
+22,218,1,66a3ac4369bf36ce,combination,"208.1, 211.1 → (-1) × [208.1] + (-1) × [211.1]"
 22,221,1,b51316f5b475aeb8,open,function
 22,226,1,e8384d120703d805,open,equation
 22,227,1,8277a3e01df55fa6,open,equation
@@ -10568,8 +10568,8 @@ chapter,span,pair,source,finding,evidence
 22,459,1,a51fb545fefb8e60,open,context
 22,460,1,aceb9c7ed660b90c,open,symbol
 22,460,2,8ed26c2e741d16c7,open,context
-22,461,1,c31083a00eaf824d,open,equation
-22,462,1,e5879e88de01954e,open,equation
+22,461,1,c31083a00eaf824d,combination,"455.2, 455.3 → (1) × [455.2] + (1) × [455.3]"
+22,462,1,e5879e88de01954e,combination,"461.1, 455.3 → (1) × [461.1] + (-2) × [455.3]"
 22,463,1,de84762ab607c2dd,open,context
 22,469,1,3c3f00dd792fae76,open,symbol
 22,470,1,a014c78228cd0a2d,open,symbol
@@ -10678,7 +10678,7 @@ chapter,span,pair,source,finding,evidence
 22,743,1,828153d0666093c5,open,context
 22,745,1,02b879739535afb2,open,symbol
 22,746,1,b44302691ce8f571,open,symbol
-22,746,2,1411055ad9b07487,open,equation
+22,746,2,1411055ad9b07487,combination,"740.1, 745.1 → (-3*\beta/2 - 1) × [740.1] + (3*\beta/2) × [745.1]"
 22,747,1,2c5c50f92f4bbb1c,open,value
 22,749,1,71c410e2c6dc9a78,elimination,756.2 → substitute for \gamma · 1.407996736026 within 1/2000 of 1.408000000000
 22,750,1,42b4fc55fadf8521,evaluation_chain,Right side gives 1.633986928105. This agrees with the following value in pair 2.
@@ -10723,7 +10723,7 @@ chapter,span,pair,source,finding,evidence
 22,883,2,be56baaa6d4babd9,open,function
 22,884,1,f2c0beecec78e3dd,open,equation
 22,885,1,d7925beabce5b008,open,function
-22,888,1,a3e844e868ea1026,open,equation
+22,888,1,a3e844e868ea1026,combination,"872.1, 884.1 → (2) × [872.1] + (-3) × [884.1]"
 22,890,1,daf14009003cea4f,open,function
 22,892,1,cefa271a6edffc9c,elimination,900.1 → substitute for \mu · zero residual
 22,893,1,60c38de7361c4b6d,open,function
@@ -11904,7 +11904,7 @@ chapter,span,pair,source,finding,evidence
 24,667,1,d17d3345055dcd30,open,equation
 24,668,1,6db7a6a1679fb663,open,symbol
 24,669,1,e151822f17508eb1,open,symbol
-24,669,2,96ed4f2d57640b81,open,equation
+24,669,2,96ed4f2d57640b81,combination,"665.1, 668.1 → (-1) × [665.1] + (3*\beta) × [668.1]"
 24,671,1,2c5c50f92f4bbb1c,open,value
 24,673,1,ac6c0f85ea9de76d,open,value
 24,676,1,ba2ad409b77e3153,open,value
@@ -12325,7 +12325,7 @@ chapter,span,pair,source,finding,evidence
 24,1748,1,6e6e7154351291b4,open,equation
 24,1758,1,4aa3e7a01252ad90,open,equation
 24,1759,1,755161e6366ac94a,open,equation
-24,1761,1,a494d4761aca8d6e,open,symbol
+24,1761,1,a494d4761aca8d6e,combination,"1760.1, 1759.1 → (u_2) × [1760.1] + (-u_1) × [1759.1]"
 24,1762,1,0faff0344051c382,open,calculus
 24,1769,1,50395fafde414d3a,open,context
 24,1770,1,0fbf8d72af653ac7,open,context
@@ -12740,7 +12740,7 @@ chapter,span,pair,source,finding,evidence
 25,373,1,a111c83f28dd07b3,open,context
 25,385,1,dc206b2d88533789,open,fragment
 25,394,1,80c1ca4a5339517e,open,symbol
-25,401,1,07963410684b2c2a,open,value
+25,401,1,07963410684b2c2a,combination,"400.1, 399.1 → (5/3) × [400.1] + (2/3) × [399.1]"
 25,403,1,77ac40099ac3c05d,open,context
 25,404,1,80c1ca4a5339517e,open,symbol
 25,406,1,68d39ea927bc85c3,open,fragment
@@ -12785,7 +12785,7 @@ chapter,span,pair,source,finding,evidence
 25,523,3,b88a4ee48aa29345,open,symbol
 25,525,1,e23039c7904bfe82,open,symbol
 25,528,1,93d19d7bcd8486f2,open,notation
-25,529,1,1df0f4ab6174149d,open,notation
+25,529,1,1df0f4ab6174149d,combination,"523.1, 522.1 → (-m_o + m_s) × [523.1] + (-b) × [522.1]"
 25,534,1,31210d4a7af2f2fc,open,symbol
 25,534,2,702ea61afa0e27ac,open,context
 25,542,1,6bfdacfa8b11390f,open,value
@@ -13027,7 +13027,7 @@ chapter,span,pair,source,finding,evidence
 26,526,2,f859077d166aa794,open,fragment
 26,526,3,fbb75c5c551447b1,open,equation
 26,527,1,1b016ce038010573,open,symbol
-26,528,1,5e5f6083dbed7243,open,equation
+26,528,1,5e5f6083dbed7243,combination,"527.1, 526.3 → (1) × [527.1] + (1) × [526.3]"
 26,532,1,9adbd49579e990f2,open,context
 26,532,2,779fd6d6c268ab71,open,symbol
 26,536,1,117068dd76582d84,open,context
@@ -13062,7 +13062,7 @@ chapter,span,pair,source,finding,evidence
 26,617,1,480dfc1bce422186,open,symbol
 26,618,1,05cc16e72f611519,open,context
 26,618,2,27c484d2c84f3536,open,symbol
-26,619,1,17846891076c75b5,open,notation
+26,619,1,17846891076c75b5,combination,"618.2, 603.1 → (-1) × [618.2] + (1) × [603.1]"
 26,620,1,1a6686ba6a29277d,open,notation
 26,621,1,c6efb7d598047338,open,symbol
 26,627,1,7b5dcfbc85bc7a47,open,symbol
@@ -13272,7 +13272,7 @@ chapter,span,pair,source,finding,evidence
 26,1379,1,0b5f9468c42656ad,open,equation
 26,1381,1,666bceea6cdc7b89,open,equation
 26,1381,2,c506f3e7b8e9ab56,open,equation
-26,1385,1,ad57c520f278e96c,open,symbol
+26,1385,1,ad57c520f278e96c,combination,"1379.1, 1373.1 → (1) × [1379.1] + (27*b) × [1373.1]"
 26,1388,1,6584cb6900d68ddc,open,context
 26,1390,1,7df95750f9fc7cad,open,context
 26,1398,1,17edff3188e153ab,open,symbol
@@ -13553,7 +13553,7 @@ chapter,span,pair,source,finding,evidence
 26,2104,1,f88a5a678cac6479,open,equation
 26,2105,1,5ae96fa32b9bc251,open,context
 26,2105,2,3aca61449a39c07d,open,context
-26,2106,1,8d38b1aaa7047624,open,equation
+26,2106,1,8d38b1aaa7047624,combination,"2095.1, 2104.1 → (1) × [2095.1] + (A_i) × [2104.1]"
 26,2106,2,c2d064e58caca66c,open,equation
 26,2108,1,8bf45c8e032f8178,open,value
 26,2114,1,4ebce7835681576b,open,context
@@ -13762,7 +13762,7 @@ chapter,span,pair,source,finding,evidence
 26,2746,2,2664901c8527db59,open,symbol
 26,2746,3,49a891f778eebc29,open,equation
 26,2747,1,e9933d506c46c98a,open,symbol
-26,2748,1,39ae35fb19ec653f,elimination,2760.1 → linear solution for v
+26,2748,1,39ae35fb19ec653f,calculation,Invert the reduced volume definition and check the Jacobian at fixed critical volume.
 26,2749,1,e49cb53a7b009dbb,open,symbol
 26,2752,1,d56e3dd2a59baf98,open,equation
 26,2753,1,5f285124832bb7f6,open,fragment
@@ -13976,11 +13976,11 @@ chapter,span,pair,source,finding,evidence
 27,77,1,f2c0cd250bf86e98,open,equation
 27,78,1,d2d919354bbd1e9f,open,equation
 27,80,1,76109bae3da2c309,open,equation
-27,81,1,10d9bcd2e532ab0d,open,equation
+27,81,1,10d9bcd2e532ab0d,calculation,"For reversible heat T dS and work p dV done by a simple closed system, the first law gives the displayed differential."
 27,83,1,d7d8b444eeb42f8a,open,equation
 27,84,1,7c0f416494e1ffaa,open,equation
 27,85,1,7d701c35ad2a9197,open,equation
-27,86,1,10d9bcd2e532ab0d,open,equation
+27,86,1,10d9bcd2e532ab0d,calculation,"For reversible heat T dS and work p dV done by a simple closed system, the first law gives the displayed differential."
 27,90,1,20198c1559dce64e,open,equation
 27,91,1,e34db418f6bc7309,open,equation
 27,92,1,4e0bf775ace09e13,open,symbol
@@ -14050,10 +14050,10 @@ chapter,span,pair,source,finding,evidence
 27,204,1,c8e9bfbc3b20671e,open,symbol
 27,204,2,b0484e01898b9792,open,symbol
 27,204,3,b8569e931e9a76c2,open,symbol
-27,208,1,10d9bcd2e532ab0d,open,equation
-27,208,2,30e209d6a24cb031,open,equation
-27,208,3,d6c5318a79b83c66,open,equation
-27,208,4,2707318d01110646,open,equation
+27,208,1,10d9bcd2e532ab0d,calculation,"For reversible heat T dS and work p dV done by a simple closed system, the first law gives the displayed differential."
+27,208,2,30e209d6a24cb031,calculation,"Differentiate U+pV, U−TS and U−TS+pV with independent increments and substitute the first law."
+27,208,3,d6c5318a79b83c66,calculation,"Differentiate U+pV, U−TS and U−TS+pV with independent increments and substitute the first law."
+27,208,4,2707318d01110646,calculation,"Differentiate U+pV, U−TS and U−TS+pV with independent increments and substitute the first law."
 27,216,1,8cc7f9fd69e91ab1,open,calculus
 27,216,2,e303ee27546282c0,open,calculus
 27,216,3,b85c10809b800e4b,open,calculus
@@ -14197,7 +14197,7 @@ chapter,span,pair,source,finding,evidence
 27,683,2,7cf22514a556ce69,open,symbol
 27,683,3,079c02c8170c52c2,open,equation
 27,683,4,3f06c26d858e9f21,open,equation
-27,690,1,e3a321f4cc1b8da5,open,equation
+27,690,1,e3a321f4cc1b8da5,combination,"683.2, 687.1, 683.3 → (2) × [683.2] + (-1) × [687.1] + (T) × [683.3]"
 27,691,1,284c87d2530d8b1d,open,context
 27,692,1,6805808faef9ca2a,open,value
 27,693,1,bd4eb41a7dd85299,open,value
@@ -14273,11 +14273,11 @@ chapter,span,pair,source,finding,evidence
 27,857,1,b6d759596b9cb27b,open,notation
 27,861,1,b8343604f0e4c2e2,open,context
 27,868,1,785ce83933d62aa8,open,calculus
-27,869,1,07e5697c2a62a730,elimination,875.1 → substitute for u · zero residual
+27,869,1,07e5697c2a62a730,calculation,"For reversible heat T dS and work p dV done by a simple closed system, the first law gives the displayed differential."
 27,870,1,523144275df6fae2,open,calculus
 27,870,2,df3ddd1d8eec0722,open,equation
 27,873,1,d402fae021d0b08a,open,equation
-27,875,1,bf26d794035f34d9,elimination,869.1 → substitute for u · zero residual
+27,875,1,bf26d794035f34d9,calculation,At coexistence both phases have equal specific Gibbs energy at the same T and p. Subtract their values of u−Ts+pv and solve for the energy jump.
 27,876,1,10ae5116b6942eef,open,calculus
 27,883,1,8b1af367b388a792,open,context
 27,885,1,cc478901b32c89b3,open,context
@@ -14504,13 +14504,13 @@ chapter,span,pair,source,finding,evidence
 27,1539,1,c97728dbe51203d4,open,context
 27,1547,1,5e673fecce65850b,open,equation
 27,1548,1,e9d41d107d7f39dc,open,context
-27,1550,1,c02c3a8489133a96,open,context
-27,1552,1,b0484e01898b9792,open,symbol
-27,1552,2,fa5a26e2347a8773,open,equation
-27,1552,3,c8e9bfbc3b20671e,open,symbol
-27,1552,4,0a3844df1f2a5b11,open,equation
-27,1552,5,b8569e931e9a76c2,open,symbol
-27,1552,6,7f33ddbbb4d4e44e,open,equation
+27,1550,1,c02c3a8489133a96,calculation,Use the product rule with independent pressure and volume increments.
+27,1552,1,b0484e01898b9792,calculation,The extra work term B enters through dU with coefficient one. The product rules cancel T dS in dF and dG and cancel p dV in dH and dG.
+27,1552,2,fa5a26e2347a8773,calculation,The extra work term B enters through dU with coefficient one. The product rules cancel T dS in dF and dG and cancel p dV in dH and dG.
+27,1552,3,c8e9bfbc3b20671e,calculation,The extra work term B enters through dU with coefficient one. The product rules cancel T dS in dF and dG and cancel p dV in dH and dG.
+27,1552,4,0a3844df1f2a5b11,calculation,The extra work term B enters through dU with coefficient one. The product rules cancel T dS in dF and dG and cancel p dV in dH and dG.
+27,1552,5,b8569e931e9a76c2,calculation,The extra work term B enters through dU with coefficient one. The product rules cancel T dS in dF and dG and cancel p dV in dH and dG.
+27,1552,6,7f33ddbbb4d4e44e,calculation,The extra work term B enters through dU with coefficient one. The product rules cancel T dS in dF and dG and cancel p dV in dH and dG.
 27,1560,1,b0484e01898b9792,open,symbol
 27,1569,1,b06738572e2039b1,open,symbol
 27,1571,1,23800da110abeef7,open,context
@@ -14656,14 +14656,14 @@ chapter,span,pair,source,finding,evidence
 27,1883,1,e3405e2d62723dc9,open,symbol
 27,1884,1,94281fc9932328d3,open,equation
 27,1894,1,b0484e01898b9792,open,symbol
-27,1895,1,e9b47e666bf55deb,elimination,1910.1 → substitute for F · zero residual
+27,1895,1,e9b47e666bf55deb,calculation,Apply the product rule to F=U−TS for either a differential or a first variation.
 27,1898,1,726a438bd2cb987a,open,equation
-27,1906,1,19e4260f8fb81f7d,elimination,1911.2 → linear solution for T
-27,1908,1,eb423d505dfa39db,open,context
-27,1909,1,19e4260f8fb81f7d,elimination,1911.2 → linear solution for T
-27,1910,1,5543b2c0e6a14b87,elimination,1895.1 → substitute for F · zero residual
+27,1906,1,19e4260f8fb81f7d,calculation,At fixed T and X stationarity of U−TS in S gives U_S=T. Positive curvature of U in S is unchanged.
+27,1908,1,eb423d505dfa39db,calculation,At fixed T and X stationarity of U−TS in S gives U_S=T. Positive curvature of U in S is unchanged.
+27,1909,1,19e4260f8fb81f7d,calculation,At fixed T and X stationarity of U−TS in S gives U_S=T. Positive curvature of U in S is unchanged.
+27,1910,1,5543b2c0e6a14b87,calculation,Apply the product rule to F=U−TS for either a differential or a first variation.
 27,1911,1,ef1e90994dc3f2de,open,equation
-27,1912,1,8e3f6be5cc6fabed,open,equation
+27,1912,1,8e3f6be5cc6fabed,calculation,Substitute dU=T dS+U_X dX into the product rule for dF.
 27,1920,1,c97728dbe51203d4,open,context
 27,1927,1,777d461b6a393e02,open,symbol
 27,1928,1,541626e46a8f9e1f,open,fragment
@@ -15482,7 +15482,7 @@ chapter,span,pair,source,finding,evidence
 28,1101,1,cc7e464d7d58d356,open,symbol
 28,1101,2,51ebd0d6628e6438,open,context
 28,1102,1,7dadc785e8358dcc,open,symbol
-28,1104,1,f8da1e08562725a7,open,equation
+28,1104,1,f8da1e08562725a7,combination,"1102.1, 1100.1 → (j) × [1102.1] + (-1) × [1100.1]"
 28,1107,1,781b87bb9719f23d,open,value
 28,1108,1,2eea066f277fd20e,open,value
 28,1109,1,df4a2046efd44ca1,open,value
@@ -15651,8 +15651,8 @@ chapter,span,pair,source,finding,evidence
 28,1570,2,0da70bb7ea0f06a4,open,equation
 28,1571,1,ba0ccbe79d554ff7,elimination,1586.3 → substitute for e · 4.901960784314 within 1/20 of 4.900000000000
 28,1579,1,5ba89e72bfcf7b0b,open,notation
-28,1581,1,6e6d3900fad6a35f,elimination,1583.1 → substitute for K_t · zero residual
-28,1583,1,878a8e2e4df87271,elimination,1581.1 → substitute for K_t · zero residual
+28,1581,1,6e6d3900fad6a35f,calculation,"For isotropic motion, a third of the summed squared speed enters the normal momentum flux. Kinetic energy has the factor ½. Differentiate at fixed P."
+28,1583,1,878a8e2e4df87271,calculation,"For isotropic motion, a third of the summed squared speed enters the normal momentum flux. Kinetic energy has the factor ½. Differentiate at fixed P."
 28,1586,1,b0a2d0f4fc525821,open,equation
 28,1586,3,c064778161027bdc,open,equation
 28,1586,4,259442bc031c1aaf,open,context
@@ -17860,8 +17860,8 @@ chapter,span,pair,source,finding,evidence
 31,1009,2,95861b2073ca4ef1,open,calculus
 31,1011,1,10d9bcd2e532ab0d,open,equation
 31,1012,1,b0484e01898b9792,open,symbol
-31,1014,1,10d9bcd2e532ab0d,open,equation
-31,1014,2,d6c5318a79b83c66,open,equation
+31,1014,1,10d9bcd2e532ab0d,calculation,"For reversible heat T dS and work p dV done by a simple closed system, the first law gives the displayed differential."
+31,1014,2,d6c5318a79b83c66,calculation,Substitute the first law in the differential of U−TS.
 31,1017,1,8bc6f42d02ed1880,open,equation
 31,1018,1,6c8514638faee829,open,equation
 31,1024,1,111dc1648518d5c5,open,calculus
@@ -18122,8 +18122,8 @@ chapter,span,pair,source,finding,evidence
 31,2519,1,7625e8dcf66d2ea9,open,value
 31,2522,1,b25f7ed018addd5e,open,value
 31,2523,1,b42c67d89cea2f4b,open,symbol
-31,2526,1,14e63f41911968b7,open,value
-31,2528,1,be2724b89f57dc36,open,equation
+31,2526,1,14e63f41911968b7,combination,"2525.1, 2524.1 → (1) × [2525.1] + (4) × [2524.1]"
+31,2528,1,be2724b89f57dc36,combination,"2523.1, 2527.1 → (3) × [2523.1] + (2) × [2527.1]"
 31,2529,1,de0860a47c7de8ab,open,value
 31,2530,1,589965408ca1bc28,open,value
 31,2535,1,1748b0e1d59979d8,open,value
@@ -18437,7 +18437,7 @@ chapter,span,pair,source,finding,evidence
 33,121,2,543df55559144580,open,fragment
 33,154,1,813b6644a68f4d65,open,symbol
 33,155,1,66aedace52eb8c1d,open,symbol
-33,156,1,f60ccdef76106f85,open,symbol
+33,156,1,f60ccdef76106f85,combination,"154.1, 155.1 → (1) × [154.1] + (-1) × [155.1]"
 33,168,1,cfd3838fb676519a,open,calculus
 33,171,1,68526926e817cdb2,open,function
 33,176,1,e118d731d2787f29,open,function
@@ -18604,8 +18604,8 @@ chapter,span,pair,source,finding,evidence
 33,690,1,80592b614fe18ff0,open,symbol
 33,690,2,7ab93cd71fc27baf,open,equation
 33,692,1,703e94e374a455fe,open,equation
-33,693,1,d9b59972c577b4b4,elimination,696.1 → substitute for \lambda · zero residual
-33,696,1,a51d4bf1b9dcfa95,elimination,693.1 → substitute for \lambda · zero residual
+33,693,1,d9b59972c577b4b4,calculation,"At fixed temperatures, solve the invariant for wavelength and differentiate with respect to the reference wavelength."
+33,696,1,a51d4bf1b9dcfa95,calculation,"At fixed temperatures, solve the invariant for wavelength and differentiate with respect to the reference wavelength."
 33,699,1,5e14a26ec30b9767,open,symbol
 33,721,1,a87be3bfa1903c60,open,equation
 33,739,1,9f84883f75cd76d2,open,symbol
@@ -18742,7 +18742,7 @@ chapter,span,pair,source,finding,evidence
 33,1112,2,823d91977de50134,open,equation
 33,1116,1,f33063be97774cb1,open,symbol
 33,1118,1,8acb4995f6b58f10,open,equation
-33,1119,1,f55b20009ba29169,open,symbol
+33,1119,1,f55b20009ba29169,combination,"1118.1, 1112.1 → (-1) × [1118.1] + (\alpha) × [1112.1]"
 33,1123,1,139155f90dd6c49c,open,symbol
 33,1123,2,f80b5e5179e544ad,open,context
 33,1124,1,0d9644e98aba1309,open,context
@@ -19005,10 +19005,10 @@ chapter,span,pair,source,finding,evidence
 33,1903,1,c98c94765ffb028a,open,context
 33,1905,1,35d26a1912a94a2d,open,value
 33,1906,1,c868f0ea572efa6d,local,"1910.1, 1905.1, 1909.1 → 0.01000000000000 vs 0.01000000000000"
-33,1907,1,6b448a75dc22f335,local,"1911.1, 1905.1, 1909.1 → -0.001000000000000 vs -0.001000000000000"
+33,1907,1,6b448a75dc22f335,given,"The ten-resonator example scales both energy and its small increment by ten, leaving the relative increment unchanged."
 33,1909,1,abcc1e2b5c0e177d,open,value
 33,1910,1,6860d9150f676bc4,local,"1906.1, 1905.1, 1909.1 → 0.1000000000000 vs 0.1000000000000"
-33,1911,1,06dc6d4b8958222c,local,"1907.1, 1905.1, 1909.1 → -0.01000000000000 vs -0.01000000000000"
+33,1911,1,06dc6d4b8958222c,given,"The ten-resonator example scales both energy and its small increment by ten, leaving the relative increment unchanged."
 33,1913,1,8d070ab8605ef69c,open,symbol
 33,1918,1,976dd27ca5b10732,open,context
 33,1924,1,334a91ac8b61739a,open,context
@@ -19482,7 +19482,7 @@ chapter,span,pair,source,finding,evidence
 34,1064,1,b8d75808c8b2282d,open,function
 34,1064,2,5f802d23b959288e,open,fragment
 34,1065,1,6366e4ada9f4d3c0,open,equation
-34,1066,1,9d63645462833884,open,symbol
+34,1066,1,9d63645462833884,combination,"1049.1, 1065.1 → (1) × [1049.1] + (1) × [1065.1]"
 34,1068,1,3af38986204251e6,open,symbol
 34,1071,1,77f99f0cfff48ab6,open,calculus
 34,1071,2,20107df0a3536e5f,open,calculus
@@ -19671,9 +19671,9 @@ chapter,span,pair,source,finding,evidence
 34,1601,1,26bf1e85d6606124,open,value
 34,1604,1,f28316737d9ba269,open,calculus
 34,1604,2,e86592be16501fe5,open,function
-34,1616,1,f3d7f796e11239f8,open,symbol
-34,1617,1,f82b29a9470220eb,open,context
-34,1618,1,990a06ec53ee4e48,elimination,1619.1 → substitute for R · zero residual
+34,1616,1,f3d7f796e11239f8,calculation,"With three equal component contributions RT/m, the mass cancels from the weighted mean kinetic energy."
+34,1617,1,f82b29a9470220eb,calculation,"With three equal component contributions RT/m, the mass cancels from the weighted mean kinetic energy."
+34,1618,1,990a06ec53ee4e48,calculation,"With three equal component contributions RT/m, the mass cancels from the weighted mean kinetic energy."
 34,1620,1,74900e4f14bb3cdd,open,calculus
 34,1620,2,488bfdaecd2c59dc,open,fragment
 34,1626,1,617e64d03de09e3f,open,value
@@ -19681,7 +19681,7 @@ chapter,span,pair,source,finding,evidence
 34,1631,1,0bbd4023a136db17,open,symbol
 34,1631,2,de58b769066344b9,open,equation
 34,1636,1,0bbd4023a136db17,open,symbol
-34,1638,1,d6f9c1751a7360f7,open,symbol
+34,1638,1,d6f9c1751a7360f7,combination,"1631.2, 1636.1 → (1) × [1631.2] + (1) × [1636.1]"
 34,1649,1,8c046078ab9b8a5e,open,function
 34,1651,1,f1088799569772d5,open,symbol
 34,1653,1,b246a56894bea9bc,open,function
@@ -20265,13 +20265,13 @@ chapter,span,pair,source,finding,evidence
 35,1482,1,29c4cd01994b6077,open,symbol
 35,1482,2,8e1b9809b2c9e879,open,equation
 35,1495,1,ac8e76d43bad4859,open,symbol
-35,1496,1,5a65d3fdc937994e,open,symbol
+35,1496,1,5a65d3fdc937994e,combination,"1495.1, 1482.2 → (-2*\kappa) × [1495.1] + (k_B) × [1482.2]"
 35,1504,1,7e18f3ce32dfc5e2,open,symbol
 35,1505,1,207eac0b411e5e62,open,context
 35,1506,1,cd961823782324a2,open,symbol
 35,1517,1,32aff60fd4503127,open,symbol
 35,1520,1,32aff60fd4503127,open,symbol
-35,1524,1,671e53b530b3e1c0,open,symbol
+35,1524,1,671e53b530b3e1c0,combination,"1520.1, 1506.1 → (1) × [1520.1] + (-1) × [1506.1]"
 35,1531,1,c1098d8dede6c2ca,open,context
 35,1537,1,3997c4fa3b510943,open,context
 35,1543,1,d87da5e34dbda540,open,context
@@ -20685,7 +20685,7 @@ chapter,span,pair,source,finding,evidence
 36,286,2,8ef1a5724c453f7d,open,context
 36,294,1,a613b299b981bff5,open,context
 36,301,1,dd07090224b40960,open,symbol
-36,309,1,8c417b16a0ed0d58,elimination,310.1 → substitute for \lambda · zero residual
+36,309,1,8c417b16a0ed0d58,calculation,Interval widths are positive. The signed derivative of a/λ is −a/λ². Multiply its magnitude by 2le/a.
 36,314,1,2bafe32a26adfc11,open,function
 36,316,1,89d4acd23d7c693a,open,context
 36,321,1,d58b95c45ec19cb0,open,symbol
@@ -21041,8 +21041,8 @@ chapter,span,pair,source,finding,evidence
 36,1580,1,59fe9d9bc95a1362,open,context
 36,1588,1,763fbb37e2e3c91f,open,fragment
 36,1588,2,034ada8477337435,open,fragment
-36,1589,1,e619fb2804dc01b1,elimination,1590.1 → linear solution for \lambda
-36,1591,1,63990420e349a0e6,open,symbol
+36,1589,1,e619fb2804dc01b1,calculation,"Invert the wave relation. The wavelength density is the frequency density times the absolute derivative of c/λ, evaluated at λ=c/ν."
+36,1591,1,63990420e349a0e6,calculation,"Invert the wave relation. The wavelength density is the frequency density times the absolute derivative of c/λ, evaluated at λ=c/ν."
 36,1599,1,99f8cf73d1350ae8,open,symbol
 36,1601,1,77f77ec65c6aa45e,open,context
 36,1602,1,b3e689151b3c9532,open,fragment
@@ -21327,13 +21327,13 @@ chapter,span,pair,source,finding,evidence
 37,431,2,03561a943d6f40b2,open,fragment
 37,431,3,5c2ce70d1e342211,open,fragment
 37,431,4,4418ab12b6a8590a,open,fragment
-37,434,1,7c6e4ea70c3487e9,elimination,440.2 → linear solution for t
-37,435,1,275a65a1029b9fc7,open,context
+37,434,1,7c6e4ea70c3487e9,calculation,Integrate the constant mean-square growth rate 2D_F with zero initial displacement.
+37,435,1,275a65a1029b9fc7,calculation,Integrate the constant mean-square growth rate 2D_F with zero initial displacement.
 37,437,1,4ba8416fcfd0b1ae,open,symbol
 37,440,1,f788feb787548e66,open,function
 37,451,1,5693fbf0624ad5eb,open,equation
 37,459,1,3fc4a547331b30d2,open,function
-37,465,1,11ef01eb75dc3b95,open,equation
+37,465,1,11ef01eb75dc3b95,combination,"451.1, 456.1 → (\nu) × [451.1] + (2*D) × [456.1]"
 37,476,1,5a908d978755061e,open,context
 37,478,1,2205e4a25dfcdcc7,open,symbol
 37,479,1,3f7d1641b27e7746,open,symbol
@@ -21557,7 +21557,7 @@ chapter,span,pair,source,finding,evidence
 37,1143,1,07ab4dc106cd14ae,open,equation
 37,1143,2,7320937bc9327375,open,function
 37,1145,1,f47d04dfc118b385,open,equation
-37,1147,1,3ce7c74b6b01343b,open,equation
+37,1147,1,3ce7c74b6b01343b,combination,"1143.1, 1145.1 → (-1) × [1143.1] + (1) × [1145.1]"
 37,1149,1,7eac04780688de39,open,value
 37,1150,1,567f03fedb061ada,open,value
 37,1160,1,1de5e1a5b401879a,open,symbol
@@ -21606,7 +21606,7 @@ chapter,span,pair,source,finding,evidence
 37,1268,1,49c414fbe0c23bef,open,symbol
 37,1269,1,3a3baa5cdd5d56d2,open,function
 37,1271,1,5f3ab1058d21746d,open,symbol
-37,1272,1,afe5a173ff0d0f22,open,symbol
+37,1272,1,afe5a173ff0d0f22,combination,"1250.1, 1271.1 → (27*S) × [1250.1] + (C) × [1271.1]"
 37,1275,1,c534f8cef6a32620,open,symbol
 37,1278,1,d4db7c085c0bd817,open,function
 37,1278,2,70882d5cb7cc2172,open,equation
@@ -22777,7 +22777,7 @@ chapter,span,pair,source,finding,evidence
 39,145,1,b4e30956f382e57c,open,context
 39,146,1,7e81a570373107fa,open,function
 39,148,1,ef9c54912d81fe0f,open,symbol
-39,149,1,12e247cdabc28a89,open,context
+39,149,1,12e247cdabc28a89,combination,"137.1, 137.2 → (-2*\varepsilon) × [137.1] + (-1) × [137.2]"
 39,150,1,8b441d827f0974d6,open,symbol
 39,151,1,74c195da64a9c0f1,open,value
 39,156,1,74c195da64a9c0f1,open,value

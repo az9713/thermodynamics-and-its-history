@@ -2,13 +2,14 @@
 import csv
 from collections import Counter, defaultdict
 import hashlib
-from html import escape
+from html import escape, unescape
+import re
 from decimal import Decimal
 import json
 from pathlib import Path
 from phase9 import ROOT, TAG, inventory, pairs
 
-revision='ea104dd32850a8c23c41859b0179fff1a9e1839e'
+revision='0027aa25365c348cb76f43dbebabcfd52000b7e7'
 repo='https://github.com/az9713/thermodynamics-and-its-history'
 
 
@@ -66,7 +67,7 @@ def build(site):
         for n,i,j,digest,kind,evidence in list(csv.reader(f))[1:]:
             key=int(n),int(i),int(j)
             if key in fifth or not evidence or kind not in {
-                    'calculation','given','historical','simplify','elimination','local',
+                    'calculation','given','historical','simplify','elimination','local','combination',
                     'evaluation_chain','index','repeat','open'}:
                 raise ValueError(f'Invalid fifth pass row {key}')
             fifth[key]=(digest,kind,evidence)
@@ -91,6 +92,7 @@ def build(site):
     totals=Counter(repeat=0)
     for n in range(1,40):
         d=derivations[n]
+        lines=(ROOT/f'ch{n:02}/chapter{n:02}.html').read_text().splitlines()
         data=[]
         compared=0
         pending=0
@@ -173,7 +175,18 @@ def build(site):
                     raise ValueError('Check derivation '+d['tag'])
                 proof=d['reasoning']
                 found=True
-            data.append([line,tex,unit,len(seq),results,annotation,proof,opened])
+            context=''
+            if opened:
+                # Keep the formula's line and its immediate surroundings as plain text.
+                start=line-1
+                end=start+tex.count('\n')+1
+                excerpt=' '.join(lines[max(start-1,0):end+1])
+                context=unescape(re.sub(r'<[^>]+>','',excerpt)).strip()
+                if len(context)>1600:
+                    pos=context.find(tex[:36])
+                    left=max(0,pos-550)
+                    context=('…' if left else '')+context[left:left+1600]+('…' if left+1600<len(context) else '')
+            data.append([line,tex,unit,len(seq),results,annotation,proof,opened,context])
             compared+=len(results)
             totals.update(spans=1,pairs=len(seq),tagged=len(TAG.findall(tex)),
                           compared=bool(results),tagged_compared=bool(results and TAG.search(tex)))
@@ -181,7 +194,7 @@ def build(site):
             raise ValueError('No additional calculations')
         for i,row in enumerate(data,1):
             for j,result in row[4].items():
-                if result[0] in ('instance','equivalent','elimination','local'):
+                if result[0] in ('instance','equivalent','elimination','local','combination'):
                     for ref in result[1].split(' → ')[0].split(', '):
                         a,b=map(int,ref.split('.'))
                         if not (1<=a<=len(data) and 1<=b<=data[a-1][3] and (a,b)!=(i,j)):

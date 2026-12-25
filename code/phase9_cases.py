@@ -382,3 +382,65 @@ case(14,'179 179.2 179.3','All dates follow February so leap years do not affect
 case(18,'2396','Include the leap day of 1852.',days((1851,4,17),(1854,5,1))-1110,3*365+1+14-1110)
 case(19,'276','Count elapsed days in June.',9-2-7)
 case(24,'108 108.2','Subtract Gregorian calendar dates, excluding the starting day.',days((1873,9,25),(1874,4,9))-196,days((1867,12,11),(1874,4,9))-2311)
+
+# Differentials are independent increments, never a common factor d.
+ds,dt,dp,dv,du,extra=s.symbols('ds dt dp dv du extra')
+def differential(expr):
+    return sum(s.diff(expr,name)*increment for name,increment in
+               [(x,ds),(t,dt),(p,dp),(v,dv),(u,du)])
+
+base=t*ds-p*dv
+def transform(expr,work=0):
+    return differential(expr).subs(du,base+work)
+
+for ch,keys in [(27,'81 86 208 869'),(31,'1014')]:
+    case(ch,keys,'For reversible heat T dS and work p dV done by a simple closed system, the first law gives the displayed differential.',
+         (t*ds-p*dv)-base,transform(u+p*v)-t*ds-v*dp)
+case(27,'208.2 208.3 208.4','Differentiate U+pV, U−TS and U−TS+pV with independent increments and substitute the first law.',
+     transform(u+p*v)-t*ds-v*dp,transform(u-t*x)+x*dt+p*dv,transform(u-t*x+p*v)+x*dt-v*dp)
+case(27,'1550','Use the product rule with independent pressure and volume increments.',differential(p*v)-p*dv-v*dp)
+case(27,'1552 1552.2 1552.3 1552.4 1552.5 1552.6','The extra work term B enters through dU with coefficient one. The product rules cancel T dS in dF and dG and cancel p dV in dH and dG.',
+     transform(u-t*x,extra)+x*dt+p*dv-extra,transform(u+p*v,extra)-t*ds-v*dp-extra,
+     transform(u-t*x+p*v,extra)+x*dt-v*dp-extra)
+case(27,'875','At coexistence both phases have equal specific Gibbs energy at the same T and p. Subtract their values of u−Ts+pv and solve for the energy jump.',
+     s.solve(du-t*ds+p*dv,du)[0]-t*ds+p*dv)
+case(27,'1895 1910','Apply the product rule to F=U−TS for either a differential or a first variation.',
+     differential(u-t*x)-du+t*ds+x*dt)
+case(27,'1912','Substitute dU=T dS+U_X dX into the product rule for dF.',
+     differential(u-t*x).subs(du,t*ds+a*b)+x*dt-a*b)
+case(31,'1014.2','Substitute the first law in the differential of U−TS.',transform(u-t*x)+x*dt+p*dv)
+case(2,'824','Defining x as V/V₀ and holding V₀ fixed gives the Jacobian V₀.',s.solve(x-v/a,v)[0]-a*x,s.diff(a*x,x)-a)
+case(19,'316 323','The proportionality implies the stated differential for constant k. Recovering it by integration also requires a common zero.',s.diff(k*x,x)-k,(k*x).subs(x,0))
+case(20,'2252','Differentiate the preceding heat expression at fixed q, c and A.',s.diff(q*c*t/a,t)-q*c/a)
+case(26,'2748','Invert the reduced volume definition and check the Jacobian at fixed critical volume.',s.solve(x-v/a,v)[0]-a*x,s.diff(a*x,x)-a)
+case(28,'1581 1583','For isotropic motion, a third of the summed squared speed enters the normal momentum flux. Kinetic energy has the factor ½. Differentiate at fixed P.',
+     m*w**2/3-R(2,3)*(m*w**2/2),s.diff(R(3,2)*p*v,v)*R(2,3)-p)
+case(33,'693 696','At fixed temperatures, solve the invariant for wavelength and differentiate with respect to the reference wavelength.',s.solve(t*x-a*y,x)[0]-a*y/t,s.diff(a*y/t,y)-a/t)
+given(33,'1907 1911','The ten-resonator example scales both energy and its small increment by ten, leaving the relative increment unchanged.',10*R('-0.001')-R('-0.01'))
+case(36,'309','Interval widths are positive. The signed derivative of a/λ is −a/λ². Multiply its magnitude by 2le/a.',2*l*h/a*abs(s.diff(a/x,x))-2*l*h/x**2)
+case(36,'1589 1591','Invert the wave relation. The wavelength density is the frequency density times the absolute derivative of c/λ, evaluated at λ=c/ν.',s.solve(x*f-c,x)[0]-c/f,abs(s.diff(c/x,x)).subs(x,c/f)-f**2/c)
+case(37,'434 435','Integrate the constant mean-square growth rate 2D_F with zero initial displacement.',s.integrate(2*a,(x,0,t))-2*a*t,(2*a*t).subs(t,0))
+
+case(4,'60 60.2','Use radius d/2. Divide the lateral area and two circular ends by the cylinder volume.',
+     (2*pi*(d/2)*l+2*pi*(d/2)**2)/(pi*(d/2)**2*l)-4/d-2/l)
+case(13,'1182 1182.2','For a nonzero temperature change, equating the two expressions for the increment gives the denominator CR. This tests the rearrangement.',
+     s.solve(r*dt/z-dt/c,z)[0]-c*r)
+case(13,'1497 1499 1499.2 1499.3 1500','Write T_p=a and T_v=b. On the isotherm dp=−b dv/a. Use C=a Q_v−b Q_p, then invert the fixed-pressure derivative locally for b≠0.',
+     (x*dv+y*dp).subs(dp,-b*dv/a)-dv*(x-y*b/a),
+     dv*(x-y*b/a)-dv*(a*x-b*y)/a,
+     (dv*c/a+dp*c/b).subs(dp,-b*dv/a),
+     s.solve(dt-b*dv,dv)[0].diff(dt)-1/b)
+case(13,'1668','Apply the product rule to pv=Rt with constant R.',differential(p*v-r*t)-p*dv-v*dp+r*dt)
+case(16,'565 566.2','For an isothermal ideal gas the internal energy change vanishes. Equate J dq to work and substitute the isothermal pressure law.',
+     s.solve(a*x-p*dv,x)[0]-p*dv/a,(p*v/a).subs(p,b*c*(1+h*t)/v)-b*c*(1+h*t)/a)
+case(16,'748','At fixed temperature extract the coefficient of dv from dq=(E p₀ v₀/μ) dv/v and multiply by v.',v*s.diff(a*b*c*dv/(m*v),dv)-a*b*c/m)
+case(17,'1296','Substitute l_v=RC/v in the denominator and cancel the nonzero volume step.',r*dv*dt/v/(r*c*dv/v)-dt/c)
+case(17,'2204 2220','The differential equations are equivalent for nonzero J and q. Differentiate the constant-μ solution as a check.',
+     s.solve(a*x-q*m*dt,x)[0]/q-m*dt/a,s.diff(q*exp(m*t/a),t)-q*exp(m*t/a)*m/a)
+case(19,'3282 3286','Solve pv=Rτ for pressure. Substitute it in dH=k dτ+p dv and divide through by τ.',
+     s.solve(p*v-r*t,p)[0]-r*t/v,((k*dt+p*dv)/t).subs(p,r*t/v)-k*dt/t-r*dv/v)
+case(27,'1906 1908 1909','At fixed T and X stationarity of U−TS in S gives U_S=T. Positive curvature of U in S is unchanged.',
+     s.diff(s.Function('U')(x,y)-t*x,x)-s.diff(s.Function('U')(x,y),x)+t,
+     s.diff(-t*x,x,2))
+case(34,'1616 1617 1618','With three equal component contributions RT/m, the mass cancels from the weighted mean kinetic energy.',
+     sum([r*t/m]*3)-3*r*t/m,w*m*(3*r*t/m)/2-R(3,2)*w*r*t)
