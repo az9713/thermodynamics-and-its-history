@@ -2701,7 +2701,7 @@ chapter,span,pair,source,finding,evidence
 6,3,1,4d38579a9466e31b,calculation,Under the two mass balances the measured gain u is the second weight minus the first. The remaining contribution is Δm−u. At zero uptake the weights coincide.
 6,4,1,5c5f368b5894c152,calculation,Under the two mass balances the measured gain u is the second weight minus the first. The remaining contribution is Δm−u. At zero uptake the weights coincide.
 6,12,1,b874414955c34960,calculation,Under the two mass balances the measured gain u is the second weight minus the first. The remaining contribution is Δm−u. At zero uptake the weights coincide.
-6,13,1,656d8946cbb81cfd,open,equation
+6,13,1,656d8946cbb81cfd,calculation,"Subtract the volume lost from the starting sum, then divide through by the common-air volume. The identity follows for nonzero reference volume."
 6,16,1,4d38579a9466e31b,calculation,Under the two mass balances the measured gain u is the second weight minus the first. The remaining contribution is Δm−u. At zero uptake the weights coincide.
 6,17,1,5c5f368b5894c152,calculation,Under the two mass balances the measured gain u is the second weight minus the first. The remaining contribution is Δm−u. At zero uptake the weights coincide.
 6,21,1,b874414955c34960,calculation,Under the two mass balances the measured gain u is the second weight minus the first. The remaining contribution is Δm−u. At zero uptake the weights coincide.
@@ -2711,189 +2711,189 @@ chapter,span,pair,source,finding,evidence
 6,31,1,4f5df7e505506d27,calculation,Subtract the two apparent weights M−ρV at the same air density. At fixed mass the volume derivative is −ρ. At fixed volume the density derivative is −V. Each is negative for positive inputs.
 6,32,1,3d2f25854ae66041,calculation,Subtract the two apparent weights M−ρV at the same air density. At fixed mass the volume derivative is −ρ. At fixed volume the density derivative is −V. Each is negative for positive inputs.
 6,33,1,d7fbde2a1e020edb,calculation,Subtract the two apparent weights M−ρV at the same air density. At fixed mass the volume derivative is −ρ. At fixed volume the density derivative is −V. Each is negative for positive inputs.
-6,34,1,e196b67c64d1a451,open,context
-6,40,1,10d3f183db3bdffa,open,context
-6,42,1,e196b67c64d1a451,open,context
-6,43,1,74a3a6f2a1224817,open,equation
-6,45,1,4fa2e104df5de735,open,context
-6,46,1,7dc4edd96aae6a10,open,context
-6,55,1,2a511998be3e57e3,open,value
-6,57,1,d822d0d996964b68,open,symbol
+6,34,1,e196b67c64d1a451,calculation,Subtract two apparent weights M−ρV. At fixed mass and air density the apparent loss is ρ times the volume increase. The assumed two-grain loss requires 107.6 cm³.
+6,40,1,10d3f183db3bdffa,calculation,Subtract two apparent weights M−ρV. At fixed mass and air density the apparent loss is ρ times the volume increase. The assumed two-grain loss requires 107.6 cm³.
+6,42,1,e196b67c64d1a451,calculation,Subtract two apparent weights M−ρV. At fixed mass and air density the apparent loss is ρ times the volume increase. The assumed two-grain loss requires 107.6 cm³.
+6,43,1,74a3a6f2a1224817,calculation,Subtract two apparent weights M−ρV. At fixed mass and air density the apparent loss is ρ times the volume increase. The assumed two-grain loss requires 107.6 cm³.
+6,45,1,4fa2e104df5de735,calculation,Subtract two apparent weights M−ρV. At fixed mass and air density the apparent loss is ρ times the volume increase. The assumed two-grain loss requires 107.6 cm³.
+6,46,1,7dc4edd96aae6a10,calculation,Subtract two apparent weights M−ρV. At fixed mass and air density the apparent loss is ρ times the volume increase. The assumed two-grain loss requires 107.6 cm³.
+6,55,1,2a511998be3e57e3,calculation,Expand 1/κ about 1. The first correction is δₒ(1−κ). Subtracting it from the exact correction leaves δₒ(1−κ)²/κ.
+6,57,1,d822d0d996964b68,calculation,Expand 1/κ about 1. The first correction is δₒ(1−κ). Subtracting it from the exact correction leaves δₒ(1−κ)²/κ.
 6,58,1,0311a652ebf0c866,evaluation_chain,Right side gives 0.03529500000000. This agrees with the following value in pair 2.
-6,66,1,56c846aad5cbbeb4,open,context
-6,67,1,e896ced27bba8ac1,open,context
+6,66,1,56c846aad5cbbeb4,calculation,Expand 1/κ about 1. The first correction is δₒ(1−κ). Subtracting it from the exact correction leaves δₒ(1−κ)²/κ.
+6,67,1,e896ced27bba8ac1,calculation,Expand 1/κ about 1. The first correction is δₒ(1−κ). Subtracting it from the exact correction leaves δₒ(1−κ)²/κ.
 6,69,1,5e1bc84efc82fdcb,local,"71.1, 70.1 → 1.080000000000 vs 1.080000000000"
 6,70,1,854278fdc9938a98,local,"71.1, 69.1 → 1.020000000000 vs 1.020000000000"
-6,73,2,4ab0134aad7838f8,open,context
-6,73,3,240497ca276f44bf,open,context
-6,73,4,750777bc07a67342,open,context
+6,73,2,4ab0134aad7838f8,calculation,Subtract the starting volume and factor the gain. At 1.02 measures the gain is 2% too high and the absolute error at d=1.08 is 0.0016.
+6,73,3,240497ca276f44bf,calculation,Subtract the starting volume and factor the gain. At 1.02 measures the gain is 2% too high and the absolute error at d=1.08 is 0.0016.
+6,73,4,750777bc07a67342,calculation,Subtract the starting volume and factor the gain. At 1.02 measures the gain is 2% too high and the absolute error at d=1.08 is 0.0016.
 6,73,5,6e1a308ce35dcb34,combination,"73.3, 73.1 → (1) × [73.3] + (1) × [73.1]"
-6,77,1,118c2464e79ad065,open,context
-6,79,1,f9ba25dd5ed9ecf8,open,context
-6,93,1,9ff5090875b7b8b1,open,symbol
-6,95,1,221f3836e67f2ff4,open,symbol
-6,99,1,aa19c4bbc6f462a0,open,symbol
-6,100,1,332057d83969994e,open,equation
-6,101,1,16d34b96f72c4c37,open,value
-6,103,1,d50eb8085a705b20,open,equation
-6,105,1,90a03a28d03aabe4,open,notation
-6,114,1,8dd8108a223a5316,open,symbol
-6,115,1,c865fafe4a5979b6,open,symbol
+6,77,1,118c2464e79ad065,calculation,Subtract the starting volume and factor the gain. At 1.02 measures the gain is 2% too high and the absolute error at d=1.08 is 0.0016.
+6,79,1,f9ba25dd5ed9ecf8,calculation,Subtract the starting volume and factor the gain. At 1.02 measures the gain is 2% too high and the absolute error at d=1.08 is 0.0016.
+6,93,1,9ff5090875b7b8b1,calculation,"Normalize with common air. Its share D/(D+P) fixes k=(D+P)/D. The test mixture gives kδ/(δ+φ). The earlier symbol table multiplied by the reference share again, cancelling k."
+6,95,1,221f3836e67f2ff4,calculation,"Normalize with common air. Its share D/(D+P) fixes k=(D+P)/D. The test mixture gives kδ/(δ+φ). The earlier symbol table multiplied by the reference share again, cancelling k."
+6,99,1,aa19c4bbc6f462a0,calculation,"Normalize with common air. Its share D/(D+P) fixes k=(D+P)/D. The test mixture gives kδ/(δ+φ). The earlier symbol table multiplied by the reference share again, cancelling k."
+6,100,1,332057d83969994e,calculation,"Normalize with common air. Its share D/(D+P) fixes k=(D+P)/D. The test mixture gives kδ/(δ+φ). The earlier symbol table multiplied by the reference share again, cancelling k."
+6,101,1,16d34b96f72c4c37,calculation,"Normalize with common air. Its share D/(D+P) fixes k=(D+P)/D. The test mixture gives kδ/(δ+φ). The earlier symbol table multiplied by the reference share again, cancelling k."
+6,103,1,d50eb8085a705b20,calculation,"Normalize with common air. Its share D/(D+P) fixes k=(D+P)/D. The test mixture gives kδ/(δ+φ). The earlier symbol table multiplied by the reference share again, cancelling k."
+6,105,1,90a03a28d03aabe4,calculation,Solve the two normal equations with all ten printed pairs. Intercept 0.058 and slope 1.0258. The largest absolute residual rounds to 0.060 at the test reading 2.45.
+6,114,1,8dd8108a223a5316,calculation,"With two contributions totaling M_w, assign fraction p to the first. The second is (1−p)M_w. The derivative of the first share is one. Five gros set the 360-grain limiting value."
+6,115,1,c865fafe4a5979b6,calculation,"With two contributions totaling M_w, assign fraction p to the first. The second is (1−p)M_w. The derivative of the first share is one. Five gros set the 360-grain limiting value."
 6,120,1,94f95785325fe498,local,"125.1, 126.1 → 0.1724137931034 vs 0.1724137931034"
 6,120,2,8f7b88a8348d0358,combination,"115.1, 114.1 → (-M_i) × [115.1] + (M_d) × [114.1]"
 6,122,1,6a2d44ef2cce14eb,combination,"115.1, 117.1, 120.1 → (1) × [115.1] + (1 - \sigma) × [117.1] + (-1) × [120.1]"
-6,125,1,4c7ac4edaac84c2e,open,equation
+6,125,1,4c7ac4edaac84c2e,calculation,"Multiply by two before dividing by 9.6. The ratio is 5/24, or 120 grains per 576 grains."
 6,126,1,7bc9c9f351f659b8,evaluation_chain,Right side gives 0.1724137931034. This agrees with the following value in pair 2.
-6,133,1,f2105ef9a0919b45,open,equation
-6,137,1,393be069bc60cc5f,open,equation
-6,138,1,bb5643b1f23cbd61,open,equation
-6,139,1,42e5803f691f9a80,open,value
+6,133,1,f2105ef9a0919b45,calculation,Use the fractional weight increase (f−d)/d per 576 grains. The separate proportional scaling uses 120/352 grains per unit.
+6,137,1,393be069bc60cc5f,calculation,Use the fractional weight increase (f−d)/d per 576 grains. The separate proportional scaling uses 120/352 grains per unit.
+6,138,1,bb5643b1f23cbd61,calculation,Use the fractional weight increase (f−d)/d per 576 grains. The separate proportional scaling uses 120/352 grains per unit.
+6,139,1,42e5803f691f9a80,calculation,Use the fractional weight increase (f−d)/d per 576 grains. The separate proportional scaling uses 120/352 grains per unit.
 6,143,1,21753981703f4fe6,evaluation_chain,Right side gives 0.6000000000000. This agrees with the following value in pair 2.
-6,155,1,97a2c4fd23fd7f44,open,notation
-6,158,1,69e2382a2bb7af3e,open,symbol
-6,162,1,69e2382a2bb7af3e,open,symbol
-6,163,1,69e2382a2bb7af3e,open,symbol
-6,164,1,90a727421603403c,open,symbol
+6,155,1,97a2c4fd23fd7f44,calculation,"With two contributions totaling M_w, assign fraction p to the first. The second is (1−p)M_w. The derivative of the first share is one. Five gros set the 360-grain limiting value."
+6,158,1,69e2382a2bb7af3e,calculation,"With two contributions totaling M_w, assign fraction p to the first. The second is (1−p)M_w. The derivative of the first share is one. Five gros set the 360-grain limiting value."
+6,162,1,69e2382a2bb7af3e,calculation,"With two contributions totaling M_w, assign fraction p to the first. The second is (1−p)M_w. The derivative of the first share is one. Five gros set the 360-grain limiting value."
+6,163,1,69e2382a2bb7af3e,calculation,"With two contributions totaling M_w, assign fraction p to the first. The second is (1−p)M_w. The derivative of the first share is one. Five gros set the 360-grain limiting value."
+6,164,1,90a727421603403c,calculation,"With two contributions totaling M_w, assign fraction p to the first. The second is (1−p)M_w. The derivative of the first share is one. Five gros set the 360-grain limiting value."
 6,165,1,0701a8483a487f9a,combination,"164.1, 163.1 → (-1) × [164.1] + (-1) × [163.1]"
-6,170,1,f435e2023a26628e,open,context
-6,173,1,9fba4dc3d581bded,open,value
-6,183,1,4ca7df7067b6a52a,open,value
-6,184,1,717e1dda0174b705,open,value
-6,185,1,45879b46e799a4f0,open,symbol
-6,185,2,7406954d17e4ffa8,open,symbol
-6,185,3,d3d72a334700868e,open,equation
-6,188,1,244bb5ed172acb56,open,symbol
-6,190,1,3786cc08fdc568c2,open,symbol
-6,193,1,d3d72a334700868e,open,equation
-6,194,1,5d7545e84046ac9a,open,equation
-6,203,1,07599ec8722962e6,open,fragment
-6,205,1,8ae1795005cfa326,open,equation
-6,208,1,6cd1aac54e911851,open,equation
-6,220,1,5f9726af4cd0a0f7,open,value
-6,220,2,7eb9cbb9158f06fe,open,context
-6,228,1,4979dc0e10ffc31c,open,symbol
+6,170,1,f435e2023a26628e,calculation,"With two contributions totaling M_w, assign fraction p to the first. The second is (1−p)M_w. The derivative of the first share is one. Five gros set the 360-grain limiting value."
+6,173,1,9fba4dc3d581bded,calculation,"With two contributions totaling M_w, assign fraction p to the first. The second is (1−p)M_w. The derivative of the first share is one. Five gros set the 360-grain limiting value."
+6,183,1,4ca7df7067b6a52a,calculation,"Multiply volumes by densities and normalize the masses. The hydrogen fraction is 0.13133777, or 13.13%. In the ratio, the common denominator cancels."
+6,184,1,717e1dda0174b705,calculation,"Multiply volumes by densities and normalize the masses. The hydrogen fraction is 0.13133777, or 13.13%. In the ratio, the common denominator cancels."
+6,185,1,45879b46e799a4f0,calculation,"Multiply volumes by densities and normalize the masses. The hydrogen fraction is 0.13133777, or 13.13%. In the ratio, the common denominator cancels."
+6,185,2,7406954d17e4ffa8,calculation,"Multiply volumes by densities and normalize the masses. The hydrogen fraction is 0.13133777, or 13.13%. In the ratio, the common denominator cancels."
+6,185,3,d3d72a334700868e,calculation,"Multiply volumes by densities and normalize the masses. The hydrogen fraction is 0.13133777, or 13.13%. In the ratio, the common denominator cancels."
+6,188,1,244bb5ed172acb56,calculation,"Multiply volumes by densities and normalize the masses. The hydrogen fraction is 0.13133777, or 13.13%. In the ratio, the common denominator cancels."
+6,190,1,3786cc08fdc568c2,calculation,"Multiply volumes by densities and normalize the masses. The hydrogen fraction is 0.13133777, or 13.13%. In the ratio, the common denominator cancels."
+6,193,1,d3d72a334700868e,calculation,"Multiply volumes by densities and normalize the masses. The hydrogen fraction is 0.13133777, or 13.13%. In the ratio, the common denominator cancels."
+6,194,1,5d7545e84046ac9a,calculation,"Multiply volumes by densities and normalize the masses. The hydrogen fraction is 0.13133777, or 13.13%. In the ratio, the common denominator cancels."
+6,203,1,07599ec8722962e6,calculation,Use the printed proportions for this calculation. Eight livres require 1.2095582 livres of the other gas.
+6,205,1,8ae1795005cfa326,calculation,"Multiply volumes by densities and normalize the masses. The hydrogen fraction is 0.13133777, or 13.13%. In the ratio, the common denominator cancels."
+6,208,1,6cd1aac54e911851,calculation,The measured volumes have ratio 1.95. The pressure correction 323/329 applied to the printed masses gives 2187.92 grains. A closed balance with no other terms predicts zero difference.
+6,220,1,5f9726af4cd0a0f7,calculation,The measured volumes have ratio 1.95. The pressure correction 323/329 applied to the printed masses gives 2187.92 grains. A closed balance with no other terms predicts zero difference.
+6,220,2,7eb9cbb9158f06fe,calculation,The measured volumes have ratio 1.95. The pressure correction 323/329 applied to the printed masses gives 2187.92 grains. A closed balance with no other terms predicts zero difference.
+6,228,1,4979dc0e10ffc31c,calculation,The measured volumes have ratio 1.95. The pressure correction 323/329 applied to the printed masses gives 2187.92 grains. A closed balance with no other terms predicts zero difference.
 6,230,1,1bac20db1df8bb80,calculation,"Subtract the masses, convert at 72 grains per gros and divide by the initial mass for the percentage."
 6,230,3,ef8a3354ba9a2991,calculation,"Subtract the masses, convert at 72 grains per gros and divide by the initial mass for the percentage."
 6,230,4,86390d81e940e8e6,calculation,"Subtract the masses, convert at 72 grains per gros and divide by the initial mass for the percentage."
-6,231,1,63a3242e2e74713c,open,value
-6,233,1,93d01bb2c7619cfc,open,symbol
-6,235,1,5c61e6ff6fa95687,open,value
-6,238,1,75723e1548287d1a,open,symbol
-6,244,1,3053a96648d3cf61,open,symbol
-6,257,1,430941df83503ef6,open,symbol
-6,258,1,e0766847d50a0e17,open,symbol
-6,262,1,d410267143010b46,open,symbol
-6,270,1,656d8946cbb81cfd,open,equation
-6,273,1,34f06cb46a6a515a,open,symbol
-6,296,1,53c215a4ce4b60c5,open,equation
-6,298,1,daf2f3b34b9fe8af,open,equation
-6,299,1,a3e67b5a4f49effe,open,equation
-6,322,1,328987b7617dc435,open,context
-6,332,1,5e5d858547565d70,open,symbol
-6,334,1,5bdfb2f6bb8ca91a,open,value
+6,231,1,63a3242e2e74713c,calculation,The measured volumes have ratio 1.95. The pressure correction 323/329 applied to the printed masses gives 2187.92 grains. A closed balance with no other terms predicts zero difference.
+6,233,1,93d01bb2c7619cfc,calculation,Use 100/80 degrees Celsius per Réaumur degree. At fixed pressure the density ratio is the inverse temperature ratio. Solving for the second temperature gives a rise of 13.8 K.
+6,235,1,5c61e6ff6fa95687,calculation,Use 100/80 degrees Celsius per Réaumur degree. At fixed pressure the density ratio is the inverse temperature ratio. Solving for the second temperature gives a rise of 13.8 K.
+6,238,1,75723e1548287d1a,calculation,Use 100/80 degrees Celsius per Réaumur degree. At fixed pressure the density ratio is the inverse temperature ratio. Solving for the second temperature gives a rise of 13.8 K.
+6,244,1,3053a96648d3cf61,calculation,Use 100/80 degrees Celsius per Réaumur degree. At fixed pressure the density ratio is the inverse temperature ratio. Solving for the second temperature gives a rise of 13.8 K.
+6,257,1,430941df83503ef6,calculation,"Subtract the volume lost from the starting sum, then divide through by the common-air volume. The identity follows for nonzero reference volume."
+6,258,1,e0766847d50a0e17,calculation,"Subtract the volume lost from the starting sum, then divide through by the common-air volume. The identity follows for nonzero reference volume."
+6,262,1,d410267143010b46,calculation,"Subtract the volume lost from the starting sum, then divide through by the common-air volume. The identity follows for nonzero reference volume."
+6,270,1,656d8946cbb81cfd,calculation,"Subtract the volume lost from the starting sum, then divide through by the common-air volume. The identity follows for nonzero reference volume."
+6,273,1,34f06cb46a6a515a,calculation,"Subtract the volume lost from the starting sum, then divide through by the common-air volume. The identity follows for nonzero reference volume."
+6,296,1,53c215a4ce4b60c5,calculation,The reported contraction minus 0.423 is 0.189. The ratios use different reference volumes. The rounded 0.2083 denominator reproduces the first at two decimal places.
+6,298,1,daf2f3b34b9fe8af,calculation,The reported contraction minus 0.423 is 0.189. The ratios use different reference volumes. The rounded 0.2083 denominator reproduces the first at two decimal places.
+6,299,1,a3e67b5a4f49effe,calculation,The reported contraction minus 0.423 is 0.189. The ratios use different reference volumes. The rounded 0.2083 denominator reproduces the first at two decimal places.
+6,322,1,328987b7617dc435,given,"The 135-grain report is an input. Apply the stated 2:5 volume ratio and one-fifth share to the 744,000 reading. The two contributing volumes are 297,600 and 148,800, each scaled by its own density."
+6,332,1,5e5d858547565d70,given,"The 135-grain report is an input. Apply the stated 2:5 volume ratio and one-fifth share to the 744,000 reading. The two contributing volumes are 297,600 and 148,800, each scaled by its own density."
+6,334,1,5bdfb2f6bb8ca91a,given,"The 135-grain report is an input. Apply the stated 2:5 volume ratio and one-fifth share to the 744,000 reading. The two contributing volumes are 297,600 and 148,800, each scaled by its own density."
 6,343,1,243e4a811d78ae82,calculation,"If water weighs dₐ times as much per unit volume as air and the test gas weighs dᵥ times as much as air, its water-relative density is dᵥ/dₐ. Multiply by the gas volume in water-grain measures."
-6,347,1,a1056d7a45a88d37,open,symbol
-6,388,1,ba681fe2a3d71df2,open,symbol
-6,393,1,3949e7a1c4f78b19,open,value
-6,394,1,1b7deba1b9be15f3,open,value
-6,400,1,68bbd7113a9d858a,open,equation
-6,400,3,78464ebdbb05d035,open,equation
-6,401,1,b161012e12b49e39,open,symbol
-6,403,1,8dac0e9eb05fc136,open,value
-6,404,1,1a114e49d934b344,open,value
-6,406,1,85fd22fe42b27335,open,symbol
-6,406,2,9a747cf17ac4d5e1,open,notation
-6,406,3,f8042f09821ed04f,open,symbol
-6,406,4,6ffd146d06384929,open,equation
-6,411,1,909481e46e1b12ab,open,value
-6,412,1,d7857167d7e5c4f6,open,value
-6,413,1,5e44453801209a42,open,equation
-6,414,1,4089b6cd1885513d,open,value
-6,415,1,e1b9189646b6175c,open,value
-6,416,1,48dbb5af7cc9c76b,open,equation
-6,420,1,5e44453801209a42,open,equation
-6,421,1,2a85fb1377339e77,open,equation
+6,347,1,a1056d7a45a88d37,given,"The 135-grain report is an input. Apply the stated 2:5 volume ratio and one-fifth share to the 744,000 reading. The two contributing volumes are 297,600 and 148,800, each scaled by its own density."
+6,388,1,ba681fe2a3d71df2,calculation,Use 576 grains per once and 72 per gros. The first two shortfalls are 1800 and 1080 grains. The third trial compares a 198-grain rod gain to 990 grains of water.
+6,393,1,3949e7a1c4f78b19,calculation,Use 576 grains per once and 72 per gros. The first two shortfalls are 1800 and 1080 grains. The third trial compares a 198-grain rod gain to 990 grains of water.
+6,394,1,1b7deba1b9be15f3,calculation,Use 576 grains per once and 72 per gros. The first two shortfalls are 1800 and 1080 grains. The third trial compares a 198-grain rod gain to 990 grains of water.
+6,400,1,68bbd7113a9d858a,calculation,Use 576 grains per once and 72 per gros. The first two shortfalls are 1800 and 1080 grains. The third trial compares a 198-grain rod gain to 990 grains of water.
+6,400,3,78464ebdbb05d035,calculation,Use 576 grains per once and 72 per gros. The first two shortfalls are 1800 and 1080 grains. The third trial compares a 198-grain rod gain to 990 grains of water.
+6,401,1,b161012e12b49e39,calculation,Use 576 grains per once and 72 per gros. The first two shortfalls are 1800 and 1080 grains. The third trial compares a 198-grain rod gain to 990 grains of water.
+6,403,1,8dac0e9eb05fc136,calculation,Use 576 grains per once and 72 per gros. The first two shortfalls are 1800 and 1080 grains. The third trial compares a 198-grain rod gain to 990 grains of water.
+6,404,1,1a114e49d934b344,calculation,Use 576 grains per once and 72 per gros. The first two shortfalls are 1800 and 1080 grains. The third trial compares a 198-grain rod gain to 990 grains of water.
+6,406,1,85fd22fe42b27335,calculation,Use 576 grains per once and 72 per gros. The first two shortfalls are 1800 and 1080 grains. The third trial compares a 198-grain rod gain to 990 grains of water.
+6,406,2,9a747cf17ac4d5e1,calculation,Use 576 grains per once and 72 per gros. The first two shortfalls are 1800 and 1080 grains. The third trial compares a 198-grain rod gain to 990 grains of water.
+6,406,3,f8042f09821ed04f,calculation,Use 576 grains per once and 72 per gros. The first two shortfalls are 1800 and 1080 grains. The third trial compares a 198-grain rod gain to 990 grains of water.
+6,406,4,6ffd146d06384929,calculation,Use 576 grains per once and 72 per gros. The first two shortfalls are 1800 and 1080 grains. The third trial compares a 198-grain rod gain to 990 grains of water.
+6,411,1,909481e46e1b12ab,calculation,The inputs give 303 plus 1368 grains. The recorded outputs give 6 plus 670. The remaining 995 grains are unassigned by subtraction alone.
+6,412,1,d7857167d7e5c4f6,calculation,The inputs give 303 plus 1368 grains. The recorded outputs give 6 plus 670. The remaining 995 grains are unassigned by subtraction alone.
+6,413,1,5e44453801209a42,calculation,The inputs give 303 plus 1368 grains. The recorded outputs give 6 plus 670. The remaining 995 grains are unassigned by subtraction alone.
+6,414,1,4089b6cd1885513d,calculation,The inputs give 303 plus 1368 grains. The recorded outputs give 6 plus 670. The remaining 995 grains are unassigned by subtraction alone.
+6,415,1,e1b9189646b6175c,calculation,The inputs give 303 plus 1368 grains. The recorded outputs give 6 plus 670. The remaining 995 grains are unassigned by subtraction alone.
+6,416,1,48dbb5af7cc9c76b,calculation,The inputs give 303 plus 1368 grains. The recorded outputs give 6 plus 670. The remaining 995 grains are unassigned by subtraction alone.
+6,420,1,5e44453801209a42,calculation,The inputs give 303 plus 1368 grains. The recorded outputs give 6 plus 670. The remaining 995 grains are unassigned by subtraction alone.
+6,421,1,2a85fb1377339e77,calculation,The inputs give 303 plus 1368 grains. The recorded outputs give 6 plus 670. The remaining 995 grains are unassigned by subtraction alone.
 6,426,2,75bf10d5b94dc93a,calculation,Use 72 grains per gros. Computed value 4.036111111111.
-6,433,1,dd0a86bfc29deea3,open,symbol
-6,433,2,4318325028be13c7,open,notation
-6,433,3,2248f43793c06896,open,notation
-6,433,5,72e966fb3de245c0,open,notation
-6,439,1,b449b77dd2291fd8,open,notation
-6,442,1,b449b77dd2291fd8,open,notation
-6,443,1,3c0e9793f185229e,open,value
-6,447,1,b449b77dd2291fd8,open,notation
-6,448,1,d847d600513827d5,open,value
-6,449,1,b4d8b20ee4f9b22d,open,value
-6,454,1,8ffdeb2b90246b9a,open,symbol
-6,455,1,321ce8fe14af846a,open,equation
-6,457,1,fa18e0fe9f8d62c9,open,value
-6,460,1,28d650246acf249b,open,context
-6,460,2,f0836a6eaaee5387,open,symbol
-6,461,1,bba12fc32a9f503c,open,value
-6,464,1,0a5d1c0f03bdb263,open,value
+6,433,1,dd0a86bfc29deea3,calculation,"The metal balance follows only if other sinks vanish. At 990 grains, subtracting 123.2 gives 866.8, whereas a gas share of one sixth leaves 825."
+6,433,2,4318325028be13c7,calculation,"The metal balance follows only if other sinks vanish. At 990 grains, subtracting 123.2 gives 866.8, whereas a gas share of one sixth leaves 825."
+6,433,3,2248f43793c06896,calculation,"The metal balance follows only if other sinks vanish. At 990 grains, subtracting 123.2 gives 866.8, whereas a gas share of one sixth leaves 825."
+6,433,5,72e966fb3de245c0,calculation,"The metal balance follows only if other sinks vanish. At 990 grains, subtracting 123.2 gives 866.8, whereas a gas share of one sixth leaves 825."
+6,439,1,b449b77dd2291fd8,calculation,"The metal balance follows only if other sinks vanish. At 990 grains, subtracting 123.2 gives 866.8, whereas a gas share of one sixth leaves 825."
+6,442,1,b449b77dd2291fd8,calculation,"The metal balance follows only if other sinks vanish. At 990 grains, subtracting 123.2 gives 866.8, whereas a gas share of one sixth leaves 825."
+6,443,1,3c0e9793f185229e,calculation,"The metal balance follows only if other sinks vanish. At 990 grains, subtracting 123.2 gives 866.8, whereas a gas share of one sixth leaves 825."
+6,447,1,b449b77dd2291fd8,calculation,The inputs give 303 plus 1368 grains. The recorded outputs give 6 plus 670. The remaining 995 grains are unassigned by subtraction alone.
+6,448,1,d847d600513827d5,calculation,"Eliminate the volume fraction x using w=xs and (1−x)h=g−w. For r=6 and s=1 the missing fraction is 1/22. For r=6.614, setting the fraction to 1/12 gives s≈0.1765."
+6,449,1,b4d8b20ee4f9b22d,calculation,"Eliminate the volume fraction x using w=xs and (1−x)h=g−w. For r=6 and s=1 the missing fraction is 1/22. For r=6.614, setting the fraction to 1/12 gives s≈0.1765."
+6,454,1,8ffdeb2b90246b9a,calculation,"Eliminate the volume fraction x using w=xs and (1−x)h=g−w. For r=6 and s=1 the missing fraction is 1/22. For r=6.614, setting the fraction to 1/12 gives s≈0.1765."
+6,455,1,321ce8fe14af846a,calculation,"Eliminate the volume fraction x using w=xs and (1−x)h=g−w. For r=6 and s=1 the missing fraction is 1/22. For r=6.614, setting the fraction to 1/12 gives s≈0.1765."
+6,457,1,fa18e0fe9f8d62c9,calculation,"Eliminate the volume fraction x using w=xs and (1−x)h=g−w. For r=6 and s=1 the missing fraction is 1/22. For r=6.614, setting the fraction to 1/12 gives s≈0.1765."
+6,460,1,28d650246acf249b,calculation,"Eliminate the volume fraction x using w=xs and (1−x)h=g−w. For r=6 and s=1 the missing fraction is 1/22. For r=6.614, setting the fraction to 1/12 gives s≈0.1765."
+6,460,2,f0836a6eaaee5387,calculation,"Eliminate the volume fraction x using w=xs and (1−x)h=g−w. For r=6 and s=1 the missing fraction is 1/22. For r=6.614, setting the fraction to 1/12 gives s≈0.1765."
+6,461,1,bba12fc32a9f503c,calculation,"Eliminate the volume fraction x using w=xs and (1−x)h=g−w. For r=6 and s=1 the missing fraction is 1/22. For r=6.614, setting the fraction to 1/12 gives s≈0.1765."
+6,464,1,0a5d1c0f03bdb263,calculation,"Eliminate the volume fraction x using w=xs and (1−x)h=g−w. For r=6 and s=1 the missing fraction is 1/22. For r=6.614, setting the fraction to 1/12 gives s≈0.1765."
 6,467,1,5025594f3d36f466,evaluation_chain,Right side gives 0.1891891891892. This agrees with the following value in pair 2.
-6,468,1,dc189b5c4be557fb,open,value
-6,469,1,bba12fc32a9f503c,open,value
-6,470,1,6cca32c541485a43,open,value
+6,468,1,dc189b5c4be557fb,calculation,"Eliminate the volume fraction x using w=xs and (1−x)h=g−w. For r=6 and s=1 the missing fraction is 1/22. For r=6.614, setting the fraction to 1/12 gives s≈0.1765."
+6,469,1,bba12fc32a9f503c,calculation,"Eliminate the volume fraction x using w=xs and (1−x)h=g−w. For r=6 and s=1 the missing fraction is 1/22. For r=6.614, setting the fraction to 1/12 gives s≈0.1765."
+6,470,1,6cca32c541485a43,calculation,"Eliminate the volume fraction x using w=xs and (1−x)h=g−w. For r=6 and s=1 the missing fraction is 1/22. For r=6.614, setting the fraction to 1/12 gives s≈0.1765."
 6,475,1,6af32d8ebb81c496,local,"477.1, 476.1 → 5.600000000000 vs 5.600000000000"
 6,476,1,cde78330ff9a1534,local,"477.1, 475.1 → 2.400000000000 vs 2.400000000000"
 6,477,5,c658642be593d743,calculation,Sum fifths and scale both terms by 5/4.
 6,477,6,7c75433b4bda075c,calculation,Sum fifths and scale both terms by 5/4.
-6,482,1,8476ee9599eae318,open,notation
-6,488,1,c581339553df55cf,open,notation
-6,489,1,089b8bc2abe701f2,open,notation
-6,490,1,ba893bde9162bc72,open,value
-6,495,1,0992f92b4506e5f5,open,notation
-6,500,1,d9206e6c970cf42e,open,symbol
-6,501,1,8770b703b8a1c514,open,symbol
-6,514,1,f95a2d527492fa0c,open,context
-6,515,1,e456c9b7019b0c6c,open,notation
+6,482,1,8476ee9599eae318,calculation,"Count nitrogen, oxygen and hydrogen in the balanced equation."
+6,488,1,c581339553df55cf,calculation,The required weight is the nitre mass divided by its fraction.
+6,489,1,089b8bc2abe701f2,calculation,The required weight is the nitre mass divided by its fraction.
+6,490,1,ba893bde9162bc72,calculation,The required weight is the nitre mass divided by its fraction.
+6,495,1,0992f92b4506e5f5,calculation,The required weight is the nitre mass divided by its fraction.
+6,500,1,d9206e6c970cf42e,calculation,Transfer φ between the two terms without changing the sum. The equal-product condition gives the inverse ratio of factors.
+6,501,1,8770b703b8a1c514,calculation,Transfer φ between the two terms without changing the sum. The equal-product condition gives the inverse ratio of factors.
+6,514,1,f95a2d527492fa0c,calculation,Transfer φ between the two terms without changing the sum. The equal-product condition gives the inverse ratio of factors.
+6,515,1,e456c9b7019b0c6c,calculation,Transfer φ between the two terms without changing the sum. The equal-product condition gives the inverse ratio of factors.
 6,519,1,d9206e6c970cf42e,combination,"501.1, 502.1 → (-1) × [501.1] + (1) × [502.1]"
 6,523,1,dd8b4ab9607421e0,local,"523.3, 523.2 → 0.8500000000000 vs 0.8500000000000"
 6,523,2,6735f0d0801bc2ec,local,"523.3, 523.1 → 0.1500000000000 vs 0.1500000000000"
-6,533,1,00f0b747bc72f588,open,equation
-6,534,1,b1852dce1e819c9d,open,equation
+6,533,1,00f0b747bc72f588,calculation,Divide each constituent mass by its density. The common water mass cancels.
+6,534,1,b1852dce1e819c9d,calculation,Divide each constituent mass by its density. The common water mass cancels.
 6,536,1,b50eca5e15508309,combination,"533.1, 534.1 → (-\theta_o) × [533.1] + (\theta_h) × [534.1]"
-6,536,2,cb94e0f705527b93,open,equation
-6,541,1,72cde57ea0ac4ff0,open,symbol
-6,543,1,bfb1ba2736095fa3,open,notation
-6,543,2,2650526b36efb78d,open,notation
-6,579,1,69e2382a2bb7af3e,open,symbol
-6,580,1,69e2382a2bb7af3e,open,symbol
-6,588,1,d3d72a334700868e,open,equation
-6,597,1,656d8946cbb81cfd,open,equation
-6,600,1,66dffea651d4da9d,open,symbol
-6,602,1,b6e6203c778d36fd,open,symbol
-6,609,1,13c7a0173972f5b3,open,equation
-6,621,1,72cde57ea0ac4ff0,open,symbol
-6,679,1,825aed6443991a5e,open,symbol
-6,681,1,656d8946cbb81cfd,open,equation
-6,699,1,38fb01fe5a16c6b0,open,symbol
-6,704,1,4fa2e104df5de735,open,context
-6,711,1,329a03e1dc176df9,open,symbol
-6,719,1,5b7c633b04f128fc,open,symbol
-6,725,1,244bb5ed172acb56,open,symbol
-6,726,1,b3cb7b85f9ebde59,open,symbol
-6,746,1,93d01bb2c7619cfc,open,symbol
-6,761,1,8ffdeb2b90246b9a,open,symbol
-6,766,1,d9206e6c970cf42e,open,symbol
-6,767,1,8770b703b8a1c514,open,symbol
-6,772,1,65d72e9c7e579d8a,open,value
-6,776,1,c581339553df55cf,open,notation
-6,779,1,e196b67c64d1a451,open,context
-6,782,1,e196b67c64d1a451,open,context
-6,785,1,42e5803f691f9a80,open,value
-6,818,1,95b84b712aa643da,open,equation
+6,536,2,cb94e0f705527b93,calculation,Divide each constituent mass by its density. The common water mass cancels.
+6,541,1,72cde57ea0ac4ff0,calculation,Subtract input from output for each constituent and sum. A zero total requires equal overall masses but does not prove a zero balance for each constituent.
+6,543,1,bfb1ba2736095fa3,calculation,Subtract input from output for each constituent and sum. A zero total requires equal overall masses but does not prove a zero balance for each constituent.
+6,543,2,2650526b36efb78d,calculation,Subtract input from output for each constituent and sum. A zero total requires equal overall masses but does not prove a zero balance for each constituent.
+6,579,1,69e2382a2bb7af3e,calculation,"With two contributions totaling M_w, assign fraction p to the first. The second is (1−p)M_w. The derivative of the first share is one. Five gros set the 360-grain limiting value."
+6,580,1,69e2382a2bb7af3e,calculation,"With two contributions totaling M_w, assign fraction p to the first. The second is (1−p)M_w. The derivative of the first share is one. Five gros set the 360-grain limiting value."
+6,588,1,d3d72a334700868e,calculation,"Multiply volumes by densities and normalize the masses. The hydrogen fraction is 0.13133777, or 13.13%. In the ratio, the common denominator cancels."
+6,597,1,656d8946cbb81cfd,calculation,"Subtract the volume lost from the starting sum, then divide through by the common-air volume. The identity follows for nonzero reference volume."
+6,600,1,66dffea651d4da9d,calculation,Expand 1/κ about 1. The first correction is δₒ(1−κ). Subtracting it from the exact correction leaves δₒ(1−κ)²/κ.
+6,602,1,b6e6203c778d36fd,calculation,Expand 1/κ about 1. The first correction is δₒ(1−κ). Subtracting it from the exact correction leaves δₒ(1−κ)²/κ.
+6,609,1,13c7a0173972f5b3,given,"The 135-grain report is an input. Apply the stated 2:5 volume ratio and one-fifth share to the 744,000 reading. The two contributing volumes are 297,600 and 148,800, each scaled by its own density."
+6,621,1,72cde57ea0ac4ff0,calculation,Subtract input from output for each constituent and sum. A zero total requires equal overall masses but does not prove a zero balance for each constituent.
+6,679,1,825aed6443991a5e,calculation,Subtract 0.067 from the two alternative readings.
+6,681,1,656d8946cbb81cfd,calculation,"Subtract the volume lost from the starting sum, then divide through by the common-air volume. The identity follows for nonzero reference volume."
+6,699,1,38fb01fe5a16c6b0,calculation,Subtract two apparent weights M−ρV. At fixed mass and air density the apparent loss is ρ times the volume increase. The assumed two-grain loss requires 107.6 cm³.
+6,704,1,4fa2e104df5de735,calculation,Subtract two apparent weights M−ρV. At fixed mass and air density the apparent loss is ρ times the volume increase. The assumed two-grain loss requires 107.6 cm³.
+6,711,1,c9e439dee1ef9d5b,calculation,"Normalize with common air. Its share D/(D+P) fixes k=(D+P)/D. The test mixture gives kδ/(δ+φ). The earlier symbol table multiplied by the reference share again, cancelling k."
+6,719,1,5b7c633b04f128fc,calculation,"With two contributions totaling M_w, assign fraction p to the first. The second is (1−p)M_w. The derivative of the first share is one. Five gros set the 360-grain limiting value."
+6,725,1,244bb5ed172acb56,calculation,"Multiply volumes by densities and normalize the masses. The hydrogen fraction is 0.13133777, or 13.13%. In the ratio, the common denominator cancels."
+6,726,1,b3cb7b85f9ebde59,calculation,"Multiply volumes by densities and normalize the masses. The hydrogen fraction is 0.13133777, or 13.13%. In the ratio, the common denominator cancels."
+6,746,1,93d01bb2c7619cfc,calculation,Use 100/80 degrees Celsius per Réaumur degree. At fixed pressure the density ratio is the inverse temperature ratio. Solving for the second temperature gives a rise of 13.8 K.
+6,761,1,8ffdeb2b90246b9a,calculation,"Eliminate the volume fraction x using w=xs and (1−x)h=g−w. For r=6 and s=1 the missing fraction is 1/22. For r=6.614, setting the fraction to 1/12 gives s≈0.1765."
+6,766,1,d9206e6c970cf42e,calculation,Transfer φ between the two terms without changing the sum. The equal-product condition gives the inverse ratio of factors.
+6,767,1,8770b703b8a1c514,calculation,Transfer φ between the two terms without changing the sum. The equal-product condition gives the inverse ratio of factors.
+6,772,1,65d72e9c7e579d8a,calculation,Transfer φ between the two terms without changing the sum. The equal-product condition gives the inverse ratio of factors.
+6,776,1,c581339553df55cf,calculation,The required weight is the nitre mass divided by its fraction.
+6,779,1,e196b67c64d1a451,calculation,Subtract two apparent weights M−ρV. At fixed mass and air density the apparent loss is ρ times the volume increase. The assumed two-grain loss requires 107.6 cm³.
+6,782,1,e196b67c64d1a451,calculation,Subtract two apparent weights M−ρV. At fixed mass and air density the apparent loss is ρ times the volume increase. The assumed two-grain loss requires 107.6 cm³.
+6,785,1,42e5803f691f9a80,calculation,Use the fractional weight increase (f−d)/d per 576 grains. The separate proportional scaling uses 120/352 grains per unit.
+6,818,1,95b84b712aa643da,calculation,"Multiply by two before dividing by 9.6. The ratio is 5/24, or 120 grains per 576 grains."
 6,820,1,7bc9c9f351f659b8,evaluation_chain,Right side gives 0.1724137931034. This agrees with the following value in pair 2.
 6,823,1,42e5803f691f9a80,evaluation_chain,Right side gives 475.5681818182. This agrees with the following value in pair 2.
 6,829,1,50d9e9c3259d87ee,evaluation_chain,Right side gives 0.8686622263863. This agrees with the following value in pair 2.
-6,830,1,4cd43da757bebd31,open,value
-6,842,1,83b7de6de64b968a,open,equation
-6,843,1,0d16ba997133373e,open,equation
+6,830,1,4cd43da757bebd31,calculation,"Multiply volumes by densities and normalize the masses. The hydrogen fraction is 0.13133777, or 13.13%. In the ratio, the common denominator cancels."
+6,842,1,83b7de6de64b968a,calculation,The reported contraction minus 0.423 is 0.189. The ratios use different reference volumes. The rounded 0.2083 denominator reproduces the first at two decimal places.
+6,843,1,0d16ba997133373e,calculation,The reported contraction minus 0.423 is 0.189. The ratios use different reference volumes. The rounded 0.2083 denominator reproduces the first at two decimal places.
 6,844,1,dd086df94c91df50,combination,"843.1, 842.1 → (-1000/47) × [843.1] + (7/47) × [842.1]"
 6,854,1,152f6244d03b7116,evaluation_chain,Right side gives 5.600000000000. This agrees with the following value in pair 2.
 6,855,1,740e90072ba3381c,local,"856.1, 854.1 → 2.400000000000 vs 2.400000000000"
-6,871,1,dc189b5c4be557fb,open,value
+6,871,1,dc189b5c4be557fb,calculation,Use the printed proportions for this calculation. Eight livres require 1.2095582 livres of the other gas.
 7,12,1,9eaa087ce36b589e,open,symbol
 7,13,1,63b789db743617b5,open,symbol
 7,14,1,b5448302ff655ca7,open,symbol
@@ -10248,131 +10248,131 @@ chapter,span,pair,source,finding,evidence
 20,3715,1,4e724f3d4442109e,local,"3710.1, 3714.1, 3716.1 → 120.0000000000 vs 120.0000000000"
 20,3718,1,99efa7677a52eecf,open,fragment
 21,16,1,50490289540ffee1,calculation,"At equal numbers per volume, dividing densities gives the mass ratio. Normalizing molecular hydrogen to 2 doubles the relative density."
-21,17,1,7e025037cb3e73c4,open,symbol
-21,19,1,27ef42ae9d5448eb,open,symbol
-21,19,2,8cef8232802f6d59,open,notation
-21,30,1,6c4ced69451a7111,open,notation
-21,38,1,eddffcd7c1b01093,open,context
-21,39,1,5599bd3ca021f236,open,symbol
-21,40,1,0bd140ff378b9722,open,context
-21,40,2,2fdc423b295e71a8,open,context
-21,42,1,734e6f01b9ae795f,open,symbol
-21,43,1,c65b958cbbc494dd,open,value
-21,44,1,bfb962e947ecca34,open,value
-21,45,1,c441e927899b6cc4,open,value
+21,17,1,7e025037cb3e73c4,calculation,"On a hydrogen molecular standard of 2, relative density is m/2. Air has density 14.438 on that scale, so multiply air-relative density by 28.876."
+21,19,1,27ef42ae9d5448eb,calculation,"On a hydrogen molecular standard of 2, relative density is m/2. Air has density 14.438 on that scale, so multiply air-relative density by 28.876."
+21,19,2,8cef8232802f6d59,calculation,"On a hydrogen molecular standard of 2, relative density is m/2. Air has density 14.438 on that scale, so multiply air-relative density by 28.876."
+21,30,1,6c4ced69451a7111,calculation,A millionth of a milligram is one billionth of a gram.
+21,38,1,eddffcd7c1b01093,calculation,"Mass fractions sum to one, so the contributions sum to m. With mass 18 and contributions 16 and 2, the two fractions are 8/9 and 1/9. Scaling both sides by h/2 preserves equality."
+21,39,1,5599bd3ca021f236,calculation,"Mass fractions sum to one, so the contributions sum to m. With mass 18 and contributions 16 and 2, the two fractions are 8/9 and 1/9. Scaling both sides by h/2 preserves equality."
+21,40,1,0bd140ff378b9722,calculation,"Mass fractions sum to one, so the contributions sum to m. With mass 18 and contributions 16 and 2, the two fractions are 8/9 and 1/9. Scaling both sides by h/2 preserves equality."
+21,40,2,2fdc423b295e71a8,calculation,"Mass fractions sum to one, so the contributions sum to m. With mass 18 and contributions 16 and 2, the two fractions are 8/9 and 1/9. Scaling both sides by h/2 preserves equality."
+21,42,1,734e6f01b9ae795f,calculation,"Mass fractions sum to one, so the contributions sum to m. With mass 18 and contributions 16 and 2, the two fractions are 8/9 and 1/9. Scaling both sides by h/2 preserves equality."
+21,43,1,c65b958cbbc494dd,calculation,"Mass fractions sum to one, so the contributions sum to m. With mass 18 and contributions 16 and 2, the two fractions are 8/9 and 1/9. Scaling both sides by h/2 preserves equality."
+21,44,1,bfb962e947ecca34,calculation,"Mass fractions sum to one, so the contributions sum to m. With mass 18 and contributions 16 and 2, the two fractions are 8/9 and 1/9. Scaling both sides by h/2 preserves equality."
+21,45,1,c441e927899b6cc4,calculation,"Mass fractions sum to one, so the contributions sum to m. With mass 18 and contributions 16 and 2, the two fractions are 8/9 and 1/9. Scaling both sides by h/2 preserves equality."
 21,46,1,d11b660f4ab16006,evaluation_chain,Right side gives 16.00000000000. This agrees with the following value in pair 2.
 21,47,1,508d0e681a12602c,evaluation_chain,Right side gives 2.000000000000. This agrees with the following value in pair 2.
 21,50,1,7d8c3afdd0c525fe,calculation,"At equal numbers per volume, dividing densities gives the mass ratio. Normalizing molecular hydrogen to 2 doubles the relative density."
-21,62,1,3e110dfe8f446e50,open,symbol
-21,67,1,a6f283a1428524e6,open,context
-21,76,1,9edc818798d453ad,open,symbol
-21,83,1,cf2794471de4185c,open,symbol
-21,88,1,709ecd38f518abc0,open,symbol
-21,92,1,77175751a02193c4,open,symbol
-21,93,1,6c4927b329597b38,open,symbol
-21,95,1,2332883c5c76e86e,open,symbol
-21,97,1,d17cd56d86182f1f,open,symbol
-21,97,2,312d51be3db8eb67,open,context
-21,98,1,f19f4d2aaae9cc8d,open,symbol
-21,102,1,30d0a084094a6120,open,symbol
-21,111,1,a6f283a1428524e6,open,context
-21,119,1,436dad013899f7aa,open,fragment
-21,125,1,0908956260f45977,open,symbol
-21,128,1,1ddf2a8a9bad6e14,open,notation
-21,130,1,1ddf2a8a9bad6e14,open,notation
-21,132,1,f94e6e9ba50390db,open,context
-21,132,2,b671398677c16033,open,symbol
-21,134,1,3110c17c5b6e2833,open,value
-21,140,1,45b7146effbc4fb4,open,symbol
-21,147,1,441aa89631d803a5,open,fragment
-21,158,1,a03c364bf8412c9a,open,context
-21,159,1,26fa7707f9d68c9a,open,context
-21,160,1,aa3ce2cf8ee37abd,open,context
-21,161,1,884771689d8607d2,open,context
-21,187,1,ce251a0cfe94c3ed,open,symbol
-21,188,1,acaed64b887c9120,open,context
-21,190,1,04fe1067fbc5fa39,open,notation
-21,190,2,bd99c92ae377fbb8,open,notation
-21,190,3,81768e8226cca86a,open,notation
-21,190,4,2214fe0be69d5380,open,notation
-21,190,5,5b676c0d4f7bac27,open,notation
-21,190,6,252a160138cbba69,open,notation
-21,190,7,fb6e060ccf9b8b7d,open,notation
-21,190,8,2e5ad6292cb2cb80,open,notation
-21,190,9,9eb2b3b1297ef290,open,notation
-21,195,1,1bb545d71138949d,open,notation
-21,196,1,1bb545d71138949d,open,notation
-21,201,1,6646a6fb389638f2,open,symbol
-21,202,1,6646a6fb389638f2,open,symbol
-21,202,2,e8b0e710f7f1cb19,open,notation
-21,218,1,7ebbc3cb1640a624,open,symbol
-21,225,1,0c2ab060e7014913,open,symbol
-21,225,2,afd17f920718fc8b,open,symbol
-21,227,1,21273e13f9d74d1a,open,symbol
-21,251,1,a7b0e1356de76a64,open,value
-21,257,1,a7b0e1356de76a64,open,value
-21,261,1,286046dd7c08e94e,open,value
-21,273,1,8b090a929fe30f5d,open,notation
-21,276,2,81f375141668132b,open,notation
-21,277,1,a7b0e1356de76a64,open,value
-21,278,1,a7b0e1356de76a64,open,value
-21,283,1,512e5704c4bb8626,open,value
-21,284,1,a846a7879072370c,open,notation
+21,62,1,3e110dfe8f446e50,calculation,"On a hydrogen molecular standard of 2, relative density is m/2. Air has density 14.438 on that scale, so multiply air-relative density by 28.876."
+21,67,1,a6f283a1428524e6,calculation,"Mass fractions sum to one, so the contributions sum to m. With mass 18 and contributions 16 and 2, the two fractions are 8/9 and 1/9. Scaling both sides by h/2 preserves equality."
+21,76,1,9edc818798d453ad,calculation,"Clear the common denominator D. A common integer divisor d gives the measure d/D. Bézout coefficients express d as a sum of the integer numerators. Dividing by D gives g, and substituting xᵢ=mᵢh gives g=Mh. The seven carbon amounts have greatest common measure 12."
+21,83,1,cf2794471de4185c,calculation,"Clear the common denominator D. A common integer divisor d gives the measure d/D. Bézout coefficients express d as a sum of the integer numerators. Dividing by D gives g, and substituting xᵢ=mᵢh gives g=Mh. The seven carbon amounts have greatest common measure 12."
+21,88,1,709ecd38f518abc0,calculation,"Clear the common denominator D. A common integer divisor d gives the measure d/D. Bézout coefficients express d as a sum of the integer numerators. Dividing by D gives g, and substituting xᵢ=mᵢh gives g=Mh. The seven carbon amounts have greatest common measure 12."
+21,92,1,77175751a02193c4,calculation,"Clear the common denominator D. A common integer divisor d gives the measure d/D. Bézout coefficients express d as a sum of the integer numerators. Dividing by D gives g, and substituting xᵢ=mᵢh gives g=Mh. The seven carbon amounts have greatest common measure 12."
+21,93,1,6c4927b329597b38,calculation,"Clear the common denominator D. A common integer divisor d gives the measure d/D. Bézout coefficients express d as a sum of the integer numerators. Dividing by D gives g, and substituting xᵢ=mᵢh gives g=Mh. The seven carbon amounts have greatest common measure 12."
+21,95,1,2332883c5c76e86e,calculation,"Clear the common denominator D. A common integer divisor d gives the measure d/D. Bézout coefficients express d as a sum of the integer numerators. Dividing by D gives g, and substituting xᵢ=mᵢh gives g=Mh. The seven carbon amounts have greatest common measure 12."
+21,97,1,d17cd56d86182f1f,calculation,"Clear the common denominator D. A common integer divisor d gives the measure d/D. Bézout coefficients express d as a sum of the integer numerators. Dividing by D gives g, and substituting xᵢ=mᵢh gives g=Mh. The seven carbon amounts have greatest common measure 12."
+21,97,2,312d51be3db8eb67,calculation,"Clear the common denominator D. A common integer divisor d gives the measure d/D. Bézout coefficients express d as a sum of the integer numerators. Dividing by D gives g, and substituting xᵢ=mᵢh gives g=Mh. The seven carbon amounts have greatest common measure 12."
+21,98,1,f19f4d2aaae9cc8d,calculation,"Clear the common denominator D. A common integer divisor d gives the measure d/D. Bézout coefficients express d as a sum of the integer numerators. Dividing by D gives g, and substituting xᵢ=mᵢh gives g=Mh. The seven carbon amounts have greatest common measure 12."
+21,102,1,30d0a084094a6120,calculation,"Clear the common denominator D. A common integer divisor d gives the measure d/D. Bézout coefficients express d as a sum of the integer numerators. Dividing by D gives g, and substituting xᵢ=mᵢh gives g=Mh. The seven carbon amounts have greatest common measure 12."
+21,111,1,a6f283a1428524e6,calculation,"Mass fractions sum to one, so the contributions sum to m. With mass 18 and contributions 16 and 2, the two fractions are 8/9 and 1/9. Scaling both sides by h/2 preserves equality."
+21,119,1,436dad013899f7aa,calculation,"On the 12 scale, division of 12, 12, 12, 12, 24, 36 and 48 gives 1, 1, 1, 1, 2, 3 and 4. For two elements in two compounds, the ratio of ratios cancels both atomic weights. This is conditional on integral counts."
+21,125,1,0908956260f45977,calculation,"Clear the common denominator D. A common integer divisor d gives the measure d/D. Bézout coefficients express d as a sum of the integer numerators. Dividing by D gives g, and substituting xᵢ=mᵢh gives g=Mh. The seven carbon amounts have greatest common measure 12."
+21,128,1,1ddf2a8a9bad6e14,calculation,"On the 12 scale, division of 12, 12, 12, 12, 24, 36 and 48 gives 1, 1, 1, 1, 2, 3 and 4. For two elements in two compounds, the ratio of ratios cancels both atomic weights. This is conditional on integral counts."
+21,130,1,1ddf2a8a9bad6e14,calculation,"On the 12 scale, division of 12, 12, 12, 12, 24, 36 and 48 gives 1, 1, 1, 1, 2, 3 and 4. For two elements in two compounds, the ratio of ratios cancels both atomic weights. This is conditional on integral counts."
+21,132,1,f94e6e9ba50390db,calculation,"On the 12 scale, division of 12, 12, 12, 12, 24, 36 and 48 gives 1, 1, 1, 1, 2, 3 and 4. For two elements in two compounds, the ratio of ratios cancels both atomic weights. This is conditional on integral counts."
+21,132,2,b671398677c16033,calculation,"On the 12 scale, division of 12, 12, 12, 12, 24, 36 and 48 gives 1, 1, 1, 1, 2, 3 and 4. For two elements in two compounds, the ratio of ratios cancels both atomic weights. This is conditional on integral counts."
+21,134,1,3110c17c5b6e2833,calculation,"On the 12 scale, division of 12, 12, 12, 12, 24, 36 and 48 gives 1, 1, 1, 1, 2, 3 and 4. For two elements in two compounds, the ratio of ratios cancels both atomic weights. This is conditional on integral counts."
+21,140,1,45b7146effbc4fb4,calculation,"Clear the common denominator D. A common integer divisor d gives the measure d/D. Bézout coefficients express d as a sum of the integer numerators. Dividing by D gives g, and substituting xᵢ=mᵢh gives g=Mh. The seven carbon amounts have greatest common measure 12."
+21,147,1,441aa89631d803a5,calculation,"Subtract one or two halogen masses from each molecular mass. On the quoted scale all six remainders are 200, giving a ratio of one."
+21,158,1,a03c364bf8412c9a,calculation,"On the 12 scale, division of 12, 12, 12, 12, 24, 36 and 48 gives 1, 1, 1, 1, 2, 3 and 4. For two elements in two compounds, the ratio of ratios cancels both atomic weights. This is conditional on integral counts."
+21,159,1,26fa7707f9d68c9a,calculation,"On the 12 scale, division of 12, 12, 12, 12, 24, 36 and 48 gives 1, 1, 1, 1, 2, 3 and 4. For two elements in two compounds, the ratio of ratios cancels both atomic weights. This is conditional on integral counts."
+21,160,1,aa3ce2cf8ee37abd,calculation,"On the 12 scale, division of 12, 12, 12, 12, 24, 36 and 48 gives 1, 1, 1, 1, 2, 3 and 4. For two elements in two compounds, the ratio of ratios cancels both atomic weights. This is conditional on integral counts."
+21,161,1,884771689d8607d2,calculation,"On the 12 scale, division of 12, 12, 12, 12, 24, 36 and 48 gives 1, 1, 1, 1, 2, 3 and 4. For two elements in two compounds, the ratio of ratios cancels both atomic weights. This is conditional on integral counts."
+21,187,1,ce251a0cfe94c3ed,calculation,"On a hydrogen molecular standard of 2, relative density is m/2. Air has density 14.438 on that scale, so multiply air-relative density by 28.876."
+21,188,1,acaed64b887c9120,calculation,"Mass fractions sum to one, so the contributions sum to m. With mass 18 and contributions 16 and 2, the two fractions are 8/9 and 1/9. Scaling both sides by h/2 preserves equality."
+21,190,1,04fe1067fbc5fa39,given,"The replacement counts are historical premises. One chlorine per metal gives one equivalent and two give two. With ZnO and ZnCl², both substitutions displace two H. With Zn²O the count per zinc would fall to one."
+21,190,2,bd99c92ae377fbb8,given,"The replacement counts are historical premises. One chlorine per metal gives one equivalent and two give two. With ZnO and ZnCl², both substitutions displace two H. With Zn²O the count per zinc would fall to one."
+21,190,3,81768e8226cca86a,given,"The replacement counts are historical premises. One chlorine per metal gives one equivalent and two give two. With ZnO and ZnCl², both substitutions displace two H. With Zn²O the count per zinc would fall to one."
+21,190,4,2214fe0be69d5380,given,"The replacement counts are historical premises. One chlorine per metal gives one equivalent and two give two. With ZnO and ZnCl², both substitutions displace two H. With Zn²O the count per zinc would fall to one."
+21,190,5,5b676c0d4f7bac27,given,"The replacement counts are historical premises. One chlorine per metal gives one equivalent and two give two. With ZnO and ZnCl², both substitutions displace two H. With Zn²O the count per zinc would fall to one."
+21,190,6,252a160138cbba69,given,"The replacement counts are historical premises. One chlorine per metal gives one equivalent and two give two. With ZnO and ZnCl², both substitutions displace two H. With Zn²O the count per zinc would fall to one."
+21,190,7,fb6e060ccf9b8b7d,given,"The replacement counts are historical premises. One chlorine per metal gives one equivalent and two give two. With ZnO and ZnCl², both substitutions displace two H. With Zn²O the count per zinc would fall to one."
+21,190,8,2e5ad6292cb2cb80,given,"The replacement counts are historical premises. One chlorine per metal gives one equivalent and two give two. With ZnO and ZnCl², both substitutions displace two H. With Zn²O the count per zinc would fall to one."
+21,190,9,9eb2b3b1297ef290,given,"The replacement counts are historical premises. One chlorine per metal gives one equivalent and two give two. With ZnO and ZnCl², both substitutions displace two H. With Zn²O the count per zinc would fall to one."
+21,195,1,1bb545d71138949d,given,"The replacement counts are historical premises. One chlorine per metal gives one equivalent and two give two. With ZnO and ZnCl², both substitutions displace two H. With Zn²O the count per zinc would fall to one."
+21,196,1,1bb545d71138949d,given,"The replacement counts are historical premises. One chlorine per metal gives one equivalent and two give two. With ZnO and ZnCl², both substitutions displace two H. With Zn²O the count per zinc would fall to one."
+21,201,1,6646a6fb389638f2,calculation,"The product pc is the heat per molecular amount. Under the equal atomic heat assumption the total is (nₓ+nᵧ)Q. Divide by the count, two for XY and three for XY₂. Scaling both p and n by k leaves pc/n unchanged. The algebra does not establish equal heats experimentally."
+21,202,1,6646a6fb389638f2,calculation,"The product pc is the heat per molecular amount. Under the equal atomic heat assumption the total is (nₓ+nᵧ)Q. Divide by the count, two for XY and three for XY₂. Scaling both p and n by k leaves pc/n unchanged. The algebra does not establish equal heats experimentally."
+21,202,2,e8b0e710f7f1cb19,calculation,"The product pc is the heat per molecular amount. Under the equal atomic heat assumption the total is (nₓ+nᵧ)Q. Divide by the count, two for XY and three for XY₂. Scaling both p and n by k leaves pc/n unchanged. The algebra does not establish equal heats experimentally."
+21,218,1,7ebbc3cb1640a624,calculation,"The product pc is the heat per molecular amount. Under the equal atomic heat assumption the total is (nₓ+nᵧ)Q. Divide by the count, two for XY and three for XY₂. Scaling both p and n by k leaves pc/n unchanged. The algebra does not establish equal heats experimentally."
+21,225,1,0c2ab060e7014913,calculation,"The product pc is the heat per molecular amount. Under the equal atomic heat assumption the total is (nₓ+nᵧ)Q. Divide by the count, two for XY and three for XY₂. Scaling both p and n by k leaves pc/n unchanged. The algebra does not establish equal heats experimentally."
+21,225,2,afd17f920718fc8b,calculation,"The product pc is the heat per molecular amount. Under the equal atomic heat assumption the total is (nₓ+nᵧ)Q. Divide by the count, two for XY and three for XY₂. Scaling both p and n by k leaves pc/n unchanged. The algebra does not establish equal heats experimentally."
+21,227,1,21273e13f9d74d1a,calculation,"The product pc is the heat per molecular amount. Under the equal atomic heat assumption the total is (nₓ+nᵧ)Q. Divide by the count, two for XY and three for XY₂. Scaling both p and n by k leaves pc/n unchanged. The algebra does not establish equal heats experimentally."
+21,251,1,a7b0e1356de76a64,calculation,"The product pc is the heat per molecular amount. Under the equal atomic heat assumption the total is (nₓ+nᵧ)Q. Divide by the count, two for XY and three for XY₂. Scaling both p and n by k leaves pc/n unchanged. The algebra does not establish equal heats experimentally."
+21,257,1,a7b0e1356de76a64,calculation,"The product pc is the heat per molecular amount. Under the equal atomic heat assumption the total is (nₓ+nᵧ)Q. Divide by the count, two for XY and three for XY₂. Scaling both p and n by k leaves pc/n unchanged. The algebra does not establish equal heats experimentally."
+21,261,1,286046dd7c08e94e,calculation,"The product pc is the heat per molecular amount. Under the equal atomic heat assumption the total is (nₓ+nᵧ)Q. Divide by the count, two for XY and three for XY₂. Scaling both p and n by k leaves pc/n unchanged. The algebra does not establish equal heats experimentally."
+21,273,1,8b090a929fe30f5d,calculation,"The product pc is the heat per molecular amount. Under the equal atomic heat assumption the total is (nₓ+nᵧ)Q. Divide by the count, two for XY and three for XY₂. Scaling both p and n by k leaves pc/n unchanged. The algebra does not establish equal heats experimentally."
+21,276,2,81f375141668132b,calculation,"The product pc is the heat per molecular amount. Under the equal atomic heat assumption the total is (nₓ+nᵧ)Q. Divide by the count, two for XY and three for XY₂. Scaling both p and n by k leaves pc/n unchanged. The algebra does not establish equal heats experimentally."
+21,277,1,a7b0e1356de76a64,calculation,"The product pc is the heat per molecular amount. Under the equal atomic heat assumption the total is (nₓ+nᵧ)Q. Divide by the count, two for XY and three for XY₂. Scaling both p and n by k leaves pc/n unchanged. The algebra does not establish equal heats experimentally."
+21,278,1,a7b0e1356de76a64,calculation,"The product pc is the heat per molecular amount. Under the equal atomic heat assumption the total is (nₓ+nᵧ)Q. Divide by the count, two for XY and three for XY₂. Scaling both p and n by k leaves pc/n unchanged. The algebra does not establish equal heats experimentally."
+21,283,1,512e5704c4bb8626,calculation,"Using the specified gas constant and 4.184 joules per calorie, the three-degree factor gives 24.9434 J/(mol K) and 5.9616 cal/(mol K)."
+21,284,1,a846a7879072370c,calculation,"Using the specified gas constant and 4.184 joules per calorie, the three-degree factor gives 24.9434 J/(mol K) and 5.9616 cal/(mol K)."
 21,284,2,541f088df9fb1762,calculation,Convert joules to calories. Computed value 5.961615678776.
-21,286,1,93e7db00fd273a41,open,symbol
-21,289,1,64c501eddecc1eb9,open,context
-21,290,1,9bf02fbed65af077,open,value
-21,291,1,9d45db2a93e2a9e1,open,value
-21,292,1,5cf1b93a60d1e4bc,open,context
-21,299,1,9d45db2a93e2a9e1,open,value
+21,286,1,93e7db00fd273a41,calculation,Multiplying c=A p⁻ᵃ by p changes the exponent to 1−a. At a=1 the product is constant. At a=0 it grows by a factor of seven across the stated mass range.
+21,289,1,64c501eddecc1eb9,calculation,Multiplying c=A p⁻ᵃ by p changes the exponent to 1−a. At a=1 the product is constant. At a=0 it grows by a factor of seven across the stated mass range.
+21,290,1,9bf02fbed65af077,calculation,Multiplying c=A p⁻ᵃ by p changes the exponent to 1−a. At a=1 the product is constant. At a=0 it grows by a factor of seven across the stated mass range.
+21,291,1,9d45db2a93e2a9e1,calculation,Multiplying c=A p⁻ᵃ by p changes the exponent to 1−a. At a=1 the product is constant. At a=0 it grows by a factor of seven across the stated mass range.
+21,292,1,5cf1b93a60d1e4bc,calculation,Multiplying c=A p⁻ᵃ by p changes the exponent to 1−a. At a=1 the product is constant. At a=0 it grows by a factor of seven across the stated mass range.
+21,299,1,9d45db2a93e2a9e1,calculation,Multiplying c=A p⁻ᵃ by p changes the exponent to 1−a. At a=1 the product is constant. At a=0 it grows by a factor of seven across the stated mass range.
 21,308,1,f593bf1a075699fa,given,"The printed product 161.19 is an input. With the allowed range 38 to 42, four is the only possible integer divisor."
-21,310,1,286046dd7c08e94e,open,value
-21,311,1,286046dd7c08e94e,open,value
-21,312,1,c7da6d416c9fe432,open,value
-21,313,1,286046dd7c08e94e,open,value
-21,314,1,286046dd7c08e94e,open,value
-21,315,1,c7da6d416c9fe432,open,value
-21,316,1,c7da6d416c9fe432,open,value
-21,317,1,282fdb9f236dd629,open,value
-21,325,1,4435f52b0ab03567,open,value
-21,326,1,c7da6d416c9fe432,open,value
-21,327,1,34a65cbf8398f789,open,value
-21,328,1,a7b0e1356de76a64,open,value
-21,330,1,7625e8dcf66d2ea9,open,value
-21,331,1,286046dd7c08e94e,open,value
-21,332,1,c7da6d416c9fe432,open,value
-21,336,1,a7b0e1356de76a64,open,value
-21,342,1,bc9e8505fbf5cc46,open,notation
-21,342,2,be740e8209402378,open,notation
-21,342,3,d6e51ea6944a9a65,open,notation
-21,342,4,4d338bad02066396,open,notation
-21,343,1,9d4d0e71fc6d0400,open,notation
-21,343,2,4996566b648a0af5,open,notation
-21,344,1,6a493aba5b04832a,open,notation
-21,345,1,6aecdb04c0edd82b,open,notation
-21,353,2,46a2590352072257,open,context
-21,362,1,abfa8f35fa381184,open,context
-21,364,1,1bccb1f24e15b331,open,context
+21,310,1,286046dd7c08e94e,calculation,"Divide the thirteen printed products by the proposed counts. Four atoms place all five in series A inside [38,42], whereas three place all five above 42. Three atoms place all eight in series B inside the band."
+21,311,1,286046dd7c08e94e,calculation,"Divide the thirteen printed products by the proposed counts. Four atoms place all five in series A inside [38,42], whereas three place all five above 42. Three atoms place all eight in series B inside the band."
+21,312,1,c7da6d416c9fe432,calculation,"Divide the thirteen printed products by the proposed counts. Four atoms place all five in series A inside [38,42], whereas three place all five above 42. Three atoms place all eight in series B inside the band."
+21,313,1,286046dd7c08e94e,calculation,"Divide the thirteen printed products by the proposed counts. Four atoms place all five in series A inside [38,42], whereas three place all five above 42. Three atoms place all eight in series B inside the band."
+21,314,1,286046dd7c08e94e,calculation,"Divide the thirteen printed products by the proposed counts. Four atoms place all five in series A inside [38,42], whereas three place all five above 42. Three atoms place all eight in series B inside the band."
+21,315,1,c7da6d416c9fe432,calculation,"Divide the thirteen printed products by the proposed counts. Four atoms place all five in series A inside [38,42], whereas three place all five above 42. Three atoms place all eight in series B inside the band."
+21,316,1,c7da6d416c9fe432,calculation,"Divide the thirteen printed products by the proposed counts. Four atoms place all five in series A inside [38,42], whereas three place all five above 42. Three atoms place all eight in series B inside the band."
+21,317,1,282fdb9f236dd629,calculation,"Divide the thirteen printed products by the proposed counts. Four atoms place all five in series A inside [38,42], whereas three place all five above 42. Three atoms place all eight in series B inside the band."
+21,325,1,4435f52b0ab03567,calculation,"Convert from oxygen 100 to oxygen 16, then divide the first weight by two. The weights 74.6 and 74.5 differ by about 0.13 percent. The per-atom heats round to 6.448 and 6.442."
+21,326,1,c7da6d416c9fe432,calculation,"Convert from oxygen 100 to oxygen 16, then divide the first weight by two. The weights 74.6 and 74.5 differ by about 0.13 percent. The per-atom heats round to 6.448 and 6.442."
+21,327,1,34a65cbf8398f789,calculation,"Convert from oxygen 100 to oxygen 16, then divide the first weight by two. The weights 74.6 and 74.5 differ by about 0.13 percent. The per-atom heats round to 6.448 and 6.442."
+21,328,1,a7b0e1356de76a64,calculation,"Convert from oxygen 100 to oxygen 16, then divide the first weight by two. The weights 74.6 and 74.5 differ by about 0.13 percent. The per-atom heats round to 6.448 and 6.442."
+21,330,1,7625e8dcf66d2ea9,calculation,"Convert from oxygen 100 to oxygen 16, then divide the first weight by two. The weights 74.6 and 74.5 differ by about 0.13 percent. The per-atom heats round to 6.448 and 6.442."
+21,331,1,286046dd7c08e94e,calculation,"Convert from oxygen 100 to oxygen 16, then divide the first weight by two. The weights 74.6 and 74.5 differ by about 0.13 percent. The per-atom heats round to 6.448 and 6.442."
+21,332,1,c7da6d416c9fe432,calculation,"Convert from oxygen 100 to oxygen 16, then divide the first weight by two. The weights 74.6 and 74.5 differ by about 0.13 percent. The per-atom heats round to 6.448 and 6.442."
+21,336,1,a7b0e1356de76a64,calculation,"The product pc is the heat per molecular amount. Under the equal atomic heat assumption the total is (nₓ+nᵧ)Q. Divide by the count, two for XY and three for XY₂. Scaling both p and n by k leaves pc/n unchanged. The algebra does not establish equal heats experimentally."
+21,342,1,bc9e8505fbf5cc46,calculation,"With monovalent H and Cl, divalent O and S and trivalent N, sum the attached units for CH₄, CCl₄, CH₃Cl, CHCl₃, COCl₂, CO₂, CS₂ and CNH. Each gives four."
+21,342,2,be740e8209402378,calculation,"With monovalent H and Cl, divalent O and S and trivalent N, sum the attached units for CH₄, CCl₄, CH₃Cl, CHCl₃, COCl₂, CO₂, CS₂ and CNH. Each gives four."
+21,342,3,d6e51ea6944a9a65,calculation,"With monovalent H and Cl, divalent O and S and trivalent N, sum the attached units for CH₄, CCl₄, CH₃Cl, CHCl₃, COCl₂, CO₂, CS₂ and CNH. Each gives four."
+21,342,4,4d338bad02066396,calculation,"With monovalent H and Cl, divalent O and S and trivalent N, sum the attached units for CH₄, CCl₄, CH₃Cl, CHCl₃, COCl₂, CO₂, CS₂ and CNH. Each gives four."
+21,343,1,9d4d0e71fc6d0400,calculation,"With monovalent H and Cl, divalent O and S and trivalent N, sum the attached units for CH₄, CCl₄, CH₃Cl, CHCl₃, COCl₂, CO₂, CS₂ and CNH. Each gives four."
+21,343,2,4996566b648a0af5,calculation,"With monovalent H and Cl, divalent O and S and trivalent N, sum the attached units for CH₄, CCl₄, CH₃Cl, CHCl₃, COCl₂, CO₂, CS₂ and CNH. Each gives four."
+21,344,1,6a493aba5b04832a,calculation,"With monovalent H and Cl, divalent O and S and trivalent N, sum the attached units for CH₄, CCl₄, CH₃Cl, CHCl₃, COCl₂, CO₂, CS₂ and CNH. Each gives four."
+21,345,1,6aecdb04c0edd82b,calculation,"With monovalent H and Cl, divalent O and S and trivalent N, sum the attached units for CH₄, CCl₄, CH₃Cl, CHCl₃, COCl₂, CO₂, CS₂ and CNH. Each gives four."
+21,353,2,46a2590352072257,calculation,"A tree starts with one vertex and gains one edge per additional vertex. Each link absorbs two units. For valence four this leaves 2n+2, hence 12 at n=5. The alternative valence one gives zero at n=2."
+21,362,1,abfa8f35fa381184,calculation,"A tree starts with one vertex and gains one edge per additional vertex. Each link absorbs two units. For valence four this leaves 2n+2, hence 12 at n=5. The alternative valence one gives zero at n=2."
+21,364,1,1bccb1f24e15b331,calculation,"A tree starts with one vertex and gains one edge per additional vertex. Each link absorbs two units. For valence four this leaves 2n+2, hence 12 at n=5. The alternative valence one gives zero at n=2."
 21,366,1,b640181f01eb31d6,calculation,Use oxygen weight 8 in the raised-index convention and 16 with modern subscripts.
 21,366,2,b8c14e0b002fb788,calculation,Use oxygen weight 8 in the raised-index convention and 16 with modern subscripts.
-21,373,1,81fa0af3e094abe7,open,symbol
-21,373,2,d8d44bc1d8df344c,open,symbol
-21,374,1,8a001172ce32dad5,open,symbol
-21,376,1,1bf02e3ccbeb0f19,open,value
+21,373,1,81fa0af3e094abe7,calculation,"Each added or removed M₂ changes the count by two. At (n,m)=(3,1) the counts are 10 and 14. At (k,k−1) the first is 2k+2. At (0,k) the second is 2k."
+21,373,2,d8d44bc1d8df344c,calculation,"Each added or removed M₂ changes the count by two. At (n,m)=(3,1) the counts are 10 and 14. At (k,k−1) the first is 2k+2. At (0,k) the second is 2k."
+21,374,1,8a001172ce32dad5,calculation,"Each added or removed M₂ changes the count by two. At (n,m)=(3,1) the counts are 10 and 14. At (k,k−1) the first is 2k+2. At (0,k) the second is 2k."
+21,376,1,1bf02e3ccbeb0f19,calculation,"Each added or removed M₂ changes the count by two. At (n,m)=(3,1) the counts are 10 and 14. At (k,k−1) the first is 2k+2. At (0,k) the second is 2k."
 21,381,1,a7b0e1356de76a64,local,"374.1, 382.1 → 2.000000000000 vs 2.000000000000"
-21,383,1,7625e8dcf66d2ea9,open,value
-21,384,1,1a78a503a1b9935a,open,value
-21,385,1,de0860a47c7de8ab,open,value
-21,386,1,bdb4ab232bde1fec,open,notation
-21,388,1,a206636439c4c8e7,open,symbol
-21,389,1,b04a13f50822081c,open,symbol
-21,391,1,1bf02e3ccbeb0f19,open,value
-21,392,1,0a2c4c877d46efde,open,symbol
-21,393,1,1bccb1f24e15b331,open,context
-21,398,1,fdd20bcfba916953,open,symbol
-21,406,1,af83b8bfa6dacc8d,open,notation
-21,409,1,1bccb1f24e15b331,open,context
-21,411,1,a7b0e1356de76a64,open,value
+21,383,1,7625e8dcf66d2ea9,calculation,"Each added or removed M₂ changes the count by two. At (n,m)=(3,1) the counts are 10 and 14. At (k,k−1) the first is 2k+2. At (0,k) the second is 2k."
+21,384,1,1a78a503a1b9935a,calculation,"Each added or removed M₂ changes the count by two. At (n,m)=(3,1) the counts are 10 and 14. At (k,k−1) the first is 2k+2. At (0,k) the second is 2k."
+21,385,1,de0860a47c7de8ab,calculation,"Each added or removed M₂ changes the count by two. At (n,m)=(3,1) the counts are 10 and 14. At (k,k−1) the first is 2k+2. At (0,k) the second is 2k."
+21,386,1,bdb4ab232bde1fec,calculation,"Each added or removed M₂ changes the count by two. At (n,m)=(3,1) the counts are 10 and 14. At (k,k−1) the first is 2k+2. At (0,k) the second is 2k."
+21,388,1,a206636439c4c8e7,calculation,"Each added or removed M₂ changes the count by two. At (n,m)=(3,1) the counts are 10 and 14. At (k,k−1) the first is 2k+2. At (0,k) the second is 2k."
+21,389,1,b04a13f50822081c,calculation,"Each added or removed M₂ changes the count by two. At (n,m)=(3,1) the counts are 10 and 14. At (k,k−1) the first is 2k+2. At (0,k) the second is 2k."
+21,391,1,1bf02e3ccbeb0f19,calculation,"Each added or removed M₂ changes the count by two. At (n,m)=(3,1) the counts are 10 and 14. At (k,k−1) the first is 2k+2. At (0,k) the second is 2k."
+21,392,1,0a2c4c877d46efde,calculation,"Each added or removed M₂ changes the count by two. At (n,m)=(3,1) the counts are 10 and 14. At (k,k−1) the first is 2k+2. At (0,k) the second is 2k."
+21,393,1,1bccb1f24e15b331,calculation,"A tree starts with one vertex and gains one edge per additional vertex. Each link absorbs two units. For valence four this leaves 2n+2, hence 12 at n=5. The alternative valence one gives zero at n=2."
+21,398,1,fdd20bcfba916953,calculation,"A tree starts with one vertex and gains one edge per additional vertex. Each link absorbs two units. For valence four this leaves 2n+2, hence 12 at n=5. The alternative valence one gives zero at n=2."
+21,406,1,af83b8bfa6dacc8d,calculation,"Each added or removed M₂ changes the count by two. At (n,m)=(3,1) the counts are 10 and 14. At (k,k−1) the first is 2k+2. At (0,k) the second is 2k."
+21,409,1,1bccb1f24e15b331,calculation,"A tree starts with one vertex and gains one edge per additional vertex. Each link absorbs two units. For valence four this leaves 2n+2, hence 12 at n=5. The alternative valence one gives zero at n=2."
+21,411,1,a7b0e1356de76a64,calculation,"A tree starts with one vertex and gains one edge per additional vertex. Each link absorbs two units. For valence four this leaves 2n+2, hence 12 at n=5. The alternative valence one gives zero at n=2."
 21,413,1,f69045e4a1e0b600,given,The two oxygen conventions use 8 and 16 for the same carbon reference 12. Doubling the first gives the second.
 21,413,2,3f3b938fc670f8f1,given,The two oxygen conventions use 8 and 16 for the same carbon reference 12. Doubling the first gives the second.
 21,413,3,3dc87a7b92b93a97,calculation,Use oxygen weight 8 in the raised-index convention and 16 with modern subscripts.
@@ -10381,25 +10381,25 @@ chapter,span,pair,source,finding,evidence
 21,413,6,07b08f70f868a9e4,given,The two oxygen conventions use 8 and 16 for the same carbon reference 12. Doubling the first gives the second.
 21,413,7,d62944abf1ea6412,calculation,Use oxygen weight 8 in the raised-index convention and 16 with modern subscripts.
 21,413,8,b58c9a5f8c1ebb0b,calculation,Use oxygen weight 8 in the raised-index convention and 16 with modern subscripts.
-21,418,1,8a001172ce32dad5,open,symbol
+21,418,1,8a001172ce32dad5,calculation,"A tree starts with one vertex and gains one edge per additional vertex. Each link absorbs two units. For valence four this leaves 2n+2, hence 12 at n=5. The alternative valence one gives zero at n=2."
 21,420,1,265df89b619a62bf,calculation,"Compute elapsed days directly from the Gregorian dates, including leap day in 1860."
 21,420,2,d08ed45adfa69c93,calculation,"Compute elapsed days directly from the Gregorian dates, including leap day in 1860."
-21,440,1,3e110dfe8f446e50,open,symbol
-21,452,1,b68a07c90a621fea,open,symbol
-21,487,1,b7167446031ac721,open,symbol
-21,499,1,709ecd38f518abc0,open,symbol
-21,506,1,93e7db00fd273a41,open,symbol
-21,527,1,3e110dfe8f446e50,open,symbol
-21,531,1,7ee4dff17f08ce3c,open,context
-21,532,1,76acf27e8e2193c3,open,notation
-21,535,1,f22e55bb53a97b1a,open,value
-21,541,1,f271e932119ab847,open,value
-21,544,1,b25aee32ae5e8675,open,value
-21,547,1,2335c53a38efd1d3,open,symbol
-21,548,1,ff04a55f9491edfb,open,symbol
-21,551,1,286046dd7c08e94e,open,value
-21,552,1,5dbc6f14fdd5994a,open,value
-21,558,1,1ddf2a8a9bad6e14,open,notation
+21,440,1,3e110dfe8f446e50,calculation,"On a hydrogen molecular standard of 2, relative density is m/2. Air has density 14.438 on that scale, so multiply air-relative density by 28.876."
+21,452,1,b68a07c90a621fea,calculation,"The product pc is the heat per molecular amount. Under the equal atomic heat assumption the total is (nₓ+nᵧ)Q. Divide by the count, two for XY and three for XY₂. Scaling both p and n by k leaves pc/n unchanged. The algebra does not establish equal heats experimentally."
+21,487,1,b7167446031ac721,calculation,"Clear the common denominator D. A common integer divisor d gives the measure d/D. Bézout coefficients express d as a sum of the integer numerators. Dividing by D gives g, and substituting xᵢ=mᵢh gives g=Mh. The seven carbon amounts have greatest common measure 12."
+21,499,1,709ecd38f518abc0,calculation,"Clear the common denominator D. A common integer divisor d gives the measure d/D. Bézout coefficients express d as a sum of the integer numerators. Dividing by D gives g, and substituting xᵢ=mᵢh gives g=Mh. The seven carbon amounts have greatest common measure 12."
+21,506,1,93e7db00fd273a41,calculation,Multiplying c=A p⁻ᵃ by p changes the exponent to 1−a. At a=1 the product is constant. At a=0 it grows by a factor of seven across the stated mass range.
+21,527,1,3e110dfe8f446e50,calculation,"On a hydrogen molecular standard of 2, relative density is m/2. Air has density 14.438 on that scale, so multiply air-relative density by 28.876."
+21,531,1,7ee4dff17f08ce3c,calculation,"Subtract one or two halogen masses from each molecular mass. On the quoted scale all six remainders are 200, giving a ratio of one."
+21,532,1,76acf27e8e2193c3,calculation,"Subtract one or two halogen masses from each molecular mass. On the quoted scale all six remainders are 200, giving a ratio of one."
+21,535,1,f22e55bb53a97b1a,calculation,"Using the specified gas constant and 4.184 joules per calorie, the three-degree factor gives 24.9434 J/(mol K) and 5.9616 cal/(mol K)."
+21,541,1,f271e932119ab847,calculation,"A tree starts with one vertex and gains one edge per additional vertex. Each link absorbs two units. For valence four this leaves 2n+2, hence 12 at n=5. The alternative valence one gives zero at n=2."
+21,544,1,b25aee32ae5e8675,calculation,"A labelled tree on seven vertices has a Prüfer sequence of length five over seven labels, giving 16,807 possibilities."
+21,547,1,2335c53a38efd1d3,calculation,"Each added or removed M₂ changes the count by two. At (n,m)=(3,1) the counts are 10 and 14. At (k,k−1) the first is 2k+2. At (0,k) the second is 2k."
+21,548,1,ff04a55f9491edfb,calculation,"Each added or removed M₂ changes the count by two. At (n,m)=(3,1) the counts are 10 and 14. At (k,k−1) the first is 2k+2. At (0,k) the second is 2k."
+21,551,1,286046dd7c08e94e,calculation,"Each added or removed M₂ changes the count by two. At (n,m)=(3,1) the counts are 10 and 14. At (k,k−1) the first is 2k+2. At (0,k) the second is 2k."
+21,552,1,5dbc6f14fdd5994a,calculation,"Each added or removed M₂ changes the count by two. At (n,m)=(3,1) the counts are 10 and 14. At (k,k−1) the first is 2k+2. At (0,k) the second is 2k."
+21,558,1,1ddf2a8a9bad6e14,calculation,"On the 12 scale, division of 12, 12, 12, 12, 24, 36 and 48 gives 1, 1, 1, 1, 2, 3 and 4. For two elements in two compounds, the ratio of ratios cancels both atomic weights. This is conditional on integral counts."
 22,7,1,cefa271a6edffc9c,open,function
 22,8,1,02233863d0becb61,open,notation
 22,13,1,2c5c50f92f4bbb1c,open,value

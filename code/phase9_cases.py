@@ -6,6 +6,8 @@ from pathlib import Path
 import sympy as s
 from phase9_steps import rounded, R, pi, exp, ln
 from phase9_pressure import pressure
+from phase9_weights import weights
+from phase9_balances import balances
 
 cases={}
 x,y,z,a,b,c,d,f,g,h,k,l,m,n,p,q,r,t,u,v,w=s.symbols(
@@ -604,3 +606,5 @@ case(38,'2444','Evaluate the fourth zeta value.',s.zeta(4)-pi**4/90)
 case(39,'665','Evaluate the fourth zeta value.',s.zeta(4)-pi**4/90)
 
 pressure(case,given)
+weights(case,given)
+balances(case,given)
