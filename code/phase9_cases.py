@@ -5,6 +5,7 @@ from pathlib import Path
 
 import sympy as s
 from phase9_steps import rounded, R, pi, exp, ln
+from phase9_pressure import pressure
 
 cases={}
 x,y,z,a,b,c,d,f,g,h,k,l,m,n,p,q,r,t,u,v,w=s.symbols(
@@ -601,3 +602,5 @@ number(33,'386 2578',R('1.0077')**675,'177','Raise the exact decimal to the stat
 case(35,'2825.2 2828','Collect the coefficients of each logarithm. The common base does not matter.',R(1,4)*4-1,2*R(1,4)*2-1)
 case(38,'2444','Evaluate the fourth zeta value.',s.zeta(4)-pi**4/90)
 case(39,'665','Evaluate the fourth zeta value.',s.zeta(4)-pi**4/90)
+
+pressure(case,given)

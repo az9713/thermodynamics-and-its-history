@@ -1,344 +1,344 @@
 chapter,span,pair,source,finding,evidence
-1,3,1,94a69da1209bb72c,open,context
-1,6,1,948f3eb775453eb9,open,symbol
-1,7,1,aff50302147d1a65,open,notation
-1,7,2,4c5c3f8229056f5e,open,notation
-1,7,3,1b71d44d8c1d2572,open,notation
-1,20,1,21c38f672311de10,open,notation
-1,21,1,6aa5d9c5a1027990,open,symbol
-1,22,1,97b9b88bd0dab02d,open,calculus
-1,25,1,a8dc7e855d256628,open,fragment
-1,27,1,913efdd37497ee9f,open,notation
-1,27,2,825b06f2591a8e3f,open,notation
-1,27,3,9532778f442bca52,open,notation
-1,27,4,99b0c94f9ae67e0d,open,notation
-1,27,5,a739c1b4b34de531,open,notation
-1,27,6,a97d29db534ae9b3,open,notation
-1,28,1,d29d2658e4918c28,open,notation
-1,28,2,de59e488fcb86be2,open,notation
-1,28,3,777e61ebc4712889,open,notation
-1,28,4,808b42f86c93ed2d,open,notation
-1,28,5,a02759296c70e0f8,open,notation
-1,28,6,06466e5678ce7ce0,open,notation
-1,29,1,d1ab9aafcc6e6b98,open,symbol
-1,30,1,7c408a57e83a4e25,open,equation
-1,35,1,5863e6030ca2cd43,open,notation
-1,37,1,d1ab9aafcc6e6b98,open,symbol
+1,3,1,94a69da1209bb72c,calculation,"Use AD=V, AE=V₀ and CD=pᵣ−h. Equating the pressure-volume products gives V=pₛV₀/(pᵣ−h). With one common standard and V>V₀, inversion gives p₀=Vh/(V−V₀)."
+1,6,1,948f3eb775453eb9,calculation,"At fixed temperature set ρ=ρ₀p/p₀. Multiply the hydrostatic equation by exp(z/H₀), with H₀=p₀/(ρ₀g). Its product derivative vanishes. The base value determines the positive solution. Taking a pressure ratio cancels p₀."
+1,7,1,aff50302147d1a65,given,The start is reported in digits with no conversion to inches. Keep it separate. The two possible total falls in inches are 2½ and 2¾.
+1,7,2,4c5c3f8229056f5e,given,The start is reported in digits with no conversion to inches. Keep it separate. The two possible total falls in inches are 2½ and 2¾.
+1,7,3,1b71d44d8c1d2572,given,The start is reported in digits with no conversion to inches. Keep it separate. The two possible total falls in inches are 2½ and 2¾.
+1,20,1,21c38f672311de10,calculation,A column with zero top pressure balances the reference pressure. In pressure-head units the slope is one.
+1,21,1,6aa5d9c5a1027990,calculation,A column with zero top pressure balances the reference pressure. In pressure-head units the slope is one.
+1,22,1,97b9b88bd0dab02d,calculation,A column with zero top pressure balances the reference pressure. In pressure-head units the slope is one.
+1,25,1,a8dc7e855d256628,given,The two site pressures differ by one inch. Only the fourth of the five adopted runs changes site with trapped air.
+1,27,1,913efdd37497ee9f,given,"Identify BC, BD and CD with the standard, head and remaining pressure. AE plus ED is AD. These names give the pressure difference and volume sum used in (1.13)."
+1,27,2,825b06f2591a8e3f,given,"Identify BC, BD and CD with the standard, head and remaining pressure. AE plus ED is AD. These names give the pressure difference and volume sum used in (1.13)."
+1,27,3,9532778f442bca52,given,"Identify BC, BD and CD with the standard, head and remaining pressure. AE plus ED is AD. These names give the pressure difference and volume sum used in (1.13)."
+1,27,4,99b0c94f9ae67e0d,given,"Identify BC, BD and CD with the standard, head and remaining pressure. AE plus ED is AD. These names give the pressure difference and volume sum used in (1.13)."
+1,27,5,a739c1b4b34de531,given,"Identify BC, BD and CD with the standard, head and remaining pressure. AE plus ED is AD. These names give the pressure difference and volume sum used in (1.13)."
+1,27,6,a97d29db534ae9b3,given,"Identify BC, BD and CD with the standard, head and remaining pressure. AE plus ED is AD. These names give the pressure difference and volume sum used in (1.13)."
+1,28,1,d29d2658e4918c28,given,"Identify BC, BD and CD with the standard, head and remaining pressure. AE plus ED is AD. These names give the pressure difference and volume sum used in (1.13)."
+1,28,2,de59e488fcb86be2,given,"Identify BC, BD and CD with the standard, head and remaining pressure. AE plus ED is AD. These names give the pressure difference and volume sum used in (1.13)."
+1,28,3,777e61ebc4712889,given,"Identify BC, BD and CD with the standard, head and remaining pressure. AE plus ED is AD. These names give the pressure difference and volume sum used in (1.13)."
+1,28,4,808b42f86c93ed2d,given,"Identify BC, BD and CD with the standard, head and remaining pressure. AE plus ED is AD. These names give the pressure difference and volume sum used in (1.13)."
+1,28,5,a02759296c70e0f8,given,"Identify BC, BD and CD with the standard, head and remaining pressure. AE plus ED is AD. These names give the pressure difference and volume sum used in (1.13)."
+1,28,6,06466e5678ce7ce0,given,"Identify BC, BD and CD with the standard, head and remaining pressure. AE plus ED is AD. These names give the pressure difference and volume sum used in (1.13)."
+1,29,1,d1ab9aafcc6e6b98,calculation,"Use AD=V, AE=V₀ and CD=pᵣ−h. Equating the pressure-volume products gives V=pₛV₀/(pᵣ−h). With one common standard and V>V₀, inversion gives p₀=Vh/(V−V₀)."
+1,30,1,7c408a57e83a4e25,calculation,"Use AD=V, AE=V₀ and CD=pᵣ−h. Equating the pressure-volume products gives V=pₛV₀/(pᵣ−h). With one common standard and V>V₀, inversion gives p₀=Vh/(V−V₀)."
+1,35,1,5863e6030ca2cd43,calculation,"Use AD=V, AE=V₀ and CD=pᵣ−h. Equating the pressure-volume products gives V=pₛV₀/(pᵣ−h). With one common standard and V>V₀, inversion gives p₀=Vh/(V−V₀)."
+1,37,1,d1ab9aafcc6e6b98,calculation,"Use AD=V, AE=V₀ and CD=pᵣ−h. Equating the pressure-volume products gives V=pₛV₀/(pᵣ−h). With one common standard and V>V₀, inversion gives p₀=Vh/(V−V₀)."
 1,44,1,4eeaf65c6b2d1358,calculation,"Assume the original ratios agree and set s₁ = a s₂ and s₃ = a s₄. Subtracting one, reciprocating for a ≠ 1 and cross-dividing all preserve the proportion."
 1,45,1,e63e9a7c6262e576,elimination,44.1 → substitute for s_1 · zero residual
 1,46,1,6d4a20806c12443e,calculation,"Assume the original ratios agree and set s₁ = a s₂ and s₃ = a s₄. Subtracting one, reciprocating for a ≠ 1 and cross-dividing all preserve the proportion."
 1,47,1,32f967b30afa4837,calculation,"Assume the original ratios agree and set s₁ = a s₂ and s₃ = a s₄. Subtracting one, reciprocating for a ≠ 1 and cross-dividing all preserve the proportion."
 1,48,1,7f539173989a8d68,calculation,"Assume the original ratios agree and set s₁ = a s₂ and s₃ = a s₄. Subtracting one, reciprocating for a ≠ 1 and cross-dividing all preserve the proportion."
-1,52,1,614ac44545a40c6f,open,notation
-1,60,1,bd1595f046960df1,open,symbol
-1,60,2,88859fc07467c62d,open,symbol
-1,62,1,bd1595f046960df1,open,symbol
-1,62,2,e665e8ecf959d143,open,value
-1,63,1,bd1595f046960df1,open,symbol
-1,63,2,921525d60b7d554f,open,value
-1,64,1,be4844578212d60f,open,value
-1,65,1,921525d60b7d554f,open,value
-1,66,1,bd1595f046960df1,open,symbol
-1,66,2,921525d60b7d554f,open,value
-1,67,1,be4844578212d60f,open,value
-1,68,1,921525d60b7d554f,open,value
-1,69,1,f49306756a355ee1,open,symbol
-1,70,1,23d02b777585f51c,open,context
-1,71,1,12f392b351849201,open,symbol
-1,72,1,31b531f1cb2dfd8a,open,symbol
-1,76,1,b87a925b0e764869,open,notation
-1,76,2,45c5e45528f1c3f4,open,context
-1,78,1,b85fe4caec36af91,open,symbol
-1,85,1,f49306756a355ee1,open,symbol
-1,87,1,bc06acddd281cf75,open,notation
-1,87,2,e5954642deb33f6a,open,symbol
-1,88,1,ff9f5bdd7f56658e,open,value
-1,89,1,2433c1e39310b772,open,value
-1,92,1,91ef11f6125ab4c8,open,value
-1,93,1,41793ccd87b1c68b,open,value
-1,94,1,ae959399efd8e0a3,open,symbol
-1,108,1,789df3458bf5d83c,open,calculus
-1,126,1,9ed0cae53d5fa65d,open,value
-1,129,1,ae959399efd8e0a3,open,symbol
-1,130,1,d10dc0f576fcec69,open,equation
-1,130,2,1a2278a3924fae0a,open,equation
-1,131,1,9c1d8a5416049214,open,equation
-1,132,1,f6ecbb16f91bdbb5,open,equation
-1,137,1,fe372e7d7a88537d,open,symbol
-1,142,1,fe372e7d7a88537d,open,symbol
-1,146,1,ad47a306da381051,open,value
-1,153,1,0332d78ae2e656aa,open,symbol
-1,154,1,ad47a306da381051,open,value
-1,156,1,ad47a306da381051,open,value
-1,159,1,7bfb916946086fd7,open,symbol
+1,52,1,614ac44545a40c6f,calculation,"Use AD=V, AE=V₀ and CD=pᵣ−h. Equating the pressure-volume products gives V=pₛV₀/(pᵣ−h). With one common standard and V>V₀, inversion gives p₀=Vh/(V−V₀)."
+1,60,1,bd1595f046960df1,given,The two site pressures differ by one inch. Only the fourth of the five adopted runs changes site with trapped air.
+1,60,2,88859fc07467c62d,given,The two site pressures differ by one inch. Only the fourth of the five adopted runs changes site with trapped air.
+1,62,1,bd1595f046960df1,given,The two site pressures differ by one inch. Only the fourth of the five adopted runs changes site with trapped air.
+1,62,2,e665e8ecf959d143,given,The two site pressures differ by one inch. Only the fourth of the five adopted runs changes site with trapped air.
+1,63,1,bd1595f046960df1,given,The two site pressures differ by one inch. Only the fourth of the five adopted runs changes site with trapped air.
+1,63,2,921525d60b7d554f,given,The two site pressures differ by one inch. Only the fourth of the five adopted runs changes site with trapped air.
+1,64,1,be4844578212d60f,given,The two site pressures differ by one inch. Only the fourth of the five adopted runs changes site with trapped air.
+1,65,1,921525d60b7d554f,given,The two site pressures differ by one inch. Only the fourth of the five adopted runs changes site with trapped air.
+1,66,1,bd1595f046960df1,given,The two site pressures differ by one inch. Only the fourth of the five adopted runs changes site with trapped air.
+1,66,2,921525d60b7d554f,given,The two site pressures differ by one inch. Only the fourth of the five adopted runs changes site with trapped air.
+1,67,1,be4844578212d60f,given,The two site pressures differ by one inch. Only the fourth of the five adopted runs changes site with trapped air.
+1,68,1,921525d60b7d554f,given,The two site pressures differ by one inch. Only the fourth of the five adopted runs changes site with trapped air.
+1,69,1,f49306756a355ee1,calculation,"Use AD=V, AE=V₀ and CD=pᵣ−h. Equating the pressure-volume products gives V=pₛV₀/(pᵣ−h). With one common standard and V>V₀, inversion gives p₀=Vh/(V−V₀)."
+1,70,1,23d02b777585f51c,calculation,"Use AD=V, AE=V₀ and CD=pᵣ−h. Equating the pressure-volume products gives V=pₛV₀/(pᵣ−h). With one common standard and V>V₀, inversion gives p₀=Vh/(V−V₀)."
+1,71,1,12f392b351849201,calculation,Subtract the predicted pressure. Division by it gives the relative volume error. The derivative with respect to the final barometer reading is one.
+1,72,1,31b531f1cb2dfd8a,calculation,Subtract the predicted pressure. Division by it gives the relative volume error. The derivative with respect to the final barometer reading is one.
+1,76,1,b87a925b0e764869,calculation,Subtract the predicted pressure. Division by it gives the relative volume error. The derivative with respect to the final barometer reading is one.
+1,76,2,45c5e45528f1c3f4,calculation,Subtract the predicted pressure. Division by it gives the relative volume error. The derivative with respect to the final barometer reading is one.
+1,78,1,b85fe4caec36af91,calculation,"From the five reported lengths and heads, the pressure residuals in percent are −0.45, −2.21, −2.27, −0.87 and −1.10. Volume ratios range from 1.671 to 1.978."
+1,85,1,f49306756a355ee1,calculation,"Use AD=V, AE=V₀ and CD=pᵣ−h. Equating the pressure-volume products gives V=pₛV₀/(pᵣ−h). With one common standard and V>V₀, inversion gives p₀=Vh/(V−V₀)."
+1,87,1,bc06acddd281cf75,calculation,"Use AD=V, AE=V₀ and CD=pᵣ−h. Equating the pressure-volume products gives V=pₛV₀/(pᵣ−h). With one common standard and V>V₀, inversion gives p₀=Vh/(V−V₀)."
+1,87,2,e5954642deb33f6a,calculation,"Use AD=V, AE=V₀ and CD=pᵣ−h. Equating the pressure-volume products gives V=pₛV₀/(pᵣ−h). With one common standard and V>V₀, inversion gives p₀=Vh/(V−V₀)."
+1,88,1,ff9f5bdd7f56658e,calculation,The text gives 14.2 instead of the table’s 14.02. Using that head gives −2.33 percent.
+1,89,1,2433c1e39310b772,calculation,"From the five reported lengths and heads, the pressure residuals in percent are −0.45, −2.21, −2.27, −0.87 and −1.10. Volume ratios range from 1.671 to 1.978."
+1,92,1,91ef11f6125ab4c8,calculation,For the second run only the initial site pressure changes in the alternative interpretation.
+1,93,1,41793ccd87b1c68b,calculation,For the second run only the initial site pressure changes in the alternative interpretation.
+1,94,1,ae959399efd8e0a3,calculation,Subtract the predicted pressure. Division by it gives the relative volume error. The derivative with respect to the final barometer reading is one.
+1,108,1,789df3458bf5d83c,calculation,Differentiate r=p₀±h−p₀V₀/V. The sum of absolute partial derivatives times input widths is the first-order bound. It need not bound higher-order changes.
+1,126,1,9ed0cae53d5fa65d,calculation,"Monotonicity gives the extreme residuals for run 10B with a common pressure reading. Even the upper bound is negative, excluding zero."
+1,129,1,ae959399efd8e0a3,calculation,Subtract the predicted pressure. Division by it gives the relative volume error. The derivative with respect to the final barometer reading is one.
+1,130,1,d10dc0f576fcec69,calculation,"Monotonicity gives the extreme residuals for run 10B with a common pressure reading. Even the upper bound is negative, excluding zero."
+1,130,2,1a2278a3924fae0a,calculation,"Monotonicity gives the extreme residuals for run 10B with a common pressure reading. Even the upper bound is negative, excluding zero."
+1,131,1,9c1d8a5416049214,calculation,"Monotonicity gives the extreme residuals for run 10B with a common pressure reading. Even the upper bound is negative, excluding zero."
+1,132,1,f6ecbb16f91bdbb5,calculation,"Monotonicity gives the extreme residuals for run 10B with a common pressure reading. Even the upper bound is negative, excluding zero."
+1,137,1,fe372e7d7a88537d,given,Take a pull as negative push. In mercury-head units lower pressure minus upper pressure is h in either orientation.
+1,142,1,fe372e7d7a88537d,given,Take a pull as negative push. In mercury-head units lower pressure minus upper pressure is h in either orientation.
+1,146,1,ad47a306da381051,calculation,In the cord model h=q+φ. At zero outer pressure the pull must equal the full head.
+1,153,1,0332d78ae2e656aa,calculation,In the reversed orientation p−q=h. Thus p≥h for q≥0 with equality at zero q.
+1,154,1,ad47a306da381051,calculation,In the cord model h=q+φ. At zero outer pressure the pull must equal the full head.
+1,156,1,ad47a306da381051,calculation,In the cord model h=q+φ. At zero outer pressure the pull must equal the full head.
+1,159,1,7bfb916946086fd7,given,Take a pull as negative push. In mercury-head units lower pressure minus upper pressure is h in either orientation.
 1,171,1,8ec065dc6be80ffc,calculation,Divide the finite balance by nonzero α. For every admissible increment the difference quotient is −1. The corresponding linear profile has the required endpoint difference.
 1,172,1,31fd263b16c15f2e,calculation,Divide the finite balance by nonzero α. For every admissible increment the difference quotient is −1. The corresponding linear profile has the required endpoint difference.
 1,175,1,85bb67e8ae4e1324,calculation,Divide the finite balance by nonzero α. For every admissible increment the difference quotient is −1. The corresponding linear profile has the required endpoint difference.
 1,177,1,4de3907960ff1007,calculation,Divide the finite balance by nonzero α. For every admissible increment the difference quotient is −1. The corresponding linear profile has the required endpoint difference.
-1,180,1,4c2f6e4498b61aac,open,context
-1,181,1,62477037947393d5,open,context
-1,184,1,4c2f6e4498b61aac,open,context
-1,185,1,62477037947393d5,open,context
-1,188,1,7bfb916946086fd7,open,symbol
-1,189,1,fe372e7d7a88537d,open,symbol
+1,180,1,4c2f6e4498b61aac,given,Take a pull as negative push. In mercury-head units lower pressure minus upper pressure is h in either orientation.
+1,181,1,62477037947393d5,given,Take a pull as negative push. In mercury-head units lower pressure minus upper pressure is h in either orientation.
+1,184,1,4c2f6e4498b61aac,given,Take a pull as negative push. In mercury-head units lower pressure minus upper pressure is h in either orientation.
+1,185,1,62477037947393d5,given,Take a pull as negative push. In mercury-head units lower pressure minus upper pressure is h in either orientation.
+1,188,1,7bfb916946086fd7,given,Take a pull as negative push. In mercury-head units lower pressure minus upper pressure is h in either orientation.
+1,189,1,fe372e7d7a88537d,given,Take a pull as negative push. In mercury-head units lower pressure minus upper pressure is h in either orientation.
 1,190,1,13a5c698f05468e2,combination,"183.1, 189.1 → (1) × [183.1] + (-1) × [189.1]"
-1,191,1,ad47a306da381051,open,value
-1,195,3,1d0786b8d3e68955,open,fragment
-1,199,1,ad47a306da381051,open,value
-1,205,1,9d7615fbd966e94a,open,symbol
-1,206,1,c79a0d1cb6c39ed6,open,symbol
-1,209,1,6e135c1de6b4a0b4,open,value
-1,212,1,13a5c698f05468e2,open,symbol
-1,213,1,ad47a306da381051,open,value
-1,214,1,140d0fb7cc509f80,open,symbol
-1,215,1,ea448bcfd7c0965b,open,symbol
-1,217,1,0332d78ae2e656aa,open,symbol
-1,221,1,ad47a306da381051,open,value
-1,222,1,c79a0d1cb6c39ed6,open,symbol
-1,232,1,13a5c698f05468e2,open,symbol
-1,233,1,ad47a306da381051,open,value
-1,235,1,434c587c97d7b033,open,value
-1,239,1,242fbc28049aeac4,open,value
-1,240,1,ad47a306da381051,open,value
-1,242,1,f16a8bcadab8d355,open,context
-1,242,2,20f22e8eb7c57d7c,open,symbol
-1,243,1,a2f8cbec493cc036,open,value
-1,244,1,8f73d30bf1d77b15,open,context
+1,191,1,ad47a306da381051,calculation,In the cord model h=q+φ. At zero outer pressure the pull must equal the full head.
+1,195,3,1d0786b8d3e68955,calculation,In the cord model h=q+φ. At zero outer pressure the pull must equal the full head.
+1,199,1,ad47a306da381051,calculation,In the cord model h=q+φ. At zero outer pressure the pull must equal the full head.
+1,205,1,9d7615fbd966e94a,calculation,In the reversed orientation p−q=h. Thus p≥h for q≥0 with equality at zero q.
+1,206,1,c79a0d1cb6c39ed6,calculation,In the reversed orientation p−q=h. Thus p≥h for q≥0 with equality at zero q.
+1,209,1,6e135c1de6b4a0b4,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,212,1,13a5c698f05468e2,calculation,In the cord model h=q+φ. At zero outer pressure the pull must equal the full head.
+1,213,1,ad47a306da381051,calculation,In the cord model h=q+φ. At zero outer pressure the pull must equal the full head.
+1,214,1,140d0fb7cc509f80,calculation,In the cord model h=q+φ. At zero outer pressure the pull must equal the full head.
+1,215,1,ea448bcfd7c0965b,calculation,In the reversed orientation p−q=h. Thus p≥h for q≥0 with equality at zero q.
+1,217,1,0332d78ae2e656aa,calculation,In the reversed orientation p−q=h. Thus p≥h for q≥0 with equality at zero q.
+1,221,1,ad47a306da381051,calculation,In the cord model h=q+φ. At zero outer pressure the pull must equal the full head.
+1,222,1,c79a0d1cb6c39ed6,calculation,In the reversed orientation p−q=h. Thus p≥h for q≥0 with equality at zero q.
+1,232,1,13a5c698f05468e2,calculation,In the cord model h=q+φ. At zero outer pressure the pull must equal the full head.
+1,233,1,ad47a306da381051,calculation,In the cord model h=q+φ. At zero outer pressure the pull must equal the full head.
+1,235,1,434c587c97d7b033,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,239,1,242fbc28049aeac4,calculation,"In the zero-pressure alternative take the reference head as zero. A positive volume then forces h=0, in conflict with the nonzero readings."
+1,240,1,ad47a306da381051,calculation,"In the zero-pressure alternative take the reference head as zero. A positive volume then forces h=0, in conflict with the nonzero readings."
+1,242,1,f16a8bcadab8d355,calculation,"With reference head g, expand both pressure-volume products and solve for the outer pressure when V<V₀."
+1,242,2,20f22e8eb7c57d7c,calculation,"With reference head g, expand both pressure-volume products and solve for the outer pressure when V<V₀."
+1,243,1,a2f8cbec493cc036,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,244,1,8f73d30bf1d77b15,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
 1,248,1,019ec5062f641239,evaluation_chain,Right side gives 29.47916666667. This agrees with the following value in pair 2.
-1,250,1,ad47a306da381051,open,value
-1,255,1,7cf628c10deda670,open,context
-1,257,1,affec2f03fb71ef9,open,context
-1,271,1,9c74bb73bf7e7c5a,open,context
-1,271,2,2a34bd154bbb3ff2,open,context
-1,272,1,70ea1e4a5ead73eb,open,context
-1,272,2,82d51134338cf565,open,context
-1,279,1,d4228439b3d677d6,open,value
-1,280,1,6fa8b656ba7d2bfd,open,equation
-1,281,1,7bdb0975aa81d151,open,value
-1,282,1,76d2b9103d82be1d,open,value
-1,283,1,ad47a306da381051,open,value
-1,284,1,8b55551c00a4b695,open,context
-1,284,2,3744a72231c08d69,open,context
-1,285,1,242fbc28049aeac4,open,value
-1,286,1,ad47a306da381051,open,value
-1,289,1,8e79a01217c91a7b,open,symbol
-1,300,1,136d24b05f43acca,open,symbol
-1,306,1,4aec0b63509c8abd,open,context
-1,307,1,9e919828b7dcb855,open,symbol
-1,309,1,0b29377a7a6c0fe9,open,symbol
-1,310,1,ae293980eb47f3e0,open,context
-1,314,1,cf1dd399b7d839bf,open,context
-1,315,1,2f7a5edf3e4fc8c4,open,context
-1,315,2,39a8048eedadbdf4,open,context
-1,323,1,379811df4869e4f6,open,equation
-1,324,1,c0314f5eb6081a69,open,symbol
-1,337,1,13a5c698f05468e2,open,symbol
-1,338,1,ad47a306da381051,open,value
-1,349,1,7d5600bed68ca37e,open,symbol
-1,351,1,58602849c334c3cd,open,symbol
-1,352,1,7c408a57e83a4e25,open,equation
-1,353,1,c621baab7a423aee,open,equation
-1,356,1,4eef33222e72ee0e,open,notation
-1,359,1,1bdda3b1568913b5,open,symbol
+1,250,1,ad47a306da381051,calculation,"In the zero-pressure alternative take the reference head as zero. A positive volume then forces h=0, in conflict with the nonzero readings."
+1,255,1,7cf628c10deda670,calculation,"With reference head g, expand both pressure-volume products and solve for the outer pressure when V<V₀."
+1,257,1,affec2f03fb71ef9,calculation,"With reference head g, expand both pressure-volume products and solve for the outer pressure when V<V₀."
+1,271,1,9c74bb73bf7e7c5a,calculation,"At AA 46, adding an eighth to the measured length leaves it below 11⅞. Subtracting an eighth from the head leaves 1 5/16."
+1,271,2,2a34bd154bbb3ff2,calculation,"At AA 46, adding an eighth to the measured length leaves it below 11⅞. Subtracting an eighth from the head leaves 1 5/16."
+1,272,1,70ea1e4a5ead73eb,calculation,"At AA 46, adding an eighth to the measured length leaves it below 11⅞. Subtracting an eighth from the head leaves 1 5/16."
+1,272,2,82d51134338cf565,calculation,"At AA 46, adding an eighth to the measured length leaves it below 11⅞. Subtracting an eighth from the head leaves 1 5/16."
+1,279,1,d4228439b3d677d6,calculation,With the proposed reading at AA 16 and zero reference head the estimated q is 29⅜.
+1,280,1,6fa8b656ba7d2bfd,calculation,"With reference head g, expand both pressure-volume products and solve for the outer pressure when V<V₀."
+1,281,1,7bdb0975aa81d151,calculation,"Fit hV=K−qV by the two normal equations over all 25 printed B readings, retaining the disputed AA 16 value."
+1,282,1,76d2b9103d82be1d,calculation,"Fit hV=K−qV by the two normal equations over all 25 printed B readings, retaining the disputed AA 16 value."
+1,283,1,ad47a306da381051,calculation,"In the zero-pressure alternative take the reference head as zero. A positive volume then forces h=0, in conflict with the nonzero readings."
+1,284,1,8b55551c00a4b695,calculation,"In the zero-pressure alternative take the reference head as zero. A positive volume then forces h=0, in conflict with the nonzero readings."
+1,284,2,3744a72231c08d69,calculation,"In the zero-pressure alternative take the reference head as zero. A positive volume then forces h=0, in conflict with the nonzero readings."
+1,285,1,242fbc28049aeac4,calculation,"In the zero-pressure alternative take the reference head as zero. A positive volume then forces h=0, in conflict with the nonzero readings."
+1,286,1,ad47a306da381051,calculation,"In the zero-pressure alternative take the reference head as zero. A positive volume then forces h=0, in conflict with the nonzero readings."
+1,289,1,8e79a01217c91a7b,calculation,Solve for the upper push as q minus the head. The linear interpolant takes the two measured endpoint values.
+1,300,1,136d24b05f43acca,calculation,Solve for the upper push as q minus the head. The linear interpolant takes the two measured endpoint values.
+1,306,1,4aec0b63509c8abd,calculation,Solve for the upper push as q minus the head. The linear interpolant takes the two measured endpoint values.
+1,307,1,9e919828b7dcb855,calculation,Solve for the upper push as q minus the head. The linear interpolant takes the two measured endpoint values.
+1,309,1,0b29377a7a6c0fe9,calculation,Solve for the upper push as q minus the head. The linear interpolant takes the two measured endpoint values.
+1,310,1,ae293980eb47f3e0,calculation,Solve for the upper push as q minus the head. The linear interpolant takes the two measured endpoint values.
+1,314,1,cf1dd399b7d839bf,calculation,Solve for the upper push as q minus the head. The linear interpolant takes the two measured endpoint values.
+1,315,1,2f7a5edf3e4fc8c4,calculation,Solve for the upper push as q minus the head. The linear interpolant takes the two measured endpoint values.
+1,315,2,39a8048eedadbdf4,calculation,Solve for the upper push as q minus the head. The linear interpolant takes the two measured endpoint values.
+1,323,1,379811df4869e4f6,calculation,"Use AD=V, AE=V₀ and CD=pᵣ−h. Equating the pressure-volume products gives V=pₛV₀/(pᵣ−h). With one common standard and V>V₀, inversion gives p₀=Vh/(V−V₀)."
+1,324,1,c0314f5eb6081a69,calculation,"Use AD=V, AE=V₀ and CD=pᵣ−h. Equating the pressure-volume products gives V=pₛV₀/(pᵣ−h). With one common standard and V>V₀, inversion gives p₀=Vh/(V−V₀)."
+1,337,1,13a5c698f05468e2,calculation,In the cord model h=q+φ. At zero outer pressure the pull must equal the full head.
+1,338,1,ad47a306da381051,calculation,In the cord model h=q+φ. At zero outer pressure the pull must equal the full head.
+1,349,1,7d5600bed68ca37e,calculation,"Halving volume at fixed pressure-volume product doubles pressure, so the added head equals the original pressure."
+1,351,1,58602849c334c3cd,calculation,"Halving volume at fixed pressure-volume product doubles pressure, so the added head equals the original pressure."
+1,352,1,7c408a57e83a4e25,calculation,"Halving volume at fixed pressure-volume product doubles pressure, so the added head equals the original pressure."
+1,353,1,c621baab7a423aee,calculation,"Halving volume at fixed pressure-volume product doubles pressure, so the added head equals the original pressure."
+1,356,1,4eef33222e72ee0e,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,359,1,1bdda3b1568913b5,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
 1,359,2,180affd6323cb712,evaluation_chain,Right side gives 29.12500000000. This agrees with the following value in pair 3.
-1,363,1,335d34386dd7cf52,open,notation
-1,363,2,150e549516899970,open,notation
-1,363,3,8d2139ad68d6abd2,open,context
-1,363,4,d54fecd689d6cba6,open,symbol
-1,364,1,12f392b351849201,open,symbol
-1,365,1,31b531f1cb2dfd8a,open,symbol
-1,366,1,396aa3de7963545c,open,fragment
-1,366,2,5bd9c0a79dc749bb,open,value
-1,366,3,a3e08585426ed3c3,open,symbol
-1,372,1,a288582613ec6816,open,notation
-1,373,1,12f392b351849201,open,symbol
-1,526,1,bc56d8e4c6d6aa26,open,notation
-1,526,3,a4737d1858b4ae55,open,notation
+1,363,1,335d34386dd7cf52,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,363,2,150e549516899970,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,363,3,8d2139ad68d6abd2,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,363,4,d54fecd689d6cba6,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,364,1,12f392b351849201,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,365,1,31b531f1cb2dfd8a,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,366,1,396aa3de7963545c,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,366,2,5bd9c0a79dc749bb,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,366,3,a3e08585426ed3c3,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,372,1,a288582613ec6816,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,373,1,12f392b351849201,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,526,1,bc56d8e4c6d6aa26,calculation,At AA 42 the printed prediction is low by 1/7. At AA 17 and 16 the printed D minus B+C is −1/16 and +10/16 respectively.
+1,526,3,a4737d1858b4ae55,calculation,At AA 42 the printed prediction is low by 1/7. At AA 17 and 16 the printed D minus B+C is −1/16 and +10/16 respectively.
 1,526,4,e92da14407876ee3,calculation,Evaluate the shortfall in inches. Computed value 0.1428571428571.
-1,526,5,570d4eb5308d3d1c,open,notation
-1,526,6,82f0f32e4ea3da74,open,notation
-1,526,8,b1487df53e67540e,open,notation
-1,526,9,03ac738e61cfe009,open,notation
-1,526,10,e15f226f8207988f,open,notation
-1,526,12,ad51bc8c227f4b5d,open,notation
-1,560,1,d9e653dc2497aa0b,open,fragment
-1,560,2,ac602e7ad310fd93,open,fragment
+1,526,5,570d4eb5308d3d1c,calculation,At AA 42 the printed prediction is low by 1/7. At AA 17 and 16 the printed D minus B+C is −1/16 and +10/16 respectively.
+1,526,6,82f0f32e4ea3da74,calculation,At AA 42 the printed prediction is low by 1/7. At AA 17 and 16 the printed D minus B+C is −1/16 and +10/16 respectively.
+1,526,8,b1487df53e67540e,calculation,At AA 42 the printed prediction is low by 1/7. At AA 17 and 16 the printed D minus B+C is −1/16 and +10/16 respectively.
+1,526,9,03ac738e61cfe009,calculation,At AA 42 the printed prediction is low by 1/7. At AA 17 and 16 the printed D minus B+C is −1/16 and +10/16 respectively.
+1,526,10,e15f226f8207988f,calculation,At AA 42 the printed prediction is low by 1/7. At AA 17 and 16 the printed D minus B+C is −1/16 and +10/16 respectively.
+1,526,12,ad51bc8c227f4b5d,calculation,At AA 42 the printed prediction is low by 1/7. At AA 17 and 16 the printed D minus B+C is −1/16 and +10/16 respectively.
+1,560,1,d9e653dc2497aa0b,calculation,"Scan observed minus predicted pressures. The largest absolute error occurs at AA 12, largest relative error at 34 and sole negative error at 15. The reference row has zero error."
+1,560,2,ac602e7ad310fd93,calculation,"Scan observed minus predicted pressures. The largest absolute error occurs at AA 12, largest relative error at 34 and sole negative error at 15. The reference row has zero error."
 1,560,3,cda76e6fcaf7cf79,calculation,At AA=12 subtract the mixed numbers in sixteenths.
-1,560,6,779fe9e39959badb,open,fragment
-1,560,7,511f4d36f0f92896,open,fragment
-1,560,8,c6527a46e8905200,open,fragment
-1,560,9,e8e5d4efa5be2f53,open,fragment
-1,560,10,19c55f1f80301289,open,fragment
-1,561,1,9ed0cae53d5fa65d,open,value
-1,562,1,143a7eeeb480564a,open,symbol
-1,563,1,242fbc28049aeac4,open,value
-1,564,1,81ac1cb0273e5f9e,open,symbol
-1,564,2,ef02fb216b27ee90,open,context
+1,560,6,779fe9e39959badb,calculation,"Scan observed minus predicted pressures. The largest absolute error occurs at AA 12, largest relative error at 34 and sole negative error at 15. The reference row has zero error."
+1,560,7,511f4d36f0f92896,calculation,"Scan observed minus predicted pressures. The largest absolute error occurs at AA 12, largest relative error at 34 and sole negative error at 15. The reference row has zero error."
+1,560,8,c6527a46e8905200,calculation,"Scan observed minus predicted pressures. The largest absolute error occurs at AA 12, largest relative error at 34 and sole negative error at 15. The reference row has zero error."
+1,560,9,e8e5d4efa5be2f53,calculation,"Scan observed minus predicted pressures. The largest absolute error occurs at AA 12, largest relative error at 34 and sole negative error at 15. The reference row has zero error."
+1,560,10,19c55f1f80301289,calculation,"Scan observed minus predicted pressures. The largest absolute error occurs at AA 12, largest relative error at 34 and sole negative error at 15. The reference row has zero error."
+1,561,1,9ed0cae53d5fa65d,calculation,"Scan observed minus predicted pressures. The largest absolute error occurs at AA 12, largest relative error at 34 and sole negative error at 15. The reference row has zero error."
+1,562,1,143a7eeeb480564a,calculation,"Scan observed minus predicted pressures. The largest absolute error occurs at AA 12, largest relative error at 34 and sole negative error at 15. The reference row has zero error."
+1,563,1,242fbc28049aeac4,calculation,"Scan observed minus predicted pressures. The largest absolute error occurs at AA 12, largest relative error at 34 and sole negative error at 15. The reference row has zero error."
+1,564,1,81ac1cb0273e5f9e,calculation,"Scan observed minus predicted pressures. The largest absolute error occurs at AA 12, largest relative error at 34 and sole negative error at 15. The reference row has zero error."
+1,564,2,ef02fb216b27ee90,calculation,"Scan observed minus predicted pressures. The largest absolute error occurs at AA 12, largest relative error at 34 and sole negative error at 15. The reference row has zero error."
 1,566,1,c05460ab92fde6f5,evaluation_chain,Right side gives -0.1250000000000. This agrees with the following value in pair 2.
-1,577,1,a9c5331ec54db6d8,open,context
-1,581,1,f654d13a04540a24,open,value
-1,586,1,87e078b85f84a9b3,open,equation
-1,586,3,ddc195668439329b,open,equation
-1,588,1,200d1e62d74259c3,open,equation
-1,598,1,7374698b4564974f,open,context
-1,603,1,227f7e819d165d80,open,symbol
-1,605,1,28eb723a092c40a0,open,calculus
-1,606,1,789df3458bf5d83c,open,calculus
-1,607,1,167b75129f52c940,open,calculus
-1,607,2,7c68ea7b4465eb44,open,context
-1,608,1,b921e8180b3357f2,open,calculus
-1,608,2,a2f26bb1449b57e4,open,context
-1,621,1,f4e291a03ebd3793,open,calculus
-1,636,1,a2f8cbec493cc036,open,value
-1,643,1,d223da46745f2f52,open,context
-1,645,1,3b884bcdb7cef5dd,open,context
-1,646,1,12f392b351849201,open,symbol
-1,647,1,87e078b85f84a9b3,open,equation
-1,647,2,d10dc0f576fcec69,open,equation
-1,647,3,ddc195668439329b,open,equation
-1,648,1,200d1e62d74259c3,open,equation
-1,650,1,85a3c2a6be3d4f4e,open,equation
-1,650,3,e70f910835d0e9ba,open,equation
-1,650,5,53ee41203f98998a,open,notation
-1,653,1,d1ab9aafcc6e6b98,open,symbol
-1,653,2,234a6e301d27fad7,open,notation
-1,653,3,4435b2cb6b8a9bdb,open,context
-1,653,4,5ab5f547e18d0b0c,open,equation
-1,653,5,86ff8357b557221f,open,notation
-1,653,6,102989373ed2e44f,open,symbol
-1,653,7,e9067cd96a3cf8f8,open,notation
-1,655,1,bcee08014350910e,open,fragment
-1,655,2,f8e6573a99558c03,open,value
-1,655,3,102989373ed2e44f,open,symbol
+1,577,1,a9c5331ec54db6d8,calculation,Multiplying the reference volume by 1+τ divides all pressure ratios by that factor. The original mean relative error makes the new mean zero.
+1,581,1,f654d13a04540a24,calculation,Multiplying the reference volume by 1+τ divides all pressure ratios by that factor. The original mean relative error makes the new mean zero.
+1,586,1,87e078b85f84a9b3,calculation,"Use ⅛ for the lengths and head, 1/32 for the standard. All 25 residuals lie inside the first-order bound. At V=6 the pressure estimate is 58.25 and |r|/b rounds to 0.2846."
+1,586,3,ddc195668439329b,calculation,"Use ⅛ for the lengths and head, 1/32 for the standard. All 25 residuals lie inside the first-order bound. At V=6 the pressure estimate is 58.25 and |r|/b rounds to 0.2846."
+1,588,1,200d1e62d74259c3,calculation,"Use ⅛ for the lengths and head, 1/32 for the standard. All 25 residuals lie inside the first-order bound. At V=6 the pressure estimate is 58.25 and |r|/b rounds to 0.2846."
+1,598,1,7374698b4564974f,calculation,Differentiate r=p₀±h−p₀V₀/V. The sum of absolute partial derivatives times input widths is the first-order bound. It need not bound higher-order changes.
+1,603,1,227f7e819d165d80,calculation,Differentiate r=p₀±h−p₀V₀/V. The sum of absolute partial derivatives times input widths is the first-order bound. It need not bound higher-order changes.
+1,605,1,28eb723a092c40a0,calculation,Differentiate r=p₀±h−p₀V₀/V. The sum of absolute partial derivatives times input widths is the first-order bound. It need not bound higher-order changes.
+1,606,1,789df3458bf5d83c,calculation,Differentiate r=p₀±h−p₀V₀/V. The sum of absolute partial derivatives times input widths is the first-order bound. It need not bound higher-order changes.
+1,607,1,167b75129f52c940,calculation,Differentiate r=p₀±h−p₀V₀/V. The sum of absolute partial derivatives times input widths is the first-order bound. It need not bound higher-order changes.
+1,607,2,7c68ea7b4465eb44,calculation,Differentiate r=p₀±h−p₀V₀/V. The sum of absolute partial derivatives times input widths is the first-order bound. It need not bound higher-order changes.
+1,608,1,b921e8180b3357f2,calculation,Differentiate r=p₀±h−p₀V₀/V. The sum of absolute partial derivatives times input widths is the first-order bound. It need not bound higher-order changes.
+1,608,2,a2f26bb1449b57e4,calculation,Differentiate r=p₀±h−p₀V₀/V. The sum of absolute partial derivatives times input widths is the first-order bound. It need not bound higher-order changes.
+1,621,1,f4e291a03ebd3793,calculation,Differentiate r=p₀±h−p₀V₀/V. The sum of absolute partial derivatives times input widths is the first-order bound. It need not bound higher-order changes.
+1,636,1,a2f8cbec493cc036,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,643,1,d223da46745f2f52,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,645,1,3b884bcdb7cef5dd,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,646,1,12f392b351849201,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,647,1,87e078b85f84a9b3,calculation,"Use ⅛ for the lengths and head, 1/32 for the standard. All 25 residuals lie inside the first-order bound. At V=6 the pressure estimate is 58.25 and |r|/b rounds to 0.2846."
+1,647,2,d10dc0f576fcec69,calculation,"Use ⅛ for the lengths and head, 1/32 for the standard. All 25 residuals lie inside the first-order bound. At V=6 the pressure estimate is 58.25 and |r|/b rounds to 0.2846."
+1,647,3,ddc195668439329b,calculation,"Use ⅛ for the lengths and head, 1/32 for the standard. All 25 residuals lie inside the first-order bound. At V=6 the pressure estimate is 58.25 and |r|/b rounds to 0.2846."
+1,648,1,200d1e62d74259c3,calculation,"Use ⅛ for the lengths and head, 1/32 for the standard. All 25 residuals lie inside the first-order bound. At V=6 the pressure estimate is 58.25 and |r|/b rounds to 0.2846."
+1,650,1,85a3c2a6be3d4f4e,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,650,3,e70f910835d0e9ba,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,650,5,53ee41203f98998a,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,653,1,d1ab9aafcc6e6b98,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,653,2,234a6e301d27fad7,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,653,3,4435b2cb6b8a9bdb,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,653,4,5ab5f547e18d0b0c,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,653,5,86ff8357b557221f,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,653,6,102989373ed2e44f,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,653,7,e9067cd96a3cf8f8,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,655,1,bcee08014350910e,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,655,2,f8e6573a99558c03,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,655,3,102989373ed2e44f,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
 1,662,1,6bcb67afdcced28b,combination,"653.4, 653.3 → (1) × [653.4] + (1) × [653.3]"
-1,663,1,12f392b351849201,open,symbol
-1,765,1,3d4eff8000c7ce3b,open,fragment
-1,765,2,aa09bd430607811c,open,fragment
-1,765,3,6a2d51d80485a4bb,open,fragment
-1,765,4,da872e64161e60b7,open,fragment
-1,765,5,dd80c3fb51db2376,open,fragment
-1,767,1,9ed0cae53d5fa65d,open,value
-1,772,1,87e078b85f84a9b3,open,equation
-1,772,2,d10dc0f576fcec69,open,equation
-1,774,1,d71337b214f17a9f,open,equation
-1,776,1,9df14161fe851213,open,equation
-1,783,1,74d09d647f041001,open,value
-1,785,1,caa50412d49d55e5,open,value
-1,786,1,9df14161fe851213,open,equation
-1,789,1,48e1b4bfb7ec1573,open,value
-1,791,1,55003cc31af4184b,open,notation
-1,791,4,be78cc53237f286e,open,notation
-1,791,5,98f17ee7dda28773,open,notation
-1,799,1,ea5d4fc44e156bf7,open,value
-1,802,1,3490a0dc835b9f37,open,value
-1,803,1,6b3d8ed0c23beadc,open,symbol
-1,807,1,ea5d4fc44e156bf7,open,value
-1,808,1,3490a0dc835b9f37,open,value
-1,811,1,3b884bcdb7cef5dd,open,context
-1,812,1,12f392b351849201,open,symbol
-1,813,1,31b531f1cb2dfd8a,open,symbol
-1,819,1,9dc35039379695cf,open,context
-1,845,1,ad1d54ef1fd5aa6a,open,notation
-1,845,2,47aa032149d05823,open,fragment
-1,850,1,740cccb6c3aad008,open,value
-1,851,1,d12fcc403438f6c6,open,value
-1,854,1,eccc3e11d98a88ff,open,value
-1,855,1,740cccb6c3aad008,open,value
-1,856,1,740cccb6c3aad008,open,value
-1,857,1,e8b2a9f760929ecc,open,symbol
-1,857,2,052ab7321aa857f4,open,notation
+1,663,1,12f392b351849201,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,765,1,3d4eff8000c7ce3b,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,765,2,aa09bd430607811c,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,765,3,6a2d51d80485a4bb,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,765,4,da872e64161e60b7,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,765,5,dd80c3fb51db2376,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,767,1,9ed0cae53d5fa65d,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,772,1,87e078b85f84a9b3,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,772,2,d10dc0f576fcec69,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,774,1,d71337b214f17a9f,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,776,1,9df14161fe851213,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,783,1,74d09d647f041001,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,785,1,caa50412d49d55e5,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,786,1,9df14161fe851213,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,789,1,48e1b4bfb7ec1573,calculation,At V=32 use V₀=1+ν. Subtract the first-order bound from the residual. The linear difference crosses zero at 5033/60791. The 1/16 adjustment falls short.
+1,791,1,55003cc31af4184b,calculation,At V=4 subtract the predicted pressure from 29¾. The observed head exceeds that result by 5/16.
+1,791,4,be78cc53237f286e,calculation,At V=4 subtract the predicted pressure from 29¾. The observed head exceeds that result by 5/16.
+1,791,5,98f17ee7dda28773,calculation,At V=4 subtract the predicted pressure from 29¾. The observed head exceeds that result by 5/16.
+1,799,1,ea5d4fc44e156bf7,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,802,1,3490a0dc835b9f37,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,803,1,6b3d8ed0c23beadc,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,807,1,ea5d4fc44e156bf7,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,808,1,3490a0dc835b9f37,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,811,1,3b884bcdb7cef5dd,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,812,1,12f392b351849201,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,813,1,31b531f1cb2dfd8a,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,819,1,9dc35039379695cf,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,845,1,ad1d54ef1fd5aa6a,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,845,2,47aa032149d05823,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,850,1,740cccb6c3aad008,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,851,1,d12fcc403438f6c6,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,854,1,eccc3e11d98a88ff,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,855,1,740cccb6c3aad008,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,856,1,740cccb6c3aad008,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,857,1,e8b2a9f760929ecc,calculation,Halve 55/8 and double 29. The product is 199⅜ on both sides.
+1,857,2,052ab7321aa857f4,calculation,Halve 55/8 and double 29. The product is 199⅜ on both sides.
 1,857,3,2d3af8c51bb4ea8b,evaluation_chain,Right side gives 58.00000000000. This agrees with the following value in pair 4.
-1,857,6,7bb45717403203ae,open,equation
-1,860,1,391e4070dd74432f,open,context
+1,857,6,7bb45717403203ae,calculation,Halve 55/8 and double 29. The product is 199⅜ on both sides.
+1,860,1,391e4070dd74432f,calculation,Compare the text and table pressures with 34.8 at V=20.
 1,861,1,58d22625142c7ba8,calculation,"Compute both readings in sixteenths, retaining the text and table alternatives."
-1,861,2,c1c3c21541666fd2,open,context
+1,861,2,c1c3c21541666fd2,calculation,Compare the text and table pressures with 34.8 at V=20.
 1,861,3,85fdb5664e40cf07,calculation,"Compute both readings in sixteenths, retaining the text and table alternatives."
-1,861,4,3b3fc72d5dbd8b4c,open,context
-1,862,1,74f9fe1600613505,open,value
-1,866,1,3b745a441696e108,open,symbol
-1,868,1,64cdcdab569dabbc,open,symbol
-1,871,1,394a7d438c06dec6,open,value
-1,873,1,6ca63324be9c1737,open,context
-1,878,1,14d0417227d3bc40,open,context
-1,935,1,6a5f420a7a36f5c0,open,fragment
-1,935,2,a1be2cafb30378bd,open,notation
-1,935,3,1be9885c33bd9ae6,open,notation
-1,935,4,15d465fe53e587cd,open,notation
-1,953,1,2da73a69b2241d66,open,value
-1,954,1,d7ebf8b4408dca53,open,value
-1,956,1,905a8fe151317c90,open,value
-1,957,1,feb3fd14cef8623b,open,value
-1,970,1,13fcbfb6407bd743,open,notation
-1,970,2,c398f790f930af89,open,notation
-1,970,3,449ce094191ea599,open,notation
-1,972,1,56959a1be370d1c9,open,equation
-1,974,1,242fbc28049aeac4,open,value
-1,975,1,740cccb6c3aad008,open,value
-1,976,1,67ed802dbc9619f9,open,value
-1,979,1,670006e50edcbd42,open,value
-1,981,1,2ba48f7f4a5bb743,open,context
-1,986,1,12f392b351849201,open,symbol
-1,990,1,3490a0dc835b9f37,open,value
-1,992,1,91df484a5edc8353,open,value
-1,993,1,f59dd94e47820db5,open,symbol
+1,861,4,3b3fc72d5dbd8b4c,calculation,Compare the text and table pressures with 34.8 at V=20.
+1,862,1,74f9fe1600613505,calculation,Compare the text and table pressures with 34.8 at V=20.
+1,866,1,3b745a441696e108,calculation,Rebuild Hooke’s second series with p=29±h and prediction 696/V. Thirteen fifth-column entries match. The smallest ratio occurs at V=960 and the largest at V=13. All fifteen pass even with reference length fixed.
+1,868,1,64cdcdab569dabbc,calculation,Rebuild Hooke’s second series with p=29±h and prediction 696/V. Thirteen fifth-column entries match. The smallest ratio occurs at V=960 and the largest at V=13. All fifteen pass even with reference length fixed.
+1,871,1,394a7d438c06dec6,calculation,Rebuild Hooke’s second series with p=29±h and prediction 696/V. Thirteen fifth-column entries match. The smallest ratio occurs at V=960 and the largest at V=13. All fifteen pass even with reference length fixed.
+1,873,1,6ca63324be9c1737,calculation,Rebuild Hooke’s second series with p=29±h and prediction 696/V. Thirteen fifth-column entries match. The smallest ratio occurs at V=960 and the largest at V=13. All fifteen pass even with reference length fixed.
+1,878,1,14d0417227d3bc40,calculation,Rebuild Hooke’s second series with p=29±h and prediction 696/V. Thirteen fifth-column entries match. The smallest ratio occurs at V=960 and the largest at V=13. All fifteen pass even with reference length fixed.
+1,935,1,6a5f420a7a36f5c0,calculation,Rebuild Hooke’s second series with p=29±h and prediction 696/V. Thirteen fifth-column entries match. The smallest ratio occurs at V=960 and the largest at V=13. All fifteen pass even with reference length fixed.
+1,935,2,a1be2cafb30378bd,calculation,Rebuild Hooke’s second series with p=29±h and prediction 696/V. Thirteen fifth-column entries match. The smallest ratio occurs at V=960 and the largest at V=13. All fifteen pass even with reference length fixed.
+1,935,3,1be9885c33bd9ae6,calculation,Rebuild Hooke’s second series with p=29±h and prediction 696/V. Thirteen fifth-column entries match. The smallest ratio occurs at V=960 and the largest at V=13. All fifteen pass even with reference length fixed.
+1,935,4,15d465fe53e587cd,calculation,Rebuild Hooke’s second series with p=29±h and prediction 696/V. Thirteen fifth-column entries match. The smallest ratio occurs at V=960 and the largest at V=13. All fifteen pass even with reference length fixed.
+1,953,1,2da73a69b2241d66,calculation,Rebuild Hooke’s second series with p=29±h and prediction 696/V. Thirteen fifth-column entries match. The smallest ratio occurs at V=960 and the largest at V=13. All fifteen pass even with reference length fixed.
+1,954,1,d7ebf8b4408dca53,calculation,Rebuild Hooke’s second series with p=29±h and prediction 696/V. Thirteen fifth-column entries match. The smallest ratio occurs at V=960 and the largest at V=13. All fifteen pass even with reference length fixed.
+1,956,1,905a8fe151317c90,calculation,Rebuild Hooke’s second series with p=29±h and prediction 696/V. Thirteen fifth-column entries match. The smallest ratio occurs at V=960 and the largest at V=13. All fifteen pass even with reference length fixed.
+1,957,1,feb3fd14cef8623b,calculation,Rebuild Hooke’s second series with p=29±h and prediction 696/V. Thirteen fifth-column entries match. The smallest ratio occurs at V=960 and the largest at V=13. All fifteen pass even with reference length fixed.
+1,970,1,13fcbfb6407bd743,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,970,2,c398f790f930af89,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,970,3,449ce094191ea599,calculation,Rebuild Hooke’s second series with p=29±h and prediction 696/V. Thirteen fifth-column entries match. The smallest ratio occurs at V=960 and the largest at V=13. All fifteen pass even with reference length fixed.
+1,972,1,56959a1be370d1c9,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,974,1,242fbc28049aeac4,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,975,1,740cccb6c3aad008,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,976,1,67ed802dbc9619f9,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,979,1,670006e50edcbd42,calculation,Rebuild Hooke’s second series with p=29±h and prediction 696/V. Thirteen fifth-column entries match. The smallest ratio occurs at V=960 and the largest at V=13. All fifteen pass even with reference length fixed.
+1,981,1,2ba48f7f4a5bb743,calculation,Rebuild Hooke’s second series with p=29±h and prediction 696/V. Thirteen fifth-column entries match. The smallest ratio occurs at V=960 and the largest at V=13. All fifteen pass even with reference length fixed.
+1,986,1,12f392b351849201,calculation,Rebuild Hooke’s second series with p=29±h and prediction 696/V. Thirteen fifth-column entries match. The smallest ratio occurs at V=960 and the largest at V=13. All fifteen pass even with reference length fixed.
+1,990,1,3490a0dc835b9f37,given,"These are scale inputs. Cancel g from the mercury and air weights. A 30-inch column and ratio 14,000 give 35,000 feet and 35 feet per initial slice."
+1,992,1,91df484a5edc8353,given,"These are scale inputs. Cancel g from the mercury and air weights. A 30-inch column and ratio 14,000 give 35,000 feet and 35 feet per initial slice."
+1,993,1,f59dd94e47820db5,given,"These are scale inputs. Cancel g from the mercury and air weights. A 30-inch column and ratio 14,000 give 35,000 feet and 35 feet per initial slice."
 1,993,2,7fdcf2e4b1ff212e,calculation,"Use the stated density ratio of 14,000 and twelve inches per foot."
 1,993,3,6bbaf532eeb5ae1d,calculation,Twelve inches per foot.
 1,994,1,0b6d39b17ad7b5d6,elimination,1000.2 → linear solution for N
-1,995,1,b5422344a93ba221,open,context
-1,996,1,7a9c28dc690a1dc5,open,context
-1,997,1,1c581832bafea397,open,value
-1,1000,1,1405bbd50b6f471d,open,symbol
-1,1008,1,676b04e0ac902dba,open,context
-1,1008,2,a00d7698254927e8,open,notation
-1,1008,3,1c581832bafea397,open,value
-1,1010,1,1c581832bafea397,open,value
-1,1015,1,dd771f05a37d4ef7,open,context
-1,1016,1,ce9e71c96432f225,open,notation
-1,1016,2,d71c8d41774b8ed9,open,notation
-1,1019,1,b5422344a93ba221,open,context
-1,1020,1,cfe176f42eff01e6,open,context
-1,1020,3,c9b4e74220eb60cd,open,context
-1,1020,4,7a9c28dc690a1dc5,open,context
-1,1023,1,1777a5d08997a9b2,open,value
-1,1026,1,3cb288b5be8ff661,open,symbol
-1,1029,1,4d725b4e29e53c2d,open,value
-1,1038,1,9ccca58aa0bb1f8a,open,notation
-1,1041,1,fa14de2b11ca7beb,open,equation
-1,1049,1,0d621c7422748625,open,context
-1,1060,1,25ca03f0c9c6bcea,open,context
-1,1061,1,1429523cc45b491d,open,context
-1,1061,2,4b7b8db8f3d9ef5b,open,symbol
-1,1061,3,e7bd4e950a8d0d44,open,notation
+1,995,1,b5422344a93ba221,given,"These are scale inputs. Cancel g from the mercury and air weights. A 30-inch column and ratio 14,000 give 35,000 feet and 35 feet per initial slice."
+1,996,1,7a9c28dc690a1dc5,given,"These are scale inputs. Cancel g from the mercury and air weights. A 30-inch column and ratio 14,000 give 35,000 feet and 35 feet per initial slice."
+1,997,1,1c581832bafea397,calculation,There are 1000−n slice weights above slice n. Conservation of pressure times length gives ℓₙ=35000/(1000−n). The first and last finite lengths have ratio 1/999.
+1,1000,1,1405bbd50b6f471d,calculation,There are 1000−n slice weights above slice n. Conservation of pressure times length gives ℓₙ=35000/(1000−n). The first and last finite lengths have ratio 1/999.
+1,1008,1,676b04e0ac902dba,calculation,There are 1000−n slice weights above slice n. Conservation of pressure times length gives ℓₙ=35000/(1000−n). The first and last finite lengths have ratio 1/999.
+1,1008,2,a00d7698254927e8,calculation,There are 1000−n slice weights above slice n. Conservation of pressure times length gives ℓₙ=35000/(1000−n). The first and last finite lengths have ratio 1/999.
+1,1008,3,1c581832bafea397,calculation,There are 1000−n slice weights above slice n. Conservation of pressure times length gives ℓₙ=35000/(1000−n). The first and last finite lengths have ratio 1/999.
+1,1010,1,1c581832bafea397,calculation,There are 1000−n slice weights above slice n. Conservation of pressure times length gives ℓₙ=35000/(1000−n). The first and last finite lengths have ratio 1/999.
+1,1015,1,dd771f05a37d4ef7,calculation,There are 1000−n slice weights above slice n. Conservation of pressure times length gives ℓₙ=35000/(1000−n). The first and last finite lengths have ratio 1/999.
+1,1016,1,ce9e71c96432f225,calculation,There are 1000−n slice weights above slice n. Conservation of pressure times length gives ℓₙ=35000/(1000−n). The first and last finite lengths have ratio 1/999.
+1,1016,2,d71c8d41774b8ed9,calculation,There are 1000−n slice weights above slice n. Conservation of pressure times length gives ℓₙ=35000/(1000−n). The first and last finite lengths have ratio 1/999.
+1,1019,1,b5422344a93ba221,given,"These are scale inputs. Cancel g from the mercury and air weights. A 30-inch column and ratio 14,000 give 35,000 feet and 35 feet per initial slice."
+1,1020,1,cfe176f42eff01e6,calculation,There are 1000−n slice weights above slice n. Conservation of pressure times length gives ℓₙ=35000/(1000−n). The first and last finite lengths have ratio 1/999.
+1,1020,3,c9b4e74220eb60cd,calculation,There are 1000−n slice weights above slice n. Conservation of pressure times length gives ℓₙ=35000/(1000−n). The first and last finite lengths have ratio 1/999.
+1,1020,4,7a9c28dc690a1dc5,calculation,There are 1000−n slice weights above slice n. Conservation of pressure times length gives ℓₙ=35000/(1000−n). The first and last finite lengths have ratio 1/999.
+1,1023,1,1777a5d08997a9b2,calculation,For n=N the remaining load is zero. The finite formula is singular there. Approach zero pressure from above to see the divergence.
+1,1026,1,3cb288b5be8ff661,calculation,"At fixed temperature set ρ=ρ₀p/p₀. Multiply the hydrostatic equation by exp(z/H₀), with H₀=p₀/(ρ₀g). Its product derivative vanishes. The base value determines the positive solution. Taking a pressure ratio cancels p₀."
+1,1029,1,4d725b4e29e53c2d,calculation,"At fixed temperature set ρ=ρ₀p/p₀. Multiply the hydrostatic equation by exp(z/H₀), with H₀=p₀/(ρ₀g). Its product derivative vanishes. The base value determines the positive solution. Taking a pressure ratio cancels p₀."
+1,1038,1,9ccca58aa0bb1f8a,given,"These are scale inputs. Cancel g from the mercury and air weights. A 30-inch column and ratio 14,000 give 35,000 feet and 35 feet per initial slice."
+1,1041,1,fa14de2b11ca7beb,calculation,"At fixed temperature set ρ=ρ₀p/p₀. Multiply the hydrostatic equation by exp(z/H₀), with H₀=p₀/(ρ₀g). Its product derivative vanishes. The base value determines the positive solution. Taking a pressure ratio cancels p₀."
+1,1049,1,0d621c7422748625,calculation,"At fixed temperature set ρ=ρ₀p/p₀. Multiply the hydrostatic equation by exp(z/H₀), with H₀=p₀/(ρ₀g). Its product derivative vanishes. The base value determines the positive solution. Taking a pressure ratio cancels p₀."
+1,1060,1,25ca03f0c9c6bcea,calculation,"At fixed temperature set ρ=ρ₀p/p₀. Multiply the hydrostatic equation by exp(z/H₀), with H₀=p₀/(ρ₀g). Its product derivative vanishes. The base value determines the positive solution. Taking a pressure ratio cancels p₀."
+1,1061,1,1429523cc45b491d,calculation,"At fixed temperature set ρ=ρ₀p/p₀. Multiply the hydrostatic equation by exp(z/H₀), with H₀=p₀/(ρ₀g). Its product derivative vanishes. The base value determines the positive solution. Taking a pressure ratio cancels p₀."
+1,1061,2,4b7b8db8f3d9ef5b,given,"These are scale inputs. Cancel g from the mercury and air weights. A 30-inch column and ratio 14,000 give 35,000 feet and 35 feet per initial slice."
+1,1061,3,e7bd4e950a8d0d44,given,"These are scale inputs. Cancel g from the mercury and air weights. A 30-inch column and ratio 14,000 give 35,000 feet and 35 feet per initial slice."
 1,1061,4,0da5d8c182e7ced0,calculation,"Use the stated density ratio of 14,000 and twelve inches per foot."
-1,1063,1,34e89929f151050c,open,context
-1,1063,2,cb13b563337aa5ac,open,equation
-1,1064,1,e1b62c701739a00a,open,context
-1,1065,1,cac425dc930d891d,open,context
-1,1065,2,38c0abe7c007d365,open,context
-1,1068,1,4364e0b027a313c9,open,context
-1,1069,1,27822e92c0ffa142,open,symbol
-1,1070,1,0fc31c995c689831,open,context
-1,1073,1,b66553e34f823f0f,open,notation
-1,1073,2,91df484a5edc8353,open,value
-1,1074,1,0394caa0f1f1c546,open,value
+1,1063,1,34e89929f151050c,calculation,"At fixed temperature set ρ=ρ₀p/p₀. Multiply the hydrostatic equation by exp(z/H₀), with H₀=p₀/(ρ₀g). Its product derivative vanishes. The base value determines the positive solution. Taking a pressure ratio cancels p₀."
+1,1063,2,cb13b563337aa5ac,calculation,"At fixed temperature set ρ=ρ₀p/p₀. Multiply the hydrostatic equation by exp(z/H₀), with H₀=p₀/(ρ₀g). Its product derivative vanishes. The base value determines the positive solution. Taking a pressure ratio cancels p₀."
+1,1064,1,e1b62c701739a00a,calculation,"At fixed temperature set ρ=ρ₀p/p₀. Multiply the hydrostatic equation by exp(z/H₀), with H₀=p₀/(ρ₀g). Its product derivative vanishes. The base value determines the positive solution. Taking a pressure ratio cancels p₀."
+1,1065,1,cac425dc930d891d,calculation,"At fixed temperature set ρ=ρ₀p/p₀. Multiply the hydrostatic equation by exp(z/H₀), with H₀=p₀/(ρ₀g). Its product derivative vanishes. The base value determines the positive solution. Taking a pressure ratio cancels p₀."
+1,1065,2,38c0abe7c007d365,calculation,"At fixed temperature set ρ=ρ₀p/p₀. Multiply the hydrostatic equation by exp(z/H₀), with H₀=p₀/(ρ₀g). Its product derivative vanishes. The base value determines the positive solution. Taking a pressure ratio cancels p₀."
+1,1068,1,4364e0b027a313c9,calculation,"At fixed temperature set ρ=ρ₀p/p₀. Multiply the hydrostatic equation by exp(z/H₀), with H₀=p₀/(ρ₀g). Its product derivative vanishes. The base value determines the positive solution. Taking a pressure ratio cancels p₀."
+1,1069,1,27822e92c0ffa142,calculation,"At fixed temperature set ρ=ρ₀p/p₀. Multiply the hydrostatic equation by exp(z/H₀), with H₀=p₀/(ρ₀g). Its product derivative vanishes. The base value determines the positive solution. Taking a pressure ratio cancels p₀."
+1,1070,1,0fc31c995c689831,calculation,"At fixed temperature set ρ=ρ₀p/p₀. Multiply the hydrostatic equation by exp(z/H₀), with H₀=p₀/(ρ₀g). Its product derivative vanishes. The base value determines the positive solution. Taking a pressure ratio cancels p₀."
+1,1073,1,b66553e34f823f0f,given,"These are scale inputs. Cancel g from the mercury and air weights. A 30-inch column and ratio 14,000 give 35,000 feet and 35 feet per initial slice."
+1,1073,2,91df484a5edc8353,given,"These are scale inputs. Cancel g from the mercury and air weights. A 30-inch column and ratio 14,000 give 35,000 feet and 35 feet per initial slice."
+1,1074,1,0394caa0f1f1c546,given,"These are scale inputs. Cancel g from the mercury and air weights. A 30-inch column and ratio 14,000 give 35,000 feet and 35 feet per initial slice."
 1,1079,1,3f8fa4b74a6e75b0,calculation,"With ρg = p/H₀ and the isothermal exponential profile, integrate from z to infinity. The upper boundary term vanishes for H₀ positive."
 1,1079,2,e94f12f1d7c7b54b,calculation,"With ρg = p/H₀ and the isothermal exponential profile, integrate from z to infinity. The upper boundary term vanishes for H₀ positive."
-1,1084,1,4b74a8f88782a1af,open,fragment
+1,1084,1,4b74a8f88782a1af,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
 1,1084,2,d709ee334d11e260,index,This sign sets an index inside a TeX subscript or superscript. Inspect the enclosing expression separately.
-1,1086,1,1c581832bafea397,open,value
-1,1088,1,1405bbd50b6f471d,open,symbol
-1,1094,1,2352ececba8f7276,open,symbol
-1,1095,1,f31b029a1394934c,open,function
-1,1096,1,eb2682aaa7a036ce,open,function
-1,1097,1,7c6e4ea70c3487e9,open,value
-1,1098,1,9590646f6e76f52d,open,context
-1,1099,1,01a30ebbfc57ccfb,open,context
+1,1086,1,1c581832bafea397,calculation,There are 1000−n slice weights above slice n. Conservation of pressure times length gives ℓₙ=35000/(1000−n). The first and last finite lengths have ratio 1/999.
+1,1088,1,1405bbd50b6f471d,calculation,There are 1000−n slice weights above slice n. Conservation of pressure times length gives ℓₙ=35000/(1000−n). The first and last finite lengths have ratio 1/999.
+1,1094,1,2352ececba8f7276,calculation,"Set t=1/k. Both log differences vanish at zero. Their derivatives are t/(1+t)² and t/(1+t), positive for t>0. Hence 1/(k+1)<ln(1+1/k)<1/k. Summation telescopes."
+1,1095,1,f31b029a1394934c,calculation,"Set t=1/k. Both log differences vanish at zero. Their derivatives are t/(1+t)² and t/(1+t), positive for t>0. Hence 1/(k+1)<ln(1+1/k)<1/k. Summation telescopes."
+1,1096,1,eb2682aaa7a036ce,calculation,"Set t=1/k. Both log differences vanish at zero. Their derivatives are t/(1+t)² and t/(1+t), positive for t>0. Hence 1/(k+1)<ln(1+1/k)<1/k. Summation telescopes."
+1,1097,1,7c6e4ea70c3487e9,calculation,"Set t=1/k. Both log differences vanish at zero. Their derivatives are t/(1+t)² and t/(1+t), positive for t>0. Hence 1/(k+1)<ln(1+1/k)<1/k. Summation telescopes."
+1,1098,1,9590646f6e76f52d,calculation,"Set t=1/k. Both log differences vanish at zero. Their derivatives are t/(1+t)² and t/(1+t), positive for t>0. Hence 1/(k+1)<ln(1+1/k)<1/k. Summation telescopes."
+1,1099,1,01a30ebbfc57ccfb,calculation,"Set t=1/k. Both log differences vanish at zero. Their derivatives are t/(1+t)² and t/(1+t), positive for t>0. Hence 1/(k+1)<ln(1+1/k)<1/k. Summation telescopes."
 1,1110,1,d51945de604d105f,calculation,Put k = N−j in the layer sum for j from 1 to n. Reversing the order gives N−n through N−1 and exactly n terms. Multiply the sum of reciprocals by H₀.
 1,1110,2,daacd4a792df6ab5,calculation,Put k = N−j in the layer sum for j from 1 to n. Reversing the order gives N−n through N−1 and exactly n terms. Multiply the sum of reciprocals by H₀.
 1,1111,1,0b6d39b17ad7b5d6,calculation,"For the stated example, sum reciprocals from 500 to 999 exactly, then multiply by 35,000. The height is 24,277.66007… ft."
 1,1112,1,adb00b59dd5ba841,calculation,"For the stated example, sum reciprocals from 500 to 999 exactly, then multiply by 35,000. The height is 24,277.66007… ft."
 1,1113,1,c2bf26b4563057cd,calculation,"For the stated example, sum reciprocals from 500 to 999 exactly, then multiply by 35,000. The height is 24,277.66007… ft."
-1,1114,1,abb22d78f0195111,open,function
+1,1114,1,abb22d78f0195111,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
 1,1115,1,1c5a92de5cf78f85,calculation,Put k = N−j in the layer sum for j from 1 to n. Reversing the order gives N−n through N−1 and exactly n terms. Multiply the sum of reciprocals by H₀.
 1,1116,1,16a722af2e147794,calculation,Put k = N−j in the layer sum for j from 1 to n. Reversing the order gives N−n through N−1 and exactly n terms. Multiply the sum of reciprocals by H₀.
 1,1122,1,d51945de604d105f,calculation,Put k = N−j in the layer sum for j from 1 to n. Reversing the order gives N−n through N−1 and exactly n terms. Multiply the sum of reciprocals by H₀.
@@ -352,334 +352,334 @@ chapter,span,pair,source,finding,evidence
 1,1130,2,1a30eb7171a51ae0,calculation,The consecutive reciprocals cancel. Let a = N−n > 0. The surviving difference is n/[a(a+n)]. Its value at n = N/2 is 1/N before multiplying by H₀.
 1,1130,3,1372ebabfb8ed0e2,calculation,The consecutive reciprocals cancel. Let a = N−n > 0. The surviving difference is n/[a(a+n)]. Its value at n = N/2 is 1/N before multiplying by H₀.
 1,1133,1,02c35b13db64770e,calculation,The consecutive reciprocals cancel. Let a = N−n > 0. The surviving difference is n/[a(a+n)]. Its value at n = N/2 is 1/N before multiplying by H₀.
-1,1141,1,02c35b13db64770e,open,context
-1,1142,1,0b6d39b17ad7b5d6,open,value
-1,1143,1,b5422344a93ba221,open,context
-1,1144,1,adb7c22e74db67c6,open,symbol
-1,1145,1,bea002390396e096,open,value
-1,1146,1,b5ec6909944deb77,open,context
-1,1148,1,d7d5504d3f240c85,open,context
-1,1149,1,5b0e8e52b2b3a980,open,fragment
+1,1141,1,02c35b13db64770e,given,"These are scale inputs. Cancel g from the mercury and air weights. A 30-inch column and ratio 14,000 give 35,000 feet and 35 feet per initial slice."
+1,1142,1,0b6d39b17ad7b5d6,given,"These are scale inputs. Cancel g from the mercury and air weights. A 30-inch column and ratio 14,000 give 35,000 feet and 35 feet per initial slice."
+1,1143,1,b5422344a93ba221,given,"These are scale inputs. Cancel g from the mercury and air weights. A 30-inch column and ratio 14,000 give 35,000 feet and 35 feet per initial slice."
+1,1144,1,adb7c22e74db67c6,calculation,For n=N the remaining load is zero. The finite formula is singular there. Approach zero pressure from above to see the divergence.
+1,1145,1,bea002390396e096,calculation,For n=N the remaining load is zero. The finite formula is singular there. Approach zero pressure from above to see the divergence.
+1,1146,1,b5ec6909944deb77,calculation,For n=N the remaining load is zero. The finite formula is singular there. Approach zero pressure from above to see the divergence.
+1,1148,1,d7d5504d3f240c85,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
+1,1149,1,5b0e8e52b2b3a980,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
 1,1149,2,c06d3bc12147ba1d,index,This sign sets an index inside a TeX subscript or superscript. Inspect the enclosing expression separately.
-1,1153,1,0b6d39b17ad7b5d6,open,value
-1,1154,1,ee01779fc4e5a1e9,open,value
-1,1155,1,a2399a5e8bf68303,open,fragment
-1,1157,1,d9deaa9d9660716a,open,calculus
-1,1157,2,a7f2f42db6ab185e,open,symbol
-1,1157,3,9660705332f09290,open,context
-1,1159,1,95c99a01a9f3347a,open,symbol
-1,1161,1,1777a5d08997a9b2,open,value
-1,1162,1,5e934e2496429991,open,symbol
-1,1163,1,716b705941511c2c,open,fragment
+1,1153,1,0b6d39b17ad7b5d6,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
+1,1154,1,ee01779fc4e5a1e9,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
+1,1155,1,a2399a5e8bf68303,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
+1,1157,1,d9deaa9d9660716a,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
+1,1157,2,a7f2f42db6ab185e,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
+1,1157,3,9660705332f09290,calculation,"At fixed temperature set ρ=ρ₀p/p₀. Multiply the hydrostatic equation by exp(z/H₀), with H₀=p₀/(ρ₀g). Its product derivative vanishes. The base value determines the positive solution. Taking a pressure ratio cancels p₀."
+1,1159,1,95c99a01a9f3347a,calculation,For n=N the remaining load is zero. The finite formula is singular there. Approach zero pressure from above to see the divergence.
+1,1161,1,1777a5d08997a9b2,calculation,For n=N the remaining load is zero. The finite formula is singular there. Approach zero pressure from above to see the divergence.
+1,1162,1,5e934e2496429991,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
+1,1163,1,716b705941511c2c,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
 1,1163,2,6259064580a3939d,index,This sign sets an index inside a TeX subscript or superscript. Inspect the enclosing expression separately.
-1,1163,3,153e86d1a2ec4c14,open,fragment
-1,1166,1,4ae853be272f40fc,open,value
-1,1172,1,1fda964d95021ddc,open,value
-1,1173,1,078f9140af6be465,open,value
-1,1174,1,0b6d39b17ad7b5d6,open,value
-1,1179,1,50b34c124a97fa4e,open,context
-1,1180,1,adb00b59dd5ba841,open,value
-1,1181,1,bcdd1d8046f393dc,open,value
-1,1191,1,1777a5d08997a9b2,open,value
-1,1197,1,bdae52e0f8908ca2,open,function
-1,1198,1,a40691bee90efe85,open,symbol
-1,1199,1,1777a5d08997a9b2,open,value
-1,1201,1,f60c54fbb78e2719,open,context
-1,1202,1,085a3b56235af827,open,value
-1,1203,1,a6499a5d5447a66f,open,value
-1,1204,1,5a8b4a3c9da1eb78,open,function
-1,1207,1,51b9a9ffabdeb7ff,open,equation
-1,1208,1,b7d1c3fddf4b951b,open,fragment
+1,1163,3,153e86d1a2ec4c14,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
+1,1166,1,4ae853be272f40fc,calculation,"Set t=1/k. Both log differences vanish at zero. Their derivatives are t/(1+t)² and t/(1+t), positive for t>0. Hence 1/(k+1)<ln(1+1/k)<1/k. Summation telescopes."
+1,1172,1,1fda964d95021ddc,calculation,At one million slices use the digamma identity Hₙ₋₁=ψ(n)+γ. The resulting height rounds to 503745 feet.
+1,1173,1,078f9140af6be465,given,"These are scale inputs. Cancel g from the mercury and air weights. A 30-inch column and ratio 14,000 give 35,000 feet and 35 feet per initial slice."
+1,1174,1,0b6d39b17ad7b5d6,given,"These are scale inputs. Cancel g from the mercury and air weights. A 30-inch column and ratio 14,000 give 35,000 feet and 35 feet per initial slice."
+1,1179,1,50b34c124a97fa4e,calculation,"At fixed temperature set ρ=ρ₀p/p₀. Multiply the hydrostatic equation by exp(z/H₀), with H₀=p₀/(ρ₀g). Its product derivative vanishes. The base value determines the positive solution. Taking a pressure ratio cancels p₀."
+1,1180,1,adb00b59dd5ba841,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
+1,1181,1,bcdd1d8046f393dc,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
+1,1191,1,1777a5d08997a9b2,calculation,For n=N the remaining load is zero. The finite formula is singular there. Approach zero pressure from above to see the divergence.
+1,1197,1,bdae52e0f8908ca2,calculation,"Set t=1/k. Both log differences vanish at zero. Their derivatives are t/(1+t)² and t/(1+t), positive for t>0. Hence 1/(k+1)<ln(1+1/k)<1/k. Summation telescopes."
+1,1198,1,a40691bee90efe85,calculation,"Set t=1/k. Both log differences vanish at zero. Their derivatives are t/(1+t)² and t/(1+t), positive for t>0. Hence 1/(k+1)<ln(1+1/k)<1/k. Summation telescopes."
+1,1199,1,1777a5d08997a9b2,calculation,For n=N the remaining load is zero. The finite formula is singular there. Approach zero pressure from above to see the divergence.
+1,1201,1,f60c54fbb78e2719,calculation,There are 1000−n slice weights above slice n. Conservation of pressure times length gives ℓₙ=35000/(1000−n). The first and last finite lengths have ratio 1/999.
+1,1202,1,085a3b56235af827,calculation,"Set t=1/k. Both log differences vanish at zero. Their derivatives are t/(1+t)² and t/(1+t), positive for t>0. Hence 1/(k+1)<ln(1+1/k)<1/k. Summation telescopes."
+1,1203,1,a6499a5d5447a66f,calculation,"Set t=1/k. Both log differences vanish at zero. Their derivatives are t/(1+t)² and t/(1+t), positive for t>0. Hence 1/(k+1)<ln(1+1/k)<1/k. Summation telescopes."
+1,1204,1,5a8b4a3c9da1eb78,calculation,"Set t=1/k. Both log differences vanish at zero. Their derivatives are t/(1+t)² and t/(1+t), positive for t>0. Hence 1/(k+1)<ln(1+1/k)<1/k. Summation telescopes."
+1,1207,1,51b9a9ffabdeb7ff,calculation,"Set t=1/k. Both log differences vanish at zero. Their derivatives are t/(1+t)² and t/(1+t), positive for t>0. Hence 1/(k+1)<ln(1+1/k)<1/k. Summation telescopes."
+1,1208,1,b7d1c3fddf4b951b,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
 1,1208,2,ad1c3ea433097d37,index,This sign sets an index inside a TeX subscript or superscript. Inspect the enclosing expression separately.
-1,1208,3,949c92de4ca6ec87,open,fragment
-1,1208,4,7a9106975bbe45e9,open,notation
-1,1208,5,be8ad60903cd8e70,open,context
-1,1209,1,1777a5d08997a9b2,open,value
+1,1208,3,949c92de4ca6ec87,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
+1,1208,4,7a9106975bbe45e9,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
+1,1208,5,be8ad60903cd8e70,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
+1,1209,1,1777a5d08997a9b2,calculation,For n=N the remaining load is zero. The finite formula is singular there. Approach zero pressure from above to see the divergence.
 1,1211,1,b80511e7e651e703,given,The stated apothecaries’ weights imply eight drachms per ounce and three scruples per drachm.
 1,1211,2,26732c93c5ed0f87,given,The stated apothecaries’ weights imply eight drachms per ounce and three scruples per drachm.
 1,1211,3,6d73b8177f703611,given,The stated apothecaries’ weights imply eight drachms per ounce and three scruples per drachm.
-1,1216,1,ebb6318d8ae1c378,open,equation
-1,1216,2,7d81b8b2e55edbc7,open,symbol
+1,1216,1,ebb6318d8ae1c378,calculation,The relative change is the final-to-initial mass ratio minus one. Multiply by 100 to recover the percentages.
+1,1216,2,7d81b8b2e55edbc7,calculation,The relative change is the final-to-initial mass ratio minus one. Multiply by 100 to recover the percentages.
 1,1223,1,689b68b9da5bd653,calculation,Combine the grain terms separately.
 1,1236,1,c0460d1a208b4d69,calculation,Convert the lower endpoint to percent. Computed value 0.4687500000000.
-1,1236,2,a8d7fe2f0fcdf760,open,fragment
+1,1236,2,a8d7fe2f0fcdf760,calculation,The relative change is the final-to-initial mass ratio minus one. Multiply by 100 to recover the percentages.
 1,1236,3,4ba296454edd70b6,calculation,Convert the lower endpoint to percent. Computed value 0.2334630350195.
-1,1236,4,367f45550c603392,open,fragment
-1,1236,6,c607828e3878e681,open,fragment
-1,1250,1,4d38579a9466e31b,open,equation
-1,1250,2,5c5f368b5894c152,open,equation
-1,1250,3,b874414955c34960,open,symbol
+1,1236,4,367f45550c603392,calculation,The relative change is the final-to-initial mass ratio minus one. Multiply by 100 to recover the percentages.
+1,1236,6,c607828e3878e681,calculation,The relative change is the final-to-initial mass ratio minus one. Multiply by 100 to recover the percentages.
+1,1250,1,4d38579a9466e31b,calculation,By conservation the increment is u+a. A measured vessel difference u separates the contributions. The alternatives a=0 and u=0 give different vessel readings.
+1,1250,2,5c5f368b5894c152,calculation,By conservation the increment is u+a. A measured vessel difference u separates the contributions. The alternatives a=0 and u=0 give different vessel readings.
+1,1250,3,b874414955c34960,calculation,By conservation the increment is u+a. A measured vessel difference u separates the contributions. The alternatives a=0 and u=0 give different vessel readings.
 1,1250,4,0f17ae811737bd48,combination,"1250.3, 1250.2 → (-1) × [1250.3] + (-1) × [1250.2]"
-1,1253,1,79abe5473be77fcb,open,context
-1,1256,1,9d45db2a93e2a9e1,open,value
-1,1257,1,84823bf89fe47ed5,open,value
-1,1258,1,95669edb59c596a1,open,equation
-1,1268,1,d5158aef643e29e0,open,symbol
-1,1269,1,d1ab9aafcc6e6b98,open,symbol
-1,1270,1,58602849c334c3cd,open,symbol
+1,1253,1,79abe5473be77fcb,calculation,By conservation the increment is u+a. A measured vessel difference u separates the contributions. The alternatives a=0 and u=0 give different vessel readings.
+1,1256,1,9d45db2a93e2a9e1,calculation,By conservation the increment is u+a. A measured vessel difference u separates the contributions. The alternatives a=0 and u=0 give different vessel readings.
+1,1257,1,84823bf89fe47ed5,calculation,By conservation the increment is u+a. A measured vessel difference u separates the contributions. The alternatives a=0 and u=0 give different vessel readings.
+1,1258,1,95669edb59c596a1,calculation,By conservation the increment is u+a. A measured vessel difference u separates the contributions. The alternatives a=0 and u=0 give different vessel readings.
+1,1268,1,d5158aef643e29e0,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1269,1,d1ab9aafcc6e6b98,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1270,1,58602849c334c3cd,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
 1,1271,1,a3ecbe0bc2a50a88,elimination,1282.2 → linear solution for p_0
 1,1272,1,a3ecbe0bc2a50a88,elimination,1282.2 → linear solution for p_0
-1,1273,1,64e1f17406131af4,open,notation
-1,1273,2,242c6017f6f89579,open,symbol
-1,1279,1,d1ab9aafcc6e6b98,open,symbol
-1,1282,3,bd8cf9e330f370e8,open,symbol
+1,1273,1,64e1f17406131af4,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1273,2,242c6017f6f89579,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1279,1,d1ab9aafcc6e6b98,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1282,3,bd8cf9e330f370e8,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
 1,1283,1,15a7eaaac69b3191,local,"1286.1, 1284.1 → 40.00000000000 vs 40.00000000000"
 1,1284,1,18e9758e9e3cd10e,local,"1286.1, 1283.1 → 1.000000000000 vs 1.000000000000"
 1,1285,1,8a6ad680d7249f81,evaluation_chain,Right side gives 12.50000000000. This agrees with the following value in pair 2.
-1,1291,1,3ee77c7c0c660a99,open,symbol
-1,1292,1,b329a489807dcfdb,open,value
-1,1293,1,cb84d413fbd63a8f,open,value
-1,1294,1,b329a489807dcfdb,open,value
-1,1297,1,cdda4b7b6253549a,open,value
+1,1291,1,3ee77c7c0c660a99,calculation,At 28 the polynomial factors as (h−14)(h−53). The second root exceeds the available length. Implicit differentiation gives 12½/39 at the first.
+1,1292,1,b329a489807dcfdb,calculation,At 28 the polynomial factors as (h−14)(h−53). The second root exceeds the available length. Implicit differentiation gives 12½/39 at the first.
+1,1293,1,cb84d413fbd63a8f,calculation,At 28 the polynomial factors as (h−14)(h−53). The second root exceeds the available length. Implicit differentiation gives 12½/39 at the first.
+1,1294,1,b329a489807dcfdb,calculation,At 28 the polynomial factors as (h−14)(h−53). The second root exceeds the available length. Implicit differentiation gives 12½/39 at the first.
+1,1297,1,cdda4b7b6253549a,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
 1,1297,3,bf5f2b04af8a1426,evaluation_chain,Right side gives 25.00000000000. This agrees with the following value in pair 4.
-1,1303,1,394a7d438c06dec6,open,value
-1,1303,2,97f73dc8d42d040f,open,value
-1,1303,3,929d06c9de597187,open,value
-1,1305,1,a3ecbe0bc2a50a88,open,value
-1,1306,1,78f711226c030cfb,open,symbol
-1,1308,1,cdda4b7b6253549a,open,value
-1,1309,1,b329a489807dcfdb,open,value
-1,1310,1,285de1c5519005a3,open,value
-1,1311,1,394a7d438c06dec6,open,value
-1,1312,1,97f73dc8d42d040f,open,value
-1,1313,1,929d06c9de597187,open,value
-1,1318,1,12f392b351849201,open,symbol
-1,1319,1,78f711226c030cfb,open,symbol
-1,1320,1,7efd26cc5cfdfec2,open,context
-1,1322,1,a3ecbe0bc2a50a88,open,value
-1,1324,1,a61bc53afaf4260c,open,context
-1,1326,1,aaf76e3fe75bf897,open,context
-1,1327,1,a3ecbe0bc2a50a88,open,value
-1,1337,1,ba77594251c97933,open,equation
-1,1338,1,4803cb0ca913c312,open,calculus
-1,1338,2,30b0fe345731e2bf,open,equation
+1,1303,1,394a7d438c06dec6,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1303,2,97f73dc8d42d040f,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1303,3,929d06c9de597187,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1305,1,a3ecbe0bc2a50a88,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1306,1,78f711226c030cfb,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1308,1,cdda4b7b6253549a,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1309,1,b329a489807dcfdb,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1310,1,285de1c5519005a3,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1311,1,394a7d438c06dec6,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1312,1,97f73dc8d42d040f,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1313,1,929d06c9de597187,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1318,1,12f392b351849201,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1319,1,78f711226c030cfb,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1320,1,7efd26cc5cfdfec2,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1322,1,a3ecbe0bc2a50a88,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1324,1,a61bc53afaf4260c,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1326,1,aaf76e3fe75bf897,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1327,1,a3ecbe0bc2a50a88,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1337,1,ba77594251c97933,calculation,At 28 the polynomial factors as (h−14)(h−53). The second root exceeds the available length. Implicit differentiation gives 12½/39 at the first.
+1,1338,1,4803cb0ca913c312,calculation,At 28 the polynomial factors as (h−14)(h−53). The second root exceeds the available length. Implicit differentiation gives 12½/39 at the first.
+1,1338,2,30b0fe345731e2bf,calculation,At 28 the polynomial factors as (h−14)(h−53). The second root exceeds the available length. Implicit differentiation gives 12½/39 at the first.
 1,1342,1,243bf8cbc758c2ce,local,"1328.1, 1339.1, 1340.1 → 2.000000000000 vs 2.000000000000"
-1,1349,1,ce7b2b84d8b08370,open,symbol
-1,1352,1,9a2c839ccbbdb722,open,context
-1,1356,1,c116e0d1afe24604,open,equation
-1,1358,1,9a2c839ccbbdb722,open,context
-1,1368,1,27c65f2343b637d9,open,equation
+1,1349,1,ce7b2b84d8b08370,calculation,At each compression check (28+h)V=336 and calculate depth as 12−V+h.
+1,1352,1,9a2c839ccbbdb722,calculation,At each compression check (28+h)V=336 and calculate depth as 12−V+h.
+1,1356,1,c116e0d1afe24604,calculation,At each compression check (28+h)V=336 and calculate depth as 12−V+h.
+1,1358,1,9a2c839ccbbdb722,calculation,At each compression check (28+h)V=336 and calculate depth as 12−V+h.
+1,1368,1,27c65f2343b637d9,calculation,Use V=L−d−h and initial length V(28−h)/28. The two cases need 27 3/7 and 12 pouces.
 1,1369,1,dd75b59283d04b83,combination,"1366.1, 1368.1 → (28 - h) × [1366.1] + (1) × [1368.1]"
-1,1372,1,3a64d95e0308a224,open,value
-1,1373,1,18e9758e9e3cd10e,open,value
-1,1374,1,f8b02b840722c4c5,open,value
-1,1381,1,5ea416587335e402,open,value
-1,1382,1,18e9758e9e3cd10e,open,value
-1,1383,1,97f73dc8d42d040f,open,value
-1,1384,1,2279a0b96d73ea91,open,value
+1,1372,1,3a64d95e0308a224,calculation,Use V=L−d−h and initial length V(28−h)/28. The two cases need 27 3/7 and 12 pouces.
+1,1373,1,18e9758e9e3cd10e,calculation,Use V=L−d−h and initial length V(28−h)/28. The two cases need 27 3/7 and 12 pouces.
+1,1374,1,f8b02b840722c4c5,calculation,Use V=L−d−h and initial length V(28−h)/28. The two cases need 27 3/7 and 12 pouces.
+1,1381,1,5ea416587335e402,calculation,Use V=L−d−h and initial length V(28−h)/28. The two cases need 27 3/7 and 12 pouces.
+1,1382,1,18e9758e9e3cd10e,calculation,Use V=L−d−h and initial length V(28−h)/28. The two cases need 27 3/7 and 12 pouces.
+1,1383,1,97f73dc8d42d040f,calculation,Use V=L−d−h and initial length V(28−h)/28. The two cases need 27 3/7 and 12 pouces.
+1,1384,1,2279a0b96d73ea91,calculation,Use V=L−d−h and initial length V(28−h)/28. The two cases need 27 3/7 and 12 pouces.
 1,1388,1,133d2a4bda7da27f,elimination,1389.1 → substitute for a_1 · zero residual
-1,1389,1,67f89a39db8987e9,open,context
-1,1391,1,e4750ad1b8cb340c,open,context
-1,1391,2,fc1f03523e61ba59,open,context
+1,1389,1,67f89a39db8987e9,calculation,"Cross multiplication after subtraction gives the negative of the original cross difference, for nonzero denominators."
+1,1391,1,e4750ad1b8cb340c,calculation,"Cross multiplication after subtraction gives the negative of the original cross difference, for nonzero denominators."
+1,1391,2,fc1f03523e61ba59,calculation,"Cross multiplication after subtraction gives the negative of the original cross difference, for nonzero denominators."
 1,1400,1,199f4bf0d2f0b192,local,"1402.1, 1401.1 → 25.00000000000 vs 25.00000000000"
 1,1401,1,18e9758e9e3cd10e,local,"1402.1, 1400.1 → 1.000000000000 vs 1.000000000000"
-1,1403,1,23fec1dd46a8335f,open,symbol
-1,1404,1,a76ed3d7dda2d3de,open,symbol
+1,1403,1,23fec1dd46a8335f,calculation,Cross multiplication gives (x+11)²=256. Only x=5 is positive. The length becomes 14 and the head 10.
+1,1404,1,a76ed3d7dda2d3de,calculation,Cross multiplication gives (x+11)²=256. Only x=5 is positive. The length becomes 14 and the head 10.
 1,1405,1,1698a1ac47b963a9,elimination,1410.1 → substitute for x · zero residual
-1,1406,1,34504c837d5975ba,open,value
-1,1407,1,f03bd8bb466de76c,open,symbol
-1,1408,1,f5b529c5bbf02874,open,symbol
-1,1409,1,298937bc1bacd449,open,value
+1,1406,1,34504c837d5975ba,calculation,Cross multiplication gives (x+11)²=256. Only x=5 is positive. The length becomes 14 and the head 10.
+1,1407,1,f03bd8bb466de76c,calculation,Cross multiplication gives (x+11)²=256. Only x=5 is positive. The length becomes 14 and the head 10.
+1,1408,1,f5b529c5bbf02874,calculation,Cross multiplication gives (x+11)²=256. Only x=5 is positive. The length becomes 14 and the head 10.
+1,1409,1,298937bc1bacd449,calculation,Cross multiplication gives (x+11)²=256. Only x=5 is positive. The length becomes 14 and the head 10.
 1,1410,1,ce3e3d0e35007cbe,elimination,1405.1 → substitute for h · zero residual
 1,1416,1,da727ae39f53a5b8,elimination,1429.1 → substitute for x · zero residual
-1,1417,1,87e408c7a9f3769c,open,equation
-1,1436,3,1c8a9cd6d9734794,open,equation
+1,1417,1,87e408c7a9f3769c,calculation,"Cross multiplication after subtraction gives the negative of the original cross difference, for nonzero denominators."
+1,1436,3,1c8a9cd6d9734794,calculation,Cross multiplication gives (x+11)²=256. Only x=5 is positive. The length becomes 14 and the head 10.
 1,1438,1,5fd87b762f287639,evaluation_chain,Right side gives 42.00000000000. This agrees with the following value in pair 2.
-1,1439,1,93295f93fad2c292,open,context
-1,1439,2,1520444ac4c8205e,open,context
-1,1439,3,1cf7de47ff95f925,open,context
-1,1439,4,bbbd852d0c419502,open,context
-1,1439,5,399979bb6f98212b,open,value
-1,1441,1,0991b5e1a11aa524,open,symbol
-1,1442,1,8d1422b723015faa,open,symbol
-1,1452,1,eb3da40e60259f11,open,context
-1,1453,1,9a96863b7ff3ea09,open,context
-1,1458,1,b5dc9edd25172c75,open,symbol
-1,1459,1,0dc6858c544ff3ba,open,symbol
+1,1439,1,93295f93fad2c292,calculation,Cross multiplication gives (x+11)²=256. Only x=5 is positive. The length becomes 14 and the head 10.
+1,1439,2,1520444ac4c8205e,calculation,Cross multiplication gives (x+11)²=256. Only x=5 is positive. The length becomes 14 and the head 10.
+1,1439,3,1cf7de47ff95f925,calculation,Cross multiplication gives (x+11)²=256. Only x=5 is positive. The length becomes 14 and the head 10.
+1,1439,4,bbbd852d0c419502,calculation,Cross multiplication gives (x+11)²=256. Only x=5 is positive. The length becomes 14 and the head 10.
+1,1439,5,399979bb6f98212b,calculation,Cross multiplication gives (x+11)²=256. Only x=5 is positive. The length becomes 14 and the head 10.
+1,1441,1,0991b5e1a11aa524,calculation,Write a=L−d and u=V₀. The quadratic has opposite-sign roots since the product is −28u. For 0<u≤a the endpoint values bracket the positive root. Thus 0≤a−V<28.
+1,1442,1,8d1422b723015faa,calculation,Write a=L−d and u=V₀. The quadratic has opposite-sign roots since the product is −28u. For 0<u≤a the endpoint values bracket the positive root. Thus 0≤a−V<28.
+1,1452,1,eb3da40e60259f11,calculation,Write a=L−d and u=V₀. The quadratic has opposite-sign roots since the product is −28u. For 0<u≤a the endpoint values bracket the positive root. Thus 0≤a−V<28.
+1,1453,1,9a96863b7ff3ea09,calculation,Write a=L−d and u=V₀. The quadratic has opposite-sign roots since the product is −28u. For 0<u≤a the endpoint values bracket the positive root. Thus 0≤a−V<28.
+1,1458,1,b5dc9edd25172c75,calculation,Write a=L−d and u=V₀. The quadratic has opposite-sign roots since the product is −28u. For 0<u≤a the endpoint values bracket the positive root. Thus 0≤a−V<28.
+1,1459,1,0dc6858c544ff3ba,calculation,Write a=L−d and u=V₀. The quadratic has opposite-sign roots since the product is −28u. For 0<u≤a the endpoint values bracket the positive root. Thus 0≤a−V<28.
 1,1462,1,638af7ee8293e8ed,local,"1449.1, 1465.1, 1463.1 → 24.00000000000 vs 24.00000000000"
 1,1463,1,02551c9357063a86,local,"1449.1, 1465.1, 1462.1 → 9.000000000000 vs 9.000000000000"
 1,1465,1,1664d5766aaf9d6c,evaluation_chain,Right side gives 14.00000000000. This agrees with the following value in pair 2.
-1,1467,1,a3ecbe0bc2a50a88,open,value
-1,1470,1,b732f1ba47f026ef,open,symbol
-1,1471,1,e206496f9e082963,open,symbol
-1,1478,3,7af37694661c992a,open,context
+1,1467,1,a3ecbe0bc2a50a88,calculation,"At rise w the length is L−w. Pressure conservation gives h=28w/(L−w). The depth derivative is 1+28L/(L−w)². Solving d=L gives the smaller root L+14−√(28L+196), or 6.5045 at L=20."
+1,1470,1,b732f1ba47f026ef,calculation,"At rise w the length is L−w. Pressure conservation gives h=28w/(L−w). The depth derivative is 1+28L/(L−w)². Solving d=L gives the smaller root L+14−√(28L+196), or 6.5045 at L=20."
+1,1471,1,e206496f9e082963,calculation,"At rise w the length is L−w. Pressure conservation gives h=28w/(L−w). The depth derivative is 1+28L/(L−w)². Solving d=L gives the smaller root L+14−√(28L+196), or 6.5045 at L=20."
+1,1478,3,7af37694661c992a,calculation,"At rise w the length is L−w. Pressure conservation gives h=28w/(L−w). The depth derivative is 1+28L/(L−w)². Solving d=L gives the smaller root L+14−√(28L+196), or 6.5045 at L=20."
 1,1479,1,6049071b42357d00,local,"1478.1, 1482.1, 1480.1 → 10.00000000000 vs 10.00000000000"
 1,1480,1,5e5d083a30ff5efd,local,"1478.2, 1483.1, 1482.1 → 1.000000000000 vs 1.000000000000"
-1,1484,1,3490a0dc835b9f37,open,value
-1,1486,1,676d31c3f88cadfd,open,symbol
-1,1487,1,5bb1371592167459,open,context
-1,1487,2,8407f22a2c347bbb,open,context
-1,1487,3,3e1affd43f643c40,open,equation
-1,1490,1,88708eaa3d3846a8,open,symbol
-1,1492,1,8b94716b5fdf530f,open,context
-1,1494,1,0b4fb0f363d76b56,open,context
-1,1495,1,5b7d577a7e1069c6,open,context
-1,1496,1,58b08104fbfd1946,open,context
-1,1496,2,738b93b9572cb1f6,open,equation
-1,1497,1,f4a9a6bc074ac5cf,open,context
+1,1484,1,3490a0dc835b9f37,calculation,"At standard 30 an added head of 30 halves the length for fixed initial reference. With moving head 30−(η−V), the quadratic changes sign from −η²/4 to 30η. At η=6 the positive root is √909−27."
+1,1486,1,676d31c3f88cadfd,calculation,"At standard 30 an added head of 30 halves the length for fixed initial reference. With moving head 30−(η−V), the quadratic changes sign from −η²/4 to 30η. At η=6 the positive root is √909−27."
+1,1487,1,5bb1371592167459,calculation,"At standard 30 an added head of 30 halves the length for fixed initial reference. With moving head 30−(η−V), the quadratic changes sign from −η²/4 to 30η. At η=6 the positive root is √909−27."
+1,1487,2,8407f22a2c347bbb,calculation,"At standard 30 an added head of 30 halves the length for fixed initial reference. With moving head 30−(η−V), the quadratic changes sign from −η²/4 to 30η. At η=6 the positive root is √909−27."
+1,1487,3,3e1affd43f643c40,calculation,"At standard 30 an added head of 30 halves the length for fixed initial reference. With moving head 30−(η−V), the quadratic changes sign from −η²/4 to 30η. At η=6 the positive root is √909−27."
+1,1490,1,88708eaa3d3846a8,calculation,"At standard 30 an added head of 30 halves the length for fixed initial reference. With moving head 30−(η−V), the quadratic changes sign from −η²/4 to 30η. At η=6 the positive root is √909−27."
+1,1492,1,8b94716b5fdf530f,calculation,"At standard 30 an added head of 30 halves the length for fixed initial reference. With moving head 30−(η−V), the quadratic changes sign from −η²/4 to 30η. At η=6 the positive root is √909−27."
+1,1494,1,0b4fb0f363d76b56,calculation,"At standard 30 an added head of 30 halves the length for fixed initial reference. With moving head 30−(η−V), the quadratic changes sign from −η²/4 to 30η. At η=6 the positive root is √909−27."
+1,1495,1,5b7d577a7e1069c6,calculation,"At standard 30 an added head of 30 halves the length for fixed initial reference. With moving head 30−(η−V), the quadratic changes sign from −η²/4 to 30η. At η=6 the positive root is √909−27."
+1,1496,1,58b08104fbfd1946,calculation,"At standard 30 an added head of 30 halves the length for fixed initial reference. With moving head 30−(η−V), the quadratic changes sign from −η²/4 to 30η. At η=6 the positive root is √909−27."
+1,1496,2,738b93b9572cb1f6,calculation,"At standard 30 an added head of 30 halves the length for fixed initial reference. With moving head 30−(η−V), the quadratic changes sign from −η²/4 to 30η. At η=6 the positive root is √909−27."
+1,1497,1,f4a9a6bc074ac5cf,calculation,"At standard 30 an added head of 30 halves the length for fixed initial reference. With moving head 30−(η−V), the quadratic changes sign from −η²/4 to 30η. At η=6 the positive root is √909−27."
 1,1497,2,ee906d82e3afa74f,calculation,"Expand the value at the midpoint. The residual is −η²/4, strictly negative for positive η."
-1,1498,1,4596bf6f905eac48,open,context
+1,1498,1,4596bf6f905eac48,calculation,"At standard 30 an added head of 30 halves the length for fixed initial reference. With moving head 30−(η−V), the quadratic changes sign from −η²/4 to 30η. At η=6 the positive root is √909−27."
 1,1505,1,bd8baa8d8178658b,local,"1511.1, 1518.1, 1517.1 → 1005.000000000 vs 1005.000000000"
 1,1506,1,ca67fda3b2020897,evaluation_chain,Right side gives 111.6666666667. This agrees with the following value in pair 2.
-1,1507,1,840fedabeb1cbf22,open,value
-1,1516,1,abbee6fcb74e36d1,open,context
+1,1507,1,840fedabeb1cbf22,calculation,With initial volume 335/3 and outer factor 1005 the zero-pressure equation reduces to 9y²+1005y−336=0. At y=⅓ the pressure residual is q and the column height is 335 lines. Its residual derivative is positive.
+1,1516,1,abbee6fcb74e36d1,calculation,With initial volume 335/3 and outer factor 1005 the zero-pressure equation reduces to 9y²+1005y−336=0. At y=⅓ the pressure residual is q and the column height is 335 lines. Its residual derivative is positive.
 1,1517,1,dfbc10fa967ee73d,local,"1511.1, 1505.1, 1518.1 → 0.3333333333333 vs 0.3333333333333"
-1,1519,1,893917c23f322be6,open,fragment
+1,1519,1,893917c23f322be6,calculation,With initial volume 335/3 and outer factor 1005 the zero-pressure equation reduces to 9y²+1005y−336=0. At y=⅓ the pressure residual is q and the column height is 335 lines. Its residual derivative is positive.
 1,1521,1,dfbc10fa967ee73d,local,"1511.1, 1505.1, 1518.1 → 0.3333333333333 vs 0.3333333333333"
-1,1522,1,aed82a4fba6df982,open,context
-1,1525,2,dfbc10fa967ee73d,open,value
+1,1522,1,aed82a4fba6df982,calculation,With initial volume 335/3 and outer factor 1005 the zero-pressure equation reduces to 9y²+1005y−336=0. At y=⅓ the pressure residual is q and the column height is 335 lines. Its residual derivative is positive.
+1,1525,2,dfbc10fa967ee73d,calculation,With initial volume 335/3 and outer factor 1005 the zero-pressure equation reduces to 9y²+1005y−336=0. At y=⅓ the pressure residual is q and the column height is 335 lines. Its residual derivative is positive.
 1,1525,3,ffad940599f6c4c0,evaluation_chain,Right side gives 335.0000000000. This agrees with the following value in pair 4.
-1,1526,1,dfbc10fa967ee73d,open,value
-1,1530,1,dfbc10fa967ee73d,open,value
-1,1535,1,c2a0f7a75563548b,open,equation
-1,1539,1,bf6aa0ab17b2ad3e,open,context
-1,1541,1,aca7a28c13a28492,open,context
-1,1544,1,f899c134a638fc41,open,context
-1,1544,2,c1cb2b28365cb375,open,context
-1,1548,1,7445e9bbe8b94fd9,open,fragment
+1,1526,1,dfbc10fa967ee73d,calculation,With initial volume 335/3 and outer factor 1005 the zero-pressure equation reduces to 9y²+1005y−336=0. At y=⅓ the pressure residual is q and the column height is 335 lines. Its residual derivative is positive.
+1,1530,1,dfbc10fa967ee73d,calculation,With initial volume 335/3 and outer factor 1005 the zero-pressure equation reduces to 9y²+1005y−336=0. At y=⅓ the pressure residual is q and the column height is 335 lines. Its residual derivative is positive.
+1,1535,1,c2a0f7a75563548b,calculation,With initial volume 335/3 and outer factor 1005 the zero-pressure equation reduces to 9y²+1005y−336=0. At y=⅓ the pressure residual is q and the column height is 335 lines. Its residual derivative is positive.
+1,1539,1,bf6aa0ab17b2ad3e,calculation,With initial volume 335/3 and outer factor 1005 the zero-pressure equation reduces to 9y²+1005y−336=0. At y=⅓ the pressure residual is q and the column height is 335 lines. Its residual derivative is positive.
+1,1541,1,aca7a28c13a28492,calculation,With initial volume 335/3 and outer factor 1005 the zero-pressure equation reduces to 9y²+1005y−336=0. At y=⅓ the pressure residual is q and the column height is 335 lines. Its residual derivative is positive.
+1,1544,1,f899c134a638fc41,calculation,With initial volume 335/3 and outer factor 1005 the zero-pressure equation reduces to 9y²+1005y−336=0. At y=⅓ the pressure residual is q and the column height is 335 lines. Its residual derivative is positive.
+1,1544,2,c1cb2b28365cb375,calculation,With initial volume 335/3 and outer factor 1005 the zero-pressure equation reduces to 9y²+1005y−336=0. At y=⅓ the pressure residual is q and the column height is 335 lines. Its residual derivative is positive.
+1,1548,1,7445e9bbe8b94fd9,calculation,Convert 27 pouces plus 6 or 8 lines to 330 and 332. For each use y=c/1005 and q=336a/(a+y)−c.
 1,1549,1,0a60404f3ee4c4b3,evaluation_chain,Right side gives 0.3283582089552. This agrees with the following value in pair 2.
-1,1550,1,8d09ee5f5eba03e1,open,value
-1,1551,1,dfe1acbb27007ec0,open,fragment
-1,1552,1,e19f21bbad7087b7,open,value
-1,1553,1,f7b447c59f17be75,open,value
-1,1554,1,1210d1e944ff08d2,open,context
-1,1554,2,fc745f51b158b3e4,open,symbol
-1,1554,3,eed4d53f0d6889da,open,context
-1,1554,4,4f0d12f93fb89b3d,open,symbol
-1,1554,5,e2a5a96468c513ae,open,notation
-1,1557,1,a5f846e4c3b4c5a0,open,equation
-1,1558,1,7a9023f00d5642b8,open,symbol
-1,1559,1,f6778b05dfe07b4b,open,value
-1,1561,1,f6778b05dfe07b4b,open,value
-1,1562,1,ad47a306da381051,open,value
-1,1563,1,feb2fbf9fa45181e,open,context
+1,1550,1,8d09ee5f5eba03e1,calculation,Convert 27 pouces plus 6 or 8 lines to 330 and 332. For each use y=c/1005 and q=336a/(a+y)−c.
+1,1551,1,dfe1acbb27007ec0,calculation,Convert 27 pouces plus 6 or 8 lines to 330 and 332. For each use y=c/1005 and q=336a/(a+y)−c.
+1,1552,1,e19f21bbad7087b7,calculation,Convert 27 pouces plus 6 or 8 lines to 330 and 332. For each use y=c/1005 and q=336a/(a+y)−c.
+1,1553,1,f7b447c59f17be75,calculation,Convert 27 pouces plus 6 or 8 lines to 330 and 332. For each use y=c/1005 and q=336a/(a+y)−c.
+1,1554,1,1210d1e944ff08d2,calculation,Convert 27 pouces plus 6 or 8 lines to 330 and 332. For each use y=c/1005 and q=336a/(a+y)−c.
+1,1554,2,fc745f51b158b3e4,calculation,Convert 27 pouces plus 6 or 8 lines to 330 and 332. For each use y=c/1005 and q=336a/(a+y)−c.
+1,1554,3,eed4d53f0d6889da,calculation,Convert 27 pouces plus 6 or 8 lines to 330 and 332. For each use y=c/1005 and q=336a/(a+y)−c.
+1,1554,4,4f0d12f93fb89b3d,calculation,Convert 27 pouces plus 6 or 8 lines to 330 and 332. For each use y=c/1005 and q=336a/(a+y)−c.
+1,1554,5,e2a5a96468c513ae,calculation,Convert 27 pouces plus 6 or 8 lines to 330 and 332. For each use y=c/1005 and q=336a/(a+y)−c.
+1,1557,1,a5f846e4c3b4c5a0,calculation,The correction c−y=1005y gives κ=1006. For zero added pressure solve κy(a+y)=336a using the positive root. Multiplying by κ gives the three heights.
+1,1558,1,7a9023f00d5642b8,calculation,The correction c−y=1005y gives κ=1006. For zero added pressure solve κy(a+y)=336a using the positive root. Multiplying by κ gives the three heights.
+1,1559,1,f6778b05dfe07b4b,calculation,The correction c−y=1005y gives κ=1006. For zero added pressure solve κy(a+y)=336a using the positive root. Multiplying by κ gives the three heights.
+1,1561,1,f6778b05dfe07b4b,calculation,The correction c−y=1005y gives κ=1006. For zero added pressure solve κy(a+y)=336a using the positive root. Multiplying by κ gives the three heights.
+1,1562,1,ad47a306da381051,calculation,The correction c−y=1005y gives κ=1006. For zero added pressure solve κy(a+y)=336a using the positive root. Multiplying by κ gives the three heights.
+1,1563,1,feb2fbf9fa45181e,calculation,The correction c−y=1005y gives κ=1006. For zero added pressure solve κy(a+y)=336a using the positive root. Multiplying by κ gives the three heights.
 1,1564,1,b6260a784b2a9a8c,local,"1557.1, 1565.1 → 0.3330029821074 vs 0.3330030000000"
-1,1566,1,cb0cca09a29a79c5,open,symbol
-1,1566,2,b8e6ad2fad122669,open,context
-1,1566,3,4f2c72c0fe9ea191,open,symbol
-1,1566,4,4e8f88c46fae8711,open,context
-1,1567,1,1f104909481e1403,open,value
-1,1568,1,7a89cd3c5c4e77e3,open,value
-1,1571,1,b329a489807dcfdb,open,value
-1,1572,1,97f73dc8d42d040f,open,value
-1,1573,1,b278bf18e0725972,open,value
-1,1574,1,108d3f88ddf5a5f7,open,notation
-1,1575,1,c07084b2f13b2b68,open,symbol
-1,1575,2,ddb05a430c5d1e71,open,notation
-1,1575,3,b278bf18e0725972,open,value
-1,1575,5,bb5b803c726cb73e,open,fragment
-1,1575,6,8b4ea1db3175155c,open,fragment
-1,1577,1,68511e337249b541,open,equation
-1,1578,1,577f8fd24a84512a,open,fragment
-1,1578,2,9442a6fa1d29ac94,open,symbol
-1,1578,3,47b7783a4ee3fdca,open,fragment
-1,1578,4,375b95187b15ca60,open,fragment
+1,1566,1,cb0cca09a29a79c5,calculation,The correction c−y=1005y gives κ=1006. For zero added pressure solve κy(a+y)=336a using the positive root. Multiplying by κ gives the three heights.
+1,1566,2,b8e6ad2fad122669,calculation,The correction c−y=1005y gives κ=1006. For zero added pressure solve κy(a+y)=336a using the positive root. Multiplying by κ gives the three heights.
+1,1566,3,4f2c72c0fe9ea191,calculation,The correction c−y=1005y gives κ=1006. For zero added pressure solve κy(a+y)=336a using the positive root. Multiplying by κ gives the three heights.
+1,1566,4,4e8f88c46fae8711,calculation,The correction c−y=1005y gives κ=1006. For zero added pressure solve κy(a+y)=336a using the positive root. Multiplying by κ gives the three heights.
+1,1567,1,1f104909481e1403,calculation,The correction c−y=1005y gives κ=1006. For zero added pressure solve κy(a+y)=336a using the positive root. Multiplying by κ gives the three heights.
+1,1568,1,7a89cd3c5c4e77e3,calculation,The correction c−y=1005y gives κ=1006. For zero added pressure solve κy(a+y)=336a using the positive root. Multiplying by κ gives the three heights.
+1,1571,1,b329a489807dcfdb,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1572,1,97f73dc8d42d040f,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1573,1,b278bf18e0725972,calculation,"At unchanged volume and temperature, the model makes pressure proportional to amount. Divide the two reported amount factors by Boyle’s final ratio 1881/466. This does not supply a pressure observation."
+1,1574,1,108d3f88ddf5a5f7,calculation,"At unchanged volume and temperature, the model makes pressure proportional to amount. Divide the two reported amount factors by Boyle’s final ratio 1881/466. This does not supply a pressure observation."
+1,1575,1,c07084b2f13b2b68,calculation,"At unchanged volume and temperature, the model makes pressure proportional to amount. Divide the two reported amount factors by Boyle’s final ratio 1881/466. This does not supply a pressure observation."
+1,1575,2,ddb05a430c5d1e71,calculation,"At unchanged volume and temperature, the model makes pressure proportional to amount. Divide the two reported amount factors by Boyle’s final ratio 1881/466. This does not supply a pressure observation."
+1,1575,3,b278bf18e0725972,calculation,"At unchanged volume and temperature, the model makes pressure proportional to amount. Divide the two reported amount factors by Boyle’s final ratio 1881/466. This does not supply a pressure observation."
+1,1575,5,bb5b803c726cb73e,calculation,"At unchanged volume and temperature, the model makes pressure proportional to amount. Divide the two reported amount factors by Boyle’s final ratio 1881/466. This does not supply a pressure observation."
+1,1575,6,8b4ea1db3175155c,calculation,"At unchanged volume and temperature, the model makes pressure proportional to amount. Divide the two reported amount factors by Boyle’s final ratio 1881/466. This does not supply a pressure observation."
+1,1577,1,68511e337249b541,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,1578,1,577f8fd24a84512a,calculation,"From the five reported lengths and heads, the pressure residuals in percent are −0.45, −2.21, −2.27, −0.87 and −1.10. Volume ratios range from 1.671 to 1.978."
+1,1578,2,9442a6fa1d29ac94,calculation,"From the five reported lengths and heads, the pressure residuals in percent are −0.45, −2.21, −2.27, −0.87 and −1.10. Volume ratios range from 1.671 to 1.978."
+1,1578,3,47b7783a4ee3fdca,calculation,"Rebuild 25 rows with four spaces per inch and initial pressure 233/8. The last volume is 3, predicted pressure 116½ and observed pressure 117 9/16. Only AA 14, 13 and 12 exceed 100 inches."
+1,1578,4,375b95187b15ca60,calculation,"Scan observed minus predicted pressures. The largest absolute error occurs at AA 12, largest relative error at 34 and sole negative error at 15. The reference row has zero error."
 1,1578,5,16257b629a0a25cd,calculation,At AA=12 subtract the mixed numbers in sixteenths.
-1,1578,6,34402e5e632606e4,open,context
-1,1578,7,c7126743854a2947,open,fragment
-1,1578,8,94e125b37b779eba,open,symbol
-1,1578,9,cca9bfc8eb19ec28,open,fragment
-1,1578,10,c25505028d35ee42,open,notation
-1,1578,11,e7e4ca99aef8d2e0,open,fragment
-1,1578,12,2f2632f32fc4de69,open,notation
-1,1578,13,b10f8c571e311ccc,open,fragment
-1,1578,14,9ed0cae53d5fa65d,open,value
-1,1579,1,adcf5247682ea668,open,equation
-1,1583,1,97804779fe043844,open,value
-1,1584,1,923f41964baaf05b,open,value
-1,1595,1,58602849c334c3cd,open,symbol
-1,1596,1,d1ab9aafcc6e6b98,open,symbol
-1,1601,1,d845b757df3dcf75,open,equation
-1,1601,2,351b560bf95ddd40,open,context
-1,1604,1,eb549684682939e4,open,context
-1,1605,1,9cc95f9868ecfba7,open,context
-1,1669,1,6ca63324be9c1737,open,context
-1,1676,1,12f392b351849201,open,symbol
-1,1677,1,3b884bcdb7cef5dd,open,context
-1,1712,1,91ef11f6125ab4c8,open,value
-1,1714,1,97804779fe043844,open,value
-1,1715,1,ea5d4fc44e156bf7,open,value
-1,1720,1,a3ecbe0bc2a50a88,open,value
+1,1578,6,34402e5e632606e4,calculation,"Scan observed minus predicted pressures. The largest absolute error occurs at AA 12, largest relative error at 34 and sole negative error at 15. The reference row has zero error."
+1,1578,7,c7126743854a2947,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,1578,8,94e125b37b779eba,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,1578,9,cca9bfc8eb19ec28,calculation,Read the 17 nonblank D entries with p₀=29¾ and V₀=1. Relative errors range from −5.46% at 5 to +34.45% at 32. With 1/16 for lengths and ⅛ for pressure only 28 and 32 exceed the bound.
+1,1578,10,c25505028d35ee42,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,1578,11,e7e4ca99aef8d2e0,calculation,Rebuild Hooke’s second series with p=29±h and prediction 696/V. Thirteen fifth-column entries match. The smallest ratio occurs at V=960 and the largest at V=13. All fifteen pass even with reference length fixed.
+1,1578,12,2f2632f32fc4de69,calculation,Rebuild Hooke’s second series with p=29±h and prediction 696/V. Thirteen fifth-column entries match. The smallest ratio occurs at V=960 and the largest at V=13. All fifteen pass even with reference length fixed.
+1,1578,13,b10f8c571e311ccc,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1578,14,9ed0cae53d5fa65d,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
+1,1579,1,adcf5247682ea668,calculation,The compression series starts at unit volume ratio. In Mariotte’s two tests take 28 as fixed and ¼ pouce for each measured length. The bounds are 0.67 and 0.6328 pouce.
+1,1583,1,97804779fe043844,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,1584,1,923f41964baaf05b,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,1595,1,58602849c334c3cd,calculation,Differentiate r=p₀±h−p₀V₀/V. The sum of absolute partial derivatives times input widths is the first-order bound. It need not bound higher-order changes.
+1,1596,1,d1ab9aafcc6e6b98,calculation,Differentiate r=p₀±h−p₀V₀/V. The sum of absolute partial derivatives times input widths is the first-order bound. It need not bound higher-order changes.
+1,1601,1,d845b757df3dcf75,calculation,Differentiate r=p₀±h−p₀V₀/V. The sum of absolute partial derivatives times input widths is the first-order bound. It need not bound higher-order changes.
+1,1601,2,351b560bf95ddd40,calculation,Differentiate r=p₀±h−p₀V₀/V. The sum of absolute partial derivatives times input widths is the first-order bound. It need not bound higher-order changes.
+1,1604,1,eb549684682939e4,calculation,Differentiate r=p₀±h−p₀V₀/V. The sum of absolute partial derivatives times input widths is the first-order bound. It need not bound higher-order changes.
+1,1605,1,9cc95f9868ecfba7,calculation,Differentiate r=p₀±h−p₀V₀/V. The sum of absolute partial derivatives times input widths is the first-order bound. It need not bound higher-order changes.
+1,1669,1,6ca63324be9c1737,calculation,Rebuild Hooke’s second series with p=29±h and prediction 696/V. Thirteen fifth-column entries match. The smallest ratio occurs at V=960 and the largest at V=13. All fifteen pass even with reference length fixed.
+1,1676,1,12f392b351849201,calculation,Differentiate r=p₀±h−p₀V₀/V. The sum of absolute partial derivatives times input widths is the first-order bound. It need not bound higher-order changes.
+1,1677,1,3b884bcdb7cef5dd,calculation,Differentiate r=p₀±h−p₀V₀/V. The sum of absolute partial derivatives times input widths is the first-order bound. It need not bound higher-order changes.
+1,1712,1,91ef11f6125ab4c8,calculation,Use the same-site Barlow run for the residual and the mountain-to-valley run for the prediction.
+1,1714,1,97804779fe043844,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,1715,1,ea5d4fc44e156bf7,calculation,Use p=30−h and V₀=1 for 19 rows. The first 12 products range from 29.04 to 30.22. All rows pass with half-unit reference uncertainty. Fixing V₀ leaves two exceptions at heads 26¾ and 27.
+1,1720,1,a3ecbe0bc2a50a88,calculation,"With 28 pouces as reference, subtract the head on expansion and add it on compression. At heads 14 and 7 the ratios are 2 and 4/3. Each measured product equals its initial product."
 1,1744,1,41a994d9756e6788,index,This sign sets an index inside a TeX subscript or superscript. Inspect the enclosing expression separately.
-1,1774,1,7a9023f00d5642b8,open,symbol
-1,1789,1,43b2e2ed9f690822,open,value
-1,1793,1,a2f8cbec493cc036,open,value
-1,1802,1,200d1e62d74259c3,open,equation
-1,1806,1,6029eb7b277708fe,open,symbol
-1,1807,1,929d06c9de597187,open,value
-1,1813,1,571ce3ed88f7840b,open,symbol
-1,1815,1,be4844578212d60f,open,value
-1,1816,1,921525d60b7d554f,open,value
-1,1822,1,0b6d39b17ad7b5d6,open,value
-1,1823,1,b5422344a93ba221,open,context
-1,1829,1,078f9140af6be465,open,value
-1,1831,1,fbf04ce267305e0b,open,value
-1,1834,1,d166aff4a8b08373,open,value
-1,1839,1,50989dbc21e5a314,open,symbol
-1,1840,1,dc86ecb7f44fb28d,open,value
-1,1847,1,786d1918bbb6ba33,open,context
+1,1774,1,7a9023f00d5642b8,calculation,The correction c−y=1005y gives κ=1006. For zero added pressure solve κy(a+y)=336a using the positive root. Multiplying by κ gives the three heights.
+1,1789,1,43b2e2ed9f690822,calculation,"Use ⅛ for the lengths and head, 1/32 for the standard. All 25 residuals lie inside the first-order bound. At V=6 the pressure estimate is 58.25 and |r|/b rounds to 0.2846."
+1,1793,1,a2f8cbec493cc036,calculation,"Use ⅛ for the lengths and head, 1/32 for the standard. All 25 residuals lie inside the first-order bound. At V=6 the pressure estimate is 58.25 and |r|/b rounds to 0.2846."
+1,1802,1,200d1e62d74259c3,calculation,"Use ⅛ for the lengths and head, 1/32 for the standard. All 25 residuals lie inside the first-order bound. At V=6 the pressure estimate is 58.25 and |r|/b rounds to 0.2846."
+1,1806,1,6029eb7b277708fe,calculation,At V=32 use V₀=1+ν. Subtract the first-order bound from the residual. The linear difference crosses zero at 5033/60791. The 1/16 adjustment falls short.
+1,1807,1,929d06c9de597187,calculation,At V=32 use V₀=1+ν. Subtract the first-order bound from the residual. The linear difference crosses zero at 5033/60791. The 1/16 adjustment falls short.
+1,1813,1,571ce3ed88f7840b,calculation,At V=32 use V₀=1+ν. Subtract the first-order bound from the residual. The linear difference crosses zero at 5033/60791. The 1/16 adjustment falls short.
+1,1815,1,be4844578212d60f,calculation,Use the same-site Barlow run for the residual and the mountain-to-valley run for the prediction.
+1,1816,1,921525d60b7d554f,calculation,Use the same-site Barlow run for the residual and the mountain-to-valley run for the prediction.
+1,1822,1,0b6d39b17ad7b5d6,given,"These are scale inputs. Cancel g from the mercury and air weights. A 30-inch column and ratio 14,000 give 35,000 feet and 35 feet per initial slice."
+1,1823,1,b5422344a93ba221,given,"These are scale inputs. Cancel g from the mercury and air weights. A 30-inch column and ratio 14,000 give 35,000 feet and 35 feet per initial slice."
+1,1829,1,078f9140af6be465,given,"These are scale inputs. Cancel g from the mercury and air weights. A 30-inch column and ratio 14,000 give 35,000 feet and 35 feet per initial slice."
+1,1831,1,fbf04ce267305e0b,calculation,"At rise w the length is L−w. Pressure conservation gives h=28w/(L−w). The depth derivative is 1+28L/(L−w)². Solving d=L gives the smaller root L+14−√(28L+196), or 6.5045 at L=20."
+1,1834,1,d166aff4a8b08373,calculation,"At rise w the length is L−w. Pressure conservation gives h=28w/(L−w). The depth derivative is 1+28L/(L−w)². Solving d=L gives the smaller root L+14−√(28L+196), or 6.5045 at L=20."
+1,1839,1,50989dbc21e5a314,calculation,"At rise w the length is L−w. Pressure conservation gives h=28w/(L−w). The depth derivative is 1+28L/(L−w)². Solving d=L gives the smaller root L+14−√(28L+196), or 6.5045 at L=20."
+1,1840,1,dc86ecb7f44fb28d,calculation,"At standard 30 an added head of 30 halves the length for fixed initial reference. With moving head 30−(η−V), the quadratic changes sign from −η²/4 to 30η. At η=6 the positive root is √909−27."
+1,1847,1,786d1918bbb6ba33,calculation,"Use ⅛ for the lengths and head, 1/32 for the standard. All 25 residuals lie inside the first-order bound. At V=6 the pressure estimate is 58.25 and |r|/b rounds to 0.2846."
 1,1848,1,e549796e8dfcc20d,evaluation_chain,Right side gives 0.5625000000000. This agrees with the following value in pair 2.
-1,1849,1,b21ce7a131f557ef,open,value
-1,1852,1,87e078b85f84a9b3,open,equation
-1,1852,2,d10dc0f576fcec69,open,equation
-1,1852,3,ddc195668439329b,open,equation
-1,1853,1,200d1e62d74259c3,open,equation
+1,1849,1,b21ce7a131f557ef,calculation,"Use ⅛ for the lengths and head, 1/32 for the standard. All 25 residuals lie inside the first-order bound. At V=6 the pressure estimate is 58.25 and |r|/b rounds to 0.2846."
+1,1852,1,87e078b85f84a9b3,calculation,"Use ⅛ for the lengths and head, 1/32 for the standard. All 25 residuals lie inside the first-order bound. At V=6 the pressure estimate is 58.25 and |r|/b rounds to 0.2846."
+1,1852,2,d10dc0f576fcec69,calculation,"Use ⅛ for the lengths and head, 1/32 for the standard. All 25 residuals lie inside the first-order bound. At V=6 the pressure estimate is 58.25 and |r|/b rounds to 0.2846."
+1,1852,3,ddc195668439329b,calculation,"Use ⅛ for the lengths and head, 1/32 for the standard. All 25 residuals lie inside the first-order bound. At V=6 the pressure estimate is 58.25 and |r|/b rounds to 0.2846."
+1,1853,1,200d1e62d74259c3,calculation,"Use ⅛ for the lengths and head, 1/32 for the standard. All 25 residuals lie inside the first-order bound. At V=6 the pressure estimate is 58.25 and |r|/b rounds to 0.2846."
 1,1854,1,034563e6e4f54899,evaluation_chain,Right side gives 1.976562500000. This agrees with the following value in pair 2.
-1,1855,1,43f66fb6bdbf07c6,open,context
+1,1855,1,43f66fb6bdbf07c6,calculation,"Use ⅛ for the lengths and head, 1/32 for the standard. All 25 residuals lie inside the first-order bound. At V=6 the pressure estimate is 58.25 and |r|/b rounds to 0.2846."
 1,1862,1,dc8e61ce6c08bf5e,evaluation_chain,Right side gives 0.03413654618474. This agrees with the following value in pair 2.
-1,1866,1,6029eb7b277708fe,open,symbol
-1,1867,1,df33f02f346284d8,open,context
-1,1868,1,3d0b5a71fad6efee,open,context
-1,1869,1,87e078b85f84a9b3,open,equation
-1,1869,2,d10dc0f576fcec69,open,equation
-1,1869,3,13abe7e56da19e59,open,equation
-1,1870,1,9df14161fe851213,open,equation
-1,1872,1,e79263213bc82be9,open,context
-1,1875,1,5f00d51b3d03c1ee,open,context
-1,1877,1,08176f88438dd482,open,value
+1,1866,1,6029eb7b277708fe,calculation,At V=32 use V₀=1+ν. Subtract the first-order bound from the residual. The linear difference crosses zero at 5033/60791. The 1/16 adjustment falls short.
+1,1867,1,df33f02f346284d8,calculation,At V=32 use V₀=1+ν. Subtract the first-order bound from the residual. The linear difference crosses zero at 5033/60791. The 1/16 adjustment falls short.
+1,1868,1,3d0b5a71fad6efee,calculation,At V=32 use V₀=1+ν. Subtract the first-order bound from the residual. The linear difference crosses zero at 5033/60791. The 1/16 adjustment falls short.
+1,1869,1,87e078b85f84a9b3,calculation,At V=32 use V₀=1+ν. Subtract the first-order bound from the residual. The linear difference crosses zero at 5033/60791. The 1/16 adjustment falls short.
+1,1869,2,d10dc0f576fcec69,calculation,At V=32 use V₀=1+ν. Subtract the first-order bound from the residual. The linear difference crosses zero at 5033/60791. The 1/16 adjustment falls short.
+1,1869,3,13abe7e56da19e59,calculation,At V=32 use V₀=1+ν. Subtract the first-order bound from the residual. The linear difference crosses zero at 5033/60791. The 1/16 adjustment falls short.
+1,1870,1,9df14161fe851213,calculation,At V=32 use V₀=1+ν. Subtract the first-order bound from the residual. The linear difference crosses zero at 5033/60791. The 1/16 adjustment falls short.
+1,1872,1,e79263213bc82be9,calculation,At V=32 use V₀=1+ν. Subtract the first-order bound from the residual. The linear difference crosses zero at 5033/60791. The 1/16 adjustment falls short.
+1,1875,1,5f00d51b3d03c1ee,calculation,At V=32 use V₀=1+ν. Subtract the first-order bound from the residual. The linear difference crosses zero at 5033/60791. The 1/16 adjustment falls short.
+1,1877,1,08176f88438dd482,calculation,At V=32 use V₀=1+ν. Subtract the first-order bound from the residual. The linear difference crosses zero at 5033/60791. The 1/16 adjustment falls short.
 1,1878,1,a3099ddf4d082252,evaluation_chain,Right side gives 0.3203125000000. This agrees with the following value in pair 2.
-1,1879,1,619b17c50e5a4fa3,open,value
-1,1880,1,13176ec5441e09aa,open,value
-1,1881,1,0960db51c8919f99,open,value
-1,1882,1,de0f127589bd0b2f,open,value
-1,1883,1,c07f5aab6009df1c,open,context
-1,1886,1,f366839d35937cde,open,context
+1,1879,1,619b17c50e5a4fa3,calculation,At V=32 use V₀=1+ν. Subtract the first-order bound from the residual. The linear difference crosses zero at 5033/60791. The 1/16 adjustment falls short.
+1,1880,1,13176ec5441e09aa,calculation,At V=32 use V₀=1+ν. Subtract the first-order bound from the residual. The linear difference crosses zero at 5033/60791. The 1/16 adjustment falls short.
+1,1881,1,0960db51c8919f99,calculation,At V=32 use V₀=1+ν. Subtract the first-order bound from the residual. The linear difference crosses zero at 5033/60791. The 1/16 adjustment falls short.
+1,1882,1,de0f127589bd0b2f,calculation,At V=32 use V₀=1+ν. Subtract the first-order bound from the residual. The linear difference crosses zero at 5033/60791. The 1/16 adjustment falls short.
+1,1883,1,c07f5aab6009df1c,calculation,At V=32 use V₀=1+ν. Subtract the first-order bound from the residual. The linear difference crosses zero at 5033/60791. The 1/16 adjustment falls short.
+1,1886,1,f366839d35937cde,calculation,"Use AD=V, AE=V₀ and CD=pᵣ−h. Equating the pressure-volume products gives V=pₛV₀/(pᵣ−h). With one common standard and V>V₀, inversion gives p₀=Vh/(V−V₀)."
 1,1888,1,ad99fbe1f4251a4f,evaluation_chain,Right side gives 27.16238888889. This agrees with the following value in pair 2.
 1,1890,1,b142f1603bd3527c,evaluation_chain,Right side gives 28.52325648415. This agrees with the following value in pair 2.
-1,1891,1,fca26b66991ef0b2,open,context
+1,1891,1,fca26b66991ef0b2,calculation,Use the same-site Barlow run for the residual and the mountain-to-valley run for the prediction.
 1,1892,1,0edc6f16ec9f64f7,evaluation_chain,Right side gives -0.1233000000000. This agrees with the following value in pair 2.
-1,1895,1,d46c7b2bdafe2cb6,open,calculus
+1,1895,1,d46c7b2bdafe2cb6,calculation,Subtract the predicted pressure. Division by it gives the relative volume error. The derivative with respect to the final barometer reading is one.
 1,1896,1,07e6886221f38c45,evaluation_chain,Right side gives 1.280169564521. This agrees with the following value in pair 2.
-1,1897,1,e70c8ea4b6607028,open,context
-1,1901,1,ba6670ac57f489a9,open,context
-1,1902,1,65236f0bd1bec61c,open,context
-1,1903,1,955703173328bf3e,open,fragment
+1,1897,1,e70c8ea4b6607028,calculation,There are 1000−n slice weights above slice n. Conservation of pressure times length gives ℓₙ=35000/(1000−n). The first and last finite lengths have ratio 1/999.
+1,1901,1,ba6670ac57f489a9,calculation,There are 1000−n slice weights above slice n. Conservation of pressure times length gives ℓₙ=35000/(1000−n). The first and last finite lengths have ratio 1/999.
+1,1902,1,65236f0bd1bec61c,calculation,There are 1000−n slice weights above slice n. Conservation of pressure times length gives ℓₙ=35000/(1000−n). The first and last finite lengths have ratio 1/999.
+1,1903,1,955703173328bf3e,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
 1,1903,2,908653a88f2b537b,index,This sign sets an index inside a TeX subscript or superscript. Inspect the enclosing expression separately.
-1,1903,3,32b27a4c0ba4bbb2,open,fragment
-1,1904,1,d2de8a7cae29de02,open,function
-1,1906,1,5f0eec42d0572c75,open,context
-1,1907,1,2412a981ea85b27f,open,function
+1,1903,3,32b27a4c0ba4bbb2,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
+1,1904,1,d2de8a7cae29de02,calculation,"Accumulate exact reciprocal sums. At slices 500 and 900 subtract the first 499 and 99 terms from H₉₉₉. The final finite height is 261956 ft, or 261991 ft with the alternative indexing. The harmonic sum exceeds ln N by the integral comparison."
+1,1906,1,5f0eec42d0572c75,calculation,"At fixed temperature set ρ=ρ₀p/p₀. Multiply the hydrostatic equation by exp(z/H₀), with H₀=p₀/(ρ₀g). Its product derivative vanishes. The base value determines the positive solution. Taking a pressure ratio cancels p₀."
+1,1907,1,2412a981ea85b27f,calculation,"At fixed temperature set ρ=ρ₀p/p₀. Multiply the hydrostatic equation by exp(z/H₀), with H₀=p₀/(ρ₀g). Its product derivative vanishes. The base value determines the positive solution. Taking a pressure ratio cancels p₀."
 1,1911,1,86bd246f8a8ac485,calculation,"Integrate the exponential pressure drop over 1,000 ft at scale height 35,000 ft. Computed value 0.7999463490633."
 1,1922,1,4545978cb08b40a3,evaluation_chain,Right side gives 5.114877048604. This agrees with the following value in pair 2.
 1,1923,1,17e8573bc7401f31,evaluation_chain,Right side gives -21.11487704860. This agrees with the following value in pair 2.
 1,1929,1,95038500625e44cf,evaluation_chain,Right side gives 3.111111111111. This agrees with the following value in pair 2.
 1,1930,1,6bc8d5fdd5db62db,evaluation_chain,Right side gives 5.111111111111. This agrees with the following value in pair 2.
-1,1931,1,512fdca3159e54a8,open,context
-1,1932,1,fe3d3cf76e80de18,open,context
-1,1932,2,d4ef45fcf23fd233,open,context
-1,1936,1,50989dbc21e5a314,open,symbol
-1,1937,1,598ac16cf136e0ae,open,context
-1,1938,1,fa904d908bdcb88d,open,equation
-1,1939,1,ff9f86a9b68a7871,open,function
-1,1939,2,9c3ad1dd424012c8,open,function
-1,1941,1,fbf04ce267305e0b,open,value
-1,1942,1,c778f083b9a2fbe2,open,function
-1,1943,1,dc86ecb7f44fb28d,open,value
+1,1931,1,512fdca3159e54a8,calculation,"At rise w the length is L−w. Pressure conservation gives h=28w/(L−w). The depth derivative is 1+28L/(L−w)². Solving d=L gives the smaller root L+14−√(28L+196), or 6.5045 at L=20."
+1,1932,1,fe3d3cf76e80de18,calculation,"At rise w the length is L−w. Pressure conservation gives h=28w/(L−w). The depth derivative is 1+28L/(L−w)². Solving d=L gives the smaller root L+14−√(28L+196), or 6.5045 at L=20."
+1,1932,2,d4ef45fcf23fd233,calculation,"At rise w the length is L−w. Pressure conservation gives h=28w/(L−w). The depth derivative is 1+28L/(L−w)². Solving d=L gives the smaller root L+14−√(28L+196), or 6.5045 at L=20."
+1,1936,1,50989dbc21e5a314,calculation,"At rise w the length is L−w. Pressure conservation gives h=28w/(L−w). The depth derivative is 1+28L/(L−w)². Solving d=L gives the smaller root L+14−√(28L+196), or 6.5045 at L=20."
+1,1937,1,598ac16cf136e0ae,calculation,"At rise w the length is L−w. Pressure conservation gives h=28w/(L−w). The depth derivative is 1+28L/(L−w)². Solving d=L gives the smaller root L+14−√(28L+196), or 6.5045 at L=20."
+1,1938,1,fa904d908bdcb88d,calculation,"At rise w the length is L−w. Pressure conservation gives h=28w/(L−w). The depth derivative is 1+28L/(L−w)². Solving d=L gives the smaller root L+14−√(28L+196), or 6.5045 at L=20."
+1,1939,1,ff9f86a9b68a7871,calculation,"At rise w the length is L−w. Pressure conservation gives h=28w/(L−w). The depth derivative is 1+28L/(L−w)². Solving d=L gives the smaller root L+14−√(28L+196), or 6.5045 at L=20."
+1,1939,2,9c3ad1dd424012c8,calculation,"At rise w the length is L−w. Pressure conservation gives h=28w/(L−w). The depth derivative is 1+28L/(L−w)². Solving d=L gives the smaller root L+14−√(28L+196), or 6.5045 at L=20."
+1,1941,1,fbf04ce267305e0b,calculation,"At rise w the length is L−w. Pressure conservation gives h=28w/(L−w). The depth derivative is 1+28L/(L−w)². Solving d=L gives the smaller root L+14−√(28L+196), or 6.5045 at L=20."
+1,1942,1,c778f083b9a2fbe2,calculation,"At rise w the length is L−w. Pressure conservation gives h=28w/(L−w). The depth derivative is 1+28L/(L−w)². Solving d=L gives the smaller root L+14−√(28L+196), or 6.5045 at L=20."
+1,1943,1,dc86ecb7f44fb28d,calculation,"At standard 30 an added head of 30 halves the length for fixed initial reference. With moving head 30−(η−V), the quadratic changes sign from −η²/4 to 30η. At η=6 the positive root is √909−27."
 1,1944,1,caca8cc3c717d4db,elimination,1945.1 → substitute for V · zero residual
 1,1945,1,4153edd097e25781,evaluation_chain,Right side gives 3.149626863363. This agrees with the following value in pair 2.
-1,1946,1,a7502f6246384ce3,open,context
-1,1947,1,bead0640c43953d8,open,equation
-1,1948,1,3a75512119d9b7dd,open,context
+1,1946,1,a7502f6246384ce3,calculation,"At standard 30 an added head of 30 halves the length for fixed initial reference. With moving head 30−(η−V), the quadratic changes sign from −η²/4 to 30η. At η=6 the positive root is √909−27."
+1,1947,1,bead0640c43953d8,calculation,"At standard 30 an added head of 30 halves the length for fixed initial reference. With moving head 30−(η−V), the quadratic changes sign from −η²/4 to 30η. At η=6 the positive root is √909−27."
+1,1948,1,3a75512119d9b7dd,calculation,"At standard 30 an added head of 30 halves the length for fixed initial reference. With moving head 30−(η−V), the quadratic changes sign from −η²/4 to 30η. At η=6 the positive root is √909−27."
 1,1949,1,c8b42dc2cb9daa58,calculation,Substitute ζ from span 1948. Computed value 0.5249380573092.
 2,3,1,7c408a57e83a4e25,open,equation
 2,4,1,ad81f088256697d6,open,symbol
