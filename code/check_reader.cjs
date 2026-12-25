@@ -31,7 +31,7 @@ async function test(){
       if(!fs.existsSync(path)){errors.push(path);return route.abort()}
       return route.fulfill({path});
     });
-    for(const name of ['index.html','lab.html','glossary.html','search.html?q=porous+plug']){
+    for(const name of ['index.html','phases.html','lab.html','glossary.html','search.html?q=porous+plug']){
       await p.goto(base+name);
       if(name.startsWith('search'))await p.waitForSelector('#hits article');
       for(const width of [320,375,390,430,844]){
