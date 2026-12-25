@@ -1,3 +1,5 @@
+> **Rewrite review before repairs.** The last chapter version committed before this file appeared was [`77999f0`](https://github.com/az9713/thermodynamics-and-its-history/blob/77999f0/ch27/chapter27.md). See the [repaired rewrite at `ea784ca`](https://github.com/az9713/thermodynamics-and-its-history/blob/ea784ca/ch27/chapter27.md) before acting on these findings.
+
 STATUS: COMPLETE
 Verdict: 2 blocking, 7 non-blocking.
 

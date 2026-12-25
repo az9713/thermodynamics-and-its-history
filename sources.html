@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Find a source · Thermodynamics and its history</title>
+<style>
+body{margin:auto;padding:2rem 5% 5rem;max-width:48rem;background:#0f172a;color:#e2e8f0;font:17px/1.55 system-ui,sans-serif}
+h1{font:normal clamp(2.6rem,7vw,4.7rem)/1.05 Georgia,serif;letter-spacing:-.035em;margin:.5em 0}
+a{color:#5eead4;text-underline-offset:4px}a:hover,a:focus{color:white}
+form,footer:not([hidden]){display:flex;flex-wrap:wrap;gap:.7rem;align-items:center}
+input,select,button{font:inherit;border:1px solid #64748b;border-radius:.4rem;padding:.6rem;background:#1e293b;color:inherit}
+input[type=search]{flex:1 1 18rem;min-width:0;width:100%}
+input[type=checkbox]{accent-color:#5eead4;width:1.1em;height:1.1em}
+article{border-top:1px solid #475569;padding:1rem 0;overflow-wrap:anywhere}
+article p{margin:.5rem 0;font:1.15rem/1.55 Georgia,serif}
+article div{color:#cbd5e1;margin:.8rem 0}
+#status{color:#fdba74;font:600 .95rem monospace;margin:2em 0 1em}
+button:enabled{cursor:pointer;color:#5eead4}button:disabled{opacity:.55}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="./">Contents</a> · <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/main/PHASE-2.md">How we checked the sources</a></nav>
+<h1>Find a source</h1>
+<p>Search the notes in all 39 chapters by name, phrase or note number. Open a note to see its links, equations and context.</p>
+<p>A scan match means optical character recognition (OCR) found a similar passage. Check the image for spelling, punctuation and meaning.</p>
+<form>
+<input type="search" id="query" aria-label="Search notes" placeholder="Try Einstein or 132-4">
+<select aria-label="Chapter" id="chapter"><option value="">All chapters</option></select>
+<label><input type="checkbox" id="scans"> Only notes with OCR matches</label>
+</form>
+<p id="status" role="status" tabindex="-1">Loading notes…</p>
+<noscript>Search requires JavaScript. You can also follow the footnotes in each chapter from the <a href="./">contents</a>.</noscript>
+<section id="results" aria-label="Matching notes"></section>
+<footer hidden><button id="prev">Previous</button><button id="next">Next</button></footer>
+</main>
+<script>
+const el = id => document.getElementById(id);
+const fold = text => text.normalize('NFD').replace(/\p{M}/gu,'').toLowerCase();
+const size = 20;
+let notes = [], filtered = [], start = 0;
+for(let i=1;i<=39;i++) el('chapter').add(new Option('Chapter '+i,i));
+function add(parent,tag,text,href){
+  const node = document.createElement(tag);
+  node.textContent = text;
+  if(href) node.href = href;
+  parent.append(node);
+  return node;
+}
+function render(){
+  const end = Math.min(filtered.length,start+size);
+  el('status').textContent = end ? (start+1)+'–'+end+' of '+filtered.length.toLocaleString('en')+' notes' : 'No matches. Try a shorter phrase or another chapter.';
+  el('results').replaceChildren();
+  for(const [n,key,text,matches] of filtered.slice(start,end)){
+    const item = add(el('results'),'article','');
+    const ch = String(n).padStart(2,'0');
+    add(item,'a','Chapter '+n+' · Note '+key,'ch'+ch+'/chapter'+ch+'.html#fn:'+key);
+    add(item,'p',text);
+    for(const [path,phrase] of matches){
+      const row = add(item,'div','');
+      add(row,'a','View scan',path);
+      row.append(' · OCR match “'+phrase+'”');
+    }
+  }
+  document.querySelector('footer').hidden = filtered.length<=size;
+  el('prev').disabled = !start;
+  el('next').disabled = end===filtered.length;
+}
+function search(){
+  const q = fold(el('query').value.trim()), ch = el('chapter').value;
+  filtered = notes.filter(([n,key,text,matches,index]) =>
+    (!ch || String(n)===ch) && (!el('scans').checked || matches.length) && index.includes(q));
+  start = 0;
+  render();
+}
+function move(delta){
+  start += delta;
+  render();
+  el('status').focus();
+  el('status').scrollIntoView();
+}
+document.querySelector('form').onsubmit = event => event.preventDefault();
+fetch('notes.json').then(response=>response.json()).then(data=>{
+  notes = data.map(row=>[...row,fold(row[1]+' '+row[2])]);
+  document.querySelector('form').oninput = search;
+  el('prev').onclick = ()=>move(size*-1);
+  el('next').onclick = ()=>move(size);
+  search();
+}).catch(()=>{el('status').textContent='Notes could not load. Reload the page or use the chapter links in Contents.'});
+</script>
+</body>
+</html>

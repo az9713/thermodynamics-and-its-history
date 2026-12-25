@@ -1,3 +1,5 @@
+> **Rewrite review before repairs.** The last chapter version committed before this file appeared was [`fddae7f`](https://github.com/az9713/thermodynamics-and-its-history/blob/fddae7f/ch26/chapter26.md). See the [repaired rewrite at `244dee8`](https://github.com/az9713/thermodynamics-and-its-history/blob/244dee8/ch26/chapter26.md) before acting on these findings.
+
 STATUS: COMPLETE
 Verdict: not ready. Two blocking items (7: equation (26.426) is van der Waals's, not this book's; 9: Onnes's b = 0.0007 is the isotherm value, not the liquid value). Fix both, then the text of 26.5 to 26.8 is sound on the sources checked.
 Blocking: 2. Non-blocking: 15.

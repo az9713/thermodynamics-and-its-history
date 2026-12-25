@@ -2279,75 +2279,75 @@ since the mixed derivatives are equal and $F_i$ does not depend on the momenta. 
 
 [^352-3]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), ch. IV, p. 32, eq. (88) and footnote. “Conservation systems” is so printed. The remark on the use of the word conservative is from p. 4.
 
-[^352-4]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), p. 33, eq. (89). The two premises added after it are this book's.
+[^352-4]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/33), p. 33, eq. (89). The two premises added after it are this book's.
 
 [^352-5]: Type D. L. Boltzmann, “Ueber die Eigenschaften monocyklischer und anderer damit verwandter Systeme”, [*Journal für die reine und angewandte Mathematik* 98](https://archive.org/details/sim_journal-fuer-die-reine-und-angewandte-mathematik_1885_98), pp. 76–78: the density, p. 77. That the book of 1902 does not cite the paper rests on its footnotes and preface passages that name Boltzmann. The comparison is this book's. The year 1884 is that of the Vienna printing, as the note on this paper in §35.1 explains.
 
-[^352-6]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), p. 33, eqs. (90)–(92).
+[^352-6]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/33), p. 33, eqs. (90)–(92).
 
-[^352-7]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), pp. 33–34.
+[^352-7]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/33), pp. 33–34.
 
-[^352-8]: Type D for the sentences, the excluded cases and the footnote: Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), p. 35. The quoted sentence has “the multiple integral in equation (92)” where the text here writes “the integral”. The integrals, the numbers and the bound $c/3$ are this book's.
+[^352-8]: Type D for the sentences, the excluded cases and the footnote: Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/35), p. 35. The quoted sentence has “the multiple integral in equation (92)” where the text here writes “the integral”. The integrals, the numbers and the bound $c/3$ are this book's.
 
-[^352-9]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), pp. 35–37, eqs. (94)–(97).
+[^352-9]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/35), pp. 35–37, eqs. (94)–(97).
 
-[^352-10]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), p. 37, footnote.
+[^352-10]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/37), p. 37, footnote.
 
-[^352-11]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), pp. 37–42, eqs. (98)–(103); the quoted sentence is on p. 42.
+[^352-11]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/37), pp. 37–42, eqs. (98)–(103); the quoted sentence is on p. 42.
 
 [^352-12]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), ch. XI, pp. 130–131, theorems II and III. The statement of theorem III is given here in the words of this book.
 
-[^352-13]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), pp. 130–131, eqs. (423)–(427). The modern form and the conditions in (35.67) are this book's.
+[^352-13]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/130), pp. 130–131, eqs. (423)–(427). The modern form and the conditions in (35.67) are this book's.
 
-[^352-14]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), pp. 42–44, eqs. (104)–(114). The quoted words are on p. 43.
+[^352-14]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/42), pp. 42–44, eqs. (104)–(114). The quoted words are on p. 43.
 
-[^352-15]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), p. 185, eq. (494).
+[^352-15]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/185), p. 185, eq. (494).
 
-[^352-16]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), p. 44, eqs. (114)–(116); p. 45, eq. (117).
+[^352-16]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/44), p. 44, eqs. (114)–(116); p. 45, eq. (117).
 
-[^352-17]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), pp. 183–184. The letter $k_{\rm B}$ is later and is not in the book.
+[^352-17]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/183), pp. 183–184. The letter $k_{\rm B}$ is later and is not in the book.
 
-[^352-18]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), p. 45; on Chapter XIV, preface, p. xii.
+[^352-18]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/45), p. 45; on Chapter XIV, preface, p. xii.
 
 [^353-1]: Type D. J. W. Gibbs, [*Elementary Principles in Statistical Mechanics*](https://archive.org/details/elementaryprinci00gibbrich) (New York and London, 1902), preface, pp. xi–xii.
 
 [^353-2]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), ch. VII, pp. 70–72, eqs. (195)–(198), (204), (205). The arrangement of the steps in (35.122) is this book's.
 
-[^353-3]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), p. 72.
+[^353-3]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/72), p. 72.
 
 [^353-4]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), ch. V, p. 47, eq. (124); ch. VII, pp. 72–73, eqs. (207)–(209). The proof with the variables $u_i$ follows the sums of squares of pp. 50–53 in this book's words.
 
 [^353-5]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), footnotes on pp. 54–55 and p. 72.
 
-[^353-6]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), p. 73, eqs. (209)–(211) and the text below them.
+[^353-6]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/73), p. 73, eqs. (209)–(211) and the text below them.
 
-[^353-7]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), pp. 77–78, eqs. (231) and the list after (232). The one-line reason is this book's.
+[^353-7]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/77), pp. 77–78, eqs. (231) and the list after (232). The one-line reason is this book's.
 
-[^353-8]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), p. 76, eq. (225). The numbers in (35.130) are computed here from the distribution of $n$ squares.
+[^353-8]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/76), p. 76, eq. (225). The numbers in (35.130) are computed here from the distribution of $n$ squares.
 
-[^353-9]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), pp. 74–75. The quoted words are on p. 74.
+[^353-9]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/74), pp. 74–75. The quoted words are on p. 74.
 
-[^353-10]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), p. 75 and footnote. The first letter of the quoted sentence is in small type here.
+[^353-10]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/75), p. 75 and footnote. The first letter of the quoted sentence is in small type here.
 
-[^353-11]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), pp. 80–81, eqs. (241)–(245). The sentence on the forces begins on p. 81. Equation (35.133) is (242) with the print's $d$ written as $\partial$.
+[^353-11]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/80), pp. 80–81, eqs. (241)–(245). The sentence on the forces begins on p. 81. Equation (35.133) is (242) with the print's $d$ written as $\partial$.
 
 [^353-12]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), preface, pp. ix–x. Both quotations begin on p. ix; the second ends on p. x.
 
-[^353-13]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), p. 167 and footnote.
+[^353-13]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/167), p. 167 and footnote.
 
-[^353-14]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), p. 184.
+[^353-14]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/184), p. 184.
 
 [^353-15]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), preface, p. x.
 
-[^353-16]: Type D. A. Einstein, “Zur allgemeinen molekularen Theorie der Wärme”, [*Annalen der Physik* (4) 14](https://archive.org/details/sim_annalen-der-physik_1904_14_2) (1904), pp. 354–362: the formula on p. 360; signed Bern, 27 March 1904, received 29 March, p. 362.
+[^353-16]: Type D. A. Einstein, “Zur allgemeinen molekularen Theorie der Wärme”, [*Annalen der Physik* (4) 14](https://archive.org/details/sim_annalen-der-physik_1904_14_2/page/360) (1904), pp. 354–362: the formula on p. 360; signed Bern, 27 March 1904, received 29 March, p. 362.
 
 [^353-17]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), ch. VIII, pp. 87–88, and ch. IX, pp. 100–101, eqs. (317)–(321).
 
 [^353-18]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), ch. IX, pp. 104–106, eqs. (338)–(343); the words “law of errors” are on p. 105. The application to (35.128) and the proof of (35.129) are this book's.
 
-[^353-19]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich), p. 171.
+[^353-19]: Type D. Gibbs, [*Elementary Principles*](https://archive.org/details/elementaryprinci00gibbrich/page/171), p. 171.
 
-[^354-1]: Type D. J. Willard Gibbs, [*Elementary Principles in Statistical Mechanics*](https://archive.org/details/elementaryprinci00gibbrich) (New York: Scribner's; London: Arnold, 1902), p. 115. Pages without another title in these notes are pages of this book.
+[^354-1]: Type D. J. Willard Gibbs, [*Elementary Principles in Statistical Mechanics*](https://archive.org/details/elementaryprinci00gibbrich/page/115) (New York: Scribner's; London: Arnold, 1902), p. 115. Pages without another title in these notes are pages of this book.
 
 [^354-2]: Type D. Gibbs, preface, p. viii.
 
@@ -2412,7 +2412,7 @@ since the mixed derivatives are equal and $F_i$ does not depend on the momenta. 
 [^355-17]: Type D. The same article, pp. 77–78. Kroó's paper is *Annalen der Physik* 34 (1911), p. 907; it was not opened for this book.
 [^355-18]: Type D. P. Hertz, “Über die mechanischen Grundlagen der Thermodynamik”, *Annalen der Physik* (4) 33 (1910), [p. 552](https://archive.org/details/sim_annalen-der-physik_1910_33_13); dated Heidelberg, 24 May, received 25 May 1910.
 
-[^356-1]: Type D. J. Willard Gibbs, [*Elementary Principles in Statistical Mechanics*](https://archive.org/details/elementaryprinci00gibbrich) (New York: Scribner's; London: Arnold, 1902), p. 187. Pages without another title in these notes are pages of this book.
+[^356-1]: Type D. J. Willard Gibbs, [*Elementary Principles in Statistical Mechanics*](https://archive.org/details/elementaryprinci00gibbrich/page/187) (New York: Scribner's; London: Arnold, 1902), p. 187. Pages without another title in these notes are pages of this book.
 
 [^356-2]: Type D. The value of $-\bar\eta$ for point molecules in a box is (35.74); the memoir of 1876 is treated in §27.7. That a statistical theory has to give the same is the requirement of Gibbs, pp. 206–207.
 

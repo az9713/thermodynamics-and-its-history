@@ -2605,7 +2605,7 @@ Hence $b=6.773\times10^{-27}$ erg·s. With $c_2=14455$ μ·degree, $a=4.818\time
 [^335-12]: Type D. Wien 1896, pp. 664–665.
 [^335-13]: Type D. Wien 1896, p. 665.
 [^335-14]: Type D. Wien 1896, pp. 666–667.
-[^335-15]: Type D. F. Paschen, “Über die Vertheilung der Energie im Spectrum des schwarzen Körpers bei niederen Temperaturen”, [*Sitzungsberichte* of the Berlin Academy 1899](https://archive.org/details/sitzungsberichte1899deutsch), pp. 405–420, at p. 419; session of 27 April 1899.
+[^335-15]: Type D. F. Paschen, “Über die Vertheilung der Energie im Spectrum des schwarzen Körpers bei niederen Temperaturen”, [*Sitzungsberichte* of the Berlin Academy 1899](https://archive.org/details/sitzungsberichte1899deutsch/page/419), pp. 405–420, at p. 419; session of 27 April 1899.
 [^335-16]: Type D. Paschen 1896, p. 478.
 [^335-17]: Type D. Wien 1896, p. 669: “Ist α nicht 5, so würde die Gesammtemission dem Stefan'schen Gesetze nicht folgen.” (If α is not 5, the total emission would not follow Stefan's law, in this book's translation.)
 [^335-18]: Type D. Wien 1896, pp. 667–668; the condition of 1894 is in Wien, *Annalen der Physik und Chemie* 52, p. 159.
@@ -2634,7 +2634,7 @@ Hence $b=6.773\times10^{-27}$ erg·s. With $c_2=14455$ μ·degree, $a=4.818\time
 [^336-15]: Type D. Lummer and Pringsheim, February 1899, pp. 34–35. The check of the constant $C$ is this book's.
 [^336-16]: Type D. Lummer and Pringsheim, February 1899, pp. 38–39, Table III.
 [^336-17]: Type D. Lummer and Pringsheim, February 1899, pp. 39–41.
-[^336-18]: Type D. F. Paschen, “Über die Vertheilung der Energie im Spectrum des schwarzen Körpers bei niederen Temperaturen”, [*Sitzungsberichte* of the Berlin Academy 1899](https://archive.org/details/sitzungsberichte1899deutsch), pp. 405–420, at pp. 406–407.
+[^336-18]: Type D. F. Paschen, “Über die Vertheilung der Energie im Spectrum des schwarzen Körpers bei niederen Temperaturen”, [*Sitzungsberichte* of the Berlin Academy 1899](https://archive.org/details/sitzungsberichte1899deutsch/page/406), pp. 405–420, at pp. 406–407.
 [^336-19]: Type D. Paschen 1899, p. 405 for Planck, pp. 408–410 for the apparatus.
 [^336-20]: Type D. Paschen 1899, p. 405 for the formula and p. 411, with note 3, for the dispersion and the shutter.
 [^336-21]: Type D. Paschen 1899, pp. 413–414.
@@ -2691,7 +2691,7 @@ Hence $b=6.773\times10^{-27}$ erg·s. With $c_2=14455$ μ·degree, $a=4.818\time
 
 
 
-[^338-1]: Type D. Max Planck, “Über irreversible Strahlungsvorgänge. Fünfte Mittheilung (Schluss)”, [*Sitzungsberichte* of the Berlin Academy 1899](https://archive.org/details/sitzungsberichte1899deutsch), pp. 440–480, general session of 18 May 1899, issued 1 June: the plan of the paper on pp. 440–441.
+[^338-1]: Type D. Max Planck, “Über irreversible Strahlungsvorgänge. Fünfte Mittheilung (Schluss)”, [*Sitzungsberichte* of the Berlin Academy 1899](https://archive.org/details/sitzungsberichte1899deutsch/page/440), pp. 440–480, general session of 18 May 1899, issued 1 June: the plan of the paper on pp. 440–441.
 [^338-2]: Type D. M. Planck, “Absorption und Emission electrischer Wellen durch Resonanz”, session of 21 March 1895, reprinted by the author in [*Annalen der Physik und Chemie* 57](https://archive.org/details/sim_annalen-der-physik_1896_57_1), 1896, pp. 1–14, p. 14. The same passage is on p. 301 of the *Sitzungsberichte* of 1895.
 [^338-3]: Type D. The paper of 1895, on absorption and emission, pp. 7–9 of the reprint; and M. Planck, “Ueber electrische Schwingungen, welche durch Resonanz erregt und durch Strahlung gedämpft werden”, session of 20 February 1896, first printed in the *Sitzungsberichte* of 1896, from p. 151, and reprinted in *Annalen der Physik und Chemie* 60 (1897), from p. 577: the energy of the resonator is equation (19), p. 589, the damping by radiation equations (25) and (27), pp. 591–592, and the equation of the resonator equation (31), p. 593.
 [^338-4]: Type D. The paper of 18 May 1899, equation (1), p. 441, with a footnote that cites the paper of 1896. The paper writes $\nu_0$ for the frequency of the resonator.

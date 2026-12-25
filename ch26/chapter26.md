@@ -1,6 +1,6 @@
 ## Chapter 26. The continuity of gas and liquid
 
-**Years.** 1822, 1861–1863, 1869–1877, 1879–1881, 1886, 1908, 1910 and 1913.
+**Years.** 1822, 1861–1863, 1869–1877, 1879–1881, 1886, 1908 and 1910. In §26.8 Onnes looks back on the work in his 1913 Nobel lecture.
 
 **Places.** Belfast, Edinburgh, London, Bonn, Heidelberg, St Petersburg, Leiden and Amsterdam.
 

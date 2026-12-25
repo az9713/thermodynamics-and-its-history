@@ -1,3 +1,5 @@
+> **Superseded draft.** The last chapter version committed before this file appeared was [`01bc327`](https://github.com/az9713/thermodynamics-and-its-history/blob/01bc327/ch26/chapter26.md). See the [repaired rewrite at `244dee8`](https://github.com/az9713/thermodynamics-and-its-history/blob/244dee8/ch26/chapter26.md) before acting on these findings.
+
 # Chapter 26 independent evidence, lives and reading review
 
 Reviewed the complete W4 Markdown and HTML against `CH26-PLAN.md`, `BOOK-DESIGN.md` §§2.4 and 3.7–3.12, and `EVIDENCE.md` Part 30 with the report files in `.ignore/step6/ch26`. The reviewed Markdown SHA-256 begins `e0c5c00f8a6c`. The unit is eight episodes, 61 numbered results and eight solved problems for the book's reader with the mathematical and thermodynamic prerequisites from earlier chapters. Proof scoring is in Review A. The findings below precede the repair pass.

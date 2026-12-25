@@ -1896,7 +1896,7 @@ The two distributions agree, with the mean 7.4.
 
 [^310-1]: Type D. M. Planck, “Allgemeines zur neueren Entwicklung der Wärmetheorie”, [*Zeitschrift für physikalische Chemie* 8](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1891_8) (1891), 647–656, lecture at Halle, 24 September 1891; pp. 648 and 656.
 
-[^310-2]: Type D. L. Boltzmann, [*Vorlesungen über Gastheorie*, I. Theil](https://archive.org/details/vorlesungenber01bolt) (Leipzig: Barth, 1896; preface dated September 1895), p. 60. The same page says that this is shown there in a very special case only.
+[^310-2]: Type D. L. Boltzmann, [*Vorlesungen über Gastheorie*, I. Theil](https://archive.org/details/vorlesungenber01bolt/page/60) (Leipzig: Barth, 1896; preface dated September 1895), p. 60. The same page says that this is shown there in a very special case only.
 
 [^310-3]: Type D. M. Planck, [*Vorlesungen über Thermodynamik*](https://archive.org/details/vorlesungenbert00plangoog) (Leipzig: Veit, 1897; preface dated April 1897), § 136, p. 96.
 
@@ -1994,7 +1994,7 @@ The two distributions agree, with the mean 7.4.
 
 [^312-9]: Type D. Planck 1895, pp. 220–222: the defense and the admission on pp. 220–221, the reasoning on independence on p. 221, the reversal and the theorem of mechanics on pp. 221–222.
 
-[^312-10]: Type D. Boltzmann, “Nochmals das Maxwell'sche Vertheilungsgesetz der Geschwindigkeiten”, *Annalen der Physik und Chemie* 55 (1895), 223–224, p. 224 (same scan as note 8), and [*Vorlesungen über Gastheorie*, I](https://archive.org/details/vorlesungenber01bolt) (Leipzig: Barth, 1896), p. 44. The premises (a) and (c), equations (31.72)–(31.74) and the example are this book's.
+[^312-10]: Type D. Boltzmann, “Nochmals das Maxwell'sche Vertheilungsgesetz der Geschwindigkeiten”, *Annalen der Physik und Chemie* 55 (1895), 223–224, p. 224 (same scan as note 8), and [*Vorlesungen über Gastheorie*, I](https://archive.org/details/vorlesungenber01bolt/page/44) (Leipzig: Barth, 1896), p. 44. The premises (a) and (c), equations (31.72)–(31.74) and the example are this book's.
 
 [^312-11]: Type D. Boltzmann 1895, p. 223. The paper of 1878 that he cites is “Weitere Bemerkungen über Wärmetheorie”, Vienna *Sitzungsberichte* 78 (June 1878).
 

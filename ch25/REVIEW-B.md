@@ -1,3 +1,5 @@
+> **Superseded draft.** The last chapter version committed before this file appeared was [`ed86728`](https://github.com/az9713/thermodynamics-and-its-history/blob/ed86728/ch25/chapter25.md). See the [repaired rewrite at `ec062d7`](https://github.com/az9713/thermodynamics-and-its-history/blob/ec062d7/ch25/chapter25.md) before acting on these findings.
+
 # REVIEW-B: Chapter 25, axes E, T, L, W and O
 
 Reviewer B, stage V-B, 19 December 2026. Reviewed the W4 working-copy chapter and HTML at git base `4399dc7`. I changed only this report. Mathematics is covered in V-A.

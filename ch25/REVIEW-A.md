@@ -1,3 +1,5 @@
+> **Superseded draft.** The last chapter version committed before this file appeared was [`ed86728`](https://github.com/az9713/thermodynamics-and-its-history/blob/ed86728/ch25/chapter25.md). See the [repaired rewrite at `ec062d7`](https://github.com/az9713/thermodynamics-and-its-history/blob/ec062d7/ch25/chapter25.md) before acting on these findings.
+
 # Review A of Chapter 25 — axis P and the numbers
 
 **Verdict before repair — P3. Eight blocking items and three non-blocking items.** The six Nilson and two Cleve weighings, the binary-mixture calculation and all four Winkler transcriptions survive independent recalculation. A reversal of reading direction on Russian p. 67, an inconsistent decimal, a unit statement and missing measurement details require changes.

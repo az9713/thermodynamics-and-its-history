@@ -3,10 +3,12 @@ from html import escape
 from pathlib import Path
 import re
 import shutil
+import check_sources
 
 site = Path('_site')
 site.mkdir()  # Require a clean output directory.
 shutil.copy('review.html', site)
+shutil.copy('sources.html', site)
 shutil.copytree('vendor', site / 'vendor')
 shutil.copytree('reader', site / 'reader')
 base = 'https://az9713.github.io/thermodynamics-and-its-history/'
@@ -44,7 +46,7 @@ ol{padding:0;list-style:none}li a{display:flex;align-items:baseline;gap:1.2em;pa
 <small>1660–1911 &nbsp; / &nbsp; 39 CHAPTERS</small>
 <h1>Thermodynamics and its history</h1>
 <p>Follow the study of heat, steam and atoms from Boyle’s tables to the Solvay conference.</p>
-<a href="ch01/chapter01.html">Start with Chapter 1</a> · <a href="review.html">Editorial and code review</a>
+<a href="ch01/chapter01.html">Start with Chapter 1</a> · <a href="sources.html">Find a source</a> · <a href="review.html">Editorial and code review</a>
 <nav aria-label="Table of contents">''']
 for heading, entries in sections:
     home.append(f'<h2>{escape(heading)}</h2><ol start="{entries[0][0]}">')
@@ -72,3 +74,5 @@ for n, path in chapters.items():
     nav = '<nav aria-label="Book" style="display:flex;flex-wrap:wrap;gap:1em;font:16px system-ui">' + ''.join(links) + '</nav>'
     page = page.replace('<body>', '<body>' + nav, 1).replace('</body>', nav + '</body>')
     (site / path).write_text(page)
+
+check_sources.build(site)

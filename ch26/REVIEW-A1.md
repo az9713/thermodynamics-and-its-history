@@ -1,3 +1,5 @@
+> **Rewrite review before repairs.** The last chapter version committed before this file appeared was [`fddae7f`](https://github.com/az9713/thermodynamics-and-its-history/blob/fddae7f/ch26/chapter26.md). See the [repaired rewrite at `244dee8`](https://github.com/az9713/thermodynamics-and-its-history/blob/244dee8/ch26/chapter26.md) before acting on these findings.
+
 STATUS: COMPLETE
 
 # Chapter 26 review A1, §§26.1 to 26.4 with Problems and Solutions 26.1 to 26.4: 2 blocking, 17 non-blocking

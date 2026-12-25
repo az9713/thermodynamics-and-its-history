@@ -1,3 +1,5 @@
+> **Rewrite review before repairs.** The last chapter version committed before this file appeared was [`8e97b13`](https://github.com/az9713/thermodynamics-and-its-history/blob/8e97b13/ch25/chapter25.md). See the [repaired rewrite at `ec062d7`](https://github.com/az9713/thermodynamics-and-its-history/blob/ec062d7/ch25/chapter25.md) before acting on these findings.
+
 STATUS: COMPLETE
 VERDICT: 3 blocking, 9 non-blocking (N0 to N8). Repair B1 to B3. The other numbers checked in §25.5 to §25.8 recompute, except items N2, N6 and N7.
 

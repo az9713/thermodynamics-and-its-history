@@ -1,8 +1,8 @@
 # Thermodynamics and its history
 
-A textbook of heat, steam and atoms, from Robert Boyle's tables of 1662 to the Solvay conference of 1911, in 39 chapters.
+A textbook of heat, steam and atoms, from Robert Boyle's tables of 1662 to the Solvay conference of 1911, in 39 chapters. Section 39.8 follows the debate into January 1912. Later recollections, including Onnes’s 1913 Nobel lecture in §26.8, are retrospective evidence.
 
-**[Read all 39 chapters online](https://az9713.github.io/thermodynamics-and-its-history/)** · [Table of contents](#contents)
+**[Read all 39 chapters online](https://az9713.github.io/thermodynamics-and-its-history/)** · [Search the notes](https://az9713.github.io/thermodynamics-and-its-history/sources.html) · [Table of contents](#contents)
 
 On a phone, swipe across a wide equation or table to see the rest. The surrounding text stays in place.
 
@@ -14,6 +14,8 @@ The book has two threads in one text:
 The first and second laws, absolute temperature and entropy are in Chapters 13 to 18. Their explanation by molecules is in Chapters 20 to 24, 28, 31 and 35. Nernst's heat theorem, now called the third law, is in Chapter 38.
 
 ## Editorial and code review
+
+[Phase 2 historical sources and corrections](PHASE-2.md) covers all 6,248 footnotes and explains the difference between page labels, OCR matches and visual checks.
 
 **[Read the editorial and code review online](https://az9713.github.io/thermodynamics-and-its-history/review.html)**
 

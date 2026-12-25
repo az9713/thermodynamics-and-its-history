@@ -1,3 +1,5 @@
+> **Superseded draft.** The last chapter version committed before this file appeared was [`01bc327`](https://github.com/az9713/thermodynamics-and-its-history/blob/01bc327/ch26/chapter26.md). See the [repaired rewrite at `244dee8`](https://github.com/az9713/thermodynamics-and-its-history/blob/244dee8/ch26/chapter26.md) before acting on these findings.
+
 # Chapter 26 review repairs
 
 On 19 December 2026 applied the independent [proofs review](REVIEW-A.md) and [evidence review](REVIEW-B.md) to `chapter26.md`. The reading copy was rebuilt from that file.

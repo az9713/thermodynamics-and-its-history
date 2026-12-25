@@ -1,3 +1,5 @@
+> **Rewrite review before repairs.** The last chapter version committed before this file appeared was [`8e97b13`](https://github.com/az9713/thermodynamics-and-its-history/blob/8e97b13/ch25/chapter25.md). See the [repaired rewrite at `ec062d7`](https://github.com/az9713/thermodynamics-and-its-history/blob/ec062d7/ch25/chapter25.md) before acting on these findings.
+
 STATUS: COMPLETE
 
 # Chapter 25, review B1. History and sources: head, 25.1, 25.2, 25.3

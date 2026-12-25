@@ -16,7 +16,7 @@ Chapter 38 ended with two failures of one rule. The rule gives each square in th
 
 The chapter goes through the meeting by its questions and not by its days, because the printed reports and discussions have no dates. First come the invitation, and the theory that Planck changed in the months before. Then the old mechanics is applied to matter and ether together. The next question is how well the measurements fix the constant of radiation, and then what “probable” means in Planck's proof. Perrin puts thirteen values of one number side by side. Nernst and Einstein read the same heats of solids in two ways. Where the chapter says that members agreed, it names who said what, on which page, and what others answered. The pages read do not divide the members into a camp of chemists and a camp of physicists.
 
-One proof came after the meeting. At Brussels Walther Nernst gave Henri Poincaré a suggestion for escaping the quanta, and Poincaré later wrote that this suggestion had led to the work (§39.8). On 4 December 1911 the academy of sciences in Paris received a note with the answer: under stated premises, no other hypothesis gives Planck's law. The chapter shows what this proof assumes, and how much less follows if one asks only that the total radiation is finite.
+Section 39.8 is an epilogue. It follows the argument from December 1911 into January 1912, after the Brussels meeting. At Brussels Walther Nernst gave Henri Poincaré a suggestion for escaping the quanta, and Poincaré later wrote that this suggestion had led to the work (§39.8). On 4 December 1911 the academy of sciences in Paris received a note with the answer: under stated premises, no other hypothesis gives Planck's law. The chapter shows what this proof assumes, and how much less follows if one asks only that the total radiation is finite.
 
 The last section closes the chapter and the book. It returns to the main questions of the chapters before this one, and says which are answered, by which result, and which are open at the end of 1911.
 
@@ -58,7 +58,7 @@ Five words need care. A **report** is a paper that was printed for the meeting. 
 
 ### Notes of the chapter head
 
-[^390-1]: Type D. H.-A. Lorentz, “Discours d'ouverture”, in *La théorie du rayonnement et les quanta. Rapports et discussions de la réunion tenue à Bruxelles, du 30 octobre au 3 novembre 1911*, edited by P. Langevin and M. de Broglie, [Paris, Gauthier-Villars, 1912](https://archive.org/details/lathoriedurayo00inst), pp. 6–9; the quotations are on pp. 6–7. The list of members is on the page “Conseil de physique” before p. 1.
+[^390-1]: Type D. H.-A. Lorentz, “Discours d'ouverture”, in *La théorie du rayonnement et les quanta. Rapports et discussions de la réunion tenue à Bruxelles, du 30 octobre au 3 novembre 1911*, edited by P. Langevin and M. de Broglie, [Paris, Gauthier-Villars, 1912](https://archive.org/details/lathoriedurayo00inst/page/6), pp. 6–9; the quotations are on pp. 6–7. The list of members is on the page “Conseil de physique” before p. 1.
 [^390-2]: Type D. The same speech, pp. 7 and 8.
 
 # Part 2. Writing and assembly instructions

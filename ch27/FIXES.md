@@ -1,3 +1,5 @@
+> **Superseded draft.** The last chapter version committed before this file appeared was [`90119d1`](https://github.com/az9713/thermodynamics-and-its-history/blob/90119d1/ch27/chapter27.md). See the [repaired rewrite at `ea784ca`](https://github.com/az9713/thermodynamics-and-its-history/blob/ea784ca/ch27/chapter27.md) before acting on these findings.
+
 # Chapter 27 review repairs
 
 Both reviews examined the frozen W4 reading copy independently. The final reading manuscript and corresponding episode files incorporate the repairs below.

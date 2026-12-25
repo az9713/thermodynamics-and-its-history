@@ -43,7 +43,7 @@ A German *Trillion* is $10^{18}$.
 
 [^310-1]: Type D. M. Planck, “Allgemeines zur neueren Entwicklung der Wärmetheorie”, [*Zeitschrift für physikalische Chemie* 8](https://archive.org/details/sim_zeitschrift_physikalische_chemie_1891_8) (1891), 647–656, lecture at Halle, 24 September 1891; pp. 648 and 656.
 
-[^310-2]: Type D. L. Boltzmann, [*Vorlesungen über Gastheorie*, I. Theil](https://archive.org/details/vorlesungenber01bolt) (Leipzig: Barth, 1896; preface dated September 1895), p. 60. The same page says that this is shown there in a very special case only.
+[^310-2]: Type D. L. Boltzmann, [*Vorlesungen über Gastheorie*, I. Theil](https://archive.org/details/vorlesungenber01bolt/page/60) (Leipzig: Barth, 1896; preface dated September 1895), p. 60. The same page says that this is shown there in a very special case only.
 
 [^310-3]: Type D. M. Planck, [*Vorlesungen über Thermodynamik*](https://archive.org/details/vorlesungenbert00plangoog) (Leipzig: Veit, 1897; preface dated April 1897), § 136, p. 96.
 

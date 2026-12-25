@@ -1374,7 +1374,7 @@ Every number of the solutions is recomputed by saved code for the problems; the 
 
 [^41-8]: Note on the join: the last paragraph hands 4.2 the digester of 1764 and 1765 and Roebuck's and Small's names; 4.3 is dated 1768 to 1770 and 4.2 ends in 1774, and the first paragraph of 4.3 says so. Not a claim about the past.
 
-[^42-1]: Robison, *A System of Mechanical Philosophy*, ed. Brewster (Edinburgh 1822), vol. II, article "Steam", pp. 29 to 34 (page images seen: [`asystemmechanic03wattgoog`](https://archive.org/details/asystemmechanic03wattgoog), leaf = page + 21): p. 29 (Robison's table and the foot of Watt's note), p. 30 (the digester points and the experiments of 1773-4), p. 32 (Table I), p. 34 (the 0.2 inch, Table IV). The page images of p. 33 and of Tables II and III were not opened. The notes were written about 1814 (Watt to Brewster, May 1814, p. x). Type R for the notes of Watt; reading IMG for the pages named.
+[^42-1]: Robison, *A System of Mechanical Philosophy*, ed. Brewster (Edinburgh 1822), vol. II, article "Steam", pp. 29 to 34 (page images seen: [`asystemmechanic03wattgoog`](https://archive.org/details/asystemmechanic03wattgoog/page/29), leaf = page + 21): p. 29 (Robison's table and the foot of Watt's note), p. 30 (the digester points and the experiments of 1773-4), p. 32 (Table I), p. 34 (the 0.2 inch, Table IV). The page images of p. 33 and of Tables II and III were not opened. The notes were written about 1814 (Watt to Brewster, May 1814, p. x). Type R for the notes of Watt; reading IMG for the pages named.
 
 [^42-2]: The letter of 17 Aug. 1773 (Muirhead 1854, vol. 2, pp. 58 to 59; OCR) and the discharge of 17 May 1773 (Muirhead 1858, p. 244; image seen) are quoted from an earlier reading; neither was reopened. Type D for both. Roebuck's insolvency: Muirhead 1858, p. 243 (R). The date of the death of Watt's first wife and the move to Birmingham: Muirhead 1858 and the letters to Small of 1774 (OCR).
 
@@ -1386,7 +1386,7 @@ Every number of the solutions is recomputed by saved code for the problems; the 
 
 [^42-6]: Robison's table is p. 29 (image seen). His par. 22 (pp. 22 to 28) describes his own copper digester; the high series of 35 to 80 inches is from rows read on the page image. Type D: Robison's own text, written before 1801 and read in the print of 1822; the first print was not found.
 
-[^42-7]: Robison 1822, vol. I, Appendix, pp. 160 to 174 (page images seen: [`asystemmechanic01wattgoog`](https://archive.org/details/asystemmechanic01wattgoog), leaf = page + 35): pp. 169, 170, 171, 172, 174 were opened; p. 168 and p. 173 were not. The letter of 26 March 1814 is a Saturday. The four points are on p. 170 (the table of "Atmospheres" against "Pressure in Inches of Mercury" and "Temperatures") and on p. 172 (observed and calculated). An earlier reading cited p. 174 for them; p. 174 holds only the postscript on a mixture of air and steam. Type R: Southern's letter of 1814 about work of 1797 and 1798.
+[^42-7]: Robison 1822, vol. I, Appendix, pp. 160 to 174 (page images seen: [`asystemmechanic01wattgoog`](https://archive.org/details/asystemmechanic01wattgoog/page/160), leaf = page + 35): pp. 169, 170, 171, 172, 174 were opened; p. 168 and p. 173 were not. The letter of 26 March 1814 is a Saturday. The four points are on p. 170 (the table of "Atmospheres" against "Pressure in Inches of Mercury" and "Temperatures") and on p. 172 (observed and calculated). An earlier reading cited p. 174 for them; p. 174 holds only the postscript on a mixture of air and steam. Type R: Southern's letter of 1814 about work of 1797 and 1798.
 
 [^42-8]: Join: 4.2 to 4.3. The patent of 1769, signed 25 Apr. 1769 and enrolled 29 Apr. 1769 (§4.3), is dated earlier than the experiments of 1773 to 1774 and than the letter of 17 Aug. 1773; the first paragraph of 4.3 says so. Not a claim about the past.
 
@@ -1500,7 +1500,7 @@ Every number of the solutions is recomputed by saved code for the problems; the 
 
 [^47-7]: Table of the ratings of a horse 1699 to 1814 (4.216), rows 1 to 10. Amontons: *Mémoires de l'Académie* 1699, pp. 119 to 122 (REC); Savery 1702, pp. 29 to 30 (REC); Smeaton 1759, *Philosophical Transactions* 51 (REC). Type D for each.
 
-[^47-8]: Desaguliers, J. T., *A Course of Experimental Philosophy*, vol. 2 (London, 1744), p. 536 (Internet Archive [`courseofexperime00john_0`](https://archive.org/details/courseofexperime00john_0), leaf 679). Type D. Reading IMG. Row 4:L-H4-12. Chapter 2, Solution 2.8, gives a conversion with a stated assumption for the weight of a hogshead.
+[^47-8]: Desaguliers, J. T., *A Course of Experimental Philosophy*, vol. 2 (London, 1744), p. 536 (Internet Archive [`courseofexperime00john_0`](https://archive.org/details/courseofexperime00john_0/page/536), leaf 679). Type D. Reading IMG. Row 4:L-H4-12. Chapter 2, Solution 2.8, gives a conversion with a stated assumption for the weight of a hogshead.
 
 [^47-9]: No document was found for the three stories. The footnote of p. 145 (note 47-2) names no brewery. Type H for the statement that no document was found. Row 4:L-H4-2.
 
@@ -1516,13 +1516,13 @@ Every number of the solutions is recomputed by saved code for the problems; the 
 
 [^48-5]: Desaguliers, J. T., *A Course of Experimental Philosophy*, vol. 2 (London, 1744), p. 469. Type D. Reading IMG as recorded (4:L-S4-12); the page was not re-read. The earlier reading transcribes the long s as "lefs"; the word is quoted here as "lesse".
 
-[^48-6]: Desaguliers 1744, vol. 2, pp. 533 to 534 (leaves 676 and 677 of [`courseofexperime00john_0`](https://archive.org/details/courseofexperime00john_0)). Type D (a book of 1744; the date of the experiment is not printed). Reading IMG as recorded. Row 4:L-S4-13. The page image was not re-read.
+[^48-6]: Desaguliers 1744, vol. 2, pp. 533 to 534 (leaves 676 and 677 of [`courseofexperime00john_0`](https://archive.org/details/courseofexperime00john_0/page/533)). Type D (a book of 1744; the date of the experiment is not printed). Reading IMG as recorded. Row 4:L-S4-13. The page image was not re-read.
 
-[^48-7]: Robison 1822, vol. II, p. 67 (leaf 88 of [`asystemmechanic03wattgoog`](https://archive.org/details/asystemmechanic03wattgoog); leaf = page + 21 for "Steam"): paragraph in bold italic, Watt's alteration of Robison's text. Type R. Reading IMG, read on the page image. Row 4:L-S4-12.
+[^48-7]: Robison 1822, vol. II, p. 67 (leaf 88 of [`asystemmechanic03wattgoog`](https://archive.org/details/asystemmechanic03wattgoog/page/67); leaf = page + 21 for "Steam"): paragraph in bold italic, Watt's alteration of Robison's text. Type R. Reading IMG, read on the page image. Row 4:L-S4-12.
 
 [^48-8]: Robison 1822, vol. II, pp. 114 to 116 (leaves 133, 134 and 135; leaf = page + 19 for "Steam-Engine"): the flask on p. 115, the third trial and the dagger footnote on p. 115, the statement on accuracy at the foot of p. 115 and the head of p. 116. The passage is in quotation marks, first person, with no date on these pages. Type R. Reading IMG. Row 4:L-S4-10 (the reading of the fractions in this book: not legible; a pair that reproduces 1800 is 17½ and 4¼, chosen by its result, not read).
 
-[^48-9]: Robison 1822, vol. II, Appendix, Southern's letter, pp. 160 to 163: p. 161 (leaf 196 of [`asystemmechanic01wattgoog`](https://archive.org/details/asystemmechanic01wattgoog); leaf = page + 35 in this item) and p. 162 (leaf 197) read on the page images; p. 163 (cubic feet 391.53, 188.09, 125.66 and the weights) is as an earlier reading gives it and was not re-read. Type R. Reading IMG for pp. 161 and 162. The year of the experiments (about 1803) and the date of the letter are discussed in 4.10.
+[^48-9]: Robison 1822, vol. II, Appendix, Southern's letter, pp. 160 to 163: p. 161 (leaf 196 of [`asystemmechanic01wattgoog`](https://archive.org/details/asystemmechanic01wattgoog/page/161); leaf = page + 35 in this item) and p. 162 (leaf 197) read on the page images; p. 163 (cubic feet 391.53, 188.09, 125.66 and the weights) is as an earlier reading gives it and was not re-read. Type R. Reading IMG for pp. 161 and 162. The year of the experiments (about 1803) and the date of the letter are discussed in 4.10.
 
 [^48-10]: Muirhead 1858, vol. 1, p. 173, quoting a letter of Darwin of Aug. 1767. Type D. Reading OCR; page image not seen. No tie id for this event.
 

@@ -1,3 +1,5 @@
+> **Superseded draft.** The last chapter version committed before this file appeared was [`90119d1`](https://github.com/az9713/thermodynamics-and-its-history/blob/90119d1/ch27/chapter27.md). See the [repaired rewrite at `ea784ca`](https://github.com/az9713/thermodynamics-and-its-history/blob/ea784ca/ch27/chapter27.md) before acting on these findings.
+
 # Chapter 27 independent review
 
 Reviewed the frozen W4 Markdown (`e5db43020444`) and HTML (`0c616a533d77`) against `CH27-PLAN.md`, the chapter acceptance criteria in `BOOK-DESIGN.md`, and the Chapter 27 reports in `EVIDENCE.md` Part 31 and `.ignore/step6/ch27`. The chapter contributes eight episodes, 61 numbered equations and eight problems with complete solutions. Review A owns proof scoring. I opened the primary page images independently, including scans already in the research cache. Where the surviving evidence is a later edition or catalogue, I specify that below.

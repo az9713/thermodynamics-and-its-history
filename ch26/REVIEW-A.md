@@ -1,3 +1,5 @@
+> **Superseded draft.** The last chapter version committed before this file appeared was [`01bc327`](https://github.com/az9713/thermodynamics-and-its-history/blob/01bc327/ch26/chapter26.md). See the [repaired rewrite at `244dee8`](https://github.com/az9713/thermodynamics-and-its-history/blob/244dee8/ch26/chapter26.md) before acting on these findings.
+
 # Chapter 26 review A — proofs, measurements and numbers
 
 **Verdict on the frozen W4 manuscript — P3.** Seven proof or measurement gaps require repair for P4. The cubic, virial signs, saturation calculation and answers to all eight problems check out. The most consequential omission is the equilibrium premise behind the free-energy minimum. The clearest source error is a volume difference presented as a density difference.

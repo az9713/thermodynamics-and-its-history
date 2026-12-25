@@ -2780,7 +2780,7 @@ Every number of the solutions is recomputed by the script of the problems; the s
 
 [^25-13]: [Switzer 1729](https://archive.org/details/bim_eighteenth-century_an-introduction-to-a-gen_switzer-stephen_1729_2/page/n80), p. 326 (IMG). Type R. A pamphlet of 1699: not found (REPORT 7.2, section 9).
 
-[^25-14]: J. T. Desaguliers, *A Course of Experimental Philosophy*, vol. II (London, 1744), p. 465, [archive.org `courseofexperime00john_0`](https://archive.org/details/courseofexperime00john_0) (IMG). Type R; judgement in print, and hearsay from an unnamed informant. 2:E19, 2:E20.
+[^25-14]: J. T. Desaguliers, *A Course of Experimental Philosophy*, vol. II (London, 1744), p. 465, [archive.org `courseofexperime00john_0`](https://archive.org/details/courseofexperime00john_0/page/465) (IMG). Type R; judgement in print, and hearsay from an unnamed informant. 2:E19, 2:E20.
 
 [^25-15]: *Philosophical Transactions* 21, Numb. 253 (1699), p. 228, [archive.org `jstor-102623`](https://archive.org/details/jstor-102623), PDF page 3 (IMG). Type D. 2:E1; tie 3.9 of Annex A (Savery and the Society as a body).
 
@@ -2994,7 +2994,7 @@ Every number of the solutions is recomputed by the script of the problems; the s
 
 [^28-19]: [Desaguliers 1744](https://archive.org/details/courseofexperime00john_0/page/n632), vol. II, p. 533 (leaf 676; IMG). Type R (the N. B., about 1744, of an act of about 1717). 2:E26, 2:E32; tie event T19.
 
-[^29-1]: J. T. Desaguliers, *A Course of Experimental Philosophy*, vol. II (London, 1744), "Annotat. Lect. XII", p. 533 ([archive.org `courseofexperime00john_0`](https://archive.org/details/courseofexperime00john_0), leaf 676; IMG, also seen by the main agent, CH02-PLAN top, and by this writer). Type R (written about 1744 of events of 1712 and about 1717). 2:E26, 2:E32; 2:L-V2-E23; tie event T19 of REPORT 7.4 and Annex A 3.7 B.
+[^29-1]: J. T. Desaguliers, *A Course of Experimental Philosophy*, vol. II (London, 1744), "Annotat. Lect. XII", p. 533 ([archive.org `courseofexperime00john_0`](https://archive.org/details/courseofexperime00john_0/page/533), leaf 676; IMG, also seen by the main agent, CH02-PLAN top, and by this writer). Type R (written about 1744 of events of 1712 and about 1717). 2:E26, 2:E32; 2:L-V2-E23; tie event T19 of REPORT 7.4 and Annex A 3.7 B.
 
 [^29-2]: Desaguliers: *Dictionary of National Biography*, "Desaguliers" (Harrison), type H, SEC; REPORT 7.4 Annex A, table 1.3. His birth, ordination, Hart Hall, Fellowship of July 1714 and death on 29 Feb. 1744 rest only on this dictionary article.
 
@@ -3058,7 +3058,7 @@ Every number of the solutions is recomputed by the script of the problems; the s
 
 [^29-32]: [Desaguliers 1744](https://archive.org/details/courseofexperime00john_0/page/n632), vol. II, p. 533 (leaf 676; IMG). Type R. 2:E27. The words are those of the unsigned account of the inventors (note 13).
 
-[^210-1]: [J. T. Desaguliers, *A Course of Experimental Philosophy*, vol. II](https://archive.org/details/courseofexperime00john_0) (London, 1744), pp. 466 to 467 (leaves 579 and 580; IMG, seen by the main agent, CH02-PLAN, top). Type R (written about 1744 of an event with no date). REPORT 7.2, E22; tie event Annex A 3.1; main-agent decision 2 of CH02-PLAN §4.
+[^210-1]: [J. T. Desaguliers, *A Course of Experimental Philosophy*, vol. II](https://archive.org/details/courseofexperime00john_0/page/466) (London, 1744), pp. 466 to 467 (leaves 579 and 580; IMG, seen by the main agent, CH02-PLAN, top). Type R (written about 1744 of an event with no date). REPORT 7.2, E22; tie event Annex A 3.1; main-agent decision 2 of CH02-PLAN §4.
 
 [^210-2]: [K. Fitzgerald, "Experiments on applying the Rev. Dr. Hales's Method of distilling Salt-water to the Steam-Engine"](https://archive.org/details/jstor-105235), *Philosophical Transactions* 50 (1757), No. X, pp. 53 to 57; "Read Feb. 17. 1757." (p. 53). pp. 53 and 54 (PDF pp. 2 and 3; IMG, read again for this episode). Type D. 2:L-T13, 2:L-T14.
 

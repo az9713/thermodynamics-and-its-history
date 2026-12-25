@@ -1,3 +1,5 @@
+> **Superseded draft.** The last chapter version committed before this file appeared was [`90119d1`](https://github.com/az9713/thermodynamics-and-its-history/blob/90119d1/ch27/chapter27.md). See the [repaired rewrite at `ea784ca`](https://github.com/az9713/thermodynamics-and-its-history/blob/ea784ca/ch27/chapter27.md) before acting on these findings.
+
 # Chapter 27 review A — proofs, measurements and numbers
 
 **Frozen W4 verdict — P3.** The numerical values of all eight answers agree with independent calculations. The general claim about attaining a lower energy bound needs qualification. Two dimensional issues affect the ideal-gas section. The notation table and a first-print equation locator also need repairs.

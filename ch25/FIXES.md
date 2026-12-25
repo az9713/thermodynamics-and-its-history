@@ -1,3 +1,5 @@
+> **Superseded draft.** The last chapter version committed before this file appeared was [`ed86728`](https://github.com/az9713/thermodynamics-and-its-history/blob/ed86728/ch25/chapter25.md). See the [repaired rewrite at `ec062d7`](https://github.com/az9713/thermodynamics-and-its-history/blob/ec062d7/ch25/chapter25.md) before acting on these findings.
+
 # Chapter 25 review repairs
 
 Repairs completed on 19 December 2026 after [the proofs review](REVIEW-A.md) and [the evidence review](REVIEW-B.md). The edits are in `chapter25.md`. Regenerate the reading copy with `python -X utf8 code/ch25/build_html.py` from the repository root. The assembly script builds a separate preview and the reviewed manuscript is the source for HTML.
