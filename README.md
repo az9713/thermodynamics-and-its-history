@@ -106,7 +106,9 @@ AI agents wrote the book under the direction of one person, from 9 to 23 Decembe
 
 ## Editorial and code review
 
-Open the dark-mode [review.html](review.html) in a browser from a local clone to follow the chapter links. The review covers all 39 chapters and includes 27 prioritized recommendations. It was created in Codex using GPT-6.3 Astra with medium reasoning effort on revision `59e5864`.
+**[Read the editorial and code review online](https://az9713.github.io/thermodynamics-and-its-history/review.html)**
+
+The review covers all 39 chapters and includes 27 prioritized recommendations. It was created in Codex using GPT-6.3 Astra with medium reasoning effort on revision `59e5864`.
 
 ## Files
 

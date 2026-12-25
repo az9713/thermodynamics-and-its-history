@@ -1,9 +1,9 @@
-# Publishes only Chapters 27 and 37, their pictures and MathJax. Nothing else of the repository is served.
+# Publishes the review and Chapters 27 and 37 with their pictures and MathJax.
 name: Pages
 on:
   push:
     branches: [main]
-    paths: ["ch27/**", "ch37/**", "vendor/**", ".github/workflows/pages.yml"]
+    paths: ["review.html", "ch27/**", "ch37/**", "vendor/**", ".github/workflows/pages.yml"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -26,6 +26,7 @@ jobs:
             vendor
       - run: |
           mkdir _site
+          cp review.html _site/
           cp -r vendor _site/
           for n in 27 37; do
             mkdir "_site/ch$n"
