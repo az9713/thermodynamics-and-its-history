@@ -67,18 +67,35 @@ footer,#ledger,#chapters,#method{border-top:1px solid var(--line)}
 <section>
 <div class="eyebrow">Phase 09 &nbsp; / &nbsp; Independent checks in 39 chapters</div>
 <h1>Mathematical audit</h1>
-<p class="lede">The online chapters now include six corrections. The latest restores the minus sign in Chapter 7’s temperature derivative. The ledger keeps the original mathematical notation alongside independent calculations and identifies which steps still need a proof or source check.</p>
+<p class="lede">The fourth pass corrected calculations in Chapters 14, 20, 22 and 34. The ledger keeps the original mathematical notation alongside independent calculations and identifies which steps still need a proof or source check.</p>
 <div class="metrics">
 <div><b>85,508</b>math spans inventoried</div>
 <div><b><!-- tested --></b>pairs with calculation evidence</div>
 <div><b>896</b>table cells compared</div>
 <div><b><!-- open --></b>pairs still open</div>
 </div>
-<aside><strong>Coverage is partial.</strong> The third pass screened 24,521 open pairs and added evidence for <!-- added --> of them. Of those, <!-- recheck --> received targeted checks and the rest depend on nearby equations. The ledger keeps <!-- open --> pairs open. These counts include definitions, individual data points and incomplete clauses. They cannot measure the fraction of the book’s proofs that are correct.</aside>
+<aside><strong>Coverage is partial.</strong> Of the 24,047 pairs screened in this pass, <!-- fourth --> gained evidence. That includes <!-- equivalent --> algebraic comparisons and <!-- instance --> checks at particular values. Neither establishes the physical premises. Another <!-- open --> pairs still require review. The inventory includes inputs, definitions and incomplete clauses, so these counts cannot measure how much of the book has been proved.</aside>
 <nav aria-label="Audit contents"><a href="#findings">Findings</a><a href="#tables">Table checks</a><a href="#ledger">Explore the ledger</a><a href="#chapters">Chapter checks</a><a href="#method">Method and files</a></nav>
 </section>
 <section id="findings">
 <div class="eyebrow">Reading the evidence</div>
+<h2>Fourth pass · What changed</h2>
+<p>Chapter 20 uses the height of a hydrogen column to compare two estimates of molecular speed. Recomputing the quotient also exposed a rounding error in one speed. Elsewhere a printed ratio ran in the opposite direction to the calculation, or an intermediate value had been rounded too early.</p>
+<div class="grid">
+<div class="row"><h3><a href="#ledger" data-n="20" data-i="1217">Chapter 20 · Hydrogen column</a></h3>
+<p>Divide 14,831,712 by 36.927 to get 401,649.524737… ft. The chapter now gives <strong>401,650 ft</strong> in place of 401,648. At 32⅙ ft/s², taking the square root of 3gh gives 6,225.69 ft/s. With Waterston’s factor of six, 8,804.451049… rounds to <strong>8,804.5 ft/s</strong>. The earlier tests allowed errors up to five feet and 0.1 ft/s. The tolerances are now 0.5 ft and 0.05 ft/s.</p></div>
+<div class="row"><h3><a href="#ledger" data-n="20" data-i="203">Chapter 20 · Direction of the ratio</a></h3>
+<p>Herapath’s 8:11 compares the cold volume with the hot one. For comparison with the modern hot-to-cold quotient, reverse the order. The chapter now shows <strong>11:8 = 1.375</strong> alongside the original 8:11.</p></div>
+<div class="row"><h3><a href="#ledger" data-n="14" data-i="172">Chapter 14 · Reciprocal temperature</a></h3>
+<p>Dividing 273 by 272.851 gives an excess of 0.05461%. Retaining the original reciprocal 1/0,003665 gives exactly <strong>0.0545%</strong>. Equation (14.34) now shows that denominator.</p></div>
+<div class="row"><h3><a href="#ledger" data-n="22" data-i="2131">Chapter 22 · Viscosity exponent</a></h3>
+<p>The denominator ln(1.2617) gives a quotient of 1.002386…, which rounds to 1.0024. The full ratio 646/512 gives 1.00232194…, explaining the book’s <strong>1.0023</strong>.</p></div>
+<div class="row"><h3><a href="#ledger" data-n="34" data-i="2205">Chapter 34 · Radiation constant</a></h3>
+<p>Using 1.519 gives 22,624.99. Carrying 1.96/1.29 into the natural logarithm gives 22,638.52, which rounds to <strong>22,640</strong> to the nearest ten.</p></div>
+<div class="row"><h3><a href="#ledger" data-n="11" data-i="892">Historical readings retained</a></h3>
+<p>For example, the historical correction of 99 by one eighth prints 110,4. Addition gives 111.375. The quotation stays intact. The ledger distinguishes <!-- quoted --> such discrepancies from errors in the book’s own calculations.</p></div>
+</div>
+<p>See the <a href="https://github.com/az9713/thermodynamics-and-its-history/commit/8edf10a">ratio and precision corrections</a> and <a href="https://github.com/az9713/thermodynamics-and-its-history/commit/0025c51">hydrogen calculation</a>. The changes apply to the online edition. Earlier PDF and EPUB downloads retain the previous text.</p>
 <h2>Chapter 7 · A sign in Wilcke’s table</h2>
 <p>At fixed <i>t</i><sub>A</sub>, a higher mixture temperature reduces the inferred water equivalent. The summary table had a positive derivative even though the chapter’s derivation in §7.2 gives the negative sign.</p>
 <aside><strong>K<sub>W</sub> = (t<sub>A</sub> − t<sub>B</sub>)/t<sub>B</sub> = t<sub>A</sub>/t<sub>B</sub> − 1</strong><br>
@@ -153,6 +170,12 @@ footer,#ledger,#chapters,#method{border-top:1px solid var(--line)}
 <label>Chapter<select id="chapter"><!-- options --></select></label>
 <label>Show<select id="view">
 <option value="tested">Comparisons and reconstructions</option>
+<option value="fourth">Fourth pass · all additions</option>
+<option value="worked">Independent calculations</option>
+<option value="notation_match">Historical number formats</option>
+<option value="quoted">Historical discrepancies</option>
+<option value="instance">Worked examples at specific values</option>
+<option value="equivalent">Equivalent equations</option>
 <option value="third">Third pass · all additions</option>
 <option value="recheck">Targeted calculations</option>
 <option value="chain">Conditional substitutions</option>
@@ -192,20 +215,24 @@ footer,#ledger,#chapters,#method{border-top:1px solid var(--line)}
 <ul>
 <li><strong>1,733 exact numerical matches</strong> use rational arithmetic or exact symbolic reduction.</li>
 <li><strong>1,635 decimal and 53 whole-number matches</strong> differ by at most half the last place tested. This test allows ties and does not infer the author’s rounding rule.</li>
-<li><strong>57 scaled matches</strong> apply a percentage or million-unit conversion indicated by the text.</li>
+<li><strong>58 scaled matches</strong> apply a percentage or million-unit conversion indicated by the text.</li>
 <li><strong>207 identities</strong> reduce to zero under the parser’s scalar interpretation where both expressions are defined. <strong>24 conditional matches</strong> use one earlier equality from the same span as a premise.</li>
 <li><strong>7 grouped readings</strong> agree if the entire scientific numeral after a slash forms the denominator. This is an interpretation of ambiguous typography.</li>
 <li><strong>71 flagged pairs</strong> have notes explaining the context. The raw difference is left minus right before contextual corrections, including units. A single note may cover more than one pair.</li>
 </ul>
 <h3>The second pass</h3>
-<p>The first set of 3,787 pairs above includes the four corrected inline expressions. The fifth correction belongs to a table. Two more expressions now pass because a single-digit exponent without braces carries the same precision as a braced exponent.</p>
-<p>The additional 844 pairs comprise 212 numerical matches, 37 algebraic identities, 270 substitutions, 128 rearrangements, 105 evaluations using nearby inputs, four derivative checks and 88 pairs tested by explicit chapter-specific calculations. Each added result records its calculation or points to the premises used.</p>
+<p>The first set now has 3,788 pairs including Chapter 14’s corrected denominator. It includes the four corrected inline expressions. The fifth correction belongs to a table. Two more expressions now pass because a single-digit exponent without braces carries the same precision as a braced exponent.</p>
+<p>Before this latest pass, the additional 844 pairs comprised 212 numerical matches, 37 algebraic identities, 270 substitutions, 128 rearrangements, 105 evaluations using nearby inputs, four derivative checks and 88 pairs tested by explicit chapter-specific calculations. Each added result records its calculation or points to the premises used.</p>
 <p>The local checks consider up to 16 earlier relations within 12 spans and 18 source lines. They test a possible reading. A symbol may change meaning, a nearby premise may itself be wrong, and clearing denominators assumes they are nonzero. In ambiguous numbers the program reports which reading reproduces the value. These are conditional results.</p>
 <p>Mixed fractions, raised decimal dots, decimal commas and digit spacing are interpreted only for computation. The original TeX remains visible. The grammar cannot always distinguish a product from a function, a local symbol from a constant, or a comma from a grouping mark. It skips many ambiguous forms. Agreement alone cannot validate a physical model, a domain restriction, the transcription of a measurement or its uncertainty.</p>
 <h3>Third pass · 24,521 candidates</h3>
 <p>Each chapter has a <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/main/code/phase9_rechecks.py">targeted calculation</a>. Together these cover <!-- recheck --> pairs. For example, <a href="#ledger" data-n="3" data-i="868">Chapter 3</a> differentiates a squared residual before summing. <a href="#ledger" data-n="23" data-i="733">Chapter 23</a> checks which boundary terms must vanish for the diffusion moment. Some calculations test one step under stated assumptions.</p>
 <p>The <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/main/code/phase9_context.py">context checks</a> also found <!-- chain --> agreements by substituting earlier assignments and <!-- isolate --> by solving a different equation for one symbol. Expand a premise to inspect it. Substitution considers up to 64 relations within 48 spans and 60 source lines, with at most four rounds. Solving uses the shorter second-pass window and requires a nonzero linear coefficient after clearing denominators. Original denominators must remain nonzero.</p>
 <p>These are conditional agreements. Nearby examples can reuse a letter for a different quantity, and simultaneous substitutions can test a special case of a general formula. Earlier relations may themselves depend on the value being checked. The checks do not establish independence of historical data.</p>
+<h3>Fourth pass · 24,047 candidates</h3>
+<p>All <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/main/phase9-examples.csv">24,047 records</a> have chapter, span and pair numbers and a fingerprint of the source pair. Three corrected pairs now pass the earlier tests and count once. Another <!-- worked --> pairs have <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/main/code/phase9_fourth.py">transcribed calculations</a>. These include five historical weight calculations, four temperature readings and a definite integral with a singular endpoint.</p>
+<p>The <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/main/code/phase9_examples.py">numerical checks</a> found <!-- notation_match --> agreements after interpreting conventions such as raised dots, degree signs and decimal commas. They also identified <!-- quoted --> historical discrepancies. Unit labels are excluded from numerical comparisons. The original TeX appears in the ledger.</p>
+<p>For <!-- equivalent --> pairs the numerator of the left side minus the right side is a nonzero rational multiple of another equation’s numerator after clearing denominators. This comparison assumes both expressions are defined. The ledger counts occurrences, so two related equations may refer to each other. A further <!-- instance --> pairs agree in one example using nearby values. The search looks up to 20 pairs in either direction, within 24 spans and 20 source lines. Expand a related pair to inspect the evidence. Later results can check consistency but cannot independently justify an earlier premise.</p>
 <h3>What still needs verification</h3>
 <p>For <!-- evaluated --> open assignments the numerical right side was evaluated separately. Another <!-- linked --> repeat a nearby parsed relation. Both groups remain open. The counts below describe the parser’s first classification, which can misread historical notation.</p>
 <ul>
@@ -222,7 +249,8 @@ python code/phase9.py
 python code/phase9_followup.py
 python code/phase9_derivations.py
 python code/phase9_tables.py
-git diff --exit-code -- arithmetic.csv phase9-derivations.csv phase9-tables.csv phase9-account.csv phase9-followup.csv</code></pre>
+python code/phase9_examples.py
+git diff --exit-code -- phase9-examples.csv arithmetic.csv phase9-derivations.csv phase9-tables.csv phase9-account.csv phase9-followup.csv</code></pre>
 <p><a href="https://github.com/az9713/thermodynamics-and-its-history/blob/main/arithmetic.csv">Comparison ledger</a> · <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/main/phase9-derivations.csv">Reconstruction ledger</a> · <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/main/phase9-notes.txt">Annotations</a> · <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/main/code/phase9.py">Parser</a> · <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/main/phase9-followup.csv">Follow-up ledger</a> · <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/main/code/phase9_steps.py">Step calculations</a> · <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/main/code/phase9_derivations.py">Derivations</a> · <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/main/code/phase9_tables.py">Table calculations</a></p>
 </section>
 </main>

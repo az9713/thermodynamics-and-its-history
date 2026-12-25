@@ -5835,7 +5835,6 @@ chapter,span,pair,line,category,premises_or_result,pair_digest
 14,166,3,298,context,,6dade27db0144d3c
 14,167,1,302,chain,139.1 → 272.85129604366,b016a41460c203b6
 14,168,1,302,context,,cbff79a9c4b3db75
-14,172,3,303,context,,db94037b7455b690
 14,175,1,306,fragment,Inspect the full display above for broken delimiters or a continuation.,6dc04dc2c172c209
 14,175,2,306,context,,aa2e609b57b30e13
 14,179,1,312,notation,,1abef3fb994e34ae
@@ -10712,7 +10711,7 @@ chapter,span,pair,line,category,premises_or_result,pair_digest
 20,197,1,335,context,,941a0cedec27526f
 20,198,1,335,equation,,f87707bef9c7e2de
 20,199,1,335,equation,,d7b7298fa819c137
-20,203,1,335,context,,ce73ae9f975711d4
+20,203,1,335,context,,e0ab7fe46cdc1fd9
 20,209,1,336,equation,Same parsed relation as 198.1. Repetition supplies no independent proof.,d06d680373df6444
 20,209,3,336,equation,Same parsed relation as 199.1. Repetition supplies no independent proof.,ad184cf8ab2dbd21
 20,209,5,336,function,,31421098c8b47d2a
@@ -10921,18 +10920,18 @@ chapter,span,pair,line,category,premises_or_result,pair_digest
 20,1191,1,558,value,Right side evaluated alone → 0.0020160000000000. Check the inputs and the assignment.,b97e40a8dee54aba
 20,1205,1,563,symbol,,960eb2beefe14dee
 20,1206,1,563,symbol,,e20be05fa2ec4393
-20,1206,2,563,context,,d03da986888edc5b
-20,1207,1,563,function,,838e08211df7e079
-20,1207,2,563,function,,cac29d1a11e660fa
+20,1206,2,563,number,grouped digits · 401649.524738,9020b0d76538eff4
+20,1207,1,563,function,,965cf94a09359343
+20,1207,2,563,number,grouped digits · 6225.69072473,fc6b8e757597143a
 20,1208,1,563,equation,,95e09983e263047e
 20,1209,1,563,value,,c3f54ff527dc5421
 20,1210,1,563,equation,,a30059f0736b1de7
 20,1211,1,563,equation,Same parsed relation as 1210.1. Repetition supplies no independent proof.,a30059f0736b1de7
-20,1213,1,563,function,,08ecc3124624d6da
+20,1213,1,563,function,,bcf6ad578cde33aa
 20,1217,1,564,symbol,Same parsed relation as 1205.1. Repetition supplies no independent proof.,0943f7a817889409
-20,1217,2,564,notation,,9c0f2f859631097a
+20,1217,2,564,notation,,97f79d5c1cf53d7c
 20,1217,3,564,function,,ffb8d23e1662a3c0
-20,1217,4,564,function,Same parsed relation as 1213.1. Repetition supplies no independent proof.,08ecc3124624d6da
+20,1217,4,564,function,Same parsed relation as 1213.1. Repetition supplies no independent proof.,bcf6ad578cde33aa
 20,1251,1,574,context,,390f7c6e3758f1f0
 20,1286,1,587,symbol,,15cbb3f191baee7c
 20,1337,1,605,symbol,,4cd34e8fbc5f16a9
@@ -12478,8 +12477,8 @@ chapter,span,pair,line,category,premises_or_result,pair_digest
 22,2125,1,905,value,,bba12fc32a9f503c
 22,2126,1,905,evaluation,"2121.1, 2125.1 → 5.00000000000",f271e932119ab847
 22,2127,1,905,evaluation,"2121.1, 2125.1 → 5.00000000000",f271e932119ab847
-22,2131,1,905,symbol,,646bd1e191b36fe2
-22,2131,2,905,context,,ba3b3b055e114a28
+22,2131,1,905,function,,5f9ed6978475c094
+22,2131,2,905,function,,d05e6af7278eb0c2
 22,2132,1,905,value,,1743a5a1620bd492
 22,2135,1,905,calculus,,42a997368c9ad72e
 22,2136,1,905,value,Same parsed relation as 2125.1. Repetition supplies no independent proof.,bba12fc32a9f503c
@@ -21616,8 +21615,8 @@ chapter,span,pair,line,category,premises_or_result,pair_digest
 34,2200,1,2827,function,,db2ef20e131603ff
 34,2202,1,2828,equation,,45b9781569f05a67
 34,2203,1,2828,context,,3ab4c76788026868
-34,2205,1,2828,symbol,,e195f56709f30261
-34,2205,2,2828,context,,2f705d4c78cbf4ad
+34,2205,1,2828,function,Right side evaluated alone → 22638.518033502. Check the inputs and the assignment.,17751615ec6ff717
+34,2205,2,2828,function,,b6088ecf69842d6c
 34,2206,1,2828,symbol,,326aa5fed56c9c5e
 34,2207,1,2829,context,,84c4cd53c3694aea
 34,2208,1,2829,context,,10b4913808c34fd3

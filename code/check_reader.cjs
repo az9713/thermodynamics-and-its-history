@@ -39,6 +39,17 @@ async function test(){
         assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),name+' '+width);
       }
       if(name==='phase9.html'){
+        await p.click('a[data-i="1217"]');
+        await p.waitForSelector('#rows article[data-span="1217"]');
+        assert.match(await p.textContent('#rows'),/8,804.5/);
+        await p.selectOption('#view','fourth');
+        await p.selectOption('#chapter','1');
+        await p.waitForSelector('#rows article[data-span="18"] summary');
+        await p.click('#rows article[data-span="18"] summary');
+        assert.match(await p.textContent('#rows details[open]'),/Related pair 19.1/);
+        await p.click('a[data-i="892"]');
+        await p.waitForSelector('#rows article[data-span="892"]');
+        assert.match(await p.textContent('#rows'),/Historical discrepancy/);
         await p.click('a[data-i="917"]');
         await p.waitForSelector('#rows article[data-span="917"]');
         assert.match(await p.textContent('#rows'),/derivative is negative/);

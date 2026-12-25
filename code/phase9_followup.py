@@ -247,7 +247,7 @@ def run():
                     if use_pi and rel=='=' and left and right and left.value!=right.value and (left.symbols or right.symbols):
                         history.append((i,l,f'{i}.{j}',left.value,right.value))
             print(ch,counts,flush=True)
-    if targeted or remaining or sum(counts.values())!=25365:
+    if targeted or remaining or sum(counts.values())!=25364:
         raise ValueError(('Check changed pair inventory',remaining))
 
 

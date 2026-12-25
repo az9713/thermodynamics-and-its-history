@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 from phase9 import ROOT, TAG, inventory, pairs
 
-revision='9b11b01ad2816467494000a76e97bdbcbcd6dff9'
+revision='0025c5119bd7ffc5cefb8e34aa7c54cd0d1a821a'
 repo='https://github.com/az9713/thermodynamics-and-its-history'
 
 
@@ -51,6 +51,16 @@ def build(site):
             if int(j) in follow[key] or int(j) in checks.get(key,{}):
                 raise ValueError('Duplicate follow-up')
             follow[key][int(j)]=(int(line),kind,evidence,digest)
+    fourth={}
+    with (ROOT/'phase9-examples.csv').open() as f:
+        for n,i,j,digest,kind,evidence in list(csv.reader(f))[1:]:
+            key=int(n),int(i),int(j)
+            if key in fourth or not evidence or kind not in {
+                    'corrected','worked','notation_match','equivalent','instance','quoted','open'}:
+                raise ValueError(f'Invalid fourth pass row {key}')
+            fourth[key]=(digest,kind,evidence)
+    if len(fourth)!=24047:
+        raise ValueError('Incomplete fourth pass')
     table_counts=Counter()
     tables=defaultdict(list)
     with (ROOT/'phase9-tables.csv').open() as f:
@@ -74,6 +84,7 @@ def build(site):
         compared=0
         pending=0
         additions=Counter()
+        new_pairs=0
         found=False
         for i,line,tex,unit in inventory(n):
             seq=list(pairs(tex))
@@ -83,10 +94,39 @@ def build(site):
                     raise ValueError(f'Check changed source in {n}, span {i}')
                 results[j]=[result,value,' '.join(statement)]
             opened={}
+            for j in results:
+                record=fourth.pop((n,i,j),None)
+                if record:
+                    if record[1]!='corrected' or hashlib.sha256(repr(seq[j-1]).encode()).hexdigest()[:16]!=record[0]:
+                        raise ValueError('Unexpected corrected comparison')
+                    results[j].append('fourth')
+                    new_pairs+=1
             for j,(saved,kind,evidence,digest) in follow.pop((n,i),{}).items():
                 if line!=saved or hashlib.sha256(repr(seq[j-1]).encode()).hexdigest()[:16]!=digest:
                     raise ValueError(f'Source changed in chapter {n}, span {i}, pair {j}')
+                record=fourth.pop((n,i,j),None)
+                if record:
+                    fingerprint,label,note=record
+                    if digest!=fingerprint:
+                        raise ValueError('Recheck fourth pass source')
+                    if label=='corrected':
+                        if kind!='number':
+                            raise ValueError('Missing corrected result')
+                        results[j]=[kind,evidence,' '.join(seq[j-1]),'fourth']
+                        new_pairs+=1
+                        continue
+                    if kind not in unresolved:
+                        raise ValueError('Duplicate evidence')
+                    if label!='open':
+                        results[j]=[label,note,' '.join(seq[j-1]),'fourth']
+                        new_pairs+=1
+                        totals[label]+=1
+                        continue
+                    if note!=kind:
+                        raise ValueError('Open category changed')
                 if kind in unresolved:
+                    if record is None:
+                        raise ValueError('Missing fourth pass check')
                     opened[j]=[kind,' '.join(seq[j-1]),evidence]
                     totals[kind]+=1
                     if evidence.startswith('Right side'):
@@ -118,6 +158,16 @@ def build(site):
             compared+=len(results)
             totals.update(spans=1,pairs=len(seq),tagged=len(TAG.findall(tex)),
                           compared=bool(results),tagged_compared=bool(results and TAG.search(tex)))
+        if not new_pairs:
+            raise ValueError('No additional calculations')
+        for i,row in enumerate(data,1):
+            for j,result in row[4].items():
+                if result[0] in ('instance','equivalent'):
+                    for ref in result[1].split(' → ')[0].split(', '):
+                        a,b=map(int,ref.split('.'))
+                        if not (1<=a<=len(data) and 1<=b<=data[a-1][3] and (a,b)!=(i,j)):
+                            raise ValueError('Invalid cross-reference')
+        totals['fourth']+=new_pairs
         if not additions['recheck']:
             raise ValueError(f'Missing independent check in Chapter {n}')
         totals.update(additions)
@@ -132,16 +182,16 @@ def build(site):
         <a href="{repo}/blob/{revision}/{path}#L{d['line']}">({escape(d['tag'])})</a></h3>
         <p>{escape(d['reasoning'])}</p>
         <a class="open" href="#ledger" data-n="{n}">{compared} comparisons · {pending} open{extra} →</a>
-        <a class="open" href="#ledger" data-n="{n}" data-view="third">{sum(additions.values())} new comparisons →</a>
+        <a class="open" href="#ledger" data-n="{n}" data-view="fourth">{new_pairs} fourth-pass comparisons →</a>
         <a class="open" href="#ledger" data-n="{n}" data-view="open">Inspect open pairs</a></div>""")
         options.append(f'<option value="{n}">Chapter {n}</option>')
-    if follow or checks or totals['spans']!=85508 or sum(count.values())!=3787:
+    if fourth or follow or checks or totals['spans']!=85508 or sum(count.values())!=3788:
         raise ValueError('Review Phase 9 coverage and update the reporting snapshot')
     print('Phase 9',totals,count)
     cells=''.join(f'<details class="cells"><summary>Chapter {ch} · {len(entries)} cells</summary>'
                   +''.join(entries)+'</details>' for ch,entries in sorted(tables.items()))
     template=(ROOT/'phase9.html').read_text().replace('<!-- cells -->',cells)
-    if totals['tested']!=5105 or totals['open']!=24047 or totals['added']!=474 or sum(table_counts.values())!=896:
+    if totals['tested']!=5738 or totals['open']!=23414 or totals['fourth']!=633 or totals['added']!=474 or sum(table_counts.values())!=896:
         raise ValueError('Audit totals have changed. Review the published summary.')
     for key,value in totals.items():
         template=template.replace('<!-- '+key+' -->',f'{value:,}')

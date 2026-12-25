@@ -2,7 +2,7 @@
 (() => {
   const el=id=>document.getElementById(id);
   const chapter=el('chapter'), view=el('view'), query=el('query'), rows=el('rows');
-  const source='https://github.com/az9713/thermodynamics-and-its-history/blob/9b11b01ad2816467494000a76e97bdbcbcd6dff9/';
+  const source='https://github.com/az9713/thermodynamics-and-its-history/blob/0025c5119bd7ffc5cefb8e34aa7c54cd0d1a821a/';
   const reasons={
     symbol:'Symbol assignment or definition. Check the governing relation.',
     value:'Numerical assignment. Trace the measurement or calculation that supplied it.',
@@ -35,6 +35,7 @@
       case 'tags':return tex.includes('\\tag{');
       case 'proof':return proof;
       case 'open':return count>kinds.length;
+      case 'fourth':return Object.values(results).some(r=>r[3]==='fourth');
       case 'third':return kinds.some(k=>['chain','recheck','isolate'].includes(k));
       case 'support':return Object.values(opened).some(r=>r[2]?.startsWith('Right side'));
       case 'follow':return kinds.some(k=>['step','substitution','rearrangement','algebra','evaluation','derivative','number'].includes(k));
@@ -78,6 +79,11 @@
     if(note) add(item,'p',note[0]+' · '+note[1]);
     for(const [j,[kind,value,statement]] of Object.entries(results)){
       const labels={
+        worked:'Independent calculation · '+value,
+        quoted:'Historical discrepancy · '+value,
+        notation_match:'Numerical comparison · '+value,
+        instance:'Example using '+value,
+        equivalent:'Equivalent relation with '+value,
         chain:'Conditional substitution using '+value,isolate:'Solve for the symbol using '+value,
         recheck:'Targeted check · '+value,
         step:'Independent step · '+value,algebra:'Scalar identity · zero residual',
@@ -90,12 +96,12 @@
         inspect:'Raw left minus right · '+value
       };
       add(item,'p','Pair '+j+' · '+labels[kind],'result');
-      if(kind==='chain'||kind==='isolate'){
+      if(['chain','isolate','instance','equivalent'].includes(kind)){
         for(const ref of value.split(' → ')[0].split(', ')){
           const [span,pair]=ref.split('.');
           const premise=data[Number(span)-1];
           const details=add(item,'details','');
-          add(details,'summary','Premise '+ref);
+          add(details,'summary',(kind==='equivalent'?'Related pair ':'Premise ')+ref);
           add(details,'code',premise[4][pair]?.[2] || premise[7][pair][1],'soft');
         }
       }
