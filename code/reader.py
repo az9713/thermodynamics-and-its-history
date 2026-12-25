@@ -13,6 +13,14 @@ def links(prefix=''):
     return ' · '.join(f'<a href="{prefix}{path}">{title}</a>' for path,title in tools)
 
 
+release = 'https://github.com/az9713/thermodynamics-and-its-history/releases/download/reading-v1/'
+
+
+def downloads():
+    return ' · '.join(f'<a href="{release}thermodynamics.{ext}">{ext.upper()} ({size} MB)</a>'
+                      for ext,size in [('pdf',656),('epub',426)])
+
+
 def shell(title, body):
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">

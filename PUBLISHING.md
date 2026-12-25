@@ -49,3 +49,42 @@ The optional baseline comparison needs local history. Omit it for a shallow chec
 [verify_book.py](code/verify_book.py) selects the current entry points for each chapter, including the Chapter 26 runner. Running every Python file indiscriminately would also execute legacy checks and manuscript generators. The [independent checks](code/independent_science.py) cover selected scientific arguments. Successful scripts alone cannot establish correctness of every derivation.
 
 The review and earlier phase reports describe the revisions they examined. The 39 manuscripts and tracked HTML remain the inputs. Edit reader tools in `reader/`, practice text in `study/` and the assembly logic in `code/`. Only generated reading assets go into `_site`.
+
+## Phase 8 · Reading edition 1
+
+[Download the PDF or EPUB](https://github.com/az9713/thermodynamics-and-its-history/releases/tag/reading-v1). Both editions contain the 39 chapters, chapter practice, 333 numbered problems with solutions, 1,304 image references and 6,248 notes. Search, the glossary, comparison routes and slider controls are web features. The offline files expand the chapter examples and hints. External citations and links to full-size scans require a connection.
+
+| Format | Best for | File |
+| --- | --- | --- |
+| PDF | Fixed pages, equations, illustrations and printing. Use the contents or the 39 chapter bookmarks. The footer counts within each chapter. | 4,427 pages, 656 MB |
+| EPUB | Adjustable type size and reflow. Equations require a MathML-capable reader. Wide tables and equations may need landscape orientation. | 85,430 MathML expressions, 426 MB |
+
+On iPhone, download the EPUB in Safari. Open the file in Files, tap Share and choose Books. For either format, allow enough storage for the download and the reader’s imported copy. Use the website if you only need a single chapter.
+
+The first exports use the chapter text from `4f63496`. The later reader menus and search anchors do not change the chapter text. Rebuilding with a different Chrome version, font set or platform can change pagination. The file digests below identify the published downloads.
+
+```text
+ab2ac3ef57300d06922d4fc5f725407142948f3ae68dbfc86edf22490efd2893  thermodynamics.pdf
+a13ff9ed73296fd537dd74481127667df3190eb68bd668cbf9102b6f7d164bea  thermodynamics.epub
+```
+
+### Rebuilding the files
+
+Build the site and set up the Python and Playwright environments above. The renderer uses locally installed Google Chrome by default. To use Playwright Chromium instead, install it with the same Playwright executable and set `CHROME_CHANNEL=chromium`. Run the following commands from the repository root. Output goes to `.ignore/editions/` and replaces earlier generated copies there.
+
+```sh
+python -m pip install -r code/editions/requirements.txt
+node code/editions/render.cjs
+python code/editions/pdf.py
+python code/editions/epub.py
+python code/editions/check.py
+java -Xmx2600m -jar /path/to/epubcheck.jar .ignore/editions/thermodynamics.epub
+```
+
+The [renderer](code/editions/render.cjs) uses the bundled MathJax to obtain native MathML for EPUB and vector equations for the print layout. The [PDF assembler](code/editions/pdf.py) resolves each chapter’s named destinations before merging so repeated names point into the correct chapter. The [EPUB assembler](code/editions/epub.py) embeds images locally, strips scripts and writes the package, navigation and spine. The [package check](code/editions/check.py) inspects chapter coverage, local resources and destinations.
+
+EPUBCheck 5.4.0 reported zero errors and warnings. The PDF check found 16,890 internal links with in-range destinations, 7,530 external link annotations and no text-empty pages. Link counts do not certify external sites or destination semantics. Sample pages were inspected visually. No exhaustive page-by-page proofing, physical iPhone test, subject-expert sign-off or independent rights clearance was performed. See [the project’s rights statement](README.md#rights) and each chapter’s image manifest before reusing material.
+
+### Publication checks
+
+After a deployment run `python code/check_live.py` from the checkout containing the matching build. The script compares the deployed HTML, JSON indexes, scripts and stylesheets byte for byte, retrying with the revision in the query string for stale caches. It does not download the full image library. Use `python code/check_live.py --downloads` to also check the public file signatures and sizes against the local exports. Compare the release digests before announcing an edition.

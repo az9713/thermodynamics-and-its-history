@@ -49,7 +49,7 @@ ol{padding:0;list-style:none}li a{display:flex;align-items:baseline;gap:1.2em;pa
 <h1>Thermodynamics and its history</h1>
 <p>Follow the study of heat, steam and atoms from Boyle’s tables to the Solvay conference.</p>
 <a href="ch01/chapter01.html">Start with Chapter 1</a> · <a href="study.html">Study guide</a> · <a href="sources.html">Find a source</a> · <a href="review.html">Editorial and code review</a>
-''' + f'<p>{reader.links()}</p><nav aria-label="Table of contents">']
+''' + f'<p>{reader.links()}</p><p>Download all 39 chapters · {reader.downloads()}</p><nav aria-label="Table of contents">']
 for heading, entries in sections:
     home.append(f'<h2>{escape(heading)}</h2><ol start="{entries[0][0]}">')
     for n, title in entries:
