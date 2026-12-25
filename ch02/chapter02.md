@@ -2337,7 +2337,7 @@ $$
 $$
 \begin{aligned}
 &\text{Griff, rising strokes: } 32 \times 112 \text{ lb} \times 6 \text{ ft} \times 16 \text{ a minute}\\
-&= 344\,064 \text{ lb·ft} = 10.75 \text{ horses} = 53.76 \text{ men}.
+&= 344\,064 \text{ lb·ft} = 10.752 \text{ horses} = 53.76 \text{ men}.
 \end{aligned} \tag{2.239}
 $$
 
@@ -2609,7 +2609,7 @@ Every number of the solutions is recomputed by the script of the problems; the s
 
 **Solution 2.7.** (a) The rule allows $R \le \tfrac56 \times 10\,828\tfrac18 = 9023.44$ livres. With the 297 livres counted, the rods may weigh at most $9023.44 - 5165 - 297 = 3561.44$ livres; without them, $9023.44 - 5165 = 3858.44$ livres. Both are below Bélidor's estimate of 4000 livres. (b) The area must be $\tfrac65 \times 9462/2205 = 5.1494$ square pieds; with $\pi = 22/7$, $d^2 = 4 \times 5.1494 \times \tfrac{7}{22}$, $d = 2.5600$ pieds = 30.72 pouces, against the 30 pouces of art. 1318. The ratio with 30 pouces is $10\,828\tfrac18/9462 = 1.144$.
 
-**Solution 2.8.** (a) $32 \times 112 \times 6 \times 16 = 344\,064$ lb·ft a minute: 10.75 horses or 53.76 men. With 120 lb: 368 640 lb·ft, 11.52 horses or 57.60 men. (b) A hogshead of $63 \times 282 \times 0.579/16 = 642.9$ lb makes the man 6429 lb·ft a minute and the horse 32 145; Griff is then 10.70 horses (112 lb) or 11.47 horses (120 lb). (c) $48 \times 120 = 5760$ and $5760 + 40 = 5800$: the rule at 22 inches, $q = 48$ and $\rho = 4$, with the hundred of 120 lb, is the 5800 lb of p. 468; with 112 lb it is $5376 + 40 = 5416$ lb. The choice of the hundred changes the horses of Griff by 7.1 %, more than Smeaton's choice of 640 lb against 642.9 lb for the hogshead (0.45 %).
+**Solution 2.8.** (a) $32 \times 112 \times 6 \times 16 = 344\,064$ lb·ft a minute: 10.752 horses or 53.76 men. With 120 lb: 368 640 lb·ft, 11.52 horses or 57.60 men. (b) A hogshead of $63 \times 282 \times 0.579/16 = 642.9$ lb makes the man 6429 lb·ft a minute and the horse 32 145; Griff is then 10.70 horses (112 lb) or 11.47 horses (120 lb). (c) $48 \times 120 = 5760$ and $5760 + 40 = 5800$: the rule at 22 inches, $q = 48$ and $\rho = 4$, with the hundred of 120 lb, is the 5800 lb of p. 468; with 112 lb it is $5376 + 40 = 5416$ lb. The choice of the hundred changes the horses of Griff by 7.1 %, more than Smeaton's choice of 640 lb against 642.9 lb for the hogshead (0.45 %).
 <!-- HAND-WRITTEN END MATTER END -->
 
 <!-- Notes of the chapter: head [^20-n], then episodes [^2k-n] and [^210-n] -->

@@ -300,7 +300,7 @@ check(close(F(76800, 3861) * 3861, 76800, 1e-9) and close(642.9 * 120, 77148, 1)
 man = 640 * 10
 check(man == 6400 and 5 * man == 32000, "(2.238) man 6400 lb-ft a minute; horse 32 000")
 griff = 32 * 112 * 6 * 16
-check(griff == 344064 and close(F(griff, 32000), 10.75, 0.005) and close(F(griff, 6400), 53.76, 0.005), "(2.239) Griff 344 064 = 10.75 horses = 53.76 men")
+check(griff == 344064 and F(griff, 32000) == F(10752, 1000) and close(F(griff, 6400), 53.76, 0.005), "(2.239) Griff 344 064 = 10.752 horses = 53.76 men")
 check(close(F(30, 7), 4.286, 0.0005), "30/7 = 4.286 (Smeaton p. 167 prints 4,28)")
 check(close((F(30, 7)) ** 2, 18.37, 0.005) and close(F("18.3") / 5, 3.66, 1e-9), "(30/7)^2 = 18.37, printed 18,3; /5 = 3.66 = 3 2/3")
 

@@ -572,7 +572,7 @@ Source: D. Papin, *Nouvelle maniere pour lever l'eau par la force du feu* (Casse
 
 **(2.238) Man and horse.** [design figure]. A man: 640 lb × 10 ft a minute = 6400 lb·ft a minute; a horse: 5 men = 32 000 [units.py §10].
 
-**(2.239) Griff in Smeaton's horses.** [comparison by this book]. 32 hundred × 112 lb × 6 ft × 16 strokes = 344 064 lb·ft a minute = 10.75 horses = 53.76 men [units.py §10]. G: Smeaton's paper does not name fire engines (E-line 12902); the comparison is the book's.
+**(2.239) Griff in Smeaton's horses.** [comparison by this book]. 32 hundred × 112 lb × 6 ft × 16 strokes = 344 064 lb·ft a minute = 10.752 horses = 53.76 men [units.py §10]. G: Smeaton's paper does not name fire engines (E-line 12902); the comparison is the book's.
 
 **(2.240) to (2.259)**: reserved.
 

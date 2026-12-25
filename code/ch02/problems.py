@@ -133,7 +133,7 @@ print(f"Lambda {float(Lam):.3f}; Rmax {float(Rmax):.2f}; rods {float(X_full):.2f
 print("== Problem 2.8: Griff rising strokes in Smeaton's horses, two hundreds, two hogsheads ==")
 work112, work120 = 32 * 112 * 6 * 16, 32 * 120 * 6 * 16
 check(work112 == 344064 and work120 == 368640, "344064, 368640 lb.ft a minute")
-check(near(work112 / 32000, 10.752, 1e-9) and near(work120 / 32000, 11.52, 1e-9), "10.75, 11.52 horses")
+check(near(work112 / 32000, 10.752, 1e-9) and near(work120 / 32000, 11.52, 1e-9), "10.752, 11.52 horses")
 check(near(work112 / 6400, 53.76, 1e-9) and near(work120 / 6400, 57.6, 1e-9), "53.76, 57.60 men")
 check(640 * 120 == 76800, "76 800 lb.in")
 hog = 63 * 282 * 0.579 / 16

@@ -469,7 +469,7 @@ check(close(63 * 282 * F("0.579") / 16, 642.9, 0.05), "63 ale gallons x 282 x 0.
 man = 640 * 10
 check(man == 6400 and 5 * man == 32000, "man 6400 ft-lb a minute; horse 32000")
 griff = 32 * 112 * 6 * 16
-check(griff == 344064 and close(F(griff, 32000), 10.75, 0.005), "Griff rising strokes: 344064 ft-lb a minute = 10.75 Smeaton horses")
+check(griff == 344064 and F(griff, 32000) == F(10752, 1000), "Griff rising strokes: 344064 ft-lb a minute = 10.752 Smeaton horses")
 check(close(F(griff, 6400), 53.76, 1e-9), "= 53.76 Smeaton men")
 print("Smeaton: man = 640 lb x 10 ft a minute = 6400 ft-lb; horse = 5 men = 32000; Griff =", griff, "=", float(F(griff, 32000)), "horses")
 

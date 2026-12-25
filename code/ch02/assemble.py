@@ -91,8 +91,8 @@ sub("5", "The letters themselves were not read for this book.[^25-36]",
 sub("10", "worked the engine ((2.184), §2.9)", "worked the engine ((2.184a), §2.9)")
 sub("10", "at Griff and Washington (2.184). The cost", "at Griff and Washington (2.184a). The cost")
 # (2.239) with the competing hundred of 120 lb (2.182)
-sub("10", "= 344\\,064 \\text{ lb·ft} = 10.75 \\text{ horses} = 53.76 \\text{ men}.\n\\end{aligned} \\tag{2.239}\n$$",
-    "= 344\\,064 \\text{ lb·ft} = 10.75 \\text{ horses} = 53.76 \\text{ men}.\n\\end{aligned} \\tag{2.239}\n$$\n\nWith the competing hundred of 120 lb of (2.182), the same product is $32 \\times 120 \\times 6 \\times 16 = 368\\,640$ lb·ft a minute, 11.52 horses or 57.60 men. <!-- code: code/ch02/problems.py, Problem 2.8 -->")
+sub("10", "= 344\\,064 \\text{ lb·ft} = 10.752 \\text{ horses} = 53.76 \\text{ men}.\n\\end{aligned} \\tag{2.239}\n$$",
+    "= 344\\,064 \\text{ lb·ft} = 10.752 \\text{ horses} = 53.76 \\text{ men}.\n\\end{aligned} \\tag{2.239}\n$$\n\nWith the competing hundred of 120 lb of (2.182), the same product is $32 \\times 120 \\times 6 \\times 16 = 368\\,640$ lb·ft a minute, 11.52 horses or 57.60 men. <!-- code: code/ch02/problems.py, Problem 2.8 -->")
 
 # (2.172) was a bare number at the end of a paragraph: make it a label, as the other numbered claims
 sub("8", 'The Oxhufwud of Triewald stands where Barney engraves "near 13 Hogsheads". The sources give no conversion for the Oxhufwud. [open or not found] (2.172)',
