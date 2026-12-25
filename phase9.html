@@ -37,7 +37,12 @@ p{margin:.55em 0 1em}
 aside,pre{padding:1rem 1.2rem;margin:1.3rem 0;background:var(--panel);border-left:3px solid var(--amber)}
 pre{white-space:pre-wrap;font-size:.92rem}
 button,select,input{background:var(--panel);color:var(--ink);border:1px solid #60808b;padding:.65rem;border-radius:.35rem;font:inherit;min-height:44px;max-width:100%}
-label{display:grid;gap:.3rem;min-width:0}
+label{display:grid;grid-template-columns:minmax(0,1fr);gap:.3rem;min-width:0;max-width:100%}
+select{min-width:0;width:100%;overflow:hidden;text-overflow:ellipsis}
+.tools label{overflow:clip;padding:.35rem}
+.tools label:nth-child(2){width:20rem}
+.tools label:first-child{width:9rem}
+.row h3 a,.tools>*{min-width:0;max-width:100%}
 input{width:13rem;min-width:0}
 button,summary,select{cursor:pointer}
 button:hover{border-color:var(--mint)}
@@ -51,7 +56,7 @@ button:disabled{opacity:.5}
 .pager{margin-top:1rem}
 summary{padding:.8rem 0;color:var(--mint)}
 footer,#ledger,#chapters,#method{border-top:1px solid var(--line)}
-@media(max-width:46rem){.grid{display:block}.metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 .9rem}.tools{gap:.7rem}label:last-child,input{width:100%}body{font-size:1.05rem}}
+@media(max-width:46rem){.grid{display:block}.metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 .9rem}.tools{gap:.7rem}.tools label:nth-child(n),input{width:100%}body{font-size:1.05rem}}
 .open{display:block;padding:.45rem 0}
 .cells{border-top:1px solid var(--line);font: .95rem/1.5 system-ui,sans-serif}
 .cells p{padding:.6rem 0;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
@@ -170,11 +175,11 @@ footer,#ledger,#chapters,#method{border-top:1px solid var(--line)}
 <label>Chapter<select id="chapter"><!-- options --></select></label>
 <label>Show<select id="view">
 <option value="tested">Comparisons and reconstructions</option>
-<option value="fourth">Fourth pass · all additions</option>
+<option value="fourth">Fourth pass</option>
 <option value="worked">Independent calculations</option>
-<option value="notation_match">Historical number formats</option>
+<option value="notation_match">Number formats</option>
 <option value="quoted">Historical discrepancies</option>
-<option value="instance">Worked examples at specific values</option>
+<option value="instance">Numerical examples</option>
 <option value="equivalent">Equivalent equations</option>
 <option value="third">Third pass · all additions</option>
 <option value="recheck">Targeted calculations</option>

@@ -39,6 +39,18 @@ async function test(){
         assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),name+' '+width);
       }
       if(name==='phase9.html'){
+        await p.setViewportSize({width:320,height:780});
+        assert(await p.evaluate(()=>{
+          const menu=document.querySelector('#view');
+          const probe=new Option('Wide label '.repeat(12),'probe');
+          menu.add(probe);
+          menu.value='probe';
+          const within=menu.getBoundingClientRect().right<=innerWidth &&
+            document.documentElement.scrollWidth<=innerWidth;
+          probe.remove();
+          menu.selectedIndex=0;
+          return within;
+        }),'Phase 9 narrow filter');
         await p.click('a[data-i="1217"]');
         await p.waitForSelector('#rows article[data-span="1217"]');
         assert.match(await p.textContent('#rows'),/8,804.5/);
