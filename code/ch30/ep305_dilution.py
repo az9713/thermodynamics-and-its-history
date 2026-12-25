@@ -135,9 +135,12 @@ chk("NaCl smallest spread factor with free limit", fac, 1.34, 0.01)
 chk("at limit factor", s_, 0.90, 0.001)
 q, s2, K2, res = min(((sum(r*r for r in rr), sc, Kf, rr) for sc in [j/10000 for j in range(8500,9300)] for Kf in [j/200 for j in range(200,800)]
                     for rr in [[sc*alpha_of(Kf/c)-a for c, a in al]]), key=lambda t: t[0])
-chk("least-squares limit factor", s2, 0.89, 0.002)
-chk("least-squares K", K2, 2.16, 0.02)
-chk("least-squares largest residual in i", max(map(abs, res)), 0.008, 0.0003)
+chk("least-squares limit factor", s2, 0.8915, 0.00001)
+chk("least-squares K", K2, 2.16, 0.0001)
+chk("least-squares largest residual in i", max(map(abs, res)), 0.00783, 0.000005)
+assert max(map(abs, res)) < 0.008
+rounded_fit = [abs(0.89*alpha_of(2.2/c)-a) for c,a in al]
+chk("maximum after rounding both parameters", max(rounded_fit), 0.00813, 0.000005)
 chk("fit: conductivity rise from 0.047 M to zero %", (1/alpha_of(K2/0.0467)-1)*100, 2.1, 0.1)
 chk("Arrhenius's limit: rise from 0.047 M %", (1/0.88-1)*100, 14, 0.5)
 
