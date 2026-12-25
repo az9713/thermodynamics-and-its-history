@@ -851,7 +851,7 @@ Rule for the layers of a proof (BRIEF): Layer 1 is the original argument, with p
 - S: [comparison by this book]. $1400/9 = 155.556$ ice-degrees; $155.556\times9/10 = 140$ water-degrees; $1400 - 1260 = 140$ [units.py §10].
 
 **(3.233) Against the modern zero.**
-- S: [comparison by this book]. The modern distance below the ice point is 491.67 Fahrenheit degrees [assumption: 273.15 K × 9/5]; 1260 is 2.56 times it; 491.67/140 = 3.512. The capacity ratio that gives the modern zero with $L = 140$ in this model is 0.778; the modern ratio of the capacity of ice to water is about 0.4994 [assumption: 2.09 kJ/(kg K) at −10 °C; 4.1855 kJ/(kg K)]; Irvine's 9/10 is 1.80 times it [units.py §10]. With $r_c = 1/2$ the model gives 140.
+- S: [comparison by this book]. The modern distance below the ice point is 491.67 Fahrenheit degrees [assumption: 273.15 K × 9/5]; 1260 is 2.56 times it; 491.67/140 = 3.512. With $L = 140$, setting the ice content $H_i$ to 491.67 gives a ratio of 0.778. Setting the distance $Z$ to 491.67 instead gives 0.715; the modern ratio of the capacity of ice to water is about 0.4993 [assumption: 2.09 kJ/(kg K) at −10 °C; 4.1855 kJ/(kg K)]; Irvine's 9/10 is 1.80 times it [units.py §10]. With $r_c = 1/2$ the model gives 140.
 - G: the values of the capacity of ice and of the modern zero are modern and labelled; the comparison is the book's.
 
 **(3.234) The dates of the letters.**

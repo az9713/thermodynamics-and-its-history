@@ -210,7 +210,7 @@ For a constant $\bar V_1$, $\mu_1^*(T,p_0+\Pi)=\mu_1^*(T,p_0)+\bar V_1\Pi$. So $
 $$\Delta_{\rm f}=\frac{RT_{\rm f}^2}{1000\times150}\,m=K_{\rm f}m,\qquad K_{\rm f}=4.989\ \mathrm{K\,kg/mol}.$$
 One gram in 100 g of solvent is $10/M_2$ mol per kg, so $t_{\rm R}=M_2\Delta_{\rm f}=10K_{\rm f}=49.89$.
 
-(b) Two grams in 100 g give $\Delta_{\rm f}=2.00\,t_{\rm R}/M_2$, so $M_2=49.89\times2.00/0.90=110.86$ g/mol.
+(b) Two grams in 100 g give $\Delta_{\rm f}=2.00\,t_{\rm R}/M_2$, so $M_2=49.88676\times2.00/0.90\approx110.86$ g/mol.
 
 (c) The amounts per 100 g are $n_2=2.00/110.86=0.018041$ mol and $n_1=1$ mol, so $x=0.017721$. With constant $\Delta_{\rm fus}H$, the relation $d(\Delta\mu^*/T)/dT=-\Delta_{\rm fus}H/T^2$ and $\Delta\mu^*(T_{\rm f})=0$ give $\Delta\mu^*(T)/T=\Delta_{\rm fus}H(1/T-1/T_{\rm f})$. Exact balance then reads $\ln(1-x)=-(\Delta_{\rm fus}H/R)(1/T-1/T_{\rm f})$. Solving for $T$ gives the depression $T_{\rm f}-T=0.88933$ K. The dilute formula gave 0.90 K for this substance, so it is 1.2 per cent too large.
 

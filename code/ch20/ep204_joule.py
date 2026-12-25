@@ -154,7 +154,7 @@ chk("and are 'higher than' the second table only for hydrogen? no: 2.352 < 3.012
 FT = 0.3048
 chk("6055 ft/s is 1845.56 m/s", near(6055 * FT, 1845.56, 0.005))
 chk("1845.56/1844 = 1.0008", near(6055 * FT / 1844, 1.00085, 5e-5))
-chk("6225 ft/s is 1897.38 m/s and 1897.38/1844 = 1.0290", near(6225 * FT, 1897.38, 0.005) and near(6225 * FT / 1844, 1.0290, 5e-4))
+chk("6225 ft/s is 1897.38 m/s and 1897.38/1844 = 1.0289", near(6225 * FT, 1897.38, 0.005) and near(6225 * FT / 1844, 1.0289, 5e-5))
 R, Mh, T0 = 8.314462618, 2.016e-3, 273.15   # [modern] gas constant, molar mass of H2 (2.016 g/mol), 0 C
 v_modern = math.sqrt(3 * R * T0 / Mh)
 chk("[modern] root mean square speed of H2 at 273.15 K is 1838.37 m/s", near(v_modern, 1838.37, 0.05))

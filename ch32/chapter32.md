@@ -186,7 +186,7 @@ $$4\,{\rm NH_3}+3\,{\rm O_2}\to 2\,{\rm N_2}+6\,{\rm H_2O},$$
 
 that the excess of ammonia is removed afterwards, that water is absorbed, and that dry air free of carbonic acid holds 79 volumes of other gas to 21 of oxygen, the other gas being counted as nitrogen. The figure 79 is the one that the paper of 1895 uses for the share of atmospheric nitrogen in air. One volume of oxygen then leaves 2/3 volume of new nitrogen, beside 79/21 volumes of nitrogen that were there. The share of the nitrogen that comes from ammonia is
 
-$$f_{\rm am}=\frac{2/3}{2/3+79/21}=\frac{14}{93}=0.150. \tag{32.9}$$
+$$f_{\rm am}=\frac{2/3}{2/3+79/21}=\frac{14}{93}\approx0.15054. \tag{32.9}$$
 
 That is 1 part in 6.6. The paper of 1893 says “about one-seventh part”, and the lecture “about a seventh part”.[^321-19]
 
@@ -253,7 +253,7 @@ All the weights of this section are of gas held by one globe at 0 °C and at one
 
 #### 1. All the oxygen pure
 
-In the ammonia method air is bubbled through a solution of ammonia and then passed over hot copper, where the oxygen combines with the hydrogen of the ammonia. The nitrogen that is collected has two origins. A share $f_{\rm am}=0.150$ comes out of the ammonia, and the rest was already in the air (§32.1). Suppose that the part from ammonia weighs as chemical nitrogen does, that the part from air weighs as atmospheric nitrogen does, and that the two mix as ideal gases without reacting. The weight of the mixture is then linear in the two shares, and its deficiency against atmospheric nitrogen follows. It is (32.10) of §32.1, written here in globe weights and used in the other direction:
+In the ammonia method air is bubbled through a solution of ammonia and then passed over hot copper, where the oxygen combines with the hydrogen of the ammonia. The nitrogen that is collected has two origins. A share $f_{\rm am}\approx0.15054$ comes out of the ammonia, and the rest was already in the air (§32.1). Suppose that the part from ammonia weighs as chemical nitrogen does, that the part from air weighs as atmospheric nitrogen does, and that the two mix as ideal gases without reacting. The weight of the mixture is then linear in the two shares, and its deficiency against atmospheric nitrogen follows. It is (32.10) of §32.1, written here in globe weights and used in the other direction:
 
 $$\frac{W'-W_{\rm mix}}{W'}=f_{\rm am}\,\frac{W'-W_N}{W'} . \tag{32.61}$$
 

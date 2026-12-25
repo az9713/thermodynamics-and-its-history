@@ -56,11 +56,11 @@ check(close(F(1400) / ZERO_F, 2.8476, 0.0005) and close(1 - 140 / ZERO_F, 0.7153
 check(close(F(1400) / F(1260), 1.1111, 0.0001), "A10b: 1400/1260 = 10/9")
 C_ICE, CW = F("2.09"), F("4.1855")         # [assumption] ice at -10 C, water 4.1855 kJ/(kg K)
 r_mod = C_ICE / CW
-check(close(r_mod, 0.4994, 0.0005) and close(F(9, 10) / r_mod, 1.802, 0.002), "A11: modern r = 0.4994; Irvine's 9/10 is 1.80 times it")
+check(close(r_mod, 0.4993, 0.00005) and close(F(9, 10) / r_mod, 1.802, 0.002), "A11: modern r = 0.4993; Irvine's 9/10 is 1.80 times it")
 Z_half = L / (1 - F(1, 2))
 Z_mod = L / (1 - r_mod)
 print("r = 1/2: Z = %.1f (%.4f of 491.67); modern r: Z = %.2f (%.4f of 491.67)" % (float(Z_half), float(Z_half / ZERO_F), float(Z_mod), float(Z_mod / ZERO_F)))
-check(Z_half == 280 and close(Z_half / ZERO_F, 0.5695, 0.0005) and close(Z_mod, 279.63, 0.01) and close(Z_mod / ZERO_F, 0.5687, 0.0005), "A12: r = 1/2: Z = 280 (0.569 of 491.67); r = 0.4994: Z = 279.63")
+check(Z_half == 280 and close(Z_half / ZERO_F, 0.5695, 0.0005) and close(Z_mod, 279.63, 0.01) and close(Z_mod / ZERO_F, 0.5687, 0.0005), "A12: r = 1/2: Z = 280 (0.569 of 491.67); r = 0.4993: Z = 279.63")
 check(F(1, 2) * Z_half == 140, "A12b: r = 1/2 gives H_i = 140")
 # sensitivity of Z to r: the book's computation (no source gives an uncertainty of 9:10)
 print("Z at r = 0.89, 0.90, 0.91: %.1f %.1f %.1f" % tuple(float(L / (1 - F(v))) for v in ("0.89", "0.90", "0.91")))

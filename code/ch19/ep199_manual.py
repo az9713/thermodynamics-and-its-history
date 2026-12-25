@@ -166,8 +166,8 @@ Rst = p0v0 / tau0
 Kv = Kp - Rst
 gam = Kp / Kv
 chk("K_p of steam = 772 x 0.475 = 366.7 (printed 366.7)", round(Kp, 1) == 366.7)
-chk("p0 v0/tau0 = 85.45; K_v = 281.2; gamma = 1.304 (printed 1.304)",
-    close(Rst, 85.45, 0.01) and close(Kv, 281.25, 0.05) and round(gam, 3) == 1.304)
+chk("p0 v0/tau0 = 85.44; K_v = 281.26; gamma = 1.304 (printed 1.304)",
+    close(Rst, 85.44, 0.005) and close(Kv, 281.26, 0.005) and round(gam, 3) == 1.304)
 chk("steam: 1/(g-1) = 3.29, g/(g-1) = 4.29, 1/g = 0.767, (g-1)/g = 0.233",
     round(1 / (gam - 1), 2) == 3.29 and round(gam / (gam - 1), 2) == 4.29
     and round(1 / gam, 3) == 0.767 and round((gam - 1) / gam, 3) == 0.233)

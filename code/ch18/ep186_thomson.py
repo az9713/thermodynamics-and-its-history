@@ -172,7 +172,7 @@ near("D.11 with 273 and 373 the same two sizes are %.4f and %.4f" % (math.log(37
 # the ratio of the rows of Table I at 0 and 100 (chapter 16 (16.7): 4.967 and 3.833) against a function proportional to 1/T
 r_tab = 4.967 / 3.833
 r_T = 373.7 / 273.7
-near("D.12 Table I: mu(0)/mu(100) = 1.2958", r_tab, 1.2958, 5e-4)
+near("D.12 Table I: mu(0)/mu(100) = 1.2959", r_tab, 1.2959, 5e-5)
 near("D.13 a function proportional to 1/T gives 1.3654", r_T, 1.3654, 5e-4)
 near("D.14 the table is lower by 5.1 per cent of the 1/T ratio", 1 - r_tab / r_T, 0.0509, 5e-4)
 near("D.15 with 273 and 373 the ratio is 1.3663", 373 / 273, 1.3663, 5e-4)

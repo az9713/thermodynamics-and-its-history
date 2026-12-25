@@ -1,7 +1,7 @@
 """Chapter 26 checks: code/ch34/chapter_checks.py with the chapter number 26.
 
-code/ch26/chapter_checks.py stays as it is, because Chapters 28 to 39 load its functions.
-Run directly, it reads only the older form of the symbol tables and problems.
+The shared functions in chapter_checks.py handle the older notation format.
+Direct invocation of either script uses this adapter for the current text.
 """
 
 from pathlib import Path

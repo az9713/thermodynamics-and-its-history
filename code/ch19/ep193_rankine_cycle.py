@@ -88,7 +88,7 @@ chk("(72): V_C = v + (1/(dP2/dtau)) { K_L hyp log + L1/(tau1 - kappa) }",
 
 ln_ratio = math.log(tau1 / tau2)
 near("COMPUTED: ln(412.5/312.5) = 0.27763", ln_ratio, 0.27763, 1e-5)
-near("p. 162 printed 402.624 = 8.2075 x 49.055", 8.2075 * 49.055, 402.624, 0.01)
+near("p. 162 factors differ from 402.624", 8.2075 * 49.055, 402.6189125, 1e-9)
 near("p. 162 printed 402.624 / 1398 = 0.288", 402.624 / 1398, 0.288, 1e-4)
 near("COMPUTED: 1398 x ln(412.5/312.5) = 388.1", KL * ln_ratio, 388.13, 0.01)
 near("p. 162: 49.055 + 0.017 = 49.072", 49.055 + 0.017, 49.072, 1e-9)

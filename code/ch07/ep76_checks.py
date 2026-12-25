@@ -290,8 +290,8 @@ def sec_e():
     eq("E '1 4/9' = 1.4444; the difference from 1.45822 is 0.0138", F("65.62") / 45 - F(13, 9), F("0.01378"), F("1e-5"))
     ph = (100 + F(48, 576)) / (F("65.62") / 45)
     prec("E ice per once of pure air in phosphorus: 68.634 (printed 68,634)", "68.634", ph, "H")
-    eq("E 68.634 / 29.5 = 2.3265 (the print: 'deux & un tiers' = 2.3333)", ph / F("29.5"), F("2.3265"), F("1e-4"))
-    eq("E 68.634 / 29.547 = 2.3228", ph / F("29.547"), F("2.3228"), F("1e-4"))
+    eq("E 68.634 / 29.5 = 2.3266 (the print: 'deux & un tiers' = 2.3333)", ph / F("29.5"), F("2.3266"), F("1e-4"))
+    eq("E 68.634 / 29.547 = 2.3229", ph / F("29.547"), F("2.3229"), F("1e-4"))
     eq("E the difference from 7/3 is 0.0068", F(7, 3) - ph / F("29.5"), F("0.0068"), F("1e-4"))
     eq("E ether: 1.03 grains (computed minus printed, §C)", F("1.0286"), F("1.0286"))
     # nitre: 3 gros 2/3 of nitrous acid in one once of nitre (p. 399)
@@ -317,7 +317,7 @@ def sec_e():
     eq("E (13 1/2 - 12)/(11/24) = 3.2727", t, F("3.27273"), F("1e-5"))
     ok("E 3.2727 is inside the half-unit 1/8 of the printed 3 1/4", abs(t - F(13, 4)) <= F(1, 8))
     eq("E (13.5424 - 12)/(11/24) = 3.3652 (from the unrounded figure)", (n_pure - 12) / acid, F("3.36524"), F("1e-4"))
-    say("§E nitre: 13.5424 (from 29.547) and 12.2338 (from 26.692), measured 12; phosphorus 68.634 and the ratio 2.3265 to 2.3228")
+    say("§E nitre: 13.5424 (from 29.547) and 12.2338 (from 26.692), measured 12; phosphorus 68.634 and the ratio 2.3266 to 2.3229")
 
 
 # ---------------------------------------------------------------- §F the guinea pig

@@ -19,6 +19,8 @@ The first and second laws, absolute temperature and entropy are in Chapters 13 t
 
 The review covers all 39 chapters and includes 27 prioritized recommendations. It was created in Codex using GPT-6.3 Astra with medium reasoning effort on revision `59e5864`.
 
+[Phase 1 scientific checks and corrections](PHASE-1.md) covers independent selections from every chapter, the 533-script verification run and the remaining limits of the review.
+
 ## Featured chapters
 
 ### [Chapter 27. Gibbs and the equilibrium of heterogeneous substances](https://az9713.github.io/thermodynamics-and-its-history/ch27/chapter27.html)
@@ -43,7 +45,7 @@ The review covers all 39 chapters and includes 27 prioritized recommendations. I
 - **The numbers are recalculated.** Printed tables and results are checked by about 1,700 Python scripts in `code/`. Some of them find arithmetic errors in the original prints, and the text reports these errors.
 - **Failures stay in the story.** Wrong proofs, bad measurements and unsettled disputes are part of the chapters.
 
-Size: about 2.77 million words with formulas and notes, 3,314 numbered equations, 6,248 notes and 1,304 pictures and drawings.
+Size: about 2.77 million words with formulas and notes, 3,305 tagged displays, 6,248 notes and 1,304 pictures and drawings.
 
 ## Contents
 

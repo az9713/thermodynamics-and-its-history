@@ -80,6 +80,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $a$, $f$, $\alpha_{\rm eff}$ | Subsection 1: absorbed fraction of the wall ($A_w$ of §33.1); area of the cap over the whole sphere ($\sigma_h$ there); absorbed fraction of the opening. |
 | $D$, $C$, $T$ | Deflection of the galvanometer; constant of (33.303), not the $C$ of the spectrum; absolute temperature. |
 | $E$, $J$, $E_m$, $J_m$, $\lambda_m$ | Emission per unit wavelength in the measures of the observers, their greatest values, and the wavelength there (μ). |
+| $d$ | Differential operator in wavelength intervals and derivatives, not a further measured quantity. |
 | $\theta$, $\Delta\theta$, $k$, $\tau$ | Angle in the spectrometer; angle subtended by slit and strip; an apparatus factor; fraction of light that survives. |
 | $A$, $B$, $T_B$, $\alpha$, $c$, $c_1$, $c_2$, $C$ | $\lambda_mT$ (μ·degree); $E_mT^{-\alpha}$; temperature computed from the mean of $B$; exponent; constant of the exponent, written $c$ by Lummer and Pringsheim, where $c$ is not the speed of light; constants in front. |
 | $M$, $x_0$, $x$, $\psi$, $\chi$ | Height and place of the maximum of $\psi$; $x=\lambda T$; $\chi(x)=x^5\psi(x)$. |

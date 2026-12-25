@@ -89,4 +89,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    # Current chapter uses the revised problem and notation tables.
+    runpy.run_path(str(ROOT / "code/ch26/checks.py"), run_name="__main__")

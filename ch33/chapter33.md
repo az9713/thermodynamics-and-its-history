@@ -1213,7 +1213,7 @@ The spectrum needs more than one reading. In the paper presented to the Physical
 
 $$E(\lambda)\,\tau(\lambda)=\frac{k\,D(\theta)}{|d\lambda/d\theta|}.\tag{33.304}$$
 
-Here $E\,d\lambda$ is the energy per unit wavelength in an arbitrary measure. The authors convert to the spectrum per unit wavelength with the dispersion formula of fluorite that Paschen had determined, and they state that they did not correct for the losses at the mirrors and prism, which they judged small against the errors that they could not control.[^336-12] Each curve was observed at 25 points, once going and once returning, and the two readings agreed on the average to 1 percent. The temperatures refer to a scale of the institute that was not yet published.[^336-13]
+Here $E(\lambda)$ is the emission per unit wavelength in the observers’ units. Before losses, an infinitesimal band contributes $E(\lambda)\,d\lambda$. If the spectrum and transmission vary little across the slit, the transmitted signal is proportional to $E(\lambda)\,\tau(\lambda)\,|d\lambda/d\theta|\,\Delta\theta$. The fixed angular width is absorbed into the calibration constant in (33.304). The authors convert to the spectrum per unit wavelength with the dispersion formula of fluorite that Paschen had determined, and they state that they did not correct for the losses at the mirrors and prism, which they judged small against the errors that they could not control.[^336-12] Each curve was observed at 25 points, once going and once returning, and the two readings agreed on the average to 1 percent. The temperatures refer to a scale of the institute that was not yet published.[^336-13]
 
 #### 5. The maximum
 
@@ -2320,6 +2320,7 @@ A letter can change its meaning from one section to another. Subscripts name a p
 | $a$, $f$, $\alpha_{\rm eff}$ | Subsection 1: absorbed fraction of the wall ($A_w$ of §33.1); area of the cap over the whole sphere ($\sigma_h$ there); absorbed fraction of the opening. |
 | $D$, $C$, $T$ | Deflection of the galvanometer; constant of (33.303), not the $C$ of the spectrum; absolute temperature. |
 | $E$, $J$, $E_m$, $J_m$, $\lambda_m$ | Emission per unit wavelength in the measures of the observers, their greatest values, and the wavelength there (μ). |
+| $d$ | Differential operator in wavelength intervals and derivatives, not a further measured quantity. |
 | $\theta$, $\Delta\theta$, $k$, $\tau$ | Angle in the spectrometer; angle subtended by slit and strip; an apparatus factor; fraction of light that survives. |
 | $A$, $B$, $T_B$, $\alpha$, $c$, $c_1$, $c_2$, $C$ | $\lambda_mT$ (μ·degree); $E_mT^{-\alpha}$; temperature computed from the mean of $B$; exponent; constant of the exponent, written $c$ by Lummer and Pringsheim, where $c$ is not the speed of light; constants in front. |
 | $M$, $x_0$, $x$, $\psi$, $\chi$ | Height and place of the maximum of $\psi$; $x=\lambda T$; $\chi(x)=x^5\psi(x)$. |
@@ -2554,7 +2555,7 @@ Hence $b=6.773\times10^{-27}$ erg·s. With $c_2=14455$ μ·degree, $a=4.818\time
 [^333-22]: Type D. Boltzmann, second paper, p. 293.
 [^333-23]: Type D. Boltzmann, second paper, p. 294.
 [^333-24]: Type D. J. C. Maxwell, [*A Treatise on Electricity and Magnetism*](https://archive.org/details/electricandmagne02maxwrich), vol. II, first edition, Oxford 1873, Art. 792, p. 391. P. Lebedew, “Untersuchungen über die Druckkräfte des Lichtes”, [*Annalen der Physik* (4) 6](https://archive.org/details/sim_annalen-der-physik_1901_6_3), 1901, pp. 433–458, at p. 457 for the error and p. 458 for the conclusion.
-[^333-25]: Computed from the constants of nature that are fixed in the SI (Chapter 21), by a formula of a later theory that is not derived here.
+[^333-25]: Not a claim about the past. The modern calculation uses the integrated spectrum derived in §36.3, so $\bar a=8\pi^5 k^4/(15c^3h^3)$. Equivalently, divide four times the [Stefan–Boltzmann constant](https://physics.nist.gov/cgi-bin/cuu/Value?sigma) by the speed of light. With SI values this gives $4(5.670374419\times10^{-8})/299792458\simeq7.56573\times10^{-16}$ in J m⁻³ K⁻⁴.
 [^333-26]: Type D. Bartoli, reprint of 1884, p. 200 (purpose and date) and p. 202 (postscript).
 [^333-27]: Type D. Boltzmann, second paper, pp. 293–294. The footnote cites Lecher, *Wien. Ber.* 85, p. 441, and *Annalen* 17, p. 477, 1882.
 [^333-28]: Type D. Wilhelm Wien, [*Sitzungsberichte* of the Berlin Academy 1893](https://archive.org/details/sitzungsberichte1893deut), pp. 55–62, session of the physical-mathematical class of 9 February 1893, issued 16 February.

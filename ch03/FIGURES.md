@@ -372,7 +372,7 @@ Licence statements come from the manifest. The page scans of the Philosophical T
 - lead: Fig. 3.{n} draws Irvine's zero as a function of the ratio of the capacity of ice to that of water.
 - files: fig/fig-irvine-zero.svg
 - alts: Curve of the zero Z against the ratio r from 0.4 to 0.93 with four points at 1400, 1260, 1120 and 980, a band for r between 0.89 and 0.91, and a line at the modern zero 491.67
-- caption: **Fig. 3.{n}.** Irvine's zero $Z = L/(1 - r)$ with $L = 140$ (the heat that melts ice) and $r$ the capacity of ice divided by the capacity of water, (3.230). At $r = 9/10$, $8/9$, $7/8$ and $6/7$ the zero is 1400, 1260, 1120 and 980 degrees below 32. The band is $r$ from 0.89 to 0.91, which gives $Z$ from 1272.7 to 1555.6; the horizontal line is the modern zero, 491.67 [assumption: 273.15 K times 9/5]. With the modern ratio, $r = 0.4994$ [assumption: 2.09 and 4.1855 kJ/(kg K)], the formula gives 279.63 (§3.10). Drawn by this book.
+- caption: **Fig. 3.{n}.** Irvine's zero $Z = L/(1 - r)$ with $L = 140$ (the heat that melts ice) and $r$ the capacity of ice divided by the capacity of water, (3.230). At $r = 9/10$, $8/9$, $7/8$ and $6/7$ the zero is 1400, 1260, 1120 and 980 degrees below 32. The band is $r$ from 0.89 to 0.91, which gives $Z$ from 1272.7 to 1555.6; the horizontal line is the modern zero, 491.67 [assumption: 273.15 K times 9/5]. With the modern ratio, $r = 0.4993$ [assumption: 2.09 and 4.1855 kJ/(kg K)], the formula gives 279.63 (§3.10). Drawn by this book.
 
 ### img-robison
 - section: 3.10

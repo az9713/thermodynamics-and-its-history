@@ -1255,7 +1255,7 @@ Every number of the solutions is recomputed by saved code for the problems; the 
 
 **Solution 10.6.** (a) 20, 50 and 42 vertices. (b) The 23 forms give 18 numbers of vertices; the absent even numbers are 22, 28, 34, 40, 46 and 48. (c) 108 days. (d) The weight of potash is 119.945, a quarter of it is 29.98625, and the printed 30.139 is above it by 0.51 per cent.
 
-**Solution 10.7.** (a) 6.6339. (b) $6.636/6.6339 = 1.00031$. (c) 54 days. (d) 2321 days.
+**Solution 10.7.** (a) 6.6339. (b) $6.636/(100/15.074) \approx 1.00031$. (c) 54 days. (d) 2321 days.
 
 **Solution 10.8.** (a) 16.026. (b) $0.878161 \times 16.026 = 14.0734$; the printed 13.9733 is below it by 0.1001, which is 0.71 per cent. (c) 525 days; then 105 days.
 

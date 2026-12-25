@@ -477,7 +477,7 @@ ax.plot(rr, 140 / (1 - rr), color=TEAL, lw=1.8)
 ax.axhspan(float(MODZ) - 4, float(MODZ) + 4, color=ORANGE, alpha=0.5, lw=0); ax.text(0.405, float(MODZ) + 25, "modern zero, 491.67 below 32 [assumption: 273.15 K x 9/5]", fontsize=8.8, color=ORANGE)
 for v, lab in ((F(9, 10), "r = 9/10: Z = 1400"), (F(8, 9), "8/9: 1260"), (F(7, 8), "7/8: 1120"), (F(6, 7), "6/7: 980")):
     ax.plot(float(v), float(L_ / (1 - v)), "o", color=PINK, ms=7, mec=BG); ax.text(float(v) - 0.01, float(L_ / (1 - v)) + 50, lab, fontsize=8.8, ha="right", color=PINK)
-ax.plot(float(r_mod), float(L_ / (1 - r_mod)), "o", color=ORANGE, ms=7, mec=BG); ax.text(float(r_mod) + 0.01, 210, "modern r = 0.4994: Z = 279.63", fontsize=8.8, color=ORANGE)
+ax.plot(float(r_mod), float(L_ / (1 - r_mod)), "o", color=ORANGE, ms=7, mec=BG); ax.text(float(r_mod) + 0.01, 210, "modern r = 0.4993: Z = 279.63", fontsize=8.8, color=ORANGE)
 ax.axvspan(0.89, 0.91, color=PINK, alpha=0.15, lw=0); ax.text(0.885, 1650, "r from 0.89 to 0.91:\nZ from 1272.7 to 1555.6", fontsize=8.4, ha="right", color=PINK)
 ax.set_xlim(0.4, 0.93); ax.set_ylim(0, 1750); ax.set_xlabel("r, the capacity of ice divided by the capacity of water"); ax.set_ylabel("Z = 140 / (1 - r), Fahrenheit degrees below 32")
 ax.grid(color=GRID, lw=0.5); plain(ax)
