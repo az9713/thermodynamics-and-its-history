@@ -38,8 +38,8 @@ home = ['''<!doctype html>
 <meta name="color-scheme" content="dark">
 <title>Thermodynamics and its history · Contents</title>
 <style>
-body{margin:0 auto;padding:3rem 5% 5rem;max-width:54rem;background:#0f172a;color:#e2e8f0;font:17px/1.55 system-ui,sans-serif}
-h1{font:normal clamp(2.6rem,7vw,4.7rem)/1.05 Georgia,serif;letter-spacing:-.035em;margin:.3em 0}
+body{overflow-wrap:anywhere;margin:0 auto;padding:3rem 5% 5rem;max-width:54rem;background:#0f172a;color:#e2e8f0;font:17px/1.55 system-ui,sans-serif}
+h1{font:normal clamp(1.75rem,8.6vw,4.7rem)/1.05 Georgia,serif;letter-spacing:-.035em;margin:.3em 0}
 h2{font:normal 1.7rem/1.3 Georgia,serif;margin:2.5rem 0 1rem;text-wrap:balance}
 small,span{color:#fb923c;font:600 .88rem monospace;letter-spacing:.06em}
 a{color:#5eead4;text-underline-offset:4px}a:hover,a:focus{color:white;text-decoration:underline}

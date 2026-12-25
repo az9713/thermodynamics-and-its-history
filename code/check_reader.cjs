@@ -61,7 +61,13 @@ async function test(){
     await p.waitForSelector(':target');
     await p.goto(base+'ch17/chapter17.html');
     await p.evaluate(()=>MathJax.startup.promise);
-    await p.keyboard.press('Alt+Tab');
+    // WebKit's link-navigation shortcut varies with the host's keyboard preferences.
+    await p.keyboard.press('Tab');
+    if (!await p.locator('.skip').evaluate(el=>el===document.activeElement)) {
+      await p.goto(base+'ch17/chapter17.html?links');
+      await p.evaluate(()=>MathJax.startup.promise);
+      await p.keyboard.press('Alt+Tab');
+    }
     assert(await p.locator('.skip').evaluate(el=>el===document.activeElement));
     await p.keyboard.press('Enter');
     assert(p.url().includes('#chapter-17-'));

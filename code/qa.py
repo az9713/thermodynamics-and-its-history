@@ -27,9 +27,10 @@ run('build_pages.py')
 run('check_site.py')
 if args.baseline:
     run('check_editorial.py',args.baseline)
+if args.browser:
+    run('check_reader.cjs')
 if args.full:
     run('independent_science.py')
     run('verify_book.py')
 if args.browser:
-    run('check_reader.cjs')
     run('check_mobile.cjs')
