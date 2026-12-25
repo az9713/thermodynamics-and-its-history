@@ -2,7 +2,7 @@
 (() => {
   const el=id=>document.getElementById(id);
   const chapter=el('chapter'), view=el('view'), query=el('query'), rows=el('rows');
-  const source='https://github.com/az9713/thermodynamics-and-its-history/blob/81871d65387a4b0c175b353c936dc5a76708f3f1/';
+  const source='https://github.com/az9713/thermodynamics-and-its-history/blob/9b11b01ad2816467494000a76e97bdbcbcd6dff9/';
   const reasons={
     symbol:'Symbol assignment or definition. Check the governing relation.',
     value:'Numerical assignment. Trace the measurement or calculation that supplied it.',
@@ -28,13 +28,15 @@
     const kinds=Object.values(results).map(r=>r[0]);
     const term=query.value.toLowerCase().trim();
     if(/^#\d+$/.test(term)) return index+1===Number(term.slice(1));
-    if(term && ![tex,proof,...(note||[]),...Object.values(results).map(r=>r[1])].some(t=>t && t.toLowerCase().includes(term))) return false;
+    if(term && ![tex,proof,...(note||[]),...Object.values(results).map(r=>r[1]), ...Object.values(opened).map(r=>r[2])].some(t=>t && t.toLowerCase().includes(term))) return false;
     switch(view.value){
       case 'all':return true;
       case 'tested':return proof || kinds.length;
       case 'tags':return tex.includes('\\tag{');
       case 'proof':return proof;
       case 'open':return count>kinds.length;
+      case 'third':return kinds.some(k=>['chain','recheck','isolate'].includes(k));
+      case 'support':return Object.values(opened).some(r=>r[2]?.startsWith('Right side'));
       case 'follow':return kinds.some(k=>['step','substitution','rearrangement','algebra','evaluation','derivative','number'].includes(k));
       case 'calculus':return Object.values(opened).some(([k])=>k==='calculus');
       case 'rounded':return kinds.some(k=>['rounded','scaled','whole'].includes(k));
@@ -76,6 +78,8 @@
     if(note) add(item,'p',note[0]+' · '+note[1]);
     for(const [j,[kind,value,statement]] of Object.entries(results)){
       const labels={
+        chain:'Conditional substitution using '+value,isolate:'Solve for the symbol using '+value,
+        recheck:'Targeted check · '+value,
         step:'Independent step · '+value,algebra:'Scalar identity · zero residual',
         number:'Numerical match · '+value,evaluation:'Local numerical substitution · '+value,
         derivative:'Differentiate '+value,rearrangement:'Common numerator up to sign with '+value,
@@ -86,10 +90,20 @@
         inspect:'Raw left minus right · '+value
       };
       add(item,'p','Pair '+j+' · '+labels[kind],'result');
+      if(kind==='chain'||kind==='isolate'){
+        for(const ref of value.split(' → ')[0].split(', ')){
+          const [span,pair]=ref.split('.');
+          const premise=data[Number(span)-1];
+          const details=add(item,'details','');
+          add(details,'summary','Premise '+ref);
+          add(details,'code',premise[4][pair]?.[2] || premise[7][pair][1],'soft');
+        }
+      }
       if(total>1) add(item,'code',statement,'soft');
     }
-    for(const [j,[kind,statement]] of Object.entries(opened)){
+    for(const [j,[kind,statement,support]] of Object.entries(opened)){
       add(item,'p','Pair '+j+' · Open · '+reasons[kind],'soft');
+      if(support) add(item,'p',support,'soft');
       if(total>1) add(item,'code',statement,'soft');
     }
     if(!total) add(item,'p','No equality or approximation pair extracted.','soft');

@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 from phase9 import ROOT, TAG, inventory, pairs
 
-revision='81871d65387a4b0c175b353c936dc5a76708f3f1'
+revision='9b11b01ad2816467494000a76e97bdbcbcd6dff9'
 repo='https://github.com/az9713/thermodynamics-and-its-history'
 
 
@@ -73,6 +73,7 @@ def build(site):
         data=[]
         compared=0
         pending=0
+        additions=Counter()
         found=False
         for i,line,tex,unit in inventory(n):
             seq=list(pairs(tex))
@@ -86,8 +87,22 @@ def build(site):
                 if line!=saved or hashlib.sha256(repr(seq[j-1]).encode()).hexdigest()[:16]!=digest:
                     raise ValueError(f'Source changed in chapter {n}, span {i}, pair {j}')
                 if kind in unresolved:
-                    opened[j]=[kind,' '.join(seq[j-1])]
+                    opened[j]=[kind,' '.join(seq[j-1]),evidence]
+                    totals[kind]+=1
+                    if evidence.startswith('Right side'):
+                        totals['evaluated']+=1
+                    if evidence.startswith('Same parsed'):
+                        totals['linked']+=1
                 else:
+                    if kind in ('chain','recheck','isolate'):
+                        additions[kind]+=1
+                        if not evidence:
+                            raise ValueError('Missing evidence')
+                        if kind!='recheck':
+                            for ref in evidence.split(' → ')[0].split(', '):
+                                span,pair=map(int,ref.split('.'))
+                                if not (1<=span<=i and 1<=pair<=(j-1 if span==i else data[span-1][3])):
+                                    raise ValueError(f'Invalid premise {ref} in {n}.{i}.{j}')
                     results[j]=[kind,evidence,' '.join(seq[j-1])]
             if set(opened)|set(results)!=set(range(1,len(seq)+1)):
                 raise ValueError(f'Incomplete pair inventory {n}.{i}')
@@ -103,6 +118,10 @@ def build(site):
             compared+=len(results)
             totals.update(spans=1,pairs=len(seq),tagged=len(TAG.findall(tex)),
                           compared=bool(results),tagged_compared=bool(results and TAG.search(tex)))
+        if not additions['recheck']:
+            raise ValueError(f'Missing independent check in Chapter {n}')
+        totals.update(additions)
+        totals['added']+=sum(additions.values())
         if not found:
             raise ValueError('Missing derivation')
         (site/f'phase9-{n}.json').write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')))
@@ -113,6 +132,7 @@ def build(site):
         <a href="{repo}/blob/{revision}/{path}#L{d['line']}">({escape(d['tag'])})</a></h3>
         <p>{escape(d['reasoning'])}</p>
         <a class="open" href="#ledger" data-n="{n}">{compared} comparisons · {pending} open{extra} →</a>
+        <a class="open" href="#ledger" data-n="{n}" data-view="third">{sum(additions.values())} new comparisons →</a>
         <a class="open" href="#ledger" data-n="{n}" data-view="open">Inspect open pairs</a></div>""")
         options.append(f'<option value="{n}">Chapter {n}</option>')
     if follow or checks or totals['spans']!=85508 or sum(count.values())!=3787:
@@ -121,7 +141,7 @@ def build(site):
     cells=''.join(f'<details class="cells"><summary>Chapter {ch} · {len(entries)} cells</summary>'
                   +''.join(entries)+'</details>' for ch,entries in sorted(tables.items()))
     template=(ROOT/'phase9.html').read_text().replace('<!-- cells -->',cells)
-    if totals['tested']!=4631 or totals['open']!=24521 or sum(table_counts.values())!=896:
+    if totals['tested']!=5105 or totals['open']!=24047 or totals['added']!=474 or sum(table_counts.values())!=896:
         raise ValueError('Audit totals have changed. Review the published summary.')
     for key,value in totals.items():
         template=template.replace('<!-- '+key+' -->',f'{value:,}')

@@ -39,6 +39,17 @@ async function test(){
         assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),name+' '+width);
       }
       if(name==='phase9.html'){
+        await p.click('a[data-i="917"]');
+        await p.waitForSelector('#rows article[data-span="917"]');
+        assert.match(await p.textContent('#rows'),/derivative is negative/);
+        await p.selectOption('#view','third');
+        await p.selectOption('#chapter','1');
+        await p.waitForSelector('#rows article[data-span="192"] summary');
+        await p.click('#rows article[data-span="192"] summary');
+        assert(await p.isVisible('#rows article[data-span="192"] details[open] code'));
+        await p.selectOption('#view','support');
+        await p.waitForSelector('#rows p:text("Right side evaluated alone")');
+        assert.match(await p.textContent('#rows'),/Open/);
         await p.selectOption('#chapter','23');
         await p.click('a[data-i="291"]');
         await p.waitForSelector('#rows article[data-span="291"]');

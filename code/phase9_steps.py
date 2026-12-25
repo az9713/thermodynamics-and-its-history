@@ -11,15 +11,15 @@ inf=s.oo
 checks={}
 
 
-def test(ch,keys,text,*residuals):
+def test(ch,keys,text,*residuals, results=checks):
     if not residuals or any(s.simplify(value)!=0 for value in residuals):
         raise ArithmeticError((ch,keys,residuals))
     for ref in keys.split():
         i,_,j=ref.partition('.')
         key=(ch,int(i),int(j or 1))
-        if key in checks:
+        if key in results:
             raise ValueError(key)
-        checks[key]=text
+        results[key]=text
 
 
 def rounded(value,display):

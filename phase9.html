@@ -67,19 +67,24 @@ footer,#ledger,#chapters,#method{border-top:1px solid var(--line)}
 <section>
 <div class="eyebrow">Phase 09 &nbsp; / &nbsp; Independent checks in 39 chapters</div>
 <h1>Mathematical audit</h1>
-<p class="lede">Five corrections are now in the online chapters. The ledger keeps the original mathematical notation alongside independent calculations and identifies which steps still need a proof or source check.</p>
+<p class="lede">The online chapters now include six corrections. The latest restores the minus sign in Chapter 7’s temperature derivative. The ledger keeps the original mathematical notation alongside independent calculations and identifies which steps still need a proof or source check.</p>
 <div class="metrics">
 <div><b>85,508</b>math spans inventoried</div>
 <div><b><!-- tested --></b>pairs with calculation evidence</div>
 <div><b>896</b>table cells compared</div>
 <div><b><!-- open --></b>pairs still open</div>
 </div>
-<aside><strong>Coverage is partial.</strong> The second pass examined all 25,365 previously open pairs. It added mathematical evidence for 844. The rest have an explicit reason for further review. These counts include definitions, individual data points and incomplete clauses. They cannot measure the fraction of the book’s proofs that are correct.</aside>
+<aside><strong>Coverage is partial.</strong> The third pass screened 24,521 open pairs and added evidence for <!-- added --> of them. Of those, <!-- recheck --> received targeted checks and the rest depend on nearby equations. The ledger keeps <!-- open --> pairs open. These counts include definitions, individual data points and incomplete clauses. They cannot measure the fraction of the book’s proofs that are correct.</aside>
 <nav aria-label="Audit contents"><a href="#findings">Findings</a><a href="#tables">Table checks</a><a href="#ledger">Explore the ledger</a><a href="#chapters">Chapter checks</a><a href="#method">Method and files</a></nav>
 </section>
 <section id="findings">
 <div class="eyebrow">Reading the evidence</div>
-<h2>Five corrections in the reading edition</h2>
+<h2>Chapter 7 · A sign in Wilcke’s table</h2>
+<p>At fixed <i>t</i><sub>A</sub>, a higher mixture temperature reduces the inferred water equivalent. The summary table had a positive derivative even though the chapter’s derivation in §7.2 gives the negative sign.</p>
+<aside><strong>K<sub>W</sub> = (t<sub>A</sub> − t<sub>B</sub>)/t<sub>B</sub> = t<sub>A</sub>/t<sub>B</sub> − 1</strong><br>
+∂K<sub>W</sub>/∂t<sub>B</sub> = −t<sub>A</sub>/t<sub>B</sub>²</aside>
+<p>For a reading uncertainty of ⅛ degree, use the magnitude of the derivative. At 73 and 3½ degrees the estimate is 73/(8 × (3½)²) ≈ 0.745. At 53 and 2½ degrees it is 1.06. Both printed bounds stand. The <a href="https://github.com/az9713/thermodynamics-and-its-history/commit/d66e495">correction</a> leaves the historical observations and symbols intact. <a href="#ledger" data-n="7" data-i="917">Inspect the signed derivative</a>.</p>
+<h2>Five earlier corrections in the reading edition</h2>
 <p>The <a href="https://github.com/az9713/thermodynamics-and-its-history/commit/81871d65387a4b0c175b353c936dc5a76708f3f1">correction commit</a> changes the textbook’s calculations. It preserves the authors’ quoted numbers, decimal conventions, symbols and units. The earlier PDF and EPUB still contain the previous text.</p>
 <div class="grid">
 <div class="row"><h3><a href="https://github.com/az9713/thermodynamics-and-its-history/blob/81871d65387a4b0c175b353c936dc5a76708f3f1/ch10/chapter10.md#L536">10 · Mass from density</a></h3>
@@ -148,7 +153,12 @@ footer,#ledger,#chapters,#method{border-top:1px solid var(--line)}
 <label>Chapter<select id="chapter"><!-- options --></select></label>
 <label>Show<select id="view">
 <option value="tested">Comparisons and reconstructions</option>
-<option value="follow">Additional calculations</option>
+<option value="third">Third pass · all additions</option>
+<option value="recheck">Targeted calculations</option>
+<option value="chain">Conditional substitutions</option>
+<option value="isolate">Solving for one quantity</option>
+<option value="support">Open · right side evaluated</option>
+<option value="follow">Second pass · additions</option>
 <option value="step">Reconstructed steps</option>
 <option value="calculus">Open calculus and sum pairs</option>
 <option value="inspect">Annotated differences</option>
@@ -192,7 +202,18 @@ footer,#ledger,#chapters,#method{border-top:1px solid var(--line)}
 <p>The additional 844 pairs comprise 212 numerical matches, 37 algebraic identities, 270 substitutions, 128 rearrangements, 105 evaluations using nearby inputs, four derivative checks and 88 pairs tested by explicit chapter-specific calculations. Each added result records its calculation or points to the premises used.</p>
 <p>The local checks consider up to 16 earlier relations within 12 spans and 18 source lines. They test a possible reading. A symbol may change meaning, a nearby premise may itself be wrong, and clearing denominators assumes they are nonzero. In ambiguous numbers the program reports which reading reproduces the value. These are conditional results.</p>
 <p>Mixed fractions, raised decimal dots, decimal commas and digit spacing are interpreted only for computation. The original TeX remains visible. The grammar cannot always distinguish a product from a function, a local symbol from a constant, or a comma from a grouping mark. It skips many ambiguous forms. Agreement alone cannot validate a physical model, a domain restriction, the transcription of a measurement or its uncertainty.</p>
+<h3>Third pass · 24,521 candidates</h3>
+<p>Each chapter has a <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/main/code/phase9_rechecks.py">targeted calculation</a>. Together these cover <!-- recheck --> pairs. For example, <a href="#ledger" data-n="3" data-i="868">Chapter 3</a> differentiates a squared residual before summing. <a href="#ledger" data-n="23" data-i="733">Chapter 23</a> checks which boundary terms must vanish for the diffusion moment. Some calculations test one step under stated assumptions.</p>
+<p>The <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/main/code/phase9_context.py">context checks</a> also found <!-- chain --> agreements by substituting earlier assignments and <!-- isolate --> by solving a different equation for one symbol. Expand a premise to inspect it. Substitution considers up to 64 relations within 48 spans and 60 source lines, with at most four rounds. Solving uses the shorter second-pass window and requires a nonzero linear coefficient after clearing denominators. Original denominators must remain nonzero.</p>
+<p>These are conditional agreements. Nearby examples can reuse a letter for a different quantity, and simultaneous substitutions can test a special case of a general formula. Earlier relations may themselves depend on the value being checked. The checks do not establish independence of historical data.</p>
 <h3>What still needs verification</h3>
+<p>For <!-- evaluated --> open assignments the numerical right side was evaluated separately. Another <!-- linked --> repeat a nearby parsed relation. Both groups remain open. The counts below describe the parser’s first classification, which can misread historical notation.</p>
+<ul>
+<li><!-- symbol --> symbol assignments and <!-- value --> numerical assignments</li>
+<li><!-- equation --> other equations, <!-- calculus --> calculus or sum candidates and <!-- function --> function or radical candidates</li>
+<li><!-- context --> expressions requiring context and <!-- notation --> with notation or unit labels</li>
+<li><!-- fragment --> incomplete clauses and <!-- repeat --> identical sides</li>
+</ul>
 <p>Trace the remaining arguments to their premises, including integrals, differential equations, limits and probability assumptions. Recompute tables, figure data, solutions and numerical statements outside math delimiters from their inputs. Review the historical readings against the cited editions. The ledger includes isolated symbols and constants, so its size is not a count of proofs.</p>
 <h3>Reproduce the evidence</h3>
 <p>From the repository root, use Python 3.12 in an isolated environment. The audit scripts regenerate the CSV files. The normal site build uses those files and verifies source locations and the selected equation fingerprints.</p>

@@ -11,6 +11,8 @@ import hashlib
 import re
 import sympy as S
 import phase9 as book
+from phase9_rechecks import rechecks
+from phase9_context import contextual, detail, isolate
 
 book.S = S
 ROOT = book.ROOT
@@ -203,16 +205,17 @@ def run():
     tested={(int(row['chapter']),int(row['span']),int(row['pair'])) for row in csv.DictReader((ROOT/'arithmetic.csv').open())}
     counts=Counter()
     remaining=step_checks.copy()
+    targeted=rechecks.copy()
     with (ROOT/'phase9-followup.csv').open('w',newline='') as stream:
         out=csv.writer(stream,lineterminator='\n')
         out.writerow(['chapter','span','pair','line','category','premises_or_result','pair_digest'])
         for ch in range(1,40):
             history=[]
             for i,l,t,unit in book.inventory(ch):
-                history=[item for item in history if item[0]>=i-12 and item[1]>=l-18][-16:]
+                history=[item for item in history if item[0]>=i-48 and item[1]>=l-60][-64:]
                 seq=list(book.pairs(t))
                 for j,(a,rel,b) in enumerate(seq,1):
-                    refs=[entry[2:] for entry in history]
+                    refs=[entry[2:] for entry in history if entry[0]>=i-12 and entry[1]>=l-18][-16:]
                     use_pi=ch not in (6,26,27) or r'\pi' not in a+b
                     left,right=atom(a),atom(b)
                     if (ch,i,j) not in tested:
@@ -226,13 +229,25 @@ def run():
                         if (ch,i,j) in remaining:
                             outcome=('step',remaining.pop((ch,i,j)))
                         kind,evidence=outcome or (classify(a,b),'')
+                        if not outcome:
+                            extended=[item[2:] for item in history]
+                            extra=None
+                            if (use_pi and rel=='=' and not CALC.search(a+b)
+                                and not re.search(r'\\(?:vec|hat|dot|bar)\b',a+b)):
+                                extra=contextual(left,right,extended) or isolate(left,right,refs)
+                            if (ch,i,j) in targeted:
+                                extra=('recheck',targeted.pop((ch,i,j)))
+                            if extra:
+                                kind,evidence=extra
+                            else:
+                                evidence=detail(left,right,kind,extended)
                         counts[kind]+=1
                         digest=hashlib.sha256(repr((a,rel,b)).encode()).hexdigest()[:16]
                         out.writerow([ch,i,j,l,kind,evidence,digest])
                     if use_pi and rel=='=' and left and right and left.value!=right.value and (left.symbols or right.symbols):
                         history.append((i,l,f'{i}.{j}',left.value,right.value))
             print(ch,counts,flush=True)
-    if remaining or sum(counts.values())!=25365:
+    if targeted or remaining or sum(counts.values())!=25365:
         raise ValueError(('Check changed pair inventory',remaining))
 
 
