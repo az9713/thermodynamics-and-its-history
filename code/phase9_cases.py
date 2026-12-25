@@ -12,6 +12,9 @@ from phase9_gases import gases
 from phase9_heat import heat as check_heat
 from phase9_periodic import periodic
 from phase9_thomson import thomson
+from phase9_argon import argon
+from phase9_fixed_air import fixed_air
+from phase9_paths import paths
 
 cases={}
 x,y,z,a,b,c,d,f,g,h,k,l,m,n,p,q,r,t,u,v,w=s.symbols(
@@ -616,3 +619,6 @@ gases(case,given)
 check_heat(case,given)
 periodic(case,given,discrepancy)
 thomson(case,given)
+argon(case,given,discrepancy)
+fixed_air(case,given)
+paths(case,given,discrepancy)
