@@ -15,6 +15,9 @@ from phase9_thomson import thomson
 from phase9_argon import argon
 from phase9_fixed_air import fixed_air
 from phase9_paths import paths
+from phase9_cooling import cooling
+from phase9_work import equivalent_work
+from phase9_engines import engines
 
 cases={}
 x,y,z,a,b,c,d,f,g,h,k,l,m,n,p,q,r,t,u,v,w=s.symbols(
@@ -622,3 +625,6 @@ thomson(case,given)
 argon(case,given,discrepancy)
 fixed_air(case,given)
 paths(case,given,discrepancy)
+cooling(case,given)
+equivalent_work(case,given,discrepancy)
+engines(case,given)
