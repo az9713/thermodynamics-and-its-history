@@ -8,7 +8,7 @@ import json
 from pathlib import Path
 from phase9 import ROOT, TAG, inventory, pairs
 
-revision='0025c5119bd7ffc5cefb8e34aa7c54cd0d1a821a'
+revision='ea104dd32850a8c23c41859b0179fff1a9e1839e'
 repo='https://github.com/az9713/thermodynamics-and-its-history'
 
 
@@ -61,6 +61,17 @@ def build(site):
             fourth[key]=(digest,kind,evidence)
     if len(fourth)!=24047:
         raise ValueError('Incomplete fourth pass')
+    fifth={}
+    with (ROOT/'phase9-verification.csv').open() as f:
+        for n,i,j,digest,kind,evidence in list(csv.reader(f))[1:]:
+            key=int(n),int(i),int(j)
+            if key in fifth or not evidence or kind not in {
+                    'calculation','given','historical','simplify','elimination','local',
+                    'evaluation_chain','index','repeat','open'}:
+                raise ValueError(f'Invalid fifth pass row {key}')
+            fifth[key]=(digest,kind,evidence)
+    if len(fifth)!=23414:
+        raise ValueError('Incomplete fifth pass')
     table_counts=Counter()
     tables=defaultdict(list)
     with (ROOT/'phase9-tables.csv').open() as f:
@@ -77,14 +88,14 @@ def build(site):
                               f'{source} → {value:.12g} · tolerance {tol}</p>')
     chapters=[]
     options=[]
-    totals=Counter()
+    totals=Counter(repeat=0)
     for n in range(1,40):
         d=derivations[n]
         data=[]
         compared=0
         pending=0
         additions=Counter()
-        new_pairs=0
+        new_pairs=reviewed=0
         found=False
         for i,line,tex,unit in inventory(n):
             seq=list(pairs(tex))
@@ -127,6 +138,14 @@ def build(site):
                 if kind in unresolved:
                     if record is None:
                         raise ValueError('Missing fourth pass check')
+                    fingerprint,label,note=fifth.pop((n,i,j))
+                    if digest!=fingerprint or (label=='open' and note!=kind):
+                        raise ValueError(f'Fifth pass source changed at {n}.{i}.{j}')
+                    if label!='open':
+                        results[j]=[label,note,' '.join(seq[j-1]),'fifth']
+                        reviewed+=1
+                        totals['duplicate' if label=='repeat' else label]+=1
+                        continue
                     opened[j]=[kind,' '.join(seq[j-1]),evidence]
                     totals[kind]+=1
                     if evidence.startswith('Right side'):
@@ -162,11 +181,12 @@ def build(site):
             raise ValueError('No additional calculations')
         for i,row in enumerate(data,1):
             for j,result in row[4].items():
-                if result[0] in ('instance','equivalent'):
+                if result[0] in ('instance','equivalent','elimination','local'):
                     for ref in result[1].split(' → ')[0].split(', '):
                         a,b=map(int,ref.split('.'))
                         if not (1<=a<=len(data) and 1<=b<=data[a-1][3] and (a,b)!=(i,j)):
                             raise ValueError('Invalid cross-reference')
+        totals['fifth']+=reviewed
         totals['fourth']+=new_pairs
         if not additions['recheck']:
             raise ValueError(f'Missing independent check in Chapter {n}')
@@ -178,20 +198,22 @@ def build(site):
         path=f'ch{n:02}/chapter{n:02}.html'
         totals.update(tested=compared,open=pending)
         extra=f" · {table_counts[n]} cells" if table_counts[n] else ""
+        open_link=f'<a class="open" href="#ledger" data-n="{n}" data-view="open">Inspect open pairs</a>' if pending else ''
         chapters.append(f"""<div class="row"><h3><a href="{path}">Chapter {n}</a>
         <a href="{repo}/blob/{revision}/{path}#L{d['line']}">({escape(d['tag'])})</a></h3>
         <p>{escape(d['reasoning'])}</p>
-        <a class="open" href="#ledger" data-n="{n}">{compared} comparisons · {pending} open{extra} →</a>
+        <a class="open" href="#ledger" data-n="{n}">{compared} findings · {pending} open{extra} →</a>
         <a class="open" href="#ledger" data-n="{n}" data-view="fourth">{new_pairs} fourth-pass comparisons →</a>
-        <a class="open" href="#ledger" data-n="{n}" data-view="open">Inspect open pairs</a></div>""")
+        <a class="open" href="#ledger" data-n="{n}" data-view="fifth">{reviewed} fifth-pass findings →</a>
+        {open_link}</div>""")
         options.append(f'<option value="{n}">Chapter {n}</option>')
-    if fourth or follow or checks or totals['spans']!=85508 or sum(count.values())!=3788:
+    if fifth or fourth or follow or checks or totals['spans']!=85508 or sum(count.values())!=3788:
         raise ValueError('Review Phase 9 coverage and update the reporting snapshot')
     print('Phase 9',totals,count)
     cells=''.join(f'<details class="cells"><summary>Chapter {ch} · {len(entries)} cells</summary>'
                   +''.join(entries)+'</details>' for ch,entries in sorted(tables.items()))
     template=(ROOT/'phase9.html').read_text().replace('<!-- cells -->',cells)
-    if totals['tested']!=5738 or totals['open']!=23414 or totals['fourth']!=633 or totals['added']!=474 or sum(table_counts.values())!=896:
+    if totals["tested"]!=5738+totals["fifth"] or totals["open"]+totals["fifth"]!=23414 or totals['fourth']!=633 or totals['added']!=474 or sum(table_counts.values())!=896:
         raise ValueError('Audit totals have changed. Review the published summary.')
     for key,value in totals.items():
         template=template.replace('<!-- '+key+' -->',f'{value:,}')

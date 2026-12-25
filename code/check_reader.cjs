@@ -51,6 +51,13 @@ async function test(){
           menu.selectedIndex=0;
           return within;
         }),'Phase 9 narrow filter');
+        await p.click('a[data-i="2475"]');
+        await p.waitForSelector('#rows article[data-span="2475"]');
+        assert.match(await p.textContent('#rows'),/8125/);
+        await p.selectOption('#view','fifth');
+        await p.selectOption('#chapter','10');
+        await p.waitForSelector('#rows article[data-span="18"]');
+        assert.match(await p.textContent('#rows'),/101.3666/);
         await p.click('a[data-i="1217"]');
         await p.waitForSelector('#rows article[data-span="1217"]');
         assert.match(await p.textContent('#rows'),/8,804.5/);

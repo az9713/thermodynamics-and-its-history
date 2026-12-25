@@ -1,0 +1,384 @@
+"""Independent calculations for whole displays, including historical number formats."""
+import sympy as s
+from phase9_steps import rounded, R, pi, exp, ln
+
+cases={}
+x,y,z,a,b,c,d,f,g,h,k,l,m,n,p,q,r,t,u,v,w=s.symbols(
+    'x y z a b c d f g h k l m n p q r t u v w',positive=True)
+
+
+def case(ch,keys,reason,*residuals,kind='calculation'):
+    if not residuals or any(s.simplify(v)!=0 for v in residuals):
+        raise ArithmeticError((ch,keys,residuals))
+    for ref in keys.split():
+        span,_,pair=ref.partition('.')
+        key=ch,int(span),int(pair or 1)
+        if key in cases:
+            raise ValueError(key)
+        cases[key]=(kind,reason)
+
+
+def given(ch,keys,reason,*checks):
+    case(ch,keys,reason,*checks,kind='given')
+
+
+# Chapter 10. Read the two cuts in the sum as one statement, with a bound index.
+residues=[1008,1014,1005,1010,1010,1017,1020,1015,1020,1020,1010,1015]
+mean=R(sum(residues),10*len(residues))
+case(10,'18 18.2 24','The inner equals sign starts the summation at 1. The twelve readings in (10.1) sum to 1,216.4. The mean is 101.3666… and 300 minus that mean is 198.6333… .',
+     len(residues)-12,mean*12-R('1216.4'),rounded(300-mean,'198.633'))
+H,N,O=map(R,['0.07321','0.96913','1.10359'])
+case(10,'29','Conserve mass across three volumes of hydrogen and one of azote giving two of ammonia. Divide by the final volume. The density is 0.59438.',
+     s.solve(2*v*x-3*v*h-v*n,x)[0]-(3*h+n)/2,(3*H+N)/2-R('0.59438'))
+case(10,'33','Volume is mass divided by density. Normalize to 100 volumes of azote. The masses and densities in problem 10.1 give 111.53944 volumes of oxygen.',
+     rounded(100*(R('55.95')/O)/(R('44.05')/N),'111.53944'))
+case(10,'34','Subtract the oxygen mass from 2.265 before taking the mass ratio. The result is 95.02156861… .',
+     rounded(100*O/(R('2.265')-O),'95.0216'))
+given(10,'38 234 235','Dalton’s hydrogen unit and oxygen weight are premises in the comparison at (10.374). Their ratio is 7. The same mass of hydrogen divided by itself is 1.',
+      h/h-1,(7*h)/h-7)
+case(10,'46','For equal volumes divide each gas mass by its particle weight. Normalize to 1,000 hydrogen particles. The volume cancels.',
+     1000*(v*x/a)/(v*h/b)-1000*(x/a)/(h/b))
+case(10,'54','Scale 75 parts of oxygen per 120 to a basis of 100.',100*R(75,120)-R('62.5'))
+case(10,'74 74.2 193 220 221','Read the implication as a whole. Under the ideal gas assumption at common positive pressure and temperature, both counts equal pV/(kT) for equal V. This is conditional on the model.',
+     s.solve(p*v-n*k*t,n)[0]-s.solve(p*u-n*k*t,n)[0].subs(u,v))
+case(10,'91','Use equal particle counts and volumes. Divide the two mass densities and take hydrogen as the mass unit.',(n*x/v)/(n*h/v)-x/h)
+case(10,'95','In the isotropic kinetic model one Cartesian component contributes one third of the mean squared speed. Normal wall momentum flux gives pV = nm⟨v²⟩/3. Substitute half m⟨v²⟩ per particle.',
+     n*m*(x/3)-R(2,3)*n*(m*x/2))
+case(10,'134 135','Two volumes of steam contain 2n particles. The counterfactual whole-oxygen constraint permits only n. For positive n the shortfall is n. The contradiction is intentional.',
+     2*v*(n/v)-2*n,2*n-n-n)
+case(10,'136 136.2','Divide the total mass of one oxygen and two hydrogens by two. Using the essay’s 15.074 gives 8.537.',
+     (x+2)/2-x/2-1,(R('15.074')+2)/2-R('8.537'))
+case(10,'138 138.2','Divide the mass of one azote and three hydrogens by two. The printed 13.238 gives 8.119. Using five instead would give 9.119.',
+     (R('13.238')+3)/2-R('8.119'),(R('13.238')+5)/2-R('9.119'))
+case(10,'144 144.2','Recover the relative mass from 15.074 plus three times 14.156. Multiplication by the hydrogen density gives 4.21264982.',
+     (R('15.074')+3*R('14.156'))*H-R('4.21264982'))
+case(10,'149 149.2','Divide the combined mass of equal initial volumes by twice one volume. Densities 2.470 and 0.07321 give 1.271605.',
+     (x*v+y*v)/(2*v)-(x+y)/2,(R('2.470')+H)/2-R('1.271605'))
+oh,nh=R('15.999')/R('1.0080'),R('14.007')/R('1.0080')
+case(10,'159 165 166','For diatomic gases the factors of two cancel. The given atomic weights yield 15.8720238… and 13.8958333… .',
+     2*x/(2*h)-x/h,rounded(oh,'15.872'),rounded(nh,'13.896'))
+case(10,'160 390 391','Use the printed masses 15.074 and 13.238 in the signed relative difference. The unrounded modern denominators give −5.027864% and −4.734033%.',
+     100*(x-y)/y-100*(x/y-1),rounded(100*(R('15.074')/oh-1),'-5.03'),rounded(100*(R('13.238')/nh-1),'-4.73'))
+given(10,'355 356 357 358 361 362 365','These are the stated inputs to the problems. The mass fractions sum to 100. The three densities reproduce both mass ratios. This checks their use only.',
+      R('44.05')+R('55.95')-100,rounded(O/H,'15.0743'),rounded(N/H,'13.2377'))
+given(10,'371 372 373','Problem 10.5 supplies the atomic weights. Independently using these values gives 15.872 and 13.896 for the two ratios. The exercise does not derive the weights.',
+      rounded(oh,'15.872'),rounded(nh,'13.896'))
+given(10,'377','The comma belongs to an ordered pair. The three supplied pairs (2,2), (8,3) and (0,7) give 20, 50 and 42 vertices under 4a + 6b.',
+      4*2+6*2-20,4*8+6*3-50,6*7-42)
+given(10,'381','The stated 1821 normalization sets oxygen to one. Inverting 0.0624 gives 16.025641… on the hydrogen scale.',rounded(1/R('0.0624'),'16.026'))
+case(10,'388 389','At equal counts use the gas densities divided by 0.07321. Recalculated values are 15.0743068… and 13.2376724… .',
+     rounded(O/H,'15.0743'),rounded(N/H,'13.2377'))
+
+# Chapter 8. Distinguish measured inputs, model choices and calculated outputs.
+mc=R('113.13')*R('0.1100')*70
+heat=R('26.58')*180
+case(8,'9 289 313','At one horsepower the work rate is 33,000 foot-pounds per minute. Integrating the constant rate for 150 minutes gives 4,950,000 foot-pounds. This assumes a full horsepower.',
+     s.integrate(33000,(t,0,150))-4950000)
+case(8,'10 45 45.2 45.3 87 111 432 519 538','For the cylinder alone the temperature rise is 130 − 60. Multiply 113.13 by 0.1100 and the rise to get 871.101 pound-degrees.',mc-R('871.101'))
+case(8,'12 18 19 46 46.2 65 355','Divide the sum of the heat contributions by 180. For a rise of 150 the multiplier is 5/6. The cylinder alone gives 4.83945.',
+     R(150,180)-R(5,6),mc/180-R('4.83945'),(x+y)/180-x/180-y/180)
+cs=4590*R('3.5')/(R('1016.125')*147)
+case(8,'23 23.2 29 536','Set the heat lost by the metal equal to the heat gained by the water. Divide by metal mass and its temperature drop of 147. The result is 0.107551447… .',
+     s.solve(m*c*(t-x)-w*(x-y),c)[0]-w*(x-y)/(m*(t-x)),rounded(cs,'0.107551'))
+given(8,'24 25 26 27 28','Substitution of the five experimental inputs in the heat balance gives a rise of 3½ and a drop of 147. The two heats agree at the unrounded capacity.',
+      4590*(63-R('59.5'))-cs*R('1016.125')*(210-63))
+case(8,'36','On setting both final readings equal, the two heat-balance ratios cancel wherever the denominator is defined.',
+     ((x-w)*(t-y)/((y-w)*(t-x))).subs(y,x)-1)
+volume=pi*((R('7.75')/2)**2*R('9.8')-(R('3.7')/2)**2*R('7.2'))
+case(8,'41 41.2 41.3 537','Subtract the bore cylinder from the outer cylinder using radii of 3.875 and 1.85 inches. The resulting volume is 384.880050… cubic inches.',
+     pi*((d/2)**2*l-(b/2)**2*x)-pi*(d*d*l-b*b*x)/4,rounded(volume,'384.88'))
+case(8,'53','The first four minutes give a mean loss rate of one degree per minute at a mean excess of 68. This is a finite-difference estimate.',
+     R(130-126,4)/(R(130+126,2)-60)-R(1,68))
+case(8,'74','Read the left side in the prose. At 480 grains per Troy ounce, 2,303.8 grains gives 4.79958… oz.',rounded(R('2303.8')/480,'4.8'))
+work=2*pi*10000*R('0.875')*960/12
+case(8,'90 94 99','Multiply circumference by turns and frictional force, then convert inches to feet. The work per unit friction coefficient is 1,400,000π. A ratio of 778 requires a coefficient of 0.15409… .',
+     work-1400000*pi,rounded(work,'4398229.7'),rounded(778*mc/work,'0.154'))
+given(8,'91 92 93 97','Use 10,000 pounds, 960 turns and an assumed radius of 0.875 inch. Doubling the radius doubles the work. Neither radius is established by this calculation.',
+     2*pi*10000*R('1.75')*960/12-2*work)
+case(8,'107 110 110.2 110.4 124 137 287 523 541','Convert 26.58 water equivalents at 180 degrees to 4,784.4 pound-degrees. Divide by 150 minutes for 31.896 per minute.',
+     heat-R('4784.4'),heat/150-R('31.896'))
+case(8,'121 124.2 130 542 543','With nonnegative withdrawals and no renewal the total withdrawn is a lower bound on the initial stock. Any added positive surplus preserves feasibility. Two full runs require 9,568.8 and three cylinder runs 2,613.303.',
+     (x+y+z)-x-y-z,2*heat-R('9568.8'),rounded(3*mc,'2613.3'))
+weight=2150+R(31,32)
+gain=R(3,16)+R(4,1600)-R(1,8)-R(5,1600)
+case(8,'146 147 147.4 147.5 474','There are 1,600 divisions per grain. Subtraction gives 99 divisions. Divide 2,150.96875 grains by 0.061875 to obtain a reciprocal denominator of 34,763.13… .',
+     weight-R('2150.96875'),gain*1600-99,rounded(weight/gain,'34763'))
+case(8,'158','The linear pendulum equation has angular frequency √(g/L). A fractional decrease ε in gravity gives a period ratio (1−ε) raised to −½. Its slope at zero is +½, so the increase is 1.543 seconds per day at ε = 1/28,000.',
+     2*pi/s.sqrt(g/l)-2*pi*s.sqrt(l/g),s.diff(1/s.sqrt(1-x),x).subs(x,0)-R(1,2),rounded(R(86400,56000),'1.543'))
+case(8,'162','Use the printed reciprocal denominator and weight. The quotient is 0.134002618… grain.',rounded(R('4811.23')/35904,'0.134003'))
+given(8,'480','The historical denominator is given as 35,904. Dividing the mass by the rounded gain 0.134 instead gives 35,904.7.',rounded(R('4811.23')/R('.134'),'35904.7'))
+given(8,'168 169','The two detection thresholds are assumed fractions. At 4,012.46 grains their limits differ by a factor of 10/7.',
+      (R('4012.46')/700000)/(R('4012.46')/1000000)-R(10,7))
+case(8,'167 182 551','Solve δ/m = f and divide the millionth-part threshold by the assumed 140 pound-degrees per pound.',
+     s.solve(x/m-f,x)[0]-f*m,rounded(R(1000,140),'7.143'))
+ice=16*R('.917')*R('62.4')/1728
+case(8,'195 195.3 195.4 210 212 212.2 213 213.2','Two slabs of 6 × 2 × ⅔ cubic inches give 16. Water density times relative density gives 0.529822… lb of ice. At 140 and 772 the work is 57,263.19 foot-pounds to two decimals, or 57,260 to tens.',
+     2*6*2*R(2,3)-16,rounded(ice,'0.5298'),rounded(140*ice,'74.175'),rounded(140*ice*772/10,'5726'))
+given(8,'211 214','The latent heat 140 and metal capacity 0.11 are premises. With the given masses they produce 74.175 and 0.055 pound-degrees respectively.',
+     rounded(140*ice,'74.175'),R('0.11')/2-R('0.055'))
+case(8,'215 215.3 218','Half a pound at 0.11 gives 0.055 pound-degrees, or 42.46 foot-pounds. Separately, 100 guineas at 21 shillings give 105 pounds at 20 shillings per pound.',
+     rounded(R('0.055')*772,'42.5'),100*R(21,20)-105)
+case(8,'222 223 224 225 231 231.2 231.3 231.4 231.5 499','Subtract times in minutes. The intervals 12:25 minus 11:30 and 11:39 minus 11:02½ give 55 and 36½. Their ratio is 110/73.',
+     60+25-30-55,39-R(5,2)-R(73,2),55/R(73,2)-R(110,73))
+slow=900*ln(10)/ln(R(379,361))
+given(8,'232 233 234 235 511','The readings 94¾, 90¼ and 94 use an interval of 15 minutes. The log-drop ratio predicts 146.992 seconds.',
+     15*60-900,rounded(900*ln(R(379,376))/ln(R(379,361)),'146.992'))
+case(8,'247 441 556 557','Use common logarithms. The full slope is 42,589.42… seconds per decade, or 42,590 to tens. Using 0.0211320 also gives 42,589.4 at one decimal.',
+     rounded(slow,'42589.4'),rounded(slow/10,'4259'),rounded(900/R('.0211320'),'42589.4'),
+     rounded(slow*ln(R(379,376))/ln(10),'147.0'))
+case(8,'250','For 86¼ and 82½ separated by 900 seconds the ratio is 23/22. The predicted time to 84 is 535.2 seconds.',
+     rounded(900*ln(10)/ln(R(23,22)),'46619.7'),rounded(900*ln(R(345,336))/ln(R(23,22)),'535.2'))
+given(8,'254 505','With the normalization 10,000 heat parts the complementary losses 2,985 and 7,015 exhaust the total.',2985+7015-10000)
+case(8,'267 267.2 271 271.2 280','Subtract loss at 2,985 parts per 55½ minutes and divide the remainder by the bare-side rate 7,015/55½. The second comparison uses the ratio of rates.',
+     (10000-2985*t/R('55.5')).subs(t,R('55.5'))-7015,
+     s.solve(x*7015/R('55.5')-p,x)[0]-p*R('55.5')/7015,rounded(R(1995,2370),'0.84177'),
+     rounded((8825/R('33.25'))/(8404/R('39.5')),'1.2475'))
+given(8,'286 288 314','Use 150 minutes and 26.58 water equivalents. The implied one-horsepower comparison is 1,034.612… foot-pounds per pound-degree.',
+      rounded(33000*150/heat,'1034.612'))
+case(8,'293 293.2 318 319 320 321 324 331 332 334 338','For positive work and heat, put the difference of ratios over a common denominator. Its numerator is W₁(Qg−Qc) + Qc(W₁−W). Under the stated bounds both terms are nonnegative. Equality requires both gaps to vanish.',
+     x/y-u/v-(x*(v-y)+y*(x-u))/(y*v),x*(v-y)+y*(x-u)-x*v+y*u,rounded(4950000/heat,'1034.612'))
+
+# Reassemble sums and endpoint evaluations before checking individual fragments.
+case(1,'1079 1079.2','With ρg = p/H₀ and the isothermal exponential profile, integrate from z to infinity. The upper boundary term vanishes for H₀ positive.',
+     s.integrate(p/h*exp(-x/h),(x,z,s.oo))-p*exp(-z/h))
+case(1,'1110 1110.2 1115 1116 1122 1122.2 1125','Put k = N−j in the layer sum for j from 1 to n. Reversing the order gives N−n through N−1 and exactly n terms. Multiply the sum of reciprocals by H₀.',
+     (m-1)-(m-n)+1-n,(h/k).subs(k,m-x)-h/(m-x))
+case(1,'1123 1123.2 1127 1127.2','For N > n the logarithms telescope. Write each as ln(k+1) − ln k. The endpoints leave ln N − ln(N−n). Subtract this sum termwise from the height sum.',
+     s.expand_log(ln((k+1)/k))-ln(k+1)+ln(k),
+     h/k-h*ln(1+1/k)-h*(1/k-ln(1+1/k)))
+case(1,'1130 1130.2 1130.3 1133','The consecutive reciprocals cancel. Let a = N−n > 0. The surviving difference is n/[a(a+n)]. Its value at n = N/2 is 1/N before multiplying by H₀.',
+     1/a-1/(n+a)-n/(a*(n+a)),(1/(m-n)-1/m).subs(n,m/2)-1/m)
+case(1,'44 46 47 48','Assume the original ratios agree and set s₁ = a s₂ and s₃ = a s₄. Subtracting one, reciprocating for a ≠ 1 and cross-dividing all preserve the proportion.',
+     (a*x-x)/x-(a*y-y)/y,x/(a*x-x)-y/(a*y-y),a*x/(a*y)-x/y)
+case(1,'171 172 175 177','Divide the finite balance by nonzero α. For every admissible increment the difference quotient is −1. The corresponding linear profile has the required endpoint difference.',
+     s.solve(a*x-a*y-a*z,y)[0]-x+z,s.diff(c-z,z)+1,(c-x)-(c-y)-(y-x))
+case(1,'1497.2','Expand the value at the midpoint. The residual is −η²/4, strictly negative for positive η.',
+     x*x/4+(60-x)*x/2-30*x+x*x/4)
+case(2,'592','Multiply the four triangular areas with half-length factor.',4*x*(x/2)-2*x*x)
+case(17,'3703 3705 3706 3706.2','For a constant coefficient use 1,390/373 over ten degrees. The exponent is 10/373. The complement of exponential survival rounds to 0.026453.',
+     s.integrate(R(1390,373),(x,90,100))/1390-R(10,373),rounded(1-exp(-R(10,373)),'0.026453'))
+case(17,'3708 3708.2 3709','Integrate 1/(273+t). Its unrounded integral is ln(373/363), so the exponential is exactly 363/373. Using the rounded exponent instead makes this approximate.',
+     s.integrate(1/(273+t),(t,90,100))-ln(R(373,363)),rounded(ln(R(373,363)),'0.027176'),exp(-ln(R(373,363)))-R(363,373))
+case(15,'848','The antiderivative −k/r tends to zero at infinity. The lower endpoint is positive.',s.integrate(k/r**2,(r,a,s.oo))-k/a)
+case(18,'2591','Use the half-line Gaussian integral.',s.integrate(exp(-x*x),(x,0,s.oo))-s.sqrt(pi)/2)
+case(20,'2830','Integrate by parts for positive α. The boundary contribution is zero and the remaining integral equals 1/α.',
+     s.limit(x*exp(-a*x),x,s.oo),s.integrate(a*x*exp(-a*x),(x,0,s.oo))-1/a)
+case(20,'1807.3 1881.2 2573.2','Evaluate the trigonometric primitives at the stated endpoints. The results are 1, 1/3 and 0 respectively.',
+     s.integrate(s.sin(x),(x,0,pi/2))-1,s.integrate(s.sin(x)*s.cos(x)**2,(x,0,pi/2))-R(1,3),
+     s.integrate(s.sin(x)*s.cos(x)/2,(x,0,pi)))
+case(20,'2888','Use the sine addition formula for two half angles.',s.expand_trig(s.sin(2*x))-2*s.sin(x)*s.cos(x))
+case(22,'90 2158.2','Expand the double angle. The tangent identity requires nonzero cosine.',
+     s.expand_trig(s.sin(2*x))-2*s.sin(x)*s.cos(x),s.trigsimp(2*s.cos(2*x)/(1+s.cos(2*x))-1+s.tan(x)**2))
+case(22,'188 190 192 194 197','Put u = c²/α². The radial moments of order j are α^(j+1) Γ((j+1)/2)/2. Dividing by the second moment gives the speed averages and the ratio 3π/8.',
+     *(s.integrate(x**j*exp(-(x/a)**2),(x,0,s.oo))-a**(j+1)*s.gamma(R(j+1,2))/2 for j in [2,3,4]),
+     (3*a*a/2)/(2*a/s.sqrt(pi))**2-3*pi/8)
+case(22,'860','Integrate x² exp(−x) on the positive half-line.',s.integrate(x*x*exp(-x),(x,0,s.oo))-2)
+case(24,'733','Apply the sine addition formula.',s.expand_trig(s.sin(2*x))-2*s.sin(x)*s.cos(x))
+case(38,'2560','The gamma recurrence gives 4! and the even zeta value gives π⁴/90.',s.gamma(5)*s.zeta(4)-24*pi**4/90)
+case(39,'1924','Use u = sin θ and integrate u from 0 to 1.',s.integrate(s.sin(x)*s.cos(x),(x,0,pi/2))-R(1,2))
+
+# Evaluate the full arguments before rounding, including historical common logs.
+def log10(value):
+    return ln(value)/ln(10)
+
+
+def number(ch,keys,expression,printed,method):
+    value=s.sympify(expression)
+    case(ch,keys,method+' Computed value '+str(value.evalf(13))+'.',rounded(value,printed))
+
+
+number(1,'1911',R('28.4')*(1-exp(-R(1,35))),'0.7999','Integrate the exponential pressure drop over 1,000 ft at scale height 35,000 ft.')
+number(1,'1949',30/(60-6+R('3.1496')),'0.52494','Substitute ζ from span 1948.')
+number(2,'894.2',pi*21**2*R('14.735')/4,'5103.6','Multiply circular area by pressure.')
+number(2,'1793',R(5,6)*(10828+R(1,8)),'9023.44','Apply the fraction to the full mixed number.')
+number(2,'298.2',R(5,6)+ln(R(1,6))/6,'0.5347','Take the natural logarithm of one sixth.')
+number(3,'204 204.2',1+ln(6)/ln(2),'3.585','Change base two to natural logs.')
+number(3,'1335.3',2*ln(2),'1.386','Double the natural log for the hourly rate.')
+number(3,'2122.2',ln(R(3,2)),'0.405465','Use the natural logarithm.')
+number(4,'92',R(82,30)**R(20,119),'1.184','Retain the exact exponent 20/119.')
+case(4,'611 617 1195 1196','Add one to the Julian day number before taking the remainder modulo seven.',
+     *[(day+1)%7-index for day,index in [(2451545,6),(2376113,6),(2372331,4),(2365948,5)]])
+number(5,'1075.2',pi*R('4.8')**2*R('2.5')/48,'3.770','Convert 2½ inches to feet before multiplying by area.')
+number(5,'1116',R('3.182')*R('.357'),'1.14','Multiply the critical value and standard error for the interval half-width.')
+case(7,'1059 1060 1061','Subtract the initial signed temperature from the final one for each arrow.',2-(-2)-4,3-2-1,4-3-1)
+number(9,'203',R('15.86')-15,'0.86','Use e(182) from the preceding span.')
+number(9,'292',30/R('.507'),'59.17','Use the printed 59 degree vapour pressure.')
+number(9,'292.2',30/R('.253'),'118.58','Subtract 0.254 from 0.507 first.')
+number(9,'452.2',100*R(21,27)/(R(79,64)+R(21,27)),'38.65','Convert each share before normalizing the first to percent.')
+number(11,'1540',(R('1005.8')/R('740.5'))**(1/R('1.3748')),'1.2495','Keep the reciprocal exponent at full precision.')
+sound=R('279.331')*s.sqrt(1+R('15.9')*R('.00375'))
+number(11,'1312',sound,'287.538','Use β = 0.00375 with the quoted reference speed.')
+number(11,'1314',sound*s.sqrt(R('1.3748')),'337.1437','Include the capacity correction before rounding.')
+number(13,'2094',log10(760),'2.8808','Use common logarithms.')
+number(14,'371',R('756.87')+R(10,16)*R('4.90'),'759.9325','Multiply the fractional column correction before adding.')
+number(14,'1850',log10(R('10.5537')),'1.0234047','Use a decimal comma and common logarithm.')
+number(14,'1852',log10(R('192.83')),'2.2851746','Use a decimal comma and common logarithm.')
+number(15,'644.2',R('1779.3')*R('2.302585')*log10(R('10.498')),'4183.46','Use the printed base conversion factor.')
+number(17,'2809',1-exp(-R('439.9')/1390),'0.27129','Interpret ε as the exponential base here.')
+number(17,'3718.2',1-2**(-R('.05')),'0.03406','Use exponent −1/20.')
+number(18,'1712.2',ln(R(3737,2737)),'0.31142','Divide both absolute temperatures before taking the natural logarithm.')
+number(18,'2794.2',3*ln(2)/2+ln(3),'2.138','Use natural logarithms.')
+number(19,'3448',log10(144),'2.1584','Use the common logarithm.')
+number(20,'220',s.sqrt(R(37315,27315)),'1.1688','Read the two ratios separated by the word against independently.')
+number(20,'220.2',s.sqrt(R(11,8)),'1.1726','Take the positive root for the historical hot-to-cold ratio.')
+number(20,'2114.3',485/s.sqrt(R('1.1056')),'461.26','Use the temperature label only as a label.')
+number(22,'53',R(14,3600)/R(11,4000000),'1414.1','Divide the two complete fractions.')
+number(24,'751 764.5',(s.asin(R(1,2))-s.asin(R(1,5)))/pi,'0.1026','Use radians before dividing by π.')
+number(24,'2726',s.asin(R(1,5)),'0.201358','Use radians.')
+number(24,'2735',ln(R(9,10)),'-0.105361','Combine the natural logs to form ln(0.3²/(0.5 × 0.2)).')
+number(24,'2743.2',sum(i*ln(i) for i in [R('.7'),R('.05'),R('.25')]),'-0.74603','Sum the three weighted natural logs.')
+number(24,'2746',-3*(ln(4*pi/3)+1)/2,'-3.64862','Evaluate at unit volume and temperature.')
+number(25,'675',100*R(14148,21380),'66.17','Use the sum 213.80 as denominator.')
+number(26,'1783',1-s.sqrt(R(8,27)),'0.456','Take the positive square root before subtracting.')
+number(26,'3442.2',ln(R(604653,81021))/2,'1.0050','Use half the natural log of the full ratio.')
+number(27,'2490',ln(2),'0.6931','Use natural logarithms.')
+number(28,'189',ln(2)/5,'0.1386','Use one fifth of the natural logarithm.')
+number(28,'1164',3*ln(2*pi*s.E)/2,'4.256816','Take the natural logarithm of the entire product.')
+number(28,'1381',3*ln(R(3,2))/4+ln(R(1,2))/4,'0.13081','Check the coefficient multiplying N.')
+number(28,'1468.4',1+2*ln(2)/3,'1.46210','Collect the terms in Nμ.')
+number(28,'1468.6 1468.8',5*ln(2)/3,'1.15525','Collect the two multiples of N ln 2.')
+number(28,'1754.2',10**(-R('.00264')),'0.993940','Subtract the barred characteristic before exponentiating.')
+number(28,'2573.2',10**(-R('.00298')),'0.993162','Take the common antilogarithm.')
+case(29,'2651.2','Use ln √3 = (ln 3)/2.',ln(3)/ln(s.sqrt(3))-2)
+number(30,'1358',ln(10)/ln(5),'1.43','The common logarithm base cancels.')
+number(31,'2416.3',exp(R('2.4')),'11.02','Use the natural exponential.')
+number(31,'2601',100000*log10(R(1,365000)),'-556229','Use base ten with the comma marking thousands.')
+number(31,'2602',36500000*log10(1-R(1,365000)),'-43.4','Retain full precision in the complement.')
+number(32,'1025.2',R('.157')*R('2.5')+R('.843')*3,'2.92','Compute the weighted coefficient of R.')
+number(33,'2620',exp(R(13510,14880)),'2.48','Keep the exact exponential argument.')
+number(33,'2621',exp(R(16510,14880)),'3.03','Keep the exact exponential argument.')
+number(34,'964.2',1/ln(R('1.1')),'10.5','Check the coefficient of ε.')
+number(34,'1471',exp(4)/5,'10.92','Here e is the exponential base.')
+number(34,'2203',exp(R('.2671')),'1.306','Use the natural exponential.')
+number(35,'240',exp(-R(1,2)),'0.607','Use the natural exponential.')
+number(35,'481',1-ln(2),'0.307','Use the natural logarithm.')
+number(35,'1184 1207 2825.3',ln(4),'1.386','Double the natural log of two.')
+number(35,'1205',3*ln(2)/2,'1.040','Use one and a half times the natural log of two.')
+number(35,'2827',-ln(4),'-1.386','Take the negative natural logarithm.')
+number(35,'2828.2',ln(2),'0.693','Use the natural logarithm.')
+number(35,'2831.2',20*ln(2),'13.863','Use twenty times the natural log of two.')
+number(35,'2832.2',ln(s.binomial(20,10)),'12.127','Evaluate the binomial coefficient before the natural log.')
+number(35,'2833',ln(10*pi)/2,'1.724','Use the lower endpoint of the bound.')
+number(35,'2834',ln(R('10.5')*pi)/2,'1.748','Use the upper endpoint of the bound.')
+number(36,'524 2323',10**8*pi**2*exp(-20),'2.03','Check the mantissa after scaling by 10⁸.')
+number(36,'544',10**328*exp(-754),'3.5','Scale by 10³²⁸ before conversion to avoid binary underflow.')
+number(39,'247',2*ln(2),'1.386','Evaluate the coefficient of k.')
+number(39,'2776',exp(2)-1,'6.389','Here e denotes the natural base.')
+
+def papin(value):
+    return 1-value+value*ln(value)
+
+
+case(2,'287 288 290','The work fraction decreases on (0,1) because its derivative is ln r. Values at 0.18668230 and 0.18668231 bracket ½. At 0.1867 the fraction is 0.499970309, an approximation.',
+     s.diff(papin(r),r)-ln(r),rounded(papin(R('.1867')),'0.5000'))
+if not papin(R('.18668230'))>R(1,2)>papin(R('.18668231')):
+    raise ArithmeticError('Half-work root')
+for ref,ratio,answer in [('290.2',R('.15'),'0.5654'),('290.3',R('.25'),'0.4034'),
+                         ('1748',R(1,6),'0.53471'),('1749',R(1,5),'0.47811')]:
+    number(2,ref,papin(ratio),answer,'Use the work fraction 1−r+r ln r.')
+case(6,'3 4 12 16 17 21 22 23','Under the two mass balances the measured gain u is the second weight minus the first. The remaining contribution is Δm−u. At zero uptake the weights coincide.',
+     s.solve(y-x-u,y)[0].subs(u,0)-x,s.solve(m-u-a,a)[0].subs(u,y-x)-(m-y+x))
+reading=m-r*v
+case(6,'30 31 32 33','Subtract the two apparent weights M−ρV at the same air density. At fixed mass the volume derivative is −ρ. At fixed volume the density derivative is −V. Each is negative for positive inputs.',
+     (y-r*b)-(x-r*a)-(y-x-r*(b-a)),s.diff(reading,v)+r,s.diff(reading,r)+v)
+case(6,'343','If water weighs dₐ times as much per unit volume as air and the test gas weighs dᵥ times as much as air, its water-relative density is dᵥ/dₐ. Multiply by the gas volume in water-grain measures.',
+     (n*v/a)*b-n*v*(b/a))
+case(21,'16 50','At equal numbers per volume, dividing densities gives the mass ratio. Normalizing molecular hydrogen to 2 doubles the relative density.',
+     (n*x/v)/(n*h/v)-x/h,(x/h).subs(h,2)*2-x)
+given(21,'308','The printed product 161.19 is an input. With the allowed range 38 to 42, four is the only possible integer divisor.',
+      s.ceiling(R('161.19')/42)-4,s.floor(R('161.19')/38)-4)
+case(23,'135 135.2 136','Normalize the isotropic three-dimensional Gaussian. Weight its radial density by speed. The cubic moment integral is 2σ⁴, giving mean speed σ√(8/π).',
+     s.integrate(x**3*exp(-x**2/(2*a**2)),(x,0,s.oo))-2*a**4,
+     4*pi*(2*pi*a**2)**(-R(3,2))*2*a**4-a*s.sqrt(8/pi))
+case(37,'188 189 190 191','For a displacement with zero boundary contribution use δn = −(nδx)′. Integrating by parts gives the energy term with K = −U′ and the entropy term from −kn ln n. The coefficient of an arbitrary displacement in δE−TδS must vanish.',
+     s.diff(-k*n*ln(n),n,2)*n+k,(-x*n-t*(-k*y)).subs(y,x*n/(k*t)))
+ammonia=R(325,1000)/R('0.00012')
+temperature=R(7,4)*log10(t)+R('1.3')-2625/t
+res=temperature-log10(ammonia)
+case(38,'2475 2475.2 2476 2478 2479 2480 2481 2482','The concentration ratio reduces to 8125/3. The common log is 3.432702115… . The residual increases for T > 0. Evaluations at 850, 900, 871 and 872 K give −0.0945, +0.1206, −0.0014 and +0.0029. The root lies between 871.25 and 871.35 K.',
+     ammonia-R(8125,3),rounded(log10(ammonia),'3.4327'),
+     s.diff(res,t)-R(7,4)/(t*ln(10))-2625/t**2,
+     *(rounded(res.subs(t,temp),display) for temp,display in [(850,'-0.0945'),(900,'0.1206'),(871,'-0.0014'),(872,'0.0029')]))
+if not res.subs(t,R('871.25')).evalf()<0<res.subs(t,R('871.35')).evalf():
+    raise ArithmeticError('Ammonia root bracket')
+at893=temperature.subs(t,893)
+case(38,'2483 2484','At 893 K the equation gives 3.52446… . Divide 0.325 by the corresponding power of ten to obtain 0.97 × 10⁻⁴ to the stated precision.',
+     rounded(at893,'3.5245'),rounded(3250*10**(-at893),'0.97'))
+case(1,'1111 1112 1113','For the stated example, sum reciprocals from 500 to 999 exactly, then multiply by 35,000. The height is 24,277.66007… ft.',
+     rounded(35000*sum(R(1,j) for j in range(500,1000)),'24277.7'))
+
+
+def discrepancy(ch,key,expr,source,reason):
+    if abs(expr-R(source))<=R(1,2*10**len(source.partition('.')[2])):
+        raise ArithmeticError(key)
+    cases[ch,*map(int,key.split('.'))]=('historical',reason+f' Computed {expr.evalf(13)}. Printed {source}.')
+
+
+discrepancy(11,'1081.2',s.sqrt(R('9.80875')*R('.76')*R('10466.82')),'279.331','Direct multiplication and positive square root using the printed constants.')
+discrepancy(14,'1851.1',log10(R('152.568')),'2.1834636','The common logarithm agrees with the chapter’s correction at the seventh decimal.')
+discrepancy(15,'635.2',R('3648.7')*R('2.302585')*log10(R('21.654')),'11220.2','Use the common log and the quoted conversion factor.')
+discrepancy(19,'562.3',1398*ln(R(4125,3125)),'402.624','The hyperbolic logarithm means the natural log. The chapter independently identifies the factor 0.288 used in the print.')
+discrepancy(20,'904.2',s.sqrt(14831712/R('395.938'))*(32+R(1,6)),'6225','The printed whole number truncates the reconstructed speed.')
+case(12,'94 95 95.2 95.3 97 98 101 102 103 104','At constant cross section eliminate V₂ using H₁/V₁ = H₂/V₂. Divide the relative increase by 100 degrees. Since Hᵢ = r−sᵢ, the reciprocal is 100(r−s₁)/(s₁−s₂). Assume distinct levels.',
+     s.solve(a/v-b/x,x)[0]-v*b/a,(v*b/a-v)/(v*t)-(b-a)/(a*t),
+     (100*a/(b-a)).subs({a:r-x,b:r-y})-100*(r-x)/(x-y))
+case(12,'1033 1040 1040.2 1044','At fixed wavelength divide the two squared speeds. The common factors g and h cancel. Use D′ = ρD and isolate k′.',
+     (x/l)/(v/l)-x/v,(b*g*h*(1+c*u)/(r*d))/(k*g*h*(1+c*t)/d)-b*(1+c*u)/(r*k*(1+c*t)),
+     s.solve(y-b*(1+c*u)/(r*k*(1+c*t)),b)[0]-k*r*y*(1+c*t)/(1+c*u))
+case(12,'1102.2','Divide both terms by the volume heat capacity, using k = cₚ/cᵥ.',(x-y)/y-(x/y-1))
+F=s.Function('F')
+case(16,'41 43 45 46 47 48','Read each two-argument function as a whole. Taking the zero reference in the additive relation gives the potential difference. Setting the endpoints equal gives zero.',
+     (F(x)-F(y))+(F(y)-F(z))-(F(x)-F(z)),(F(x)-F(y)).subs(y,x))
+case(16,'60 60.2 61 62 115 115.2 115.3 121','Normalize at 100 degrees. The 100th sum 435.695 divided by 100 gives 4.35695. Dividing a reading by this scale gives 100 times its fraction of the reference.',
+     R('435.695')/100-R('4.35695'),rounded(R('4.35695'),'4.357'),x/R('4.35695')-100*x/R('435.695'))
+case(16,'522 524','Subtract the two state equations. The cross term has positive sign. For the first-order formula scale both increments by the same small parameter and keep the linear coefficient.',
+     p*v-(p-w)*(v+f)-(v*w-p*f+w*f),s.diff(p*v-(p-x*w)*(v+x*f),x).subs(x,0)-v*w+p*f)
+if {i for i,_,_ in cases}!=set(range(1,40)):
+    raise ArithmeticError('Missing chapter checks')
+
+# Reduce mixed units to their smallest common unit before comparing.
+case(1,'993.3','Twelve inches per foot.',420000-12*35000)
+given(1,'1211 1211.2 1211.3','The stated apothecaries’ weights imply eight drachms per ounce and three scruples per drachm.',480-8*60,60-3*20)
+case(1,'1223','Combine the grain terms separately.',18-3+9-24)
+case(2,'551.2 598 598.2','In pence, 504 is 42 shillings. The scaled amount is 382½ pence, then 442½ after adding five shillings.',
+     504-42*12,R('25.5')*15-(31*12+R('10.5')),R('25.5')*15+60-(36*12+R('10.5')))
+for keys,scale,first,second,den in [('1051 1051.2 1051.3',16,'10.1875','14.8125','14.81'),
+                                   ('1051.4 1051.5 1051.6',256,'10.0117','14.0508','14.05')]:
+    case(2,keys,f'Use {scale} subdivisions per pound. The reciprocal uses the second mass rounded to hundredths.',
+         rounded(10+R(3,scale),first),rounded(14+R(13,scale),second),rounded(14+R(13,scale),den))
+number(2,'1396.2',R(6450,60),'107.5','Divide by seconds per minute.')
+number(2,'1396.4',R('61.26')/16,'3.83','Divide by ounces per pound.')
+number(2,'1396.8',R('264.7')*15,'3970.5','The quoted integer is a half-unit below the product.')
+number(2,'1396.10',9+R(6,16),'9.375','Convert six ounces to pounds.')
+number(2,'1396.13',R('9.375')*135,'1265.6','The same product rounds to 1266 at unit precision.')
+case(2,'1446 1446.2 1446.3','Divide the work per minute by 32,000 and multiply the unrounded 10.752 by five.',
+     32*112*6*16-344064,R(344064,32000)-R('10.752'),5*R('10.752')-R('53.76'))
+case(3,'278 278.2','The slope is 172/23 lines per degree. Carry twelve lines into one inch.',
+     258/R('34.5')-7-R(11,23),51*12+6+2*R(172,23)-52*12-8-R(22,23))
+number(3,'650',4480*ln(2),'3105','Use a natural logarithm.')
+given(5,'410 410.2 410.4','Combining the stated factors gives 576 grains per once and 9,216 per livre.',72*8-576,576*16-9216)
+case(6,'230 230.3 230.4','Subtract the masses, convert at 72 grains per gros and divide by the initial mass for the percentage.',
+     R('2187.56')-R('2089.01')-72-R('26.55'),rounded(9855/R('2187.56'),'4.51'))
+number(6,'426.2',R('290.6')/72,'4.04','Use 72 grains per gros.')
+case(7,'756 756.2','Both arithmetic endpoints use a 1,096-day base. This checks the endpoints only.',3*365+1-90-1006,3*365+1+305-1401)
+number(9,'66 837',50*(1-exp(-R(1,50))),'0.990','Evaluate the exponential before rounding.')
+number(11,'1038',R('174.901')*R('1.949036'),'340.888','Use metres per toise from span 1066.')
+number(11,'1066',R('173.01')*R('1.949036'),'337.203','Convert toises to metres.')
+case(15,'349','Double eighteen ounces, then convert to pounds.',2*R(18,16)-R('2.25'))
+number(17,'235.4',R('381.64')/R('0.3048'),'1252','Convert metres to feet.')
+number(17,'235.5',1252*R(5,9),'695.6','Scale the printed whole feet by the interval ratio.')
+number(20,'591',2244*R('0.3048'),'683.97','Convert feet to metres.')
+case(23,'396','Multiply speed by elapsed time in seconds.',50000*2*R(10)**-10-R(10)**-5)
+number(23,'1018',R('0.001')/R('18.015')*R('6.02214076')*10**4,'3.34','Compute the count in units of 10¹⁹ molecules.')
+case(23,'1295','Invert the cubed length to obtain the density factor.',64000000*4000**3-R('4.096')*10**18)
+
+from datetime import date
+def days(start,end):
+    return (date(*end)-date(*start)).days
+
+case(5,'371','Add seven calendar years and three months to reach February 13, then one day.',days((1766,11,13),(1774,2,14))-2650)
+case(13,'991 992 993 994','June has 30 days. Count elapsed days across June and July.',14-12-2,30-14+26-42,30-12+26-44,28-26-2)
+case(14,'179 179.2 179.3','All dates follow February so leap years do not affect the differences.',days((2000,4,12),(2000,11,25))-227,days((2000,11,25),(2000,12,13))-18,227+18-245)
+case(18,'2396','Include the leap day of 1852.',days((1851,4,17),(1854,5,1))-1110,3*365+1+14-1110)
+case(19,'276','Count elapsed days in June.',9-2-7)
+case(24,'108 108.2','Subtract Gregorian calendar dates, excluding the starting day.',days((1873,9,25),(1874,4,9))-196,days((1867,12,11),(1874,4,9))-2311)

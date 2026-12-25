@@ -916,7 +916,7 @@ chapter,span,pair,line,category,premises_or_result,pair_digest
 2,283,1,701,value,Right side evaluated alone → 0.20000000000000. Check the inputs and the assignment.,54d64604e51f182a
 2,287,1,701,context,,9fa3315c18d9794f
 2,288,1,701,value,,ba7df30259d2b555
-2,290,1,702,context,,5ce0a8021bb0132f
+2,290,1,702,context,,3efb7a34505842f9
 2,290,2,702,context,,8e42780836b9be57
 2,290,3,702,context,,bdd1be64ec9eeebe
 2,296,1,705,value,Right side evaluated alone → 0.16666666666667. Check the inputs and the assignment.,a81adad8ddee96a5
@@ -1379,8 +1379,8 @@ chapter,span,pair,line,category,premises_or_result,pair_digest
 2,1441,2,2076,notation,,f55b5dcebab5d487
 2,1441,3,2076,notation,,2371ceb43dea6cff
 2,1446,1,2078,fragment,Inspect the full display above for broken delimiters or a continuation.,363f7be9b98747e5
-2,1446,2,2078,notation,,b7e5ab6d169dd0a6
-2,1446,3,2078,notation,,18e70528002e8fc1
+2,1446,2,2078,notation,,d94f8ecad87d2e51
+2,1446,3,2078,notation,,2d899aa3399a3ff2
 2,1448,1,2088,symbol,,43a22f42705f608e
 2,1450,1,2089,symbol,,08c3971d6fe53292
 2,1450,2,2089,symbol,,15372c9296794eb2
@@ -8697,7 +8697,7 @@ chapter,span,pair,line,category,premises_or_result,pair_digest
 17,3707,1,2416,symbol,Same parsed relation as 3702.1. Repetition supplies no independent proof.,58097fb1a5897d2b
 17,3708,1,2416,function,,a8f005ee71f816c5
 17,3708,2,2416,function,,2908b7b1ee4c8092
-17,3709,1,2416,context,,a3bb814b8ca26f16
+17,3709,1,2416,function,,3175a3339a9efe34
 17,3710,1,2416,symbol,Same parsed relation as 3707.1. Repetition supplies no independent proof.,58097fb1a5897d2b
 17,3712,1,2417,symbol,,9ce6fdeff94b55b5
 17,3712,2,2417,equation,,099bafefbbe3f26d
@@ -24611,9 +24611,9 @@ chapter,span,pair,line,category,premises_or_result,pair_digest
 38,2470,1,3477,value,,67bfb1acac1ab45e
 38,2471,1,3477,chain,"2466.1, 2470.1, 2442.1 → zero residual",fd77668b3ae74b90
 38,2474,1,3477,value,Same parsed relation as 2442.1. Repetition supplies no independent proof.,74c195da64a9c0f1
-38,2475,1,3478,function,,c215991143e6a190
-38,2475,2,3478,function,,32aae7a05c6d6b6f
-38,2476,1,3478,function,,683d6a2078397f85
+38,2475,1,3478,function,,8e8042d5095f3875
+38,2475,2,3478,function,,e871d2a59e8b794e
+38,2476,1,3478,function,,3a704b86aca36c21
 38,2478,1,3478,value,,c9ccb6135b47138d
 38,2479,1,3478,value,,ad3e06f19f6f5feb
 38,2480,1,3478,value,,76250389f58ba962

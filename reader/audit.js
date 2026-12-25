@@ -2,7 +2,7 @@
 (() => {
   const el=id=>document.getElementById(id);
   const chapter=el('chapter'), view=el('view'), query=el('query'), rows=el('rows');
-  const source='https://github.com/az9713/thermodynamics-and-its-history/blob/0025c5119bd7ffc5cefb8e34aa7c54cd0d1a821a/';
+  const source='https://github.com/az9713/thermodynamics-and-its-history/blob/ea104dd32850a8c23c41859b0179fff1a9e1839e/';
   const reasons={
     symbol:'Symbol assignment or definition. Check the governing relation.',
     value:'Numerical assignment. Trace the measurement or calculation that supplied it.',
@@ -35,6 +35,7 @@
       case 'tags':return tex.includes('\\tag{');
       case 'proof':return proof;
       case 'open':return count>kinds.length;
+      case 'fifth':return Object.values(results).some(r=>r[3]==='fifth');
       case 'fourth':return Object.values(results).some(r=>r[3]==='fourth');
       case 'third':return kinds.some(k=>['chain','recheck','isolate'].includes(k));
       case 'support':return Object.values(opened).some(r=>r[2]?.startsWith('Right side'));
@@ -79,6 +80,15 @@
     if(note) add(item,'p',note[0]+' · '+note[1]);
     for(const [j,[kind,value,statement]] of Object.entries(results)){
       const labels={
+        calculation:'Independent check · '+value,
+        historical:'Historical discrepancy · '+value,
+        simplify:'Scalar identity · '+value,
+        elimination:'Conditional elimination using '+value,
+        local:'Local substitution using '+value,
+        evaluation_chain:'Numerical chain · '+value,
+        given:'Input · '+value,
+        index:'Bound index · '+value,
+        repeat:'Repetition · '+value,
         worked:'Independent calculation · '+value,
         quoted:'Historical discrepancy · '+value,
         notation_match:'Numerical comparison · '+value,
@@ -96,7 +106,7 @@
         inspect:'Raw left minus right · '+value
       };
       add(item,'p','Pair '+j+' · '+labels[kind],'result');
-      if(['chain','isolate','instance','equivalent'].includes(kind)){
+      if(['chain','isolate','instance','equivalent','elimination','local'].includes(kind)){
         for(const ref of value.split(' → ')[0].split(', ')){
           const [span,pair]=ref.split('.');
           const premise=data[Number(span)-1];

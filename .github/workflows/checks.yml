@@ -30,6 +30,7 @@ jobs:
           python code/phase9_derivations.py
           python code/phase9_tables.py
           python code/phase9_examples.py
-          git diff --exit-code -- phase9-examples.csv arithmetic.csv phase9-derivations.csv phase9-tables.csv phase9-account.csv phase9-followup.csv
+          python code/phase9_verify.py
+          git diff --exit-code -- phase9-verification.csv phase9-examples.csv arithmetic.csv phase9-derivations.csv phase9-tables.csv phase9-account.csv phase9-followup.csv
       - name: Check book, calculations and mobile reader
         run: python code/qa.py --full --browser
