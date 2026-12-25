@@ -2,7 +2,7 @@
 
 A textbook of heat, steam and atoms, from Robert Boyle's tables of 1662 to the Solvay conference of 1911, in 39 chapters. Section 39.8 follows the debate into January 1912. Later recollections, including Onnes’s 1913 Nobel lecture in §26.8, are retrospective evidence.
 
-**[Read all 39 chapters online](https://az9713.github.io/thermodynamics-and-its-history/)** · [Search the notes](https://az9713.github.io/thermodynamics-and-its-history/sources.html) · [Table of contents](#contents)
+**[Read all 39 chapters online](https://az9713.github.io/thermodynamics-and-its-history/)** · **[Study guide and exercises](https://az9713.github.io/thermodynamics-and-its-history/study.html)** · [Search the notes](https://az9713.github.io/thermodynamics-and-its-history/sources.html) · [Table of contents](#contents)
 
 On a phone, swipe across a wide equation or table to see the rest. The surrounding text stays in place.
 
@@ -13,7 +13,15 @@ The book has two threads in one text:
 
 The first and second laws, absolute temperature and entropy are in Chapters 13 to 18. Their explanation by molecules is in Chapters 20 to 24, 28, 31 and 35. Nernst's heat theorem, now called the third law, is in Chapter 38.
 
+## Study the book
+
+Follow [the laws of heat](https://az9713.github.io/thermodynamics-and-its-history/study.html#heat) or [the evidence for atoms](https://az9713.github.io/thermodynamics-and-its-history/study.html#atoms). A [collision exercise](https://az9713.github.io/thermodynamics-and-its-history/study.html#reverse) connects reversible mechanics with the statistical assumptions behind the second law.
+
+Each online chapter now opens with a worked example, a short exercise, an optional hint and a hidden answer. The [practice index](https://az9713.github.io/thermodynamics-and-its-history/study.html#practice) lists all 39 questions. Each of the 333 original problems links to its solution and back.
+
 ## Editorial and code review
+
+[Phase 3 teaching notes and checks](PHASE-3.md) explains how the exercises are added to the reading edition.
 
 [Phase 2 historical sources and corrections](PHASE-2.md) covers all 6,248 footnotes and explains the difference between page labels, OCR matches and visual checks.
 

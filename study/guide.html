@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Study guide · Thermodynamics and its history</title>
+<link rel="stylesheet" href="reader/study.css">
+</head>
+<body class="study">
+<main>
+<nav><a href="./">Contents</a> · <a href="sources.html">Search notes</a> · <a href="#practice">All 39 exercises</a></nav>
+<h1>Study guide</h1>
+<p>Choose a question. Write a prediction first, then compare it with the worked example in each chapter. The exercises use modern notation and illustrative numbers unless they name a historical source or a figure.</p>
+<p>These routes select parts of the book. Follow the chapter references for proofs that draw on earlier sections.</p>
+<nav><a href="#heat">Heat and work</a> · <a href="#reverse">Reversing motion</a> · <a href="#atoms">Evidence for atoms</a></nav>
+<section id="heat">
+<small>ROUTE 01 &nbsp; / &nbsp; LAWS OF HEAT</small>
+<h2>What survives when heat is no longer conserved?</h2>
+<p>Draw a box around a cyclic engine and mark each energy transfer. Use positive magnitudes for heat absorbed, heat rejected and work delivered. For background on the pressure of saturated steam, see <a href="@14.6">Regnault’s measurements in §14.6</a>.</p>
+<ol>
+<li><a href="@13.2">Carnot’s engine · §13.2</a> — Which transfer does Carnot assume will be the same at the two reservoirs?</li>
+<li><a href="@15.6">Joule’s paddle wheel · §15.6</a> — What must be measured to compare a falling weight with a rise in temperature?</li>
+<li><a href="@17.3">Clausius’s repair · §17.3</a> — When two engines run in opposite directions, which exchanges cancel?</li>
+<li><a href="@18.7">A temperature divisor · §18.7</a> — Why must the same amount of heat count differently at different temperatures?</li>
+</ol>
+<p>For a reversible engine absorbing 600 J at 600 K and rejecting heat at 300 K, predict the heat rejected and the work delivered. Mark the step where the older argument would fail.</p>
+<details><summary>Compare the three arguments and check the calculation</summary>
+<table><tbody>
+<tr><th scope="row">1824 · Carnot</th><td>Caloric passes through unchanged. Reversing an ideal engine lets a rival restore the two reservoirs. A surplus of work would then require no net change. The comparison points to a common limit for all working substances.</td></tr>
+<tr><th scope="row">1850 · Clausius</th><td>Energy balances over the cycle. Replace equal heat transfers with heat absorbed minus heat rejected equals work. Run one reversible engine backward to test whether the pair could move heat from cold to hot without compensation. The common reversible limit survives.</td></tr>
+<tr><th scope="row">1854 · Clausius</th><td>In modern notation, reversible heat transfers divided by their absolute temperatures cancel over the cycle. This supplies a quantitative condition beyond the energy balance. Direct irreversible transfer produces entropy.</td></tr>
+</tbody></table>
+<p>At the hot end 600 J ÷ 600 K = 1 J/K. The cold reservoir must receive 300 K × 1 J/K = 300 J. That leaves 300 J of work. Setting the rejected heat equal to 600 J would leave no work in the modern balance.</p>
+<p><a href="ch13/chapter13.html#six-gaps">Inspect the six gaps in the reconstruction</a> · <a href="ch17/chapter17.html#practice">Test an engine claim</a></p>
+</details>
+</section>
+<section id="reverse">
+<small>BRIDGE &nbsp; / &nbsp; MECHANICS AND PROBABILITY</small>
+<h2>Would a reversed collision look ordinary?</h2>
+<p>Before <a href="@28.1">§28.1</a>, recall the pair assumption in <a href="@24.6">§24.6</a>. Imagine two particles leaving a collision. Predict which velocities will be correlated if every velocity in the gas is reversed.</p>
+<figure>
+<svg viewBox="0 0 320 90" role="img" aria-label="After collision, particles A and B move apart from a common collision point.">
+<path d="M130 45H42l12 -10M42 45l12 10M190 45H278l-12 -10M278 45l-12 10" fill="none" stroke="#5eead4" stroke-width="3"/>
+<circle cx="130" cy="45" r="7" fill="#fdba74"/><circle cx="190" cy="45" r="7" fill="#fdba74"/>
+<g fill="white" text-anchor="middle"><text x="130" y="26">A</text><text x="190" y="26">B</text><text x="160" y="80">Outgoing pair</text></g>
+</svg>
+<figcaption>After the encounter, both velocities carry information about the same collision.</figcaption>
+</figure>
+<details><summary>Reverse the velocities and test your prediction</summary>
+<figure>
+<svg viewBox="0 0 320 90" role="img" aria-label="After reversal, A and B move toward the site of their previous collision.">
+<path d="M62 45H150l-12 -10M150 45l-12 10M258 45H170l12 -10M170 45l12 10" fill="none" stroke="#5eead4" stroke-width="3"/>
+<circle cx="62" cy="45" r="7" fill="#fdba74"/><circle cx="258" cy="45" r="7" fill="#fdba74"/>
+<g fill="white" text-anchor="middle"><text x="62" y="26">A</text><text x="258" y="26">B</text><text x="160" y="80">Incoming pair</text></g>
+</svg>
+<figcaption>After reversal, the same correlations select incoming partners that retrace the encounter.</figcaption>
+</figure>
+<p>The molecular-chaos assumption factorizes the incoming two-particle velocity distribution at contact. Reversal preserves the outgoing correlations and turns them into incoming ones. The resulting ensemble need not meet that assumption. The arrows show directions only.</p>
+<p>Compare <a href="@31.3">what the H-theorem proves</a> with <a href="@31.4">the assumption in its proof</a>.</p>
+</details>
+</section>
+<section id="atoms">
+<small>ROUTE 02 &nbsp; / &nbsp; EVIDENCE FOR ATOMS</small>
+<h2>What would count as a second measurement?</h2>
+<p>Keep a list of quantities that must be measured before the final calculation. Compare lists before counting independent tests.</p>
+<ol>
+<li><a href="@10.4">Avogadro · §10.4</a> — What can gas volumes establish without knowing a molecule’s mass?</li>
+<li><a href="@21.3">Cannizzaro · §21.3</a> — Which atomic weights fit several compounds at once?</li>
+<li><a href="@23.1">Loschmidt · §23.1</a> — Which assumption turns a path length into a molecular size?</li>
+<li><a href="ch37/chapter37.html#practice">Brownian motion · Chapter 37</a> — Can you predict a distribution’s width before seeing the data?</li>
+<li><a href="@39.6">Perrin’s comparison · §39.6</a> — Which estimates could move together if one calibration changed?</li>
+</ol>
+<h3>Compare the measurements</h3>
+<p>Selected estimates in units of 10²² per mole, from <a href="@37.10">§37.10</a>. The dates matter. The 1909 measurements and 1911 revisions are separate reports of related work.</p>
+<table><tbody>
+<tr><th scope="row">Height profile · 68.3</th><td>May 1911. Count grains at different heights. Converting a slope to a count per mole uses buoyant mass, hence grain radius cubed, density contrast, gravity, temperature and the gas constant.</td></tr>
+<tr><th scope="row">Displacement · 68.8</th><td>May 1911. Measure mean square displacement over a timed interval. The friction calculation uses radius and viscosity. Temperature and the gas constant enter here too.</td></tr>
+<tr><th scope="row">Rotation · 65</th><td>September 1909. Track angular displacement over time. The rotational friction depends on viscosity and radius cubed, so this method also responds to size calibration.</td></tr>
+<tr><th scope="row">Alpha particles · 62.4</th><td>June 1908. Compare particle counts with emitted charge, using the radium standard, double charge per particle and the Faraday constant. This calculation bypasses the grain radius.</td></tr>
+</tbody></table>
+<p>Perrin’s tentative error below 2% accompanied his May 1911 charge estimate. It cannot serve as a separate error bar for each grain method. The table in §37.10 also gives no error for the rotation and alpha rows. Treating missing error bars as zero would make a weighted average misleading.</p>
+<p><a href="ch39/chapter39.html#practice">Try a 1% radius error</a> · <a href="@37.8">Check the alpha count</a></p>
+</section>
+<section id="practice">
+<small>CHAPTER PRACTICE</small>
+<h2>Choose a question</h2>
+<p>Each question opens the chapter at its worked example and exercise. Use the hint if you get stuck. Then try a full problem and follow its solution link to check the steps.</p>
+<ol><!-- index --></ol>
+</section>
+</main>
+</body>
+</html>

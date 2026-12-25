@@ -4,6 +4,7 @@ from pathlib import Path
 import re
 import shutil
 import check_sources
+import teaching
 
 site = Path('_site')
 site.mkdir()  # Require a clean output directory.
@@ -46,7 +47,7 @@ ol{padding:0;list-style:none}li a{display:flex;align-items:baseline;gap:1.2em;pa
 <small>1660–1911 &nbsp; / &nbsp; 39 CHAPTERS</small>
 <h1>Thermodynamics and its history</h1>
 <p>Follow the study of heat, steam and atoms from Boyle’s tables to the Solvay conference.</p>
-<a href="ch01/chapter01.html">Start with Chapter 1</a> · <a href="sources.html">Find a source</a> · <a href="review.html">Editorial and code review</a>
+<a href="ch01/chapter01.html">Start with Chapter 1</a> · <a href="study.html">Study guide</a> · <a href="sources.html">Find a source</a> · <a href="review.html">Editorial and code review</a>
 <nav aria-label="Table of contents">''']
 for heading, entries in sections:
     home.append(f'<h2>{escape(heading)}</h2><ol start="{entries[0][0]}">')
@@ -56,8 +57,9 @@ for heading, entries in sections:
 home.append('</nav></main></body></html>')
 (site / 'index.html').write_text('\n'.join(home))
 
+lessons = teaching.load()
 for n, path in chapters.items():
-    page = Path(path).read_text()
+    page = teaching.chapter(Path(path).read_text(), n, lessons[n])
     (site / path).parent.mkdir()
     for asset in re.findall(r'(?:src|href)="((?:img|fig)/[^"]+)"', page):
         src = Path(path).parent / asset
@@ -66,7 +68,7 @@ for n, path in chapters.items():
         dest = site / src
         dest.parent.mkdir(exist_ok=True, parents=True)
         shutil.copy(src, dest)
-    links = ['<a href="../index.html">Contents</a>']
+    links = ['<a href="../index.html">Contents</a>', '<a href="../study.html">Study guide</a>', '<a href="#practice">Practice</a>']
     if n > 1:
         links.append(f'<a href="../{chapters[n-1]}">← Chapter {n-1}</a>')
     if n < len(chapters):
@@ -75,4 +77,6 @@ for n, path in chapters.items():
     page = page.replace('<body>', '<body>' + nav, 1).replace('</body>', nav + '</body>')
     (site / path).write_text(page)
 
+teaching.guide(site, chapters, lessons)
 check_sources.build(site)
+teaching.validate(site, chapters)

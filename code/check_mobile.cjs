@@ -11,6 +11,12 @@ async function test(browser, number) {
     page.on('pageerror', e => errors.push(e.message));
     await page.goto(pathToFileURL('_site/ch'+n+'/chapter'+n+'.html').href);
     await page.evaluate(async () => {await MathJax.startup.promise; await document.fonts.ready});
+    const panels = page.locator('.practice details');
+    if (await panels.count() !== 3) errors.push('Missing practice material');
+    for (const panel of await panels.all()) {
+      await panel.locator('summary').click();
+      if (!await panel.locator('p').isVisible()) errors.push('Practice panel did not open');
+    }
     const sizes = [];
     for (const width of [390, 320, 375, 402, 430, 440, 844]) {
       await page.setViewportSize({width, height:width===844 ? 390 : 844});
@@ -38,9 +44,28 @@ async function test(browser, number) {
     if(errors.length) process.exitCode = 1;
   } finally { await page.close(); }
 }
+async function testGuide(browser) {
+  const page = await browser.newPage({...devices['iPhone 13']});
+  try {
+    await page.goto(pathToFileURL('_site/study.html').href);
+    for (const summary of await page.locator('summary').all()) await summary.click();
+    for (const width of [320,375,390,402,430,440,844]) {
+      await page.setViewportSize({width, height:844});
+      if (await page.evaluate(() => document.documentElement.scrollWidth > innerWidth))
+        throw new Error('Study guide overflow at '+width);
+    }
+    await page.click('a[href="ch17/chapter17.html#practice"]');
+    await page.click('.practice a[href="#problems"]');
+    await page.click('a[href="#solution-17.1"]');
+    await page.click('a[href="#problem-17.1"]');
+    if (!page.url().endsWith('#problem-17.1')) throw new Error('Exercise return link failed');
+    console.log('Study guide and problem round trip passed');
+  } finally { await page.close(); }
+}
 (async () => {
   const browser = await webkit.launch();
   try {
+    await testGuide(browser);
     while(numbers.length) await Promise.all(numbers.splice(0,2).map(n=>test(browser,n)));
   } finally { await browser.close(); }
 })();
