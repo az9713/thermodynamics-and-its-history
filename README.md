@@ -9,6 +9,12 @@ The book has two threads in one text:
 
 The first and second laws, absolute temperature and entropy are in Chapters 13 to 18. Their explanation by molecules is in Chapters 20 to 24, 28, 31 and 35. Nernst's heat theorem, now called the third law, is in Chapter 38.
 
+## Editorial and code review
+
+**[Read the editorial and code review online](https://az9713.github.io/thermodynamics-and-its-history/review.html)**
+
+The review covers all 39 chapters and includes 27 prioritized recommendations. It was created in Codex using GPT-6.3 Astra with medium reasoning effort on revision `59e5864`.
+
 ## Two chapters to read now
 
 ### [Chapter 27. Gibbs and the equilibrium of heterogeneous substances](https://az9713.github.io/thermodynamics-and-its-history/ch27/chapter27.html)
@@ -103,12 +109,6 @@ AI agents wrote the book under the direction of one person, from 9 to 23 Decembe
 - No subject expert has reviewed the book. Compare a claim with its linked source before you rely on it.
 - The repairs did not get a second review.
 - Chapters 1 to 24 are too wide for a phone screen.
-
-## Editorial and code review
-
-**[Read the editorial and code review online](https://az9713.github.io/thermodynamics-and-its-history/review.html)**
-
-The review covers all 39 chapters and includes 27 prioritized recommendations. It was created in Codex using GPT-6.3 Astra with medium reasoning effort on revision `59e5864`.
 
 ## Files
 
