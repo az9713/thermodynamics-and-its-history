@@ -122,7 +122,7 @@ def sec3():
     chk("one second in 28000 is 3.0857 seconds a day", F(86400, 28000), F("3.085714"), F("1e-6"))
     chk("1/14000 = 2 x 1/28000", F(1, 14000), 2 * F(1, 28000))
     chk("1/14000 of W = 0.1536 grain", w / 14000, F("0.153640"), F("5e-6"))
-    # modern check: pendulum period T = 2 pi sqrt(L/g); a fractional change eps of g changes T by -eps/2
+    # modern check: pendulum period T = 2 pi sqrt(L/g); a fractional decrease eps in g increases T by the fraction eps/2 at first order
     g, g0, eps, L = sp.symbols("g g0 epsilon L", positive=True)
     T = 2 * sp.pi * sp.sqrt(L / g)
     dT = sp.series(T.subs(g, g0 * (1 - eps)) / T.subs(g, g0) - 1, eps, 0, 2).removeO()

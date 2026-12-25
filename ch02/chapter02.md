@@ -643,13 +643,13 @@ $$
 
 [comparison by this book] <!-- code: code/ch02/ep23_fifth.py, section C --> The first reading compares with the whole stroke of an empty tube, which is what the 1690 sentence "300 librae ... si tubus AA fuisset perfecte evacuatus" describes; the second does not. The record does not show which comparison Papin made.
 
-How closely $r = \tfrac15$ fixes the result: by $\kappa'(r) = \ln r$, at $r = \tfrac15$ an error of 0.01 in $r$ changes $W_{\max}/\Lambda h$ by about $1.6094 \times 0.01 = 0.016$. <!-- code: code/ch02/ep23_fifth.py, section E --> The value $\kappa(r) = \tfrac12$ exactly needs $r = 0.1867$, that is 1/5.357 of the air; for $r$ from 0.15 to 0.25 the ratio runs from 0.5654 to 0.4034. [comparison by this book] <!-- code: code/ch02/ep23_fifth.py, section C2 -->
+How closely $r = \tfrac15$ fixes the result: by $\kappa'(r) = \ln r$, at $r = \tfrac15$ an error of 0.01 in $r$ changes $W_{\max}/\Lambda h$ by about $1.6094 \times 0.01 = 0.016$. <!-- code: code/ch02/ep23_fifth.py, section E --> The value $\kappa(r) = \tfrac12$ requires, to four decimal places, $r = 0.1867$, that is 1/5.357 of the air; for $r$ from 0.15 to 0.25 the ratio runs from 0.5654 to 0.4034. [comparison by this book] <!-- code: code/ch02/ep23_fifth.py, section C2 -->
 
 $$
-\kappa(0.1867) = \tfrac12, \qquad \kappa(0.15) = 0.5654, \qquad \kappa(0.25) = 0.4034. \tag{2.53}
+\kappa(0.1867) \approx \tfrac12, \qquad \kappa(0.15) = 0.5654, \qquad \kappa(0.25) = 0.4034. \tag{2.53}
 $$
 
-The value of $r$ that gives exactly $\tfrac12$, 0.1867, differs from $\tfrac15$ by 0.0133. <!-- code: code/ch02/ep23_fifth.py, section E --> Papin's "circiter" gives no bound, so the record cannot show whether this difference lies inside the accuracy of his reading. **Gap (named again):** this shows that (H) can give his half; it does not show that he used (H). His method is not printed.
+The value of $r$ that gives exactly $\tfrac12$, rounded to 0.1867, differs from $\tfrac15$ by 0.0133. <!-- code: code/ch02/ep23_fifth.py, section E --> Papin's "circiter" gives no bound, so the record cannot show whether this difference lies inside the accuracy of his reading. **Gap (named again):** this shows that (H) can give his half; it does not show that he used (H). His method is not printed.
 
 #### 6. Huygens's sixth
 
