@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 from phase9 import ROOT, TAG, inventory, pairs
 
-revision='0027aa25365c348cb76f43dbebabcfd52000b7e7'
+revision='f8c2033b5386173f07b3c19f636fcea6a3e10740'
 repo='https://github.com/az9713/thermodynamics-and-its-history'
 
 

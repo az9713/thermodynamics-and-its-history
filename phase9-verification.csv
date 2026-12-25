@@ -154,7 +154,7 @@ chapter,span,pair,source,finding,evidence
 1,373,1,12f392b351849201,open,symbol
 1,526,1,bc56d8e4c6d6aa26,open,notation
 1,526,3,a4737d1858b4ae55,open,notation
-1,526,4,e92da14407876ee3,open,notation
+1,526,4,e92da14407876ee3,calculation,Evaluate the shortfall in inches. Computed value 0.1428571428571.
 1,526,5,570d4eb5308d3d1c,open,notation
 1,526,6,82f0f32e4ea3da74,open,notation
 1,526,8,b1487df53e67540e,open,notation
@@ -163,7 +163,7 @@ chapter,span,pair,source,finding,evidence
 1,526,12,ad51bc8c227f4b5d,open,notation
 1,560,1,d9e653dc2497aa0b,open,fragment
 1,560,2,ac602e7ad310fd93,open,fragment
-1,560,3,cda76e6fcaf7cf79,open,fragment
+1,560,3,cda76e6fcaf7cf79,calculation,At AA=12 subtract the mixed numbers in sixteenths.
 1,560,6,779fe9e39959badb,open,fragment
 1,560,7,511f4d36f0f92896,open,fragment
 1,560,8,c6527a46e8905200,open,fragment
@@ -250,9 +250,9 @@ chapter,span,pair,source,finding,evidence
 1,857,3,2d3af8c51bb4ea8b,evaluation_chain,Right side gives 58.00000000000. This agrees with the following value in pair 4.
 1,857,6,7bb45717403203ae,open,equation
 1,860,1,391e4070dd74432f,open,context
-1,861,1,58d22625142c7ba8,open,notation
+1,861,1,58d22625142c7ba8,calculation,"Compute both readings in sixteenths, retaining the text and table alternatives."
 1,861,2,c1c3c21541666fd2,open,context
-1,861,3,85fdb5664e40cf07,open,notation
+1,861,3,85fdb5664e40cf07,calculation,"Compute both readings in sixteenths, retaining the text and table alternatives."
 1,861,4,3b3fc72d5dbd8b4c,open,context
 1,862,1,74f9fe1600613505,open,value
 1,866,1,3b745a441696e108,open,symbol
@@ -281,7 +281,7 @@ chapter,span,pair,source,finding,evidence
 1,990,1,3490a0dc835b9f37,open,value
 1,992,1,91df484a5edc8353,open,value
 1,993,1,f59dd94e47820db5,open,symbol
-1,993,2,7fdcf2e4b1ff212e,open,notation
+1,993,2,7fdcf2e4b1ff212e,calculation,"Use the stated density ratio of 14,000 and twelve inches per foot."
 1,993,3,6bbaf532eeb5ae1d,calculation,Twelve inches per foot.
 1,994,1,0b6d39b17ad7b5d6,elimination,1000.2 → linear solution for N
 1,995,1,b5422344a93ba221,open,context
@@ -309,7 +309,7 @@ chapter,span,pair,source,finding,evidence
 1,1061,1,1429523cc45b491d,open,context
 1,1061,2,4b7b8db8f3d9ef5b,open,symbol
 1,1061,3,e7bd4e950a8d0d44,open,notation
-1,1061,4,0da5d8c182e7ced0,open,notation
+1,1061,4,0da5d8c182e7ced0,calculation,"Use the stated density ratio of 14,000 and twelve inches per foot."
 1,1063,1,34e89929f151050c,open,context
 1,1063,2,cb13b563337aa5ac,open,equation
 1,1064,1,e1b62c701739a00a,open,context
@@ -401,9 +401,9 @@ chapter,span,pair,source,finding,evidence
 1,1216,1,ebb6318d8ae1c378,open,equation
 1,1216,2,7d81b8b2e55edbc7,open,symbol
 1,1223,1,689b68b9da5bd653,calculation,Combine the grain terms separately.
-1,1236,1,c0460d1a208b4d69,open,notation
+1,1236,1,c0460d1a208b4d69,calculation,Convert the lower endpoint to percent. Computed value 0.4687500000000.
 1,1236,2,a8d7fe2f0fcdf760,open,fragment
-1,1236,3,4ba296454edd70b6,open,notation
+1,1236,3,4ba296454edd70b6,calculation,Convert the lower endpoint to percent. Computed value 0.2334630350195.
 1,1236,4,367f45550c603392,open,fragment
 1,1236,6,c607828e3878e681,open,fragment
 1,1250,1,4d38579a9466e31b,open,equation
@@ -574,7 +574,7 @@ chapter,span,pair,source,finding,evidence
 1,1578,2,9442a6fa1d29ac94,open,symbol
 1,1578,3,47b7783a4ee3fdca,open,fragment
 1,1578,4,375b95187b15ca60,open,fragment
-1,1578,5,16257b629a0a25cd,open,fragment
+1,1578,5,16257b629a0a25cd,calculation,At AA=12 subtract the mixed numbers in sixteenths.
 1,1578,6,34402e5e632606e4,open,context
 1,1578,7,c7126743854a2947,open,fragment
 1,1578,8,94e125b37b779eba,open,symbol
@@ -699,7 +699,7 @@ chapter,span,pair,source,finding,evidence
 2,63,1,7bf4dcbf4adefb7c,evaluation_chain,Right side gives 2.291666666667. This agrees with the following value in pair 2.
 2,64,1,218bc1c292f40912,open,value
 2,65,1,36e3bb31f35100a6,open,context
-2,65,2,a148eedf4e756daf,open,notation
+2,65,2,a148eedf4e756daf,calculation,Multiply by the stated load per unit area.
 2,65,3,1375eec79e38e751,evaluation_chain,Right side gives 1814.269757448. This agrees with the following value in pair 4.
 2,68,1,eec73a718b2f7f3b,open,symbol
 2,72,1,0f1e01aaaf1394c2,open,value
@@ -729,7 +729,7 @@ chapter,span,pair,source,finding,evidence
 2,158,1,8f2b83462106a4f5,local,"161.1, 162.1 → 300.0000000000 vs 300.0000000000"
 2,159,1,91c20c211918616a,open,value
 2,160,1,613d34ff42fecf0e,open,symbol
-2,161,2,9d5604cf4207911c,open,notation
+2,161,2,9d5604cf4207911c,calculation,Four fifths of 300 exceeds 200 by 40.
 2,163,1,7c408a57e83a4e25,open,equation
 2,168,1,84823bf89fe47ed5,open,value
 2,176,1,3a5d51996861b33e,open,context
@@ -860,7 +860,7 @@ chapter,span,pair,source,finding,evidence
 2,526,1,9acd4c71375de6dc,open,symbol
 2,537,2,217d798f11399d17,open,symbol
 2,541,1,4d6d5100fcc7a0fd,open,symbol
-2,544,2,42f06a6f47c4524e,open,notation
+2,544,2,42f06a6f47c4524e,calculation,A pound contains 240 pence. Six shillings and eight pence give the remaining third.
 2,547,1,e26c0a79064cdab2,open,fragment
 2,548,1,a93a63e215bb9172,open,fragment
 2,550,1,c4465e1a918a89d4,open,fragment
@@ -871,7 +871,7 @@ chapter,span,pair,source,finding,evidence
 2,569,1,218bc1c292f40912,open,value
 2,571,1,88c5af397b7340de,open,symbol
 2,575,1,3670d9e34fb9f459,open,equation
-2,586,1,b8f0c959496ec2df,open,context
+2,586,1,b8f0c959496ec2df,calculation,Use the preceding 38/8 as the left factor.
 2,588,1,218bc1c292f40912,open,value
 2,592,1,2ad6057127767c31,calculation,Multiply the four triangular areas with half-length factor.
 2,598,1,8f80dd1fa5675b6b,calculation,"In pence, 504 is 42 shillings. The scaled amount is 382½ pence, then 442½ after adding five shillings."
@@ -879,7 +879,7 @@ chapter,span,pair,source,finding,evidence
 2,625,1,bfb1c64e01170704,open,fragment
 2,625,2,0fe78e22304cafba,index,This sign sets an index inside a TeX subscript or superscript. Inspect the enclosing expression separately.
 2,631,1,83a977ebeb2160e6,open,function
-2,635,1,5e4fbebeea9b4baa,open,function
+2,635,1,5e4fbebeea9b4baa,calculation,Convert a right angle to radians.
 2,636,1,218bc1c292f40912,open,value
 2,644,1,25cb5b1438df9efc,local,"647.1, 645.1, 646.1 → 5.250000000000 vs 5.250000000000"
 2,645,1,fbef5c1bb47b122b,open,value
@@ -896,9 +896,9 @@ chapter,span,pair,source,finding,evidence
 2,686,1,69aca42bbf9897f6,open,context
 2,686,2,0f2a3d907da6c2b6,open,context
 2,687,1,c430bf9d2fa12221,open,context
-2,693,1,ac80577965291483,open,fragment
-2,693,2,50a309fa87dde104,open,fragment
-2,693,3,fd069b1d91eec117,open,fragment
+2,693,1,ac80577965291483,calculation,"Subtract cylinder volumes, then apply the historical approximation 22/7 to π."
+2,693,2,50a309fa87dde104,calculation,"Subtract cylinder volumes, then apply the historical approximation 22/7 to π."
+2,693,3,fd069b1d91eec117,calculation,"Subtract cylinder volumes, then apply the historical approximation 22/7 to π."
 2,705,1,00ded0bf5c503036,open,notation
 2,707,1,b83f201b601ca516,open,notation
 2,708,1,881de265e1efe3db,open,value
@@ -953,7 +953,7 @@ chapter,span,pair,source,finding,evidence
 2,851,1,5dd5aa8372bd52ba,open,context
 2,852,1,589cf586b6e0211a,open,context
 2,853,1,c076c53a13a4d4ad,open,context
-2,856,2,201311690cb94942,open,context
+2,856,2,201311690cb94942,calculation,Convert the mixed number to halves. The quotient exceeds 4/3 by 11/48.
 2,860,2,e3b75b5a46636d6b,open,notation
 2,871,1,ccb7b1298dcc8ddc,open,function
 2,872,1,aa64a0f75abd8996,open,function
@@ -1012,7 +1012,7 @@ chapter,span,pair,source,finding,evidence
 2,1024,1,925a6b94ec6ee734,local,"1021.4, 1021.1 → 5.000000000000 vs 5.000000000000"
 2,1028,1,3ba42ce4b0aa2521,open,symbol
 2,1031,1,595fb7bb5316c85f,open,calculus
-2,1032,1,df132dbdb6962e51,open,context
+2,1032,1,df132dbdb6962e51,calculation,Division by the larger positive denominator gives the lower endpoint. Both endpoints round to tenths.
 2,1036,1,17bf4994c93e69fe,open,value
 2,1045,1,2d5e3c047f3b4243,open,symbol
 2,1048,1,ed1326ccc7cb4eb0,open,symbol
@@ -1146,8 +1146,8 @@ chapter,span,pair,source,finding,evidence
 2,1335,2,f92fe3055f5b397f,open,fragment
 2,1337,1,fce408df006b530f,open,symbol
 2,1341,1,f40c7ffc517e9086,open,value
-2,1352,1,e3950bb604220081,open,notation
-2,1352,2,0ea05eb35a22b1d0,open,notation
+2,1352,1,e3950bb604220081,calculation,"Divide each bound by six hours, then recover the upper daily saving."
+2,1352,2,0ea05eb35a22b1d0,calculation,"Divide each bound by six hours, then recover the upper daily saving."
 2,1366,1,d2fd4f78af419246,open,fragment
 2,1367,1,0861b12d5fa13d21,open,context
 2,1378,1,47c759ca9d59aa9d,open,context
@@ -1172,13 +1172,13 @@ chapter,span,pair,source,finding,evidence
 2,1397,2,58097c58d841a1ae,open,notation
 2,1397,3,5728795c9b4a8b5c,open,notation
 2,1422,1,30f8894f0afc5e32,open,notation
-2,1429,2,11a4e32ed1667baa,open,notation
-2,1435,1,1f5fc7c3066eef70,open,notation
-2,1435,3,c1c9bf758dc34d99,open,notation
+2,1429,2,11a4e32ed1667baa,calculation,The product rounds to 1287 at unit precision. Computed value 1286.844000000.
+2,1435,1,1f5fc7c3066eef70,calculation,The historical phrase uses only the integer part. Computed value 19.89121989122.
+2,1435,3,c1c9bf758dc34d99,calculation,Read the decimal comma and remove the trailing zero.
 2,1439,1,4e2deb059f4864a5,open,fragment
-2,1441,1,4533e933b99c9f14,open,notation
+2,1441,1,4533e933b99c9f14,calculation,"Multiply load by vertical speed, then scale to five men."
 2,1441,2,f55b5dcebab5d487,open,notation
-2,1441,3,2371ceb43dea6cff,open,notation
+2,1441,3,2371ceb43dea6cff,calculation,"Multiply load by vertical speed, then scale to five men."
 2,1446,1,363f7be9b98747e5,calculation,"Divide the work per minute by 32,000 and multiply the unrounded 10.752 by five."
 2,1446,2,d94f8ecad87d2e51,calculation,"Divide the work per minute by 32,000 and multiply the unrounded 10.752 by five."
 2,1446,3,2d899aa3399a3ff2,calculation,"Divide the work per minute by 32,000 and multiply the unrounded 10.752 by five."
@@ -1269,9 +1269,9 @@ chapter,span,pair,source,finding,evidence
 3,68,1,bc50440fcf9096b9,open,value
 3,69,1,877645507533bb43,open,symbol
 3,75,1,c273581f1f925a40,open,context
-3,75,2,b8456fe0b017e761,open,context
+3,75,2,b8456fe0b017e761,calculation,Use the unrounded volume in (3.4). Computed value 72.11538461538.
 3,75,3,e02bedd0db12a402,open,context
-3,75,4,e4ca5866e9d42a91,open,context
+3,75,4,e4ca5866e9d42a91,calculation,Use the integer volume in (3.4). Computed value 72.09375000000.
 3,87,1,d67de8902c77ee9d,open,notation
 3,87,2,ee553ac3f4eed1a1,open,symbol
 3,87,3,14ccaee5a6c8fb04,open,notation
@@ -1481,7 +1481,7 @@ chapter,span,pair,source,finding,evidence
 3,647,1,e2e414fe093fd117,open,equation
 3,648,1,99e3d7a7b6b5bc8d,open,value
 3,650,1,19b1d09b21c8dd12,calculation,Use a natural logarithm. Computed value 3105.299368909.
-3,655,1,f12aeb15c9931434,open,function
+3,655,1,f12aeb15c9931434,calculation,Expand logarithms of powers of two.
 3,656,1,26d91ae56e9bee08,open,value
 3,657,1,99e3d7a7b6b5bc8d,open,value
 3,660,1,09f536191489e85b,open,value
@@ -1560,7 +1560,7 @@ chapter,span,pair,source,finding,evidence
 3,827,1,18d116b9f3dcaa3b,open,value
 3,828,1,205b3e6769b92932,open,value
 3,835,1,48f12826794d1b33,open,symbol
-3,838,1,4914689c81fd01b2,open,context
+3,838,1,4914689c81fd01b2,calculation,Compare the three positive square roots.
 3,842,1,931f37eb9ced848f,open,function
 3,843,1,56ae193c55b9c0fa,open,notation
 3,847,1,418c99f72f003ecd,open,symbol
@@ -1708,7 +1708,7 @@ chapter,span,pair,source,finding,evidence
 3,1329,1,60e24212c9c2be5d,open,notation
 3,1334,1,8f79bc34296ec3f6,open,equation
 3,1335,1,314dd1000273873e,open,function
-3,1335,2,b383d6b9316a3154,open,function
+3,1335,2,b383d6b9316a3154,calculation,Divide the logarithm by half an hour.
 3,1335,3,8899610a53b4af28,calculation,Double the natural log for the hourly rate. Computed value 1.386294361120.
 3,1341,1,2d0227404f32968b,elimination,1342.1 → substitute for \kappa · 101.8920000000 within 1/200 of 101.8900000000
 3,1342,1,5514f9f320505192,elimination,1341.1 → substitute for \kappa · 218.3357142857 within 1/200 of 218.3400000000
@@ -1862,9 +1862,9 @@ chapter,span,pair,source,finding,evidence
 3,1821,2,43ad2ccefbbf8f7c,open,context
 3,1821,3,120fc370231fca8c,open,context
 3,1821,4,dce5a8d84865a047,open,notation
-3,1822,1,db9d4a3ab30a4ea1,open,notation
-3,1822,2,399c11aa83be14a8,open,notation
-3,1823,1,d4705e74e604815d,open,notation
+3,1822,1,db9d4a3ab30a4ea1,calculation,Count completed birthdays on 26 November. A 27 November birthday is still a day away.
+3,1822,2,399c11aa83be14a8,calculation,Count completed birthdays on 26 November. A 27 November birthday is still a day away.
+3,1823,1,d4705e74e604815d,calculation,From 26 April 1710 to 26 January 1790 is 957 months. The remaining ten days do not make another month.
 3,1838,1,418c99f72f003ecd,open,symbol
 3,1849,1,cb5f61a3290cacda,open,symbol
 3,1851,1,a17c51fd03620617,open,notation
@@ -2021,7 +2021,7 @@ chapter,span,pair,source,finding,evidence
 4,182,1,4c4fcdf8e1eb38ec,open,value
 4,183,1,717e84fc4198ad43,open,value
 4,198,1,de57b4d71b75c192,evaluation_chain,Right side gives 1.736842105263. This agrees with the following value in pair 2.
-4,198,2,62024df00f08f016,open,context
+4,198,2,62024df00f08f016,calculation,Double both terms of the ratio.
 4,202,1,7441194b5dec1b72,evaluation_chain,Right side gives 0.4242424242424. This agrees with the following value in pair 2.
 4,205,1,75b74cb7d68d28cc,open,value
 4,206,1,ce5b9e5f8769422d,evaluation_chain,Right side gives 0.4285714285714. This agrees with the following value in pair 2.
@@ -2159,7 +2159,7 @@ chapter,span,pair,source,finding,evidence
 4,606,2,27d86584e709b08a,open,symbol
 4,607,1,1c9369ac41ee0960,open,value
 4,608,1,9d45db2a93e2a9e1,open,value
-4,610,1,ffa36e62b6d5b9e6,open,context
+4,610,1,ffa36e62b6d5b9e6,calculation,Convert the Gregorian ordinal of 1 January 2000 to the noon Julian day number.
 4,611,1,b40251812df371b4,calculation,Add one to the Julian day number before taking the remainder modulo seven.
 4,612,1,9d45db2a93e2a9e1,open,value
 4,616,1,0803987026a16a9a,open,notation
@@ -2493,7 +2493,7 @@ chapter,span,pair,source,finding,evidence
 5,353,1,8c8958410f158667,open,value
 5,354,1,22d6d0c845f9aa2a,open,equation
 5,357,1,8e9027cf9550b156,open,notation
-5,357,2,31816350592580cc,open,notation
+5,357,2,31816350592580cc,calculation,Divide grains by cubic pouces.
 5,366,1,fabce9fa5ca37d68,open,equation
 5,370,1,edfbba671aff10b9,evaluation_chain,Right side gives 4608.000000000. This agrees with the following value in pair 2.
 5,371,1,0857245c88c8560e,calculation,"Add seven calendar years and three months to reach February 13, then one day."
@@ -2599,7 +2599,7 @@ chapter,span,pair,source,finding,evidence
 5,733,1,969c9fc6d53b1d62,open,symbol
 5,736,1,41926223a1a1a1be,open,value
 5,737,1,bbc0be58a29c37af,evaluation_chain,Right side gives 0.6923076923077. This agrees with the following value in pair 2.
-5,737,3,2de873eabb0aec98,open,notation
+5,737,3,2de873eabb0aec98,calculation,Divide the mass by volume. Computed value 0.6923076923077.
 5,742,1,7a20a4dbe7c8aa16,open,value
 5,746,1,ee1eebc1d1e05a63,open,value
 5,747,1,9c107aa6c131417b,open,context
@@ -2612,7 +2612,7 @@ chapter,span,pair,source,finding,evidence
 5,772,1,55529851aa06f408,open,symbol
 5,777,1,3674d107dbc887c7,open,symbol
 5,777,2,44b806be487c0672,open,notation
-5,777,3,8be74995c804de95,open,notation
+5,777,3,8be74995c804de95,calculation,The ratio of masses in the same units is dimensionless.
 5,802,1,b911b114607363e0,open,symbol
 5,808,1,258f22358c38a000,open,symbol
 5,808,2,0b23a20d8820dd3f,open,equation
@@ -2837,8 +2837,8 @@ chapter,span,pair,source,finding,evidence
 6,470,1,6cca32c541485a43,open,value
 6,475,1,6af32d8ebb81c496,local,"477.1, 476.1 → 5.600000000000 vs 5.600000000000"
 6,476,1,cde78330ff9a1534,local,"477.1, 475.1 → 2.400000000000 vs 2.400000000000"
-6,477,5,c658642be593d743,open,context
-6,477,6,7c75433b4bda075c,open,notation
+6,477,5,c658642be593d743,calculation,Sum fifths and scale both terms by 5/4.
+6,477,6,7c75433b4bda075c,calculation,Sum fifths and scale both terms by 5/4.
 6,482,1,8476ee9599eae318,open,notation
 6,488,1,c581339553df55cf,open,notation
 6,489,1,089b8bc2abe701f2,open,notation
@@ -2936,7 +2936,7 @@ chapter,span,pair,source,finding,evidence
 7,258,2,76936ccf727ff362,open,symbol
 7,258,3,a050fc41c165e2d4,open,symbol
 7,263,1,fe4da7e7814a6814,open,equation
-7,263,3,8858794d1cdc7771,open,context
+7,263,3,8858794d1cdc7771,calculation,Check the nearest whole unit. Computed value 5.014700000000.
 7,265,1,c5a09f34e16b5280,open,symbol
 7,266,1,d3c6f296e1aa8230,elimination,265.1 → substitute for x · 5.016181229773 within 1/2000 of 5.016000000000
 7,267,1,27644b244c82faa2,open,value
@@ -3034,13 +3034,13 @@ chapter,span,pair,source,finding,evidence
 7,744,1,aff35e65e11b0afa,open,notation
 7,744,2,eeb283460ac4507d,open,notation
 7,744,3,37e867e0a80c222f,open,notation
-7,746,3,f279eb11578a67e8,open,notation
+7,746,3,f279eb11578a67e8,calculation,Subtract calendar years.
 7,747,1,ef56a8de0f4c65ae,evaluation_chain,Right side gives 0.8536884615385. This agrees with the following value in pair 2.
 7,748,1,6d014bd2098c738f,open,symbol
 7,749,1,ae9f840ba01dc066,evaluation_chain,Right side gives 0.1099891267149. This agrees with the following value in pair 2.
 7,756,1,0789552fe6325b51,calculation,"Both arithmetic endpoints use a 1,096-day base. This checks the endpoints only."
 7,756,2,64af9c7f48f77a7d,calculation,"Both arithmetic endpoints use a 1,096-day base. This checks the endpoints only."
-7,758,1,81ff09ae1119dc0f,open,notation
+7,758,1,81ff09ae1119dc0f,calculation,Sum sixteen years with four leap days and a further 128 days.
 7,758,2,c15fc3927635277e,open,notation
 7,785,1,352fab956b6e2906,open,value
 7,810,1,54733764c0bc5315,open,value
@@ -3077,7 +3077,7 @@ chapter,span,pair,source,finding,evidence
 7,1059,1,7937eab00c646e08,calculation,Subtract the initial signed temperature from the final one for each arrow.
 7,1060,1,0268b63f82718231,calculation,Subtract the initial signed temperature from the final one for each arrow.
 7,1061,1,ac82d7dcc16cb592,calculation,Subtract the initial signed temperature from the final one for each arrow.
-7,1062,1,9a02f4e93128de47,open,context
+7,1062,1,9a02f4e93128de47,calculation,Subtract the starting reading.
 7,1073,1,a61d50271e6ddbb9,evaluation_chain,Right side gives 19.85714285714. This agrees with the following value in pair 2.
 7,1074,1,35efdf3b7d85073f,open,equation
 7,1078,1,41b0def692917681,open,context
@@ -3258,8 +3258,8 @@ chapter,span,pair,source,finding,evidence
 9,214,1,2507820df81f413e,open,value
 9,215,1,78ce5bca2a56a903,open,value
 9,217,1,659f4f6a1afefbb8,open,value
-9,222,1,592e4e48c3ffa994,open,notation
-9,222,2,90695d072386b68e,open,notation
+9,222,1,592e4e48c3ffa994,calculation,Percent relative to the smaller value. Computed value 0.2840909090909.
+9,222,2,90695d072386b68e,calculation,Percent relative to the smaller value. Computed value 2.076426452626.
 9,243,1,3b92480c60b0cf0a,open,value
 9,244,1,f4a3453f387b47a9,open,value
 9,245,1,3b92480c60b0cf0a,open,value
@@ -3309,8 +3309,8 @@ chapter,span,pair,source,finding,evidence
 9,367,1,45f04a9936daf040,open,equation
 9,369,1,b7422a309075cfb8,open,notation
 9,373,1,ecefe6640afea780,open,context
-9,373,4,d924f8ef9bbeefb3,open,context
-9,373,6,b04204a48c0eeb28,open,context
+9,373,4,d924f8ef9bbeefb3,calculation,The reciprocal denominators have repeating thirds.
+9,373,6,b04204a48c0eeb28,calculation,The reciprocal denominators have repeating thirds.
 9,381,1,4126cc0125d80da7,open,context
 9,391,1,b6e161c68ce679b5,evaluation_chain,Right side gives 1.714285714286. This agrees with the following value in pair 2.
 9,392,1,bda032f59146dcbd,open,symbol
@@ -3334,8 +3334,8 @@ chapter,span,pair,source,finding,evidence
 9,428,1,ff7fe713f29a3018,open,function
 9,428,2,06a401edf7abc8c8,open,notation
 9,433,1,60b78d28ab925c0b,evaluation_chain,Right side gives 0.01000000000000. This agrees with the following value in pair 2.
-9,434,1,4b5cbb7afaec1218,open,notation
-9,434,2,e3f46fb2b0e052ee,open,notation
+9,434,1,4b5cbb7afaec1218,calculation,Subtract Gregorian dates across the year boundary and within 1803.
+9,434,2,e3f46fb2b0e052ee,calculation,Subtract Gregorian dates across the year boundary and within 1803.
 9,437,1,285536379a210d74,open,context
 9,437,2,1c581832bafea397,open,value
 9,438,1,1c581832bafea397,open,value
@@ -3536,7 +3536,7 @@ chapter,span,pair,source,finding,evidence
 11,223,1,1a9ad12c3060690f,evaluation_chain,Right side gives 967.6757575758. This agrees with the following value in pair 2.
 11,236,1,3f0a45a31246b036,open,equation
 11,238,1,75ac7cf589267ab8,open,value
-11,244,1,03b9c229831f31bd,open,notation
+11,244,1,03b9c229831f31bd,calculation,Subtract speeds in metres per second. Computed value 54.76000000000.
 11,249,1,cdc299c1f405e87d,open,value
 11,252,1,3f0a45a31246b036,open,equation
 11,252,2,b52cdf5e3d6c4e0f,open,equation
@@ -3609,7 +3609,7 @@ chapter,span,pair,source,finding,evidence
 11,428,1,c09dab0366e2f424,open,symbol
 11,436,1,60144df4fcd2b809,open,function
 11,437,1,4d96c843b14cb114,open,value
-11,440,1,93bbf133724fa72f,open,equation
+11,440,1,93bbf133724fa72f,calculation,Restore the quotient immediately before the inline TeX. Computed value 0.1938956164578.
 11,461,1,a7cd35ccbb829655,open,symbol
 11,465,1,689b7661ad8a0fd4,open,symbol
 11,466,1,329d7df9755e21e5,open,symbol
@@ -3808,7 +3808,7 @@ chapter,span,pair,source,finding,evidence
 11,1037,2,f33ff21ff2a02404,open,symbol
 11,1037,3,1a58f391c8ab6520,open,symbol
 11,1037,4,884d1c5e534873c2,evaluation_chain,Right side gives 174.9010989011. This agrees with the following value in pair 5.
-11,1037,5,6de8a8941209ac4e,open,notation
+11,1037,5,6de8a8941209ac4e,calculation,Divide distance by the time. Computed value 174.9010989011.
 11,1038,1,78c0a2987154dc3b,calculation,Use metres per toise from span 1066. Computed value 340.8883454360.
 11,1048,1,49d67e3e6565fca6,open,context
 11,1048,2,f6a66710ee6638a6,open,context
@@ -3880,7 +3880,7 @@ chapter,span,pair,source,finding,evidence
 11,1292,1,dad7c544744e69f3,open,context
 11,1299,1,39601363ed72c43d,open,value
 11,1301,1,b2a96c9364ed04a2,open,equation
-11,1301,2,e69cd05fbfe93d70,open,notation
+11,1301,2,e69cd05fbfe93d70,calculation,Use the full difference before division. Computed value 1.372449364700.
 11,1303,1,831c0923a165602f,open,context
 11,1304,1,aa236898d821334b,open,context
 11,1312,1,58cea71b22cc73d6,calculation,Use β = 0.00375 with the quoted reference speed. Computed value 287.5379911191.
@@ -4431,20 +4431,20 @@ chapter,span,pair,source,finding,evidence
 13,65,1,a8e495cc3ff70f0e,open,value
 13,66,1,e5c4dd69a8db5e8c,open,value
 13,68,1,5438736f265041b1,evaluation_chain,Right side gives 193963.6363636. This agrees with the following value in pair 2.
-13,68,2,92870b471bc5957e,open,notation
-13,69,1,a0b89f66694c933d,open,notation
+13,68,2,92870b471bc5957e,calculation,Convert feet to metres and divide by fuel mass. Computed value 193963.6363636.
+13,69,1,a0b89f66694c933d,calculation,Convert feet to metres and divide by fuel mass. Computed value 103909.0909091.
 13,71,1,49f93fac6f4d4a14,open,value
 13,72,1,a8e495cc3ff70f0e,open,value
 13,74,1,0c2b99c8a6c1f52f,open,symbol
 13,74,2,1bf7af4214c94995,open,equation
-13,74,3,583a6a358e968541,open,notation
+13,74,3,583a6a358e968541,calculation,Use the volume of a circular cylinder. Computed value 2.189249931740.
 13,81,1,45baa3f7c1af1d2e,open,symbol
 13,87,1,1d1f239bc9294aa6,open,equation
 13,88,1,6dee51fd209183ba,open,equation
 13,89,1,5a998adb0018fa44,open,equation
 13,106,1,c147f6860992188f,elimination,108.2 → substitute for A · zero residual
 13,108,1,6f71b76024cfa214,open,symbol
-13,117,1,c01d8af584c1bf68,open,notation
+13,117,1,c01d8af584c1bf68,calculation,Divide work by fuel mass. Computed value 139058.8235294.
 13,128,1,15ba74a9a48f4f87,open,equation
 13,132,1,aec20e6ed9cd3ac6,open,notation
 13,132,2,ea339b7584945748,open,function
@@ -4512,7 +4512,7 @@ chapter,span,pair,source,finding,evidence
 13,449,2,d5267ac318ab37d7,open,symbol
 13,460,1,f2def8ab8c0b59ee,open,context
 13,462,1,294aa5e50750d455,elimination,464.1 → substitute for c_p · zero residual
-13,462,2,95b1a49dbbfb5910,open,context
+13,462,2,95b1a49dbbfb5910,calculation,Divide each summand by 1/116.
 13,464,1,97a678c59a4d6f4e,elimination,462.1 → substitute for c_p · zero residual
 13,464,3,5fb06ec93be1be46,open,equation
 13,469,1,6d7e71cc8921600d,open,equation
@@ -4978,7 +4978,7 @@ chapter,span,pair,source,finding,evidence
 13,2106,1,ff32f1f8350dcc4f,open,context
 13,2113,1,3c7596ad346da174,open,symbol
 13,2114,1,461d5c465ed14bf4,open,equation
-13,2140,1,c94e5b88e6731110,open,equation
+13,2140,1,c94e5b88e6731110,calculation,Adding a decimal zero leaves the value unchanged.
 13,2157,1,cd10e10c5c596379,open,value
 13,2159,1,1d1a98bfb27bb8fb,open,symbol
 13,2160,1,546f7a8115aba811,open,equation
@@ -4990,7 +4990,7 @@ chapter,span,pair,source,finding,evidence
 13,2186,1,7e3bbf64490decb0,evaluation_chain,Right side gives 29.99250936330. This agrees with the following value in pair 2.
 13,2187,1,52b9662be455bfe8,open,value
 13,2189,1,ce35ec5159e2bc36,open,value
-13,2189,2,5b2689ea68ac73f2,open,notation
+13,2189,2,5b2689ea68ac73f2,calculation,Cancel the common divisor 267. Computed value 370.8936781609.
 13,2193,1,fdad0c8d59994791,open,value
 13,2196,1,33cca5a8e9e9d2e1,open,notation
 13,2197,1,4b49ee0da40684a8,open,notation
@@ -5118,7 +5118,7 @@ chapter,span,pair,source,finding,evidence
 14,160,1,518aec1943d3350c,open,symbol
 14,166,1,9ed8f66b040ae34c,open,context
 14,166,2,1affe045c518da11,open,context
-14,166,3,6dade27db0144d3c,open,context
+14,166,3,6dade27db0144d3c,calculation,Compare the reciprocal with 273.15 on a percentage basis.
 14,168,1,cbff79a9c4b3db75,open,context
 14,175,1,6dc04dc2c172c209,open,fragment
 14,175,2,aa2e609b57b30e13,open,context
@@ -5190,8 +5190,8 @@ chapter,span,pair,source,finding,evidence
 14,414,1,259e100aea74b066,open,notation
 14,416,1,126840874e548fcf,combination,"414.1, 411.1 → (1) × [414.1] + (\kappa) × [411.1]"
 14,419,1,bb8cdec371a9e359,open,function
-14,421,1,91aa951e5124d0cf,open,context
-14,422,1,ebf37f5b3fe2bceb,open,function
+14,421,1,91aa951e5124d0cf,calculation,Keep the full cosine from span 422. Computed value 1.292697242522.
+14,422,1,ebf37f5b3fe2bceb,calculation,"Convert degrees, minutes and seconds to radians before doubling. Computed value -0.1335441652693."
 14,433,1,bb946c0245bd0320,open,notation
 14,433,2,da8a094bdd5f6f2d,open,context
 14,441,1,db132f65d50db8b5,open,context
@@ -5209,7 +5209,7 @@ chapter,span,pair,source,finding,evidence
 14,494,1,0c88e27895b19a15,open,symbol
 14,506,1,63998bcdc104fa84,open,value
 14,507,1,e5f987a51f626d04,open,value
-14,507,3,a3541b1ec7b1ae1d,open,notation
+14,507,3,a3541b1ec7b1ae1d,calculation,Use the rounded volume as specified. Computed value 299.4815825375.
 14,508,1,e07a11ceb8f62ef7,local,"493.1, 510.1, 509.1, 511.1 → 0.003749991350000 vs 0.003750000000000"
 14,509,1,5486b556f5868c94,local,"493.1, 508.1, 510.1, 511.1 → 292.6993248387 vs 292.7000000000"
 14,510,1,9c658646c0d1d06a,open,value
@@ -5466,8 +5466,8 @@ chapter,span,pair,source,finding,evidence
 14,1278,1,d8a809f4ca163553,open,symbol
 14,1335,1,abccfe70dac9373f,open,symbol
 14,1336,1,e28f7d84f5d89357,open,function
-14,1346,1,fc728ccf0cf1dca0,open,context
-14,1346,2,b7f983a10b38050b,open,context
+14,1346,1,fc728ccf0cf1dca0,calculation,"The antilogarithm is 1,836,685.51099… mm. Round up to 1,836,686 mm. Dividing the unrounded value by 760 gives 2416.7 atmospheres."
+14,1346,2,304742dcb31bacb1,calculation,"The antilogarithm is 1,836,685.51099… mm. Round up to 1,836,686 mm. Dividing the unrounded value by 760 gives 2416.7 atmospheres."
 14,1348,1,c63e9b15126e4e32,open,symbol
 14,1353,1,42b8a27e97f37212,open,context
 14,1354,1,1bcc202560b6403c,open,function
@@ -5547,7 +5547,7 @@ chapter,span,pair,source,finding,evidence
 14,1543,1,68be800ffe85c099,open,context
 14,1547,1,3094dde4c5ad7951,open,function
 14,1548,1,8fe2b997f32d2d8f,open,function
-14,1555,1,e1709c434cbce13b,open,context
+14,1555,1,e1709c434cbce13b,calculation,Only the characteristic is negative in the barred logarithm.
 14,1556,1,1df67dd083152851,open,value
 14,1557,1,335cd68c1343b4dc,open,value
 14,1559,1,6b57070d9ec81e7e,open,symbol
@@ -5661,7 +5661,7 @@ chapter,span,pair,source,finding,evidence
 14,1788,1,66c1e17122b306ae,open,value
 14,1820,1,aa7ac096c82f1c50,open,function
 14,1821,1,54dbe5761a72bfa0,open,notation
-14,1821,2,f54587b73a441db8,open,context
+14,1821,2,f54587b73a441db8,calculation,Take the common antilogarithm. Computed value 664.1550817852.
 14,1823,1,697eaf368596cff1,open,notation
 14,1837,1,34cba36be3693f51,open,context
 14,1846,1,ccf4fa9e23df38b6,evaluation_chain,Right side gives 192.8300000000. This agrees with the following value in pair 2.
@@ -5671,7 +5671,7 @@ chapter,span,pair,source,finding,evidence
 14,1850,1,ad5c81a99d3e3312,calculation,Use a decimal comma and common logarithm. Computed value 1.023404744740.
 14,1851,1,8c3d738725bc888a,historical,The common logarithm agrees with the chapter’s correction at the seventh decimal. Computed 2.183463453142. Printed 2.1834636.
 14,1852,1,0cd321db01d3b50c,calculation,Use a decimal comma and common logarithm. Computed value 2.285174601252.
-14,1862,1,8689f1d52f7db3e3,open,context
+14,1862,1,8689f1d52f7db3e3,calculation,Use the negative common logarithm. Computed value 0.2382516955302.
 14,1863,1,fbf5cc7118d0ec14,open,notation
 14,1867,1,a05eea052c42ab41,open,function
 14,1898,1,ad8815db521fe04a,open,fragment
@@ -5967,7 +5967,7 @@ chapter,span,pair,source,finding,evidence
 15,315,1,b866fcdc87c10885,open,value
 15,316,1,666d4802f37b64c1,open,value
 15,317,1,778410b7c490f441,open,value
-15,335,1,fc3422fdd612c773,open,notation
+15,335,1,fc3422fdd612c773,calculation,Convert twelve ounces to three quarters of a pound before doubling.
 15,349,1,cdc5eeaf916f16d7,calculation,"Double eighteen ounces, then convert to pounds."
 15,371,1,9ff8502248437331,elimination,382.1 → linear solution for I_0
 15,376,1,4019c6c0312a8c48,open,context
@@ -6331,8 +6331,8 @@ chapter,span,pair,source,finding,evidence
 16,220,3,86b7d9ee6ed73488,index,This sign sets an index inside a TeX subscript or superscript. Inspect the enclosing expression separately.
 16,221,1,7b1c3b65eb1c3f05,open,value
 16,229,1,06bde707c8c0f32a,open,value
-16,232,1,34e1c4f6ac815bdf,open,notation
-16,242,1,a0c4a3619fa9fbb4,open,notation
+16,232,1,34e1c4f6ac815bdf,calculation,Sum Table I rows 1 through 100 directly. Computed value 435.6950000000.
+16,242,1,a0c4a3619fa9fbb4,calculation,Sum Table I rows 41 through 120 directly. Computed value 322.5470000000.
 16,244,1,ec928aa7e01fbfc5,evaluation_chain,Right side gives 1.357000000000. This agrees with the following value in pair 2.
 16,245,1,dd614d3d1c490e12,open,context
 16,252,1,02b3b2e952c5c52b,open,notation
@@ -6349,8 +6349,8 @@ chapter,span,pair,source,finding,evidence
 16,385,1,1088f3a2bd2e0656,open,symbol
 16,386,1,0f7ace97fe439a67,open,calculus
 16,389,1,3851e6e96ed7288d,open,calculus
-16,393,1,34e1c4f6ac815bdf,open,notation
-16,395,1,db3c40b76ff931f9,open,notation
+16,393,1,34e1c4f6ac815bdf,calculation,Sum Table I rows 1 through 100 directly. Computed value 435.6950000000.
+16,395,1,db3c40b76ff931f9,calculation,Sum Table I rows 41 through 120 directly. Computed value 322.5470000000.
 16,400,1,148a437926f3b7ab,open,calculus
 16,436,1,371ac7571bcfe974,open,symbol
 16,437,1,35b4b065b377e18f,open,symbol
@@ -6408,20 +6408,20 @@ chapter,span,pair,source,finding,evidence
 16,625,1,ed60944ac51c970b,open,notation
 16,645,1,3537a1f30e937849,open,value
 16,646,1,8f102de22494f313,open,value
-16,647,1,3a2190ccf4dd41fe,open,notation
+16,647,1,3a2190ccf4dd41fe,calculation,Sum rows 31 through 140 of Table I and compare with the difference of the cumulative readings.
 16,672,1,40ac61d4147e2f1d,open,value
 16,673,1,e554a7f6241806c4,open,symbol
 16,684,1,ae9ebecfd90ba51e,open,context
-16,686,1,6ab6e90e1412901e,open,notation
-16,687,1,4a94a567b696d2f5,open,notation
-16,688,1,34e1c4f6ac815bdf,open,notation
+16,686,1,6ab6e90e1412901e,calculation,Sum Table I rows 1 through 140 directly. Computed value 582.9810000000.
+16,687,1,4a94a567b696d2f5,calculation,Sum Table I rows 1 through 30 directly. Computed value 143.0580000000.
+16,688,1,34e1c4f6ac815bdf,calculation,Sum Table I rows 1 through 100 directly. Computed value 435.6950000000.
 16,692,1,30ba8b79304aa3c5,open,value
 16,693,1,e6a829a4cbccb7e5,open,context
 16,694,1,1926fd130ecef68a,open,symbol
 16,695,1,2320ebdbd562cd49,open,function
 16,720,1,aa6e3600629af5e2,open,context
-16,721,1,f9693fbc0ab8e130,open,notation
-16,722,1,8a6a8a6f20e1abe7,open,notation
+16,721,1,f9693fbc0ab8e130,calculation,Sum Table I rows 31 through 121 directly. Computed value 371.3870000000.
+16,722,1,8a6a8a6f20e1abe7,calculation,Sum Table I rows 31 through 131 directly. Computed value 407.7580000000.
 16,724,1,6c8743504ccc5977,open,symbol
 16,725,1,6c7ee3b9726999ec,open,symbol
 16,730,1,1afb4e96c7d7a0ea,open,value
@@ -6443,7 +6443,7 @@ chapter,span,pair,source,finding,evidence
 16,784,1,3ff4982095481e2d,open,context
 16,788,1,8069afb17a193cce,open,symbol
 16,794,1,c560dee6361785c1,open,context
-16,797,1,db3c40b76ff931f9,open,notation
+16,797,1,db3c40b76ff931f9,calculation,Sum Table I rows 41 through 120 directly. Computed value 322.5470000000.
 16,823,1,43ed21430fa2898d,open,symbol
 16,826,1,44957930cbf7423c,open,symbol
 16,827,1,94039a0fb9af4150,open,symbol
@@ -6453,7 +6453,7 @@ chapter,span,pair,source,finding,evidence
 16,877,3,bef04c455060bb41,open,equation
 16,878,1,9f3bd908fe71bc98,open,symbol
 16,881,1,aa56a846b9da0864,open,symbol
-16,881,2,a6b9db2dcc3b8753,open,context
+16,881,2,a6b9db2dcc3b8753,calculation,Read the leading dots as decimal marks. Computed value 0.007526000000000.
 16,889,1,3ad07800aab24d94,open,symbol
 16,894,1,d635817ec39aa123,open,symbol
 16,906,1,df2be0d9fb23840a,open,equation
@@ -6498,7 +6498,7 @@ chapter,span,pair,source,finding,evidence
 16,1070,1,3f7da62818a3904f,open,equation
 16,1080,1,1f78e74f4731f982,open,equation
 16,1083,1,26eb2d379e8ade9d,open,calculus
-16,1087,1,fca02826a0d10eed,open,context
+16,1087,1,fca02826a0d10eed,calculation,Multiply by the interval ratio before rounding to whole units.
 16,1096,1,8cb553818d24632c,open,context
 16,1102,1,3a796abe95227b8f,evaluation_chain,Right side gives 1400.706000000. This agrees with the following value in pair 2.
 16,1112,1,187a351d452d8686,open,equation
@@ -6640,7 +6640,7 @@ chapter,span,pair,source,finding,evidence
 17,231,2,13d5e641e935acb6,open,notation
 17,231,3,c52dffefbfb53af1,open,notation
 17,231,4,cac9b27f74c54107,open,notation
-17,231,5,806b70b5a9e865b3,open,notation
+17,231,5,806b70b5a9e865b3,calculation,Divide by both printed factors. Computed value 72.74217042972.
 17,232,1,018d1e0f239cea67,open,equation
 17,233,1,de4c963d5fd14e2d,open,fragment
 17,235,1,51872d30b80bb5e9,open,symbol
@@ -7021,7 +7021,7 @@ chapter,span,pair,source,finding,evidence
 17,1427,1,e5a3e34201f646a9,open,value
 17,1428,1,29f930f40e1a6b31,open,value
 17,1429,1,50d12ff06ef6ef74,open,notation
-17,1430,1,fb2af7d9354bf38d,open,notation
+17,1430,1,fb2af7d9354bf38d,calculation,Use the common logarithm. Computed value 0.02060985337770.
 17,1431,1,2e5f527f860787c5,open,function
 17,1433,1,7fc98de80bfa40f4,open,context
 17,1434,1,b2123f6c2a4bbedf,open,calculus
@@ -7307,12 +7307,12 @@ chapter,span,pair,source,finding,evidence
 17,2298,1,ee98235a872a4b94,open,context
 17,2302,1,3b515513f626cbe6,open,value
 17,2311,1,23dd9c9dc8dd7628,open,value
-17,2311,2,84c47e54b1d525b4,open,notation
+17,2311,2,84c47e54b1d525b4,calculation,Multiply the full mixed number by 9/5.
 17,2311,3,cebcc1ecde78157c,open,fragment
 17,2319,1,640c1f253393a125,open,fragment
 17,2321,1,c8ccb5259d2891fb,open,value
 17,2322,1,1fcb68f4f9d79ba3,open,symbol
-17,2325,1,26036ea9f6e84c9a,open,context
+17,2325,1,26036ea9f6e84c9a,calculation,Carry the preceding factor 772.123 into the interval conversion. Computed value 1389.821400000.
 17,2331,1,ac38927d6b50af1e,open,symbol
 17,2332,1,ca9d1cdc3692060c,open,symbol
 17,2333,1,3bbba522abdabbd0,open,symbol
@@ -7663,12 +7663,12 @@ chapter,span,pair,source,finding,evidence
 17,3381,1,a93a22bab4662bc4,open,value
 17,3385,1,23dd9c9dc8dd7628,evaluation_chain,Right side gives 1390.000000000. This agrees with the following value in pair 2.
 17,3389,1,56eaba200e27dfad,open,value
-17,3391,1,7999f798c65526e4,open,context
+17,3391,1,7999f798c65526e4,calculation,Carry the preceding factor 772.692 into the interval conversion. Computed value 1390.845600000.
 17,3392,1,c0ced9bde4e7d594,open,value
 17,3393,1,fb39b8ef6dbc3c58,open,symbol
 17,3394,1,68fdfef1938366cb,open,value
 17,3395,1,79f58021ca36c186,open,context
-17,3399,1,787ad384de043d9a,open,context
+17,3399,1,787ad384de043d9a,calculation,Carry the preceding factor 772.12 into the interval conversion. Computed value 1389.816000000.
 17,3403,1,b32fec654dbdffcc,open,calculus
 17,3409,1,f5cc14a1ce9372da,open,symbol
 17,3412,1,7f8c77860ad246c6,open,symbol
@@ -7766,7 +7766,7 @@ chapter,span,pair,source,finding,evidence
 17,3743,2,6f752dc38b4bd4ca,open,equation
 17,3744,1,70bf0d40cbcc094c,open,context
 17,3748,1,3320dea5a4c942af,open,context
-17,3748,2,5b40562e96bf0797,open,context
+17,3748,2,5b40562e96bf0797,calculation,Read the commas as decimal marks. The result is negative.
 17,3753,1,f2f6acfbf14cd0e6,open,symbol
 17,3758,1,f1b8af1d53698664,open,value
 17,3770,1,d3ffa3784cd6cf59,open,context
@@ -8326,7 +8326,7 @@ chapter,span,pair,source,finding,evidence
 18,2267,1,4d461e48cc55062e,open,value
 18,2268,1,b9f0209acb82af03,open,value
 18,2269,1,800f0cd3ab5a1ef6,open,value
-18,2269,2,bf949a03f857e40b,open,context
+18,2269,2,bf949a03f857e40b,calculation,Reduce to twelfths. The residual heat ratio is positive.
 18,2272,1,5f0fa2d011607ac7,open,symbol
 18,2278,1,9e802b9f9eaccf42,open,symbol
 18,2278,2,7105fb76232c60c4,open,value
@@ -8766,7 +8766,7 @@ chapter,span,pair,source,finding,evidence
 19,483,1,b93981c118ac47cf,open,function
 19,513,1,6e9fdda994423117,open,symbol
 19,523,1,0225c5b98b0cf923,open,equation
-19,523,3,d8fb1c4c47e48998,open,context
+19,523,3,d8fb1c4c47e48998,calculation,The repeating block 24 gives 24/99.
 19,537,1,a9712364a06bab90,open,value
 19,538,1,17279e3d12a38bba,local,"539.1, 545.1 → 258.1000000000 vs 258.1000000000"
 19,546,1,a9712364a06bab90,open,value
@@ -8847,29 +8847,29 @@ chapter,span,pair,source,finding,evidence
 19,1074,3,4db4bd84e22f0faf,open,equation
 19,1116,1,a0af8c757a71b5d4,open,notation
 19,1119,1,2bac58e2b526ccab,open,symbol
-19,1142,1,b24ebfe7494f0669,open,equation
-19,1142,2,721e155034cbde62,open,notation
-19,1144,1,9b254644c0fba0e2,open,notation
+19,1142,1,b24ebfe7494f0669,calculation,Subtract with the decimal comma restored across the calorie label. Computed value 58.08000000000.
+19,1142,2,721e155034cbde62,historical,"The historical subtraction is low by 20 calories, as the chapter explains. Computed 58.08000000000. Printed 38.08."
+19,1144,1,9b254644c0fba0e2,historical,The printed difference is high by 0.35 calories. Retain the quotation. Computed 21.15000000000. Printed 21.5.
 19,1184,1,73de69880c33f357,open,value
 19,1187,1,c7698f5ea9a3afcd,open,value
 19,1199,1,78c2259ff9ff4f06,open,symbol
 19,1200,1,1054777d57912271,open,symbol
-19,1201,1,bbebeab7bc45a2d5,open,equation
-19,1201,2,0358676dd6d34b47,open,notation
+19,1201,1,bbebeab7bc45a2d5,calculation,Subtract with the decimal comma restored across the calorie label. Computed value 40.34000000000.
+19,1201,2,0358676dd6d34b47,calculation,Subtract with the decimal comma restored across the calorie label. Computed value 40.34000000000.
 19,1202,1,0364648238d37ca3,open,value
 19,1204,1,e0e01233875adf9f,open,value
 19,1210,1,a96a2078e129c5dc,open,context
 19,1213,1,b550be1bec7b4e9c,open,context
 19,1216,1,ba6f58136689c0a4,open,symbol
 19,1217,1,941361dc373307c4,open,value
-19,1218,1,4eaa7652238e2467,open,equation
-19,1218,2,babf94afeb69506c,open,notation
+19,1218,1,4eaa7652238e2467,calculation,Subtract with the decimal comma restored across the calorie label. Computed value 40.26000000000.
+19,1218,2,babf94afeb69506c,calculation,Subtract with the decimal comma restored across the calorie label. Computed value 40.26000000000.
 19,1219,1,b9337fe9235672ac,open,value
 19,1222,1,eb883d4d78cf8541,open,value
 19,1223,1,4a457972518db346,open,symbol
 19,1224,1,c2f2e5aaa045d0ce,open,value
-19,1225,1,b24ebfe7494f0669,open,equation
-19,1225,2,721e155034cbde62,open,notation
+19,1225,1,b24ebfe7494f0669,calculation,Subtract with the decimal comma restored across the calorie label. Computed value 58.08000000000.
+19,1225,2,721e155034cbde62,historical,"The historical subtraction is low by 20 calories, as the chapter explains. Computed 58.08000000000. Printed 38.08."
 19,1226,1,73de69880c33f357,open,value
 19,1241,1,f063c11a5a007d6a,open,value
 19,1242,1,d26d05820f29a9b7,open,symbol
@@ -8884,8 +8884,8 @@ chapter,span,pair,source,finding,evidence
 19,1251,1,940733c4c059a43e,open,symbol
 19,1252,1,6c637ed9b2eb34fb,open,symbol
 19,1253,1,ba97716871e554b2,open,symbol
-19,1254,1,5d7cbe27515a07ae,open,equation
-19,1254,2,f09eab145060e300,open,notation
+19,1254,1,5d7cbe27515a07ae,calculation,Subtract with the decimal comma restored across the calorie label. Computed value 32.13000000000.
+19,1254,2,f09eab145060e300,calculation,Subtract with the decimal comma restored across the calorie label. Computed value 32.13000000000.
 19,1255,1,65c37c32765f96f2,open,value
 19,1265,1,cd0b3cc19fc30c27,open,symbol
 19,1266,1,eadbbef0f939c5c6,open,value
@@ -8894,15 +8894,15 @@ chapter,span,pair,source,finding,evidence
 19,1269,1,2bac58e2b526ccab,open,symbol
 19,1270,1,ef9084671bb65f66,open,symbol
 19,1271,1,fce2f9283cb34db8,open,value
-19,1272,1,1cd1c6b69c0c80da,open,equation
-19,1272,2,9b254644c0fba0e2,open,notation
+19,1272,1,1cd1c6b69c0c80da,calculation,Subtract with the decimal comma restored across the calorie label. Computed value 21.15000000000.
+19,1272,2,9b254644c0fba0e2,historical,The printed difference is high by 0.35 calories. Retain the quotation. Computed 21.15000000000. Printed 21.5.
 19,1273,1,06bc0c45a2eb4f1c,open,value
 19,1287,1,7df548b2b85801fe,open,value
 19,1289,1,16962e661ee344e8,open,value
 19,1295,1,85e45fd097b62400,open,symbol
 19,1296,1,329830f32247ed1a,open,symbol
-19,1297,1,39a22af267e21745,open,equation
-19,1297,2,a2a1c4cc28005d03,open,notation
+19,1297,1,39a22af267e21745,calculation,Subtract with the decimal comma restored across the calorie label. Computed value 22.58000000000.
+19,1297,2,a2a1c4cc28005d03,calculation,Subtract with the decimal comma restored across the calorie label. Computed value 22.58000000000.
 19,1298,1,cb25e60644c16bc6,open,value
 19,1300,1,969d785d2669c9be,open,value
 19,1397,1,facdddfeb64073be,open,context
@@ -8913,8 +8913,8 @@ chapter,span,pair,source,finding,evidence
 19,1495,1,6c1ca6dc27416aef,open,value
 19,1497,1,0531585ee6b4c5ea,open,value
 19,1500,1,7ad95c2dc81dae9c,open,symbol
-19,1501,1,f2f5169b2cd0eb07,open,function
-19,1501,2,8d993a5136616d6e,open,function
+19,1501,1,f2f5169b2cd0eb07,calculation,Use the natural logarithm and compare with the book’s recalculation. Computed value 0.8518200095259.
+19,1501,2,8d993a5136616d6e,historical,The printed mass is lower by approximately 0.00017 kg. Computed 0.8518200095259. Printed 0.85165.
 19,1502,1,efb9da8777b82256,open,symbol
 19,1502,2,1af5a93c1d60964d,open,notation
 19,1503,1,5ba52d8fb69a0883,open,value
@@ -8922,7 +8922,7 @@ chapter,span,pair,source,finding,evidence
 19,1508,1,79fc9ef4696f6450,open,value
 19,1510,1,fdffcfc31346048e,open,value
 19,1513,1,69a42a4fc9064baa,open,value
-19,1514,1,daba44682bd1afa5,open,notation
+19,1514,1,daba44682bd1afa5,calculation,"Subtract the historical printed value, retaining the unit before the decimal comma."
 19,1516,1,627bfd315ca560f4,open,value
 19,1537,1,fa515f10e66d815a,open,symbol
 19,1537,2,475abd8963c5ecbc,open,notation
@@ -9168,7 +9168,7 @@ chapter,span,pair,source,finding,evidence
 19,2647,1,bccba9de99f76d63,open,symbol
 19,2648,1,825fe04cc2069ae1,open,value
 19,2673,1,29e4beba632c2c7a,open,value
-19,2674,2,21964bf07bc15a13,open,context
+19,2674,2,21964bf07bc15a13,calculation,The recurring decimal is 11/30.
 19,2678,1,02e2d0677143f70c,open,symbol
 19,2679,3,cc53a152aef87a05,open,symbol
 19,2679,4,15ead15be1577933,open,value
@@ -9416,8 +9416,8 @@ chapter,span,pair,source,finding,evidence
 19,3654,1,98248189e65cd430,open,equation
 19,3656,1,243e7e6cc32e2c76,open,value
 19,3728,1,f3dd66d64d1ace16,open,symbol
-19,3743,1,db5d62b5c3cf1b5f,open,context
-19,3745,1,4ee5f8ad49903597,open,context
+19,3743,1,db5d62b5c3cf1b5f,calculation,Round in units of one hundred thousand. Computed value 160.9756097561.
+19,3745,1,4ee5f8ad49903597,calculation,Round in units of ten thousand. Computed value 542.0875420875.
 19,3782,1,a3946dde350d5b14,open,equation
 19,3786,1,37dbd74478e50d7f,open,equation
 19,3802,1,b3d5d8a59a922b93,open,equation
@@ -9668,18 +9668,18 @@ chapter,span,pair,source,finding,evidence
 20,577,1,a36119f3ee51bd8e,open,fragment
 20,591,1,c11ccbfdacc55c9b,calculation,Convert feet to metres. Computed value 683.9712000000.
 20,596,1,87e7a01d41cff21c,open,equation
-20,633,3,b4b7540779ee71be,open,context
-20,648,1,dc346a438d5d65aa,open,context
+20,633,3,b4b7540779ee71be,calculation,The sum exceeds 520 by one.
+20,648,1,dc346a438d5d65aa,calculation,Use the preceding pressure per square inch. Computed value 2119.968000000.
 20,684,1,3b0adc7c916d6216,open,context
 20,685,1,f01e58fdb2e00fd9,open,fragment
 20,687,1,f1f6a441fe167a98,open,symbol
 20,694,1,d84fd777cb2a14c4,open,symbol
 20,698,1,16bc90f49eb112f2,open,equation
-20,720,1,9449083b04f7e733,evaluation_chain,Right side gives 32.15683970548. This agrees with the following value in pair 2.
-20,720,5,70e38bb6a33bc249,open,notation
+20,720,1,9449083b04f7e733,calculation,Divide squared speed by the stated height. Computed value 32.15683970548.
+20,720,5,70e38bb6a33bc249,calculation,The reconstructed quotient differs from the quoted 328. Computed value 326.2354166667.
 20,731,1,69dc16496a82dcb1,open,equation
 20,763,1,a30059f0736b1de7,open,equation
-20,890,2,9549da9640c820a7,open,notation
+20,890,2,9549da9640c820a7,calculation,Use the whole mixed factor before comparing with the print. Computed value 395.9395000000.
 20,904,1,54ef015d0618fa9d,open,function
 20,904,2,ce0449eb7c4366f1,historical,The printed whole number truncates the reconstructed speed. Computed 6225.698834290. Printed 6225.
 20,927,1,b1b7a4eadef7ccb7,open,value
@@ -9691,7 +9691,7 @@ chapter,span,pair,source,finding,evidence
 20,953,1,0783c8fc5c394b58,open,symbol
 20,953,3,ffdb721ebeda1958,open,function
 20,983,1,b1b7a4eadef7ccb7,open,value
-20,1066,1,05e1e4f2bd9fcfd4,open,notation
+20,1066,1,05e1e4f2bd9fcfd4,calculation,The chapter distinguishes the recalculation from the quoted 1.5157. Computed value 1.505684007707.
 20,1088,1,88496e770deef0ae,open,fragment
 20,1123,1,c8eeb6ca51b7a92a,open,value
 20,1124,1,95e09983e263047e,open,equation
@@ -10118,14 +10118,14 @@ chapter,span,pair,source,finding,evidence
 20,2989,1,72abc431a7a7210e,open,symbol
 20,2996,1,3abb9cd3c0f97329,open,symbol
 20,2997,1,8085071f45c76941,open,symbol
-20,2998,1,9dd78f3a65767348,open,notation
-20,2999,1,9dd78f3a65767348,open,notation
+20,2998,1,9dd78f3a65767348,calculation,Evaluate the exponential at six decimal places. Computed value 4.539992976248e-5.
+20,2999,1,9dd78f3a65767348,calculation,Evaluate the exponential at six decimal places. Computed value 4.539992976248e-5.
 20,3000,1,72abc431a7a7210e,open,symbol
 20,3000,3,07c9b5e76a153c6f,open,equation
-20,3000,4,9dd78f3a65767348,open,notation
+20,3000,4,9dd78f3a65767348,calculation,Evaluate the exponential at six decimal places. Computed value 4.539992976248e-5.
 20,3001,1,8c4d03d2c74d84c4,open,symbol
 20,3009,1,1253dfea1981533c,open,context
-20,3012,1,65db620204d1f4cf,open,notation
+20,3012,1,65db620204d1f4cf,calculation,Evaluate the exponential at seven decimal places. Computed value 4.539992976248e-5.
 20,3024,1,c7717d077b30b0a8,open,context
 20,3028,1,f3241b80f2250c69,open,symbol
 20,3029,1,f7b5346d896fdcaa,open,value
@@ -10242,7 +10242,7 @@ chapter,span,pair,source,finding,evidence
 20,3696,1,50b71b95ccde64f9,open,context
 20,3697,1,852aafcff9fb2c54,open,symbol
 20,3698,1,687e0d311af1fa72,open,equation
-20,3704,1,65db620204d1f4cf,open,notation
+20,3704,1,65db620204d1f4cf,calculation,Evaluate the exponential at seven decimal places. Computed value 4.539992976248e-5.
 20,3712,1,044e3577525ae0c3,open,symbol
 20,3714,1,f7b5346d896fdcaa,open,value
 20,3715,1,4e724f3d4442109e,local,"3710.1, 3714.1, 3716.1 → 120.0000000000 vs 120.0000000000"
@@ -10318,7 +10318,7 @@ chapter,span,pair,source,finding,evidence
 21,278,1,a7b0e1356de76a64,open,value
 21,283,1,512e5704c4bb8626,open,value
 21,284,1,a846a7879072370c,open,notation
-21,284,2,541f088df9fb1762,open,notation
+21,284,2,541f088df9fb1762,calculation,Convert joules to calories. Computed value 5.961615678776.
 21,286,1,93e7db00fd273a41,open,symbol
 21,289,1,64c501eddecc1eb9,open,context
 21,290,1,9bf02fbed65af077,open,value
@@ -10353,8 +10353,8 @@ chapter,span,pair,source,finding,evidence
 21,353,2,46a2590352072257,open,context
 21,362,1,abfa8f35fa381184,open,context
 21,364,1,1bccb1f24e15b331,open,context
-21,366,1,b640181f01eb31d6,open,notation
-21,366,2,b8c14e0b002fb788,open,notation
+21,366,1,b640181f01eb31d6,calculation,Use oxygen weight 8 in the raised-index convention and 16 with modern subscripts.
+21,366,2,b8c14e0b002fb788,calculation,Use oxygen weight 8 in the raised-index convention and 16 with modern subscripts.
 21,373,1,81fa0af3e094abe7,open,symbol
 21,373,2,d8d44bc1d8df344c,open,symbol
 21,374,1,8a001172ce32dad5,open,symbol
@@ -10373,17 +10373,17 @@ chapter,span,pair,source,finding,evidence
 21,406,1,af83b8bfa6dacc8d,open,notation
 21,409,1,1bccb1f24e15b331,open,context
 21,411,1,a7b0e1356de76a64,open,value
-21,413,1,f69045e4a1e0b600,open,notation
-21,413,2,3f3b938fc670f8f1,open,notation
-21,413,3,3dc87a7b92b93a97,open,notation
-21,413,4,929b5b93f4cfde7b,open,notation
-21,413,5,db7a762dbddf3184,open,fragment
-21,413,6,07b08f70f868a9e4,open,notation
-21,413,7,d62944abf1ea6412,open,notation
-21,413,8,b58c9a5f8c1ebb0b,open,notation
+21,413,1,f69045e4a1e0b600,given,The two oxygen conventions use 8 and 16 for the same carbon reference 12. Doubling the first gives the second.
+21,413,2,3f3b938fc670f8f1,given,The two oxygen conventions use 8 and 16 for the same carbon reference 12. Doubling the first gives the second.
+21,413,3,3dc87a7b92b93a97,calculation,Use oxygen weight 8 in the raised-index convention and 16 with modern subscripts.
+21,413,4,929b5b93f4cfde7b,calculation,Use oxygen weight 8 in the raised-index convention and 16 with modern subscripts.
+21,413,5,db7a762dbddf3184,given,The two oxygen conventions use 8 and 16 for the same carbon reference 12. Doubling the first gives the second.
+21,413,6,07b08f70f868a9e4,given,The two oxygen conventions use 8 and 16 for the same carbon reference 12. Doubling the first gives the second.
+21,413,7,d62944abf1ea6412,calculation,Use oxygen weight 8 in the raised-index convention and 16 with modern subscripts.
+21,413,8,b58c9a5f8c1ebb0b,calculation,Use oxygen weight 8 in the raised-index convention and 16 with modern subscripts.
 21,418,1,8a001172ce32dad5,open,symbol
-21,420,1,265df89b619a62bf,open,notation
-21,420,2,d08ed45adfa69c93,open,notation
+21,420,1,265df89b619a62bf,calculation,"Compute elapsed days directly from the Gregorian dates, including leap day in 1860."
+21,420,2,d08ed45adfa69c93,calculation,"Compute elapsed days directly from the Gregorian dates, including leap day in 1860."
 21,440,1,3e110dfe8f446e50,open,symbol
 21,452,1,b68a07c90a621fea,open,symbol
 21,487,1,b7167446031ac721,open,symbol
@@ -10410,7 +10410,7 @@ chapter,span,pair,source,finding,evidence
 22,20,1,274e0ea688485f7b,open,value
 22,21,1,bc6a2cc2b4122fb0,open,value
 22,23,1,500e3e2cb0432938,open,symbol
-22,26,1,a92353167be40c42,open,context
+22,26,1,a92353167be40c42,calculation,"Use 18,060 inches from the preceding span. Computed value 458.7240000000."
 22,27,1,54dcdc6520908f39,open,context
 22,28,1,444f0d0607e592c7,open,fragment
 22,30,1,85c796904eebbbed,open,fragment
@@ -10909,7 +10909,7 @@ chapter,span,pair,source,finding,evidence
 22,1264,1,05bc75406a1fa5f4,open,function
 22,1267,1,f97c9e19b9e8b3d0,open,function
 22,1267,2,d9d731d7070fd187,open,function
-22,1268,1,ad361a8ab33c1f11,open,function
+22,1268,1,ad361a8ab33c1f11,calculation,For positive sine value x use the base change formula and the logarithm of a product.
 22,1269,1,ead20f4a32e6165c,open,value
 22,1271,1,f7fec9bbe2296262,open,symbol
 22,1272,1,b4d9099cc0082ab0,open,symbol
@@ -11328,7 +11328,7 @@ chapter,span,pair,source,finding,evidence
 23,56,1,4a47dfea429c7645,open,value
 23,65,1,3e24cd7cab902019,open,symbol
 23,66,1,77e79cafe0a576a2,open,value
-23,68,1,7ef311dad0dad82a,open,context
+23,68,1,7ef311dad0dad82a,calculation,There are one million cubic centimetres to a cubic metre.
 23,72,1,c1f88e276e50936b,open,symbol
 23,73,1,6e8842e236fed2aa,open,symbol
 23,75,1,2b573f535584b4e3,open,fragment
@@ -11405,13 +11405,13 @@ chapter,span,pair,source,finding,evidence
 23,331,1,caa278d1758c605b,open,value
 23,332,1,9c345a9c32a50cb5,open,context
 23,335,1,0018a0e94f23dba8,open,value
-23,337,1,f27889a972caf6fc,open,notation
+23,337,1,f27889a972caf6fc,calculation,Cube the claimed positive length in millimetres.
 23,348,1,1fcee8d8055876c3,open,fragment
 23,376,1,3b21cbb26e5e75fe,open,fragment
 23,377,1,3b057766a8c7da58,open,fragment
 23,396,1,9d42046f23fe105d,calculation,Multiply speed by elapsed time in seconds.
 23,406,1,85b9f182b8ad2a56,open,fragment
-23,408,1,20feb2e0105110a8,open,context
+23,408,1,20feb2e0105110a8,calculation,Divide by sphere volume in units giving a result in 10²¹. Computed value 5.968310365946.
 23,410,1,baf57a3d7651f193,open,symbol
 23,411,1,5e6912380e28080c,open,equation
 23,436,1,e32e9b59f607ca6e,open,value
@@ -11961,7 +11961,7 @@ chapter,span,pair,source,finding,evidence
 24,764,1,b741f5ac94382f9c,open,context
 24,764,2,460371c7eb70250e,open,symbol
 24,764,3,90377a8cb75336a3,open,context
-24,764,4,dea8d1ee7057020d,open,notation
+24,764,4,dea8d1ee7057020d,calculation,For uniform phase the two ascending and descending arcs contribute equally. Integrate the normalized density between the two heights.
 24,764,5,3b42ee714d69b0ac,calculation,Use radians before dividing by π. Computed value 0.1025724498177.
 24,765,1,08303c18063f7f15,open,calculus
 24,765,2,c507d4a282faba05,open,calculus
@@ -12580,9 +12580,9 @@ chapter,span,pair,source,finding,evidence
 24,2708,1,d3d8b4725682099b,open,symbol
 24,2711,1,4ae853be272f40fc,open,value
 24,2721,1,cd1d1ae666ee38d2,open,equation
-24,2722,1,8ead8f9866bfcb66,open,notation
-24,2723,1,7ff9fe89d36f4926,open,notation
-24,2725,1,e188b0a6b4f444ae,open,context
+24,2722,1,8ead8f9866bfcb66,calculation,Evaluate the negative exponential. Computed value 0.3499377491112.
+24,2723,1,7ff9fe89d36f4926,calculation,Evaluate the positive exponential. Computed value 2.857651118063.
+24,2725,1,e188b0a6b4f444ae,calculation,Use the principal branch.
 24,2726,1,771e749d2e93e58b,calculation,Use radians. Computed value 0.2013579207903.
 24,2734,1,49f8b0e08164cebf,evaluation_chain,Right side gives 0.01000000000000. This agrees with the following value in pair 2.
 24,2735,1,67a16667755ec3a0,calculation,Combine the natural logs to form ln(0.3²/(0.5 × 0.2)). Computed value -0.1053605156578.
@@ -12659,7 +12659,7 @@ chapter,span,pair,source,finding,evidence
 25,145,1,254ee6df7bb7a591,open,fragment
 25,146,1,9c97eec8905aa352,open,fragment
 25,164,1,b3c4c9531c701552,open,value
-25,168,1,9ee9d9df7add6711,open,context
+25,168,1,9ee9d9df7add6711,calculation,Count unordered pairs within seven groups and among all 56 items.
 25,168,3,b09dd9b62378ae2b,open,notation
 25,173,1,06da194366be106e,open,value
 25,176,1,443e9ff453ded41d,open,value
@@ -12674,10 +12674,10 @@ chapter,span,pair,source,finding,evidence
 25,215,1,de2334eb4801a611,open,notation
 25,216,1,84c2ca8757707431,open,value
 25,217,1,3c2ef1cfd1ae572f,open,value
-25,221,1,3da6f96f4ebd17cc,open,fragment
-25,221,2,1183bef8b652c1f3,open,context
-25,221,3,c5a3f613c85f28db,open,fragment
-25,221,5,d2cf59a72ca1d8b0,open,notation
+25,221,1,3da6f96f4ebd17cc,calculation,Join the two lines of the sum. Remove four entries and add one symbol.
+25,221,2,1183bef8b652c1f3,calculation,Join the two lines of the sum. Remove four entries and add one symbol.
+25,221,3,c5a3f613c85f28db,calculation,Join the two lines of the sum. Remove four entries and add one symbol.
+25,221,5,d2cf59a72ca1d8b0,calculation,Join the two lines of the sum. Remove four entries and add one symbol.
 25,225,1,4afac8db3b22de72,open,context
 25,226,1,811431686bdb4e87,open,symbol
 25,230,1,a8e73a87cf8b563c,open,context
@@ -12699,7 +12699,7 @@ chapter,span,pair,source,finding,evidence
 25,256,9,fc63dc24f316ec8c,open,notation
 25,256,11,76d7048764c440f5,open,notation
 25,256,13,d7fe2923e5ce80fa,open,notation
-25,261,1,f84ef684349a1156,open,context
+25,261,1,f84ef684349a1156,calculation,Cancel the three repeated pairs.
 25,264,1,09c31106a7b114e0,open,symbol
 25,267,1,9aec4d165940bbec,open,symbol
 25,268,1,5cc692011d9d14a6,elimination,270.1 → substitute for M · zero residual
@@ -12709,7 +12709,7 @@ chapter,span,pair,source,finding,evidence
 25,279,1,e891aad1b06fcbd2,open,value
 25,297,1,9d45db2a93e2a9e1,open,value
 25,300,1,5c5ee3235f4fa31d,open,notation
-25,302,1,83e05cb63dc23fbb,open,context
+25,302,1,83e05cb63dc23fbb,calculation,Multiply first and then round to tenths.
 25,307,1,84c2ca8757707431,open,value
 25,308,1,3c2ef1cfd1ae572f,open,value
 25,309,1,5c641de91778fa4e,open,value
@@ -12747,8 +12747,8 @@ chapter,span,pair,source,finding,evidence
 25,407,1,80ffd219bd377e36,open,fragment
 25,408,1,fe50001d1f02ac97,open,fragment
 25,412,1,9bd41624e9b56a81,open,value
-25,412,2,4dea91255f48e092,open,context
-25,412,4,805f0e121426d84a,open,context
+25,412,2,4dea91255f48e092,calculation,Use the repeating thirds after integer division.
+25,412,4,805f0e121426d84a,calculation,Use the repeating thirds after integer division.
 25,430,1,5e05518a6a2597fb,open,notation
 25,436,1,d603fef1448407a9,open,symbol
 25,440,1,0286655281e7cb0e,open,symbol
@@ -15259,7 +15259,7 @@ chapter,span,pair,source,finding,evidence
 28,500,1,10e33bfb9c619cfc,open,symbol
 28,508,1,2a18d7369d849f8b,open,context
 28,518,1,f9919844f7ae817c,open,context
-28,523,1,1f607905e0abc636,open,context
+28,523,1,1f607905e0abc636,calculation,Choose 5 of 90. The factorial quotient is 43949268.
 28,529,1,8ec1cf3a6ec9e716,open,context
 28,529,2,e7f91393447f2cb6,open,context
 28,537,1,e74678599c00ad1c,open,context
@@ -15273,7 +15273,7 @@ chapter,span,pair,source,finding,evidence
 28,553,1,e120b9c629101b67,open,context
 28,553,2,a67c0350e61ac602,open,context
 28,553,3,728e3fb4f61e8e05,open,context
-28,562,1,0dd4c68ff2ba5442,open,context
+28,562,1,0dd4c68ff2ba5442,calculation,Replace the repeating decimal by 25/3.
 28,569,1,3e05e479fe0b2a76,open,context
 28,571,1,49c3504805568e32,open,context
 28,571,2,909f26c7b5d149ed,open,context
@@ -15311,8 +15311,8 @@ chapter,span,pair,source,finding,evidence
 28,695,2,6c45d1f9b5e055c2,open,symbol
 28,695,3,eeb374ed14a0f5ee,open,value
 28,696,1,450f4d89c9878ebf,open,symbol
-28,696,2,680343c185e80d3b,open,context
-28,698,1,4b7ee0fb369c6d6e,open,context
+28,696,2,680343c185e80d3b,calculation,Choose 6 of 13. The factorial quotient is 1716.
+28,698,1,4b7ee0fb369c6d6e,calculation,"Cancel factorials for repeated groups of sizes 3, 2, 1 and 1."
 28,703,1,890ddb6adf15a7c2,open,context
 28,704,1,d1cfc7fb9f223793,open,context
 28,715,1,7b7ef9dfd9dd9907,open,fragment
@@ -15391,7 +15391,7 @@ chapter,span,pair,source,finding,evidence
 28,874,2,958aa1b1dc27f836,open,function
 28,874,3,150d47bed4a46379,open,function
 28,875,1,2fca4f8e851fa327,open,function
-28,876,1,ed99064edfc6ee4a,open,context
+28,876,1,ed99064edfc6ee4a,calculation,Interpret the endpoint by continuity from positive x.
 28,877,1,b89144539332f487,open,value
 28,878,1,b3994678438431bb,open,value
 28,880,1,3af73b71afe5319e,open,function
@@ -15470,8 +15470,8 @@ chapter,span,pair,source,finding,evidence
 28,1063,2,49e84e0c6074b0cf,open,equation
 28,1064,1,db355410ce8adbcc,open,symbol
 28,1064,2,ad003cf30629c287,open,equation
-28,1076,1,f5abdc67dcaa06c0,open,context
-28,1077,1,b64bb93cd07b8d7c,open,context
+28,1076,1,f5abdc67dcaa06c0,calculation,Divide permutations by within-group permutations.
+28,1077,1,b64bb93cd07b8d7c,calculation,Choose 12 of 31. The factorial quotient is 141120525.
 28,1080,1,a7dc395fa130d47e,open,symbol
 28,1082,1,667dd79cf92162f2,index,This sign sets an index inside a TeX subscript or superscript. Inspect the enclosing expression separately.
 28,1089,1,79ce6541e4ae8c2e,open,function
@@ -15655,7 +15655,7 @@ chapter,span,pair,source,finding,evidence
 28,1583,1,878a8e2e4df87271,calculation,"For isotropic motion, a third of the summed squared speed enters the normal momentum flux. Kinetic energy has the factor ½. Differentiate at fixed P."
 28,1586,1,b0a2d0f4fc525821,open,equation
 28,1586,3,c064778161027bdc,open,equation
-28,1586,4,259442bc031c1aaf,open,context
+28,1586,4,259442bc031c1aaf,calculation,The exact quotient is 250/51. Its first five decimal places are 90196.
 28,1587,1,673c9c5c9d48be69,open,equation
 28,1591,1,1a158446e2e60dcf,open,notation
 28,1598,1,286046dd7c08e94e,open,value
@@ -15927,7 +15927,7 @@ chapter,span,pair,source,finding,evidence
 28,2443,1,929941e55352852d,open,context
 28,2454,1,26d91ae56e9bee08,open,value
 28,2455,1,9c2b716f5c74829e,open,context
-28,2467,1,01b4902f340ed169,open,context
+28,2467,1,01b4902f340ed169,calculation,Choose 3 of 9. The factorial quotient is 84.
 28,2476,1,5ce3b9a9a7b77b81,open,value
 28,2485,1,e53182c7b481d589,open,equation
 28,2486,1,8263e1233622e07a,open,symbol
@@ -15940,7 +15940,7 @@ chapter,span,pair,source,finding,evidence
 28,2509,1,648ea61afdb752ed,open,function
 28,2509,2,908117b87a23cce4,open,function
 28,2509,3,1cdee37dd76b249f,open,symbol
-28,2510,1,ed99064edfc6ee4a,open,context
+28,2510,1,ed99064edfc6ee4a,calculation,Interpret the endpoint by continuity from positive x.
 28,2511,1,64706836d1b058a1,open,calculus
 28,2515,1,84c2ca8757707431,open,value
 28,2516,1,60ae231f6acdf187,open,symbol
@@ -16035,7 +16035,7 @@ chapter,span,pair,source,finding,evidence
 29,127,1,fcdf953beb060887,open,calculus
 29,127,2,917915ac251f166d,open,calculus
 29,128,1,793a28b42b258228,open,context
-29,142,1,e4275dd040f36c64,open,fragment
+29,142,1,e4275dd040f36c64,calculation,Balance arsenic and hydrogen atoms separately.
 29,146,1,83591650892d5d13,open,symbol
 29,147,1,6b2f211154f924ee,open,symbol
 29,156,1,373d753860010e8d,open,fragment
@@ -16052,7 +16052,7 @@ chapter,span,pair,source,finding,evidence
 29,179,1,c6b0df55008e5894,open,symbol
 29,181,1,dcb36458540bee77,open,value
 29,182,1,927228163bbee2e0,open,value
-29,190,1,3340e90bb28c01be,open,fragment
+29,190,1,3340e90bb28c01be,calculation,Three copies of CNOH give three atoms of each element.
 29,194,1,34fdb894d717f5cb,open,symbol
 29,195,1,238343419fc1a16b,open,function
 29,203,1,043b16a9547f6965,open,symbol
@@ -16300,7 +16300,7 @@ chapter,span,pair,source,finding,evidence
 29,775,1,843d7565ac59b970,open,context
 29,776,1,f65e8072a1dfbe52,open,context
 29,788,1,f68912f7f9c24552,open,fragment
-29,788,2,597ddc011988eee4,open,fragment
+29,788,2,597ddc011988eee4,calculation,Use the stated difference of 123 degrees. Computed value 2073.780000000.
 29,792,1,ed40b43ea4217714,open,symbol
 29,793,1,37c8717d196ec323,open,symbol
 29,794,1,1ce0815188823bf7,open,value
@@ -16345,7 +16345,7 @@ chapter,span,pair,source,finding,evidence
 29,920,3,d6ccf3023e4a4718,open,context
 29,921,1,2827ab6c54624352,open,value
 29,922,1,67bfb1acac1ab45e,open,value
-29,924,1,f31b22180641d12f,open,context
+29,924,1,f31b22180641d12f,calculation,Take the common antilogarithm. Computed value 5770.985724369.
 29,946,1,1aba431380920220,open,symbol
 29,946,2,f39e3580cec1fcd6,open,calculus
 29,959,1,dc5f69e66d3864d9,open,context
@@ -16830,7 +16830,7 @@ chapter,span,pair,source,finding,evidence
 29,2627,1,9624a1f466849499,open,function
 29,2628,1,8fb1493937900edb,open,symbol
 29,2629,1,31eda3604644f281,open,value
-29,2633,1,9e461dc43642a94b,open,notation
+29,2633,1,9e461dc43642a94b,calculation,Divide the natural logarithm by the half life. Computed value 0.01732867951400.
 29,2636,1,ea64dda39cf061b0,open,notation
 29,2637,1,d28ee1f469723d18,open,value
 29,2638,1,3f6204dd0bbb74fc,evaluation_chain,Right side gives 0.001250000000000. This agrees with the following value in pair 2.
@@ -16881,7 +16881,7 @@ chapter,span,pair,source,finding,evidence
 29,2690,1,7036db820bca7b45,evaluation_chain,Right side gives 12.47150000000. This agrees with the following value in pair 2.
 29,2691,1,c512704161ee34d8,open,function
 29,2693,1,bbf628d8efea4b37,open,function
-29,2695,1,7c03ead5e69aa17c,open,notation
+29,2695,1,7c03ead5e69aa17c,calculation,Compare the reciprocal-temperature difference in units of 10⁻⁴. Computed value 4.761904761905.
 29,2696,1,efea17b7b57ca8c0,open,equation
 29,2698,1,0b64ad6d8ace0bb7,open,symbol
 29,2699,1,8406e3715a9cbba1,open,context
@@ -16901,7 +16901,7 @@ chapter,span,pair,source,finding,evidence
 29,2717,1,09960523eaae92ab,open,context
 29,2718,1,c8c64734025f6f76,open,function
 29,2720,1,1d91f9bef6e0bbe9,open,context
-29,2720,2,d9fd43aba5e763b5,open,notation
+29,2720,2,d9fd43aba5e763b5,calculation,Invert the product before rounding. Computed value 0.009999700708958.
 29,2721,1,4e621eb1d18f78a1,open,notation
 29,2722,1,dae71c64072234db,open,notation
 29,2723,1,9d894b3743107caa,open,notation
@@ -17930,7 +17930,7 @@ chapter,span,pair,source,finding,evidence
 31,1267,1,274b2852692a2665,open,symbol
 31,1274,1,0fdd45718f13fb85,open,value
 31,1282,1,92758845aab7be6c,open,context
-31,1306,1,f49d0be121ecc7d2,open,context
+31,1306,1,f49d0be121ecc7d2,calculation,Check the positive quadratic root and its first three decimal places.
 31,1307,1,eade87215425c2ac,open,value
 31,1308,1,401eba3e75831f05,open,value
 31,1309,1,534800ceda86bfb5,open,value
@@ -18131,9 +18131,9 @@ chapter,span,pair,source,finding,evidence
 31,2542,2,c5242fc1252f341f,open,context
 31,2542,3,1a82efce28bd8ccb,open,context
 31,2542,4,8f38ae63933d975f,open,fragment
-31,2543,1,c78a999af9ee065c,open,context
-31,2543,2,78f78b6df8e5d18a,open,context
-31,2543,3,6cc78e305e14285f,open,context
+31,2543,1,c78a999af9ee065c,calculation,Read the interior equalities as state labels and normalize the stated weight by 45. Computed value 0.2000000000000.
+31,2543,2,78f78b6df8e5d18a,calculation,Read the interior equalities as state labels and normalize the stated weight by 45. Computed value 0.2000000000000.
+31,2543,3,6cc78e305e14285f,calculation,Read the interior equalities as state labels and normalize the stated weight by 45. Computed value 0.2000000000000.
 31,2544,1,b85f2e6ebee47614,open,value
 31,2546,1,1f199607da0221c5,open,equation
 31,2555,1,da1027b9268bcdea,open,value
@@ -18506,7 +18506,7 @@ chapter,span,pair,source,finding,evidence
 33,375,1,dda9a067dae4ad81,open,symbol
 33,383,1,0c7c0d9c87254dcf,open,value
 33,384,1,d49c761105101d52,open,context
-33,386,1,afc8d594cdfb05e6,open,context
+33,386,1,afc8d594cdfb05e6,calculation,Raise the exact decimal to the stated power. Computed value 177.2554221491.
 33,387,1,d49c761105101d52,open,context
 33,388,1,df47ff237a441de5,open,function
 33,393,1,621775adf9aa31ad,open,equation
@@ -19109,7 +19109,7 @@ chapter,span,pair,source,finding,evidence
 33,2574,1,1863a62c5db813b9,open,value
 33,2575,1,97eb8eb1bbc37f8d,open,notation
 33,2577,1,9ca462fb8ab452b6,open,function
-33,2578,1,afc8d594cdfb05e6,open,context
+33,2578,1,afc8d594cdfb05e6,calculation,Raise the exact decimal to the stated power. Computed value 177.2554221491.
 33,2579,1,553aeb59ce782fea,open,function
 33,2580,1,8c7e77762a9e91a0,open,function
 33,2581,1,c14f12eb56fd812f,open,function
@@ -19383,7 +19383,7 @@ chapter,span,pair,source,finding,evidence
 34,775,1,1b6f5bb3471bee5b,open,context
 34,784,1,54f44724b5c7d848,open,value
 34,785,1,5bbc28fa4f4ca0f2,open,value
-34,786,1,bff2ad14060bf74a,open,context
+34,786,1,bff2ad14060bf74a,calculation,Choose 4 of 6. The factorial quotient is 15.
 34,787,1,db392d9f7418ebfb,open,value
 34,788,1,e62c9e39586d5f27,open,value
 34,804,1,0cea0b1eb41e4367,open,symbol
@@ -19792,7 +19792,7 @@ chapter,span,pair,source,finding,evidence
 34,2219,1,31774d30c95b1105,open,value
 34,2223,1,fe0ead3400d74ba6,open,context
 34,2224,1,ad097b91caafb363,open,value
-34,2226,1,7a7809a9257a1ec1,open,context
+34,2226,1,7a7809a9257a1ec1,calculation,Choose 4 of 6. The factorial quotient is 15.
 34,2232,1,3b5d1f406107d05f,open,context
 34,2233,1,dd38f4a225d41a89,open,symbol
 34,2234,1,246940ab96ce91f5,open,context
@@ -20573,15 +20573,15 @@ chapter,span,pair,source,finding,evidence
 35,2823,1,b85f2e6ebee47614,open,value
 35,2824,1,5dbc6f14fdd5994a,open,value
 35,2825,1,7c901640817e7821,open,calculus
-35,2825,2,3ca7b20d6dd7a030,open,context
+35,2825,2,3ca7b20d6dd7a030,calculation,Collect the coefficients of each logarithm. The common base does not matter.
 35,2825,3,817a8477e4840775,calculation,Double the natural log of two. Computed value 1.386294361120.
 35,2826,1,a6499a5d5447a66f,open,value
 35,2827,1,0ffb1ce45389d64f,calculation,Take the negative natural logarithm. Computed value -1.386294361120.
-35,2828,1,9fbfda08d1385ddc,open,context
+35,2828,1,9fbfda08d1385ddc,calculation,Collect the coefficients of each logarithm. The common base does not matter.
 35,2828,2,83f31fde82ee3cf8,calculation,Use the natural logarithm. Computed value 0.6931471805599.
 35,2831,1,dd3c2b8566675c43,open,context
 35,2831,2,eee240403a6a0ed7,calculation,Use twenty times the natural log of two. Computed value 13.86294361120.
-35,2832,1,10bd50905e61d8b9,open,function
+35,2832,1,10bd50905e61d8b9,calculation,Choose 10 of 20. The factorial quotient is 184756.
 35,2832,2,53dd9eed1421bc2f,calculation,Evaluate the binomial coefficient before the natural log. Computed value 12.12679131460.
 35,2833,1,da4ddfe418697524,calculation,Use the lower endpoint of the bound. Computed value 1.723657489422.
 35,2834,1,a77ba5b0ea2fecaa,calculation,Use the upper endpoint of the bound. Computed value 1.748052571506.
@@ -21174,7 +21174,7 @@ chapter,span,pair,source,finding,evidence
 36,2334,1,ee1b4a1df09e6c09,open,symbol
 36,2334,2,8dc223f8c97bc0ff,open,equation
 36,2335,1,2882a5269ce5b2bc,open,symbol
-36,2335,2,5f4f1c9e6df36cee,open,context
+36,2335,2,5f4f1c9e6df36cee,calculation,Choose 4 of 6. The factorial quotient is 15.
 36,2337,1,e8266433bbab656a,open,context
 36,2340,1,53cbce2e904455e6,open,equation
 36,2346,1,ed21e194528389a5,open,context
@@ -22666,7 +22666,7 @@ chapter,span,pair,source,finding,evidence
 38,2440,1,5e31452fed490dd6,open,symbol
 38,2442,1,74c195da64a9c0f1,open,value
 38,2443,1,14dbdc6e78bc2f94,open,calculus
-38,2444,1,f6c6eac329fb1caf,open,context
+38,2444,1,f6c6eac329fb1caf,calculation,Evaluate the fourth zeta value.
 38,2446,1,3e89d39e03792b00,open,calculus
 38,2447,1,15f00b208616073d,open,calculus
 38,2448,1,67ae6f1b7b0c5283,open,value
@@ -22915,7 +22915,7 @@ chapter,span,pair,source,finding,evidence
 39,658,1,dfa9b42398715b89,open,symbol
 39,660,1,dd8db7eab0c6494d,elimination,667.2 → substitute for N · zero residual
 39,664,1,a3176b640293c148,open,symbol
-39,665,1,f6c6eac329fb1caf,open,context
+39,665,1,f6c6eac329fb1caf,calculation,Evaluate the fourth zeta value.
 39,666,1,279ca5d60f547d01,open,calculus
 39,666,2,ef96a4bb32c8387f,open,fragment
 39,666,3,99f4bc6be663bf62,open,equation

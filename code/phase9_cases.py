@@ -1,4 +1,8 @@
 """Independent calculations for whole displays, including historical number formats."""
+import csv
+from datetime import date
+from pathlib import Path
+
 import sympy as s
 from phase9_steps import rounded, R, pi, exp, ln
 
@@ -372,7 +376,6 @@ case(23,'396','Multiply speed by elapsed time in seconds.',50000*2*R(10)**-10-R(
 number(23,'1018',R('0.001')/R('18.015')*R('6.02214076')*10**4,'3.34','Compute the count in units of 10¹⁹ molecules.')
 case(23,'1295','Invert the cubed length to obtain the density factor.',64000000*4000**3-R('4.096')*10**18)
 
-from datetime import date
 def days(start,end):
     return (date(*end)-date(*start)).days
 
@@ -444,3 +447,157 @@ case(27,'1906 1908 1909','At fixed T and X stationarity of U−TS in S gives U_S
      s.diff(-t*x,x,2))
 case(34,'1616 1617 1618','With three equal component contributions RT/m, the mass cancels from the weighted mean kinetic energy.',
      sum([r*t/m]*3)-3*r*t/m,w*m*(3*r*t/m)/2-R(3,2)*w*r*t)
+
+# Rejoin text labels, interval endpoints and amounts split by units.
+number(1,'526.4',R(1,7),'0.1429','Evaluate the shortfall in inches.')
+case(1,'560.3 1578.5','At AA=12 subtract the mixed numbers in sixteenths.',117*16+9-116*16-8-17)
+case(1,'861 861.3','Compute both readings in sixteenths, retaining the text and table alternatives.',29*16+5*16+2-34*16-2,29*16+5*16+3-34*16-3)
+case(1,'993.2 1061.4','Use the stated density ratio of 14,000 and twelve inches per foot.',14000*30-420000,420000-35000*12)
+number(1,'1236',100*R(3,640),'0.469','Convert the lower endpoint to percent.')
+number(1,'1236.3',100*R(3,1285),'0.233','Convert the lower endpoint to percent.')
+case(2,'65.2','Multiply by the stated load per unit area.',14*72*55-24*2310)
+case(2,'161.2','Four fifths of 300 exceeds 200 by 40.',300*R(4,5)-240,240-200-40)
+case(2,'544.2','A pound contains 240 pence. Six shillings and eight pence give the remaining third.',R(100,3)*240-33*240-6*12-8)
+case(2,'586','Use the preceding 38/8 as the left factor.',R(38,8)*14-66-R(1,2))
+case(2,'635','Convert a right angle to radians.',s.sin(pi/2)-1)
+case(2,'693 693.2 693.3','Subtract cylinder volumes, then apply the historical approximation 22/7 to π.',(6**2-4**2)*12*pi-240*pi,240*R(22,7)-754-R(2,7))
+case(2,'856.2','Convert the mixed number to halves. The quotient exceeds 4/3 by 11/48.',R(125,2)/40-R(25,16),R(25,16)-R(4,3)-R(11,48))
+case(2,'1032','Division by the larger positive denominator gives the lower endpoint. Both endpoints round to tenths.',
+     rounded(509856/(R('5.5')*R('38.2')),'2426.7'),rounded(509856/(R('4.5')*R('38.2')),'2966.0'))
+case(2,'1352 1352.2','Divide each bound by six hours, then recover the upper daily saving.',R(2,6)-R(1,3),R(3,6)-R(1,2),R(1,2)*6-3)
+number(2,'1429.2',R('73.45')*R('17.52'),'1286.8','The product rounds to 1287 at unit precision.')
+number(2,'1435',R(76800,3861),'19.89','The historical phrase uses only the integer part.')
+case(2,'1435.3','Read the decimal comma and remove the trailing zero.',R('4.460')-R('4.46'))
+case(2,'1441 1441.3','Multiply load by vertical speed, then scale to five men.',640*10-6400,6400*5-32000)
+number(3,'75.2',R(3,64)*(10000*R(15,13)-10000),'72.115','Use the unrounded volume in (3.4).')
+number(3,'75.4',R(3,64)*(11538-10000),'72.094','Use the integer volume in (3.4).')
+case(3,'655','Expand logarithms of powers of two.',ln(4)-2*ln(2),ln(8)-3*ln(2))
+case(3,'838','Compare the three positive square roots.',rounded(s.sqrt(6),'2.4495'),s.sqrt(4)-2,rounded(s.sqrt(3),'1.7321'))
+case(3,'1335.2','Divide the logarithm by half an hour.',ln(2)/R('0.5')-2*ln(2))
+case(3,'1822 1822.2','Count completed birthdays on 26 November. A 27 November birthday is still a day away.',1799-1728-1-70,1799-1728-71)
+case(3,'1823','From 26 April 1710 to 26 January 1790 is 957 months. The remaining ten days do not make another month.',(1790-1710)*12+1-4-79*12-9,days((1790,1,26),(1790,2,5))-10)
+case(4,'198.2','Double both terms of the ratio.',R('16.5')/R('9.5')-R(33,19))
+case(4,'610','Convert the Gregorian ordinal of 1 January 2000 to the noon Julian day number.',date(2000,1,1).toordinal()+1721425-2451545)
+case(5,'357.2','Divide grains by cubic pouces.',R(5,2)/R(15,4)-R(2,3))
+number(5,'737.3',R(9,13),'0.6923','Divide the mass by volume.')
+case(5,'777.3','The ratio of masses in the same units is dimensionless.',R(50,1)-50)
+case(6,'477.5 477.6','Sum fifths and scale both terms by 5/4.',R(28,5)+R(12,5)-8,R(28,5)*R(5,4)-7,R(12,5)*R(5,4)-3,7+3-10)
+number(7,'263.3',R('5.0147'),'5','Check the nearest whole unit.')
+case(7,'746.3','Subtract calendar years.',1784-1781-3)
+case(7,'758','Sum sixteen years with four leap days and a further 128 days.',16*365+4+31+28+31+30+8-5972)
+case(7,'1062','Subtract the starting reading.',R('4.5')-4-R(1,2))
+number(9,'222',100*(R('137.67')-R('137.28'))/R('137.28'),'0.3','Percent relative to the smaller value.')
+number(9,'222.2',100*(R('58.5')-R('57.31'))/R('57.31'),'2.1','Percent relative to the smaller value.')
+case(9,'373.4 373.6','The reciprocal denominators have repeating thirds.',R(640,3)-213-R(1,3),R(800,3)-266-R(2,3))
+case(9,'434 434.2','Subtract Gregorian dates across the year boundary and within 1803.',days((1802,11,12),(1803,1,28))-77,days((1803,1,28),(1803,10,21))-266)
+number(11,'244',R('337.18')-R('282.42'),'54.76','Subtract speeds in metres per second.')
+number(11,'1037.5',R('9549.6')/R('54.6'),'174.901','Divide distance by the time.')
+number(11,'1301.2',R('16.3644')/(R('16.3644')-R('4.4409')),'1.37245','Use the full difference before division.')
+number(13,'68.2',56*10**6*R('0.3048')/88,'193963.6','Convert feet to metres and divide by fuel mass.')
+number(13,'69',30*10**6*R('0.3048')/88,'103909.1','Convert feet to metres and divide by fuel mass.')
+number(13,'74.3',pi/4*R('1.143')**2*R('2.1336'),'2.189','Use the volume of a circular cylinder.')
+number(13,'117',R(591*10**6,4250),'139058.8','Divide work by fuel mass.')
+case(13,'462.2','Divide each summand by 1/116.',1+R(116,267)-R(383,267))
+case(13,'2140','Adding a decimal zero leaves the value unchanged.',R('2.7')-R('2.70'))
+number(13,'2189.2',R('29.993')*383/116/R('0.267'),'370.89','Cancel the common divisor 267.')
+case(14,'166.3','Compare the reciprocal with 273.15 on a percentage basis.',rounded(1/R('0.00375'),'266.67'),rounded(100*(1/R('0.00375')/R('273.15')-1),'-2.37'))
+cosine=s.cos(2*pi*(48+R(50,60)+R(14,3600))/180)
+number(14,'421',R('1.293187')/(1-R('0.002837')*cosine),'1.292697','Keep the full cosine from span 422.')
+number(14,'422',cosine,'-0.13354','Convert degrees, minutes and seconds to radians before doubling.')
+number(14,'507.3',R('1.0976')/R('0.003665'),'299.482','Use the rounded volume as specified.')
+pressure_limit=10**R('6.2640348')
+case(14,'1346 1346.2','The antilogarithm is 1,836,685.51099… mm. Round up to 1,836,686 mm. Dividing the unrounded value by 760 gives 2416.7 atmospheres.',
+     rounded(pressure_limit,'1836686'),rounded(pressure_limit/760,'2416.7'))
+case(14,'1555','Only the characteristic is negative in the barred logarithm.',-3+R('0.0435120')+R('2.956488'))
+number(14,'1821.2',10**R('2.8222695'),'664.16','Take the common antilogarithm.')
+number(14,'1862',10**R('-0.6229640'),'0.23825','Use the negative common logarithm.')
+case(15,'335','Convert twelve ounces to three quarters of a pound before doubling.',2*(3+R(12,16))-R('7.5'))
+
+number(11,'440',R('337.18')/R('282.42')-1,'0.1939','Restore the quotient immediately before the inline TeX.')
+with (Path(__file__).parent/'ch16/step6-checks/account/table1.csv').open() as stream:
+    increments={int(row['n']):R(row['mu']) for row in csv.DictReader(stream)}
+
+def account(first,last):
+    return sum(increments[i] for i in range(first+1,last+1))
+
+for keys,first,last,printed in [('232 393 688',0,100,'435.695'),('242',40,120,'322.547'),
+                                ('395 797',40,120,'322.55'),('686',0,140,'582.981'),
+                                ('687',0,30,'143.058'),('721',30,121,'371.39'),('722',30,131,'407.76')]:
+    number(16,keys,account(first,last),printed,f'Sum Table I rows {first+1} through {last} directly.')
+case(16,'647','Sum rows 31 through 140 of Table I and compare with the difference of the cumulative readings.',
+     account(30,140)-R('582.981')+R('143.058'))
+number(16,'881.2',R('.00000355')*2120,'0.0075','Read the leading dots as decimal marks.')
+case(16,'1087','Multiply by the interval ratio before rounding to whole units.',772*R('1.8')-R('1389.6'),rounded(R('1389.6'),'1390'))
+number(17,'231.5',7990/R('274.6')/R('0.4'),'72.74','Divide by both printed factors.')
+number(17,'1430',log10(R('1.0486')),'0.02061','Use the common logarithm.')
+case(17,'2311.2','Multiply the full mixed number by 9/5.',(772+R(2,9))*R(9,5)-1390)
+for key,factor,printed in [('2325','772.123','1389.82'),('3391','772.692','1390.85'),('3399','772.12','1389.82')]:
+    number(17,key,R(factor)*R(9,5),printed,'Carry the preceding factor '+factor+' into the interval conversion.')
+case(17,'3748.2','Read the commas as decimal marks. The result is negative.',R('83.265')-R('606.5')+R('523.235'))
+case(18,'2269.2','Reduce to twelfths. The residual heat ratio is positive.',R(100,300)-R(100,400)-R(1,12))
+case(19,'523.3','The repeating block 24 gives 24/99.',100/R('412.5')-R(24,99))
+for key in ('1142.2','1225.2'):
+    discrepancy(19,key,R('286.38')-R('228.3'),'38.08','The historical subtraction is low by 20 calories, as the chapter explains.')
+for key in ('1144.1','1272.2'):
+    discrepancy(19,key,R('127.96')-R('106.81'),'21.5','The printed difference is high by 0.35 calories. Retain the quotation.')
+for keys,start,end,printed in [('1142 1225','286.38','228.3','58.08'),('1272','127.96','106.81','21.15'),
+        ('1201 1201.2','228.16','187.82','40.34'),('1218 1218.2','268.61','228.35','40.26'),
+        ('1254 1254.2','214.88','182.75','32.13'),('1297 1297.2','152.23','129.65','22.58')]:
+    number(19,keys,R(start)-R(end),printed,'Subtract with the decimal comma restored across the calorie label.')
+condensed=R('372.85')/R('536.5')*(R('464.3')/R('472.85')+R('1.026')*ln(R(47285,37285)))
+number(19,'1501',condensed,'0.85182','Use the natural logarithm and compare with the book’s recalculation.')
+discrepancy(19,'1501.2',condensed,'0.85165','The printed mass is lower by approximately 0.00017 kg.')
+case(19,'1514','Subtract the historical printed value, retaining the unit before the decimal comma.',1-R('0.85165')-R('0.14835'))
+case(19,'2674.2','The recurring decimal is 11/30.',R('1.1')/3-R(11,30))
+number(19,'3743',1980000/R('0.123')/100000,'161','Round in units of one hundred thousand.')
+number(19,'3745',16100000/R('2.97')/10000,'542','Round in units of ten thousand.')
+case(20,'633.3','The sum exceeds 520 by one.',60+461-521,521-520-1)
+number(20,'648',R('14.722')*144,'2120','Use the preceding pressure per square inch.')
+number(20,'720',R(2244**2,156593),'32.157','Divide squared speed by the stated height.')
+number(20,'720.5',R(156593,480),'326.2','The reconstructed quotient differs from the quoted 328.')
+number(20,'890.2',R('12.309')*(32+R(1,6)),'395.9395','Use the whole mixed factor before comparing with the print.')
+number(20,'1066',R('781.45')/519,'1.5057','The chapter distinguishes the recalculation from the quoted 1.5157.')
+number(20,'2998 2999 3000.4',exp(-10),'0.000045','Evaluate the exponential at six decimal places.')
+number(20,'3012 3704',exp(-10),'0.0000454','Evaluate the exponential at seven decimal places.')
+number(21,'284.2',R('24.9434')/R('4.184'),'5.9616','Convert joules to calories.')
+given(21,'413 413.2 413.5 413.6','The two oxygen conventions use 8 and 16 for the same carbon reference 12. Doubling the first gives the second.',2*8-16,12+2*8-28)
+case(21,'366 366.2 413.3 413.4 413.7 413.8','Use oxygen weight 8 in the raised-index convention and 16 with modern subscripts.',12+2*8-28,12+4*8-44,12+16-28,12+2*16-44)
+case(21,'420 420.2','Compute elapsed days directly from the Gregorian dates, including leap day in 1860.',
+     days((1858,3,12),(1860,9,3))-906,days((1858,3,12),(1860,9,5))-908,298+608-906,298+610-908)
+number(22,'26',18060*R('0.0254'),'458.7','Use 18,060 inches from the preceding span.')
+case(22,'1268','For positive sine value x use the base change formula and the logarithm of a product.',ln(10)*(log10(2)+log10(x))-s.expand_log(ln(2*x)))
+case(23,'68','There are one million cubic centimetres to a cubic metre.',R('2.68678')*10**25/100**3-R('2.68678')*10**19)
+case(23,'337','Cube the claimed positive length in millimetres.',(R(10)**-5)**3-R(10)**-15)
+number(23,'408',25*10**6/(R(4,3)*pi*R(10)**-15)/10**21,'5.97','Divide by sphere volume in units giving a result in 10²¹.')
+case(24,'764.4','For uniform phase the two ascending and descending arcs contribute equally. Integrate the normalized density between the two heights.',
+     s.integrate(1/(pi*s.sqrt(1-x**2)),(x,R(1,5),R(1,2)))-(s.asin(R(1,2))-s.asin(R(1,5)))/pi)
+number(24,'2722',exp(-R('1.05')),'0.349938','Evaluate the negative exponential.')
+number(24,'2723',exp(R('1.05')),'2.857651','Evaluate the positive exponential.')
+case(24,'2725','Use the principal branch.',s.asin(R(1,2))-pi/6)
+case(25,'168','Count unordered pairs within seven groups and among all 56 items.',7*s.binomial(8,2)-196,s.binomial(56,2)-1540)
+case(25,'221 221.2 221.3 221.5','Join the two lines of the sum. Remove four entries and add one symbol.',2+7+12+19+15+11-66,66-4-62,62+1-63)
+case(25,'261','Cancel the three repeated pairs.',s.factorial(7)/s.factorial(2)**3-630)
+case(25,'302','Multiply first and then round to tenths.',R('.062')*408-R('25.296'),rounded(R('25.296'),'25.3'))
+case(25,'412.2 412.4','Use the repeating thirds after integer division.',R(205,3)-68-R(1,3),R(215,3)-71-R(2,3))
+for chapter,keys,total,take,result in [(28,'523',90,5,43949268),(28,'696.2',13,6,1716),(28,'1077',31,12,141120525),
+        (28,'2467',9,3,84),(34,'786 2226',6,4,15),(35,'2832',20,10,184756),(36,'2335.2',6,4,15)]:
+    case(chapter,keys,f'Choose {take} of {total}. The factorial quotient is {result}.',
+         s.factorial(total)/s.factorial(take)/s.factorial(total-take)-result)
+case(28,'562','Replace the repeating decimal by 25/3.',R(3,4)*10/R('0.9')-R(25,3))
+case(28,'698','Cancel factorials for repeated groups of sizes 3, 2, 1 and 1.',s.factorial(7)/s.factorial(3)/2-420)
+case(28,'876 2510','Interpret the endpoint by continuity from positive x.',s.limit(x*ln(x),x,0,dir='+'))
+case(28,'1076','Divide permutations by within-group permutations.',s.factorial(13)/s.factorial(5)/s.factorial(3)/s.factorial(2)-4324320)
+case(28,'1586.4','The exact quotient is 250/51. Its first five decimal places are 90196.',2/(R('1.408')-1)-R(250,51),s.floor(R(250,51)*10**5)-490196)
+case(29,'142','Balance arsenic and hydrogen atoms separately.',4-1*4,4*3-6*2)
+case(29,'190','Three copies of CNOH give three atoms of each element.',*(3*v-3 for v in [1,1,1,1]))
+number(29,'788.2',R('16.86')*123,'2073.8','Use the stated difference of 123 degrees.')
+number(29,'924',10**R('3.76125'),'5771','Take the common antilogarithm.')
+number(29,'2633',ln(2)/40,'0.01733','Divide the natural logarithm by the half life.')
+number(29,'2695',(R(1,300)-R(1,350))*10**4,'4.7619','Compare the reciprocal-temperature difference in units of 10⁻⁴.')
+number(29,'2720.2',1/(R('1.581')*R('63.253')),'0.0100','Invert the product before rounding.')
+case(31,'1306','Check the positive quadratic root and its first three decimal places.',s.floor(1000*(s.sqrt(5)-1)/2)-618,((s.sqrt(5)-1)/2)**2+(s.sqrt(5)-1)/2-1)
+number(31,'2543 2543.2 2543.3',10*R(9,10)/45,'0.2','Read the interior equalities as state labels and normalize the stated weight by 45.')
+number(33,'386 2578',R('1.0077')**675,'177','Raise the exact decimal to the stated power.')
+case(35,'2825.2 2828','Collect the coefficients of each logarithm. The common base does not matter.',R(1,4)*4-1,2*R(1,4)*2-1)
+case(38,'2444','Evaluate the fourth zeta value.',s.zeta(4)-pi**4/90)
+case(39,'665','Evaluate the fourth zeta value.',s.zeta(4)-pi**4/90)
