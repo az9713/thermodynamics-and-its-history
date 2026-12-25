@@ -18290,9 +18290,9 @@ chapter,span,pair,pair_digest,result,evidence
 31,523,1,2827ab6c54624352,open,value
 31,524,1,246a47da2ac8409b,open,context
 31,524,2,a37d86f2c3fc4592,open,context
-31,524,3,38b27cf194092bcc,open,context
+31,524,3,d5fc03372e5d5f90,open,function
 31,524,4,1958357a08194069,open,context
-31,524,5,840eb896cff03ab2,open,context
+31,524,5,0fbbd2dd7ad29317,open,function
 31,527,1,2827ab6c54624352,open,value
 31,530,1,d89cfe1529894a8f,open,symbol
 31,544,1,d89cfe1529894a8f,open,symbol

@@ -18,6 +18,8 @@ from phase9_paths import paths
 from phase9_cooling import cooling
 from phase9_work import equivalent_work
 from phase9_engines import engines
+from phase9_pistons import pistons
+from phase9_reversal import reversal
 
 cases={}
 x,y,z,a,b,c,d,f,g,h,k,l,m,n,p,q,r,t,u,v,w=s.symbols(
@@ -628,3 +630,5 @@ paths(case,given,discrepancy)
 cooling(case,given)
 equivalent_work(case,given,discrepancy)
 engines(case,given)
+pistons(case,given)
+reversal(case,given)

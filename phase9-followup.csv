@@ -19450,9 +19450,9 @@ chapter,span,pair,line,category,premises_or_result,pair_digest
 31,523,1,401,value,,2827ab6c54624352
 31,524,1,402,context,,246a47da2ac8409b
 31,524,2,402,context,,a37d86f2c3fc4592
-31,524,3,402,context,,38b27cf194092bcc
+31,524,3,402,function,,d5fc03372e5d5f90
 31,524,4,402,context,,1958357a08194069
-31,524,5,402,context,,840eb896cff03ab2
+31,524,5,402,function,,0fbbd2dd7ad29317
 31,527,1,403,value,Same parsed relation as 523.1. Repetition supplies no independent proof.,2827ab6c54624352
 31,530,1,403,symbol,Same parsed relation as 522.1. Repetition supplies no independent proof.,d89cfe1529894a8f
 31,544,1,405,symbol,Same parsed relation as 530.1. Repetition supplies no independent proof.,d89cfe1529894a8f

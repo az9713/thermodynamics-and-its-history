@@ -83,7 +83,7 @@ async function test(){
         await p.click('a[data-i="281"]');
         await p.waitForSelector('#rows article[data-span="281"]');
         assert.match(await p.textContent('#rows'),/normal equations/);
-        await p.selectOption('#chapter','2');
+        await p.selectOption('#chapter','26');
         await p.selectOption('#view','support');
         await p.waitForSelector('#rows p:text("Right side evaluated alone")');
         assert.match(await p.textContent('#rows'),/Open/);
