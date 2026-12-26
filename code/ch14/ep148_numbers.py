@@ -214,7 +214,7 @@ truth("p. 93: 3,8456742 - 4,4686382 = -0,6229640, which the print writes 1-bar,3
 near("10^0,3770360 = 2,3825 and 10^-1 times that is 0,23825", 10 ** 0.3770360 / 10, 0.23825, 6e-6)
 near("p. 94 of the print: the largest pairing 0,00049 is 3,4 standard errors of the 33", 0.00049 / se, 3.37, 0.02)
 near("2,8230110 - 2,8222695 = 0,0007415", 2.8230110 - 2.8222695, 0.0007415, 1e-9)
-near("log M of tables I and II 2,8220372 against table III 2,8222695: a factor 1,00053", 10 ** (2.8222695 - 2.8220372), 1.00053, 1e-5)
+near("log M of tables I and II 2,8220372 against table III 2,8222695: a factor 1,00054", 10 ** (2.8222695 - 2.8220372), 1.00054, 5e-6)
 # ---------------------------------------------------------------- I. volume values of the simple gases, steam
 near("1862: volume value of Cl 0,29645 is 25,2 per cent above that of N2 0,23680", pct(F("0.29645"), F("0.23680")), 25.19, 0.01)
 near("1862: volume value of Br 0,30400 is 28,4 per cent above that of N2", pct(F("0.304"), F("0.2368")), 28.38, 0.01)

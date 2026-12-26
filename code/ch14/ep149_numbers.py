@@ -135,7 +135,7 @@ print("D. R = %.4f, c - c' = %.6f" % (float(R_m), float(cf * (1 - 1 / mf))))
 # ---------------------------------------------------------------- E. the value of E and its sensitivities
 near("E: E = H alpha/(M c (1-1/m)) with the printed constants and m = 1,3945 is 436,0874", E_of(m_print), 436.0874, 5e-4)
 truth("E: 436,0874 rounds to 436,09, not to the printed 436,08 (they differ by 0,0074)", round(E_of(m_print), 2) == 436.09 and abs(E_of(m_print) - E_print) < 0.0075 + 1e-9)
-near("E: with m = 1,39453 (not rounded) E is 436,0601, which rounds to 436,06", E_of(m_exact), 436.0601, 5e-4)
+near("E: with m = (330,6/279,955)^2 E is 436,0601, which rounds to 436,06", E_of(m_exact), 436.0601, 5e-4)
 near("E: with c = 0,2375 (1862) E is 436,4546, 0,3673 above", E_of(m_print, c=0.2375), 436.4546, 5e-4)
 near("E:   that is 0,084 per cent", pct(E_of(m_print, c=0.2375), E_of(m_print)), 0.0842, 5e-4)
 near("E: with c = 0,23771 E is 436,0690", E_of(m_print, c=0.23771), 436.0690, 5e-4)
