@@ -7,6 +7,7 @@ premises and on all intermediate denominators being nonzero.
 from collections import Counter
 from functools import lru_cache
 import csv
+from io import StringIO
 import hashlib
 import re
 import sympy as S
@@ -160,7 +161,8 @@ def run():
         raise ValueError('Review changes to the open subset')
     counts=Counter()
     stamp=hashlib.sha256()
-    with (ROOT/'phase9-verification.csv').open('w',newline='') as stream:
+    # Keep the last validated ledger available while the checks are running.
+    with StringIO(newline='') as stream:
         out=csv.writer(stream,lineterminator='\n')
         out.writerow(['chapter','span','pair','source','finding','evidence'])
         for ch in range(1,40):
@@ -214,10 +216,12 @@ def run():
                 counts[label]+=1
                 out.writerow([*key,digest,label,note])
             print(ch,counts,flush=True)
-    if stamp.hexdigest()!='2f90c8b6d88b51215196a1870983b451424a6d465559096275f2e3408c075073':
+        content=stream.getvalue()
+    if stamp.hexdigest()!='049151abe7ab864a7e2c1509d7f26fbc0316e14b850961bee0fcde38f17ba5fb':
         raise ValueError('Review the targeted calculations against changed displays')
     if todo or sum(counts.values())!=23414:
         raise ValueError('Incomplete verification')
+    (ROOT/'phase9-verification.csv').write_text(content, encoding='utf-8', newline='')
 
 
 if __name__=='__main__':

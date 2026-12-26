@@ -191,14 +191,14 @@ def steam(case,given):
          R(212)+R('461.2')-R('673.2'),R('414.6')-R('2.1')-T)
     H=lambda t:1109550-R('540.4')*t
     temp=R('673.2')
-    lp=R('8.2591')-10**R('3.43642')/t-10**R('5.59873')/t**2
+    lp=R('8.2591')-10**s.Float('3.43642',50)/t-10**s.Float('5.59873',50)/t**2
     pc=10**lp
     Lc=t*pc.diff(t)
     assert abs(pc.subs(t,temp).evalf()-R('2116.4'))<1
     assert abs(Lc.subs(t,temp).evalf()-28310)<10
-    printed('3437 3438 3439 3440 3441 3442 3443 3443.2 3443.3 3443.4 3445 3449 3449.2 3451 3451.2 3452 3453 3453.2 3461 3461.2 4481','Differentiate the empirical common logarithm with the ln 10 conversion. Compare the pressure and slope product at 212 Fahrenheit against the table and reconstruct the density.',
+    printed('3437 3438 3439 3440 3441 3442 3443 3443.2 3443.3 3443.4 3445 3449 3449.2 3451 3451.2 3452 3453 3453.2 3461 3461.2 4481','Differentiate the empirical common logarithm with the ln 10 conversion. Compare the pressure and slope product at 212 Fahrenheit against the table and reconstruct the density. The printed slope gives 0.03796 versus 0.03797 in the table.',
             rounded(ln(R('2116.4'))/ln(10),'3.3256'),rounded(ln(28310)/ln(10),'4.4519'),
-            rounded(28310/H(temp),'.03797'))
+            rounded(28310/H(temp),'.03796'))
     fraction=t/H(t)*(772*ln(temp/t)+H(temp)/temp)
     test('3465 3466 3466.2 3469 3470 3471 3473 3479 3483 3488 3489 3490 3491 3493 3494 3496 3500 3506 3518 3519 3523 3525 3943 3946 3947 3949 3950 3951 3956 3960 3963 3964 4418 4607','Equate the liquid and latent contributions to the potential at the two ends. Differentiate at unit dryness, integrate and convert Fahrenheit heat units.',
          fraction.subs(t,temp)-1,rounded(1-fraction.subs(t,600),'.0857'),

@@ -116,6 +116,12 @@ async function test(){
         await p.waitForSelector('#rows article .context[open] p.soft');
         assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Open source context');
         assert.match(await p.textContent('#rows'),/Open/);
+        await p.click('a[data-n="19"][data-i="4590"]');
+        const steam='#rows article[data-span="4590"]';
+        await p.waitForSelector(steam+' a[href*="phase9_steam.py#L"]');
+        assert.match(await p.textContent(steam),/Shared evidence/);
+        await p.click(steam+' .context summary');
+        assert.match(await p.textContent(steam+' .context'),/281\.26/);
         await p.click('a[data-i="1065"]');
         await p.waitForSelector('#rows article[data-span="1065"]');
         assert.match(await p.textContent('#rows'),/173\.0071/);

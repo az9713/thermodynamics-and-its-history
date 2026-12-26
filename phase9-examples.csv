@@ -11169,7 +11169,7 @@ chapter,span,pair,pair_digest,result,evidence
 22,923,1,907de9128fed1fbe,open,context
 22,924,1,2a484fbe2c0826de,open,context
 22,925,1,06375f4e6ee91333,open,context
-22,926,1,55003c8168053307,open,context
+22,926,1,94d772b2606b7229,open,context
 22,927,1,635c651cbdd5dd03,open,context
 22,931,1,14541b2e3717ded7,open,symbol
 22,931,2,da54e902cc6f07a1,open,context
@@ -17378,8 +17378,8 @@ chapter,span,pair,pair_digest,result,evidence
 29,2636,1,ea64dda39cf061b0,open,notation
 29,2637,1,d28ee1f469723d18,open,value
 29,2638,1,3f6204dd0bbb74fc,open,value
-29,2639,1,b22fc7ac52721366,open,value
-29,2639,2,76dcd3aead3e6862,open,notation
+29,2639,1,02ccffedfc77b139,open,value
+29,2639,2,3f327d1f28dc9cd5,open,notation
 29,2640,1,9c88e795805cc3b1,open,function
 29,2640,2,9ab3b058e17be988,open,function
 29,2640,3,08fb4df81085dcd5,notation_match,1.869066370961 vs 1.869000000000 · tolerance 1/2000

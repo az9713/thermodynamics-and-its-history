@@ -12105,7 +12105,7 @@ chapter,span,pair,line,category,premises_or_result,pair_digest
 22,923,1,428,context,,907de9128fed1fbe
 22,924,1,428,context,,2a484fbe2c0826de
 22,925,1,428,context,,06375f4e6ee91333
-22,926,1,428,context,,55003c8168053307
+22,926,1,428,context,,94d772b2606b7229
 22,927,1,428,context,,635c651cbdd5dd03
 22,931,1,429,symbol,,14541b2e3717ded7
 22,931,2,429,context,,da54e902cc6f07a1
@@ -18514,8 +18514,8 @@ chapter,span,pair,line,category,premises_or_result,pair_digest
 29,2636,1,3034,notation,,ea64dda39cf061b0
 29,2637,1,3034,value,,d28ee1f469723d18
 29,2638,1,3035,value,Right side evaluated alone → 0.0012500000000000. Check the inputs and the assignment.,3f6204dd0bbb74fc
-29,2639,1,3035,value,Right side evaluated alone → 0.00041667500000000. Check the inputs and the assignment.,b22fc7ac52721366
-29,2639,2,3035,notation,,76dcd3aead3e6862
+29,2639,1,3035,value,Right side evaluated alone → 0.00041666666666667. Check the inputs and the assignment.,02ccffedfc77b139
+29,2639,2,3035,notation,,3f327d1f28dc9cd5
 29,2640,1,3035,function,,9c88e795805cc3b1
 29,2640,2,3035,function,,9ab3b058e17be988
 29,2640,3,3035,context,,08fb4df81085dcd5

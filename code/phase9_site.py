@@ -1,4 +1,5 @@
 """Build a browsable source inventory and validate its links to the independent results."""
+import ast
 import csv
 from collections import Counter, defaultdict
 import hashlib
@@ -9,8 +10,27 @@ import json
 from pathlib import Path
 from phase9 import ROOT, TAG, inventory, pairs
 
-revision='587d3f9f631146a251391a349a6434fec077a9fe'
+revision='7ed40bea7caddd4181fa1f4f93508a4943fc9853'
 repo='https://github.com/az9713/thermodynamics-and-its-history'
+
+
+def check_locations():
+    """Locate literal evidence in registered checks without executing the science suite."""
+    entry = ROOT / 'code/phase9_cases.py'
+    modules = [entry] + [entry.with_name(node.module + '.py')
+                         for node in ast.parse(entry.read_text()).body
+                         if isinstance(node, ast.ImportFrom) and node.module
+                         and node.module.startswith('phase9_')]
+    locations = defaultdict(set)
+    for module in modules:
+        for call in ast.walk(ast.parse(module.read_text())):
+            if not isinstance(call, ast.Call):
+                continue
+            for arg in call.args:
+                if isinstance(arg, ast.Constant) and isinstance(arg.value, str):
+                    locations[arg.value].add(f'{module.name}#L{call.lineno}-L{call.end_lineno}')
+    # Computed descriptions and ambiguous matches have no direct link.
+    return {text: next(iter(paths)) for text, paths in locations.items() if len(paths) == 1}
 
 
 def build(site):
@@ -73,6 +93,9 @@ def build(site):
             fifth[key]=(digest,kind,evidence)
     if len(fifth)!=23414:
         raise ValueError('Incomplete fifth pass')
+    locations=check_locations()
+    shared=Counter((n,label,note) for (n,i,j),(_,label,note) in fifth.items()
+                   if label in {'calculation','historical','given'})
     table_counts=Counter()
     tables=defaultdict(list)
     with (ROOT/'phase9-tables.csv').open() as f:
@@ -145,6 +168,8 @@ def build(site):
                         raise ValueError(f'Fifth pass source changed at {n}.{i}.{j}')
                     if label!='open':
                         results[j]=[label,note,' '.join(seq[j-1]),'fifth']
+                        if (n,label,note) in shared:
+                            results[j].extend([locations.get(note),shared[n,label,note]])
                         reviewed+=1
                         totals['duplicate' if label=='repeat' else label]+=1
                         continue
@@ -176,7 +201,7 @@ def build(site):
                 proof=d['reasoning']
                 found=True
             context=''
-            if opened:
+            if opened or any(len(record)>4 for record in results.values()):
                 # Keep the formula's line and its immediate surroundings as plain text.
                 start=line-1
                 end=start+tex.count('\n')+1

@@ -34,6 +34,11 @@ from phase9_gibbs import gibbs
 from phase9_regnault import regnault
 from phase9_brownian import brownian
 from phase9_dissipation import dissipation
+from phase9_steam import steam
+from phase9_ch22 import ch22
+from phase9_ch24 import ch24
+from phase9_ch28 import ch28
+from phase9_ch29 import ch29
 
 cases={}
 x,y,z,a,b,c,d,f,g,h,k,l,m,n,p,q,r,t,u,v,w=s.symbols(
@@ -660,3 +665,8 @@ gibbs(case,given)
 regnault(case,given)
 brownian(case,given)
 dissipation(case,given)
+steam(case,given)
+ch22(case,given)
+ch24(case,given)
+ch28(case,given)
+ch29(case,given)

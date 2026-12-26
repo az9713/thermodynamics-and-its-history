@@ -2,7 +2,7 @@
 (() => {
   const el=id=>document.getElementById(id);
   const chapter=el('chapter'), view=el('view'), query=el('query'), rows=el('rows');
-  const source='https://github.com/az9713/thermodynamics-and-its-history/blob/587d3f9f631146a251391a349a6434fec077a9fe/';
+  const source='https://github.com/az9713/thermodynamics-and-its-history/blob/7ed40bea7caddd4181fa1f4f93508a4943fc9853/';
   const reasons={
     symbol:'Symbol assignment or definition. Check the governing relation.',
     value:'Numerical assignment. Trace the measurement or calculation that supplied it.',
@@ -78,11 +78,11 @@
     };
     if(proof) add(item,'p',proof);
     if(note) add(item,'p',note[0]+' · '+note[1]);
-    for(const [j,[kind,value,statement]] of Object.entries(results)){
+    for(const [j,[kind,value,statement,,location,groupSize]] of Object.entries(results)){
       const labels={
         combination:'Combine earlier residuals · '+value,
-        calculation:'Independent check · '+value,
-        historical:'Historical discrepancy · '+value,
+        calculation:'Calculation check · '+value,
+        historical:'Historical comparison · '+value,
         simplify:'Scalar identity · '+value,
         elimination:'Conditional elimination using '+value,
         local:'Local substitution using '+value,
@@ -107,6 +107,12 @@
         inspect:'Raw left minus right · '+value
       };
       add(item,'p','Pair '+j+' · '+labels[kind],'result');
+      if(groupSize){
+        const line=add(item,'div','','meta');
+        if(location) add(line,'a','View check in Python').href=
+          'https://github.com/az9713/thermodynamics-and-its-history/blob/main/code/'+location;
+        if(groupSize>1) add(line,'span',' Shared evidence for '+groupSize+' pairs in this chapter.');
+      }
       if(['chain','isolate','instance','equivalent','elimination','local','combination'].includes(kind)){
         for(const ref of value.split(' → ')[0].split(', ')){
           const [span,pair]=ref.split('.');
