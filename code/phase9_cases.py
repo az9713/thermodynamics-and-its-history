@@ -22,6 +22,7 @@ from phase9_pistons import pistons
 from phase9_reversal import reversal
 from phase9_sound import sound as check_sound
 from phase9_radiation import radiation
+from phase9_ions import ions
 
 cases={}
 x,y,z,a,b,c,d,f,g,h,k,l,m,n,p,q,r,t,u,v,w=s.symbols(
@@ -636,3 +637,4 @@ pistons(case,given)
 reversal(case,given)
 check_sound(case,given)
 radiation(case,given)
+ions(case,given)
