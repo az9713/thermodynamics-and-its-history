@@ -25,7 +25,7 @@ def salt(T):            # average of the two-term formula over the two optical v
 # part 1: copper, single term, theta = 240 (p. 260)
 cu = {T: one(240, T) for T in (88, 33.4, 22.5, 23.5)}
 print("copper:", [round(v, 4) for v in cu.values()])
-assert abs(cu[88] - 3.31) < 0.007 and abs(cu[33.4] - 0.234) < 0.001
+assert round(cu[88], 2) == 3.32 and round(cu[33.4], 3) == 0.233
 assert round(cu[22.5], 4) == 0.0158 and round(cu[23.5], 4) == 0.0228
 assert round(0.538 / cu[33.4], 1) == 2.3
 
@@ -38,8 +38,8 @@ ag = [(35.0, 1.59, 1.59, 1.58), (39.1, 1.92, 1.92, 1.90), (42.9, 2.22, 2.22, 2.2
 dv = max(abs(two(221, 110.5, T) - cv) for T, cv, _, _ in ag)
 dp = max(abs(two(221, 110.5, T) + cm * cm * T * 2.5e-5 - cp) for T, _, cp, cm in ag)
 dm = max(abs(cp - cm) for _, _, cp, cm in ag)
-print("silver: max Cv diff %.3f, max Cp diff %.3f, max calc-measured %.2f" % (dv, dp, dm))
-assert dv < 0.02 and dp < 0.03 and round(dm, 2) == 0.11
+print("silver: max Cv diff %.5f, max Cp diff %.5f, max calc-measured %.2f" % (dv, dp, dm))
+assert round(dv, 5) == 0.01516 and round(dp, 5) == 0.01703 and round(dm, 2) == 0.11
 
 # part 1: potassium chloride, theta = 232.4 and 203.2, each with its half (p. 266)
 kcl = [(22.8, .61, .58), (26.9, .70, .76), (30.1, 1.23, .98), (33.7, 1.53, 1.25),
