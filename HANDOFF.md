@@ -1,44 +1,51 @@
-# HANDOFF — resume point for `thermodynamics-and-its-history`
+# HANDOFF — Thermodynamics and its history
 
-**Read this file first in each new session.** The standing rules are in `~/.claude/CLAUDE.md`, which loads automatically. This repository has no `CLAUDE.md` of its own. Old states are in `HANDOFF-HISTORY.md`; do not resume from that file.
+**Read HANDOFF.md first, then the applicable project instructions.** [HANDOFF-HISTORY.md](HANDOFF-HISTORY.md) is archival.
 
-## Current state (verified 2026-12-23)
+## Current state (verified 2026-12-26 UTC)
 
-- **The book is complete, and the owner closed the project on 2026-12-23.** All 39 chapters are written, reviewed once and repaired once. Read `chNN/chapterNN.html`; the text is in `chNN/chapterNN.md`.
-- Subject: heat, steam and atoms, from Boyle 1662 to the Solvay conference of 1911. Two threads are woven together: a documented history of the people, and a post-graduate textbook with each step of each proof. The book has no title.
-- Size: 2,770,753 words with formulas and notes, 3,314 numbered equations, 6,248 notes.
-- Last work: Chapters 25, 26 and 27 rewritten (`ec062d7`, `244dee8`, `ea784ca`), the citation of (27.363) in Chapter 35 corrected (`ad1a506`), the git history rewritten, `DEVELOPMENT-JOURNEY.md` extended (`df6e74c`), the repository renamed (`d0f5b47`), `README.md` and GitHub Pages added (`001665a`, `8757715`).
-- Git: one branch, `main`, in the GitHub repository `thermodynamics-and-its-history`, which is public since 2026-12-23: each push is visible to everyone at once. The owner chose this name on 2026-12-23; the old name was `my-history-book`. The local folder is still `my_history_book`, because 139 tracked files, 49 of them Python scripts, use that path. This file is tracked and pushed.
-- GitHub Pages serves only Chapters 27 and 37: `https://az9713.github.io/thermodynamics-and-its-history/ch27/chapter27.html` and `https://az9713.github.io/thermodynamics-and-its-history/ch37/chapter37.html`. The root address has no page (404). The workflow `.github/workflows/pages.yml` copies them with their pictures and MathJax, and runs after each push that changes them. `README.md` shows both chapters with screenshots from `readme/`.
-- Only on the owner's computer: most raw source notes in `.ignore/` (37 MB; git tracks only 515 files of this folder).
+**Phase 9 is paused. Wait for an explicit resume request before continuing the audit.**
 
-**Git history.** The history was rewritten on 2026-12-23, and each commit number changed. Commit numbers in the files are the new ones. Do not push an old clone: make a new one. The local memory note `old-history-exposure` has the details and a decision of the user: do not raise this subject again unless the user asks. Do not clear the local reflog without a yes from the user.
+The active project is Phase 9, independent mathematical verification across 39 chapters. Preserve historical mathematical notation, including barred logarithms, decimal punctuation, symbols, units and sign conventions. Keep documented source errors visible and explain recomputations separately. Correct errors made by the book itself.
+
+- [README](README.md) links the [reader](https://az9713.github.io/thermodynamics-and-its-history/) and [Phase 9 ledger](https://az9713.github.io/thermodynamics-and-its-history/phase9.html). All 39 chapter pages are part of the site.
+- Local and remote `main` matched at [642fe52](https://github.com/az9713/thermodynamics-and-its-history/commit/642fe5239089a4e813982e49ae8bfbabad10ab1c) on 2026-12-26 UTC. The push included `587d3f9`, which corrected the Chapter 19 source note and review. The stated temperature gives 42141/493.2 ≈ 85.44 and 366.7 − 42141/493.2 ≈ 281.26. The chapter’s `ep199_manual.py` passed 48 checks.
+- `642fe52` synchronized the report and all three affected CSV files with source revision `587d3f9` for entries 19.4590 and 19.4591. It also committed [code/phase9_steam.py](code/phase9_steam.py) as a draft. The draft remains outside the registered checks.
+- The local build validated 48 pages and 40,410 indexed passages. [Pages](https://github.com/az9713/thermodynamics-and-its-history/actions/runs/51878392131) succeeded and all 137 deployed files matched the build. [Book checks](https://github.com/az9713/thermodynamics-and-its-history/actions/runs/51878392060) were still running at the last status check. Verify the final result before relying on it.
+
+### Ledger checkpoint
+
+[phase9-verification.csv](phase9-verification.csv) covers the 23,414 comparisons left after four earlier passes over 29,152 pairs. The fifth pass has 15,506 entries with findings and **7,908 open**. Of the findings, 13,896 are labeled calculation. Other findings include historical discrepancies, premises, indices and repetitions. A closed entry does not necessarily mean an independent proof. The earlier pass in `phase9-examples.csv` still reports 23,414 by design.
+
+| Chapter | 19 | 22 | 28 | 29 | 24 | 27 | 26 | 17 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Open pairs | 864 | 868 | 886 | 958 | 966 | 1,068 | 1,083 | 1,215 |
+
+The other 31 chapters have zero open pairs in this ledger. Recount from the repository root with the following command.
+
+```sh
+awk -F, '$5=="open"{n[$1]++} END{for(i in n)print i,n[i]}' phase9-verification.csv | sort -n
+```
 
 ## Next task
 
-**No task is open.** Do what the user asks. Do not start any item below without a yes from the user.
+**Once resumed, finish validation of Chapter 19’s steam-engine draft.** The last partial test had 251 pairs left before the final block was added. The full draft test was suspended before its result was confirmed. No Chapter 19 draft findings have been counted yet.
 
-| Optional item | What is known |
-|---|---|
-| Phone layout of Chapters 1 to 24 (recommended first: it affects 24 of 39 chapters) | At 390 px the pages are 281 to 512 px too wide (measured 2026-12-21). A tested CSS repair corrected the width but moved inline formulas off the text line. Check: no page is wider than 390 px, and inline formulas stay on the line |
-| Internal working names in the visible text of older chapters | File names and ledger ids that a reader must not see |
-| Web start page for the 39 chapters, and a book title | `README.md` lists the chapters, but there is no HTML start page. The README uses the repository name as its heading. The title is the user's decision |
-| License for the text and the code | None is chosen; the README says so. The user decides |
-| Wide formulas of Chapter 28; "per cent" in Chapter 29 (57 lines) | Layout and spelling only |
-| Chapter 33: `chapter_checks.py` fails in two places | Note 333-25 has no type label; symbol `d` is not declared in Section 33.6 |
-| Einstein letters in archived copies of a closed site | The user has not answered. Treat this as "no" |
-| Eight leftover files in the main folder | `c141.jpg`, `l357.jpg`, `p36.jpg`, `chk1.py`, `ostwfiles.json`, `ep115.md`, `ep164_p2.md`, `image_table.py`. Search the scripts for these names before you delete them |
+1. Inspect `git status -sb`, the two CSV rows changed in `642fe52` and the tracked draft. Use the dependencies in [.github/workflows/checks.yml](.github/workflows/checks.yml). Run the draft in isolation as described below. If it stalls, isolate the slow expression. Large fractional powers in the pressure fit are one possible cause. Use high-precision evaluation for numerical checks and retain exact algebra where practical.
 
-## Rules of the user for this book
+2. Check each group against the actual displays, especially grouped inputs, the 2B temperature difference (34.32 versus 34.323), historical versus recomputed efficiency, and the corrected footnote. Split groups where the residuals do not substantiate every assigned pair. Resolve duplicate or missing coordinates. The target after all 864 are supported is **7,044 open**, subject to review.
+3. Follow the `brownian` and `dissipation` examples in [code/phase9_cases.py](code/phase9_cases.py). Import `steam` and call `steam(case,given)` once. Add a linked worked example in [phase9.html](phase9.html). After reviewing the affected displays, regenerate the source fingerprint in [code/phase9_verify.py](code/phase9_verify.py). Retain the guard. Run the audit scripts in CI order and check the resulting diffs.
+4. Continue the remaining chapters in the table. Keep the chapter Markdown, corresponding episode, HTML and numerical checks consistent. For new chapter corrections, commit the sources first and pin that revision in the site generator, report and ledger reader. Preserve unrelated edits. Update the README and report totals. Adapt the Chapter 26 open-filter expectations in `code/check_reader.cjs` when that chapter closes, and test the zero-open state at the end.
+5. When publication resumes, run `python code/qa.py --full --browser` with the workflow dependencies. Review diffs and reproducibility before committing and pushing. Keep HTML dark, mobile-readable and linked prominently from README. Preserve existing Pages content. Verify both GitHub workflows and run `python code/check_live.py` after deployment. Report remaining uncertainty, including any source measurements that could only be treated as inputs. Downloadable PDF and EPUB editions were not regenerated in this pass.
 
-1. One question or one step at a time. Explain in plain words first.
-2. At most five agents at one time (2026-12-23). Agents run on Sonnet or Haiku; use Opus only with a reason; never Fable. Set the `model` parameter on each call.
-3. One review for each complete chapter, then one repair pass. No review for each step.
-4. No word limit for a chapter. Many public-domain images.
-5. The relations between the people need evidence. A citation is not a relation. The sections of a chapter must not read as separate stories.
-6. When a site refuses a request, do not go around it with another tool. Sites that refused include Gallica pictures and `dwc.knaw.nl`.
-7. No personal data in tracked files or commit messages: no name, no email address, no home-folder path, no session link. The account name is permitted only in the address of the repository and of its pages. The author address is the no-reply address in the local git settings.
-8. US spelling and "percent" in our own text.
+## Reproducing the draft checks
+
+- Use the registration helpers in `code/phase9_cases.py` to call `steam(case,given)` in isolation. Compare the registered triples with the open Chapter 19 rows in `phase9-verification.csv`. A bare span ID denotes pair 1. A dotted ID identifies another pair. Keep the explicit IDs in the draft so later status changes cannot remove checks.
+- Recover surrounding text from the generated `_site/phase9-19.json`, chapter sources and inventory functions. The verifier computes SHA-256 over `repr((key,tex)).encode()` for registered cases or premises in chapter, span and pair order. Review unexpected changes before updating the expected digest.
+
+## Book conventions
+
+Use US spelling and “percent” in editorial text. Preserve historical quotations. Document relations between people with direct evidence. Respect access restrictions on source sites. Keep private information out of tracked files and commit messages.
 
 ## How to change a chapter
 
@@ -56,15 +63,3 @@
 - `EVIDENCE.md` (19.8 MB), `LEDGER.md` (7.1 MB), `LIVES.md` (1.8 MB): sources, claims and lives. Search them; never load them whole.
 - `chNN/FIXES*.md`: each repair and its reason. In Chapters 25 to 27, `REVIEW-A.md`, `REVIEW-B.md` and `FIXES.md` belong to the old text.
 - `HANDOFF-HISTORY.md`: old states and the results of the plan steps. When another file names a section of `HANDOFF.md` that is not here, look there.
-
-## Workflow provenance and evidence
-
-- Skills used on 2026-12-22 and 2026-12-23: `dev-journey` and `handoff-after-clear`. Earlier use is in `HANDOFF-HISTORY.md`, section "Workflow provenance".
-- Checked on 2026-12-23: the text checks of Chapters 25 to 39 (only 33 fails); all checks of Chapter 26, with the page at 1400, 768 and 390 px; the author address, commit messages and file tree of the new history in a new copy from GitHub; both live pages at 1400 and 390 px (no formula error, no broken picture) and the README on GitHub.
-- Not checked: no repair pass had a second review. No record shows that a person has read Chapters 4 to 16 or 18 to 39. In Chapter 26, 4 of 139 source links did not answer.
-
-## Session-transient scratch
-
-The four pictures in `readme/` are browser screenshots (Playwright, 1100 × 1000 px) of fig27-1, fig27-9, fig37-33 and fig37-9 in the chapter pages. If these figures or the counts of a chapter change, make the screenshots again and correct the numbers in `README.md`.
-
-The scripts of the history rewrite were in a temporary folder and are not in git. The method, if it is needed again: write a clean version of each affected file content into a clone, map old to new content numbers, run `git filter-repo` with that map and a message filter, compare the newest tree and the commit count, scan all contents, and push with `--force-with-lease`. Then replace the commit numbers that the files cite. `DEVELOPMENT-JOURNEY.md` section 7.5 has the steps.
