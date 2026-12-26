@@ -227,7 +227,8 @@ for P in (F(10230), F(10333)):
     print("route 2 with C = 1/1,41 and p = %s: %.5f" % (P, float(r2)))
 check(round(float((F(10230) * F("0.770") / 267) / F("1.41") / 267), 5) == 0.07837 and round(float((F(10333) * F("0.770") / 267) / F("1.41") / 267), 5) == 0.07915, "0.07837 and 0.07915")
 # route 2 with the 1/C of (13.251) is route 1 exactly
-check((F(10230) * F("0.770") / 267) / invC(F(10230)) / 267 == h, "with 1/C = 1.3968 route 2 is route 1: one identity, not a second test")
+check((F(10230) * F("0.770") / 267) / invC(F(10230)) / 267 == h, "with the unrounded reciprocal both routes coincide")
+check(round(float(F(10230)*F("0.770")/267**2/F("1.3968")), 6) == 0.079106, "rounding the reciprocal before substitution changes the last digits")
 # the literal C = 1/410
 lit = (F(10230) * F("0.770") / 267) * F(1, 410) / 267
 print("route 2 with the literal C = 1/410: %.6f (print 0,07911): ratio %.1f" % (float(lit), float(h / lit)))
