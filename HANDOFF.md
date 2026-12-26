@@ -2,9 +2,50 @@
 
 **Read HANDOFF.md first, then the applicable project instructions.** [HANDOFF-HISTORY.md](HANDOFF-HISTORY.md) is archival.
 
+## Current status
+
+**Phase 10 is paused. Wait for an explicit request to resume Phase 10 before starting the pilot.** Phase 9 is complete for the extracted comparison inventory. Phases 10–18 remain proposals.
+
+### When Phase 10 resumes
+
+1. Check `git status -sb` and `git log -5 --oneline`. Preserve work already in the checkout. Compare the current revision with the checkpoint before relying on its counts.
+2. Read the live audit linked from [README.md](README.md) and the coverage notes below. The final ledger is [phase9-verification.csv](phase9-verification.csv). Earlier CSVs retain intermediate open counts by design.
+3. For any new HTML, use readable dark mode and test narrow mobile layouts. When publication is authorized, preserve existing GitHub Pages content, link the live report prominently from [README.md](README.md) and verify the deployed URLs. Keep handoffs free of personal details, local paths and credentials.
+
+### Proposed Phase 10 pilot
+
+The fifth pass groups 22,658 targeted pairs under 1,691 distinct explanations within chapters. Of those pairs, 22,357 share an explanation. Shared evidence can be sufficient for several steps. Review the actual argument before deciding what needs another test.
+
+Start with **Chapter 13, span 24**, the first entry in the largest group. Select Chapter 13 and “Pairs with shared evidence” in the ledger. Search for `#24` to inspect the starting expression. To recover all 101 pairs, group the final CSV by `(chapter, finding, evidence)` and select the calculation group beginning “Hold pv fixed for an isotherm.” Compare the [chapter text](ch13/chapter13.md) with the [Python check](code/phase9_carnot.py#L80) linked from the ledger.
+
+- Identify the premises, domain restrictions and independent steps in each display. In particular, verify the change of variables and substitute each proposed solution back into the original equation.
+- Record chapter, span, pair, premises, method, result and unresolved assumptions for each step. Separate definitions and quoted inputs from results that can be derived. Preserve the Phase 9 baseline so readers can distinguish the two reviews.
+- Reproduce each new check and document any discrepancy before editing the book. Keep historical readings visible alongside recomputations. Report remaining work by evidence group and pair.
+- The next largest groups begin at Chapter 14 span 15 (99 pairs, condensate cooling) and Chapter 18 span 2286 (84 pairs, ideal gas energy). These are suggested starting points, not verified errors.
+
+### Proposed roadmap
+
+| Phase | Work | Priority |
+|---|---|---|
+| 10 | Independently derive intermediate steps that currently share evidence. | High |
+| 11 | Inventory and recompute remaining tables, plotted data and numerical claims in prose. | High |
+| 12 | Compare historical quotations, equations and discrepancies with primary editions. Record inaccessible sources explicitly. | High |
+| 13 | Review physical assumptions, dimensional consistency, limiting cases and explanations. | High |
+| 14 | Improve pedagogy, terminology, transitions and editorial consistency. | Medium |
+| 15 | Solve exercises independently and compare the results with worked solutions and answers. | Medium |
+| 16 | Review diagrams, accessibility and mobile math rendering. | Medium |
+| 17 | Rebuild PDF and EPUB from corrected sources and verify equations, figures and links. | High |
+| 18 | Complete publication review across the web and offline editions. | Medium |
+
 ## Phase 9 checkpoint · 2026-12-26 UTC
 
-The [audit page](https://az9713.github.io/thermodynamics-and-its-history/phase9.html) covers all 29,152 extracted comparisons from 85,508 math spans in 39 chapters. The final ledger has zero unassigned pairs. [README](README.md) links the report and each chapter. The report pins the [audited chapter revision](https://github.com/az9713/thermodynamics-and-its-history/tree/f573969c7b8cd717fc6005893842a290c710d290). Use the [Actions history](https://github.com/az9713/thermodynamics-and-its-history/actions) to check Pages and Book checks for the commit you are reading.
+The [audit report](phase9.html) covers all 29,152 extracted comparisons from 85,508 math spans in 39 chapters. The final ledger has zero unassigned pairs. [README](README.md) links the report and each chapter. The report pins the audited chapter revision `f573969`. Use the GitHub Actions history to check Pages and Book checks for the commit you are reading.
+
+### Last verified release
+
+- `718423f` completed the ledger. Pages run `51895553355` succeeded and all 137 public files matched the build.
+- `f805e09` registered the local root symbol `t_*` in Solution 17.7 and restricted its scope. The full rerun (`51896156708`) passed the audit, all 533 book scripts and mobile tests. This checker-only change left the deployed site unchanged.
+- The last corrections affected Chapters 17, 22, 26, 27 and 29. Of 896 [table comparisons](phase9-tables.csv), 884 matched and 12 were flagged for review. The [table notes](phase9.html#tables) explain the exceptions. They are separate from the open-pair count.
 
 ### Interpreting coverage
 
