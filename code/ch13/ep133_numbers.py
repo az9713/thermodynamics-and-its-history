@@ -200,13 +200,14 @@ chk("G2 print's work: N x 0.001 x x against the product 3.7089e-7 (0.62 per cent
 
 # H the coal: the print's 7000 units and 1000 degrees against the first law and the Carnot efficiency (Layer 2; P1 and (13.33) to (13.36), proved in chapter 17)
 coal_units = 7000
-energy = float(coal_units * Jv / 1000)                      # units of 1000 kg m: 7000 units of heat x J
+energy = float(coal_units * F("426.93") / 1000)                      # units of 1000 kg m: 7000 units of heat x J
 eff = 1 - float(T0 / (T0 + 1000))                           # 1 - T_cold/T_hot with the print's 1000 degrees and 0 degrees
 maxw = energy * eff
 calor = float(coal_units * Jv * F(str(math.log(float((T0 + 1000) / T0)))) / 1000)   # the caloric-model integral J ln(T1/T0) per unit of heat, x 7000
 say("H energy of 7000 units of heat =", round(energy, 1), "units of 1000 kg m; efficiency 1 - 273.15/1273.15 =", round(eff, 4), "; first-law maximum =", round(maxw, 1), "; caloric-model integral =", round(calor, 1))
 chk("H 7000 units x 426.93 = 2988.5 units of 1000 kg m", energy, 2988.5, 0.05)
-chk("H Carnot efficiency 0.7855", eff, 0.7855, 5e-5); chk("H first-law maximum 2347.3", maxw, 2347.3, 0.1)
+chk("H Carnot efficiency 0.7855", eff, 0.7855, 5e-5); chk("H first-law maximum 2347.3", maxw, 2347.3, 0.05)
+chk("H full conversion maximum", float(coal_units * Jv / 1000) * eff, 2347.4, 0.05)
 chk("H 3920 over the energy of the coal 1.312", 3920 / energy, 1.312, 5e-4)
 chk("H 3920 over the first-law maximum 1.670", 3920 / maxw, 1.670, 5e-4)
 chk("H 195 over the energy: 6.5 per cent", 195 / energy * 100, 6.52, 0.005); chk("H 195 over the first-law maximum: 8.3 per cent", 195 / maxw * 100, 8.31, 0.005)
