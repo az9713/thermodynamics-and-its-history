@@ -91,7 +91,10 @@ async function test(){
         await p.click('a[data-i="291"]');
         await p.waitForSelector('#rows article[data-span="291"]');
         assert.match(await p.textContent('#rows'),/498\.146/);
-        await p.click('[data-n="39"]:not([data-view])');
+        await p.click('a[data-n="39"][data-i="1335"]');
+        await p.waitForSelector('#rows article[data-span="1335"]');
+        assert.match(await p.textContent('#rows'),/0\.01516/);
+        await p.click('[data-n="39"]:not([data-view]):not([data-i])');
         await p.waitForSelector('#rows article[data-proof="39"]');
         assert.match(await p.textContent('#rows'),/1,012,781/);
         await p.setViewportSize({width:320,height:780});

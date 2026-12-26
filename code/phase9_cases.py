@@ -27,6 +27,7 @@ from phase9_carnot import carnot
 from phase9_thermometry import thermometry
 from phase9_planck import planck
 from phase9_kinetic import kinetic as check_kinetic
+from phase9_quanta import quanta
 
 cases={}
 x,y,z,a,b,c,d,f,g,h,k,l,m,n,p,q,r,t,u,v,w=s.symbols(
@@ -646,3 +647,4 @@ carnot(case,given)
 thermometry(case,given)
 planck(case,given)
 check_kinetic(case,given)
+quanta(case,given)
