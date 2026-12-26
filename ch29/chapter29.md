@@ -2511,7 +2511,7 @@ Each problem states its data and assumptions. All numerical data are chosen for 
 
 **Solution 29.1.** (a) The logarithmic quotient is $\ln1.25/10=0.02231$, $\ln1.5/20=0.02027$ and $\ln2/40=0.01733\,\mathrm{min^{-1}}$. It falls. The other quotient is $(12.5-10)/10=0.25$, $(15-10)/20=0.25$ and $(20-10)/40=0.25\,\mathrm{L\,mol^{-1}\,min^{-1}}$. It is constant, so the first vessel follows a second-order law with $k=0.25$.
 
-(b) The speeds are $v_1=(0.1000-0.0500)/40=0.00125$ and $v_2=(0.0500-0.033333)/40=0.00041667\,\mathrm{mol\,L^{-1}\,min^{-1}}$. The mean concentrations are 0.075 and 0.041667 mol/L. Then $n=\ln(v_1/v_2)/\ln(\bar C_1/\bar C_2)=\ln3/\ln1.8=1.869$.
+(b) The law in part (a) gives a final concentration of 1/30 mol/L in the second vessel, shown as 0.033333 mol/L. Keeping the fraction through the calculation, the speeds are $v_1=(0.1000-0.0500)/40=0.00125$ and $v_2=(0.0500-1/30)/40=0.00041667\,\mathrm{mol\,L^{-1}\,min^{-1}}$. The mean concentrations are 0.075 and 0.041667 mol/L. Then $n=\ln(v_1/v_2)/\ln(\bar C_1/\bar C_2)=\ln3/\ln1.8=1.869$.
 
 (c) The reason is (29.12). Integrate $-dC/dt=kC^2$ from $C_a$ to $C_b$ over $\Delta t$: $1/C_b-1/C_a=k\,\Delta t$. Multiply by $C_aC_b$ to get $C_a-C_b=kC_aC_b\,\Delta t$. So the difference quotient equals $k$ times the square of the geometric mean $\sqrt{C_aC_b}$, with no approximation. The geometric means are 0.070711 and 0.040825, their ratio is $\sqrt3$, and $n=\ln3/\ln\sqrt3=2$. The estimate 1.869 in (b) comes from the large change within each interval.
 
