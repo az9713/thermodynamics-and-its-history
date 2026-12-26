@@ -84,9 +84,9 @@ async function test(){
         await p.waitForSelector('#rows article[data-span="281"]');
         assert.match(await p.textContent('#rows'),/normal equations/);
         await p.selectOption('#chapter','26');
-        await p.selectOption('#view','support');
-        await p.waitForSelector('#rows p:text("Right side evaluated alone")');
-        assert.match(await p.textContent('#rows'),/Open/);
+        await p.selectOption('#view','shared');
+        await p.waitForSelector('#rows span:text("Shared evidence")');
+        assert.match(await p.textContent('#rows'),/View check in Python/);
         await p.selectOption('#chapter','23');
         await p.click('a[data-i="291"]');
         await p.waitForSelector('#rows article[data-span="291"]');
@@ -110,12 +110,20 @@ async function test(){
         await p.selectOption('#view','step');
         await p.waitForSelector('#rows article[data-span="97"]');
         assert.match(await p.textContent('#rows'),/All six sensitivities/);
-        await p.selectOption('#view','open');
-        await p.waitForSelector('#rows article > p.soft');
+        await p.selectOption('#view','shared');
+        await p.waitForSelector('#rows article .context');
         await p.click('#rows article .context summary');
         await p.waitForSelector('#rows article .context[open] p.soft');
         assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Open source context');
-        assert.match(await p.textContent('#rows'),/Open/);
+        await p.selectOption('#view','open');
+        assert.match(await p.textContent('#status'),/No open comparisons in Chapter 26/);
+        assert.equal(await p.locator('#rows article').count(),0);
+        for(const [ch,span] of [[17,431],[17,3753],[26,2390],[27,3058]]){
+          await p.click('a[data-n="'+ch+'"][data-i="'+span+'"]');
+          const item='#rows article[data-span="'+span+'"]';
+          await p.waitForSelector(item+' a[href*="phase9_ch'+ch+'.py#L"]');
+          assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Audit span '+span);
+        }
         await p.click('a[data-n="19"][data-i="4590"]');
         const steam='#rows article[data-span="4590"]';
         await p.waitForSelector(steam+' a[href*="phase9_steam.py#L"]');

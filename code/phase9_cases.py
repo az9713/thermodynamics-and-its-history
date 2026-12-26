@@ -39,6 +39,9 @@ from phase9_ch22 import ch22
 from phase9_ch24 import ch24
 from phase9_ch28 import ch28
 from phase9_ch29 import ch29
+from phase9_ch17 import ch17
+from phase9_ch26 import ch26
+from phase9_ch27 import ch27
 
 cases={}
 x,y,z,a,b,c,d,f,g,h,k,l,m,n,p,q,r,t,u,v,w=s.symbols(
@@ -670,3 +673,6 @@ ch22(case,given)
 ch24(case,given)
 ch28(case,given)
 ch29(case,given)
+ch17(case,given)
+ch26(case,given)
+ch27(case,given)

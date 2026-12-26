@@ -217,9 +217,9 @@ def run():
                 out.writerow([*key,digest,label,note])
             print(ch,counts,flush=True)
         content=stream.getvalue()
-    if stamp.hexdigest()!='049151abe7ab864a7e2c1509d7f26fbc0316e14b850961bee0fcde38f17ba5fb':
+    if stamp.hexdigest()!='1b57dbfdaf55715a2b6fac5b71050ab0ac33e9c9bcfaacd02c15bbe1af1ed948':
         raise ValueError('Review the targeted calculations against changed displays')
-    if todo or sum(counts.values())!=23414:
+    if todo or counts['open'] or sum(counts.values())!=23414:
         raise ValueError('Incomplete verification')
     (ROOT/'phase9-verification.csv').write_text(content, encoding='utf-8', newline='')
 

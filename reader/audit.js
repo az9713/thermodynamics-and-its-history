@@ -2,7 +2,7 @@
 (() => {
   const el=id=>document.getElementById(id);
   const chapter=el('chapter'), view=el('view'), query=el('query'), rows=el('rows');
-  const source='https://github.com/az9713/thermodynamics-and-its-history/blob/7ed40bea7caddd4181fa1f4f93508a4943fc9853/';
+  const source='https://github.com/az9713/thermodynamics-and-its-history/blob/f573969c7b8cd717fc6005893842a290c710d290/';
   const reasons={
     symbol:'Symbol assignment or definition. Check the governing relation.',
     value:'Numerical assignment. Trace the measurement or calculation that supplied it.',
@@ -38,9 +38,8 @@
       case 'fifth':return Object.values(results).some(r=>r[3]==='fifth');
       case 'fourth':return Object.values(results).some(r=>r[3]==='fourth');
       case 'third':return kinds.some(k=>['chain','recheck','isolate'].includes(k));
-      case 'support':return Object.values(opened).some(r=>r[2]?.startsWith('Right side'));
+      case 'shared':return Object.values(results).some(r=>r[5]>1);
       case 'follow':return kinds.some(k=>['step','substitution','rearrangement','algebra','evaluation','derivative','number'].includes(k));
-      case 'calculus':return Object.values(opened).some(([k])=>k==='calculus');
       case 'rounded':return kinds.some(k=>['rounded','scaled','whole'].includes(k));
       case 'conditional':return kinds.some(k=>['grouped','conditional'].includes(k));
       default:return kinds.includes(view.value);
@@ -81,7 +80,7 @@
     for(const [j,[kind,value,statement,,location,groupSize]] of Object.entries(results)){
       const labels={
         combination:'Combine earlier residuals · '+value,
-        calculation:'Calculation check · '+value,
+        calculation:(groupSize>1?'Shared calculation · ':'Calculation check · ')+value,
         historical:'Historical comparison · '+value,
         simplify:'Scalar identity · '+value,
         elimination:'Conditional elimination using '+value,
@@ -141,7 +140,8 @@
     const ids=target?[target-1]:data.map((_,i)=>i).filter(i=>matches(data[i],i));
     const start=page*size;
     rows.replaceChildren();
-    el('status').textContent=ids.length?'Chapter '+active+' · Showing '+(start+1)+'–'+Math.min(start+size,ids.length)+' of '+ids.length+' spans'+(target?' · Change a filter to see other entries.':''):'No matches in this chapter.';
+    el('status').textContent=ids.length?'Chapter '+active+' · Showing '+(start+1)+'–'+Math.min(start+size,ids.length)+' of '+ids.length+' spans'+(target?' · Change a filter to see other entries.':''):
+      view.value==='open' && !query.value.trim()?'No open comparisons in Chapter '+active+'.':'No matches in this chapter.';
     ids.slice(start,start+size).forEach(entry);
     el('prev').disabled=!page;
     el('next').disabled=start+size>=ids.length;

@@ -10,7 +10,7 @@ import json
 from pathlib import Path
 from phase9 import ROOT, TAG, inventory, pairs
 
-revision='7ed40bea7caddd4181fa1f4f93508a4943fc9853'
+revision='f573969c7b8cd717fc6005893842a290c710d290'
 repo='https://github.com/az9713/thermodynamics-and-its-history'
 
 
@@ -112,7 +112,9 @@ def build(site):
                               f'{source} → {value:.12g} · tolerance {tol}</p>')
     chapters=[]
     options=[]
-    totals=Counter(repeat=0)
+    totals=Counter(repeat=0, groups=len(shared),
+                   shared_pairs=sum(size for size in shared.values() if size>1),
+                   targeted_pairs=sum(shared.values()))
     for n in range(1,40):
         d=derivations[n]
         lines=(ROOT/f'ch{n:02}/chapter{n:02}.html').read_text().splitlines()
@@ -251,9 +253,11 @@ def build(site):
     cells=''.join(f'<details class="cells"><summary>Chapter {ch} · {len(entries)} cells</summary>'
                   +''.join(entries)+'</details>' for ch,entries in sorted(tables.items()))
     template=(ROOT/'phase9.html').read_text().replace('<!-- cells -->',cells)
-    if totals["tested"]!=5738+totals["fifth"] or totals["open"]+totals["fifth"]!=23414 or totals['fourth']!=633 or totals['added']!=474 or sum(table_counts.values())!=896:
+    if totals["open"] or totals["tested"]!=5738+totals["fifth"] or totals["open"]+totals["fifth"]!=23414 or totals['fourth']!=633 or totals['added']!=474 or sum(table_counts.values())!=896:
         raise ValueError('Audit totals have changed. Review the published summary.')
     for key,value in totals.items():
         template=template.replace('<!-- '+key+' -->',f'{value:,}')
-    (site/'phase9.html').write_text(template.replace('<!-- chapters -->','\n'.join(chapters))
-        .replace('<!-- options -->',''.join(options)))
+    page=template.replace('<!-- chapters -->','\n'.join(chapters)).replace('<!-- options -->',''.join(options))
+    if re.search(r'<!-- [a-z_]+ -->',page):
+        raise ValueError('Missing audit total in the report')
+    (site/'phase9.html').write_text(page)

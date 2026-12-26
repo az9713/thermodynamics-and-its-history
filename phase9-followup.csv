@@ -7649,13 +7649,13 @@ chapter,span,pair,line,category,premises_or_result,pair_digest
 17,418,1,443,calculus,,5db8cea0e85ccb4d
 17,418,2,443,calculus,,dbd30423965900ff
 17,420,1,443,calculus,,3f9fc1fd41865890
-17,426,1,443,context,,3082cc50e9b6df27
+17,426,1,443,context,,e8df98f7d186b5fb
 17,427,1,443,calculus,,49e998cc6ae0eb13
-17,428,1,443,context,,e586a7ae2c4baa4f
-17,429,1,443,calculus,,f58203c5bbcd5139
-17,429,2,443,context,,88bddc46a22f9a99
-17,430,1,443,context,,5c38ad7495feb149
-17,431,1,443,context,,e725c4f55df582b0
+17,428,1,443,context,,7b2ecbfd9431322c
+17,429,1,443,calculus,,3087c0b8ae0bb75d
+17,429,2,443,context,,c7a8f8660cbff4ad
+17,430,1,443,context,,a0b4ae8e952d57dc
+17,431,1,443,context,,43661c929a6f3be4
 17,432,1,443,symbol,,0b489f00588bad07
 17,433,1,443,value,,d82b23ae50684dc7
 17,435,1,443,value,,be812860604f5d9b
@@ -8692,8 +8692,8 @@ chapter,span,pair,line,category,premises_or_result,pair_digest
 17,3702,1,2415,symbol,,58097fb1a5897d2b
 17,3703,1,2416,context,,3f48ea7142ee5fa1
 17,3705,1,2416,context,,3c67486f85ebbbc8
-17,3706,1,2416,context,,3f7ba6c491c321c7
-17,3706,2,2416,context,,c4e54224feeac772
+17,3706,1,2416,context,,fb6c9c0d4eae27a7
+17,3706,2,2416,context,,b2ad1ebfae2e7043
 17,3707,1,2416,symbol,Same parsed relation as 3702.1. Repetition supplies no independent proof.,58097fb1a5897d2b
 17,3708,1,2416,function,,a8f005ee71f816c5
 17,3708,2,2416,function,,2908b7b1ee4c8092
@@ -8723,7 +8723,7 @@ chapter,span,pair,line,category,premises_or_result,pair_digest
 17,3744,1,2419,context,,70bf0d40cbcc094c
 17,3748,1,2419,context,,3320dea5a4c942af
 17,3748,2,2419,context,,5b40562e96bf0797
-17,3753,1,2419,symbol,,f2f6acfbf14cd0e6
+17,3753,1,2419,context,,35f730d7462282b0
 17,3758,1,2697,value,,f1b8af1d53698664
 17,3770,1,2940,context,,d3ffa3784cd6cf59
 17,3771,1,2940,fragment,Inspect the full display above for broken delimiters or a continuation.,7d58cc9995152c4c
@@ -16671,9 +16671,9 @@ chapter,span,pair,line,category,premises_or_result,pair_digest
 27,3053,2,2559,notation,,61ae9150faaeae7b
 27,3054,1,2559,calculus,,2e7ea0dfd1c4ff67
 27,3055,1,2560,equation,,12b48949e8d5f962
-27,3056,1,2561,value,,ff11242c6de9a5d9
+27,3056,1,2561,value,,27aec37c9456677d
 27,3058,1,2561,equation,,ac5ea8a97d5709f4
-27,3058,2,2561,equation,,886fcff365eebc41
+27,3058,2,2561,equation,,cd6286921737c78f
 27,3069,1,2809,context,,60eb1d6aa3671eb9
 28,4,1,43,symbol,,d23100ad7d40d917
 28,7,1,53,context,,a519ae873a062556
