@@ -89,6 +89,8 @@ footer,#ledger,#chapters,#method{border-top:1px solid var(--line)}
 <p>In <a href="#ledger" data-n="2" data-i="1446">Chapter 2, the Griff engine</a> performs 344,064 lb·ft of work per minute. Dividing by 32,000 gives 10.752 horses. Multiplying by five gives 53.76 men. Rounding first to 10.75 would give 53.75. The corrected solution carries all three decimals. Papin’s trial value 0.1867 also gives only an approximate half.</p>
 <p>In Chapter 17, keeping the logarithm of 373/363 intact makes the efficiency identity exact in the historical exponential notation. In <a href="#ledger" data-n="38" data-i="2475">Chapter 38, Solution 38.3</a>, the ratio is 8125/3. Its common logarithm rounds to 3.4327. Rounding the ratio to 2708 first gives 3.4326. Using the full argument places the root between 871.25 and 871.35 K.</p>
 <p>In <a href="#ledger" data-n="14" data-i="1346">Chapter 14</a>, raising ten to the printed exponent 6.2640348 gives 1,836,685.51099… mm. The reconstructed pressure limit rounds to 1,836,686 mm. The historical figure of 2,416 atmospheres remains in the text.</p>
+<h3>Chapter 3 · The lost heat</h3>
+<p>In <a href="#ledger" data-n="3" data-i="2145">Solution 3.3</a>, multiplying the rounded heat loss by 262 gave 17,091.9892. Carrying the fraction through gives exactly 17,092. The final answer remains 143.63. The <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/main/code/phase9_thermometry.py">thermometry checks</a> also recover the mercury-to-water cooling ratios of 1.860 and 1.891 from the original readings.</p>
 <h3>Chapter 13 · Two checks on rounding</h3>
 <p>In <a href="#ledger" data-n="13" data-i="1966">Clapeyron’s heat calculation</a>, rounding the reciprocal first gives 0.079106. With the full reciprocal, both routes give 0.079104. The <a href="#ledger" data-n="13" data-i="964">coal example</a> also depends on conversion precision. The <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/main/code/phase9_carnot.py">independent checks</a> show how the historical model and first-law calculation differ.</p>
 <h3>Chapter 30 · When a fit exceeds its stated error</h3>
@@ -124,7 +126,7 @@ footer,#ledger,#chapters,#method{border-top:1px solid var(--line)}
 <h3>Signs and interval widths</h3>
 <p>Chapter 6 now explains why denser air increases the buoyant force and lowers the apparent weight at fixed volume. Chapter 8 defines ε as the fractional decrease in gravity. Since the pendulum period varies as the inverse square root of gravity, the fractional period increase is ε/2 to first order.</p>
 <p>In <a href="#ledger" data-n="36" data-i="309">Rayleigh’s string calculation</a>, frequency falls as wavelength increases. The derivative of a/λ is −a/λ². The number of modes in a band uses the positive width, so the factor in (36.62) is a/λ². The original equation stays intact.</p>
-<p>Every previously open pair in Chapters 1–2, 4–13, 15–16, 21, 23, 25, 30–32 and 36 now has an entry. These include assumptions and quoted measurements. For example, the twelve readings in <a href="#ledger" data-n="10" data-i="18">Chapter 10</a> give a mean of 101.3666… . That calculation does not authenticate the readings.</p>
+<p>Every previously open pair in Chapters 1–13, 15–16, 21, 23, 25, 30–32 and 36 now has an entry. These include assumptions and quoted measurements. For example, the twelve readings in <a href="#ledger" data-n="10" data-i="18">Chapter 10</a> give a mean of 101.3666… . That calculation does not authenticate the readings.</p>
 <h2>Fourth pass · What changed</h2>
 <p>Chapter 20 uses the height of a hydrogen column to compare two estimates of molecular speed. Recomputing the quotient also exposed a rounding error in one speed. Elsewhere a printed ratio ran in the opposite direction to the calculation, or an intermediate value had been rounded too early.</p>
 <div class="grid">
@@ -150,7 +152,7 @@ footer,#ledger,#chapters,#method{border-top:1px solid var(--line)}
 <h2>Five earlier corrections in the reading edition</h2>
 <p>The <a href="https://github.com/az9713/thermodynamics-and-its-history/commit/81871d65387a4b0c175b353c936dc5a76708f3f1">correction commit</a> changes the textbook’s calculations. It preserves the authors’ quoted numbers, decimal conventions, symbols and units. The earlier PDF and EPUB still contain the previous text.</p>
 <div class="grid">
-<div class="row"><h3><a href="https://github.com/az9713/thermodynamics-and-its-history/blob/1020a3cc106e0bfc6e11a6bfcd59dadbc1e1e466/ch10/chapter10.md#L536">10 · Mass from density</a></h3>
+<div class="row"><h3><a href="https://github.com/az9713/thermodynamics-and-its-history/blob/5f7e210a0df1d380b95e07451217c9ab11657ef5/ch10/chapter10.md#L536">10 · Mass from density</a></h3>
 <p>In Table 10.6 the sulphurous acid entry divides 2,265 by 0,07321. The quotient is <strong>30.938396…</strong>, which rounds to 30.9384 at four decimal places. The previous computed entry was 30.9380. The historical value 30,94 still agrees at two places.</p></div>
 <div class="row"><h3><a href="#ledger" data-n="11" data-i="1065">11 · Speed of sound</a></h3>
 <p>174.901 − 0.321 × (15.9 − 10) gives <strong>173.0071</strong> toises. The earlier 173.006 came from the uncertainty table’s shorter input 174.90, which yields 173.0061. Both round to the historical 173.01.</p></div>
@@ -174,14 +176,14 @@ footer,#ledger,#chapters,#method{border-top:1px solid var(--line)}
 <h3>16 · Rounding and cumulative totals</h3>
 <p>The 200° row shows 180.442 and 176.101, which differ by 4.341. Reconstructing the first scale from 786.175 and 435.695 and using the unrounded logarithmic scale gives 4.3403669…, so the book’s 4.340 is defensible. A separate <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/main/phase9-account.csv">231-row running sum</a> differs from the transcribed second table in four places. The sums minus the table entries are +0.001 at row 71, +0.600 at 123, −0.040 at 133 and +0.050 at 146. The small difference at 71 is one last-place unit. The calculation alone cannot establish a printing error.</p>
 <h3>21 · Testing both sets of weights</h3>
-<p>For <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/1020a3cc106e0bfc6e11a6bfcd59dadbc1e1e466/ch21/chapter21.md#L598-L612">NaBr and ZnCl₂</a>, the printed weights 10 and 134 give products 1.3842 and 18.24812. The book explicitly reconstructs the weights as 23 + 80 and 66 + 71. Repeating that calculation gives 14.25726 and 18.65666. Dividing by two and three respectively recovers the two per-atom entries as well.</p>
+<p>For <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/5f7e210a0df1d380b95e07451217c9ab11657ef5/ch21/chapter21.md#L598-L612">NaBr and ZnCl₂</a>, the printed weights 10 and 134 give products 1.3842 and 18.24812. The book explicitly reconstructs the weights as 23 + 80 and 66 + 71. Repeating that calculation gives 14.25726 and 18.65666. Dividing by two and three respectively recovers the two per-atom entries as well.</p>
 <h3>22 · The last digits of experiment 80</h3>
 <p>The difference .15946 − .15648 equals .00298. In the table’s units that gives +298, while the historical column has +279. The chapter already flags the inconsistency.</p>
 <h3>26 · Liquid and vapour in equilibrium</h3>
 <p>The rounded liquid and gas volumes initialize a coupled Newton calculation. It solves for equal pressure and equal areas, rejects mechanically unstable branches and checks both residuals below 10⁻³⁵. Differentiating the area condition gives the slope and latent heat. All 40 entries across eight temperatures agree, including the near-critical row at 0.999.</p>
 <h3>29 · A rate near a rounding boundary</h3>
 <p>Using the initial titre 10.21 and the 19-minute reading 12.53 gives a rate of <strong>0.0138510814… min⁻¹</strong> on the common-log scale. It agrees with the recomputed column’s 0.01385. Direct rounding to four decimal places gives 0.0139, while the historical column has 0.0138. The difference from the rounding boundary is only 0.00000108. Unreported precision or truncation could account for it.</p>
-<p>The <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/1020a3cc106e0bfc6e11a6bfcd59dadbc1e1e466/ch29/chapter29.md#L129-L160">18 observations</a> give a mean of 0.01348669… min⁻¹. The mass, molecular weight, aliquot and normality give an initial titre of 11.2343… cm³. Several observations lie below that value. The statement that all 18 printed rates follow from 10.21 needs a rounding qualification. The starting titre remains a separate historical question.</p>
+<p>The <a href="https://github.com/az9713/thermodynamics-and-its-history/blob/5f7e210a0df1d380b95e07451217c9ab11657ef5/ch29/chapter29.md#L129-L160">18 observations</a> give a mean of 0.01348669… min⁻¹. The mass, molecular weight, aliquot and normality give an initial titre of 11.2343… cm³. Several observations lie below that value. The statement that all 18 printed rates follow from 10.21 needs a rounding qualification. The starting titre remains a separate historical question.</p>
 <h3>32 · Atomic weights</h3>
 <p>Using the printed weight and volume in (32.433) gives 224.312… and 219.302… in experiments 3 and 4. The published 225 and 220 are within one unit as the book states, but outside a half-unit rounding interval.</p>
 <h3>39 · Two crystals and one straight line</h3>
@@ -265,15 +267,15 @@ footer,#ledger,#chapters,#method{border-top:1px solid var(--line)}
 <section id="method">
 <div class="eyebrow">Scope and reproducibility</div>
 <h2>How the audit works</h2>
-<p>The input is <a href="https://github.com/az9713/thermodynamics-and-its-history/tree/1020a3cc106e0bfc6e11a6bfcd59dadbc1e1e466">revision 1020a3c</a>. The scanner reads the 39 chapter HTML files directly. It extracts inline and displayed TeX, splits adjacent equalities and approximations into pairs, and uses a limited grammar to rebuild expressions in SymPy. The audit programs do not import the chapters’ calculation scripts.</p>
+<p>The input is <a href="https://github.com/az9713/thermodynamics-and-its-history/tree/5f7e210a0df1d380b95e07451217c9ab11657ef5">revision 5f7e210</a>. The scanner reads the 39 chapter HTML files directly. It extracts inline and displayed TeX, splits adjacent equalities and approximations into pairs, and uses a limited grammar to rebuild expressions in SymPy. The audit programs do not import the chapters’ calculation scripts.</p>
 <p>The <!-- tested --> findings occur in <!-- compared --> distinct spans. Of 3,305 tagged displays, <!-- tagged_compared --> contain at least one such finding. A display can contain multiple steps. A result for one pair leaves the others open. The separate reconstructions may overlap those displays.</p>
 <ul>
-<li><strong>1,734 exact numerical matches</strong> use rational arithmetic or exact symbolic reduction.</li>
+<li><strong>1,735 exact numerical matches</strong> use rational arithmetic or exact symbolic reduction.</li>
 <li><strong>1,636 decimal and 53 whole-number matches</strong> differ by at most half the last place tested. This test allows ties and does not infer the author’s rounding rule.</li>
 <li><strong>58 scaled matches</strong> apply a percentage or million-unit conversion indicated by the text.</li>
 <li><strong>207 identities</strong> reduce to zero under the parser’s scalar interpretation where both expressions are defined. <strong>24 conditional matches</strong> use one earlier equality from the same span as a premise.</li>
 <li><strong>7 grouped readings</strong> agree if the entire scientific numeral after a slash forms the denominator. This is an interpretation of ambiguous typography.</li>
-<li><strong>69 flagged pairs</strong> have notes explaining the context. The raw difference is left minus right before contextual corrections, including units. A single note may cover more than one pair.</li>
+<li><strong>68 flagged pairs</strong> have notes explaining the context. The raw difference is left minus right before contextual corrections, including units. A single note may cover more than one pair.</li>
 </ul>
 <h3>The second pass</h3>
 <p>The first set now has 3,788 pairs including Chapter 14’s corrected denominator. It includes the four corrected inline expressions. The fifth correction belongs to a table. Two more expressions now pass because a single-digit exponent without braces carries the same precision as a braced exponent.</p>

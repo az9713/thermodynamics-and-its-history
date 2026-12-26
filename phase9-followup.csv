@@ -2192,7 +2192,7 @@ chapter,span,pair,line,category,premises_or_result,pair_digest
 3,2138,1,3083,equation,,d60aa76024fc397a
 3,2139,1,3083,isolate,2138.1 → zero residual,feb5269cb9eb8436
 3,2141,1,3083,value,,7f09ab4e6ef97e10
-3,2145,1,3084,value,Right side evaluated alone → 143.63016134454. Check the inputs and the assignment.,413656c4808b0287
+3,2145,1,3084,value,Right side evaluated alone → 143.63025210084. Check the inputs and the assignment.,2a77a7599046282e
 3,2146,1,3084,value,Right side evaluated alone → 143.10924369748. Check the inputs and the assignment.,9c250e09c793e2f8
 3,2159,1,3086,value,Right side evaluated alone → 0.90000000000000. Check the inputs and the assignment.,06f8057c5c6cd751
 3,2160,1,3086,value,Right side evaluated alone → 1400.0000000000. Check the inputs and the assignment.,4eb2daf1fa730b1a

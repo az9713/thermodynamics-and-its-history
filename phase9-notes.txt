@@ -3,7 +3,6 @@
 2 1424 | Approximation | The two ratios differ by 0.00007284. The approximation sign already signals this.
 2 1444 | Approximation | Dividing 18.3 by five gives 3.66. The source’s mixed numeral is 3.6666… horses.
 3 1386 | Rounding | The product before subtracting 21 is 164.630252…, consistent with the two-place intermediate.
-3 2145 | Rounding | The printed coefficient times 262 is 17,091.9892. Replacing it by 17,092 before dividing by 119 changes the result by less than 0.0001.
 4 695 | Intermediate | The two displayed inputs give 8.489994…, or 8.49°. Unrounded sensitivities give 8.50°. The conclusion about an 8° gap survives either way.
 11 739,740 | Scale | The words “per cent” apply to the entire list. Multiplication by 100 gives 16.3615… and 17.1511… percent.
 11 1074 | Approximation | Inverting the fractional excess gives 93.1724…, which explains the reciprocal with denominator 93.

@@ -24,6 +24,7 @@ from phase9_sound import sound as check_sound
 from phase9_radiation import radiation
 from phase9_ions import ions
 from phase9_carnot import carnot
+from phase9_thermometry import thermometry
 
 cases={}
 x,y,z,a,b,c,d,f,g,h,k,l,m,n,p,q,r,t,u,v,w=s.symbols(
@@ -640,3 +641,4 @@ check_sound(case,given)
 radiation(case,given)
 ions(case,given)
 carnot(case,given)
+thermometry(case,given)

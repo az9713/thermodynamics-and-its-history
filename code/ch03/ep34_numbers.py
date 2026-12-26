@@ -259,15 +259,15 @@ print("(3.76) volume heat capacity of mercury / of water = %.4f (water density 1
 # are the volumes "pretty equal"? volume of the water / volume of the mercury, from the weights [assumption: 13.546 and 0.9982 g/cm3 at 20 C]
 vr1 = (F(15, 14) / RHO_W20) / (F(15) / RHO_HG)
 vr2 = (F(7, 2) / RHO_W20) / (F(48) / RHO_HG)
-check(close(vr1, 0.9693, 5e-4) and close(vr2, 0.9894, 5e-4), "volume of water / volume of mercury: 0.9693 and 0.9894")
+check(close(vr1, 0.9693, 5e-5) and close(vr2, 0.9895, 5e-5), "volume of water / volume of mercury: 0.9693 and 0.9895")
 print("    volume of the water / volume of the mercury: %.4f (15 oz) and %.4f (48 oz) [assumption: 13.546 and 0.9982 g/cm3]" % (float(vr1), float(vr2)))
 # per vessel, by mass: mercury 15 oz, water 15/14 oz (and 48 oz, 3.5 oz): heat capacity of the liquids without the glass
 for mhg, mw in ((F(15), F(15, 14)), (F(48), F(7, 2))):
     c_ratio = mhg * C_HG / (mw * C_W)
     print("    liquids only, %s oz of mercury against %s oz of water: capacity ratio %.4f, so 1/ratio = %.3f" % (mhg, mw, float(c_ratio), 1 / float(c_ratio)))
 cr1, cr2 = F(15) * C_HG / (F(15, 14) * C_W), F(48) * C_HG / (F(7, 2) * C_W)
-check(close(cr1, 0.4668, 0.0005) and close(cr2, 0.4571, 0.0005), "capacity ratios of the vessels' liquids 0.4668 and 0.4571")
-check(close(1 / cr1, 2.142, 0.005) and close(1 / cr2, 2.188, 0.005), "1/ratio: 2.142 and 2.188")
+check(close(cr1, 0.4666, 0.00005) and close(cr2, 0.4571, 0.00005), "capacity ratios of the vessels' liquids 0.4666 and 0.4571")
+check(close(1 / cr1, 2.143, 0.0005) and close(1 / cr2, 2.188, 0.0005), "1/ratio: 2.143 and 2.188")
 # what the cooling ratios imply for the glass, if h is equal for both vessels (an assumption): (C_w + g)/(C_Hg + g) = r  =>  g = (r C_Hg - C_w)/(1 - r)
 for nm, r, cr in (("cooling 1", km1 / kw1, float(cr1)), ("cooling 2", km2 / kw2, float(cr2))):
     g = (r * cr - 1) / (1 - r)            # in units of the water heat capacity
