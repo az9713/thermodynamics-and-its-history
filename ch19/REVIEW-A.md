@@ -45,7 +45,7 @@ The score rests on the sample in section 8: r = 10/10 = 1.0 (no derived result i
 | Hirn's report of 1857, 19.7 | 19.7 | the days 571, 697, 110, 807, 3; the table of means 399 etc. (read as marked); the reading of 0.70 and 0.75 | agrees |
 | Rankine's dates and the Institution of Engineers, 19.8 | 19.8 | the days 541, 180, 56, 98, 154, 14, 540, 33, 526 | agrees |
 | Art. 244 theorem: five gaps (19.497); Layer 2 (19.498): Steps 1 to 4, the existence of phi, (19.499) | 19.9, lines 1511 to 1560 | Steps 1 to 4 correct under P1 to P3; Step 5 is a limit argument whose order estimates are not worked out | agrees (N5) |
-| Perfect gas and steam as a gas: gamma = 1.3038, 1/(gamma-1) = 3.29, 4.29, 0.767, 0.233 | 19.9, line 1557 | K_p = 366.7, R = 42141/493.2 = 85.45, K_v = 281.25 | agrees |
+| Perfect gas and steam as a gas: gamma = 1.3038, 1/(gamma-1) = 3.29, 4.29, 0.767, 0.233 | 19.9, line 1557 | K_p = 366.7, R = 42141/493.2 = 85.44, K_v = 281.26 | agrees |
 | Bound for any closed cycle (19.509) | 19.9, lines 1578 to 1595 | logic correct; Step 3 needs Delta > 0; the closing paragraph says less than the proof shows | agrees (N6) |
 | Table IV, four rows, formula of art. 206 | 19.9, lines 1616 to 1627 | P 414.3, 987.5, 2116.2, 4151.5; L 6429, 14194, 28308, 51907; D 0.00819, 0.01855, 0.03796, 0.07147; log 144 = 2.15836 | agrees |
 | Liquefied fraction (19.511): Steps 1 to 3, slope (a - J tau1)/(tau1 H1'), 0.0857, grid | 19.9, lines 1639 to 1653 | derivative re-derived; 1 - x = 0.08573; the grid for tau1 = 600 to 1300 stays in [0, 1] | agrees |
