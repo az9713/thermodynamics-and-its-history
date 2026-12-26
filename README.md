@@ -6,7 +6,7 @@ A textbook of heat, steam and atoms, from Robert Boyle's tables of 1662 to the S
 
 [Search all chapters](https://az9713.github.io/thermodynamics-and-its-history/search.html) · [Glossary](https://az9713.github.io/thermodynamics-and-its-history/glossary.html) · [Interactive diagrams](https://az9713.github.io/thermodynamics-and-its-history/lab.html)
 
-**[Phase 9 · Mathematical audit and verification ledger](https://az9713.github.io/thermodynamics-and-its-history/phase9.html)** · The fifth pass added 7,727 findings across 39 chapters, including 330 inputs, index bounds and repetitions. 15,687 pairs remain open.
+**[Phase 9 · Mathematical audit and verification ledger](https://az9713.github.io/thermodynamics-and-its-history/phase9.html)** · The fifth pass added 8,339 findings across 39 chapters, including 334 inputs, index bounds and repetitions. 15,075 pairs remain open.
 
 **[How the reading edition was built · All eight phases](https://az9713.github.io/thermodynamics-and-its-history/phases.html)** · Changes, rationale, implementation and verification for 25 December 2026.
 
