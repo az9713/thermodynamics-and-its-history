@@ -30,6 +30,8 @@ from phase9_kinetic import kinetic as check_kinetic
 from phase9_quanta import quanta
 from phase9_nernst import nernst
 from phase9_cavity import cavity
+from phase9_gibbs import gibbs
+from phase9_regnault import regnault
 
 cases={}
 x,y,z,a,b,c,d,f,g,h,k,l,m,n,p,q,r,t,u,v,w=s.symbols(
@@ -652,3 +654,5 @@ check_kinetic(case,given)
 quanta(case,given)
 nernst(case,given)
 cavity(case,given)
+gibbs(case,given)
+regnault(case,given)

@@ -2,7 +2,7 @@
 (() => {
   const el=id=>document.getElementById(id);
   const chapter=el('chapter'), view=el('view'), query=el('query'), rows=el('rows');
-  const source='https://github.com/az9713/thermodynamics-and-its-history/blob/31b1200ed6fea9aaaeab694c888bc3eab022045f/';
+  const source='https://github.com/az9713/thermodynamics-and-its-history/blob/fda52dde5f68b8b96eaa7b2c8bb7724de4a543c0/';
   const reasons={
     symbol:'Symbol assignment or definition. Check the governing relation.',
     value:'Numerical assignment. Trace the measurement or calculation that supplied it.',
