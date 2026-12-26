@@ -3254,7 +3254,7 @@ $$
 \frac{Q}{E\,q}=\frac{298\times(-0.0005)}{1.000}=-0.149 .
 $$
 
-Hence $Q=-14.38$ kJ: the cell gives heat off. With the work $p\,\Delta V$ neglected, $\Delta U=Q-E\,q=-14.38-96.485=-110.86$ kJ. The energy of the cell falls by 1.149 times the electrical work.
+Hence $Q=-14.376265$ kJ: the cell gives heat off. With the work $p\,\Delta V$ neglected, $\Delta U=Q-E\,q=-14.376265-96.485\approx -110.86$ kJ. The energy of the cell falls by 1.149 times the electrical work.
 
 [^270-1]: Type R/H. H. A. Bumstead, biographical sketch in Gibbs, *The Scientific Papers*, vol. I (1906), [p. xiv](https://archive.org/download/bub_gb_-neYVEbAm4oC/bub_gb_-neYVEbAm4oC.pdf#page=16), and the [Yale finding aid for Gibbs’s papers](https://ead-pdfs.library.yale.edu/584.pdf#page=4). The life and correspondence evidence is given with the particular sections.
 

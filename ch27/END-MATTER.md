@@ -184,4 +184,4 @@ $$
 \frac{Q}{E\,q}=\frac{298\times(-0.0005)}{1.000}=-0.149 .
 $$
 
-Hence $Q=-14.38$ kJ: the cell gives heat off. With the work $p\,\Delta V$ neglected, $\Delta U=Q-E\,q=-14.38-96.485=-110.86$ kJ. The energy of the cell falls by 1.149 times the electrical work.
+Hence $Q=-14.376265$ kJ: the cell gives heat off. With the work $p\,\Delta V$ neglected, $\Delta U=Q-E\,q=-14.376265-96.485\approx -110.86$ kJ. The energy of the cell falls by 1.149 times the electrical work.
