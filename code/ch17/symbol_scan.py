@@ -353,6 +353,7 @@ for key, ss in sorted(undeclared.items()):
 
 # subscripted symbols with a word or a letter as subscript: declared in N2/N5, or defined in the text at first use
 LOCAL_SUB = {
+    "t_*": "Solution 17.7: unique positive root of f_7 before rounding",
     "Q_c": "17.7: 'Let $Q_{\\rm c}$ be the heat that the gas gives out'", "W_c": "17.7: same sentence",
     "Q_e": "17.7: 'Let $Q_{\\rm e}$ be the heat emitted'", "Q_abs": "17.7: the passage with pistons",
     "R_air": "17.4: 'The volume of 1 kg of air is $R_{\\rm air}(a+t)/p$'", "U_sat": "17.8: U along the line of saturation",
@@ -362,6 +363,10 @@ LOCAL_SUB = {
     "v_A": "17.7: chapter form of Rankine's V_A", "v_B": "17.7", "v_C": "17.7", "v_D": "17.7",
     "p_20^\\circ": "17.4: p at 20 degrees", "p_30^\\circ": "17.4", "p_220^\\circ": "17.4",
 }
+for section, occurrences in occ.get("t_*", {}).items():
+    for ln, quoted, _ in occurrences:
+        if not quoted and (section != "solutions" or "**Solution 17.7.**" not in lines[ln - 1]):
+            FAIL.append(f"local root t_* outside Solution 17.7 at line {ln}")
 for key, d in occ.items():
     if "_" not in key:
         continue
