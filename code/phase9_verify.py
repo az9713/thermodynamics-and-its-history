@@ -214,7 +214,7 @@ def run():
                 counts[label]+=1
                 out.writerow([*key,digest,label,note])
             print(ch,counts,flush=True)
-    if stamp.hexdigest()!='f4a9967753cce26e12ecfc719b89eb9ee7ab4d24e5df9a24edd25483317a42f9':
+    if stamp.hexdigest()!='d032e31173e392b230218079a279bcad82df492c7844e3610249a531e9b845e2':
         raise ValueError('Review the targeted calculations against changed displays')
     if todo or sum(counts.values())!=23414:
         raise ValueError('Incomplete verification')

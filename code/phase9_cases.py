@@ -25,6 +25,8 @@ from phase9_radiation import radiation
 from phase9_ions import ions
 from phase9_carnot import carnot
 from phase9_thermometry import thermometry
+from phase9_planck import planck
+from phase9_kinetic import kinetic as check_kinetic
 
 cases={}
 x,y,z,a,b,c,d,f,g,h,k,l,m,n,p,q,r,t,u,v,w=s.symbols(
@@ -642,3 +644,5 @@ radiation(case,given)
 ions(case,given)
 carnot(case,given)
 thermometry(case,given)
+planck(case,given)
+check_kinetic(case,given)
